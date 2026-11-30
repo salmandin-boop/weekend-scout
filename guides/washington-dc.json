@@ -24,7 +24,9 @@
      "url": "https://nationalzoo.si.edu/visit/events/zoolights",
      "blurb": "Illuminated paths and light installations throughout the zoo, with hot cocoa.",
      "blurbEs": "Senderos iluminados e instalaciones de luz en todo el zoológico, con chocolate caliente.",
-     "kids": true
+     "kids": true,
+     "lat": 38.9288,
+     "lon": -77.0476
     },
     {
      "name": "Season's Greenings",
@@ -39,7 +41,9 @@
      "url": "https://www.usbg.gov/holiday",
      "blurb": "Model trains, plant-made replicas of national landmarks and festive lights. Free.",
      "blurbEs": "Trenes a escala, réplicas de monumentos hechas de plantas y luces festivas. Gratis.",
-     "kids": true
+     "kids": true,
+     "lat": 38.8882,
+     "lon": -77.0125
     },
     {
      "name": "Enchant at Nationals Park",
@@ -54,7 +58,9 @@
      "url": "https://www.mlb.com/nationals/tickets/events/enchant",
      "blurb": "Light mazes, an ice-skating trail and Santa visits inside the ballpark.",
      "blurbEs": "Laberintos de luz, un sendero de patinaje y visitas de Santa dentro del estadio.",
-     "kids": true
+     "kids": true,
+     "lat": 38.8727,
+     "lon": -77.0075
     },
     {
      "name": "Wharf Holiday Boat Parade",
@@ -68,7 +74,9 @@
      "url": "https://www.wharfdc.com/boatparade/",
      "blurb": "More than 60 lit-up boats parade past the Wharf, followed by fireworks.",
      "blurbEs": "Más de 60 barcos iluminados desfilan por el Wharf, seguidos de fuegos artificiales.",
-     "kids": true
+     "kids": true,
+     "lat": 38.8791,
+     "lon": -77.0241
     },
     {
      "name": "Spectacular Factory at ARTECHOUSE",
@@ -83,7 +91,9 @@
      "url": "https://www.artechouse.com/program/dc-holiday-special/",
      "blurb": "An indoor digital-art holiday 'gift factory' with giant nutcrackers and a candy cane carousel, plus a themed bar.",
      "blurbEs": "Una 'fábrica de regalos' de arte digital con cascanueces gigantes y un carrusel, más un bar temático.",
-     "kids": true
+     "kids": true,
+     "lat": 38.884,
+     "lon": -77.0291
     },
     {
      "name": "Meadowlark's Winter Walk of Lights",
@@ -98,7 +108,9 @@
      "url": "https://www.novaparks.com/events/winter-walk-of-lights",
      "blurb": "A half-mile garden trail of nature-themed lights with a fire for s'mores.",
      "blurbEs": "Un sendero de media milla con luces inspiradas en la naturaleza y fogata para malvaviscos.",
-     "kids": true
+     "kids": true,
+     "lat": 38.9381,
+     "lon": -77.2819
     }
    ]
   }

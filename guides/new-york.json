@@ -22,7 +22,9 @@
      "start": "2026-12-02",
      "blurb": "The city's most famous tree is lit on Dec 2 and stays up through the season. Go late at night or early morning to skip the crowds.",
      "blurbEs": "El árbol más famoso de la ciudad se enciende el 2 de diciembre y sigue toda la temporada. Ve tarde en la noche o temprano para evitar multitudes.",
-     "kids": true
+     "kids": true,
+     "lat": 40.7588,
+     "lon": -73.9786
     },
     {
      "name": "Lightscape at Brooklyn Botanic Garden",
@@ -37,7 +39,9 @@
      "url": "https://www.bbg.org/lightscape",
      "blurb": "An after-dark trail of large light sculptures, projections across trees and water, and sound installations.",
      "blurbEs": "Un recorrido nocturno con grandes esculturas de luz, proyecciones sobre árboles y agua, e instalaciones de sonido.",
-     "kids": true
+     "kids": true,
+     "lat": 40.6666,
+     "lon": -73.962
     },
     {
      "name": "Bronx Zoo Holiday Lights",
@@ -52,7 +56,9 @@
      "url": "https://bronxzoo.com/holiday-lights",
      "blurb": "Animal lanterns, glowing trails and musical light shows, with the Children's Zoo farmyard open at night. Regular zoo tickets don't include it.",
      "blurbEs": "Faroles de animales, senderos iluminados y espectáculos de luces con música. La entrada normal del zoológico no lo incluye.",
-     "kids": true
+     "kids": true,
+     "lat": 40.8493,
+     "lon": -73.8771
     },
     {
      "name": "Shine Bright at Hudson Yards",
@@ -67,7 +73,9 @@
      "url": "https://www.hudsonyardsnewyork.com/shine-bright-hudson-yards",
      "blurb": "More than two million lights across the neighborhood and a new light show on the outside of the Vessel.",
      "blurbEs": "Más de dos millones de luces en el barrio y un nuevo espectáculo de luces en el exterior del Vessel.",
-     "kids": true
+     "kids": true,
+     "lat": 40.7559,
+     "lon": -74.0005
     },
     {
      "name": "Winter Lantern Festival: Illuminate the Farm",
@@ -81,7 +89,9 @@
      "end": "2027-01-03",
      "blurb": "Handcrafted Chinese lanterns, live performances and food vendors on a historic working farm. Free parking; under 3 free.",
      "blurbEs": "Faroles chinos artesanales, espectáculos en vivo y comida en una granja histórica. Estacionamiento gratis; menores de 3 gratis.",
-     "kids": true
+     "kids": true,
+     "lat": 40.7455,
+     "lon": -73.7247
     }
    ]
   },
@@ -105,7 +115,9 @@
      "end": "2027-01-03",
      "blurb": "Over 180 holiday kiosks around a free-admission skating rink (bring your own skates).",
      "blurbEs": "Más de 180 casetas navideñas junto a una pista de patinaje gratis (trae tus patines).",
-     "kids": true
+     "kids": true,
+     "lat": 40.7538,
+     "lon": -73.9835
     },
     {
      "name": "Union Square Holiday Market",
@@ -119,7 +131,9 @@
      "end": "2026-12-24",
      "blurb": "A European-style market with 185+ vendors, food, wine and beer.",
      "blurbEs": "Un mercado al estilo europeo con más de 185 vendedores, comida, vino y cerveza.",
-     "kids": true
+     "kids": true,
+     "lat": 40.7365,
+     "lon": -73.9893
     },
     {
      "name": "Grand Central Holiday Fair",
@@ -133,7 +147,9 @@
      "end": "2026-12-24",
      "blurb": "An indoor fair with 35 local food and craft vendors, right inside the terminal.",
      "blurbEs": "Una feria bajo techo con 35 vendedores locales de comida y artesanías, dentro de la terminal.",
-     "kids": true
+     "kids": true,
+     "lat": 40.7528,
+     "lon": -73.9772
     },
     {
      "name": "Columbus Circle Holiday Market",
@@ -147,7 +163,9 @@
      "end": "2026-12-31",
      "blurb": "A parkside market of handmade goods from local artisans and food vendors.",
      "blurbEs": "Un mercado junto al parque con artesanías locales y puestos de comida.",
-     "kids": true
+     "kids": true,
+     "lat": 40.7678,
+     "lon": -73.9823
     },
     {
      "name": "Macy's Holiday Square",
@@ -161,7 +179,9 @@
      "end": "2027-01-02",
      "blurb": "Food, drinks and shopping steps from Macy's holiday windows.",
      "blurbEs": "Comida, bebidas y compras a pasos de las vitrinas navideñas de Macy's.",
-     "kids": true
+     "kids": true,
+     "lat": 40.7503,
+     "lon": -73.9878
     },
     {
      "name": "FAD Market Dumbo",
@@ -174,7 +194,9 @@
      "start": "2026-11-30",
      "end": "2026-12-20",
      "blurb": "A curated pop-up of fashion, art, design and food from local makers.",
-     "blurbEs": "Un pop-up de moda, arte, diseño y comida de creadores locales."
+     "blurbEs": "Un pop-up de moda, arte, diseño y comida de creadores locales.",
+     "lat": 40.7035,
+     "lon": -73.992
     }
    ]
   }

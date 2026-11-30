@@ -24,7 +24,9 @@
      "url": "https://phoenixzoo.org/events/zoolights/",
      "blurb": "Five million lights along two miles of trail, a lake light show and a light tunnel. Most animals aren't out at night.",
      "blurbEs": "Cinco millones de luces en dos millas de sendero, espectáculo de luces en el lago y un túnel de luz.",
-     "kids": true
+     "kids": true,
+     "lat": 33.4496,
+     "lon": -111.9516
     },
     {
      "name": "Las Noches de las Luminarias",
@@ -39,7 +41,9 @@
      "url": "https://dbg.org/events/las-noches-de-las-luminarias/2026-12-19/",
      "blurb": "Thousands of hand-lit luminarias line the desert trails, with live music along the way.",
      "blurbEs": "Miles de luminarias encendidas a mano en los senderos del desierto, con música en vivo.",
-     "kids": true
+     "kids": true,
+     "lat": 33.4573,
+     "lon": -111.9516
     },
     {
      "name": "Mesa Temple Christmas Lights",
@@ -54,7 +58,9 @@
      "url": "https://mesatemple.org/christmas/",
      "blurb": "A free stroll through hundreds of thousands of lights, plus an international nativity exhibit across the street.",
      "blurbEs": "Un paseo gratis entre cientos de miles de luces y una exhibición internacional de nacimientos.",
-     "kids": true
+     "kids": true,
+     "lat": 33.4127,
+     "lon": -111.8205
     },
     {
      "name": "Christmas at the Princess",
@@ -69,7 +75,9 @@
      "url": "https://www.christmasattheprincess.com/",
      "blurb": "Millions of lights, an outdoor ice rink, a giant Ferris wheel, rides and Santa.",
      "blurbEs": "Millones de luces, pista de hielo, una gran rueda de la fortuna, juegos y Santa.",
-     "kids": true
+     "kids": true,
+     "lat": 33.646,
+     "lon": -111.9171
     },
     {
      "name": "Glendale Glitters",
@@ -84,7 +92,9 @@
      "url": "https://www.glendaleaz.gov/Explore/Special-Events/Events",
      "blurb": "The 33rd year of lights in historic downtown Glendale, kicking off Nov 27 at 5:30 PM with Santa and vendors.",
      "blurbEs": "El año 33 de luces en el centro histórico de Glendale, con inicio el 27 de noviembre con Santa y vendedores.",
-     "kids": true
+     "kids": true,
+     "lat": 33.5392,
+     "lon": -112.184
     },
     {
      "name": "Holiday Lights at McCormick-Stillman Railroad Park",
@@ -99,7 +109,9 @@
      "url": "https://www.therailroadpark.com/event/holiday-lights/",
      "blurb": "A train ride through the light displays plus a carousel. It sells out every year.",
      "blurbEs": "Un paseo en tren entre las luces y un carrusel. Se agota cada año.",
-     "kids": true
+     "kids": true,
+     "lat": 33.5368,
+     "lon": -111.9233
     }
    ]
   }

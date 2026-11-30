@@ -23,7 +23,9 @@
      "end": "2027-01-10",
      "blurb": "The Garden's 16th light show, with the Tunnel of Light and a giant dragon.",
      "blurbEs": "El 16.º espectáculo de luces del jardín, con el Túnel de Luz y un dragón gigante.",
-     "kids": true
+     "kids": true,
+     "lat": 33.7903,
+     "lon": -84.3752
     },
     {
      "name": "Lights of Life",
@@ -37,7 +39,9 @@
      "end": "2026-12-31",
      "blurb": "A drive-through of more than a million lights with walk-around photo spots.",
      "blurbEs": "Un recorrido en auto con más de un millón de luces y lugares para fotos.",
-     "kids": true
+     "kids": true,
+     "lat": 33.9314,
+     "lon": -84.5232
     },
     {
      "name": "Stone Mountain Christmas",
@@ -51,7 +55,9 @@
      "end": "2026-12-31",
      "blurb": "Over two million lights, holiday shows and park attractions.",
      "blurbEs": "Más de dos millones de luces, espectáculos navideños y atracciones del parque.",
-     "kids": true
+     "kids": true,
+     "lat": 33.8114,
+     "lon": -84.1628
     },
     {
      "name": "Lights on the Loop",
@@ -65,7 +71,9 @@
      "end": "2027-01-04",
      "blurb": "A mile-long light display along the trail, with live music on select nights.",
      "blurbEs": "Una milla de luces a lo largo del sendero, con música en vivo algunas noches.",
-     "kids": true
+     "kids": true,
+     "lat": 34.0746,
+     "lon": -84.2923
     },
     {
      "name": "Magical Nights of Lights",
@@ -79,7 +87,9 @@
      "end": "2027-01-03",
      "blurb": "A classic drive-through light show at the lakeside resort.",
      "blurbEs": "Un clásico recorrido en auto de luces en el resort junto al lago.",
-     "kids": true
+     "kids": true,
+     "lat": 34.1632,
+     "lon": -84.0008
     }
    ]
   },
@@ -104,7 +114,9 @@
      "url": "https://christkindlmarket.org/lawrenceville",
      "blurb": "An Old World-style market with handmade goods, food and drinks.",
      "blurbEs": "Un mercado al estilo europeo con productos artesanales, comida y bebidas.",
-     "kids": true
+     "kids": true,
+     "lat": 33.9549,
+     "lon": -83.9885
     },
     {
      "name": "Holiday Spirit at Oakland Cemetery",
@@ -118,7 +130,9 @@
      "end": "2026-12-05",
      "blurb": "A Victorian-style holiday market with live music and photos with Santa.",
      "blurbEs": "Un mercado navideño de estilo victoriano con música en vivo y fotos con Santa.",
-     "kids": true
+     "kids": true,
+     "lat": 33.7475,
+     "lon": -84.3709
     },
     {
      "name": "Brookhaven Holiday Bazaar",
@@ -133,7 +147,9 @@
      "url": "https://brookhavenfarmersmarket.com/holiday-bazaar",
      "blurb": "20+ local vendors selling artisan goods and gifts.",
      "blurbEs": "Más de 20 vendedores locales con productos artesanales y regalos.",
-     "kids": true
+     "kids": true,
+     "lat": 33.8591,
+     "lon": -84.3401
     }
    ]
   }

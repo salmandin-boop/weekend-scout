@@ -23,7 +23,9 @@
      "end": "2027-01-03",
      "blurb": "Millions of lights across the zoo with light shows, a Ferris wheel and Santa visits.",
      "blurbEs": "Millones de luces en el zoológico, con espectáculos de luces, rueda de la fortuna y visitas de Santa.",
-     "kids": true
+     "kids": true,
+     "lat": 41.9237,
+     "lon": -87.6337
     },
     {
      "name": "City of Chicago Christmas Tree",
@@ -37,7 +39,9 @@
      "end": "2027-01-10",
      "blurb": "The city's tree on Michigan Avenue, lit with music and fireworks.",
      "blurbEs": "El árbol de la ciudad en Michigan Avenue, encendido con música y fuegos artificiales.",
-     "kids": true
+     "kids": true,
+     "lat": 41.8843,
+     "lon": -87.6239
     },
     {
      "name": "Lightscape",
@@ -51,7 +55,9 @@
      "end": "2027-01-03",
      "blurb": "A mile-long night trail of light, color and sound installations by artists from around the world.",
      "blurbEs": "Un recorrido nocturno de una milla con instalaciones de luz, color y sonido.",
-     "kids": true
+     "kids": true,
+     "lat": 42.149,
+     "lon": -87.7895
     },
     {
      "name": "Illumination: Tree Lights",
@@ -65,7 +71,9 @@
      "end": "2027-01-02",
      "blurb": "Nature-inspired light installations along a one-mile path, with fire pits and a model train. Some dog-friendly nights.",
      "blurbEs": "Instalaciones de luz inspiradas en la naturaleza en un sendero de una milla, con fogatas y un tren a escala.",
-     "kids": true
+     "kids": true,
+     "lat": 41.8023,
+     "lon": -88.0776
     },
     {
      "name": "Holiday Magic",
@@ -79,7 +87,9 @@
      "end": "2027-01-03",
      "blurb": "More than 3.5 million lights, glowing tunnels, a light maze and a carousel.",
      "blurbEs": "Más de 3.5 millones de luces, túneles brillantes, un laberinto de luz y un carrusel.",
-     "kids": true
+     "kids": true,
+     "lat": 41.8315,
+     "lon": -87.8364
     },
     {
      "name": "Christmas Around the World",
@@ -92,7 +102,9 @@
      "start": "2026-11-07",
      "blurb": "A four-story Grand Tree surrounded by trees decorated for holiday traditions from around the world.",
      "blurbEs": "Un gran árbol de cuatro pisos rodeado de árboles decorados según tradiciones de todo el mundo.",
-     "kids": true
+     "kids": true,
+     "lat": 41.7912,
+     "lon": -87.58
     }
    ]
   },
@@ -117,7 +129,9 @@
      "url": "https://www.christkindlmarket.com/",
      "blurb": "The 30th year of Chicago's German-style market: ornaments, mulled wine in souvenir mugs and bratwurst.",
      "blurbEs": "El año 30 del mercado alemán de Chicago: adornos, vino caliente en tazas de recuerdo y salchichas.",
-     "kids": true
+     "kids": true,
+     "lat": 41.8841,
+     "lon": -87.6302
     },
     {
      "name": "Christkindlmarket Wrigleyville",
@@ -132,7 +146,9 @@
      "url": "https://www.christkindlmarket.com/wrigleyville/",
      "blurb": "The market's second Chicago location, right outside Wrigley Field. Open through New Year's Eve.",
      "blurbEs": "La segunda sede del mercado, junto a Wrigley Field. Abierto hasta Nochevieja.",
-     "kids": true
+     "kids": true,
+     "lat": 41.9477,
+     "lon": -87.6568
     },
     {
      "name": "Christkindlmarket Aurora",
@@ -146,7 +162,9 @@
      "end": "2026-12-24",
      "blurb": "A riverside suburban edition of the market, open Thursday through Sunday.",
      "blurbEs": "Una versión del mercado junto al río, abierta de jueves a domingo.",
-     "kids": true
+     "kids": true,
+     "lat": 41.7644,
+     "lon": -88.3089
     }
    ]
   }

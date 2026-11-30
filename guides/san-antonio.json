@@ -24,7 +24,9 @@
      "url": "https://www.thesanantonioriverwalk.com/events/holiday-lights-on-the-river-walk-free/",
      "blurb": "More than 200,000 lights in the cypress trees over the river. Free to stroll; river cruises cost extra.",
      "blurbEs": "Más de 200,000 luces en los cipreses sobre el río. Pasear es gratis; los paseos en barco cuestan aparte.",
-     "kids": true
+     "kids": true,
+     "lat": 29.4181,
+     "lon": -98.4926
     },
     {
      "name": "Zoo Lights",
@@ -38,7 +40,9 @@
      "end": "2027-01-03",
      "blurb": "The zoo lit up with light displays and holiday music.",
      "blurbEs": "El zoológico iluminado con luces y música navideña.",
-     "kids": true
+     "kids": true,
+     "lat": 29.4638,
+     "lon": -98.4724
     },
     {
      "name": "Illuminate",
@@ -53,7 +57,9 @@
      "url": "https://www.sabot.org/illuminate/",
      "blurb": "Glowing trails of handcrafted lanterns and large light sculptures.",
      "blurbEs": "Senderos con faroles artesanales y grandes esculturas de luz.",
-     "kids": true
+     "kids": true,
+     "lat": 29.4577,
+     "lon": -98.4595
     },
     {
      "name": "Holidays on Houston Street",
@@ -68,7 +74,9 @@
      "url": "https://onhoustonstreet.com/holidaysonhouston",
      "blurb": "Nearly 400,000 mini lights on about 80 trees, plus giant ornaments and wreaths downtown.",
      "blurbEs": "Casi 400,000 luces en unos 80 árboles, con adornos gigantes y coronas en el centro.",
-     "kids": true
+     "kids": true,
+     "lat": 29.4265,
+     "lon": -98.4904
     },
     {
      "name": "Pearl Holiday Tree Lighting",
@@ -82,7 +90,9 @@
      "url": "https://atpearl.com/events/holiday-tree-lighting-ceremony-2-5892/",
      "blurb": "Carolers, hot chocolate and river barge rides as Pearl lights its tree.",
      "blurbEs": "Villancicos, chocolate caliente y paseos en barcaza mientras Pearl enciende su árbol.",
-     "kids": true
+     "kids": true,
+     "lat": 29.4425,
+     "lon": -98.4798
     },
     {
      "name": "Holiday in the Park",
@@ -97,7 +107,9 @@
      "url": "https://www.sixflags.com/fiestatexas/events/holiday-in-the-park",
      "blurb": "Light displays, rides and holiday shows, with New Year's Eve fireworks.",
      "blurbEs": "Luces, juegos y espectáculos navideños, con fuegos artificiales en Año Nuevo.",
-     "kids": true
+     "kids": true,
+     "lat": 29.5998,
+     "lon": -98.6089
     }
    ]
   }

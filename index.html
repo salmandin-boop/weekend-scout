@@ -1391,7 +1391,9 @@ if (IS_TWA || matchMedia('(display-mode: standalone)').matches || navigator.stan
 function renderPlay(){
   const url = CFG.playUrl; if (!url) return;
   if (IS_TWA){ $('rate-link').href = url; $('rate-row').hidden = false; return; }
-  if (/Android/i.test(navigator.userAgent)){ const a = $('play-badge'); a.href = url; a.hidden = false; $('install-text').textContent = 'Get the Android app from Google Play, or add this page to your home screen from the ⋮ menu.'; }
+  const a = $('play-badge'); a.href = url;
+  if (/Android/i.test(navigator.userAgent)){ a.hidden = false; $('install-text').textContent = 'Get the Android app from Google Play, or add this page to your home screen from the ⋮ menu.'; }
+  else if (!/iPhone|iPad|iPod/i.test(navigator.userAgent) && !(navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)){ a.hidden = false; }
 }
 
 /* ---------- holidays ---------- */

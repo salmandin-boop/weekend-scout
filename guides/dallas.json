@@ -24,7 +24,9 @@
      "url": "https://www.dallasarboretum.org/events-activities/holiday-at-the-arboretum/",
      "blurb": "The final season of the 12 Days of Christmas gazebos, a Christmas Village and lit gardens over White Rock Lake.",
      "blurbEs": "La última temporada de los kioscos de los 12 días de Navidad, un pueblo navideño y jardines iluminados.",
-     "kids": true
+     "kids": true,
+     "lat": 32.8231,
+     "lon": -96.7173
     },
     {
      "name": "Dallas Zoo Lights",
@@ -39,7 +41,9 @@
      "url": "https://www.dallaszoo.com/event/lights/",
      "blurb": "A walking trail of more than two million lights and glowing animal sculptures.",
      "blurbEs": "Un sendero con más de dos millones de luces y esculturas de animales iluminadas.",
-     "kids": true
+     "kids": true,
+     "lat": 32.7441,
+     "lon": -96.8161
     },
     {
      "name": "The Trains at NorthPark",
@@ -54,7 +58,9 @@
      "url": "https://rmhdallas.org/event/the-trains-at-northpark/",
      "blurb": "A beloved model-railway exhibit with tiny landmarks and holiday scenes.",
      "blurbEs": "Una querida exhibición de trenes a escala con monumentos en miniatura y escenas navideñas.",
-     "kids": true
+     "kids": true,
+     "lat": 32.8684,
+     "lon": -96.7735
     },
     {
      "name": "ICE! at Gaylord Texan",
@@ -68,7 +74,9 @@
      "end": "2027-01-03",
      "blurb": "Over two million pounds of carved ice with Harry Potter scenes and ice slides. It's 9°F inside; parkas provided.",
      "blurbEs": "Más de dos millones de libras de hielo tallado con escenas de Harry Potter y toboganes. Hace 9°F adentro.",
-     "kids": true
+     "kids": true,
+     "lat": 32.9547,
+     "lon": -97.0641
     },
     {
      "name": "Prairie Lights",
@@ -83,7 +91,9 @@
      "url": "https://www.gptx.org/Community-Calendar/Prairie-Lights-2026",
      "blurb": "A two-mile drive-through with about four million lights and light tunnels.",
      "blurbEs": "Un recorrido en auto de dos millas con unos cuatro millones de luces y túneles de luz.",
-     "kids": true
+     "kids": true,
+     "lat": 32.6376,
+     "lon": -97.0462
     },
     {
      "name": "Christmas in the Garden",
@@ -97,7 +107,9 @@
      "end": "2027-01-03",
      "blurb": "A one-mile trail of light installations set to holiday music, with Santa nightly through Dec 24.",
      "blurbEs": "Un sendero de una milla con instalaciones de luz y música navideña, con Santa hasta el 24.",
-     "kids": true
+     "kids": true,
+     "lat": 32.7357,
+     "lon": -97.3666
     }
    ]
   }

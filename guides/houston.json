@@ -24,7 +24,9 @@
      "url": "https://www.houstonzoo.org/events/txu-energy-presents-zoo-lights/",
      "blurb": "Themed light areas, animal lanterns and oak trees wrapped in lights. No tickets sold at the gate.",
      "blurbEs": "Zonas temáticas de luces, faroles de animales y robles cubiertos de luces. No se venden entradas en la puerta.",
-     "kids": true
+     "kids": true,
+     "lat": 29.716,
+     "lon": -95.3905
     },
     {
      "name": "City Lights Downtown Holiday Magic",
@@ -39,7 +41,9 @@
      "url": "https://www.visithoustontexas.com/citylights/",
      "blurb": "Twelve themed holiday villages across downtown, an ice rink and family activities.",
      "blurbEs": "Doce pueblos navideños temáticos en el centro, pista de hielo y actividades familiares.",
-     "kids": true
+     "kids": true,
+     "lat": 29.7563,
+     "lon": -95.3657
     },
     {
      "name": "Galaxy Lights",
@@ -54,7 +58,9 @@
      "url": "https://spacecenter.org/galaxy-lights/",
      "blurb": "Space-themed evening light displays and interactive experiences at NASA's visitor center.",
      "blurbEs": "Luces nocturnas con tema espacial y experiencias interactivas en el centro de visitantes de la NASA.",
-     "kids": true
+     "kids": true,
+     "lat": 29.5519,
+     "lon": -95.0984
     },
     {
      "name": "Radiant Nature",
@@ -69,7 +75,9 @@
      "url": "https://hbg.org/series/radiant-nature/",
      "blurb": "A lantern festival with large installations, illuminated swings and photo spots.",
      "blurbEs": "Un festival de faroles con grandes instalaciones, columpios iluminados y lugares para fotos.",
-     "kids": true
+     "kids": true,
+     "lat": 29.6864,
+     "lon": -95.2695
     },
     {
      "name": "Christmas Village at Bayou Bend",
@@ -83,7 +91,9 @@
      "end": "2026-12-30",
      "blurb": "Thousands of lights across a 14-acre estate, with house tours and sensory-friendly nights.",
      "blurbEs": "Miles de luces en una finca de 14 acres, con visitas a la casa y noches para sensibilidad sensorial.",
-     "kids": true
+     "kids": true,
+     "lat": 29.7605,
+     "lon": -95.4217
     },
     {
      "name": "Lights in the Heights",
@@ -97,7 +107,9 @@
      "url": "https://www.woodland-heights.org/2026-lights-in-the-heights",
      "blurb": "A one-night neighborhood tradition of creative home displays on historic streets.",
      "blurbEs": "Una tradición de una noche con casas decoradas de forma creativa en calles históricas.",
-     "kids": true
+     "kids": true,
+     "lat": 29.7853,
+     "lon": -95.3806
     },
     {
      "name": "Sugar Land Holiday Lights",
@@ -112,7 +124,9 @@
      "url": "https://www.sugarlandholidaylights.com/",
      "blurb": "Millions of lights at the ballpark, nightly Santa visits through Dec 23, vendors and food.",
      "blurbEs": "Millones de luces en el estadio, visitas de Santa hasta el 23 de diciembre, vendedores y comida.",
-     "kids": true
+     "kids": true,
+     "lat": 29.6226,
+     "lon": -95.647
     }
    ]
   }

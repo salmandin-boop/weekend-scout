@@ -24,7 +24,9 @@
      "url": "https://www.sandiego.org/events-festivals/san-diego-botanic-lightscape/89bc9e06ae0611f1a7f2",
      "blurb": "A one-mile night loop of light art through the gardens, with new installations this year.",
      "blurbEs": "Un recorrido nocturno de una milla con arte de luz entre los jardines.",
-     "kids": true
+     "kids": true,
+     "lat": 33.0556,
+     "lon": -117.2794
     },
     {
      "name": "Holiday Wonderland at Petco Park",
@@ -39,7 +41,9 @@
      "url": "https://www.sandiego.org/events-festivals/holiday-wonderland-at-petco-park/84cad793bdef11f1a7f2",
      "blurb": "Lights, nightly snowfall, a 40-foot tree, a carousel, a train and a snow sledding hill.",
      "blurbEs": "Luces, nieve cada noche, un árbol de 40 pies, carrusel, tren y una colina de nieve.",
-     "kids": true
+     "kids": true,
+     "lat": 32.7072,
+     "lon": -117.1569
     },
     {
      "name": "Coastal Christmas Holiday Lights Spectacular",
@@ -54,7 +58,9 @@
      "url": "https://www.sandiego.org/events-festivals/coastal-christmas-holiday-lights-spectacular-del-mar/a24c5f45c0fb11f1a7f2",
      "blurb": "A winter-themed light display by the coast with food and drinks.",
      "blurbEs": "Un espectáculo de luces invernal junto a la costa, con comida y bebidas.",
-     "kids": true
+     "kids": true,
+     "lat": 32.9705,
+     "lon": -117.263
     },
     {
      "name": "Little Italy Tree Lighting & Christmas Village",
@@ -68,7 +74,9 @@
      "url": "https://www.sandiego.org/events-festivals/little-italy-tree-lighting-and-christmas-village/59de7b66c10411f1a7f2",
      "blurb": "Street-wide twinkle lights, giant nutcrackers and a tree lighting in the piazza.",
      "blurbEs": "Luces en toda la calle, cascanueces gigantes y el encendido del árbol en la plaza.",
-     "kids": true
+     "kids": true,
+     "lat": 32.723,
+     "lon": -117.1679
     }
    ]
   },
@@ -92,7 +100,9 @@
      "url": "https://www.sandiego.org/events-festivals/little-italy-tree-lighting-and-christmas-village/59de7b66c10411f1a7f2",
      "blurb": "A one-day Christmas village along the neighborhood's main street.",
      "blurbEs": "Un pueblo navideño de un día en la calle principal del barrio.",
-     "kids": true
+     "kids": true,
+     "lat": 32.723,
+     "lon": -117.1679
     },
     {
      "name": "SoNo Fest & Chili Cook-Off",
@@ -106,7 +116,9 @@
      "url": "https://www.sandiego.org/events-festivals/sono-fest-and-chili-cook-off/bcce8b58cb4b11f1a7f2",
      "blurb": "Holiday shopping on the neighborhood's streets, with craft beer, wine, music and chili.",
      "blurbEs": "Compras navideñas en las calles del barrio, con cerveza artesanal, vino, música y chili.",
-     "kids": true
+     "kids": true,
+     "lat": 32.7299,
+     "lon": -117.1297
     },
     {
      "name": "Holiday in the Village",
@@ -120,7 +132,9 @@
      "url": "https://www.sandiego.org/events-festivals/holiday-in-the-village/a272ff2ac0fb11f1a7f2",
      "blurb": "Dozens of local craft stands, artisan food, fire pits and caroling.",
      "blurbEs": "Decenas de puestos de artesanías, comida artesanal, fogatas y villancicos.",
-     "kids": true
+     "kids": true,
+     "lat": 32.765,
+     "lon": -117.0206
     },
     {
      "name": "Christmas in the Park",
@@ -135,7 +149,9 @@
      "url": "https://www.sandiego.org/events-festivals/christmas-in-the-park/cc1d341bce4711f1a7f2",
      "blurb": "A tree lighting, Santa, train rides, live music and crafts.",
      "blurbEs": "Encendido del árbol, Santa, paseos en tren, música en vivo y artesanías.",
-     "kids": true
+     "kids": true,
+     "lat": 32.9697,
+     "lon": -117.0364
     }
    ]
   }

@@ -24,7 +24,9 @@
      "url": "https://lazoo.org/plan-your-visit/special-experiences/zoolights/",
      "blurb": "Illuminated animal sculptures, glowing paths and projections, with a skating rink and Santa visits.",
      "blurbEs": "Esculturas de animales iluminadas, senderos brillantes y proyecciones, con pista de patinaje y visitas de Santa.",
-     "kids": true
+     "kids": true,
+     "lat": 34.1474,
+     "lon": -118.2844
     },
     {
      "name": "Enchanted: Forest of Light",
@@ -39,7 +41,9 @@
      "url": "https://www.descansogardens.org/enchanted/",
      "blurb": "A nighttime walk through illuminated gardens and art installations, now in its 10th year.",
      "blurbEs": "Un paseo nocturno entre jardines iluminados e instalaciones de arte, en su décimo año.",
-     "kids": true
+     "kids": true,
+     "lat": 34.2009,
+     "lon": -118.2064
     },
     {
      "name": "Christmas at The Grove tree lighting",
@@ -53,7 +57,9 @@
      "url": "https://thegrovela.com/events/25th-annual-christmas-at-the-grove/",
      "blurb": "The 25th tree lighting with live performances, fireworks, a drone show and falling 'snow'.",
      "blurbEs": "El encendido número 25 con espectáculos, fuegos artificiales, drones y 'nieve'.",
-     "kids": true
+     "kids": true,
+     "lat": 34.0731,
+     "lon": -118.3584
     },
     {
      "name": "Enchant Los Angeles",
@@ -68,7 +74,9 @@
      "url": "https://www.enchantchristmas.com/los-angeles/",
      "blurb": "A light maze of huge illuminated sculptures, plus an ice-skating trail and holiday market stalls.",
      "blurbEs": "Un laberinto de luces con esculturas gigantes, sendero de patinaje y puestos navideños.",
-     "kids": true
+     "kids": true,
+     "lat": 34.1368,
+     "lon": -118.0405
     },
     {
      "name": "Holidays at Universal Studios Hollywood",
@@ -82,7 +90,9 @@
      "end": "2027-01-03",
      "blurb": "Grinchmas in Whoville, Christmas in the Wizarding World and a nightly projection show on Hogwarts Castle.",
      "blurbEs": "Grinchmas en Villa Quién, Navidad en el Mundo Mágico y un espectáculo nocturno en el castillo de Hogwarts.",
-     "kids": true
+     "kids": true,
+     "lat": 34.1347,
+     "lon": -118.3505
     }
    ]
   },
@@ -106,7 +116,9 @@
      "end": "2027-01-03",
      "blurb": "A Zurich-style market with 60+ chalets, Swiss food and drink, live music and an oceanfront ice rink.",
      "blurbEs": "Un mercado al estilo de Zúrich con más de 60 casetas, comida suiza, música y una pista de hielo frente al mar.",
-     "kids": true
+     "kids": true,
+     "lat": 34.0108,
+     "lon": -118.4956
     },
     {
      "name": "Holiday Ice Festival & Village",
@@ -121,7 +133,9 @@
      "url": "https://www.lalive.com/events/detail/holiday-ice-26-27",
      "blurb": "Outdoor skating beside a holiday village of 20+ market vendors, food and Santa's Workshop.",
      "blurbEs": "Patinaje al aire libre junto a un pueblo navideño con más de 20 vendedores, comida y el taller de Santa.",
-     "kids": true
+     "kids": true,
+     "lat": 34.0447,
+     "lon": -118.2646
     },
     {
      "name": "Ovation Hollywood Holiday Market",
@@ -135,7 +149,9 @@
      "end": "2026-12-24",
      "blurb": "A family-friendly market of women-owned small businesses, plus crafts, screenings and Santa photos.",
      "blurbEs": "Un mercado familiar de pequeños negocios de mujeres, con manualidades, películas y fotos con Santa.",
-     "kids": true
+     "kids": true,
+     "lat": 34.1027,
+     "lon": -118.3405
     }
    ]
   }

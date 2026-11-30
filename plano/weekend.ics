@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:plano-dickens-downtown-plano-2026-sat-0@weekendscout.app
-DTSTAMP:20261130T031454Z
+DTSTAMP:20261130T194732Z
 DTSTART:20261205T220000Z
 DTEND:20261206T030000Z
 SUMMARY:Dickens in Downtown Plano
@@ -22,7 +22,7 @@ URL:https://weekendscout.app/e/plano/dickens-downtown-plano-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:plano-plano-art-culture-quest-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261130T031454Z
+DTSTAMP:20261130T194732Z
 DTSTART:20261205T180000Z
 DTEND:20261205T210000Z
 SUMMARY:Plano Art & Culture Quest
@@ -35,7 +35,7 @@ URL:https://weekendscout.app/e/plano/plano-art-culture-quest-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:plano-legacy-hall-holiday-market-2026-sun-0@weekendscout.app
-DTSTAMP:20261130T031454Z
+DTSTAMP:20261130T194732Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT
@@ -45,5 +45,104 @@ DESCRIPTION:A free holiday market at the Legacy Hall food hall in Legacy W
  est\, a good stop for gifts plus lunch or a drink. Free. Details: https://
  weekendscout.app/e/plano/legacy-hall-holiday-market-2026/
 URL:https://weekendscout.app/e/plano/legacy-hall-holiday-market-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-yannis-pappas-mic-drop-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261130T194732Z
+DTSTART:20261205T010000Z
+DTEND:20261205T030000Z
+SUMMARY:Yannis Pappas
+LOCATION:Mic Drop Comedy Plano\, 301 Lone Star Dr\, Plano\, TX 75024
+DESCRIPTION:Stand-up from comedian and podcaster Yannis Pappas\, two shows
+  each night at Mic Drop Comedy near Legacy West. Tickets. Details: https:/
+ /weekendscout.app/e/plano/yannis-pappas-mic-drop-2026-12/
+URL:https://weekendscout.app/e/plano/yannis-pappas-mic-drop-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-yannis-pappas-mic-drop-2026-12-fri-1@weekendscout.app
+DTSTAMP:20261130T194732Z
+DTSTART:20261205T033000Z
+DTEND:20261205T053000Z
+SUMMARY:Yannis Pappas
+LOCATION:Mic Drop Comedy Plano\, 301 Lone Star Dr\, Plano\, TX 75024
+DESCRIPTION:Stand-up from comedian and podcaster Yannis Pappas\, two shows
+  each night at Mic Drop Comedy near Legacy West. Tickets. Details: https:/
+ /weekendscout.app/e/plano/yannis-pappas-mic-drop-2026-12/
+URL:https://weekendscout.app/e/plano/yannis-pappas-mic-drop-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-yannis-pappas-mic-drop-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261130T194732Z
+DTSTART:20261206T010000Z
+DTEND:20261206T030000Z
+SUMMARY:Yannis Pappas
+LOCATION:Mic Drop Comedy Plano\, 301 Lone Star Dr\, Plano\, TX 75024
+DESCRIPTION:Stand-up from comedian and podcaster Yannis Pappas\, two shows
+  each night at Mic Drop Comedy near Legacy West. Tickets. Details: https:/
+ /weekendscout.app/e/plano/yannis-pappas-mic-drop-2026-12/
+URL:https://weekendscout.app/e/plano/yannis-pappas-mic-drop-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-yannis-pappas-mic-drop-2026-12-sat-1@weekendscout.app
+DTSTAMP:20261130T194732Z
+DTSTART:20261206T033000Z
+DTEND:20261206T053000Z
+SUMMARY:Yannis Pappas
+LOCATION:Mic Drop Comedy Plano\, 301 Lone Star Dr\, Plano\, TX 75024
+DESCRIPTION:Stand-up from comedian and podcaster Yannis Pappas\, two shows
+  each night at Mic Drop Comedy near Legacy West. Tickets. Details: https:/
+ /weekendscout.app/e/plano/yannis-pappas-mic-drop-2026-12/
+URL:https://weekendscout.app/e/plano/yannis-pappas-mic-drop-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-a-tuna-christmas-art-centre-2026-fri-0@weekendscout.app
+DTSTAMP:20261130T194732Z
+DTSTART:20261205T013000Z
+DTEND:20261205T033000Z
+SUMMARY:A Tuna Christmas
+LOCATION:Art Centre Theatre\, 1400 Summit Ave\, Suite E\, Plano\, TX 75074
+DESCRIPTION:The comedy about the small town of Tuna\, Texas at Christmas\,
+  with two actors playing the whole town. A local community-theater favorit
+ e. Tickets. Details: https://weekendscout.app/e/plano/a-tuna-christmas-art
+ -centre-2026/
+URL:https://weekendscout.app/e/plano/a-tuna-christmas-art-centre-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-a-tuna-christmas-art-centre-2026-sat-0@weekendscout.app
+DTSTAMP:20261130T194732Z
+DTSTART:20261206T013000Z
+DTEND:20261206T033000Z
+SUMMARY:A Tuna Christmas
+LOCATION:Art Centre Theatre\, 1400 Summit Ave\, Suite E\, Plano\, TX 75074
+DESCRIPTION:The comedy about the small town of Tuna\, Texas at Christmas\,
+  with two actors playing the whole town. A local community-theater favorit
+ e. Tickets. Details: https://weekendscout.app/e/plano/a-tuna-christmas-art
+ -centre-2026/
+URL:https://weekendscout.app/e/plano/a-tuna-christmas-art-centre-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-epic-unplugged-legacy-hall-2026-12-04-fri-0@weekendscout.app
+DTSTAMP:20261130T194732Z
+DTSTART:20261205T020000Z
+DTEND:20261205T040000Z
+SUMMARY:Epic Unplugged
+LOCATION:Legacy Hall\, 5908 Headquarters Dr\, Plano\, TX 75024
+DESCRIPTION:Live acoustic cover band on the Box Garden stage at Legacy Hal
+ l\, with the food hall's bars and stalls around you. Check details. Detail
+ s: https://weekendscout.app/e/plano/epic-unplugged-legacy-hall-2026-12-04/
+URL:https://weekendscout.app/e/plano/epic-unplugged-legacy-hall-2026-12-04/
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-spazmatics-legacy-hall-2026-12-05-sat-0@weekendscout.app
+DTSTAMP:20261130T194732Z
+DTSTART:20261206T030000Z
+DTEND:20261206T050000Z
+SUMMARY:The Spazmatics
+LOCATION:Legacy Hall\, 5908 Headquarters Dr\, Plano\, TX 75024
+DESCRIPTION:The '80s new-wave party band in nerd glasses plays the Box Gar
+ den stage at Legacy Hall. Big singalong energy for a night out. Check deta
+ ils. Details: https://weekendscout.app/e/plano/spazmatics-legacy-hall-2026
+ -12-05/
+URL:https://weekendscout.app/e/plano/spazmatics-legacy-hall-2026-12-05/
 END:VEVENT
 END:VCALENDAR

@@ -22,7 +22,9 @@
      "start": "2026-12-03",
      "blurb": "The city lights the Common and the Public Garden, including the spruce Nova Scotia sends every year.",
      "blurbEs": "La ciudad ilumina el Common y el Public Garden, incluido el abeto que envía Nueva Escocia cada año.",
-     "kids": true
+     "kids": true,
+     "lat": 42.3558,
+     "lon": -71.0626
     },
     {
      "name": "Commonwealth Avenue Mall lights",
@@ -34,7 +36,9 @@
      "priceLabel": "Free",
      "start": "2026-12-03",
      "blurb": "White lights in the trees along the mall, framed by Victorian brownstones. A classic evening walk.",
-     "blurbEs": "Luces blancas en los árboles del paseo, entre casas victorianas. Un clásico paseo nocturno."
+     "blurbEs": "Luces blancas en los árboles del paseo, entre casas victorianas. Un clásico paseo nocturno.",
+     "lat": 42.3489,
+     "lon": -71.0898
     },
     {
      "name": "Faneuil Hall tree",
@@ -47,7 +51,9 @@
      "start": "2026-11-21",
      "blurb": "One of the city's tallest holiday trees, with white-lit trees all around the marketplace.",
      "blurbEs": "Uno de los árboles navideños más altos de la ciudad, con árboles de luces blancas alrededor.",
-     "kids": true
+     "kids": true,
+     "lat": 42.3597,
+     "lon": -71.0551
     },
     {
      "name": "Christopher Columbus Park trellis",
@@ -60,7 +66,9 @@
      "start": "2026-11-23",
      "blurb": "A curved trellis glowing blue that you can walk through, right on the harbor.",
      "blurbEs": "Una pérgola curva iluminada de azul que puedes atravesar, junto al puerto.",
-     "kids": true
+     "kids": true,
+     "lat": 42.3616,
+     "lon": -71.0522
     },
     {
      "name": "Light Up Seaport",
@@ -73,7 +81,9 @@
      "start": "2026-12-04",
      "blurb": "A 52-foot tree with 10,000 lights is switched on next to the Snowport market.",
      "blurbEs": "Un árbol de 52 pies con 10,000 luces se enciende junto al mercado Snowport.",
-     "kids": true
+     "kids": true,
+     "lat": 42.3517,
+     "lon": -71.044
     }
    ]
   },
@@ -98,7 +108,9 @@
      "url": "https://www.bostonseaport.xyz/holidaymarket",
      "blurb": "Boston's biggest holiday market: 125+ vendors, food, themed bars and iceless curling.",
      "blurbEs": "El mayor mercado navideño de Boston: más de 125 vendedores, comida, bares temáticos y curling sin hielo.",
-     "kids": true
+     "kids": true,
+     "lat": 42.3504,
+     "lon": -71.0427
     },
     {
      "name": "SoWa Christmas Market",
@@ -113,7 +125,9 @@
      "url": "https://www.sowaboston.com/sowa-christmas-market/",
      "blurb": "100+ vendors in a historic power station, with Santa photos and live music.",
      "blurbEs": "Más de 100 vendedores en una antigua central eléctrica, con fotos con Santa y música en vivo.",
-     "kids": true
+     "kids": true,
+     "lat": 42.3411,
+     "lon": -71.066
     },
     {
      "name": "Harvard Square Holiday Fair",
@@ -128,7 +142,9 @@
      "url": "https://www.harvardsquareholidayfair.com/",
      "blurb": "A long-running artisan fair with jewelry, pottery and handmade gifts.",
      "blurbEs": "Una feria de artesanos de larga tradición con joyería, cerámica y regalos hechos a mano.",
-     "kids": true
+     "kids": true,
+     "lat": 42.3722,
+     "lon": -71.1208
     },
     {
      "name": "Boston Women's Market",
@@ -142,7 +158,9 @@
      "url": "https://www.bostonwomensmarket.com/events-calendar",
      "blurb": "More than 30 local, women-owned businesses in one place.",
      "blurbEs": "Más de 30 negocios locales de mujeres en un solo lugar.",
-     "kids": true
+     "kids": true,
+     "lat": 42.3897,
+     "lon": -71.106
     }
    ]
   }
