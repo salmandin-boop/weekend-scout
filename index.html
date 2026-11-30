@@ -17,14 +17,14 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Weekend Scout">
 <meta property="og:title" content="Weekend Scout: what's on this weekend">
-<meta property="og:description" content="Hand-checked concerts, games, markets and family events in cities across the US, updated every Wednesday.">
+<meta property="og:description" content="Hand-checked concerts, games, markets and family events in cities across the US, updated every week.">
 <meta property="og:url" content="https://weekendscout.app/">
 <meta property="og:image" content="https://weekendscout.app/icons/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Weekend Scout app showing this weekend's events">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"Weekend Scout","url":"https://weekendscout.app/","description":"Hand-checked concerts, games, markets and family events in cities across the US, updated every Wednesday."},{"@type":"Organization","name":"ENDins LLC","url":"https://weekendscout.app/","logo":"https://weekendscout.app/icons/icon-512.png","email":"support@weekendscout.app","telephone":"+1-315-383-9602","address":{"@type":"PostalAddress","streetAddress":"1926 Genesee St, Ste 1 #727","addressLocality":"Utica","addressRegion":"NY","postalCode":"13501","addressCountry":"US"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"Weekend Scout","url":"https://weekendscout.app/","description":"Hand-checked concerts, games, markets and family events in cities across the US, updated every week."},{"@type":"Organization","name":"ENDins LLC","url":"https://weekendscout.app/","logo":"https://weekendscout.app/icons/icon-512.png","email":"support@weekendscout.app","telephone":"+1-315-383-9602","address":{"@type":"PostalAddress","streetAddress":"1926 Genesee St, Ste 1 #727","addressLocality":"Utica","addressRegion":"NY","postalCode":"13501","addressCountry":"US"}}]}</script>
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://static.cloudflareinsights.com https://plausible.io; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https://api.open-meteo.com https://cloudflareinsights.com https://plausible.io; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self' https:">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="manifest" href="manifest.webmanifest">
@@ -402,7 +402,7 @@ dialog.sheet[open]{animation:sheetUp .22s cubic-bezier(.2,.8,.2,1)}
   </section>
 
   <section id="view-about" class="wrap" hidden aria-labelledby="h-about">
-    <header class="top"><div class="kicker">About</div><h1 id="h-about">Weekend Scout</h1><p class="dates">A short, hand-checked list of what's worth doing each weekend, in cities across the US. New lists every Wednesday.</p></header>
+    <header class="top"><div class="kicker">About</div><h1 id="h-about">Weekend Scout</h1><p class="dates">A short, hand-checked list of what's worth doing each weekend, in cities across the US. New picks every week.</p></header>
     <div class="section" id="install-box">
       <h2>Put it on your home screen</h2>
       <p id="install-text">On iPhone: tap Share, then <strong>Add to Home Screen</strong>. On Android: tap the ⋮ menu, then <strong>Install app</strong>.</p>
@@ -478,7 +478,7 @@ dialog.sheet[open]{animation:sheetUp .22s cubic-bezier(.2,.8,.2,1)}
 
 <script>
 (() => {
-const APP_VERSION = '1.19.0';
+const APP_VERSION = '1.19.2';
 const SITE_URL = 'https://weekendscout.app/'; // the live address, so shared links point there
 const TZ0 = 'America/New_York';
 let TZ = TZ0; // switches to the chosen city's time zone
@@ -629,7 +629,12 @@ async function loadCity(city){
   const today = new Date().toISOString().slice(0, 10);
   res.j.guides = (gd && gd.j && Array.isArray(gd.j.guides)) ? gd.j.guides.filter(g => g.slug && g.title && (g.items || []).length && !(g.until && g.until < today)) : [];
   res.j._day = todayISO();
-  return rollForward(res.j, city);
+  const j = rollForward(res.j, city);
+  if (!j.early){ // "new picks" badge: the first time someone opens a city after its weekly refresh
+    const seen = store.get('ws-seen', {}); j._new = !!(seen[city.id] && j.updated && seen[city.id] < j.updated);
+    if (j.updated) { seen[city.id] = j.updated; store.set('ws-seen', seen); }
+  }
+  return j;
 }
 // Once a city's weekend is over (Monday on), switch the app to the coming weekend before the weekly
 // refresh lands: its dates, plus the events already announced for it (from "upcoming") as early picks.
@@ -642,8 +647,8 @@ function rollForward(j, city){
   const evs = (j.upcoming || []).filter(u => u && u.title && dayOf[u.date]).map((u, i) => ({
     id: 'early-' + u.date + '-' + i, title: u.title, venue: u.venue || '', addr: [u.venue, cityName(city)].filter(Boolean).join(', '),
     cat: CATLABEL[u.cat] ? u.cat : 'arts', price: /free/i.test(u.priceLabel || '') ? 'free' : 'paid', priceLabel: u.priceLabel || 'See details',
-    blurb: 'Already announced for this weekend. Times and the full hand-checked list land Wednesday.',
-    blurbEs: 'Ya anunciado para este fin de semana. Los horarios y la lista completa llegan el miércoles.',
+    blurb: 'Already announced for this weekend. Check the official page for times and tickets.',
+    blurbEs: 'Ya anunciado para este fin de semana. Consulta la página oficial para horarios y boletos.',
     times: { [dayOf[u.date]]: [{ s:'' }] }, link: u.url ? { label:'Details and tickets', url:u.url } : null, early:true }));
   const f = nd.fri, su = nd.sun;
   j.lastWeekend = j.weekend;
@@ -727,13 +732,13 @@ function whenHTML(ev, day){
     const ss = sessions(ev), days = [...new Set(ss.map(s => s.day))];
     d = dayList(days);
     const uniq = [...new Set(ss.map(range))];
-    t = ss[0] && ss[0].s ? (uniq.length === 1 ? (ss[0].e ? fmt(ss[0].s) : uniq[0]) : fmt(ss[0].s)) : 'See times';
+    t = ss[0] && ss[0].s ? (uniq.length === 1 ? (ss[0].e ? fmt(ss[0].s) : uniq[0]) : fmt(ss[0].s)) : (ev.early ? 'Early pick' : 'See times');
     if (ss[0] && ss[0].e && uniq.length === 1) x = 'to ' + fmt(ss[0].e);
     else if (uniq.length > 1) x = 'Times vary';
   } else {
     const ss = ev.times[day] || [];
     d = DAYABBR[day];
-    t = ss[0] && ss[0].s ? fmt(ss[0].s) : 'See times';
+    t = ss[0] && ss[0].s ? fmt(ss[0].s) : (ev.early ? 'Early pick' : 'See times');
     if (ss.length > 1) x = `+${ss.length-1} more show${ss.length > 2 ? 's' : ''}`;
     else if (ss[0] && ss[0].e) x = 'to ' + fmt(ss[0].e);
     else if (ss[0] && !ss[0].s) x = 'see venue';
@@ -823,7 +828,7 @@ function renderHome(){
     ? `${evs.length} ${GOODCOUNT[S.good][evs.length === 1 ? 0 : 1]} ${dayTxt}`
     : S.now ? `${evs.length} ${evs.length === 1 ? 'thing' : 'things'} ${dayTxt}` : `${evs.length} ${evs.length === 1 ? 'thing' : 'things'} to do ${dayTxt}`;
   if (!evs.length && S.now){ const nx = DAYS[DAYS.indexOf(todayKey()) + 1]; $('list').innerHTML = `<div class="empty"><h2>That's it for today</h2><p>Everything on today's list has wrapped up. Tomorrow's picks are ready.</p><div class="row-btns" style="justify-content:center"><button class="btn" type="button" data-now>Show all of ${esc(DAYNAME[S.day])}</button>${nx ? `<button class="btn primary" type="button" data-day="${nx}">See ${esc(DAYNAME[nx])}</button>` : ''}</div></div>`; return; }
-  if (!evs.length && DATA.early && !S.q && S.cat === 'all' && S.good === 'any'){ $('list').innerHTML = `<div class="empty"><h2>This weekend's list lands Wednesday</h2><p>We hand-check every pick, so the full list for ${esc(CITY.name)} comes out midweek.</p></div>` + renderGuides() + renderUpcoming() + renderAlways() + visitRow() + remindRow() + calRow(); return; }
+  if (!evs.length && DATA.early && !S.q && S.cat === 'all' && S.good === 'any'){ $('list').innerHTML = renderAlways() + renderGuides() + renderUpcoming() + visitRow() + remindRow() + calRow(); return; }
   if (!evs.length){ $('list').innerHTML = `<div class="empty"><h2>Nothing matches</h2><p>Try another day or filter, or clear your search.</p><button class="btn" type="button" data-reset>Show everything</button></div>`; return; }
   const cards = evs.map(e => card(e, S.day));
   const wet = DAYS.filter(d => (S.day === 'all' || S.day === d) && (wxFor(DATA.weekend.days[d]) || {}).rain >= 60);
@@ -859,10 +864,11 @@ function renderHeader(){
   const w = DATA.weekend.days;
   $('city-label').textContent = cityName(CITY);
   $('city-btn').hidden = false;
-  $('dates').textContent = `${prettyDate(w.fri)} – ${prettyDate(w.sun)} · Updated ${prettyDate(DATA.updated, { month:'short', day:'numeric' })}`;
+  $('dates').textContent = `${prettyDate(w.fri)} – ${prettyDate(w.sun)}` + (DATA.early ? '' : ` · Updated ${prettyDate(DATA.updated, { month:'short', day:'numeric' })}`);
   const today = todayISO(), b = $('banner');
-  if (DATA.early){ b.hidden = false; b.textContent = DATA.events.length ? "Early picks for this weekend. The full hand-checked list lands Wednesday." : "This weekend's hand-checked list lands Wednesday."; }
-  else if (today > w.sun){ b.hidden = false; b.textContent = "This was last weekend's list. The new one comes out Wednesday."; }
+  if (DATA.early){ b.hidden = false; b.textContent = "Early look at this weekend. More hand-checked picks are added as the weekend gets closer."; }
+  else if (DATA._new && DATA.events.length){ b.hidden = false; b.textContent = `✨ ${DATA.events.length} new hand-checked picks for this weekend`; }
+  else if (today > w.sun){ b.hidden = false; b.textContent = "New picks for this weekend are on the way. Here's last weekend's list for now."; }
   else if (offline || !navigator.onLine){ b.hidden = false; b.textContent = "You're offline, so this is the copy saved on your phone."; }
   else b.hidden = true;
   renderHoliday();
@@ -933,7 +939,7 @@ function renderNextWeekend(){
   const alw = (DATA.spots || []).filter(x => x.kind === 'always').slice(0, 3);
   if (!items.length && !alw.length) return '';
   return `<section class="nextwk" aria-label="Next weekend"><span class="kicker">Next weekend · ${esc(prettyDate(f, { month:'short', day:'numeric' }))}–${esc(prettyDate(su, { day:'numeric' }))}</span>
-    <h2>${soon ? 'Coming up soon' : 'Early picks for next weekend'}</h2><p class="muted-p">The full hand-checked list lands Wednesday. Here's what's already on the calendar.</p>
+    <h2>${soon ? 'Coming up soon' : 'Early picks for next weekend'}</h2><p class="muted-p">Already on the calendar. More picks are added as the weekend gets closer.</p>
     ${items.length ? `<ul class="up">${items.sort((a,b) => a.date.localeCompare(b.date)).map(u => `<li><span class="up-d">${esc(prettyDate(u.date, { weekday:'short', month:'short', day:'numeric' }))}</span><span class="up-b"><b>${u.url ? `<a href="${esc(affURL(u.url).url)}" target="_blank" rel="noopener">${esc(u.title)}</a>` : esc(u.title)}</b><small>${esc([u.venue, u.priceLabel].filter(Boolean).join(' · '))}</small></span></li>`).join('')}</ul>` : ''}
     ${alw.length ? `<p class="muted-p" style="margin:10px 0 0">Always good: ${alw.map(x => esc(x.name)).join(' · ')}</p>` : ''}
     <p class="muted-p" style="margin:12px 0 0"><b>Below: last weekend's list.</b></p></section>`;
@@ -1495,7 +1501,7 @@ async function storyImage(id, btn){
     // footer
     x.fillStyle = '#fff'; x.font = `800 56px ${D}`; x.fillText('More hand-picked plans at', 90, H - 300);
     x.fillStyle = '#ff8a52'; x.font = `800 72px ${D}`; x.fillText('weekendscout.app', 90, H - 210);
-    x.fillStyle = '#c9d2e6'; x.font = `600 38px ${B}`; x.fillText(`New list every Wednesday · ${CITIES.length} US cities`, 90, H - 140);
+    x.fillStyle = '#c9d2e6'; x.font = `600 38px ${B}`; x.fillText(`New picks every week · ${CITIES.length} US cities`, 90, H - 140);
     const blob = await new Promise(r => c.toBlob(r, 'image/png'));
     const file = new File([blob], `weekend-scout-${ev.id}.png`, { type:'image/png' });
     try { if (navigator.canShare && navigator.canShare({ files:[file] })) { await navigator.share({ files:[file], title:ev.title, text:`${ev.title} · ${shareURL(ev.id)}` }); return; } } catch (err) { if (err && err.name === 'AbortError') return; }
@@ -1659,7 +1665,7 @@ function renderNews(){
   ['news-home','news-about'].forEach(id => {
     const box = $(id); if (!box) return;
     if (!n.action){ box.innerHTML = ''; return; }
-    box.innerHTML = `<div class="${id === 'news-home' ? 'promo' : 'section'}"><h3>Get the list by email</h3><p>One short email every Wednesday with the best of the weekend. Unsubscribe anytime.</p>
+    box.innerHTML = `<div class="${id === 'news-home' ? 'promo' : 'section'}"><h3>Get the list by email</h3><p>One short email a week with the best of the weekend. Unsubscribe anytime.</p>
       <form class="form" method="post" action="${esc(n.action)}" target="_blank" style="grid-template-columns:1fr auto;align-items:end">
       <label>Email<input type="email" name="${esc(n.field || 'email')}" required autocomplete="email"></label><button class="btn primary" type="submit">Sign up</button></form></div>`;
   });

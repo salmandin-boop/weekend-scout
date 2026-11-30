@@ -58,6 +58,72 @@
    "area": "Center City",
    "lat": 39.95015,
    "lon": -75.16595
+  },
+  {
+   "name": "Independence Hall",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Old City",
+   "lat": 39.94889,
+   "lon": -75.15003,
+   "price": "Free (timed tickets)",
+   "blurb": "Where the Declaration and Constitution were signed",
+   "blurbEs": "Donde se firmaron la Declaración y la Constitución"
+  },
+  {
+   "name": "Liberty Bell Center",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Old City",
+   "lat": 39.94995,
+   "lon": -75.15021,
+   "price": "Free",
+   "blurb": "See the Liberty Bell up close",
+   "blurbEs": "Ve de cerca la Campana de la Libertad"
+  },
+  {
+   "name": "Philadelphia Museum of Art",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Fairmount",
+   "lat": 39.96557,
+   "lon": -75.18152,
+   "price": "Tickets",
+   "blurb": "Run the Rocky Steps, then see the collection",
+   "blurbEs": "Sube los escalones de Rocky y luego ve la colección"
+  },
+  {
+   "name": "Reading Terminal Market",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Center City",
+   "lat": 39.95314,
+   "lon": -75.15905,
+   "price": "Free to browse",
+   "blurb": "Historic food market: cheesesteaks, pretzels, Amish stalls",
+   "blurbEs": "Mercado histórico: cheesesteaks, pretzels y puestos amish"
+  },
+  {
+   "name": "The Franklin Institute",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Logan Square",
+   "lat": 39.95824,
+   "lon": -75.17308,
+   "price": "Tickets",
+   "blurb": "Hands-on science and the giant walk-through heart",
+   "blurbEs": "Ciencia interactiva y el corazón gigante que puedes recorrer"
+  },
+  {
+   "name": "Eastern State Penitentiary",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Fairmount",
+   "lat": 39.96834,
+   "lon": -75.17266,
+   "price": "Tickets",
+   "blurb": "A haunting tour of an old castle-like prison",
+   "blurbEs": "Un recorrido inquietante por una antigua prisión con forma de castillo"
   }
  ]
 }

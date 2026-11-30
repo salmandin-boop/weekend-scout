@@ -58,6 +58,72 @@
    "area": "Midtown",
    "lat": 40.76493,
    "lon": -73.97624
+  },
+  {
+   "name": "The Metropolitan Museum of Art",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Upper East Side",
+   "lat": 40.77944,
+   "lon": -73.96338,
+   "price": "Tickets",
+   "blurb": "One of the world's great art museums, from Egyptian temples to Van Gogh",
+   "blurbEs": "Uno de los grandes museos de arte del mundo, desde templos egipcios hasta Van Gogh"
+  },
+  {
+   "name": "Central Park",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Manhattan",
+   "lat": 40.78277,
+   "lon": -73.96536,
+   "price": "Free",
+   "blurb": "843 acres of lawns, lakes, bridges and winter ice rinks",
+   "blurbEs": "843 acres de praderas, lagos, puentes y pistas de hielo en invierno"
+  },
+  {
+   "name": "American Museum of Natural History",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Upper West Side",
+   "lat": 40.7811,
+   "lon": -73.97424,
+   "price": "Tickets",
+   "blurb": "Dinosaurs, the blue whale and a planetarium",
+   "blurbEs": "Dinosaurios, la ballena azul y un planetario"
+  },
+  {
+   "name": "The High Line",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Chelsea",
+   "lat": 40.7477,
+   "lon": -74.00489,
+   "price": "Free",
+   "blurb": "A park on an old elevated rail line with city views",
+   "blurbEs": "Un parque sobre una antigua vía elevada con vistas de la ciudad"
+  },
+  {
+   "name": "Brooklyn Bridge",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Lower Manhattan",
+   "lat": 40.70575,
+   "lon": -73.99628,
+   "price": "Free",
+   "blurb": "Walk across for skyline views both ways",
+   "blurbEs": "Crúzalo a pie para ver el skyline en ambas direcciones"
+  },
+  {
+   "name": "The Museum of Modern Art",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Midtown",
+   "lat": 40.76161,
+   "lon": -73.9775,
+   "price": "Tickets",
+   "blurb": "Picasso, Warhol and Starry Night in one building",
+   "blurbEs": "Picasso, Warhol y La noche estrellada en un solo edificio"
   }
  ]
 }

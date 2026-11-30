@@ -42,6 +42,72 @@
    "area": "Downtown",
    "lat": 29.7587,
    "lon": -95.366
+  },
+  {
+   "name": "Museum of Fine Arts, Houston",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Museum District",
+   "lat": 29.72563,
+   "lon": -95.39041,
+   "price": "Tickets",
+   "blurb": "Huge art museum with a tunnel of light between buildings",
+   "blurbEs": "Gran museo de arte con un túnel de luz entre edificios"
+  },
+  {
+   "name": "Houston Museum of Natural Science",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Museum District",
+   "lat": 29.7221,
+   "lon": -95.3899,
+   "price": "Tickets",
+   "blurb": "Dinosaurs, gems and a butterfly center",
+   "blurbEs": "Dinosaurios, gemas y un centro de mariposas"
+  },
+  {
+   "name": "Space Center Houston",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Clear Lake",
+   "lat": 29.55131,
+   "lon": -95.0974,
+   "price": "Tickets",
+   "blurb": "NASA's visitor center, with real rockets",
+   "blurbEs": "El centro de visitantes de la NASA, con cohetes reales"
+  },
+  {
+   "name": "Hermann Park",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Museum District",
+   "lat": 29.71482,
+   "lon": -95.38492,
+   "price": "Free",
+   "blurb": "Gardens, a lake with pedal boats and a mini train",
+   "blurbEs": "Jardines, un lago con botes de pedal y un trenecito"
+  },
+  {
+   "name": "Buffalo Bayou Park",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Downtown",
+   "lat": 29.76177,
+   "lon": -95.38333,
+   "price": "Free",
+   "blurb": "Trails along the bayou with skyline views",
+   "blurbEs": "Senderos junto al bayou con vistas al centro"
+  },
+  {
+   "name": "Houston Zoo",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Hermann Park",
+   "lat": 29.71333,
+   "lon": -95.39159,
+   "price": "Tickets",
+   "blurb": "Big zoo with a winter lights show in season",
+   "blurbEs": "Gran zoológico con show de luces en temporada"
   }
  ]
 }

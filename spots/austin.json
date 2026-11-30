@@ -50,6 +50,72 @@
    "area": "Barton Springs",
    "lat": 30.262,
    "lon": -97.759
+  },
+  {
+   "name": "Texas State Capitol",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Downtown",
+   "lat": 30.27469,
+   "lon": -97.74052,
+   "price": "Free",
+   "blurb": "Free tours of a capitol taller than the one in DC",
+   "blurbEs": "Tours gratis de un capitolio más alto que el de Washington"
+  },
+  {
+   "name": "Lady Bird Lake Hike-and-Bike Trail",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Downtown",
+   "lat": 30.24799,
+   "lon": -97.73459,
+   "price": "Free",
+   "blurb": "10 miles of lakeside trail through the city",
+   "blurbEs": "16 km de sendero junto al lago en plena ciudad"
+  },
+  {
+   "name": "Bullock Texas State History Museum",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Downtown",
+   "lat": 30.28029,
+   "lon": -97.73915,
+   "price": "Tickets",
+   "blurb": "The story of Texas, plus an IMAX",
+   "blurbEs": "La historia de Texas, más un IMAX"
+  },
+  {
+   "name": "Zilker Park",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Zilker",
+   "lat": 30.26941,
+   "lon": -97.77358,
+   "price": "Free",
+   "blurb": "Austin's big park, next to Barton Springs",
+   "blurbEs": "El gran parque de Austin, junto a Barton Springs"
+  },
+  {
+   "name": "Barton Springs Pool",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Zilker",
+   "lat": 30.26384,
+   "lon": -97.77014,
+   "price": "Entry fee",
+   "blurb": "Spring-fed pool that stays about 68°F all year",
+   "blurbEs": "Piscina de manantial que se mantiene a unos 20 °C todo el año"
+  },
+  {
+   "name": "South Congress Avenue",
+   "kind": "always",
+   "cuisine": "",
+   "area": "South Congress",
+   "lat": 30.24946,
+   "lon": -97.74983,
+   "price": "Free",
+   "blurb": "Shops, food trucks and live music on SoCo",
+   "blurbEs": "Tiendas, food trucks y música en vivo en SoCo"
   }
  ]
 }

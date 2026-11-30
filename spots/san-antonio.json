@@ -50,6 +50,72 @@
    "area": "Downtown",
    "lat": 29.4189,
    "lon": -98.4839
+  },
+  {
+   "name": "The Alamo",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Downtown",
+   "lat": 29.42602,
+   "lon": -98.48589,
+   "price": "Free",
+   "blurb": "The 1836 mission and battle site",
+   "blurbEs": "La misión y sitio de la batalla de 1836"
+  },
+  {
+   "name": "San Antonio River Walk",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Downtown",
+   "lat": 29.42478,
+   "lon": -98.48869,
+   "price": "Free",
+   "blurb": "Riverside paths, restaurants and boat rides",
+   "blurbEs": "Caminos junto al río, restaurantes y paseos en barco"
+  },
+  {
+   "name": "Pearl District",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Pearl",
+   "lat": 29.44228,
+   "lon": -98.47995,
+   "price": "Free",
+   "blurb": "Old brewery turned food hall, shops and a weekend market",
+   "blurbEs": "Antigua cervecería con food hall, tiendas y mercado de fin de semana"
+  },
+  {
+   "name": "San Antonio Missions National Historical Park",
+   "kind": "always",
+   "cuisine": "",
+   "area": "South Side",
+   "lat": 29.31688,
+   "lon": -98.44983,
+   "price": "Free",
+   "blurb": "Four 1700s Spanish missions along a bike trail",
+   "blurbEs": "Cuatro misiones españolas del siglo XVIII junto a una ciclovía"
+  },
+  {
+   "name": "San Antonio Museum of Art",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Museum Reach",
+   "lat": 29.43728,
+   "lon": -98.48214,
+   "price": "Tickets",
+   "blurb": "Art from ancient Egypt to Latin America",
+   "blurbEs": "Arte desde el antiguo Egipto hasta América Latina"
+  },
+  {
+   "name": "San Antonio Zoo",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Brackenridge Park",
+   "lat": 29.46379,
+   "lon": -98.47242,
+   "price": "Tickets",
+   "blurb": "Big zoo in Brackenridge Park",
+   "blurbEs": "Gran zoológico en Brackenridge Park"
   }
  ]
 }

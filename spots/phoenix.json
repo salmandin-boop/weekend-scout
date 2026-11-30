@@ -42,6 +42,72 @@
    "area": "Arcadia",
    "lat": 33.5104,
    "lon": -111.987
+  },
+  {
+   "name": "Desert Botanical Garden",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Papago Park",
+   "lat": 33.46127,
+   "lon": -111.94508,
+   "price": "Tickets",
+   "blurb": "Cactus trails and seasonal luminaria nights",
+   "blurbEs": "Senderos de cactus y noches de luminarias en temporada"
+  },
+  {
+   "name": "Heard Museum",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Midtown",
+   "lat": 33.4716,
+   "lon": -112.0722,
+   "price": "Tickets",
+   "blurb": "Native American art and culture",
+   "blurbEs": "Arte y cultura de los pueblos nativos americanos"
+  },
+  {
+   "name": "Musical Instrument Museum",
+   "kind": "always",
+   "cuisine": "",
+   "area": "North Phoenix",
+   "lat": 33.66751,
+   "lon": -111.97834,
+   "price": "Tickets",
+   "blurb": "Instruments from every country, with headsets",
+   "blurbEs": "Instrumentos de todos los países, con audífonos"
+  },
+  {
+   "name": "Papago Park",
+   "kind": "always",
+   "cuisine": "",
+   "area": "East Phoenix",
+   "lat": 33.4565,
+   "lon": -111.95369,
+   "price": "Free",
+   "blurb": "Red rock buttes and the Hole-in-the-Rock hike",
+   "blurbEs": "Formaciones de roca roja y la caminata a Hole-in-the-Rock"
+  },
+  {
+   "name": "Phoenix Art Museum",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Midtown",
+   "lat": 33.46674,
+   "lon": -112.0721,
+   "price": "Tickets",
+   "blurb": "The Southwest's largest art museum",
+   "blurbEs": "El museo de arte más grande del suroeste"
+  },
+  {
+   "name": "Camelback Mountain",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Arcadia",
+   "lat": 33.51473,
+   "lon": -111.9617,
+   "price": "Free",
+   "blurb": "Steep, famous hike with views over the valley",
+   "blurbEs": "Caminata empinada y famosa con vistas al valle"
   }
  ]
 }

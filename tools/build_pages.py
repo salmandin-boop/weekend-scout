@@ -137,7 +137,7 @@ def ics_fold(line):
 def build_ics(c, d):
     tz = ZoneInfo(c.get('tz') or 'America/New_York'); w = d['weekend']; stamp = datetime.now(ZoneInfo('UTC')).strftime('%Y%m%dT%H%M%SZ')
     L = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Weekend Scout//weekendscout.app//EN', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH',
-         f"X-WR-CALNAME:Weekend Scout · {c['name']}", f"X-WR-CALDESC:Hand-checked weekend picks in {c['name']}, updated every Wednesday", 'REFRESH-INTERVAL;VALUE=DURATION:P1D', 'X-PUBLISHED-TTL:P1D']
+         f"X-WR-CALNAME:Weekend Scout · {c['name']}", f"X-WR-CALDESC:Hand-checked weekend picks in {c['name']}, updated every week", 'REFRESH-INTERVAL;VALUE=DURATION:P1D', 'X-PUBLISHED-TTL:P1D']
     for e in d['events']:
         for day in DAYS:
             for i, ss in enumerate(e['times'].get(day) or []):
@@ -303,12 +303,12 @@ def build_between(c, d, spots, guides, img, cities):
     ups = sorted([u for u in d.get('upcoming', []) if days['fri'] <= u.get('date', '') <= days['sun']], key=lambda u: u['date'])
     later = sorted([u for u in d.get('upcoming', []) if u.get('date', '') > days['sun']], key=lambda u: u['date'])[:6]
     always = [s for s in spots if s.get('kind') == 'always'][:6]
-    if not ups and not (always and later): return False  # nothing useful yet: keep last weekend's page until the refresh
+    if not ups and len(always) < 4: return False  # nothing useful yet: keep last weekend's page until the refresh
     url = f"{SITE}/{c['id']}/"
     h1 = f"Things to do in {c['name']} this weekend"
     title = f"{h1} ({lab}) · Weekend Scout"
     desc = (f"Things to do in {cname} this weekend, {lab}: " + (", ".join(u['title'] for u in ups[:3]) + " and more. " if ups else "") +
-            "The full hand-checked list of concerts, games, markets and family events lands Wednesday.")
+            "More hand-checked concerts, games, markets and family events are added as the weekend gets closer.")
     def card(u):
         dd = date.fromisoformat(u['date'])
         pill = f'<span class="pill">{esc(u.get("priceLabel") or "")}</span>' if u.get('priceLabel') else ''
@@ -331,7 +331,7 @@ def build_between(c, d, spots, guides, img, cities):
 <body><div class="wrap">
 <a class="k" href="/">Weekend Scout</a>
 <h1 style="margin-top:6px">{esc(h1)}</h1>
-<p class="sub">{esc(lab)} · The full hand-checked list for this weekend lands Wednesday. Here's what's already announced.</p>
+<p class="sub">{esc(lab)} · An early look at this weekend: what's already announced, plus places that are always good. More picks are added as the weekend gets closer.</p>
 <a class="cta" href="/?city={c['id']}">Open in the Weekend Scout app</a>
 {body}
 {('<h2>Holiday guides</h2><div class="cities">' + ''.join(f'<a href="/{c["id"]}/{x["slug"]}/">{esc(x.get("icon", ""))} {esc(x["title"])}</a>' for x in guides) + '</div>') if guides else ''}

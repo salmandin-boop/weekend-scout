@@ -1,0 +1,73 @@
+{
+ "city": "wichita",
+ "updated": "2026-11-30",
+ "source": "Well-known year-round attractions; coordinates from OpenStreetMap Nominatim (Nov 30, 2026)",
+ "spots": [
+  {
+   "name": "Botanica Wichita",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Riverside",
+   "lat": 37.68691,
+   "lon": -97.2807,
+   "price": "Tickets",
+   "blurb": "Gardens with a big holiday lights show in season",
+   "blurbEs": "Jardines con un gran show de luces en temporada"
+  },
+  {
+   "name": "Sedgwick County Zoo",
+   "kind": "always",
+   "cuisine": "",
+   "area": "West Wichita",
+   "lat": 37.71454,
+   "lon": -97.41231,
+   "price": "Tickets",
+   "blurb": "One of the top-rated zoos in the Midwest",
+   "blurbEs": "Uno de los zoológicos mejor calificados del Medio Oeste"
+  },
+  {
+   "name": "Keeper of the Plains",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Riverside",
+   "lat": 37.69138,
+   "lon": -97.34968,
+   "price": "Free",
+   "blurb": "Tall steel sculpture where the rivers meet, lit at night",
+   "blurbEs": "Gran escultura de acero donde se unen los ríos, iluminada de noche"
+  },
+  {
+   "name": "Exploration Place",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Riverside",
+   "lat": 37.68939,
+   "lon": -97.34686,
+   "price": "Tickets",
+   "blurb": "Science museum for kids on the river",
+   "blurbEs": "Museo de ciencia para niños junto al río"
+  },
+  {
+   "name": "Wichita Art Museum",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Riverside",
+   "lat": 37.69494,
+   "lon": -97.35637,
+   "price": "Check",
+   "blurb": "American art and a big Chihuly glass collection",
+   "blurbEs": "Arte estadounidense y una gran colección de vidrio de Chihuly"
+  },
+  {
+   "name": "Old Town Wichita",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Old Town",
+   "lat": 37.69113,
+   "lon": -97.32932,
+   "price": "Free",
+   "blurb": "Brick-street district with restaurants and bars",
+   "blurbEs": "Distrito de calles de ladrillo con restaurantes y bares"
+  }
+ ]
+}

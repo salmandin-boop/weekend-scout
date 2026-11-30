@@ -58,6 +58,72 @@
    "area": "Downtown",
    "lat": 34.05115,
    "lon": -118.25455
+  },
+  {
+   "name": "Griffith Observatory",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Los Feliz",
+   "lat": 34.11822,
+   "lon": -118.30029,
+   "price": "Free",
+   "blurb": "Free telescopes and the best view of the Hollywood Sign",
+   "blurbEs": "Telescopios gratis y la mejor vista del letrero de Hollywood"
+  },
+  {
+   "name": "Getty Center",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Brentwood",
+   "lat": 34.07702,
+   "lon": -118.47401,
+   "price": "Free (parking fee)",
+   "blurb": "Hilltop art museum with gardens and city views",
+   "blurbEs": "Museo de arte en la colina con jardines y vistas de la ciudad"
+  },
+  {
+   "name": "Santa Monica Pier",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Santa Monica",
+   "lat": 34.0089,
+   "lon": -118.4974,
+   "price": "Free",
+   "blurb": "Ferris wheel, arcade and the beach",
+   "blurbEs": "Rueda de la fortuna, juegos y la playa"
+  },
+  {
+   "name": "Los Angeles County Museum of Art",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Miracle Mile",
+   "lat": 34.06374,
+   "lon": -118.35894,
+   "price": "Tickets",
+   "blurb": "The biggest art museum in the West, with the Urban Light lamps",
+   "blurbEs": "El museo de arte más grande del oeste, con las farolas de Urban Light"
+  },
+  {
+   "name": "The Broad",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Downtown",
+   "lat": 34.05446,
+   "lon": -118.25059,
+   "price": "Free (reserve)",
+   "blurb": "Contemporary art and the Infinity Mirror Room",
+   "blurbEs": "Arte contemporáneo y el Infinity Mirror Room"
+  },
+  {
+   "name": "Grand Central Market",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Downtown",
+   "lat": 34.05073,
+   "lon": -118.2488,
+   "price": "Free to browse",
+   "blurb": "Food hall open since 1917",
+   "blurbEs": "Mercado de comida abierto desde 1917"
   }
  ]
 }

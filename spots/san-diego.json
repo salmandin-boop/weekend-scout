@@ -74,6 +74,72 @@
    "area": "La Jolla",
    "lat": 32.84709,
    "lon": -117.27352
+  },
+  {
+   "name": "Balboa Park",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Balboa Park",
+   "lat": 32.73168,
+   "lon": -117.14653,
+   "price": "Free",
+   "blurb": "Gardens, museums and Spanish-style buildings",
+   "blurbEs": "Jardines, museos y edificios de estilo español"
+  },
+  {
+   "name": "San Diego Zoo",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Balboa Park",
+   "lat": 32.73599,
+   "lon": -117.15065,
+   "price": "Tickets",
+   "blurb": "World-famous zoo with a sky tram",
+   "blurbEs": "Zoológico famoso en el mundo con teleférico"
+  },
+  {
+   "name": "USS Midway Museum",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Downtown waterfront",
+   "lat": 32.7138,
+   "lon": -117.1752,
+   "price": "Tickets",
+   "blurb": "Tour an aircraft carrier and its jets",
+   "blurbEs": "Recorre un portaaviones y sus jets"
+  },
+  {
+   "name": "La Jolla Cove",
+   "kind": "always",
+   "cuisine": "",
+   "area": "La Jolla",
+   "lat": 32.85045,
+   "lon": -117.27299,
+   "price": "Free",
+   "blurb": "Sea lions, tide pools and ocean views",
+   "blurbEs": "Lobos marinos, pozas de marea y vistas al mar"
+  },
+  {
+   "name": "Old Town San Diego State Historic Park",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Old Town",
+   "lat": 32.75431,
+   "lon": -117.19689,
+   "price": "Free",
+   "blurb": "Adobe buildings, shops and Mexican food",
+   "blurbEs": "Edificios de adobe, tiendas y comida mexicana"
+  },
+  {
+   "name": "Cabrillo National Monument",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Point Loma",
+   "lat": 32.67223,
+   "lon": -117.24094,
+   "price": "Entry fee",
+   "blurb": "Lighthouse and the best view of the bay",
+   "blurbEs": "Faro y la mejor vista de la bahía"
   }
  ]
 }

@@ -74,6 +74,72 @@
    "area": "Wicker Park",
    "lat": 41.90338,
    "lon": -87.67639
+  },
+  {
+   "name": "Art Institute of Chicago",
+   "kind": "always",
+   "cuisine": "",
+   "area": "The Loop",
+   "lat": 41.8796,
+   "lon": -87.62307,
+   "price": "Tickets",
+   "blurb": "Seurat, Hopper's Nighthawks and much more",
+   "blurbEs": "Seurat, Nighthawks de Hopper y mucho más"
+  },
+  {
+   "name": "Millennium Park",
+   "kind": "always",
+   "cuisine": "",
+   "area": "The Loop",
+   "lat": 41.88258,
+   "lon": -87.62254,
+   "price": "Free",
+   "blurb": "The Bean, Crown Fountain and a winter ice rink",
+   "blurbEs": "The Bean, la Crown Fountain y pista de hielo en invierno"
+  },
+  {
+   "name": "Lincoln Park Zoo",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Lincoln Park",
+   "lat": 41.92126,
+   "lon": -87.63377,
+   "price": "Free",
+   "blurb": "One of the last free zoos in the country",
+   "blurbEs": "Uno de los últimos zoológicos gratis del país"
+  },
+  {
+   "name": "Field Museum",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Museum Campus",
+   "lat": 41.86622,
+   "lon": -87.61689,
+   "price": "Tickets",
+   "blurb": "Home of SUE the T. rex",
+   "blurbEs": "Hogar de SUE, el T. rex"
+  },
+  {
+   "name": "Shedd Aquarium",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Museum Campus",
+   "lat": 41.86764,
+   "lon": -87.61368,
+   "price": "Tickets",
+   "blurb": "Belugas, sharks and lake views",
+   "blurbEs": "Belugas, tiburones y vistas al lago"
+  },
+  {
+   "name": "Navy Pier",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Streeterville",
+   "lat": 41.8918,
+   "lon": -87.60414,
+   "price": "Free",
+   "blurb": "Lakefront pier with a Ferris wheel and boat tours",
+   "blurbEs": "Muelle frente al lago con rueda de la fortuna y paseos en barco"
   }
  ]
 }

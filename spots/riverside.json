@@ -1,0 +1,73 @@
+{
+ "city": "riverside",
+ "updated": "2026-11-30",
+ "source": "Well-known year-round attractions; coordinates from OpenStreetMap Nominatim (Nov 30, 2026)",
+ "spots": [
+  {
+   "name": "Mission Inn Hotel & Spa",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Downtown",
+   "lat": 33.9831,
+   "lon": -117.37293,
+   "price": "Free to visit",
+   "blurb": "Landmark hotel, famous for its winter Festival of Lights",
+   "blurbEs": "Hotel emblemático, famoso por su Festival of Lights en invierno"
+  },
+  {
+   "name": "Mount Rubidoux",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Downtown",
+   "lat": 33.9839,
+   "lon": -117.3931,
+   "price": "Free",
+   "blurb": "Short hike to a hilltop cross with valley views",
+   "blurbEs": "Caminata corta a una cruz en la cima con vistas al valle"
+  },
+  {
+   "name": "California Citrus State Historic Park",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Arlington Heights",
+   "lat": 33.89619,
+   "lon": -117.41922,
+   "price": "Free",
+   "blurb": "Orange groves and the story of the citrus boom",
+   "blurbEs": "Huertos de naranjos y la historia del auge citrícola"
+  },
+  {
+   "name": "The Cheech Marin Center for Chicano Art & Culture",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Downtown",
+   "lat": 33.98263,
+   "lon": -117.37167,
+   "price": "Tickets",
+   "blurb": "Chicano art from Cheech Marin's collection",
+   "blurbEs": "Arte chicano de la colección de Cheech Marin"
+  },
+  {
+   "name": "Castle Park",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Riverside",
+   "lat": 33.903,
+   "lon": -117.46704,
+   "price": "Tickets",
+   "blurb": "Mini golf, arcade and rides",
+   "blurbEs": "Minigolf, arcade y juegos mecánicos"
+  },
+  {
+   "name": "Fairmount Park",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Downtown",
+   "lat": 33.99502,
+   "lon": -117.37888,
+   "price": "Free",
+   "blurb": "Lake park with a rose garden and paddle boats",
+   "blurbEs": "Parque con lago, jardín de rosas y botes de pedal"
+  }
+ ]
+}
