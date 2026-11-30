@@ -1,0 +1,23 @@
+name: Monday page refresh
+# Mondays 6:17 AM ET: rebuild the static city pages so pages for weekends that are over
+# switch to the coming weekend (announced events + always-good places) until the weekly refresh.
+on:
+  schedule:
+    - cron: '17 11 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 tools/build_pages.py
+      - run: |
+          git config user.name "weekend-scout-bot"
+          git config user.email "weekend-scout-bot@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || (git commit -m "Monday page refresh" && git push)

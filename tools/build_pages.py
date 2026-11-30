@@ -288,6 +288,62 @@ def build_visit(c, d, spots, guides, img):
     open(os.path.join(dirp, 'index.html'), 'w').write(page)
     return [url]
 
+def next_weekend(w):
+    """The Fri-Sun after this file's weekend, as {fri,sat,sun} ISO dates plus a label like 'Dec 4–6, 2026'."""
+    sun = date.fromisoformat(w['days']['sun']); fri = sun + timedelta(days=5)
+    days = {k: (fri + timedelta(days=i)).isoformat() for i, k in enumerate(DAYS)}
+    s2 = fri + timedelta(days=2)
+    lab = (f"{fri.strftime('%b')} {fri.day}–{s2.day}, {s2.year}" if fri.month == s2.month else f"{fri.strftime('%b')} {fri.day}–{s2.strftime('%b')} {s2.day}, {s2.year}")
+    return days, lab
+
+def build_between(c, d, spots, guides, img, cities):
+    """Mon–Wed after a weekend, before the weekly refresh: the city page shows the coming weekend
+    (already-announced events from `upcoming`, plus always-good places) instead of last weekend's dates."""
+    w = d['weekend']; days, lab = next_weekend(w); cname = f"{c['name']}, {c['state']}"
+    ups = sorted([u for u in d.get('upcoming', []) if days['fri'] <= u.get('date', '') <= days['sun']], key=lambda u: u['date'])
+    later = sorted([u for u in d.get('upcoming', []) if u.get('date', '') > days['sun']], key=lambda u: u['date'])[:6]
+    always = [s for s in spots if s.get('kind') == 'always'][:6]
+    if not ups and not (always and later): return False  # nothing useful yet: keep last weekend's page until the refresh
+    url = f"{SITE}/{c['id']}/"
+    h1 = f"Things to do in {c['name']} this weekend"
+    title = f"{h1} ({lab}) · Weekend Scout"
+    desc = (f"Things to do in {cname} this weekend, {lab}: " + (", ".join(u['title'] for u in ups[:3]) + " and more. " if ups else "") +
+            "The full hand-checked list of concerts, games, markets and family events lands Wednesday.")
+    def card(u):
+        dd = date.fromisoformat(u['date'])
+        pill = f'<span class="pill">{esc(u.get("priceLabel") or "")}</span>' if u.get('priceLabel') else ''
+        cat = f'<span class="pill">{esc(CAT.get(u.get("cat"), u.get("cat") or ""))}</span>' if u.get('cat') else ''
+        href = u.get('url') or f"/?city={c['id']}"
+        return f'<a class="ev" href="{esc(href)}" rel="noopener"><span class="t">{esc(dd.strftime("%a · %b %-d"))}</span><span><h3>{esc(u["title"])}</h3><p>{esc(u.get("venue", ""))}</p>{pill}{cat}</span></a>'
+    items = []
+    for i, u in enumerate(ups):
+        it = {'@type': 'Event', 'name': u['title'], 'startDate': u['date'], 'eventStatus': 'https://schema.org/EventScheduled',
+              'eventAttendanceMode': 'https://schema.org/OfflineEventAttendanceMode', 'location': {'@type': 'Place', 'name': u.get('venue', ''), 'address': cname}, 'image': [img]}
+        if u.get('url'): it['url'] = u['url']
+        items.append({'@type': 'ListItem', 'position': i + 1, 'item': it})
+    ld = json.dumps({'@context': 'https://schema.org', '@type': 'ItemList', 'name': h1, 'itemListElement': items}, ensure_ascii=False).replace('</', '<\\/') if items else ''
+    others = ''.join(f'<a href="/{o["id"]}/">{esc(o["name"])}{", " + esc(o["state"]) if o.get("state") else ""}</a>' for o in sorted(cities, key=lambda o: (o['name'], o.get('state', ''))) if o['id'] != c['id'])
+    body = ''
+    if ups: body += f'<h2>Already on the calendar for {esc(lab)}</h2>' + ''.join(card(u) for u in ups)
+    if always: body += f'<h2>Always good in {esc(c["name"])}</h2>' + ''.join(f'<div class="ev"><span class="t">{esc(s.get("price") or "Any time")}</span><span><h3>{esc(s["name"])}</h3><p>{esc(s.get("blurb") or s.get("area") or "")}</p></span></div>' for s in always)
+    if later: body += '<h2>Coming up after that</h2>' + ''.join(card(u) for u in later)
+    page = head(title, desc, url, img, f'<script type="application/ld+json">{ld}</script>' if ld else '') + f"""
+<body><div class="wrap">
+<a class="k" href="/">Weekend Scout</a>
+<h1 style="margin-top:6px">{esc(h1)}</h1>
+<p class="sub">{esc(lab)} · The full hand-checked list for this weekend lands Wednesday. Here's what's already announced.</p>
+<a class="cta" href="/?city={c['id']}">Open in the Weekend Scout app</a>
+{body}
+{('<h2>Holiday guides</h2><div class="cities">' + ''.join(f'<a href="/{c["id"]}/{x["slug"]}/">{esc(x.get("icon", ""))} {esc(x["title"])}</a>' for x in guides) + '</div>') if guides else ''}
+<p class="sub" style="margin-top:20px">Run a venue or event in {esc(c['name'])}? <a href="/?city={c['id']}&go=submit">Submit your event</a> (free listing).</p>
+<h2>Get these in your calendar</h2><p class="sub">Subscribe once and every weekend's picks for {esc(c['name'])} show up automatically: <a href="webcal://weekendscout.app/{c['id']}/weekend.ics">Apple / Outlook</a> · <a href="https://calendar.google.com/calendar/r?cid={esc('webcal://weekendscout.app/' + c['id'] + '/weekend.ics')}">Google Calendar</a></p>
+<h2>Other cities</h2><div class="cities">{others}</div>
+<footer>Times and prices can change, so check with the venue before you go. Some ticket links may earn us a small commission. · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · © ENDins LLC</footer>
+</div></body></html>
+"""
+    open(os.path.join(ROOT, c['id'], 'index.html'), 'w').write(page)
+    return True
+
 def main():
     cities = json.load(open(os.path.join(ROOT, 'cities.json')))['cities']
     datas = {c['id']: clean_urls(json.load(open(os.path.join(ROOT, c['file']))), c['file']) for c in cities}
@@ -355,6 +411,10 @@ def main():
             os.makedirs(dirp, exist_ok=True)
             open(os.path.join(dirp, 'index.html'), 'w').write(page)
             urls.append(url)
+        if datetime.now(ZoneInfo('America/New_York')).date() > date.fromisoformat(w['days']['sun']):
+            sp0 = os.path.join(ROOT, 'spots', c['id'] + '.json')
+            sp_list = clean_urls(json.load(open(sp0)), sp0).get('spots', []) if os.path.exists(sp0) else []
+            build_between(c, d, sp_list, guides[c['id']], img, cities)
         # stale variant folders (fewer than 3 matches this week) are removed
         for v in VARIANTS:
             if v[0] and v not in made: shutil.rmtree(os.path.join(ROOT, c['id'], v[0]), ignore_errors=True)
