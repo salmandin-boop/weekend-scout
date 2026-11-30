@@ -628,6 +628,7 @@ async function loadCity(city){
   res.j.spots = (sp && sp.j && Array.isArray(sp.j.spots)) ? sp.j.spots : [];
   const today = new Date().toISOString().slice(0, 10);
   res.j.guides = (gd && gd.j && Array.isArray(gd.j.guides)) ? gd.j.guides.filter(g => g.slug && g.title && (g.items || []).length && !(g.until && g.until < today)) : [];
+  res.j._day = todayISO();
   return rollForward(res.j, city);
 }
 // Once a city's weekend is over (Monday on), switch the app to the coming weekend before the weekly
@@ -1684,7 +1685,7 @@ $('feat-form').addEventListener('submit', e => {
 let hiddenAt = 0;
 document.addEventListener('visibilitychange', async () => {
   if (document.hidden){ hiddenAt = Date.now(); return; }
-  if (!CITY || !hiddenAt || Date.now() - hiddenAt < 30 * 60 * 1000) { if (DATA) renderHome(); return; }
+  if (!CITY || !hiddenAt || (Date.now() - hiddenAt < 30 * 60 * 1000 && (!DATA || DATA._day === todayISO()))) { if (DATA) renderHome(); return; }
   const d = await loadCity(CITY); if (d){ DATA = d; renderHeader(); renderAll(); }
 });
 
