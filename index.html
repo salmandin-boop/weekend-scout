@@ -478,7 +478,7 @@ dialog.sheet[open]{animation:sheetUp .22s cubic-bezier(.2,.8,.2,1)}
 
 <script>
 (() => {
-const APP_VERSION = '1.18.1';
+const APP_VERSION = '1.19.0';
 const SITE_URL = 'https://weekendscout.app/'; // the live address, so shared links point there
 const TZ0 = 'America/New_York';
 let TZ = TZ0; // switches to the chosen city's time zone
@@ -628,7 +628,28 @@ async function loadCity(city){
   res.j.spots = (sp && sp.j && Array.isArray(sp.j.spots)) ? sp.j.spots : [];
   const today = new Date().toISOString().slice(0, 10);
   res.j.guides = (gd && gd.j && Array.isArray(gd.j.guides)) ? gd.j.guides.filter(g => g.slug && g.title && (g.items || []).length && !(g.until && g.until < today)) : [];
-  return res.j;
+  return rollForward(res.j, city);
+}
+// Once a city's weekend is over (Monday on), switch the app to the coming weekend before the weekly
+// refresh lands: its dates, plus the events already announced for it (from "upcoming") as early picks.
+function rollForward(j, city){
+  const w = j.weekend && j.weekend.days, t = todayISO();
+  if (!w || !(t > w.sun)) return j;
+  let k = 7; while (addDays(w.sun, k) < t) k += 7;
+  const nd = { fri:addDays(w.fri, k), sat:addDays(w.sat, k), sun:addDays(w.sun, k) };
+  const dayOf = { [nd.fri]:'fri', [nd.sat]:'sat', [nd.sun]:'sun' };
+  const evs = (j.upcoming || []).filter(u => u && u.title && dayOf[u.date]).map((u, i) => ({
+    id: 'early-' + u.date + '-' + i, title: u.title, venue: u.venue || '', addr: [u.venue, cityName(city)].filter(Boolean).join(', '),
+    cat: CATLABEL[u.cat] ? u.cat : 'arts', price: /free/i.test(u.priceLabel || '') ? 'free' : 'paid', priceLabel: u.priceLabel || 'See details',
+    blurb: 'Already announced for this weekend. Times and the full hand-checked list land Wednesday.',
+    blurbEs: 'Ya anunciado para este fin de semana. Los horarios y la lista completa llegan el miércoles.',
+    times: { [dayOf[u.date]]: [{ s:'' }] }, link: u.url ? { label:'Details and tickets', url:u.url } : null, early:true }));
+  const f = nd.fri, su = nd.sun;
+  j.lastWeekend = j.weekend;
+  j.weekend = Object.assign({}, j.weekend, { days: nd, label: `${prettyDate(f, { month:'short', day:'numeric' })}–${prettyDate(su, { day:'numeric' })}` });
+  j.events = evs; j.early = true;
+  j.upcoming = (j.upcoming || []).filter(u => u.date > su);
+  return j;
 }
 const cityName = c => c.state ? `${c.name}, ${c.state}` : c.name;
 /* config.json switches on things that need an outside account (affiliate IDs, newsletter, analytics) */
@@ -801,6 +822,7 @@ function renderHome(){
     ? `${evs.length} ${GOODCOUNT[S.good][evs.length === 1 ? 0 : 1]} ${dayTxt}`
     : S.now ? `${evs.length} ${evs.length === 1 ? 'thing' : 'things'} ${dayTxt}` : `${evs.length} ${evs.length === 1 ? 'thing' : 'things'} to do ${dayTxt}`;
   if (!evs.length && S.now){ const nx = DAYS[DAYS.indexOf(todayKey()) + 1]; $('list').innerHTML = `<div class="empty"><h2>That's it for today</h2><p>Everything on today's list has wrapped up. Tomorrow's picks are ready.</p><div class="row-btns" style="justify-content:center"><button class="btn" type="button" data-now>Show all of ${esc(DAYNAME[S.day])}</button>${nx ? `<button class="btn primary" type="button" data-day="${nx}">See ${esc(DAYNAME[nx])}</button>` : ''}</div></div>`; return; }
+  if (!evs.length && DATA.early && !S.q && S.cat === 'all' && S.good === 'any'){ $('list').innerHTML = `<div class="empty"><h2>This weekend's list lands Wednesday</h2><p>We hand-check every pick, so the full list for ${esc(CITY.name)} comes out midweek.</p></div>` + renderGuides() + renderUpcoming() + renderAlways() + visitRow() + remindRow() + calRow(); return; }
   if (!evs.length){ $('list').innerHTML = `<div class="empty"><h2>Nothing matches</h2><p>Try another day or filter, or clear your search.</p><button class="btn" type="button" data-reset>Show everything</button></div>`; return; }
   const cards = evs.map(e => card(e, S.day));
   const wet = DAYS.filter(d => (S.day === 'all' || S.day === d) && (wxFor(DATA.weekend.days[d]) || {}).rain >= 60);
@@ -838,7 +860,8 @@ function renderHeader(){
   $('city-btn').hidden = false;
   $('dates').textContent = `${prettyDate(w.fri)} – ${prettyDate(w.sun)} · Updated ${prettyDate(DATA.updated, { month:'short', day:'numeric' })}`;
   const today = todayISO(), b = $('banner');
-  if (today > w.sun){ b.hidden = false; b.textContent = "This was last weekend's list. The new one comes out Wednesday."; }
+  if (DATA.early){ b.hidden = false; b.textContent = DATA.events.length ? "Early picks for this weekend. The full hand-checked list lands Wednesday." : "This weekend's hand-checked list lands Wednesday."; }
+  else if (today > w.sun){ b.hidden = false; b.textContent = "This was last weekend's list. The new one comes out Wednesday."; }
   else if (offline || !navigator.onLine){ b.hidden = false; b.textContent = "You're offline, so this is the copy saved on your phone."; }
   else b.hidden = true;
   renderHoliday();
@@ -902,7 +925,7 @@ function renderFollowing(evs){
 // Sunday evening to Tuesday the list is finished: show next weekend's early picks from "Coming up"
 function listIsOver(){ const w = DATA.weekend.days, t = todayISO(); return t > w.sun || (t === w.sun && nowMins() >= 18 * 60); }
 function renderNextWeekend(){
-  if (!listIsOver() || S.q || S.cat !== 'all' || S.good !== 'any') return '';
+  if (DATA.early || !listIsOver() || S.q || S.cat !== 'all' || S.good !== 'any') return '';
   const w = DATA.weekend.days, f = addDays(w.fri, 7), su = addDays(w.sun, 7);
   let items = (DATA.upcoming || []).filter(u => u.date && u.date >= addDays(w.fri, 6) && u.date <= su);
   const soon = !items.length; if (soon) items = (DATA.upcoming || []).filter(u => u.date && u.date > w.sun).sort((a,b) => a.date.localeCompare(b.date)).slice(0, 4);
