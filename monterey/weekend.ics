@@ -1,0 +1,126 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Weekend Scout//weekendscout.app//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Weekend Scout · Monterey
+X-WR-CALDESC:Hand-checked weekend picks in Monterey, updated every Wednesday
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:monterey-christmas-on-the-wharf-2026-fri-0@weekendscout.app
+DTSTAMP:20261130T031454Z
+DTSTART:20261204T170000Z
+DTEND:20261205T060000Z
+SUMMARY:Christmas on the Wharf
+LOCATION:Old Fisherman's Wharf\, Old Fisherman's Wharf\, Monterey\, CA 939
+ 40
+DESCRIPTION:The wharf's 10th annual free holiday celebration brings Santa 
+ visits\, live entertainment\, decorations and holiday shopping. Free. Deta
+ ils: https://weekendscout.app/e/monterey/christmas-on-the-wharf-2026/
+URL:https://weekendscout.app/e/monterey/christmas-on-the-wharf-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:monterey-christmas-on-the-wharf-2026-sat-0@weekendscout.app
+DTSTAMP:20261130T031454Z
+DTSTART:20261205T170000Z
+DTEND:20261206T060000Z
+SUMMARY:Christmas on the Wharf
+LOCATION:Old Fisherman's Wharf\, Old Fisherman's Wharf\, Monterey\, CA 939
+ 40
+DESCRIPTION:The wharf's 10th annual free holiday celebration brings Santa 
+ visits\, live entertainment\, decorations and holiday shopping. Free. Deta
+ ils: https://weekendscout.app/e/monterey/christmas-on-the-wharf-2026/
+URL:https://weekendscout.app/e/monterey/christmas-on-the-wharf-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:monterey-christmas-on-the-wharf-2026-sun-0@weekendscout.app
+DTSTAMP:20261130T031454Z
+DTSTART:20261206T170000Z
+DTEND:20261207T060000Z
+SUMMARY:Christmas on the Wharf
+LOCATION:Old Fisherman's Wharf\, Old Fisherman's Wharf\, Monterey\, CA 939
+ 40
+DESCRIPTION:The wharf's 10th annual free holiday celebration brings Santa 
+ visits\, live entertainment\, decorations and holiday shopping. Free. Deta
+ ils: https://weekendscout.app/e/monterey/christmas-on-the-wharf-2026/
+URL:https://weekendscout.app/e/monterey/christmas-on-the-wharf-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:monterey-monterey-tree-lighting-2026-fri-0@weekendscout.app
+DTSTAMP:20261130T031454Z
+DTSTART:20261205T010000Z
+DTEND:20261205T020000Z
+SUMMARY:Downtown Monterey Tree Lighting Celebration
+LOCATION:Colton Hall\, 570 Pacific St\, Monterey\, CA 93940
+DESCRIPTION:A traditional community tree lighting on the Colton Hall lawn 
+ with carols\, candles\, cookies\, cider and live music. Free. Details: htt
+ ps://weekendscout.app/e/monterey/monterey-tree-lighting-2026/
+URL:https://weekendscout.app/e/monterey/monterey-tree-lighting-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:monterey-wharf-walk-dec-2026-sun-0@weekendscout.app
+DTSTAMP:20261130T031454Z
+DTSTART:20261206T180000Z
+DTEND:20261206T200000Z
+SUMMARY:Wharf Walk
+LOCATION:Old Fisherman's Wharf\, Old Fisherman's Wharf\, Monterey\, CA 939
+ 40
+DESCRIPTION:A free two-hour walking tour of the wharf led by a Monterey Ba
+ y fisheries historian. Free. Details: https://weekendscout.app/e/monterey/
+ wharf-walk-dec-2026/
+URL:https://weekendscout.app/e/monterey/wharf-walk-dec-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:monterey-lighted-boat-parade-monterey-2026-sun-0@weekendscout.app
+DTSTAMP:20261130T031454Z
+DTSTART:20261207T011500Z
+DTEND:20261207T033000Z
+SUMMARY:Brighten the Harbor Lighted Boat Parade
+LOCATION:Old Fisherman's Wharf\, Old Fisherman's Wharf\, Monterey\, CA 939
+ 40
+DESCRIPTION:Monterey Yacht Club boats dressed in holiday lights parade thr
+ ough the harbor\; watch from the wharf. Free to watch. Details: https://we
+ ekendscout.app/e/monterey/lighted-boat-parade-monterey-2026/
+URL:https://weekendscout.app/e/monterey/lighted-boat-parade-monterey-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:monterey-rudolph-jr-pacrep-2026-sat-0@weekendscout.app
+DTSTAMP:20261130T031454Z
+DTSTART:20261205T230000Z
+DTEND:20261206T010000Z
+SUMMARY:Rudolph the Red-Nosed Reindeer Jr.
+LOCATION:Outdoor Forest Theater\, Santa Rita St & Mountain View Ave\, Carm
+ el-by-the-Sea\, CA 93921
+DESCRIPTION:PacRep's holiday youth musical plays weekend afternoons at the
+  outdoor Forest Theater\; recommended for ages 4 and up. Tickets. Details:
+  https://weekendscout.app/e/monterey/rudolph-jr-pacrep-2026/
+URL:https://weekendscout.app/e/monterey/rudolph-jr-pacrep-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:monterey-rudolph-jr-pacrep-2026-sun-0@weekendscout.app
+DTSTAMP:20261130T031454Z
+DTSTART:20261206T230000Z
+DTEND:20261207T010000Z
+SUMMARY:Rudolph the Red-Nosed Reindeer Jr.
+LOCATION:Outdoor Forest Theater\, Santa Rita St & Mountain View Ave\, Carm
+ el-by-the-Sea\, CA 93921
+DESCRIPTION:PacRep's holiday youth musical plays weekend afternoons at the
+  outdoor Forest Theater\; recommended for ages 4 and up. Tickets. Details:
+  https://weekendscout.app/e/monterey/rudolph-jr-pacrep-2026/
+URL:https://weekendscout.app/e/monterey/rudolph-jr-pacrep-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:monterey-cherish-the-ladies-monterey-2026-sun-0@weekendscout.app
+DTSTAMP:20261130T031454Z
+DTSTART:20261207T020000Z
+DTEND:20261207T040000Z
+SUMMARY:Cherish the Ladies
+LOCATION:Golden State Theatre\, 417 Alvarado St\, Monterey\, CA 93940
+DESCRIPTION:The Irish-American traditional ensemble Cherish the Ladies pla
+ ys the historic downtown theater on Sunday evening. Check ticket prices. D
+ etails: https://weekendscout.app/e/monterey/cherish-the-ladies-monterey-20
+ 26/
+URL:https://weekendscout.app/e/monterey/cherish-the-ladies-monterey-2026/
+END:VEVENT
+END:VCALENDAR

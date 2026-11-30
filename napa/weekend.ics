@@ -1,0 +1,189 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Weekend Scout//weekendscout.app//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Weekend Scout · Napa
+X-WR-CALDESC:Hand-checked weekend picks in Napa, updated every Wednesday
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:napa-napa-christmas-parade-2026-sat-0@weekendscout.app
+DTSTAMP:20261130T031454Z
+DTSTART:20261206T010000Z
+DTEND:20261206T030000Z
+SUMMARY:Downtown Napa Christmas Parade
+LOCATION:Downtown Napa\, Second St & School St\, Napa\, CA 94559
+DESCRIPTION:Floats\, live music\, dancing horses and Santa loop through do
+ wntown on Second\, Brown and Third streets. Canceled in bad weather. Free.
+  Details: https://weekendscout.app/e/napa/napa-christmas-parade-2026/
+URL:https://weekendscout.app/e/napa/napa-christmas-parade-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:napa-clinton-district-christmas-market-2026-fri-0@weekendscout.app
+DTSTAMP:20261130T031454Z
+DTSTART:20261205T000000Z
+DTEND:20261205T040000Z
+SUMMARY:4th Annual Clinton District Christmas Market
+LOCATION:Clinton District\, 1000 block of Clinton St\, Napa\, CA 94559
+DESCRIPTION:A holiday gift market on Clinton Street with carolers\, a barb
+ ershop quartet\, merchant specials\, food trucks and Father Christmas. Fre
+ e entry. Details: https://weekendscout.app/e/napa/clinton-district-christm
+ as-market-2026/
+URL:https://weekendscout.app/e/napa/clinton-district-christmas-market-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:napa-bee-gees-tribute-napa-music-hall-2026-fri-0@weekendscout.app
+DTSTAMP:20261130T031454Z
+DTSTART:20261205T040000Z
+DTEND:20261205T060000Z
+SUMMARY:You Should Be Dancing – A Tribute to the Bee Gees
+LOCATION:Napa Music Hall\, 1030 Main St\, Napa\, CA 94559
+DESCRIPTION:A disco-era Bee Gees tribute with "Stayin' Alive\," "Night Fev
+ er" and "How Deep Is Your Love" in the restored Napa Opera House. Check ti
+ cket prices. Details: https://weekendscout.app/e/napa/bee-gees-tribute-nap
+ a-music-hall-2026/
+URL:https://weekendscout.app/e/napa/bee-gees-tribute-napa-music-hall-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:napa-gary-allan-uptown-napa-2026-sat-0@weekendscout.app
+DTSTAMP:20261130T031454Z
+DTSTART:20261206T040000Z
+DTEND:20261206T060000Z
+SUMMARY:Gary Allan
+LOCATION:Uptown Theatre Napa\, 1350 Third St\, Napa\, CA 94559
+DESCRIPTION:The country hitmaker plays the 1937 Art Deco Uptown Theatre\, 
+ with SJ McDonald opening. Check ticket prices. Details: https://weekendsco
+ ut.app/e/napa/gary-allan-uptown-napa-2026/
+URL:https://weekendscout.app/e/napa/gary-allan-uptown-napa-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:napa-pablo-cruise-uptown-napa-2026-sun-0@weekendscout.app
+DTSTAMP:20261130T031454Z
+DTSTART:20261207T040000Z
+DTEND:20261207T060000Z
+SUMMARY:Pablo Cruise
+LOCATION:Uptown Theatre Napa\, 1350 Third St\, Napa\, CA 94559
+DESCRIPTION:The '70s soft-rock band behind "Love Will Find a Way" closes t
+ he weekend at the Uptown. Check ticket prices. Details: https://weekendsco
+ ut.app/e/napa/pablo-cruise-uptown-napa-2026/
+URL:https://weekendscout.app/e/napa/pablo-cruise-uptown-napa-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:napa-winter-winederland-napa-2026-fri-0@weekendscout.app
+DTSTAMP:20261130T031454Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+TRANSP:TRANSPARENT
+SUMMARY:Winter WINEderland Passport
+LOCATION:Downtown Napa\, Downtown Napa\, Napa\, CA 94559
+DESCRIPTION:Passholders get two complimentary tastings at 15+ downtown Nap
+ a tasting rooms through December 13. Tickets. Details: https://weekendscou
+ t.app/e/napa/winter-winederland-napa-2026/
+URL:https://weekendscout.app/e/napa/winter-winederland-napa-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:napa-winter-winederland-napa-2026-sat-0@weekendscout.app
+DTSTAMP:20261130T031454Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+TRANSP:TRANSPARENT
+SUMMARY:Winter WINEderland Passport
+LOCATION:Downtown Napa\, Downtown Napa\, Napa\, CA 94559
+DESCRIPTION:Passholders get two complimentary tastings at 15+ downtown Nap
+ a tasting rooms through December 13. Tickets. Details: https://weekendscou
+ t.app/e/napa/winter-winederland-napa-2026/
+URL:https://weekendscout.app/e/napa/winter-winederland-napa-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:napa-winter-winederland-napa-2026-sun-0@weekendscout.app
+DTSTAMP:20261130T031454Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+TRANSP:TRANSPARENT
+SUMMARY:Winter WINEderland Passport
+LOCATION:Downtown Napa\, Downtown Napa\, Napa\, CA 94559
+DESCRIPTION:Passholders get two complimentary tastings at 15+ downtown Nap
+ a tasting rooms through December 13. Tickets. Details: https://weekendscou
+ t.app/e/napa/winter-winederland-napa-2026/
+URL:https://weekendscout.app/e/napa/winter-winederland-napa-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:napa-holidays-in-yountville-2026-fri-0@weekendscout.app
+DTSTAMP:20261130T031454Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+TRANSP:TRANSPARENT
+SUMMARY:Holidays in Yountville
+LOCATION:Yountville\, Washington St\, Yountville\, CA 94599
+DESCRIPTION:"The Brightest Town in Napa Valley" glows with thousands of ho
+ liday lights\, and the Holiday Artisan Faire fills Washington Street with 
+ nearly 40 vendors and Santa photos on Saturday and Sunday. Free. Details: 
+ https://weekendscout.app/e/napa/holidays-in-yountville-2026/
+URL:https://weekendscout.app/e/napa/holidays-in-yountville-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:napa-holidays-in-yountville-2026-sat-0@weekendscout.app
+DTSTAMP:20261130T031454Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+TRANSP:TRANSPARENT
+SUMMARY:Holidays in Yountville
+LOCATION:Yountville\, Washington St\, Yountville\, CA 94599
+DESCRIPTION:"The Brightest Town in Napa Valley" glows with thousands of ho
+ liday lights\, and the Holiday Artisan Faire fills Washington Street with 
+ nearly 40 vendors and Santa photos on Saturday and Sunday. Free. Details: 
+ https://weekendscout.app/e/napa/holidays-in-yountville-2026/
+URL:https://weekendscout.app/e/napa/holidays-in-yountville-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:napa-holidays-in-yountville-2026-sun-0@weekendscout.app
+DTSTAMP:20261130T031454Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+TRANSP:TRANSPARENT
+SUMMARY:Holidays in Yountville
+LOCATION:Yountville\, Washington St\, Yountville\, CA 94599
+DESCRIPTION:"The Brightest Town in Napa Valley" glows with thousands of ho
+ liday lights\, and the Holiday Artisan Faire fills Washington Street with 
+ nearly 40 vendors and Santa photos on Saturday and Sunday. Free. Details: 
+ https://weekendscout.app/e/napa/holidays-in-yountville-2026/
+URL:https://weekendscout.app/e/napa/holidays-in-yountville-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:napa-oxbow-public-market-napa-fri-0@weekendscout.app
+DTSTAMP:20261130T031454Z
+DTSTART:20261204T153000Z
+DTEND:20261205T050000Z
+SUMMARY:Oxbow Public Market
+LOCATION:Oxbow Public Market\, 610 & 644 First St\, Napa\, CA 94559
+DESCRIPTION:Napa's riverside food hall has oysters\, pizza\, doughnuts\, g
+ elato\, coffee and local wine and beer under one roof\, open daily. Free e
+ ntry. Details: https://weekendscout.app/e/napa/oxbow-public-market-napa/
+URL:https://weekendscout.app/e/napa/oxbow-public-market-napa/
+END:VEVENT
+BEGIN:VEVENT
+UID:napa-oxbow-public-market-napa-sat-0@weekendscout.app
+DTSTAMP:20261130T031454Z
+DTSTART:20261205T153000Z
+DTEND:20261206T050000Z
+SUMMARY:Oxbow Public Market
+LOCATION:Oxbow Public Market\, 610 & 644 First St\, Napa\, CA 94559
+DESCRIPTION:Napa's riverside food hall has oysters\, pizza\, doughnuts\, g
+ elato\, coffee and local wine and beer under one roof\, open daily. Free e
+ ntry. Details: https://weekendscout.app/e/napa/oxbow-public-market-napa/
+URL:https://weekendscout.app/e/napa/oxbow-public-market-napa/
+END:VEVENT
+BEGIN:VEVENT
+UID:napa-oxbow-public-market-napa-sun-0@weekendscout.app
+DTSTAMP:20261130T031454Z
+DTSTART:20261206T153000Z
+DTEND:20261207T050000Z
+SUMMARY:Oxbow Public Market
+LOCATION:Oxbow Public Market\, 610 & 644 First St\, Napa\, CA 94559
+DESCRIPTION:Napa's riverside food hall has oysters\, pizza\, doughnuts\, g
+ elato\, coffee and local wine and beer under one roof\, open daily. Free e
+ ntry. Details: https://weekendscout.app/e/napa/oxbow-public-market-napa/
+URL:https://weekendscout.app/e/napa/oxbow-public-market-napa/
+END:VEVENT
+END:VCALENDAR

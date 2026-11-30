@@ -1,0 +1,94 @@
+{
+ "city": "napa",
+ "updated": "2026-11-29",
+ "source": "Oxbow Public Market vendor list and visit page, Napa Valley Museum hours page (Nov 2026); coordinates from Oxbow's map embed, Wikipedia and Sygic.",
+ "spots": [
+  {
+   "name": "Hog Island Oyster Bar",
+   "kind": "dinner",
+   "cuisine": "Seafood & oysters",
+   "area": "Oxbow Public Market",
+   "lat": 38.30186,
+   "lon": -122.28176
+  },
+  {
+   "name": "Gott's Roadside",
+   "kind": "lunch",
+   "cuisine": "Burgers",
+   "area": "Oxbow Public Market",
+   "lat": 38.30186,
+   "lon": -122.28176
+  },
+  {
+   "name": "Live Fire Pizza",
+   "kind": "lunch",
+   "cuisine": "Pizza",
+   "area": "Oxbow Public Market",
+   "lat": 38.30186,
+   "lon": -122.28176
+  },
+  {
+   "name": "Fieldwork Brewing Company",
+   "kind": "drinks",
+   "cuisine": "Craft beer",
+   "area": "Oxbow Public Market",
+   "lat": 38.30186,
+   "lon": -122.28176
+  },
+  {
+   "name": "Oxbow Public Market",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Oxbow District",
+   "lat": 38.30186,
+   "lon": -122.28176,
+   "price": "Free",
+   "blurb": "Riverside food hall with local vendors, coffee, bakeries and a deck on the Napa River; open daily 7:30 a.m.–9 p.m.",
+   "blurbEs": "Mercado gastronómico junto al río con vendedores locales, café, panaderías y una terraza sobre el río Napa; abre a diario de 7:30 a.m. a 9 p.m."
+  },
+  {
+   "name": "Napa Valley Museum Yountville",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Yountville",
+   "lat": 38.3949,
+   "lon": -122.3652,
+   "price": "$15",
+   "blurb": "Art and history museum for the valley, open Thursday to Sunday 10 a.m.–4 p.m.",
+   "blurbEs": "Museo de arte e historia del valle, abierto de jueves a domingo de 10 a.m. a 4 p.m."
+  },
+  {
+   "name": "Uptown Theatre Napa",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Downtown Napa",
+   "lat": 38.29649,
+   "lon": -122.28743,
+   "price": "Tickets",
+   "blurb": "Restored 1937 Art Deco theater that hosts touring concerts and comedy.",
+   "blurbEs": "Teatro art déco de 1937 restaurado que presenta conciertos y comedia en gira."
+  },
+  {
+   "name": "Napa Music Hall",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Downtown Napa",
+   "lat": 38.29961,
+   "lon": -122.28562,
+   "price": "Tickets",
+   "blurb": "Live music venue inside the renovated 19th-century Napa Opera House.",
+   "blurbEs": "Sala de música en vivo dentro de la renovada Napa Opera House del siglo XIX."
+  },
+  {
+   "name": "Yountville",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Yountville",
+   "lat": 38.4016,
+   "lon": -122.3608,
+   "price": "Free",
+   "blurb": "Walkable wine-country town known for its restaurants, tasting rooms and holiday lights.",
+   "blurbEs": "Pueblo caminable de la región vinícola conocido por sus restaurantes, salas de cata y luces navideñas."
+  }
+ ]
+}

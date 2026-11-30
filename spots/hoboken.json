@@ -1,0 +1,18 @@
+{
+ "city": "hoboken",
+ "updated": "2026-11-29",
+ "source": "Starter list from the Hoboken Historical Museum's site (Nov 2026); restaurants and bars to be added in the weekly update",
+ "spots": [
+  {
+   "name": "Hoboken Historical Museum",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Uptown",
+   "lat": 40.75232,
+   "lon": -74.02459,
+   "price": "$5",
+   "blurb": "Hoboken history and rotating exhibits in the last building of the old Bethlehem Steel shipyard; kids free",
+   "blurbEs": "Historia de Hoboken y exposiciones temporales en el último edificio del antiguo astillero Bethlehem Steel; niños gratis"
+  }
+ ]
+}

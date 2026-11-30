@@ -1,0 +1,29 @@
+{
+ "city": "jersey-city",
+ "updated": "2026-11-29",
+ "source": "Starter list from official venue pages and Time Out (Nov 2026); restaurants and bars to be added in the weekly update",
+ "spots": [
+  {
+   "name": "Liberty Science Center",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Liberty State Park",
+   "lat": 40.70831,
+   "lon": -74.05425,
+   "price": "Tickets",
+   "blurb": "Hands-on science museum with a planetarium and a giant IMAX dome",
+   "blurbEs": "Museo de ciencias interactivo con planetario y una enorme cúpula IMAX"
+  },
+  {
+   "name": "Liberty State Park",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Liberty State Park",
+   "lat": 40.70831,
+   "lon": -74.05425,
+   "price": "Free",
+   "blurb": "Waterfront park with Statue of Liberty and skyline views, open daily 6 a.m.–10 p.m.",
+   "blurbEs": "Parque frente al agua con vistas a la Estatua de la Libertad y al horizonte, abierto a diario de 6 a. m. a 10 p. m."
+  }
+ ]
+}

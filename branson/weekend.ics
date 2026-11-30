@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Weekend Scout//weekendscout.app//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Weekend Scout · Branson
+X-WR-CALDESC:Hand-checked weekend picks in Branson, updated every Wednesday
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:branson-branson-adoration-parade-2026-sun-0@weekendscout.app
+DTSTAMP:20261130T031454Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+TRANSP:TRANSPARENT
+SUMMARY:Adoration Parade
+LOCATION:Historic Downtown Branson\, Downtown Branson\, MO 65616
+DESCRIPTION:Branson's annual Christmas parade fills historic downtown on S
+ unday\; check the chamber for the start time. Free. Details: https://weeke
+ ndscout.app/e/branson/branson-adoration-parade-2026/
+URL:https://weekendscout.app/e/branson/branson-adoration-parade-2026/
+END:VEVENT
+END:VCALENDAR

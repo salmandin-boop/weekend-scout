@@ -1,0 +1,70 @@
+{
+ "city": "scottsdale",
+ "updated": "2026-11-29",
+ "source": "Partial first pass: Experience Scottsdale, City of Scottsdale/venue pages and spots/phoenix.json (The Mission); restaurant research incomplete",
+ "spots": [
+  {
+   "name": "The Mission",
+   "kind": "dinner",
+   "cuisine": "Latin American",
+   "area": "Old Town Scottsdale",
+   "lat": 33.492,
+   "lon": -111.9253
+  },
+  {
+   "name": "Old Town Scottsdale Farmers Market",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Old Town",
+   "lat": 33.49314,
+   "lon": -111.92077,
+   "price": "Free",
+   "blurb": "Saturday-morning market with local produce, food and makers (8 a.m.–1 p.m.)",
+   "blurbEs": "Mercado del sábado por la mañana con productos, comida y artesanos locales (8 a. m.–1 p. m.)"
+  },
+  {
+   "name": "McCormick-Stillman Railroad Park",
+   "kind": "always",
+   "cuisine": "",
+   "area": "South Scottsdale",
+   "lat": 33.5368,
+   "lon": -111.92328,
+   "price": "Tickets",
+   "blurb": "Train-themed park with a ridable railroad and carousel; big holiday-lights event in December",
+   "blurbEs": "Parque temático de trenes con un ferrocarril y carrusel para pasear; gran evento de luces navideñas en diciembre"
+  },
+  {
+   "name": "Desert Botanical Garden",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Papago Park",
+   "lat": 33.4619,
+   "lon": -111.9447,
+   "price": "Tickets",
+   "blurb": "Desert plant garden with trails through cacti and wildflowers on the Phoenix–Scottsdale line",
+   "blurbEs": "Jardín de plantas del desierto con senderos entre cactus y flores silvestres, en el límite entre Phoenix y Scottsdale"
+  },
+  {
+   "name": "Scottsdale Center for the Performing Arts",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Old Town",
+   "lat": 33.49207,
+   "lon": -111.92241,
+   "price": "Tickets",
+   "blurb": "The city's main stage for concerts, dance and comedy, on the Civic Center campus",
+   "blurbEs": "El principal escenario de la ciudad para conciertos, danza y comedia, en el campus del Civic Center"
+  },
+  {
+   "name": "Arizona Canal at Scottsdale Waterfront",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Old Town",
+   "lat": 33.49951,
+   "lon": -111.9283,
+   "price": "Free",
+   "blurb": "Paved canal-side path through Old Town, good for an easy walk or bike ride",
+   "blurbEs": "Sendero pavimentado junto al canal en el Old Town, ideal para caminar o andar en bicicleta"
+  }
+ ]
+}

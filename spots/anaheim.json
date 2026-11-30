@@ -1,0 +1,93 @@
+{
+ "city": "anaheim",
+ "updated": "2026-11-29",
+ "source": "Visit Anaheim's Anaheim Packing District guide (2026) and Disneyland Resort; coordinates from Wikipedia and latlong.net",
+ "spots": [
+  {
+   "name": "Urbana",
+   "kind": "dinner",
+   "cuisine": "Mexican, cocktails",
+   "area": "Anaheim Packing District",
+   "lat": 33.83146,
+   "lon": -117.9121
+  },
+  {
+   "name": "Mangal Mediterranean Cuisine",
+   "kind": "dinner",
+   "cuisine": "Syrian Mediterranean",
+   "area": "Anaheim Packing District",
+   "lat": 33.83146,
+   "lon": -117.9121
+  },
+  {
+   "name": "White Elephant",
+   "kind": "dinner",
+   "cuisine": "Thai",
+   "area": "Anaheim Packing District",
+   "lat": 33.83146,
+   "lon": -117.9121
+  },
+  {
+   "name": "Zabon Ramen",
+   "kind": "dinner",
+   "cuisine": "Ramen, sushi",
+   "area": "Anaheim Packing District",
+   "lat": 33.83146,
+   "lon": -117.9121
+  },
+  {
+   "name": "Black Sheep Grilled Cheese Bar",
+   "kind": "lunch",
+   "cuisine": "Grilled cheese",
+   "area": "Anaheim Packing District",
+   "lat": 33.83146,
+   "lon": -117.9121
+  },
+  {
+   "name": "Iron Press",
+   "kind": "lunch",
+   "cuisine": "Burgers, sandwiches",
+   "area": "Anaheim Packing District",
+   "lat": 33.83146,
+   "lon": -117.9121
+  },
+  {
+   "name": "The Blind Rabbit",
+   "kind": "drinks",
+   "cuisine": "Speakeasy cocktails",
+   "area": "Anaheim Packing District",
+   "lat": 33.83146,
+   "lon": -117.9121
+  },
+  {
+   "name": "Wooden Pearl",
+   "kind": "drinks",
+   "cuisine": "Cocktail bar",
+   "area": "Anaheim Packing District",
+   "lat": 33.83146,
+   "lon": -117.9121
+  },
+  {
+   "name": "Anaheim Packing District",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Downtown Anaheim",
+   "lat": 33.83146,
+   "lon": -117.9121,
+   "price": "Free",
+   "blurb": "A historic citrus packing house turned food hall, with breweries, bars and Farmers Park around it",
+   "blurbEs": "Una empacadora de cítricos histórica convertida en food hall, rodeada de cervecerías, bares y Farmers Park"
+  },
+  {
+   "name": "Disneyland Park",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Anaheim Resort",
+   "lat": 33.81251,
+   "lon": -117.91898,
+   "price": "Tickets",
+   "blurb": "Walt Disney's original theme park; a park ticket and reservation are required",
+   "blurbEs": "El parque temático original de Walt Disney; se requiere boleto y reservación"
+  }
+ ]
+}

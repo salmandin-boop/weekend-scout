@@ -1,0 +1,145 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Weekend Scout//weekendscout.app//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Weekend Scout · Jersey City
+X-WR-CALDESC:Hand-checked weekend picks in Jersey City, updated every Wednesday
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:jersey-city-lsc-santas-pajama-party-2026-fri-0@weekendscout.app
+DTSTAMP:20261130T031454Z
+DTSTART:20261204T223000Z
+DTEND:20261205T023000Z
+SUMMARY:Santa's Pajama Party at Winter Fest
+LOCATION:Liberty Science Center\, 222 Jersey City Blvd\, Jersey City\, NJ 
+ 07305
+DESCRIPTION:Evening Winter Fest nights with Santa photos\, a sock skating 
+ rink\, cookie and ornament decorating and holiday planetarium shows. Pajam
+ as encouraged. Tickets. Details: https://weekendscout.app/e/jersey-city/ls
+ c-santas-pajama-party-2026/
+URL:https://weekendscout.app/e/jersey-city/lsc-santas-pajama-party-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:jersey-city-lsc-santas-pajama-party-2026-sat-0@weekendscout.app
+DTSTAMP:20261130T031454Z
+DTSTART:20261205T223000Z
+DTEND:20261206T023000Z
+SUMMARY:Santa's Pajama Party at Winter Fest
+LOCATION:Liberty Science Center\, 222 Jersey City Blvd\, Jersey City\, NJ 
+ 07305
+DESCRIPTION:Evening Winter Fest nights with Santa photos\, a sock skating 
+ rink\, cookie and ornament decorating and holiday planetarium shows. Pajam
+ as encouraged. Tickets. Details: https://weekendscout.app/e/jersey-city/ls
+ c-santas-pajama-party-2026/
+URL:https://weekendscout.app/e/jersey-city/lsc-santas-pajama-party-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:jersey-city-candlelight-michael-jackson-jc-2026-12-04-fri-0@weekendscout.app
+DTSTAMP:20261130T031454Z
+DTSTART:20261204T233000Z
+DTEND:20261205T013000Z
+SUMMARY:Candlelight: Tribute to Michael Jackson
+LOCATION:The Sky Room at Saint Peter's University\, 47 Glenwood Ave\, Jers
+ ey City\, NJ 07306
+DESCRIPTION:A string ensemble plays Michael Jackson hits by candlelight in
+  the university's Sky Room. Ages 8 and up. From $26.40. Details: https://w
+ eekendscout.app/e/jersey-city/candlelight-michael-jackson-jc-2026-12-04/
+URL:https://weekendscout.app/e/jersey-city/candlelight-michael-jackson-jc-2026-12-04/
+END:VEVENT
+BEGIN:VEVENT
+UID:jersey-city-jc-fridays-2026-12-04-fri-0@weekendscout.app
+DTSTAMP:20261130T031454Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+TRANSP:TRANSPARENT
+SUMMARY:JC Fridays
+LOCATION:Venues across Jersey City\, Jersey City\, NJ
+DESCRIPTION:The city's free quarterly arts night returns\, with open galle
+ ries\, live performances\, screenings and talks at businesses and venues i
+ n every neighborhood. Free. Details: https://weekendscout.app/e/jersey-cit
+ y/jc-fridays-2026-12-04/
+URL:https://weekendscout.app/e/jersey-city/jc-fridays-2026-12-04/
+END:VEVENT
+BEGIN:VEVENT
+UID:jersey-city-hdsid-happy-holiday-market-2026-sat-0@weekendscout.app
+DTSTAMP:20261130T031454Z
+DTSTART:20261205T160000Z
+DTEND:20261205T230000Z
+SUMMARY:Happy Holiday Handmade Market
+LOCATION:Grove Street PATH Plaza\, Grove Street PATH Plaza\, Newark Ave\, 
+ Jersey City\, NJ 07302
+DESCRIPTION:Downtown's holiday market fills the PATH plaza with local make
+ rs\, a live DJ and a bounce house. Santa stops by from 2 to 3 p.m. Free en
+ try. Details: https://weekendscout.app/e/jersey-city/hdsid-happy-holiday-m
+ arket-2026/
+URL:https://weekendscout.app/e/jersey-city/hdsid-happy-holiday-market-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:jersey-city-hdsid-happy-holiday-market-2026-sun-0@weekendscout.app
+DTSTAMP:20261130T031454Z
+DTSTART:20261206T160000Z
+DTEND:20261206T230000Z
+SUMMARY:Happy Holiday Handmade Market
+LOCATION:Grove Street PATH Plaza\, Grove Street PATH Plaza\, Newark Ave\, 
+ Jersey City\, NJ 07302
+DESCRIPTION:Downtown's holiday market fills the PATH plaza with local make
+ rs\, a live DJ and a bounce house. Santa stops by from 2 to 3 p.m. Free en
+ try. Details: https://weekendscout.app/e/jersey-city/hdsid-happy-holiday-m
+ arket-2026/
+URL:https://weekendscout.app/e/jersey-city/hdsid-happy-holiday-market-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:jersey-city-saint-peters-sacred-heart-2026-12-06-sun-0@weekendscout.app
+DTSTAMP:20261130T031454Z
+DTSTART:20261206T190000Z
+DTEND:20261206T210000Z
+SUMMARY:Saint Peter's Peacocks vs. Sacred Heart
+LOCATION:Run Baby Run Arena (Yanitelli Center)\, 2641 John F. Kennedy Blvd
+ \, Jersey City\, NJ 07306
+DESCRIPTION:Sunday afternoon MAAC men's basketball as the Peacocks host Sa
+ cred Heart on campus. Check ticket prices. Details: https://weekendscout.a
+ pp/e/jersey-city/saint-peters-sacred-heart-2026-12-06/
+URL:https://weekendscout.app/e/jersey-city/saint-peters-sacred-heart-2026-12-06/
+END:VEVENT
+BEGIN:VEVENT
+UID:jersey-city-liberty-state-park-evergreen-fri-0@weekendscout.app
+DTSTAMP:20261130T031454Z
+DTSTART:20261204T110000Z
+DTEND:20261205T030000Z
+SUMMARY:Liberty State Park waterfront
+LOCATION:Liberty State Park\, 200 Morris Pesin Dr\, Jersey City\, NJ 07305
+DESCRIPTION:Walk the waterfront promenade for close-up views of the Statue
+  of Liberty\, Ellis Island and the Manhattan skyline. Open daily 6 a.m. to
+  10 p.m. Free. Details: https://weekendscout.app/e/jersey-city/liberty-sta
+ te-park-evergreen/
+URL:https://weekendscout.app/e/jersey-city/liberty-state-park-evergreen/
+END:VEVENT
+BEGIN:VEVENT
+UID:jersey-city-liberty-state-park-evergreen-sat-0@weekendscout.app
+DTSTAMP:20261130T031454Z
+DTSTART:20261205T110000Z
+DTEND:20261206T030000Z
+SUMMARY:Liberty State Park waterfront
+LOCATION:Liberty State Park\, 200 Morris Pesin Dr\, Jersey City\, NJ 07305
+DESCRIPTION:Walk the waterfront promenade for close-up views of the Statue
+  of Liberty\, Ellis Island and the Manhattan skyline. Open daily 6 a.m. to
+  10 p.m. Free. Details: https://weekendscout.app/e/jersey-city/liberty-sta
+ te-park-evergreen/
+URL:https://weekendscout.app/e/jersey-city/liberty-state-park-evergreen/
+END:VEVENT
+BEGIN:VEVENT
+UID:jersey-city-liberty-state-park-evergreen-sun-0@weekendscout.app
+DTSTAMP:20261130T031454Z
+DTSTART:20261206T110000Z
+DTEND:20261207T030000Z
+SUMMARY:Liberty State Park waterfront
+LOCATION:Liberty State Park\, 200 Morris Pesin Dr\, Jersey City\, NJ 07305
+DESCRIPTION:Walk the waterfront promenade for close-up views of the Statue
+  of Liberty\, Ellis Island and the Manhattan skyline. Open daily 6 a.m. to
+  10 p.m. Free. Details: https://weekendscout.app/e/jersey-city/liberty-sta
+ te-park-evergreen/
+URL:https://weekendscout.app/e/jersey-city/liberty-state-park-evergreen/
+END:VEVENT
+END:VCALENDAR

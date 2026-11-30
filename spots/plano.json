@@ -1,0 +1,26 @@
+{
+ "city": "plano",
+ "updated": "2026-11-29",
+ "source": "Legacy West official site (map link coordinates); partial list, to be expanded next run",
+ "spots": [
+  {
+   "name": "Legacy Hall",
+   "kind": "lunch",
+   "cuisine": "Food hall",
+   "area": "Legacy West",
+   "lat": 33.08106,
+   "lon": -96.82635
+  },
+  {
+   "name": "Legacy West",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Legacy West",
+   "lat": 33.08106,
+   "lon": -96.82635,
+   "price": "Free",
+   "blurb": "Walkable shopping and dining district in west Plano, home to the Legacy Hall food hall",
+   "blurbEs": "Zona peatonal de tiendas y restaurantes en el oeste de Plano, sede del food hall Legacy Hall"
+  }
+ ]
+}

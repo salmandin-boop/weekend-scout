@@ -1,0 +1,75 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Weekend Scout//weekendscout.app//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Weekend Scout · Sedona
+X-WR-CALDESC:Hand-checked weekend picks in Sedona, updated every Wednesday
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:sedona-sedona-holiday-artist-market-2026-fri-0@weekendscout.app
+DTSTAMP:20261130T031454Z
+DTSTART:20261204T230000Z
+DTEND:20261205T010000Z
+SUMMARY:Holiday Artist Market & Celebrate Sedona!
+LOCATION:Sedona Arts Center\, 15 Art Barn Rd\, Sedona\, AZ 86336
+DESCRIPTION:About 40 regional artists and makers sell gifts all weekend\; 
+ Friday's opening party adds live music\, ceramics demos and a ceramics sal
+ e. Check details. Details: https://weekendscout.app/e/sedona/sedona-holida
+ y-artist-market-2026/
+URL:https://weekendscout.app/e/sedona/sedona-holiday-artist-market-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:sedona-sedona-holiday-artist-market-2026-sat-0@weekendscout.app
+DTSTAMP:20261130T031454Z
+DTSTART:20261205T170000Z
+DTEND:20261205T230000Z
+SUMMARY:Holiday Artist Market & Celebrate Sedona!
+LOCATION:Sedona Arts Center\, 15 Art Barn Rd\, Sedona\, AZ 86336
+DESCRIPTION:About 40 regional artists and makers sell gifts all weekend\; 
+ Friday's opening party adds live music\, ceramics demos and a ceramics sal
+ e. Check details. Details: https://weekendscout.app/e/sedona/sedona-holida
+ y-artist-market-2026/
+URL:https://weekendscout.app/e/sedona/sedona-holiday-artist-market-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:sedona-sedona-holiday-artist-market-2026-sun-0@weekendscout.app
+DTSTAMP:20261130T031454Z
+DTSTART:20261206T180000Z
+DTEND:20261206T220000Z
+SUMMARY:Holiday Artist Market & Celebrate Sedona!
+LOCATION:Sedona Arts Center\, 15 Art Barn Rd\, Sedona\, AZ 86336
+DESCRIPTION:About 40 regional artists and makers sell gifts all weekend\; 
+ Friday's opening party adds live music\, ceramics demos and a ceramics sal
+ e. Check details. Details: https://weekendscout.app/e/sedona/sedona-holida
+ y-artist-market-2026/
+URL:https://weekendscout.app/e/sedona/sedona-holiday-artist-market-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:sedona-tlaquepaque-tree-lighting-2026-fri-0@weekendscout.app
+DTSTAMP:20261130T031454Z
+DTSTART:20261205T000000Z
+DTEND:20261205T013000Z
+SUMMARY:Sedona Tree Lighting and Santa Visit
+LOCATION:Tlaquepaque Arts & Shopping Village\, 336 SR 179\, Sedona\, AZ 86
+ 336
+DESCRIPTION:Tlaquepaque lights its Christmas tree with Santa's arrival\, k
+ ids' activities\, free hot chocolate and holiday entertainment. Free. Deta
+ ils: https://weekendscout.app/e/sedona/tlaquepaque-tree-lighting-2026/
+URL:https://weekendscout.app/e/sedona/tlaquepaque-tree-lighting-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:sedona-sedona-breakfast-with-santa-2026-sat-0@weekendscout.app
+DTSTAMP:20261130T031454Z
+DTSTART:20261205T150000Z
+DTEND:20261205T170000Z
+SUMMARY:Breakfast with Santa
+LOCATION:The Hub at Posse Grounds Park\, 525-B Posse Ground Rd\, Sedona\, 
+ AZ 86336
+DESCRIPTION:The city's free breakfast with Santa\, with a sensory-friendly
+  slot from 7:30 to 7:55 a.m. before the main event. Free. Details: https:/
+ /weekendscout.app/e/sedona/sedona-breakfast-with-santa-2026/
+URL:https://weekendscout.app/e/sedona/sedona-breakfast-with-santa-2026/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,51 @@
+{
+ "city": "monterey",
+ "updated": "2026-11-29",
+ "source": "Official attraction and venue sites, montereywharf.com; coordinates from Wikipedia, HMDB and Sygic (Nov 2026). Restaurant picks still to add.",
+ "spots": [
+  {
+   "name": "Monterey Bay Aquarium",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Cannery Row",
+   "lat": 36.6181,
+   "lon": -121.9017,
+   "price": "Tickets",
+   "blurb": "World-famous aquarium with sea otters, a kelp forest and the open-ocean gallery.",
+   "blurbEs": "Acuario mundialmente famoso con nutrias marinas, un bosque de algas y la galería de mar abierto."
+  },
+  {
+   "name": "Old Fisherman's Wharf",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Monterey Harbor",
+   "lat": 36.6045,
+   "lon": -121.8927,
+   "price": "Free",
+   "blurb": "Historic wharf with seafood counters, sea lion views and whale-watching departures.",
+   "blurbEs": "Muelle histórico con puestos de mariscos, vistas de leones marinos y salidas para avistar ballenas."
+  },
+  {
+   "name": "Golden State Theatre",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Downtown Monterey",
+   "lat": 36.59944,
+   "lon": -121.89392,
+   "price": "Tickets",
+   "blurb": "Restored 1926 movie palace on Alvarado Street hosting concerts and shows.",
+   "blurbEs": "Palacio de cine de 1926 restaurado en Alvarado Street que presenta conciertos y espectáculos."
+  },
+  {
+   "name": "Outdoor Forest Theater",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Carmel-by-the-Sea",
+   "lat": 36.5535,
+   "lon": -121.9168,
+   "price": "Tickets",
+   "blurb": "One of the oldest outdoor theaters in the West, set among the pines in Carmel.",
+   "blurbEs": "Uno de los teatros al aire libre más antiguos del Oeste, entre pinos en Carmel."
+  }
+ ]
+}

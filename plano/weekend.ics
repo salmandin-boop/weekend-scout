@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Weekend Scout//weekendscout.app//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Weekend Scout · Plano
+X-WR-CALDESC:Hand-checked weekend picks in Plano, updated every Wednesday
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:plano-dickens-downtown-plano-2026-sat-0@weekendscout.app
+DTSTAMP:20261130T031454Z
+DTSTART:20261205T220000Z
+DTEND:20261206T030000Z
+SUMMARY:Dickens in Downtown Plano
+LOCATION:Downtown Plano Arts District\, 1021 E 15th St\, Plano\, TX
+DESCRIPTION:Plano's free holiday festival fills Haggard Park and 15th Stre
+ et with Santa photos\, a snow slide\, kids' crafts and food trucks\, with 
+ the tree lighting at 7 p.m. Free. Details: https://weekendscout.app/e/plan
+ o/dickens-downtown-plano-2026/
+URL:https://weekendscout.app/e/plano/dickens-downtown-plano-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-plano-art-culture-quest-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261130T031454Z
+DTSTART:20261205T180000Z
+DTEND:20261205T210000Z
+SUMMARY:Plano Art & Culture Quest
+LOCATION:McCall Plaza\, McCall Plaza\, Downtown Plano\, TX
+DESCRIPTION:Pick up a map from the Plano Art Association and wander Downto
+ wn Plano's galleries\, pop-up art shops\, historic homes\, museums and pub
+ lic art. Check details. Details: https://weekendscout.app/e/plano/plano-ar
+ t-culture-quest-2026-12/
+URL:https://weekendscout.app/e/plano/plano-art-culture-quest-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-legacy-hall-holiday-market-2026-sun-0@weekendscout.app
+DTSTAMP:20261130T031454Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+TRANSP:TRANSPARENT
+SUMMARY:Legacy Hall Plano Holiday Market
+LOCATION:Legacy Hall\, 5908 Headquarters Dr\, Plano\, TX 75024
+DESCRIPTION:A free holiday market at the Legacy Hall food hall in Legacy W
+ est\, a good stop for gifts plus lunch or a drink. Free. Details: https://
+ weekendscout.app/e/plano/legacy-hall-holiday-market-2026/
+URL:https://weekendscout.app/e/plano/legacy-hall-holiday-market-2026/
+END:VEVENT
+END:VCALENDAR
