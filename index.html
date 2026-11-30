@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name='impact-site-verification' value='deb000ac-7c4e-4566-99ed-6229db29b7dd'>
-<title>Weekend Scout</title>
+<title>Things to Do This Weekend Near You · Weekend Scout</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Weekend Scout: a hand-checked list of what's happening this weekend in your city — concerts, games, markets, museums and family events, updated every week.">
+<meta name="description" content="What to do this weekend near you: hand-checked concerts, games, holiday markets, free events, date nights and family outings in 210 US cities, updated every week.">
 <meta name="theme-color" content="#f3f1ec" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#14161b" media="(prefers-color-scheme: dark)">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -1094,7 +1094,7 @@ function renderJSONLD(){
     let el = document.getElementById(APP_JSONLD_ID);
     if (!el){ el = document.createElement('script'); el.type = 'application/ld+json'; el.id = APP_JSONLD_ID; document.head.appendChild(el); }
     el.textContent = JSON.stringify({ '@context':'https://schema.org', '@type':'ItemList', name:`Things to do in ${cityName(CITY)} this weekend`, itemListElement: items.map((e, i) => ({ '@type':'ListItem', position:i + 1, item:e })) });
-    document.title = `Weekend Scout · ${CITY.name} this weekend`;
+    document.title = `Things to do in ${CITY.name} this weekend · Weekend Scout`;
   } catch {}
 }
 
