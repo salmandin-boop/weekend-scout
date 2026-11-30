@@ -1,0 +1,137 @@
+{
+ "city": "breckenridge",
+ "updated": "2026-11-30",
+ "source": "Coordinates from Wanderlog place pages (Google Maps links); hours/prices from breckenridgerecreation.com, Wanderlog listings, gobreck.com",
+ "spots": [
+  {
+   "name": "Hearthstone Restaurant",
+   "kind": "dinner",
+   "cuisine": "New American",
+   "area": "Ridge Street",
+   "lat": 39.481037,
+   "lon": -106.044327
+  },
+  {
+   "name": "Aurum Breckenridge",
+   "kind": "dinner",
+   "cuisine": "New American",
+   "area": "Ridge Street",
+   "lat": 39.480511,
+   "lon": -106.044788
+  },
+  {
+   "name": "Ember",
+   "kind": "dinner",
+   "cuisine": "New American prix fixe",
+   "area": "E Adams Ave",
+   "lat": 39.479822,
+   "lon": -106.044994
+  },
+  {
+   "name": "Blue River Bistro",
+   "kind": "dinner",
+   "cuisine": "American bistro",
+   "area": "North Main Street",
+   "lat": 39.485187,
+   "lon": -106.046355
+  },
+  {
+   "name": "Windy City Pizza and Pub",
+   "kind": "lunch",
+   "cuisine": "Chicago-style pizza",
+   "area": "North Park Ave",
+   "lat": 39.488464,
+   "lon": -106.047249
+  },
+  {
+   "name": "Whiskey Star Smokehouse",
+   "kind": "lunch",
+   "cuisine": "Texas-style barbecue",
+   "area": "South Main Street",
+   "lat": 39.479519,
+   "lon": -106.046154
+  },
+  {
+   "name": "Continental Divide Winery",
+   "kind": "drinks",
+   "cuisine": "Wine bar",
+   "area": "South Main Street",
+   "lat": 39.476762,
+   "lon": -106.045633
+  },
+  {
+   "name": "Cecilia's Nightclub and Cocktail Bar",
+   "kind": "drinks",
+   "cuisine": "Cocktail bar",
+   "area": "South Main Street",
+   "lat": 39.476932,
+   "lon": -106.044389
+  },
+  {
+   "name": "BreckConnect Gondola",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Watson Ave (town to Peaks 7 & 8)",
+   "lat": 39.485389,
+   "lon": -106.047752,
+   "price": "Free",
+   "blurb": "A free gondola that links downtown with the bases of Peaks 7 and 8, with mountain views on the way up.",
+   "blurbEs": "Una góndola gratuita que conecta el centro con las bases de los Peaks 7 y 8, con vistas a la montaña durante el trayecto."
+  },
+  {
+   "name": "Blue River Plaza",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Main Street",
+   "lat": 39.480493,
+   "lon": -106.046476,
+   "price": "Free",
+   "blurb": "The riverside plaza in the middle of Main Street, home to the Town Tree and holiday lights.",
+   "blurbEs": "La plaza junto al río en plena Main Street, donde están el árbol del pueblo y las luces navideñas."
+  },
+  {
+   "name": "Isak Heartstone",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Off Boreas Pass Rd",
+   "lat": 39.471399,
+   "lon": -106.03639,
+   "price": "Free",
+   "blurb": "A giant wooden troll sculpture reached by a short, easy forest walk near the ice arena.",
+   "blurbEs": "Una escultura gigante de un trol de madera a la que se llega con una caminata corta y fácil por el bosque, cerca de la pista de hielo."
+  },
+  {
+   "name": "Stephen C. West Ice Arena",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Boreas Pass Rd",
+   "lat": 39.473187,
+   "lon": -106.040027,
+   "price": "$13 adults, $10 youth (+$7 skates)",
+   "blurb": "The town's ice arena offers public skate sessions; times vary, so check the schedule before going.",
+   "blurbEs": "La pista de hielo del pueblo ofrece sesiones de patinaje público; los horarios cambian, así que consulta el calendario antes de ir."
+  },
+  {
+   "name": "Carter Park Sledding Hill",
+   "kind": "always",
+   "cuisine": "",
+   "area": "S High St",
+   "lat": 39.477731,
+   "lon": -106.039957,
+   "price": "Free",
+   "blurb": "A free sledding hill a few blocks from Main Street, popular with families when there is snow.",
+   "blurbEs": "Una colina gratuita para deslizarse en trineo a pocas cuadras de Main Street, muy popular entre las familias cuando hay nieve."
+  },
+  {
+   "name": "Country Boy Mine",
+   "kind": "always",
+   "cuisine": "",
+   "area": "French Gulch Rd",
+   "lat": 39.481105,
+   "lon": -106.014145,
+   "price": "From $19.95",
+   "blurb": "A historic gold mine offering mine tours and gold panning, open Wednesday to Sunday; confirm winter hours before going.",
+   "blurbEs": "Una mina de oro histórica con recorridos y bateo de oro, abierta de miércoles a domingo; confirma el horario de invierno antes de ir."
+  }
+ ]
+}

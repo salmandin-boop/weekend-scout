@@ -1,0 +1,126 @@
+{
+ "city": "south-lake-tahoe",
+ "updated": "2026-11-30",
+ "source": "Visit Lake Tahoe event/listing pages (visitlaketahoe.com), The Loft Tahoe + Tixr, skiheavenly.com, Tahoe Blue Event Center calendar, OpenTable Stateline romantic-restaurant list (dinner picks); coordinates from Mapcarta/OSM and visitlaketahoe.com map data.",
+ "spots": [
+  {
+   "name": "Friday's Station Steak & Seafood Grill",
+   "kind": "dinner",
+   "cuisine": "Steakhouse",
+   "area": "Stateline (Harrah's Lake Tahoe)",
+   "lat": 38.959345,
+   "lon": -119.940918
+  },
+  {
+   "name": "Sage Room",
+   "kind": "dinner",
+   "cuisine": "Steakhouse",
+   "area": "Stateline (Caesars Republic Lake Tahoe)",
+   "lat": 38.96013,
+   "lon": -119.94166
+  },
+  {
+   "name": "Mastro's Steakhouse",
+   "kind": "dinner",
+   "cuisine": "Steakhouse",
+   "area": "Stateline (Caesars Republic Lake Tahoe)",
+   "lat": 38.96013,
+   "lon": -119.94166
+  },
+  {
+   "name": "Kalani's",
+   "kind": "dinner",
+   "cuisine": "Seafood",
+   "area": "Heavenly Village",
+   "lat": 38.956122,
+   "lon": -119.942371
+  },
+  {
+   "name": "Fire and Ice",
+   "kind": "lunch",
+   "cuisine": "Interactive grill",
+   "area": "Heavenly Village",
+   "lat": 38.957023,
+   "lon": -119.941761
+  },
+  {
+   "name": "Stateline Brewery",
+   "kind": "lunch",
+   "cuisine": "American brewpub",
+   "area": "Heavenly Village",
+   "lat": 38.95788574,
+   "lon": -119.94246674
+  },
+  {
+   "name": "The Loft Lounge & Bar",
+   "kind": "drinks",
+   "cuisine": "Cocktail lounge",
+   "area": "Heavenly Village",
+   "lat": 38.955586,
+   "lon": -119.942337
+  },
+  {
+   "name": "Tessie's Cocktails & Chords",
+   "kind": "drinks",
+   "cuisine": "Cocktail bar",
+   "area": "Stateline (Caesars Republic Lake Tahoe)",
+   "lat": 38.96013,
+   "lon": -119.94166
+  },
+  {
+   "name": "Heavenly Gondola",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Heavenly Village",
+   "lat": 38.956122,
+   "lon": -119.942371,
+   "price": "Check details",
+   "blurb": "A 2.4-mile gondola ride from Heavenly Village with an observation deck over Lake Tahoe; runs 9 am to 4 pm in winter, conditions permitting.",
+   "blurbEs": "Un recorrido en góndola de 2.4 millas desde Heavenly Village con un mirador sobre el lago Tahoe; opera de 9 am a 4 pm en invierno, si las condiciones lo permiten."
+  },
+  {
+   "name": "Heavenly Mountain Resort – California Lodge",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Saddle Rd, South Lake Tahoe",
+   "lat": 38.9359436,
+   "lon": -119.93967438,
+   "price": "Check details",
+   "blurb": "Heavenly's California-side base lodge, open for the 2026/27 ski and ride season with lifts running 9 am to 4 pm.",
+   "blurbEs": "El albergue base de Heavenly del lado de California, abierto para la temporada 2026/27 de esquí y snowboard, con telesillas de 9 am a 4 pm."
+  },
+  {
+   "name": "Heavenly Village Outdoor Ice Rink",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Heavenly Village",
+   "lat": 38.95526123,
+   "lon": -119.94334412,
+   "price": "$25",
+   "blurb": "Outdoor skating in the village with four daily public sessions and rentals included; $20 for ages 4 to 11.",
+   "blurbEs": "Patinaje al aire libre en la villa con cuatro sesiones públicas al día y renta incluida; $20 para niños de 4 a 11 años."
+  },
+  {
+   "name": "South Lake Tahoe Ice Arena",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Rufus Allen Blvd, South Lake Tahoe",
+   "lat": 38.94020844,
+   "lon": -119.97367096,
+   "price": "Check details",
+   "blurb": "The city's indoor rink offers daily public skate sessions; check the arena schedule for times.",
+   "blurbEs": "La pista techada de la ciudad ofrece sesiones públicas de patinaje todos los días; consulta el horario de la arena."
+  },
+  {
+   "name": "The Shops at Heavenly Village",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Heavenly Village",
+   "lat": 38.956122,
+   "lon": -119.942371,
+   "price": "Free",
+   "blurb": "The pedestrian village at the gondola base, with shops, restaurants, a cinema and the holiday tree.",
+   "blurbEs": "La villa peatonal al pie de la góndola, con tiendas, restaurantes, un cine y el árbol navideño."
+  }
+ ]
+}

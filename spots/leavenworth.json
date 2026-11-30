@@ -1,0 +1,45 @@
+{
+ "city": "leavenworth",
+ "updated": "2026-11-30",
+ "source": "Leavenworth Chamber (leavenworth.org) Christmastown page, event calendar and iCal GEO data; Nutcracker Museum site; Mapcarta/OSM for Front Street Park and museum coordinates. Dinner/lunch spots omitted: no verifiable coordinates found.",
+ "spots": [
+  {
+   "name": "Icicle Ridge Winery Uptown",
+   "kind": "drinks",
+   "cuisine": "Wine tasting room",
+   "area": "Front Street",
+   "lat": 47.5963031,
+   "lon": -120.6602812
+  },
+  {
+   "name": "Bushel & Bee Taproom",
+   "kind": "drinks",
+   "cuisine": "Taproom",
+   "area": "Front Street",
+   "lat": 47.5960263,
+   "lon": -120.6609843
+  },
+  {
+   "name": "Front Street Park & Village of Lights",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Front Street",
+   "lat": 47.595567,
+   "lon": -120.661965,
+   "price": "Free",
+   "blurb": "The downtown park and gazebo at the heart of the Village of Lights, lit 6 am to 11 pm daily through February.",
+   "blurbEs": "El parque y gazebo del centro, corazón del Village of Lights, iluminado de 6 am a 11 pm todos los días hasta febrero."
+  },
+  {
+   "name": "Leavenworth Nutcracker Museum",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Front Street",
+   "lat": 47.594859,
+   "lon": -120.662455,
+   "price": "$5",
+   "blurb": "A two-floor collection of antique and contemporary nutcrackers, open daily from 11 am.",
+   "blurbEs": "Una colección de cascanueces antiguos y modernos en dos pisos, abierta todos los días desde las 11 am."
+  }
+ ]
+}

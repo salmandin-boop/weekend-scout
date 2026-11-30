@@ -1,0 +1,126 @@
+{
+ "city": "ocean-city-md",
+ "updated": "2026-11-30",
+ "source": "Wanderlog place pages (address, current hours, Google Maps coordinates) for restaurants and bars; Waymarking, Wikipedia and a Wikipedia mirror for landmark coordinates; ocmuseum.org and nps.gov for hours and fees.",
+ "spots": [
+  {
+   "name": "Fager's Island",
+   "kind": "dinner",
+   "cuisine": "Seafood and American",
+   "area": "60th St, bayside",
+   "lat": 38.382955,
+   "lon": -75.070659
+  },
+  {
+   "name": "Hooked",
+   "kind": "dinner",
+   "cuisine": "Seafood, New American",
+   "area": "80th St, Coastal Hwy",
+   "lat": 38.399838,
+   "lon": -75.062041
+  },
+  {
+   "name": "Captain's Table Restaurant and Bar",
+   "kind": "dinner",
+   "cuisine": "Seafood and steak",
+   "area": "15th St, oceanfront",
+   "lat": 38.344921,
+   "lon": -75.078246
+  },
+  {
+   "name": "Ropewalk Ocean City",
+   "kind": "dinner",
+   "cuisine": "Oyster house, seafood",
+   "area": "82nd St, bayside",
+   "lat": 38.401968,
+   "lon": -75.062241
+  },
+  {
+   "name": "The Original Crabcake Factory",
+   "kind": "lunch",
+   "cuisine": "Crab cakes, casual seafood",
+   "area": "120th St, near Northside Park",
+   "lat": 38.425492,
+   "lon": -75.055532
+  },
+  {
+   "name": "The Bayside Skillet",
+   "kind": "lunch",
+   "cuisine": "Breakfast",
+   "area": "77th St, Coastal Hwy",
+   "lat": 38.397386,
+   "lon": -75.062726
+  },
+  {
+   "name": "Liquid Assets",
+   "kind": "drinks",
+   "cuisine": "Wine shop and bistro bar",
+   "area": "94th St, Coastal Hwy",
+   "lat": 38.408697,
+   "lon": -75.059248
+  },
+  {
+   "name": "Seacrets",
+   "kind": "drinks",
+   "cuisine": "Caribbean-style bar and grill",
+   "area": "49th St, bayside",
+   "lat": 38.374553,
+   "lon": -75.071816
+  },
+  {
+   "name": "Ocean City Boardwalk (Inlet end)",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Downtown, South Atlantic Ave",
+   "lat": 38.32552,
+   "lon": -75.0879,
+   "price": "Free",
+   "blurb": "The Boardwalk runs north from the Inlet along the beach. It is quieter in winter but still a good walk at any hour.",
+   "blurbEs": "El Boardwalk se extiende hacia el norte desde el Inlet a lo largo de la playa. En invierno hay menos gente, pero sigue siendo un buen paseo a cualquier hora."
+  },
+  {
+   "name": "Ocean City Life-Saving Station Museum",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Boardwalk at the Inlet",
+   "lat": 38.32552,
+   "lon": -75.0879,
+   "price": "$6 (kids 11 & under free)",
+   "blurb": "An 1891 life-saving station turned museum of local maritime and resort history. Winter hours are Saturday and Sunday, 10 a.m. to 1:30 p.m.",
+   "blurbEs": "Una estación de salvamento de 1891 convertida en museo de la historia marítima y turística local. En invierno abre sábados y domingos, de 10 a.m. a 1:30 p.m."
+  },
+  {
+   "name": "Northside Park",
+   "kind": "always",
+   "cuisine": "",
+   "area": "125th St, bayside",
+   "lat": 38.43203,
+   "lon": -75.05855,
+   "price": "Free",
+   "blurb": "A town park on the bay at 125th Street that hosts Winterfest of Lights in the evenings.",
+   "blurbEs": "Un parque municipal junto a la bahía en la calle 125 que por las noches alberga Winterfest of Lights."
+  },
+  {
+   "name": "Assateague Island National Seashore",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Assateague Island, south of Ocean City",
+   "lat": 38.08333,
+   "lon": -75.20833,
+   "price": "$25 per vehicle (7 days)",
+   "blurb": "A barrier island park with beaches, marsh trails and wild horses, open year-round.",
+   "blurbEs": "Un parque en una isla de barrera con playas, senderos en la marisma y caballos salvajes, abierto todo el año."
+  },
+  {
+   "name": "Downtown Berlin",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Berlin, MD",
+   "lat": 38.3311,
+   "lon": -75.214,
+   "price": "Free",
+   "blurb": "A small historic town about 8 miles west of Ocean City, with shops and restaurants along Main Street.",
+   "blurbEs": "Un pequeño pueblo histórico a unas 8 millas al oeste de Ocean City, con tiendas y restaurantes a lo largo de Main Street."
+  }
+ ]
+}

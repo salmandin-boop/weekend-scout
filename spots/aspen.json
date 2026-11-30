@@ -1,0 +1,126 @@
+{
+ "city": "aspen",
+ "updated": "2026-11-30",
+ "source": "Coordinates from aspenchamber.org business-directory map markers and Wikipedia (Wheeler Opera House, Hotel Jerome, Aspen Mountain, Snowmass); hours/prices from aspenartmuseum.org, aspensnowmass.com",
+ "spots": [
+  {
+   "name": "Cache Cache",
+   "kind": "dinner",
+   "cuisine": "French-American bistro",
+   "area": "Mill Street",
+   "lat": 39.189651,
+   "lon": -106.820016
+  },
+  {
+   "name": "Bosq",
+   "kind": "dinner",
+   "cuisine": "New World (Mediterranean/Chinese influences)",
+   "area": "Mill Street",
+   "lat": 39.1885791,
+   "lon": -106.819798
+  },
+  {
+   "name": "Ellina",
+   "kind": "dinner",
+   "cuisine": "Restaurant",
+   "area": "Hyman Avenue",
+   "lat": 39.188912,
+   "lon": -106.8188
+  },
+  {
+   "name": "Clark's Oyster Bar",
+   "kind": "dinner",
+   "cuisine": "Seafood",
+   "area": "Hyman Avenue",
+   "lat": 39.1884749,
+   "lon": -106.8180912
+  },
+  {
+   "name": "The White House Tavern",
+   "kind": "lunch",
+   "cuisine": "Sandwiches",
+   "area": "Hopkins Avenue",
+   "lat": 39.19011,
+   "lon": -106.820559
+  },
+  {
+   "name": "Aspen Brewing Company",
+   "kind": "lunch",
+   "cuisine": "Brewpub pizza",
+   "area": "Galena Street",
+   "lat": 39.189873,
+   "lon": -106.818433
+  },
+  {
+   "name": "Hooch Craft Cocktail Bar",
+   "kind": "drinks",
+   "cuisine": "Craft cocktails",
+   "area": "Hopkins Avenue",
+   "lat": 39.1899232,
+   "lon": -106.8205801
+  },
+  {
+   "name": "J-Bar",
+   "kind": "drinks",
+   "cuisine": "Historic hotel bar",
+   "area": "Hotel Jerome, Main Street",
+   "lat": 39.190808,
+   "lon": -106.819787
+  },
+  {
+   "name": "Aspen Art Museum",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Hyman Avenue",
+   "lat": 39.188232,
+   "lon": -106.816603,
+   "price": "Free",
+   "blurb": "Free contemporary art museum downtown, open Tuesday to Sunday, 10 AM to 6 PM.",
+   "blurbEs": "Museo de arte contemporáneo gratuito en el centro; abre de martes a domingo, de 10 AM a 6 PM."
+  },
+  {
+   "name": "Silver Queen Gondola, Aspen Mountain",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Gondola Plaza",
+   "lat": 39.18639,
+   "lon": -106.81861,
+   "price": "Check details",
+   "blurb": "The gondola rises straight from downtown to the 11,212-foot summit, where the Sundeck serves lunch and après.",
+   "blurbEs": "La góndola sube directamente desde el centro hasta la cima a 11,212 pies, donde el Sundeck sirve almuerzo y après."
+  },
+  {
+   "name": "Wheeler Opera House",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Hyman Avenue",
+   "lat": 39.18917,
+   "lon": -106.81972,
+   "price": "Free to view; shows ticketed",
+   "blurb": "Aspen's historic opera house, a downtown landmark hosting concerts, films and comedy.",
+   "blurbEs": "La histórica ópera de Aspen, un emblema del centro con conciertos, cine y comedia."
+  },
+  {
+   "name": "Hotel Jerome",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Main Street",
+   "lat": 39.19083,
+   "lon": -106.81917,
+   "price": "Free to visit",
+   "blurb": "The historic downtown hotel; stop into the lobby and its J-Bar for a taste of old Aspen.",
+   "blurbEs": "El histórico hotel del centro; entra al vestíbulo y al J-Bar para conocer el Aspen de antaño."
+  },
+  {
+   "name": "Snowmass",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Snowmass Village",
+   "lat": 39.1956,
+   "lon": -106.9513,
+   "price": "Lift tickets",
+   "blurb": "Aspen Snowmass's largest mountain, open for the season since Nov. 26.",
+   "blurbEs": "La montaña más grande de Aspen Snowmass, abierta desde el 26 de noviembre."
+  }
+ ]
+}

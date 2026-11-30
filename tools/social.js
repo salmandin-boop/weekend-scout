@@ -72,7 +72,7 @@ const TICKET = '<svg class="t" viewBox="0 0 512 512"><path fill="#e2591b" d="M12
         <div class="foot"><span class="n">${i + 1} / ${plans.length}</span><span>weekendscout.app</span></div>`); });
       sl.push(`<div class="k">Weekend Scout</div><h1>Plan your date in one tap</h1>
         <div class="d">Date night plans with dinner nearby, times and tickets. Free, no sign-up.</div>${TICKET}
-        <ul><li>weekendscout.app</li><li>Link in bio</li></ul><div class="foot"><span>210 US cities</span><span>${esc(tagOf(c))}</span></div>`);
+        <ul><li>weekendscout.app</li><li>Link in bio</li></ul><div class="foot"><span>220 US cities</span><span>${esc(tagOf(c))}</span></div>`);
       for (let i = 0; i < sl.length; i++) { await p.setContent(`<style>${CSS}</style>${sl[i]}`); await p.waitForTimeout(120); await p.screenshot({ path: path.join(dir, String(i + 1).padStart(2, '0') + '.jpg'), type: 'jpeg', quality: 88 }); }
       const nm = c.name.replace(/[^A-Za-z]/g, '');
       fs.writeFileSync(path.join(dir, 'caption.txt'), `Date night in ${c.name} this weekend 💘\n\n` + plans.map((p, i) => `${i + 1}. Dinner at ${p.din.name}, then ${p.e.title} (${DN[p.day]})${p.dr ? `, nightcap at ${p.dr.name}` : ''}`).join('\n') +
@@ -92,7 +92,7 @@ const TICKET = '<svg class="t" viewBox="0 0 512 512"><path fill="#e2591b" d="M12
         <div class="foot"><span class="n">${i + 1} / ${up.length}</span><span>weekendscout.app</span></div>`));
       sl.push(`<div class="k">Weekend Scout</div><h1>Plus this weekend's picks every Wednesday</h1>
         <div class="d">Times, tickets, directions and free things to do. Free, no sign-up.</div>${TICKET}
-        <ul><li>weekendscout.app</li><li>Link in bio</li></ul><div class="foot"><span>210 US cities</span><span>${esc(tagOf(c))}</span></div>`);
+        <ul><li>weekendscout.app</li><li>Link in bio</li></ul><div class="foot"><span>220 US cities</span><span>${esc(tagOf(c))}</span></div>`);
       for (let i = 0; i < sl.length; i++) { await p.setContent(`<style>${CSS}</style>${sl[i]}`); await p.waitForTimeout(120); await p.screenshot({ path: path.join(dir, String(i + 1).padStart(2, '0') + '.jpg'), type: 'jpeg', quality: 88 }); }
       const md = iso => { const [, m, dd] = iso.split('-').map(Number); return `${MON[m - 1]} ${dd}`; };
       fs.writeFileSync(path.join(dir, 'caption.txt'), `Coming up in ${c.name} 📅\n\n` + up.map(u => `• ${u.title}: ${md(u.date)}${u.venue ? ` at ${u.venue}` : ''}`).join('\n') +

@@ -1,0 +1,107 @@
+{
+ "city": "hyannis",
+ "updated": "2026-11-30",
+ "source": "Hyannis Area Chamber member listings (business.hyannis.com, map-embed coordinates) and restaurant websites for hours; Wikipedia (JFK Hyannis Museum, Falmouth Village Green), HMDB (Hyannis Village Green), marinas.com (Bismore Park)",
+ "spots": [
+  {
+   "name": "Alberto's Ristorante",
+   "kind": "dinner",
+   "cuisine": "Italian",
+   "area": "Main St",
+   "lat": 41.6533793,
+   "lon": -70.2829765
+  },
+  {
+   "name": "Black Cat Tavern",
+   "kind": "dinner",
+   "cuisine": "Seafood & American tavern",
+   "area": "Ocean St, harborfront",
+   "lat": 41.6493136,
+   "lon": -70.2801267
+  },
+  {
+   "name": "Tap City Grille",
+   "kind": "dinner",
+   "cuisine": "American, wood-fired pizza, craft beer",
+   "area": "Main St",
+   "lat": 41.64999,
+   "lon": -70.290168
+  },
+  {
+   "name": "Pizza Barbone",
+   "kind": "lunch",
+   "cuisine": "Wood-fired Neapolitan pizza",
+   "area": "Main St",
+   "lat": 41.6526778,
+   "lon": -70.2841908
+  },
+  {
+   "name": "Colombo's Cafe & Pastries",
+   "kind": "lunch",
+   "cuisine": "Cafe & bakery",
+   "area": "Main St",
+   "lat": 41.651108,
+   "lon": -70.289283
+  },
+  {
+   "name": "emBargo",
+   "kind": "drinks",
+   "cuisine": "Tapas, raw bar & cocktails",
+   "area": "Main St",
+   "lat": 41.651393,
+   "lon": -70.286013
+  },
+  {
+   "name": "The Auld Triangle Irish Pub",
+   "kind": "drinks",
+   "cuisine": "Irish pub",
+   "area": "Main St",
+   "lat": 41.652745,
+   "lon": -70.284825
+  },
+  {
+   "name": "John F. Kennedy Hyannis Museum",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Main St",
+   "lat": 41.6523,
+   "lon": -70.284176,
+   "price": "$14",
+   "blurb": "A museum on Main Street about President Kennedy and his family's ties to Hyannis. Open 10 am to 6 pm Dec 3–6 and 10–12; adults $14, youth $8.",
+   "blurbEs": "Un museo en Main Street sobre el presidente Kennedy y los lazos de su familia con Hyannis. Abre de 10 am a 6 pm del 3 al 6 y del 10 al 12 de diciembre; adultos $14, jóvenes $8."
+  },
+  {
+   "name": "Hyannis Village Green",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Main St",
+   "lat": 41.652607,
+   "lon": -70.283241,
+   "price": "Free",
+   "blurb": "The downtown green on Main Street, site of the holiday lighting and markets, with historical markers.",
+   "blurbEs": "El parque del centro en Main Street, donde se hacen el encendido navideño y los mercados, con placas históricas."
+  },
+  {
+   "name": "Bismore Park & Hyannis Harbor",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Ocean St",
+   "lat": 41.64946,
+   "lon": -70.27932,
+   "price": "Free",
+   "blurb": "A harborfront park on Ocean Street with views of the inner harbor and ferry traffic, a short walk from Main Street.",
+   "blurbEs": "Un parque frente al puerto en Ocean Street con vistas al puerto interior y al ir y venir de los ferris, a poca distancia de Main Street."
+  },
+  {
+   "name": "Falmouth Village Green",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Falmouth (about 20 mi west)",
+   "lat": 41.55167,
+   "lon": -70.62278,
+   "price": "Free",
+   "blurb": "The historic village green at the center of Falmouth, about 20 miles west of Hyannis; the town tree is lit here during Falmouth Holidays by the Sea.",
+   "blurbEs": "El histórico parque central de Falmouth, a unas 20 millas al oeste de Hyannis; aquí se enciende el árbol del pueblo durante Falmouth Holidays by the Sea."
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "city": "fredericksburg-tx",
+ "updated": "2026-11-30",
+ "source": "Coordinates from Wanderlog place pages (Google Maps links), Mapcarta/OSM, Wikipedia and deutsche-im-ausland.org; hours/prices from pacificwarmuseum.org, pioneermuseum.org, tpwd.texas.gov, luckenbachtexas.com, visitfredericksburgtx.com",
+ "spots": [
+  {
+   "name": "Otto's German Bistro",
+   "kind": "dinner",
+   "cuisine": "German",
+   "area": "Downtown (E Austin St)",
+   "lat": 30.273005,
+   "lon": -98.866509
+  },
+  {
+   "name": "Der Lindenbaum",
+   "kind": "dinner",
+   "cuisine": "German",
+   "area": "Main Street",
+   "lat": 30.272464,
+   "lon": -98.868087
+  },
+  {
+   "name": "Vaudeville",
+   "kind": "dinner",
+   "cuisine": "French-inspired bistro",
+   "area": "Main Street",
+   "lat": 30.273522,
+   "lon": -98.869564
+  },
+  {
+   "name": "Hill & Vine",
+   "kind": "dinner",
+   "cuisine": "American farm-to-table",
+   "area": "Downtown (S Adams St)",
+   "lat": 30.273327,
+   "lon": -98.874316
+  },
+  {
+   "name": "Old German Bakery & Restaurant",
+   "kind": "lunch",
+   "cuisine": "German breakfast & lunch",
+   "area": "W Main Street",
+   "lat": 30.276718,
+   "lon": -98.874834
+  },
+  {
+   "name": "Hondo's On Main",
+   "kind": "lunch",
+   "cuisine": "Burgers & Tex-Mex",
+   "area": "W Main Street",
+   "lat": 30.278148,
+   "lon": -98.876132
+  },
+  {
+   "name": "Lincoln Street Wine and Cigar Bar",
+   "kind": "drinks",
+   "cuisine": "Wine bar",
+   "area": "Downtown (S Lincoln St)",
+   "lat": 30.271619,
+   "lon": -98.869651
+  },
+  {
+   "name": "78624 The Bar",
+   "kind": "drinks",
+   "cuisine": "Piano bar & lounge",
+   "area": "Main Street",
+   "lat": 30.273174,
+   "lon": -98.869977
+  },
+  {
+   "name": "National Museum of the Pacific War",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Downtown",
+   "lat": 30.2726,
+   "lon": -98.8675,
+   "price": "$26 (9 & under free)",
+   "blurb": "A large, well-regarded museum on the war in the Pacific, open Wednesday to Monday, 9 a.m. to 5 p.m.",
+   "blurbEs": "Un museo grande y muy valorado sobre la guerra del Pacífico, abierto de miércoles a lunes, de 9 a.m. a 5 p.m."
+  },
+  {
+   "name": "Marktplatz",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Downtown",
+   "lat": 30.27627,
+   "lon": -98.87264,
+   "price": "Free",
+   "blurb": "The town square with the Community Christmas Tree, German Christmas Pyramid and nightly holiday light show in season.",
+   "blurbEs": "La plaza del pueblo con el Community Christmas Tree, la pirámide navideña alemana y el espectáculo de luces cada noche en temporada."
+  },
+  {
+   "name": "Vereins Kirche Museum",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Marktplatz",
+   "lat": 30.27627,
+   "lon": -98.87261,
+   "price": "$5",
+   "blurb": "A replica of the town's 1847 octagonal church on Marktplatz, now a small history museum open Monday to Saturday.",
+   "blurbEs": "Una réplica de la iglesia octogonal de 1847 en Marktplatz, hoy un pequeño museo de historia abierto de lunes a sábado."
+  },
+  {
+   "name": "Enchanted Rock State Natural Area",
+   "kind": "always",
+   "cuisine": "",
+   "area": "18 mi north of town",
+   "lat": 30.5065789,
+   "lon": -98.8189305,
+   "price": "$8 (12 & under free)",
+   "blurb": "A huge pink granite dome with a short, steep summit trail. Reserve a day pass ahead, since the park fills up on weekends.",
+   "blurbEs": "Un enorme domo de granito rosado con un sendero corto y empinado a la cima. Reserva el pase de día con anticipación, porque el parque se llena los fines de semana."
+  },
+  {
+   "name": "Luckenbach Texas",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Luckenbach (11 mi southeast)",
+   "lat": 30.17876,
+   "lon": -98.75608,
+   "price": "Check details",
+   "blurb": "The tiny Hill Country hamlet with a general store, bar and dance hall, known for daily live music. Open 9 a.m. to 10 p.m. on Fridays and Saturdays.",
+   "blurbEs": "La pequeña aldea de Hill Country con tienda general, bar y salón de baile, conocida por su música en vivo todos los días. Abre de 9 a.m. a 10 p.m. los viernes y sábados."
+  },
+  {
+   "name": "Lyndon B. Johnson State Park & Historic Site",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Stonewall (15 mi east)",
+   "lat": 30.2375,
+   "lon": -98.62611,
+   "price": "Free",
+   "blurb": "A state park along the Pedernales River with the Sauer-Beckmann Living History Farm, a working 1900s farmstead.",
+   "blurbEs": "Un parque estatal a orillas del río Pedernales con la Sauer-Beckmann Living History Farm, una granja que funciona como en los años 1900."
+  }
+ ]
+}

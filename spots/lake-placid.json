@@ -1,0 +1,115 @@
+{
+ "city": "lake-placid",
+ "updated": "2026-11-30",
+ "source": "Wanderlog place pages (hours, ratings, Google Maps coordinates), lakeplacid.com, Wikipedia (John Brown Farm, Herb Brooks Arena), ORDA Olympic Museum page (2025 admission prices)",
+ "spots": [
+  {
+   "name": "Lisa G's",
+   "kind": "dinner",
+   "cuisine": "American bistro & bar",
+   "area": "Sentinel Rd",
+   "lat": 44.277584,
+   "lon": -73.982356
+  },
+  {
+   "name": "Smoke Signals",
+   "kind": "dinner",
+   "cuisine": "BBQ / American",
+   "area": "Main St",
+   "lat": 44.288528,
+   "lon": -73.98512
+  },
+  {
+   "name": "The View at Mirror Lake Inn",
+   "kind": "dinner",
+   "cuisine": "Fine dining, New American",
+   "area": "Mirror Lake Dr",
+   "lat": 44.293857,
+   "lon": -73.982793
+  },
+  {
+   "name": "Big Slide Brewery & Public House",
+   "kind": "dinner",
+   "cuisine": "Brewpub, pizza, gastropub",
+   "area": "Cascade Rd",
+   "lat": 44.266074,
+   "lon": -73.970094
+  },
+  {
+   "name": "Big Mountain Deli & Crêperie",
+   "kind": "lunch",
+   "cuisine": "Deli, sandwiches, crêpes",
+   "area": "Main St",
+   "lat": 44.289022,
+   "lon": -73.985101
+  },
+  {
+   "name": "Lake Placid Pub & Brewery",
+   "kind": "lunch",
+   "cuisine": "Brewpub, pizza, American",
+   "area": "Mirror Lake Dr",
+   "lat": 44.282985,
+   "lon": -73.981328
+  },
+  {
+   "name": "Top of the Park",
+   "kind": "drinks",
+   "cuisine": "Cocktails & small plates",
+   "area": "Main St",
+   "lat": 44.291402,
+   "lon": -73.984672
+  },
+  {
+   "name": "The Cottage at Mirror Lake Inn",
+   "kind": "drinks",
+   "cuisine": "Lakeside bar, American",
+   "area": "Mirror Lake Dr",
+   "lat": 44.293249,
+   "lon": -73.983237
+  },
+  {
+   "name": "Lake Placid Olympic Museum",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Olympic Center, Main St",
+   "lat": 44.28333,
+   "lon": -73.98556,
+   "price": "$15",
+   "blurb": "Exhibits on the 1932 and 1980 Winter Olympics inside the Olympic Center, home of the Miracle on Ice rink. Open daily 10 am to 5 pm.",
+   "blurbEs": "Exhibiciones sobre los Juegos Olímpicos de Invierno de 1932 y 1980 dentro del Olympic Center, sede de la pista del Milagro sobre Hielo. Abre a diario de 10 am a 5 pm."
+  },
+  {
+   "name": "Mirror Lake & Public Beach",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Parkside Dr",
+   "lat": 44.28416,
+   "lon": -73.982341,
+   "price": "Free",
+   "blurb": "The lake right behind Main Street, with a public beach on Parkside Drive.",
+   "blurbEs": "El lago justo detrás de Main Street, con una playa pública en Parkside Drive."
+  },
+  {
+   "name": "Brewster Peninsula Nature Trails",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Peninsula Trails",
+   "lat": 44.298761,
+   "lon": -73.994611,
+   "price": "Free",
+   "blurb": "Wooded trails on a peninsula of Lake Placid, open all day, a short drive from downtown.",
+   "blurbEs": "Senderos boscosos en una península del lago Lake Placid, abiertos todo el día, a pocos minutos en auto del centro."
+  },
+  {
+   "name": "John Brown Farm State Historic Site",
+   "kind": "always",
+   "cuisine": "",
+   "area": "John Brown Rd, North Elba",
+   "lat": 44.252,
+   "lon": -73.9714,
+   "price": "Free",
+   "blurb": "The farm and grave site of abolitionist John Brown, about 3 miles southeast of town. The grounds are open year-round; house tours are offered in warmer months.",
+   "blurbEs": "La granja y la tumba del abolicionista John Brown, a unas 3 millas al sureste del pueblo. Los terrenos abren todo el año; las visitas a la casa se ofrecen en los meses cálidos."
+  }
+ ]
+}

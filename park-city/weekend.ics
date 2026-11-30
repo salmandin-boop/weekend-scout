@@ -1,0 +1,271 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Weekend Scout//weekendscout.app//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Weekend Scout · Park City
+X-WR-CALDESC:Hand-checked weekend picks in Park City, updated every Wednesday
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:park-city-yonder-mountain-string-band-egyptian-2026-fri-0@weekendscout.app
+DTSTAMP:20261130T230450Z
+DTSTART:20261205T030000Z
+DTEND:20261205T050000Z
+SUMMARY:Yonder Mountain String Band
+LOCATION:Egyptian Theatre\, 328 Main St\, Park City\, UT 84060
+DESCRIPTION:The jamgrass band plays a multi-night run at the historic Main
+  Street theater. All ages\; prices rise $5 half an hour before showtime. F
+ rom $50. Details: https://weekendscout.app/e/park-city/yonder-mountain-str
+ ing-band-egyptian-2026/
+URL:https://weekendscout.app/e/park-city/yonder-mountain-string-band-egyptian-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:park-city-yonder-mountain-string-band-egyptian-2026-sat-0@weekendscout.app
+DTSTAMP:20261130T230450Z
+DTSTART:20261206T030000Z
+DTEND:20261206T050000Z
+SUMMARY:Yonder Mountain String Band
+LOCATION:Egyptian Theatre\, 328 Main St\, Park City\, UT 84060
+DESCRIPTION:The jamgrass band plays a multi-night run at the historic Main
+  Street theater. All ages\; prices rise $5 half an hour before showtime. F
+ rom $50. Details: https://weekendscout.app/e/park-city/yonder-mountain-str
+ ing-band-egyptian-2026/
+URL:https://weekendscout.app/e/park-city/yonder-mountain-string-band-egyptian-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:park-city-yonder-mountain-string-band-egyptian-2026-sun-0@weekendscout.app
+DTSTAMP:20261130T230450Z
+DTSTART:20261207T000000Z
+DTEND:20261207T020000Z
+SUMMARY:Yonder Mountain String Band
+LOCATION:Egyptian Theatre\, 328 Main St\, Park City\, UT 84060
+DESCRIPTION:The jamgrass band plays a multi-night run at the historic Main
+  Street theater. All ages\; prices rise $5 half an hour before showtime. F
+ rom $50. Details: https://weekendscout.app/e/park-city/yonder-mountain-str
+ ing-band-egyptian-2026/
+URL:https://weekendscout.app/e/park-city/yonder-mountain-string-band-egyptian-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:park-city-corey-obrien-comedy-bar-downstairs-2026-fri-0@weekendscout.app
+DTSTAMP:20261130T230450Z
+DTSTART:20261205T020000Z
+DTEND:20261205T031500Z
+SUMMARY:Corey O'Brien: Red Tour
+LOCATION:The Comedy Bar at Downstairs\, 625 Main St\, Park City\, UT 84060
+DESCRIPTION:Political stand-up aimed at getting the left and the right lau
+ ghing in the same room. Doors at 6 PM\; the show runs about 75 minutes wit
+ h first-come seating. From $33.98. Details: https://weekendscout.app/e/par
+ k-city/corey-obrien-comedy-bar-downstairs-2026/
+URL:https://weekendscout.app/e/park-city/corey-obrien-comedy-bar-downstairs-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:park-city-santa-pub-crawl-park-city-2026-sat-0@weekendscout.app
+DTSTAMP:20261130T230450Z
+DTSTART:20261206T010000Z
+DTEND:20261206T030000Z
+SUMMARY:Santa Pub Crawl
+LOCATION:Main Street bars (starts at Butcher's Chop House)\, 751 Main St\,
+  Park City\, UT 84060
+DESCRIPTION:Bars along Main Street host a Santa-suit crawl that collects n
+ ew\, unwrapped toys for Operation Hope. It starts at Butcher's Chop House 
+ and ends with a 9 PM closing party at PREMIERE Park City. Free with a toy 
+ ($15 without). Details: https://weekendscout.app/e/park-city/santa-pub-cra
+ wl-park-city-2026/
+URL:https://weekendscout.app/e/park-city/santa-pub-crawl-park-city-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:park-city-snow-globe-stroll-main-street-2026-fri-0@weekendscout.app
+DTSTAMP:20261130T230450Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+TRANSP:TRANSPARENT
+SUMMARY:Snow Globe Stroll
+LOCATION:Historic Main Street\, Main St\, Park City\, UT 84060
+DESCRIPTION:Eight life-sized snow globes by Utah artists line Historic Mai
+ n Street\, each with a light element for this year's "Holiday Lights" them
+ e. They are lit day and night\, and you can scan each plaque to meet the a
+ rtist. Free. Details: https://weekendscout.app/e/park-city/snow-globe-stro
+ ll-main-street-2026/
+URL:https://weekendscout.app/e/park-city/snow-globe-stroll-main-street-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:park-city-snow-globe-stroll-main-street-2026-sat-0@weekendscout.app
+DTSTAMP:20261130T230450Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+TRANSP:TRANSPARENT
+SUMMARY:Snow Globe Stroll
+LOCATION:Historic Main Street\, Main St\, Park City\, UT 84060
+DESCRIPTION:Eight life-sized snow globes by Utah artists line Historic Mai
+ n Street\, each with a light element for this year's "Holiday Lights" them
+ e. They are lit day and night\, and you can scan each plaque to meet the a
+ rtist. Free. Details: https://weekendscout.app/e/park-city/snow-globe-stro
+ ll-main-street-2026/
+URL:https://weekendscout.app/e/park-city/snow-globe-stroll-main-street-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:park-city-snow-globe-stroll-main-street-2026-sun-0@weekendscout.app
+DTSTAMP:20261130T230450Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+TRANSP:TRANSPARENT
+SUMMARY:Snow Globe Stroll
+LOCATION:Historic Main Street\, Main St\, Park City\, UT 84060
+DESCRIPTION:Eight life-sized snow globes by Utah artists line Historic Mai
+ n Street\, each with a light element for this year's "Holiday Lights" them
+ e. They are lit day and night\, and you can scan each plaque to meet the a
+ rtist. Free. Details: https://weekendscout.app/e/park-city/snow-globe-stro
+ ll-main-street-2026/
+URL:https://weekendscout.app/e/park-city/snow-globe-stroll-main-street-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:park-city-deer-valley-opening-day-2026-sat-0@weekendscout.app
+DTSTAMP:20261130T230450Z
+DTSTART:20261205T160000Z
+DTEND:20261205T180000Z
+SUMMARY:Deer Valley Public Opening Day
+LOCATION:Deer Valley Resort\, 2250 Deer Valley Dr S\, Park City\, UT 84060
+DESCRIPTION:Deer Valley opens to the public at 9 AM Saturday on Birdseye\,
+  Silver Link and Success\, served by the Carpenter\, Homestake and Sterlin
+ g lifts. Friday is a passholder-only day\; more terrain opens through Dece
+ mber as conditions allow. Lift tickets. Details: https://weekendscout.app/
+ e/park-city/deer-valley-opening-day-2026/
+URL:https://weekendscout.app/e/park-city/deer-valley-opening-day-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:park-city-deer-valley-opening-day-2026-sun-0@weekendscout.app
+DTSTAMP:20261130T230450Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+TRANSP:TRANSPARENT
+SUMMARY:Deer Valley Public Opening Day
+LOCATION:Deer Valley Resort\, 2250 Deer Valley Dr S\, Park City\, UT 84060
+DESCRIPTION:Deer Valley opens to the public at 9 AM Saturday on Birdseye\,
+  Silver Link and Success\, served by the Carpenter\, Homestake and Sterlin
+ g lifts. Friday is a passholder-only day\; more terrain opens through Dece
+ mber as conditions allow. Lift tickets. Details: https://weekendscout.app/
+ e/park-city/deer-valley-opening-day-2026/
+URL:https://weekendscout.app/e/park-city/deer-valley-opening-day-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:park-city-apres-at-the-airstream-canyons-2026-fri-0@weekendscout.app
+DTSTAMP:20261130T230450Z
+DTSTART:20261204T210000Z
+DTEND:20261205T000000Z
+SUMMARY:Après at the Airstream
+LOCATION:The Forum (by Umbrella Bar)\, Canyons Village\, Canyons Village\,
+  Park City\, UT 84098
+DESCRIPTION:A pop-up après spot in Canyons Village with DJ sets plus food
+  and drink from a vintage Airstream. Hours are listed as 2–5 PM and may 
+ change. Check details. Details: https://weekendscout.app/e/park-city/apres
+ -at-the-airstream-canyons-2026/
+URL:https://weekendscout.app/e/park-city/apres-at-the-airstream-canyons-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:park-city-apres-at-the-airstream-canyons-2026-sat-0@weekendscout.app
+DTSTAMP:20261130T230450Z
+DTSTART:20261205T210000Z
+DTEND:20261206T000000Z
+SUMMARY:Après at the Airstream
+LOCATION:The Forum (by Umbrella Bar)\, Canyons Village\, Canyons Village\,
+  Park City\, UT 84098
+DESCRIPTION:A pop-up après spot in Canyons Village with DJ sets plus food
+  and drink from a vintage Airstream. Hours are listed as 2–5 PM and may 
+ change. Check details. Details: https://weekendscout.app/e/park-city/apres
+ -at-the-airstream-canyons-2026/
+URL:https://weekendscout.app/e/park-city/apres-at-the-airstream-canyons-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:park-city-apres-at-the-airstream-canyons-2026-sun-0@weekendscout.app
+DTSTAMP:20261130T230450Z
+DTSTART:20261206T210000Z
+DTEND:20261207T000000Z
+SUMMARY:Après at the Airstream
+LOCATION:The Forum (by Umbrella Bar)\, Canyons Village\, Canyons Village\,
+  Park City\, UT 84098
+DESCRIPTION:A pop-up après spot in Canyons Village with DJ sets plus food
+  and drink from a vintage Airstream. Hours are listed as 2–5 PM and may 
+ change. Check details. Details: https://weekendscout.app/e/park-city/apres
+ -at-the-airstream-canyons-2026/
+URL:https://weekendscout.app/e/park-city/apres-at-the-airstream-canyons-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:park-city-gondola-art-stroll-canyons-village-2026-fri-0@weekendscout.app
+DTSTAMP:20261130T230450Z
+DTSTART:20261204T150000Z
+DTEND:20261205T050000Z
+SUMMARY:Gondola Art Stroll
+LOCATION:Canyons Village\, Canyons Village\, Park City\, UT 84098
+DESCRIPTION:Six art installations by Utah artists sit inside retired Red P
+ ine gondola cabins around Canyons Village\, each with hidden items to find
+ . Open daily 8 AM to 10 PM. Free. Details: https://weekendscout.app/e/park
+ -city/gondola-art-stroll-canyons-village-2026/
+URL:https://weekendscout.app/e/park-city/gondola-art-stroll-canyons-village-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:park-city-gondola-art-stroll-canyons-village-2026-sat-0@weekendscout.app
+DTSTAMP:20261130T230450Z
+DTSTART:20261205T150000Z
+DTEND:20261206T050000Z
+SUMMARY:Gondola Art Stroll
+LOCATION:Canyons Village\, Canyons Village\, Park City\, UT 84098
+DESCRIPTION:Six art installations by Utah artists sit inside retired Red P
+ ine gondola cabins around Canyons Village\, each with hidden items to find
+ . Open daily 8 AM to 10 PM. Free. Details: https://weekendscout.app/e/park
+ -city/gondola-art-stroll-canyons-village-2026/
+URL:https://weekendscout.app/e/park-city/gondola-art-stroll-canyons-village-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:park-city-gondola-art-stroll-canyons-village-2026-sun-0@weekendscout.app
+DTSTAMP:20261130T230450Z
+DTSTART:20261206T150000Z
+DTEND:20261207T050000Z
+SUMMARY:Gondola Art Stroll
+LOCATION:Canyons Village\, Canyons Village\, Park City\, UT 84098
+DESCRIPTION:Six art installations by Utah artists sit inside retired Red P
+ ine gondola cabins around Canyons Village\, each with hidden items to find
+ . Open daily 8 AM to 10 PM. Free. Details: https://weekendscout.app/e/park
+ -city/gondola-art-stroll-canyons-village-2026/
+URL:https://weekendscout.app/e/park-city/gondola-art-stroll-canyons-village-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:park-city-park-city-museum-2026-fri-0@weekendscout.app
+DTSTAMP:20261130T230450Z
+DTSTART:20261204T170000Z
+DTEND:20261205T000000Z
+SUMMARY:Park City Museum
+LOCATION:Park City Museum\, 528 Main St\, Park City\, UT 84060
+DESCRIPTION:The town's history museum on Main Street covers its silver-min
+ ing and ski past. Open daily 10 AM–5 PM (last entry about 4:15)\; visito
+ rs 17 and under get in free. $15 adults\, kids free. Details: https://week
+ endscout.app/e/park-city/park-city-museum-2026/
+URL:https://weekendscout.app/e/park-city/park-city-museum-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:park-city-park-city-museum-2026-sat-0@weekendscout.app
+DTSTAMP:20261130T230450Z
+DTSTART:20261205T170000Z
+DTEND:20261206T000000Z
+SUMMARY:Park City Museum
+LOCATION:Park City Museum\, 528 Main St\, Park City\, UT 84060
+DESCRIPTION:The town's history museum on Main Street covers its silver-min
+ ing and ski past. Open daily 10 AM–5 PM (last entry about 4:15)\; visito
+ rs 17 and under get in free. $15 adults\, kids free. Details: https://week
+ endscout.app/e/park-city/park-city-museum-2026/
+URL:https://weekendscout.app/e/park-city/park-city-museum-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:park-city-park-city-museum-2026-sun-0@weekendscout.app
+DTSTAMP:20261130T230450Z
+DTSTART:20261206T170000Z
+DTEND:20261207T000000Z
+SUMMARY:Park City Museum
+LOCATION:Park City Museum\, 528 Main St\, Park City\, UT 84060
+DESCRIPTION:The town's history museum on Main Street covers its silver-min
+ ing and ski past. Open daily 10 AM–5 PM (last entry about 4:15)\; visito
+ rs 17 and under get in free. $15 adults\, kids free. Details: https://week
+ endscout.app/e/park-city/park-city-museum-2026/
+URL:https://weekendscout.app/e/park-city/park-city-museum-2026/
+END:VEVENT
+END:VCALENDAR

@@ -153,6 +153,8 @@ Cities 101–200 (Newark through Springfield IL) were added on Nov 25, 2026 for 
 
 Cities 201–210 (Scottsdale, Anaheim, Jersey City, Plano, Hoboken, Monterey, Napa, Sedona, Gatlinburg, Branson) were added on Nov 29–30, 2026 and are refreshed weekly by scheduled task group U.
 
+Cities 211–220 (Park City, Aspen, South Lake Tahoe, Lake Placid, Hyannis, Williamsburg, Fredericksburg TX, Ocean City MD, Breckenridge, Leavenworth) were added on Nov 30–Dec 1, 2026 and are refreshed weekly by scheduled task group V.
+
 ## First-open location prompt (v1.18.2, Nov 25, 2026)
 On a first visit with no saved city (and no `?city=` link), the app shows "Find what's on near you" with **Allow location** and **Choose my city instead**. Allowing location opens the nearest city within 100 miles and turns on "Nearest first"; if location is denied, unavailable, or the person is more than 100 miles from every city, the city list opens instead. If the browser already granted location it skips the prompt and opens the nearest city; if it was already denied it goes straight to the city list. It asks only once (`ws-loc-asked`). Location is used on the phone only, never sent or stored.
 

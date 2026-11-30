@@ -1,0 +1,126 @@
+{
+ "city": "williamsburg",
+ "updated": "2026-11-30",
+ "source": "Wanderlog place pages (address, hours, Google Maps coordinates) for restaurants and bars; Wikipedia, waterwayguide.com and aroundus.com for landmark coordinates; colonialwilliamsburg.org and jyfmuseums.org for admission and hours.",
+ "spots": [
+  {
+   "name": "Fat Canary",
+   "kind": "dinner",
+   "cuisine": "New American",
+   "area": "Merchants Square",
+   "lat": 37.270651,
+   "lon": -76.706112
+  },
+  {
+   "name": "Blue Talon Bistro",
+   "kind": "dinner",
+   "cuisine": "French bistro",
+   "area": "Prince George St, downtown",
+   "lat": 37.272039,
+   "lon": -76.70672
+  },
+  {
+   "name": "Cochon on 2nd",
+   "kind": "dinner",
+   "cuisine": "New American",
+   "area": "Second Street",
+   "lat": 37.273104,
+   "lon": -76.684489
+  },
+  {
+   "name": "Amber Ox Public House",
+   "kind": "dinner",
+   "cuisine": "Southern gastropub",
+   "area": "Prince George St, downtown",
+   "lat": 37.272807,
+   "lon": -76.708522
+  },
+  {
+   "name": "The Cheese Shop",
+   "kind": "lunch",
+   "cuisine": "Deli sandwiches",
+   "area": "Merchants Square",
+   "lat": 37.270699,
+   "lon": -76.706186
+  },
+  {
+   "name": "Berret's Seafood Restaurant and Taphouse Grill",
+   "kind": "lunch",
+   "cuisine": "Seafood",
+   "area": "Merchants Square",
+   "lat": 37.269825,
+   "lon": -76.706936
+  },
+  {
+   "name": "Copper Fox Distillery Williamsburg",
+   "kind": "drinks",
+   "cuisine": "Craft cocktails",
+   "area": "Capitol Landing Rd",
+   "lat": 37.281978,
+   "lon": -76.688794
+  },
+  {
+   "name": "Green Leafe Cafe",
+   "kind": "drinks",
+   "cuisine": "Wine and craft beer bar",
+   "area": "Scotland St, near William & Mary",
+   "lat": 37.274117,
+   "lon": -76.712547
+  },
+  {
+   "name": "Colonial Williamsburg Historic Area",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Historic Area",
+   "lat": 37.27425,
+   "lon": -76.702111,
+   "price": "$37.50 adult, $10 youth",
+   "blurb": "A day ticket covers guided sites, trade shops, gardens and performances across the restored 18th-century capital. In early December the buildings carry their holiday decorations.",
+   "blurbEs": "El boleto de un día incluye sitios con guía, talleres de oficios, jardines y presentaciones en la capital restaurada del siglo XVIII. A principios de diciembre los edificios lucen su decoración navideña."
+  },
+  {
+   "name": "Art Museums of Colonial Williamsburg",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Francis St, near Merchants Square",
+   "lat": 37.2686,
+   "lon": -76.7048,
+   "price": "Free",
+   "blurb": "The decorative arts and folk art museums share one building near Merchants Square, and admission is free.",
+   "blurbEs": "Los museos de artes decorativas y de arte popular comparten un edificio cerca de Merchants Square, y la entrada es gratis."
+  },
+  {
+   "name": "Jamestown Settlement",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Jamestown",
+   "lat": 37.22497,
+   "lon": -76.78449,
+   "price": "Paid admission (kids 5 & under free)",
+   "blurb": "A living-history museum about 17th-century Jamestown, next to Historic Jamestowne. It is open daily from 9 a.m. to 5 p.m.",
+   "blurbEs": "Un museo de historia viva sobre el Jamestown del siglo XVII, junto a Historic Jamestowne. Abre todos los días de 9 a.m. a 5 p.m."
+  },
+  {
+   "name": "Riverwalk Landing",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Yorktown waterfront",
+   "lat": 37.2393,
+   "lon": -76.5082,
+   "price": "Free",
+   "blurb": "A riverside promenade with shops and a beach on the York River, in Historic Yorktown.",
+   "blurbEs": "Un paseo junto al río York con tiendas y playa, en Historic Yorktown."
+  },
+  {
+   "name": "Yorktown Victory Monument",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Historic Yorktown",
+   "lat": 37.23333,
+   "lon": -76.50472,
+   "price": "Free",
+   "blurb": "The monument above the York River commemorates the 1781 American and French victory at Yorktown.",
+   "blurbEs": "El monumento sobre el río York conmemora la victoria estadounidense y francesa de 1781 en Yorktown."
+  }
+ ]
+}
