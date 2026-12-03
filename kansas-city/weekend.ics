@@ -8,311 +8,463 @@ X-WR-CALDESC:Hand-checked weekend picks in Kansas City, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:kansas-city-mayors-christmas-tree-lighting-fri-0@weekendscout.app
-DTSTAMP:20261203T011303Z
-DTSTART:20261128T000000Z
-DTEND:20261128T020000Z
-SUMMARY:Mayor's Christmas Tree Lighting Ceremony
-LOCATION:Crown Center Square\, 2425 Grand Blvd\, Kansas City\, MO 64108
-DESCRIPTION:Kansas City lights its 100-foot Mayor's Christmas Tree on Crow
- n Center Square\, with a youth Chorus KC performance\, remarks from Mayor 
- Lucas and a fireworks finale. Free. Details: https://weekendscout.app/e/ka
- nsas-city/mayors-christmas-tree-lighting/
-URL:https://weekendscout.app/e/kansas-city/mayors-christmas-tree-lighting/
+UID:kansas-city-kc-symphony-handels-messiah-fri-0@weekendscout.app
+DTSTAMP:20261203T013719Z
+DTSTART:20261205T010000Z
+DTEND:20261205T030000Z
+SUMMARY:Handel's Messiah
+LOCATION:Helzberg Hall\, Kauffman Center for the Performing Arts\, 1601 Br
+ oadway Blvd\, Kansas City\, MO 64108
+DESCRIPTION:The Kansas City Symphony and Symphony Chorus perform Handel's 
+ Messiah with guest conductor Jane Glover. Tickets. Details: https://weeken
+ dscout.app/e/kansas-city/kc-symphony-handels-messiah/
+URL:https://weekendscout.app/e/kansas-city/kc-symphony-handels-messiah/
 END:VEVENT
 BEGIN:VEVENT
-UID:kansas-city-kc-ballet-nutcracker-sat-0@weekendscout.app
-DTSTAMP:20261203T011303Z
-DTSTART:20261128T200000Z
-DTEND:20261128T220000Z
+UID:kansas-city-kc-symphony-handels-messiah-sat-0@weekendscout.app
+DTSTAMP:20261203T013719Z
+DTSTART:20261206T010000Z
+DTEND:20261206T030000Z
+SUMMARY:Handel's Messiah
+LOCATION:Helzberg Hall\, Kauffman Center for the Performing Arts\, 1601 Br
+ oadway Blvd\, Kansas City\, MO 64108
+DESCRIPTION:The Kansas City Symphony and Symphony Chorus perform Handel's 
+ Messiah with guest conductor Jane Glover. Tickets. Details: https://weeken
+ dscout.app/e/kansas-city/kc-symphony-handels-messiah/
+URL:https://weekendscout.app/e/kansas-city/kc-symphony-handels-messiah/
+END:VEVENT
+BEGIN:VEVENT
+UID:kansas-city-kc-symphony-handels-messiah-sun-0@weekendscout.app
+DTSTAMP:20261203T013719Z
+DTSTART:20261206T200000Z
+DTEND:20261206T220000Z
+SUMMARY:Handel's Messiah
+LOCATION:Helzberg Hall\, Kauffman Center for the Performing Arts\, 1601 Br
+ oadway Blvd\, Kansas City\, MO 64108
+DESCRIPTION:The Kansas City Symphony and Symphony Chorus perform Handel's 
+ Messiah with guest conductor Jane Glover. Tickets. Details: https://weeken
+ dscout.app/e/kansas-city/kc-symphony-handels-messiah/
+URL:https://weekendscout.app/e/kansas-city/kc-symphony-handels-messiah/
+END:VEVENT
+BEGIN:VEVENT
+UID:kansas-city-kc-ballet-nutcracker-fri-0@weekendscout.app
+DTSTAMP:20261203T013719Z
+DTSTART:20261205T013000Z
+DTEND:20261205T033000Z
 SUMMARY:The Nutcracker
 LOCATION:Muriel Kauffman Theatre\, Kauffman Center for the Performing Arts
  \, 1601 Broadway Blvd\, Kansas City\, MO 64108
-DESCRIPTION:Kansas City Ballet opens its holiday Nutcracker on Saturday\, 
- running through Christmas Eve. Adult and child tickets both start at $39. 
- From $39. Details: https://weekendscout.app/e/kansas-city/kc-ballet-nutcra
- cker/
+DESCRIPTION:Kansas City Ballet's holiday Nutcracker runs through Christmas
+  Eve\, with five shows this weekend. Adult and child tickets both start at
+  $39. From $39. Details: https://weekendscout.app/e/kansas-city/kc-ballet-
+ nutcracker/
+URL:https://weekendscout.app/e/kansas-city/kc-ballet-nutcracker/
+END:VEVENT
+BEGIN:VEVENT
+UID:kansas-city-kc-ballet-nutcracker-sat-0@weekendscout.app
+DTSTAMP:20261203T013719Z
+DTSTART:20261205T200000Z
+DTEND:20261205T220000Z
+SUMMARY:The Nutcracker
+LOCATION:Muriel Kauffman Theatre\, Kauffman Center for the Performing Arts
+ \, 1601 Broadway Blvd\, Kansas City\, MO 64108
+DESCRIPTION:Kansas City Ballet's holiday Nutcracker runs through Christmas
+  Eve\, with five shows this weekend. Adult and child tickets both start at
+  $39. From $39. Details: https://weekendscout.app/e/kansas-city/kc-ballet-
+ nutcracker/
 URL:https://weekendscout.app/e/kansas-city/kc-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:kansas-city-kc-ballet-nutcracker-sat-1@weekendscout.app
-DTSTAMP:20261203T011303Z
-DTSTART:20261129T013000Z
-DTEND:20261129T033000Z
+DTSTAMP:20261203T013719Z
+DTSTART:20261206T013000Z
+DTEND:20261206T033000Z
 SUMMARY:The Nutcracker
 LOCATION:Muriel Kauffman Theatre\, Kauffman Center for the Performing Arts
  \, 1601 Broadway Blvd\, Kansas City\, MO 64108
-DESCRIPTION:Kansas City Ballet opens its holiday Nutcracker on Saturday\, 
- running through Christmas Eve. Adult and child tickets both start at $39. 
- From $39. Details: https://weekendscout.app/e/kansas-city/kc-ballet-nutcra
- cker/
+DESCRIPTION:Kansas City Ballet's holiday Nutcracker runs through Christmas
+  Eve\, with five shows this weekend. Adult and child tickets both start at
+  $39. From $39. Details: https://weekendscout.app/e/kansas-city/kc-ballet-
+ nutcracker/
 URL:https://weekendscout.app/e/kansas-city/kc-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:kansas-city-kc-ballet-nutcracker-sun-0@weekendscout.app
-DTSTAMP:20261203T011303Z
-DTSTART:20261129T190000Z
-DTEND:20261129T210000Z
+DTSTAMP:20261203T013719Z
+DTSTART:20261206T190000Z
+DTEND:20261206T210000Z
 SUMMARY:The Nutcracker
 LOCATION:Muriel Kauffman Theatre\, Kauffman Center for the Performing Arts
  \, 1601 Broadway Blvd\, Kansas City\, MO 64108
-DESCRIPTION:Kansas City Ballet opens its holiday Nutcracker on Saturday\, 
- running through Christmas Eve. Adult and child tickets both start at $39. 
- From $39. Details: https://weekendscout.app/e/kansas-city/kc-ballet-nutcra
- cker/
+DESCRIPTION:Kansas City Ballet's holiday Nutcracker runs through Christmas
+  Eve\, with five shows this weekend. Adult and child tickets both start at
+  $39. From $39. Details: https://weekendscout.app/e/kansas-city/kc-ballet-
+ nutcracker/
 URL:https://weekendscout.app/e/kansas-city/kc-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:kansas-city-kc-ballet-nutcracker-sun-1@weekendscout.app
-DTSTAMP:20261203T011303Z
-DTSTART:20261129T233000Z
-DTEND:20261130T013000Z
+DTSTAMP:20261203T013719Z
+DTSTART:20261206T233000Z
+DTEND:20261207T013000Z
 SUMMARY:The Nutcracker
 LOCATION:Muriel Kauffman Theatre\, Kauffman Center for the Performing Arts
  \, 1601 Broadway Blvd\, Kansas City\, MO 64108
-DESCRIPTION:Kansas City Ballet opens its holiday Nutcracker on Saturday\, 
- running through Christmas Eve. Adult and child tickets both start at $39. 
- From $39. Details: https://weekendscout.app/e/kansas-city/kc-ballet-nutcra
- cker/
+DESCRIPTION:Kansas City Ballet's holiday Nutcracker runs through Christmas
+  Eve\, with five shows this weekend. Adult and child tickets both start at
+  $39. From $39. Details: https://weekendscout.app/e/kansas-city/kc-ballet-
+ nutcracker/
 URL:https://weekendscout.app/e/kansas-city/kc-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
-UID:kansas-city-kc-symphony-muppet-christmas-carol-fri-0@weekendscout.app
-DTSTAMP:20261203T011303Z
-DTSTART:20261128T010000Z
-DTEND:20261128T030000Z
-SUMMARY:The Muppet Christmas Carol in Concert
-LOCATION:Kauffman Center for the Performing Arts\, 1601 Broadway Blvd\, Ka
- nsas City\, MO 64108
-DESCRIPTION:The Kansas City Symphony plays the score live while The Muppet
-  Christmas Carol screens overhead\, conducted by Jason Seber. Tickets. Det
- ails: https://weekendscout.app/e/kansas-city/kc-symphony-muppet-christmas-
- carol/
-URL:https://weekendscout.app/e/kansas-city/kc-symphony-muppet-christmas-carol/
+UID:kansas-city-phantom-of-the-opera-music-hall-fri-0@weekendscout.app
+DTSTAMP:20261203T013719Z
+DTSTART:20261205T013000Z
+DTEND:20261205T033000Z
+SUMMARY:The Phantom of the Opera
+LOCATION:Music Hall Kansas City\, 301 W 13th St\, Kansas City\, MO 64105
+DESCRIPTION:The touring production of Andrew Lloyd Webber's musical plays 
+ Music Hall through Dec. 13. About 2 hours 45 minutes with one intermission
+ \; recommended for ages 8 and up. Tickets. Details: https://weekendscout.a
+ pp/e/kansas-city/phantom-of-the-opera-music-hall/
+URL:https://weekendscout.app/e/kansas-city/phantom-of-the-opera-music-hall/
 END:VEVENT
 BEGIN:VEVENT
-UID:kansas-city-kc-symphony-muppet-christmas-carol-sat-0@weekendscout.app
-DTSTAMP:20261203T011303Z
-DTSTART:20261128T190000Z
-DTEND:20261128T210000Z
-SUMMARY:The Muppet Christmas Carol in Concert
-LOCATION:Kauffman Center for the Performing Arts\, 1601 Broadway Blvd\, Ka
- nsas City\, MO 64108
-DESCRIPTION:The Kansas City Symphony plays the score live while The Muppet
-  Christmas Carol screens overhead\, conducted by Jason Seber. Tickets. Det
- ails: https://weekendscout.app/e/kansas-city/kc-symphony-muppet-christmas-
- carol/
-URL:https://weekendscout.app/e/kansas-city/kc-symphony-muppet-christmas-carol/
+UID:kansas-city-phantom-of-the-opera-music-hall-sat-0@weekendscout.app
+DTSTAMP:20261203T013719Z
+DTSTART:20261205T200000Z
+DTEND:20261205T220000Z
+SUMMARY:The Phantom of the Opera
+LOCATION:Music Hall Kansas City\, 301 W 13th St\, Kansas City\, MO 64105
+DESCRIPTION:The touring production of Andrew Lloyd Webber's musical plays 
+ Music Hall through Dec. 13. About 2 hours 45 minutes with one intermission
+ \; recommended for ages 8 and up. Tickets. Details: https://weekendscout.a
+ pp/e/kansas-city/phantom-of-the-opera-music-hall/
+URL:https://weekendscout.app/e/kansas-city/phantom-of-the-opera-music-hall/
 END:VEVENT
 BEGIN:VEVENT
-UID:kansas-city-kc-symphony-muppet-christmas-carol-sat-1@weekendscout.app
-DTSTAMP:20261203T011303Z
-DTSTART:20261129T010000Z
-DTEND:20261129T030000Z
-SUMMARY:The Muppet Christmas Carol in Concert
-LOCATION:Kauffman Center for the Performing Arts\, 1601 Broadway Blvd\, Ka
- nsas City\, MO 64108
-DESCRIPTION:The Kansas City Symphony plays the score live while The Muppet
-  Christmas Carol screens overhead\, conducted by Jason Seber. Tickets. Det
- ails: https://weekendscout.app/e/kansas-city/kc-symphony-muppet-christmas-
- carol/
-URL:https://weekendscout.app/e/kansas-city/kc-symphony-muppet-christmas-carol/
+UID:kansas-city-phantom-of-the-opera-music-hall-sat-1@weekendscout.app
+DTSTAMP:20261203T013719Z
+DTSTART:20261206T013000Z
+DTEND:20261206T033000Z
+SUMMARY:The Phantom of the Opera
+LOCATION:Music Hall Kansas City\, 301 W 13th St\, Kansas City\, MO 64105
+DESCRIPTION:The touring production of Andrew Lloyd Webber's musical plays 
+ Music Hall through Dec. 13. About 2 hours 45 minutes with one intermission
+ \; recommended for ages 8 and up. Tickets. Details: https://weekendscout.a
+ pp/e/kansas-city/phantom-of-the-opera-music-hall/
+URL:https://weekendscout.app/e/kansas-city/phantom-of-the-opera-music-hall/
 END:VEVENT
 BEGIN:VEVENT
-UID:kansas-city-kc-symphony-muppet-christmas-carol-sun-0@weekendscout.app
-DTSTAMP:20261203T011303Z
-DTSTART:20261129T200000Z
-DTEND:20261129T220000Z
-SUMMARY:The Muppet Christmas Carol in Concert
-LOCATION:Kauffman Center for the Performing Arts\, 1601 Broadway Blvd\, Ka
- nsas City\, MO 64108
-DESCRIPTION:The Kansas City Symphony plays the score live while The Muppet
-  Christmas Carol screens overhead\, conducted by Jason Seber. Tickets. Det
- ails: https://weekendscout.app/e/kansas-city/kc-symphony-muppet-christmas-
- carol/
-URL:https://weekendscout.app/e/kansas-city/kc-symphony-muppet-christmas-carol/
+UID:kansas-city-phantom-of-the-opera-music-hall-sun-0@weekendscout.app
+DTSTAMP:20261203T013719Z
+DTSTART:20261206T190000Z
+DTEND:20261206T210000Z
+SUMMARY:The Phantom of the Opera
+LOCATION:Music Hall Kansas City\, 301 W 13th St\, Kansas City\, MO 64105
+DESCRIPTION:The touring production of Andrew Lloyd Webber's musical plays 
+ Music Hall through Dec. 13. About 2 hours 45 minutes with one intermission
+ \; recommended for ages 8 and up. Tickets. Details: https://weekendscout.a
+ pp/e/kansas-city/phantom-of-the-opera-music-hall/
+URL:https://weekendscout.app/e/kansas-city/phantom-of-the-opera-music-hall/
 END:VEVENT
 BEGIN:VEVENT
-UID:kansas-city-kc-rep-christmas-carol-sat-0@weekendscout.app
-DTSTAMP:20261203T011303Z
-DTSTART:20261128T200000Z
-DTEND:20261128T220000Z
-SUMMARY:A Christmas Carol
-LOCATION:Spencer Theatre (UMKC campus)\, 4949 Cherry St\, Kansas City\, MO
-  64110
-DESCRIPTION:Kansas City Rep's annual staging of the Dickens story\, recomm
- ended for all ages and running about 1 hour 40 minutes with intermission. 
- The show uses fog and strobe lights. Tickets. Details: https://weekendscou
- t.app/e/kansas-city/kc-rep-christmas-carol/
-URL:https://weekendscout.app/e/kansas-city/kc-rep-christmas-carol/
+UID:kansas-city-phantom-of-the-opera-music-hall-sun-1@weekendscout.app
+DTSTAMP:20261203T013719Z
+DTSTART:20261207T003000Z
+DTEND:20261207T023000Z
+SUMMARY:The Phantom of the Opera
+LOCATION:Music Hall Kansas City\, 301 W 13th St\, Kansas City\, MO 64105
+DESCRIPTION:The touring production of Andrew Lloyd Webber's musical plays 
+ Music Hall through Dec. 13. About 2 hours 45 minutes with one intermission
+ \; recommended for ages 8 and up. Tickets. Details: https://weekendscout.a
+ pp/e/kansas-city/phantom-of-the-opera-music-hall/
+URL:https://weekendscout.app/e/kansas-city/phantom-of-the-opera-music-hall/
 END:VEVENT
 BEGIN:VEVENT
-UID:kansas-city-godfrey-funny-bone-fri-0@weekendscout.app
-DTSTAMP:20261203T011303Z
-DTSTART:20261128T010000Z
-DTEND:20261128T030000Z
-SUMMARY:Godfrey
+UID:kansas-city-chris-porter-funny-bone-fri-0@weekendscout.app
+DTSTAMP:20261203T013719Z
+DTSTART:20261205T010000Z
+DTEND:20261205T030000Z
+SUMMARY:Chris Porter
 LOCATION:Funny Bone Comedy Club\, 7260 NW 87th St\, Kansas City\, MO 64153
-DESCRIPTION:Stand-up from comedian and actor Godfrey\, with two shows each
-  on Friday and Saturday at the Northland club. $32–$65. Details: https:/
- /weekendscout.app/e/kansas-city/godfrey-funny-bone/
-URL:https://weekendscout.app/e/kansas-city/godfrey-funny-bone/
+DESCRIPTION:Stand-up from comedian Chris Porter\, with five shows over the
+  weekend at the Northland club. Ticket prices include tax and fees. $27–
+ $32. Details: https://weekendscout.app/e/kansas-city/chris-porter-funny-bo
+ ne/
+URL:https://weekendscout.app/e/kansas-city/chris-porter-funny-bone/
 END:VEVENT
 BEGIN:VEVENT
-UID:kansas-city-godfrey-funny-bone-fri-1@weekendscout.app
-DTSTAMP:20261203T011303Z
-DTSTART:20261128T034500Z
-DTEND:20261128T054500Z
-SUMMARY:Godfrey
+UID:kansas-city-chris-porter-funny-bone-fri-1@weekendscout.app
+DTSTAMP:20261203T013719Z
+DTSTART:20261205T034500Z
+DTEND:20261205T054500Z
+SUMMARY:Chris Porter
 LOCATION:Funny Bone Comedy Club\, 7260 NW 87th St\, Kansas City\, MO 64153
-DESCRIPTION:Stand-up from comedian and actor Godfrey\, with two shows each
-  on Friday and Saturday at the Northland club. $32–$65. Details: https:/
- /weekendscout.app/e/kansas-city/godfrey-funny-bone/
-URL:https://weekendscout.app/e/kansas-city/godfrey-funny-bone/
+DESCRIPTION:Stand-up from comedian Chris Porter\, with five shows over the
+  weekend at the Northland club. Ticket prices include tax and fees. $27–
+ $32. Details: https://weekendscout.app/e/kansas-city/chris-porter-funny-bo
+ ne/
+URL:https://weekendscout.app/e/kansas-city/chris-porter-funny-bone/
 END:VEVENT
 BEGIN:VEVENT
-UID:kansas-city-godfrey-funny-bone-sat-0@weekendscout.app
-DTSTAMP:20261203T011303Z
-DTSTART:20261129T003000Z
-DTEND:20261129T023000Z
-SUMMARY:Godfrey
+UID:kansas-city-chris-porter-funny-bone-sat-0@weekendscout.app
+DTSTAMP:20261203T013719Z
+DTSTART:20261206T003000Z
+DTEND:20261206T023000Z
+SUMMARY:Chris Porter
 LOCATION:Funny Bone Comedy Club\, 7260 NW 87th St\, Kansas City\, MO 64153
-DESCRIPTION:Stand-up from comedian and actor Godfrey\, with two shows each
-  on Friday and Saturday at the Northland club. $32–$65. Details: https:/
- /weekendscout.app/e/kansas-city/godfrey-funny-bone/
-URL:https://weekendscout.app/e/kansas-city/godfrey-funny-bone/
+DESCRIPTION:Stand-up from comedian Chris Porter\, with five shows over the
+  weekend at the Northland club. Ticket prices include tax and fees. $27–
+ $32. Details: https://weekendscout.app/e/kansas-city/chris-porter-funny-bo
+ ne/
+URL:https://weekendscout.app/e/kansas-city/chris-porter-funny-bone/
 END:VEVENT
 BEGIN:VEVENT
-UID:kansas-city-godfrey-funny-bone-sat-1@weekendscout.app
-DTSTAMP:20261203T011303Z
-DTSTART:20261129T031500Z
-DTEND:20261129T051500Z
-SUMMARY:Godfrey
+UID:kansas-city-chris-porter-funny-bone-sat-1@weekendscout.app
+DTSTAMP:20261203T013719Z
+DTSTART:20261206T031500Z
+DTEND:20261206T051500Z
+SUMMARY:Chris Porter
 LOCATION:Funny Bone Comedy Club\, 7260 NW 87th St\, Kansas City\, MO 64153
-DESCRIPTION:Stand-up from comedian and actor Godfrey\, with two shows each
-  on Friday and Saturday at the Northland club. $32–$65. Details: https:/
- /weekendscout.app/e/kansas-city/godfrey-funny-bone/
-URL:https://weekendscout.app/e/kansas-city/godfrey-funny-bone/
+DESCRIPTION:Stand-up from comedian Chris Porter\, with five shows over the
+  weekend at the Northland club. Ticket prices include tax and fees. $27–
+ $32. Details: https://weekendscout.app/e/kansas-city/chris-porter-funny-bo
+ ne/
+URL:https://weekendscout.app/e/kansas-city/chris-porter-funny-bone/
 END:VEVENT
 BEGIN:VEVENT
-UID:kansas-city-mavericks-vs-wichita-thunder-fri-0@weekendscout.app
-DTSTAMP:20261203T011303Z
-DTSTART:20261128T010500Z
-DTEND:20261128T030500Z
-SUMMARY:KC Mavericks vs. Wichita Thunder
-LOCATION:Cable Dahmer Arena\, 19100 E Valley View Pkwy\, Independence\, MO
-  64055
-DESCRIPTION:ECHL hockey on Black Friday Night\, with Black Friday-themed p
- romotions as the Mavericks host Wichita. Tickets. Details: https://weekend
- scout.app/e/kansas-city/mavericks-vs-wichita-thunder/
-URL:https://weekendscout.app/e/kansas-city/mavericks-vs-wichita-thunder/
+UID:kansas-city-chris-porter-funny-bone-sun-0@weekendscout.app
+DTSTAMP:20261203T013719Z
+DTSTART:20261207T000000Z
+DTEND:20261207T020000Z
+SUMMARY:Chris Porter
+LOCATION:Funny Bone Comedy Club\, 7260 NW 87th St\, Kansas City\, MO 64153
+DESCRIPTION:Stand-up from comedian Chris Porter\, with five shows over the
+  weekend at the Northland club. Ticket prices include tax and fees. $27–
+ $32. Details: https://weekendscout.app/e/kansas-city/chris-porter-funny-bo
+ ne/
+URL:https://weekendscout.app/e/kansas-city/chris-porter-funny-bone/
+END:VEVENT
+BEGIN:VEVENT
+UID:kansas-city-ku-vs-missouri-border-showdown-sun-0@weekendscout.app
+DTSTAMP:20261203T013719Z
+DTSTART:20261206T220000Z
+DTEND:20261207T000000Z
+SUMMARY:Kansas vs. Missouri Men's Basketball
+LOCATION:T-Mobile Center\, 1407 Grand Blvd\, Kansas City\, MO 64106
+DESCRIPTION:The KU-Mizzou Border Showdown rivalry returns to downtown Kans
+ as City for a Sunday-afternoon tip. Tickets. Details: https://weekendscout
+ .app/e/kansas-city/ku-vs-missouri-border-showdown/
+URL:https://weekendscout.app/e/kansas-city/ku-vs-missouri-border-showdown/
 END:VEVENT
 BEGIN:VEVENT
 UID:kansas-city-light-up-the-pitch-fri-0@weekendscout.app
-DTSTAMP:20261203T011303Z
-DTSTART:20261127T220000Z
-DTEND:20261128T040000Z
+DTSTAMP:20261203T013719Z
+DTSTART:20261204T220000Z
+DTEND:20261205T040000Z
 SUMMARY:Light Up The Pitch
 LOCATION:CPKC Stadium\, Berkley Riverfront Park\, Kansas City\, MO
-DESCRIPTION:The KC Current's first walk-through holiday light show opens o
- n the stadium grounds\, with a 26-foot tree\, a s'mores station and a post
-  office where kids can write to Current players. Timed entry\, about 60 mi
- nutes. Tickets. Details: https://weekendscout.app/e/kansas-city/light-up-t
- he-pitch/
-URL:https://weekendscout.app/e/kansas-city/light-up-the-pitch/
-END:VEVENT
-BEGIN:VEVENT
-UID:kansas-city-light-up-the-pitch-sat-0@weekendscout.app
-DTSTAMP:20261203T011303Z
-DTSTART:20261128T220000Z
-DTEND:20261129T040000Z
-SUMMARY:Light Up The Pitch
-LOCATION:CPKC Stadium\, Berkley Riverfront Park\, Kansas City\, MO
-DESCRIPTION:The KC Current's first walk-through holiday light show opens o
- n the stadium grounds\, with a 26-foot tree\, a s'mores station and a post
-  office where kids can write to Current players. Timed entry\, about 60 mi
- nutes. Tickets. Details: https://weekendscout.app/e/kansas-city/light-up-t
- he-pitch/
+DESCRIPTION:The KC Current's walk-through holiday light show on the stadiu
+ m grounds\, with timed-entry slots from 4 to 10 p.m. It is open Friday and
+  Sunday this weekend\, not Saturday. Tickets. Details: https://weekendscou
+ t.app/e/kansas-city/light-up-the-pitch/
 URL:https://weekendscout.app/e/kansas-city/light-up-the-pitch/
 END:VEVENT
 BEGIN:VEVENT
 UID:kansas-city-light-up-the-pitch-sun-0@weekendscout.app
-DTSTAMP:20261203T011303Z
-DTSTART:20261129T220000Z
-DTEND:20261130T040000Z
+DTSTAMP:20261203T013719Z
+DTSTART:20261206T220000Z
+DTEND:20261207T040000Z
 SUMMARY:Light Up The Pitch
 LOCATION:CPKC Stadium\, Berkley Riverfront Park\, Kansas City\, MO
-DESCRIPTION:The KC Current's first walk-through holiday light show opens o
- n the stadium grounds\, with a 26-foot tree\, a s'mores station and a post
-  office where kids can write to Current players. Timed entry\, about 60 mi
- nutes. Tickets. Details: https://weekendscout.app/e/kansas-city/light-up-t
- he-pitch/
+DESCRIPTION:The KC Current's walk-through holiday light show on the stadiu
+ m grounds\, with timed-entry slots from 4 to 10 p.m. It is open Friday and
+  Sunday this weekend\, not Saturday. Tickets. Details: https://weekendscou
+ t.app/e/kansas-city/light-up-the-pitch/
 URL:https://weekendscout.app/e/kansas-city/light-up-the-pitch/
 END:VEVENT
 BEGIN:VEVENT
 UID:kansas-city-crown-center-ice-terrace-fri-0@weekendscout.app
-DTSTAMP:20261203T011303Z
-DTSTART:20261127T160000Z
-DTEND:20261128T050000Z
+DTSTAMP:20261203T013719Z
+DTSTART:20261204T160000Z
+DTEND:20261205T050000Z
 SUMMARY:Crown Center Ice Terrace
 LOCATION:Crown Center Ice Terrace\, 2425 Grand Blvd\, Kansas City\, MO 641
  08
-DESCRIPTION:Outdoor skating beside the Mayor's Christmas Tree\, open late 
- on Friday and Saturday. Kids under 4 skate free with a paid admission. $10
-  (skate rental $6). Details: https://weekendscout.app/e/kansas-city/crown-
- center-ice-terrace/
+DESCRIPTION:Outdoor skating beside the Mayor's Christmas Tree\, open until
+  11 p.m. on Friday and Saturday. Kids under 4 skate free with a paid admis
+ sion. $10 (skate rental $6). Details: https://weekendscout.app/e/kansas-ci
+ ty/crown-center-ice-terrace/
 URL:https://weekendscout.app/e/kansas-city/crown-center-ice-terrace/
 END:VEVENT
 BEGIN:VEVENT
 UID:kansas-city-crown-center-ice-terrace-sat-0@weekendscout.app
-DTSTAMP:20261203T011303Z
-DTSTART:20261128T160000Z
-DTEND:20261129T050000Z
+DTSTAMP:20261203T013719Z
+DTSTART:20261205T160000Z
+DTEND:20261206T050000Z
 SUMMARY:Crown Center Ice Terrace
 LOCATION:Crown Center Ice Terrace\, 2425 Grand Blvd\, Kansas City\, MO 641
  08
-DESCRIPTION:Outdoor skating beside the Mayor's Christmas Tree\, open late 
- on Friday and Saturday. Kids under 4 skate free with a paid admission. $10
-  (skate rental $6). Details: https://weekendscout.app/e/kansas-city/crown-
- center-ice-terrace/
+DESCRIPTION:Outdoor skating beside the Mayor's Christmas Tree\, open until
+  11 p.m. on Friday and Saturday. Kids under 4 skate free with a paid admis
+ sion. $10 (skate rental $6). Details: https://weekendscout.app/e/kansas-ci
+ ty/crown-center-ice-terrace/
 URL:https://weekendscout.app/e/kansas-city/crown-center-ice-terrace/
 END:VEVENT
 BEGIN:VEVENT
 UID:kansas-city-crown-center-ice-terrace-sun-0@weekendscout.app
-DTSTAMP:20261203T011303Z
-DTSTART:20261129T160000Z
-DTEND:20261130T030000Z
+DTSTAMP:20261203T013719Z
+DTSTART:20261206T160000Z
+DTEND:20261207T030000Z
 SUMMARY:Crown Center Ice Terrace
 LOCATION:Crown Center Ice Terrace\, 2425 Grand Blvd\, Kansas City\, MO 641
  08
-DESCRIPTION:Outdoor skating beside the Mayor's Christmas Tree\, open late 
- on Friday and Saturday. Kids under 4 skate free with a paid admission. $10
-  (skate rental $6). Details: https://weekendscout.app/e/kansas-city/crown-
- center-ice-terrace/
+DESCRIPTION:Outdoor skating beside the Mayor's Christmas Tree\, open until
+  11 p.m. on Friday and Saturday. Kids under 4 skate free with a paid admis
+ sion. $10 (skate rental $6). Details: https://weekendscout.app/e/kansas-ci
+ ty/crown-center-ice-terrace/
 URL:https://weekendscout.app/e/kansas-city/crown-center-ice-terrace/
 END:VEVENT
 BEGIN:VEVENT
+UID:kansas-city-hallmark-christmas-experience-sat-0@weekendscout.app
+DTSTAMP:20261203T013719Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+TRANSP:TRANSPARENT
+SUMMARY:Hallmark Christmas Experience
+LOCATION:Crown Center Square\, 2425 Grand Blvd\, Kansas City\, MO 64108
+DESCRIPTION:Crown Center Square turns into a Hallmark-movie-style holiday 
+ town square on weekends through Dec. 20. The main experience is free\; spe
+ cial events with Hallmark stars need tickets. Free (some events ticketed).
+  Details: https://weekendscout.app/e/kansas-city/hallmark-christmas-experi
+ ence/
+URL:https://weekendscout.app/e/kansas-city/hallmark-christmas-experience/
+END:VEVENT
+BEGIN:VEVENT
+UID:kansas-city-hallmark-christmas-experience-sun-0@weekendscout.app
+DTSTAMP:20261203T013719Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+TRANSP:TRANSPARENT
+SUMMARY:Hallmark Christmas Experience
+LOCATION:Crown Center Square\, 2425 Grand Blvd\, Kansas City\, MO 64108
+DESCRIPTION:Crown Center Square turns into a Hallmark-movie-style holiday 
+ town square on weekends through Dec. 20. The main experience is free\; spe
+ cial events with Hallmark stars need tickets. Free (some events ticketed).
+  Details: https://weekendscout.app/e/kansas-city/hallmark-christmas-experi
+ ence/
+URL:https://weekendscout.app/e/kansas-city/hallmark-christmas-experience/
+END:VEVENT
+BEGIN:VEVENT
 UID:kansas-city-merry-market-city-market-sat-0@weekendscout.app
-DTSTAMP:20261203T011303Z
-DTSTART:20261128T160000Z
-DTEND:20261128T220000Z
+DTSTAMP:20261203T013719Z
+DTSTART:20261205T160000Z
+DTEND:20261205T220000Z
 SUMMARY:Merry Market
 LOCATION:City Market\, 20 E 5th St\, Kansas City\, MO 64106
-DESCRIPTION:City Market's open-air holiday market returns for weekends thr
- ough Dec. 20\, with local makers and vendors. Free admission. Free. Detail
- s: https://weekendscout.app/e/kansas-city/merry-market-city-market/
+DESCRIPTION:City Market's holiday market\, with more than 100 local artist
+ s and makers\, specialty foods and free live entertainment. Free admission
+ \, and the KC Streetcar stops nearby. Free. Details: https://weekendscout.
+ app/e/kansas-city/merry-market-city-market/
 URL:https://weekendscout.app/e/kansas-city/merry-market-city-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:kansas-city-merry-market-city-market-sun-0@weekendscout.app
-DTSTAMP:20261203T011303Z
-DTSTART:20261129T160000Z
-DTEND:20261129T220000Z
+DTSTAMP:20261203T013719Z
+DTSTART:20261206T160000Z
+DTEND:20261206T220000Z
 SUMMARY:Merry Market
 LOCATION:City Market\, 20 E 5th St\, Kansas City\, MO 64106
-DESCRIPTION:City Market's open-air holiday market returns for weekends thr
- ough Dec. 20\, with local makers and vendors. Free admission. Free. Detail
- s: https://weekendscout.app/e/kansas-city/merry-market-city-market/
+DESCRIPTION:City Market's holiday market\, with more than 100 local artist
+ s and makers\, specialty foods and free live entertainment. Free admission
+ \, and the KC Streetcar stops nearby. Free. Details: https://weekendscout.
+ app/e/kansas-city/merry-market-city-market/
 URL:https://weekendscout.app/e/kansas-city/merry-market-city-market/
+END:VEVENT
+BEGIN:VEVENT
+UID:kansas-city-christmas-in-the-park-longview-fri-0@weekendscout.app
+DTSTAMP:20261203T013719Z
+DTSTART:20261204T233000Z
+DTEND:20261205T050000Z
+SUMMARY:Christmas in the Park
+LOCATION:Frank White Jr. Softball Complex\, 3901 SW Longview Rd\, Lee's Su
+ mmit\, MO 64081
+DESCRIPTION:Jackson County's 39th annual drive-through holiday lights disp
+ lay winds from the softball complex through Longview Lake Campground. Admi
+ ssion is free\, with donations collected at the exit. Free (donations welc
+ ome). Details: https://weekendscout.app/e/kansas-city/christmas-in-the-par
+ k-longview/
+URL:https://weekendscout.app/e/kansas-city/christmas-in-the-park-longview/
+END:VEVENT
+BEGIN:VEVENT
+UID:kansas-city-christmas-in-the-park-longview-sat-0@weekendscout.app
+DTSTAMP:20261203T013719Z
+DTSTART:20261205T233000Z
+DTEND:20261206T050000Z
+SUMMARY:Christmas in the Park
+LOCATION:Frank White Jr. Softball Complex\, 3901 SW Longview Rd\, Lee's Su
+ mmit\, MO 64081
+DESCRIPTION:Jackson County's 39th annual drive-through holiday lights disp
+ lay winds from the softball complex through Longview Lake Campground. Admi
+ ssion is free\, with donations collected at the exit. Free (donations welc
+ ome). Details: https://weekendscout.app/e/kansas-city/christmas-in-the-par
+ k-longview/
+URL:https://weekendscout.app/e/kansas-city/christmas-in-the-park-longview/
+END:VEVENT
+BEGIN:VEVENT
+UID:kansas-city-christmas-in-the-park-longview-sun-0@weekendscout.app
+DTSTAMP:20261203T013719Z
+DTSTART:20261206T233000Z
+DTEND:20261207T040000Z
+SUMMARY:Christmas in the Park
+LOCATION:Frank White Jr. Softball Complex\, 3901 SW Longview Rd\, Lee's Su
+ mmit\, MO 64081
+DESCRIPTION:Jackson County's 39th annual drive-through holiday lights disp
+ lay winds from the softball complex through Longview Lake Campground. Admi
+ ssion is free\, with donations collected at the exit. Free (donations welc
+ ome). Details: https://weekendscout.app/e/kansas-city/christmas-in-the-par
+ k-longview/
+URL:https://weekendscout.app/e/kansas-city/christmas-in-the-park-longview/
+END:VEVENT
+BEGIN:VEVENT
+UID:kansas-city-tinsel-tinis-union-station-sat-0@weekendscout.app
+DTSTAMP:20261203T013719Z
+DTSTART:20261206T023000Z
+DTEND:20261206T053000Z
+SUMMARY:Tinsel & 'Tinis
+LOCATION:Union Station\, 30 W Pershing Rd\, Kansas City\, MO 64108
+DESCRIPTION:An adults-only night in Union Station's Holiday Reflections wa
+ lk-through village\, with live entertainment and cocktails\, beer and wine
+  for sale. Valid ID required\; a $15 late-night entry starts at 10 p.m. $2
+ 6. Details: https://weekendscout.app/e/kansas-city/tinsel-tinis-union-stat
+ ion/
+URL:https://weekendscout.app/e/kansas-city/tinsel-tinis-union-station/
+END:VEVENT
+BEGIN:VEVENT
+UID:kansas-city-meet-santa-kc-zoo-sat-0@weekendscout.app
+DTSTAMP:20261203T013719Z
+DTSTART:20261205T160000Z
+DTEND:20261205T210000Z
+SUMMARY:Meet Santa at the Zoo
+LOCATION:Kansas City Zoo & Aquarium\, 6800 Zoo Dr\, Kansas City\, MO 64132
+DESCRIPTION:Santa visits the zoo's Australia area near Sheep Station on Sa
+ turday and Sunday\, included with general admission and memberships. Inclu
+ ded with zoo admission. Details: https://weekendscout.app/e/kansas-city/me
+ et-santa-kc-zoo/
+URL:https://weekendscout.app/e/kansas-city/meet-santa-kc-zoo/
+END:VEVENT
+BEGIN:VEVENT
+UID:kansas-city-meet-santa-kc-zoo-sun-0@weekendscout.app
+DTSTAMP:20261203T013719Z
+DTSTART:20261206T160000Z
+DTEND:20261206T210000Z
+SUMMARY:Meet Santa at the Zoo
+LOCATION:Kansas City Zoo & Aquarium\, 6800 Zoo Dr\, Kansas City\, MO 64132
+DESCRIPTION:Santa visits the zoo's Australia area near Sheep Station on Sa
+ turday and Sunday\, included with general admission and memberships. Inclu
+ ded with zoo admission. Details: https://weekendscout.app/e/kansas-city/me
+ et-santa-kc-zoo/
+URL:https://weekendscout.app/e/kansas-city/meet-santa-kc-zoo/
 END:VEVENT
 END:VCALENDAR

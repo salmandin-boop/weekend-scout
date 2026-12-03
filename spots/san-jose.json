@@ -1,7 +1,7 @@
 {
  "city": "san-jose",
- "updated": "2026-11-24",
- "source": "Restaurants and bars from OpenTable listings and landmark pages (ratings, open status and map coordinates); attractions and venue coordinates from Wikipedia, with SJMA prices from sjmusart.org (Nov 2026)",
+ "updated": "2026-12-02",
+ "source": "Restaurants and bars from OpenTable listings and landmark pages (ratings, open status and map coordinates); attractions and venue coordinates from Wikipedia, with SJMA prices from sjmusart.org (Nov 2026); History Park coordinates from the Google Maps link on historysanjose.org (Dec 2026)",
  "spots": [
   {
    "name": "The Grill on the Alley",
@@ -129,6 +129,17 @@
    "price": "Free",
    "blurb": "Historic cathedral on Market Street, a short walk from the plaza.",
    "blurbEs": "Catedral histórica en Market Street, a pocos pasos de la plaza."
+  },
+  {
+   "name": "History Park",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Kelley Park",
+   "lat": 37.31949,
+   "lon": -121.85756,
+   "price": "Free (special events may cost extra)",
+   "blurb": "A 14-acre historic village at Kelley Park with original and reproduction homes and shops, paved streets, trolleys and an old-fashioned ice cream parlor.",
+   "blurbEs": "Un pueblo histórico de 14 acres en Kelley Park con casas y tiendas originales y reproducidas, calles pavimentadas, tranvías y una heladería a la antigua."
   }
  ]
 }

@@ -8,254 +8,299 @@ X-WR-CALDESC:Hand-checked weekend picks in Cincinnati, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:cincinnati-light-up-the-square-fri-0@weekendscout.app
-DTSTAMP:20261203T011303Z
-DTSTART:20261127T230000Z
-DTEND:20261128T030000Z
-SUMMARY:Duke Energy's Light Up the Square
-LOCATION:Fountain Square\, 520 Vine St\, Cincinnati\, OH 45202
-DESCRIPTION:Downtown's Black Friday tree lighting with a live band\, Santa
-  rappelling from the Huntington building at 7 p.m.\, and the tree lighting
-  with fireworks at about 7:20 p.m. Free. Details: https://weekendscout.app
- /e/cincinnati/light-up-the-square/
-URL:https://weekendscout.app/e/cincinnati/light-up-the-square/
+UID:cincinnati-cirque-twas-the-night-before-fri-0@weekendscout.app
+DTSTAMP:20261203T013719Z
+DTSTART:20261205T003000Z
+DTEND:20261205T023000Z
+SUMMARY:Cirque du Soleil: 'Twas the Night Before...
+LOCATION:Aronoff Center – Procter & Gamble Hall\, 650 Walnut St\, Cincin
+ nati\, OH 45202
+DESCRIPTION:Cirque du Soleil's holiday show\, a high-flying acrobatic spin
+  on the classic Christmas poem\, in Procter & Gamble Hall as part of the B
+ roadway in Cincinnati season. From $41.25. Details: https://weekendscout.a
+ pp/e/cincinnati/cirque-twas-the-night-before/
+URL:https://weekendscout.app/e/cincinnati/cirque-twas-the-night-before/
+END:VEVENT
+BEGIN:VEVENT
+UID:cincinnati-cirque-twas-the-night-before-sat-0@weekendscout.app
+DTSTAMP:20261203T013719Z
+DTSTART:20261205T180000Z
+DTEND:20261205T200000Z
+SUMMARY:Cirque du Soleil: 'Twas the Night Before...
+LOCATION:Aronoff Center – Procter & Gamble Hall\, 650 Walnut St\, Cincin
+ nati\, OH 45202
+DESCRIPTION:Cirque du Soleil's holiday show\, a high-flying acrobatic spin
+  on the classic Christmas poem\, in Procter & Gamble Hall as part of the B
+ roadway in Cincinnati season. From $41.25. Details: https://weekendscout.a
+ pp/e/cincinnati/cirque-twas-the-night-before/
+URL:https://weekendscout.app/e/cincinnati/cirque-twas-the-night-before/
+END:VEVENT
+BEGIN:VEVENT
+UID:cincinnati-cirque-twas-the-night-before-sat-1@weekendscout.app
+DTSTAMP:20261203T013719Z
+DTSTART:20261205T210000Z
+DTEND:20261205T230000Z
+SUMMARY:Cirque du Soleil: 'Twas the Night Before...
+LOCATION:Aronoff Center – Procter & Gamble Hall\, 650 Walnut St\, Cincin
+ nati\, OH 45202
+DESCRIPTION:Cirque du Soleil's holiday show\, a high-flying acrobatic spin
+  on the classic Christmas poem\, in Procter & Gamble Hall as part of the B
+ roadway in Cincinnati season. From $41.25. Details: https://weekendscout.a
+ pp/e/cincinnati/cirque-twas-the-night-before/
+URL:https://weekendscout.app/e/cincinnati/cirque-twas-the-night-before/
+END:VEVENT
+BEGIN:VEVENT
+UID:cincinnati-cirque-twas-the-night-before-sat-2@weekendscout.app
+DTSTAMP:20261203T013719Z
+DTSTART:20261206T003000Z
+DTEND:20261206T023000Z
+SUMMARY:Cirque du Soleil: 'Twas the Night Before...
+LOCATION:Aronoff Center – Procter & Gamble Hall\, 650 Walnut St\, Cincin
+ nati\, OH 45202
+DESCRIPTION:Cirque du Soleil's holiday show\, a high-flying acrobatic spin
+  on the classic Christmas poem\, in Procter & Gamble Hall as part of the B
+ roadway in Cincinnati season. From $41.25. Details: https://weekendscout.a
+ pp/e/cincinnati/cirque-twas-the-night-before/
+URL:https://weekendscout.app/e/cincinnati/cirque-twas-the-night-before/
+END:VEVENT
+BEGIN:VEVENT
+UID:cincinnati-cirque-twas-the-night-before-sun-0@weekendscout.app
+DTSTAMP:20261203T013719Z
+DTSTART:20261206T170000Z
+DTEND:20261206T190000Z
+SUMMARY:Cirque du Soleil: 'Twas the Night Before...
+LOCATION:Aronoff Center – Procter & Gamble Hall\, 650 Walnut St\, Cincin
+ nati\, OH 45202
+DESCRIPTION:Cirque du Soleil's holiday show\, a high-flying acrobatic spin
+  on the classic Christmas poem\, in Procter & Gamble Hall as part of the B
+ roadway in Cincinnati season. From $41.25. Details: https://weekendscout.a
+ pp/e/cincinnati/cirque-twas-the-night-before/
+URL:https://weekendscout.app/e/cincinnati/cirque-twas-the-night-before/
+END:VEVENT
+BEGIN:VEVENT
+UID:cincinnati-cirque-twas-the-night-before-sun-1@weekendscout.app
+DTSTAMP:20261203T013719Z
+DTSTART:20261206T200000Z
+DTEND:20261206T220000Z
+SUMMARY:Cirque du Soleil: 'Twas the Night Before...
+LOCATION:Aronoff Center – Procter & Gamble Hall\, 650 Walnut St\, Cincin
+ nati\, OH 45202
+DESCRIPTION:Cirque du Soleil's holiday show\, a high-flying acrobatic spin
+  on the classic Christmas poem\, in Procter & Gamble Hall as part of the B
+ roadway in Cincinnati season. From $41.25. Details: https://weekendscout.a
+ pp/e/cincinnati/cirque-twas-the-night-before/
+URL:https://weekendscout.app/e/cincinnati/cirque-twas-the-night-before/
+END:VEVENT
+BEGIN:VEVENT
+UID:cincinnati-cirque-twas-the-night-before-sun-2@weekendscout.app
+DTSTAMP:20261203T013719Z
+DTSTART:20261206T230000Z
+DTEND:20261207T010000Z
+SUMMARY:Cirque du Soleil: 'Twas the Night Before...
+LOCATION:Aronoff Center – Procter & Gamble Hall\, 650 Walnut St\, Cincin
+ nati\, OH 45202
+DESCRIPTION:Cirque du Soleil's holiday show\, a high-flying acrobatic spin
+  on the classic Christmas poem\, in Procter & Gamble Hall as part of the B
+ roadway in Cincinnati season. From $41.25. Details: https://weekendscout.a
+ pp/e/cincinnati/cirque-twas-the-night-before/
+URL:https://weekendscout.app/e/cincinnati/cirque-twas-the-night-before/
+END:VEVENT
+BEGIN:VEVENT
+UID:cincinnati-hot-chocolate-2026-fri-0@weekendscout.app
+DTSTAMP:20261203T013719Z
+DTSTART:20261205T010000Z
+DTEND:20261205T030000Z
+SUMMARY:David Choate's Hot Chocolate 2026
+LOCATION:Aronoff Center – Jarson-Kaplan Theater\, 650 Walnut St\, Cincin
+ nati\, OH 45202
+DESCRIPTION:Revolution Dance Theatre's sixth-year reimagining of The Nutcr
+ acker through the African American experience\, mixing ballet\, jazz\, hip
+ -hop and African diasporic dance. About 90 minutes\; all ages welcome. Fro
+ m $25. Details: https://weekendscout.app/e/cincinnati/hot-chocolate-2026/
+URL:https://weekendscout.app/e/cincinnati/hot-chocolate-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:cincinnati-hot-chocolate-2026-sat-0@weekendscout.app
+DTSTAMP:20261203T013719Z
+DTSTART:20261205T190000Z
+DTEND:20261205T210000Z
+SUMMARY:David Choate's Hot Chocolate 2026
+LOCATION:Aronoff Center – Jarson-Kaplan Theater\, 650 Walnut St\, Cincin
+ nati\, OH 45202
+DESCRIPTION:Revolution Dance Theatre's sixth-year reimagining of The Nutcr
+ acker through the African American experience\, mixing ballet\, jazz\, hip
+ -hop and African diasporic dance. About 90 minutes\; all ages welcome. Fro
+ m $25. Details: https://weekendscout.app/e/cincinnati/hot-chocolate-2026/
+URL:https://weekendscout.app/e/cincinnati/hot-chocolate-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:cincinnati-hot-chocolate-2026-sat-1@weekendscout.app
+DTSTAMP:20261203T013719Z
+DTSTART:20261206T010000Z
+DTEND:20261206T030000Z
+SUMMARY:David Choate's Hot Chocolate 2026
+LOCATION:Aronoff Center – Jarson-Kaplan Theater\, 650 Walnut St\, Cincin
+ nati\, OH 45202
+DESCRIPTION:Revolution Dance Theatre's sixth-year reimagining of The Nutcr
+ acker through the African American experience\, mixing ballet\, jazz\, hip
+ -hop and African diasporic dance. About 90 minutes\; all ages welcome. Fro
+ m $25. Details: https://weekendscout.app/e/cincinnati/hot-chocolate-2026/
+URL:https://weekendscout.app/e/cincinnati/hot-chocolate-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:cincinnati-cso-conrad-tao-mozart-prokofiev-fri-0@weekendscout.app
+DTSTAMP:20261203T013719Z
+DTSTART:20261204T160000Z
+DTEND:20261204T180000Z
+SUMMARY:CSO: Conrad Tao\, Mozart & Prokofiev
+LOCATION:Music Hall\, 1241 Elm St\, Cincinnati\, OH 45202
+DESCRIPTION:Gemma New conducts the Cincinnati Symphony Orchestra with pian
+ ist Conrad Tao in Mozart's Piano Concerto No. 23\, plus Prokofiev's Classi
+ cal Symphony and Haydn's London Symphony. Tickets. Details: https://weeken
+ dscout.app/e/cincinnati/cso-conrad-tao-mozart-prokofiev/
+URL:https://weekendscout.app/e/cincinnati/cso-conrad-tao-mozart-prokofiev/
+END:VEVENT
+BEGIN:VEVENT
+UID:cincinnati-cso-conrad-tao-mozart-prokofiev-sat-0@weekendscout.app
+DTSTAMP:20261203T013719Z
+DTSTART:20261206T003000Z
+DTEND:20261206T023000Z
+SUMMARY:CSO: Conrad Tao\, Mozart & Prokofiev
+LOCATION:Music Hall\, 1241 Elm St\, Cincinnati\, OH 45202
+DESCRIPTION:Gemma New conducts the Cincinnati Symphony Orchestra with pian
+ ist Conrad Tao in Mozart's Piano Concerto No. 23\, plus Prokofiev's Classi
+ cal Symphony and Haydn's London Symphony. Tickets. Details: https://weeken
+ dscout.app/e/cincinnati/cso-conrad-tao-mozart-prokofiev/
+URL:https://weekendscout.app/e/cincinnati/cso-conrad-tao-mozart-prokofiev/
 END:VEVENT
 BEGIN:VEVENT
 UID:cincinnati-pnc-festival-of-lights-fri-0@weekendscout.app
-DTSTAMP:20261203T011303Z
-DTSTART:20261127T210000Z
-DTEND:20261128T030000Z
+DTSTAMP:20261203T013719Z
+DTSTART:20261204T210000Z
+DTEND:20261205T030000Z
 SUMMARY:PNC Festival of Lights
 LOCATION:Cincinnati Zoo & Botanical Garden\, 3400 Vine St\, Cincinnati\, O
  H 45220
-DESCRIPTION:The zoo's long-running holiday light festival\; the lights and
-  holiday activities start at 4 p.m. and are included with zoo admission. I
- ncluded with Zoo admission. Details: https://weekendscout.app/e/cincinnati
- /pnc-festival-of-lights/
+DESCRIPTION:The zoo's long-running holiday light festival\; festival activ
+ ities start at 4 p.m. and are included with zoo admission. The zoo stays o
+ pen until 10 p.m. Friday and Saturday and 9 p.m. Sunday. Included with Zoo
+  admission. Details: https://weekendscout.app/e/cincinnati/pnc-festival-of
+ -lights/
 URL:https://weekendscout.app/e/cincinnati/pnc-festival-of-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:cincinnati-pnc-festival-of-lights-sat-0@weekendscout.app
-DTSTAMP:20261203T011303Z
-DTSTART:20261128T210000Z
-DTEND:20261129T030000Z
+DTSTAMP:20261203T013719Z
+DTSTART:20261205T210000Z
+DTEND:20261206T030000Z
 SUMMARY:PNC Festival of Lights
 LOCATION:Cincinnati Zoo & Botanical Garden\, 3400 Vine St\, Cincinnati\, O
  H 45220
-DESCRIPTION:The zoo's long-running holiday light festival\; the lights and
-  holiday activities start at 4 p.m. and are included with zoo admission. I
- ncluded with Zoo admission. Details: https://weekendscout.app/e/cincinnati
- /pnc-festival-of-lights/
+DESCRIPTION:The zoo's long-running holiday light festival\; festival activ
+ ities start at 4 p.m. and are included with zoo admission. The zoo stays o
+ pen until 10 p.m. Friday and Saturday and 9 p.m. Sunday. Included with Zoo
+  admission. Details: https://weekendscout.app/e/cincinnati/pnc-festival-of
+ -lights/
 URL:https://weekendscout.app/e/cincinnati/pnc-festival-of-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:cincinnati-pnc-festival-of-lights-sun-0@weekendscout.app
-DTSTAMP:20261203T011303Z
-DTSTART:20261129T210000Z
-DTEND:20261130T020000Z
+DTSTAMP:20261203T013719Z
+DTSTART:20261206T210000Z
+DTEND:20261207T020000Z
 SUMMARY:PNC Festival of Lights
 LOCATION:Cincinnati Zoo & Botanical Garden\, 3400 Vine St\, Cincinnati\, O
  H 45220
-DESCRIPTION:The zoo's long-running holiday light festival\; the lights and
-  holiday activities start at 4 p.m. and are included with zoo admission. I
- ncluded with Zoo admission. Details: https://weekendscout.app/e/cincinnati
- /pnc-festival-of-lights/
+DESCRIPTION:The zoo's long-running holiday light festival\; festival activ
+ ities start at 4 p.m. and are included with zoo admission. The zoo stays o
+ pen until 10 p.m. Friday and Saturday and 9 p.m. Sunday. Included with Zoo
+  admission. Details: https://weekendscout.app/e/cincinnati/pnc-festival-of
+ -lights/
 URL:https://weekendscout.app/e/cincinnati/pnc-festival-of-lights/
 END:VEVENT
 BEGIN:VEVENT
-UID:cincinnati-bengals-vs-saints-sun-0@weekendscout.app
-DTSTAMP:20261203T011303Z
-DTSTART:20261129T180000Z
-DTEND:20261129T200000Z
-SUMMARY:Bengals vs. New Orleans Saints
-LOCATION:Paycor Stadium\, 1 Paycor Stadium\, Cincinnati\, OH 45202
-DESCRIPTION:Week 12 of the NFL season: the Bengals host the Saints on Sund
- ay at 1 p.m. on the riverfront. Tickets. Details: https://weekendscout.app
- /e/cincinnati/bengals-vs-saints/
-URL:https://weekendscout.app/e/cincinnati/bengals-vs-saints/
-END:VEVENT
-BEGIN:VEVENT
-UID:cincinnati-cyclones-vs-kalamazoo-fri-0@weekendscout.app
-DTSTAMP:20261203T011303Z
-DTSTART:20261127T183000Z
-DTEND:20261127T203000Z
-SUMMARY:Cincinnati Cyclones vs. Kalamazoo Wings
-LOCATION:Heritage Bank Center\, 100 Broadway St\, Cincinnati\, OH 45202
-DESCRIPTION:A Black Friday afternoon ECHL hockey game downtown\, an easy o
- uting with kids. Tickets. Details: https://weekendscout.app/e/cincinnati/c
- yclones-vs-kalamazoo/
-URL:https://weekendscout.app/e/cincinnati/cyclones-vs-kalamazoo/
-END:VEVENT
-BEGIN:VEVENT
-UID:cincinnati-pops-muppet-christmas-carol-sat-0@weekendscout.app
-DTSTAMP:20261203T011303Z
-DTSTART:20261129T003000Z
-DTEND:20261129T023000Z
-SUMMARY:Disney's The Muppet Christmas Carol in Concert
-LOCATION:Music Hall\, 1241 Elm St\, Cincinnati\, OH 45202
-DESCRIPTION:The Cincinnati Pops plays the full score of The Muppet Christm
- as Carol live while the film is shown\, conducted by Duo Shen. Tickets. De
- tails: https://weekendscout.app/e/cincinnati/pops-muppet-christmas-carol/
-URL:https://weekendscout.app/e/cincinnati/pops-muppet-christmas-carol/
-END:VEVENT
-BEGIN:VEVENT
-UID:cincinnati-pops-muppet-christmas-carol-sun-0@weekendscout.app
-DTSTAMP:20261203T011303Z
-DTSTART:20261129T190000Z
-DTEND:20261129T210000Z
-SUMMARY:Disney's The Muppet Christmas Carol in Concert
-LOCATION:Music Hall\, 1241 Elm St\, Cincinnati\, OH 45202
-DESCRIPTION:The Cincinnati Pops plays the full score of The Muppet Christm
- as Carol live while the film is shown\, conducted by Duo Shen. Tickets. De
- tails: https://weekendscout.app/e/cincinnati/pops-muppet-christmas-carol/
-URL:https://weekendscout.app/e/cincinnati/pops-muppet-christmas-carol/
-END:VEVENT
-BEGIN:VEVENT
 UID:cincinnati-playhouse-christmas-carol-fri-0@weekendscout.app
-DTSTAMP:20261203T011303Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
+DTSTAMP:20261203T013719Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
 TRANSP:TRANSPARENT
 SUMMARY:A Christmas Carol
 LOCATION:Cincinnati Playhouse in the Park\, 962 Mt Adams Cir\, Cincinnati\
  , OH 45202
-DESCRIPTION:The Playhouse's annual staging of the Dickens story\, recommen
- ded for ages 5 and up. Saturday's noon show is a sensory-friendly relaxed 
- performance\; check the box office for other weekend times. Tickets. Detai
- ls: https://weekendscout.app/e/cincinnati/playhouse-christmas-carol/
+DESCRIPTION:The Playhouse's annual staging of the Dickens story in the Rou
+ se Theatre\, recommended for ages 5 and up. Saturday's 2 p.m. show is audi
+ o-described and Sunday's 2 p.m. show is ASL-interpreted\; check the box of
+ fice for other times. Tickets. Details: https://weekendscout.app/e/cincinn
+ ati/playhouse-christmas-carol/
 URL:https://weekendscout.app/e/cincinnati/playhouse-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:cincinnati-playhouse-christmas-carol-sat-0@weekendscout.app
-DTSTAMP:20261203T011303Z
-DTSTART:20261128T170000Z
-DTEND:20261128T190000Z
+DTSTAMP:20261203T013719Z
+DTSTART:20261205T190000Z
+DTEND:20261205T210000Z
 SUMMARY:A Christmas Carol
 LOCATION:Cincinnati Playhouse in the Park\, 962 Mt Adams Cir\, Cincinnati\
  , OH 45202
-DESCRIPTION:The Playhouse's annual staging of the Dickens story\, recommen
- ded for ages 5 and up. Saturday's noon show is a sensory-friendly relaxed 
- performance\; check the box office for other weekend times. Tickets. Detai
- ls: https://weekendscout.app/e/cincinnati/playhouse-christmas-carol/
+DESCRIPTION:The Playhouse's annual staging of the Dickens story in the Rou
+ se Theatre\, recommended for ages 5 and up. Saturday's 2 p.m. show is audi
+ o-described and Sunday's 2 p.m. show is ASL-interpreted\; check the box of
+ fice for other times. Tickets. Details: https://weekendscout.app/e/cincinn
+ ati/playhouse-christmas-carol/
 URL:https://weekendscout.app/e/cincinnati/playhouse-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:cincinnati-playhouse-christmas-carol-sun-0@weekendscout.app
-DTSTAMP:20261203T011303Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-TRANSP:TRANSPARENT
+DTSTAMP:20261203T013719Z
+DTSTART:20261206T190000Z
+DTEND:20261206T210000Z
 SUMMARY:A Christmas Carol
 LOCATION:Cincinnati Playhouse in the Park\, 962 Mt Adams Cir\, Cincinnati\
  , OH 45202
-DESCRIPTION:The Playhouse's annual staging of the Dickens story\, recommen
- ded for ages 5 and up. Saturday's noon show is a sensory-friendly relaxed 
- performance\; check the box office for other weekend times. Tickets. Detai
- ls: https://weekendscout.app/e/cincinnati/playhouse-christmas-carol/
+DESCRIPTION:The Playhouse's annual staging of the Dickens story in the Rou
+ se Theatre\, recommended for ages 5 and up. Saturday's 2 p.m. show is audi
+ o-described and Sunday's 2 p.m. show is ASL-interpreted\; check the box of
+ fice for other times. Tickets. Details: https://weekendscout.app/e/cincinn
+ ati/playhouse-christmas-carol/
 URL:https://weekendscout.app/e/cincinnati/playhouse-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
-UID:cincinnati-o-christmas-tea-fri-0@weekendscout.app
-DTSTAMP:20261203T011303Z
-DTSTART:20261127T200000Z
-DTEND:20261127T220000Z
-SUMMARY:O Christmas Tea: A British Comedy
-LOCATION:Aronoff Center – Jarson-Kaplan Theater\, 650 Walnut St\, Cincin
- nati\, OH 45202
-DESCRIPTION:London duo James & Jamesy's 90-minute holiday show of physical
-  comedy\, wordplay and audience play. Ages 4 and up. From $44.50. Details:
-  https://weekendscout.app/e/cincinnati/o-christmas-tea/
-URL:https://weekendscout.app/e/cincinnati/o-christmas-tea/
-END:VEVENT
-BEGIN:VEVENT
-UID:cincinnati-o-christmas-tea-fri-1@weekendscout.app
-DTSTAMP:20261203T011303Z
-DTSTART:20261128T003000Z
-DTEND:20261128T023000Z
-SUMMARY:O Christmas Tea: A British Comedy
-LOCATION:Aronoff Center – Jarson-Kaplan Theater\, 650 Walnut St\, Cincin
- nati\, OH 45202
-DESCRIPTION:London duo James & Jamesy's 90-minute holiday show of physical
-  comedy\, wordplay and audience play. Ages 4 and up. From $44.50. Details:
-  https://weekendscout.app/e/cincinnati/o-christmas-tea/
-URL:https://weekendscout.app/e/cincinnati/o-christmas-tea/
-END:VEVENT
-BEGIN:VEVENT
-UID:cincinnati-o-christmas-tea-sat-0@weekendscout.app
-DTSTAMP:20261203T011303Z
-DTSTART:20261128T200000Z
-DTEND:20261128T220000Z
-SUMMARY:O Christmas Tea: A British Comedy
-LOCATION:Aronoff Center – Jarson-Kaplan Theater\, 650 Walnut St\, Cincin
- nati\, OH 45202
-DESCRIPTION:London duo James & Jamesy's 90-minute holiday show of physical
-  comedy\, wordplay and audience play. Ages 4 and up. From $44.50. Details:
-  https://weekendscout.app/e/cincinnati/o-christmas-tea/
-URL:https://weekendscout.app/e/cincinnati/o-christmas-tea/
-END:VEVENT
-BEGIN:VEVENT
-UID:cincinnati-o-christmas-tea-sat-1@weekendscout.app
-DTSTAMP:20261203T011303Z
-DTSTART:20261129T003000Z
-DTEND:20261129T023000Z
-SUMMARY:O Christmas Tea: A British Comedy
-LOCATION:Aronoff Center – Jarson-Kaplan Theater\, 650 Walnut St\, Cincin
- nati\, OH 45202
-DESCRIPTION:London duo James & Jamesy's 90-minute holiday show of physical
-  comedy\, wordplay and audience play. Ages 4 and up. From $44.50. Details:
-  https://weekendscout.app/e/cincinnati/o-christmas-tea/
-URL:https://weekendscout.app/e/cincinnati/o-christmas-tea/
-END:VEVENT
-BEGIN:VEVENT
-UID:cincinnati-o-christmas-tea-sun-0@weekendscout.app
-DTSTAMP:20261203T011303Z
-DTSTART:20261129T200000Z
-DTEND:20261129T220000Z
-SUMMARY:O Christmas Tea: A British Comedy
-LOCATION:Aronoff Center – Jarson-Kaplan Theater\, 650 Walnut St\, Cincin
- nati\, OH 45202
-DESCRIPTION:London duo James & Jamesy's 90-minute holiday show of physical
-  comedy\, wordplay and audience play. Ages 4 and up. From $44.50. Details:
-  https://weekendscout.app/e/cincinnati/o-christmas-tea/
-URL:https://weekendscout.app/e/cincinnati/o-christmas-tea/
-END:VEVENT
-BEGIN:VEVENT
 UID:cincinnati-cincinnati-christkindlmarkt-fri-0@weekendscout.app
-DTSTAMP:20261203T011303Z
-DTSTART:20261127T200000Z
-DTEND:20261128T020000Z
+DTSTAMP:20261203T013719Z
+DTSTART:20261204T220000Z
+DTEND:20261205T020000Z
 SUMMARY:Cincinnati Christkindlmarkt
 LOCATION:Smale Riverfront Park\, 166 W Mehring Way\, Cincinnati\, OH 45202
 DESCRIPTION:A German-style holiday market on the riverfront by Carol Ann's
-  Carousel\, with food\, drinks\, vendors and holiday lights. Open 3–9 p.
- m. Friday and Saturday and 3–7 p.m. Sunday. Free. Details: https://weeke
- ndscout.app/e/cincinnati/cincinnati-christkindlmarkt/
+  Carousel\, with food\, drinks\, vendors and holiday lights. Open 5–9 p.
+ m. Friday\, 3–9 p.m. Saturday and 3–7 p.m. Sunday. Free. Details: http
+ s://weekendscout.app/e/cincinnati/cincinnati-christkindlmarkt/
 URL:https://weekendscout.app/e/cincinnati/cincinnati-christkindlmarkt/
 END:VEVENT
 BEGIN:VEVENT
 UID:cincinnati-cincinnati-christkindlmarkt-sat-0@weekendscout.app
-DTSTAMP:20261203T011303Z
-DTSTART:20261128T200000Z
-DTEND:20261129T020000Z
+DTSTAMP:20261203T013719Z
+DTSTART:20261205T200000Z
+DTEND:20261206T020000Z
 SUMMARY:Cincinnati Christkindlmarkt
 LOCATION:Smale Riverfront Park\, 166 W Mehring Way\, Cincinnati\, OH 45202
 DESCRIPTION:A German-style holiday market on the riverfront by Carol Ann's
-  Carousel\, with food\, drinks\, vendors and holiday lights. Open 3–9 p.
- m. Friday and Saturday and 3–7 p.m. Sunday. Free. Details: https://weeke
- ndscout.app/e/cincinnati/cincinnati-christkindlmarkt/
+  Carousel\, with food\, drinks\, vendors and holiday lights. Open 5–9 p.
+ m. Friday\, 3–9 p.m. Saturday and 3–7 p.m. Sunday. Free. Details: http
+ s://weekendscout.app/e/cincinnati/cincinnati-christkindlmarkt/
 URL:https://weekendscout.app/e/cincinnati/cincinnati-christkindlmarkt/
 END:VEVENT
 BEGIN:VEVENT
 UID:cincinnati-cincinnati-christkindlmarkt-sun-0@weekendscout.app
-DTSTAMP:20261203T011303Z
-DTSTART:20261129T200000Z
-DTEND:20261130T000000Z
+DTSTAMP:20261203T013719Z
+DTSTART:20261206T200000Z
+DTEND:20261207T000000Z
 SUMMARY:Cincinnati Christkindlmarkt
 LOCATION:Smale Riverfront Park\, 166 W Mehring Way\, Cincinnati\, OH 45202
 DESCRIPTION:A German-style holiday market on the riverfront by Carol Ann's
-  Carousel\, with food\, drinks\, vendors and holiday lights. Open 3–9 p.
- m. Friday and Saturday and 3–7 p.m. Sunday. Free. Details: https://weeke
- ndscout.app/e/cincinnati/cincinnati-christkindlmarkt/
+  Carousel\, with food\, drinks\, vendors and holiday lights. Open 5–9 p.
+ m. Friday\, 3–9 p.m. Saturday and 3–7 p.m. Sunday. Free. Details: http
+ s://weekendscout.app/e/cincinnati/cincinnati-christkindlmarkt/
 URL:https://weekendscout.app/e/cincinnati/cincinnati-christkindlmarkt/
 END:VEVENT
 END:VCALENDAR

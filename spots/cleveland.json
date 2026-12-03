@@ -1,7 +1,7 @@
 {
  "city": "cleveland",
- "updated": "2026-11-24",
- "source": "Dinner, drinks and lunch picks and coordinates from OpenTable (date-night and cocktail-bar lists for downtown Cleveland, restaurant profiles) plus the Great Lakes Brewing Company and West Side Market official sites; attraction coordinates from Wikipedia/Wikiwand (Nov 2026)",
+ "updated": "2026-12-02",
+ "source": "Dinner, drinks and lunch picks and coordinates from OpenTable (date-night and cocktail-bar lists for downtown Cleveland, restaurant profiles) plus the Great Lakes Brewing Company and West Side Market official sites; attraction coordinates from Wikipedia/Wikiwand (Nov 2026); Severance Music Center coordinates from The Cleveland Orchestra's official map link (Dec 2026)",
  "spots": [
   {
    "name": "Cordelia",
@@ -121,6 +121,28 @@
    "price": "Paid admission",
    "blurb": "The city's zoo south of downtown, which hosts Wild Winter Lights on holiday evenings.",
    "blurbEs": "El zoológico de la ciudad, al sur del centro, que presenta Wild Winter Lights en las noches festivas."
+  },
+  {
+   "name": "Playhouse Square",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Playhouse Square",
+   "lat": 41.50111,
+   "lon": -81.68111,
+   "price": "Free to visit",
+   "blurb": "Cleveland's downtown theater district, where the Allen, Mimi Ohio, Hanna and other stages sit under the giant outdoor GE Chandelier on Euclid Avenue.",
+   "blurbEs": "El distrito teatral del centro de Cleveland, donde el Allen, el Mimi Ohio, el Hanna y otros escenarios se encuentran bajo el gran candelabro exterior GE Chandelier en Euclid Avenue."
+  },
+  {
+   "name": "Severance Music Center",
+   "kind": "always",
+   "cuisine": "",
+   "area": "University Circle",
+   "lat": 41.506262,
+   "lon": -81.609414,
+   "price": "Concert tickets vary",
+   "blurb": "The landmark home of The Cleveland Orchestra in University Circle, steps from the Cleveland Museum of Art.",
+   "blurbEs": "La emblemática sede de The Cleveland Orchestra en University Circle, a pasos del Cleveland Museum of Art."
   }
  ]
 }

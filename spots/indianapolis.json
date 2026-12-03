@@ -1,7 +1,7 @@
 {
  "city": "indianapolis",
- "updated": "2026-11-24",
- "source": "Coordinates and listings from OpenTable restaurant pages (rating, hours, meta location), Wikipedia (St. Elmo Steakhouse, Indiana State Museum, Eiteljorg Museum, White River State Park), Downtown Indy, and indianamuseum.org / eiteljorg.org for admission and hours (Nov 2026)",
+ "updated": "2026-12-02",
+ "source": "Coordinates and listings from OpenTable restaurant pages (rating, hours, meta location), Wikipedia (St. Elmo Steakhouse, Indiana State Museum, Eiteljorg Museum, White River State Park), Downtown Indy, and indianamuseum.org / eiteljorg.org for admission and hours (Nov 2026); Indianapolis Zoo and Newfields added Dec 2026 from indianapoliszoo.com, discovernewfields.org and the visitindy.com map marker",
  "spots": [
   {
    "name": "St. Elmo Steak House",
@@ -118,6 +118,28 @@
    "price": "Free",
    "blurb": "Downtown urban park along the White River and Central Canal that is home to several museums and the zoo.",
    "blurbEs": "Parque urbano en el centro a lo largo del río White y el Central Canal, donde están varios museos y el zoológico."
+  },
+  {
+   "name": "Indianapolis Zoo",
+   "kind": "always",
+   "cuisine": "",
+   "area": "White River State Park",
+   "lat": 39.76694,
+   "lon": -86.17694,
+   "price": "Check admission",
+   "blurb": "Downtown zoo in White River State Park; in December it hosts Christmas at the Zoo each evening (closed Christmas Eve and Christmas Day).",
+   "blurbEs": "Zoológico en White River State Park, en el centro; en diciembre organiza Christmas at the Zoo cada noche (cerrado en Nochebuena y Navidad)."
+  },
+  {
+   "name": "Newfields",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Butler-Tarkington",
+   "lat": 39.826,
+   "lon": -86.1855,
+   "price": "Check admission",
+   "blurb": "Campus of the Indianapolis Museum of Art and its gardens on Michigan Road, home of the Winterlights holiday light show through Jan. 3.",
+   "blurbEs": "Campus del Indianapolis Museum of Art y sus jardines en Michigan Road, sede del espectáculo de luces navideñas Winterlights hasta el 3 de enero."
   }
  ]
 }

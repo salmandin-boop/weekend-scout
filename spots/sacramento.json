@@ -1,6 +1,6 @@
 {
  "city": "sacramento",
- "updated": "2026-11-24",
+ "updated": "2026-12-02",
  "source": "Dinner, lunch and drink picks from OpenTable's Sacramento date-night, kid-friendly, cocktail-bar and wine-bar lists, with coordinates from each OpenTable restaurant page; attractions from Wikipedia and California State Parks (parks.ca.gov) (Nov 2026)",
  "spots": [
   {
@@ -129,6 +129,17 @@
    "price": "$5 adults",
    "blurb": "Reconstructed 1840s adobe fort that was a key stop for early overland settlers. Open 10am–5pm; $3 youth, free for 5 and under.",
    "blurbEs": "Fuerte de adobe de la década de 1840 reconstruido, parada clave de los primeros colonos que llegaban por tierra. Abierto de 10am a 5pm; $3 jóvenes, gratis para menores de 5 años."
+  },
+  {
+   "name": "Sacramento Central Farmers Market",
+   "kind": "always",
+   "cuisine": "Market",
+   "area": "Land Park / Broadway",
+   "lat": 38.56668,
+   "lon": -121.5031,
+   "price": "Free",
+   "blurb": "The city's big year-round Sunday farmers market under Highway 50 at 8th and W, 8am–noon.",
+   "blurbEs": "El gran mercado agrícola dominical de la ciudad, abierto todo el año bajo la autopista 50 en 8th y W, de 8am a mediodía."
   }
  ]
 }

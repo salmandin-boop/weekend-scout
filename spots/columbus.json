@@ -1,7 +1,7 @@
 {
  "city": "columbus",
- "updated": "2026-11-24",
- "source": "Dinner picks from Experience Columbus's romantic restaurants guide, lunch and bar picks from OpenTable listings (coordinates from each OpenTable page), North Market Bridge Park from northmarket.org, attractions from dbpedia.org (Wikipedia data), columbusmuseum.org and fpconservatory.org (Nov 2026)",
+ "updated": "2026-12-02",
+ "source": "Dinner picks from Experience Columbus's romantic restaurants guide, lunch and bar picks from OpenTable listings (coordinates from each OpenTable page), North Market Bridge Park from northmarket.org, attractions from dbpedia.org (Wikipedia data), columbusmuseum.org and fpconservatory.org (Nov 2026); Columbus Zoo and Riverside Crossing Park added Dec 2026 from columbuszoo.org and dublinohiousa.gov (coordinates reused from the events file)",
  "spots": [
   {
    "name": "Veritas",
@@ -118,6 +118,28 @@
    "price": "Free",
    "blurb": "A historic neighborhood of brick streets and restored 19th-century houses just south of downtown, good for a walk.",
    "blurbEs": "Un barrio histórico de calles de ladrillo y casas restauradas del siglo XIX, justo al sur del centro, ideal para pasear."
+  },
+  {
+   "name": "Columbus Zoo and Aquarium",
+   "kind": "always",
+   "cuisine": "Zoo",
+   "area": "Powell",
+   "lat": 40.15627,
+   "lon": -83.1184,
+   "price": "$27.95–$34.95 ($18.95–$24.95 Franklin Co.)",
+   "blurb": "Central Ohio's big zoo and aquarium north of the city. In December it is open noon–5 p.m., with Wildlights holiday lights in the evenings through Jan. 3.",
+   "blurbEs": "El gran zoológico y acuario del centro de Ohio, al norte de la ciudad. En diciembre abre de mediodía a 5 p.m., con las luces navideñas de Wildlights por las noches hasta el 3 de enero."
+  },
+  {
+   "name": "Riverside Crossing Park",
+   "kind": "always",
+   "cuisine": "Park",
+   "area": "Dublin (Bridge Park)",
+   "lat": 40.10252,
+   "lon": -83.11119,
+   "price": "Free",
+   "blurb": "A riverfront park in Downtown Dublin at the base of the Dublin Link pedestrian bridge, next to the Bridge Park dining district.",
+   "blurbEs": "Un parque junto al río en el centro de Dublin, al pie del puente peatonal Dublin Link, junto a la zona de restaurantes de Bridge Park."
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "city": "kansas-city",
- "updated": "2026-11-24",
+ "updated": "2026-12-02",
  "source": "Visit KC (visitkc.com) listings and guides (streetcar dining guide, lunch spots, cocktail bars) and OpenTable's Crossroads romantic-restaurant rankings, checked Nov 2026.",
  "spots": [
   {
@@ -148,6 +148,17 @@
    "price": "Free",
    "blurb": "Spanish-style shopping district whose holiday lights outline its shops, domes and towers from Thanksgiving to mid-January.",
    "blurbEs": "Distrito comercial de estilo español cuyas luces navideñas delinean tiendas, cúpulas y torres desde Acción de Gracias hasta mediados de enero."
+  },
+  {
+   "name": "Kansas City Zoo & Aquarium",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Swope Park",
+   "lat": 39.00694,
+   "lon": -94.52917,
+   "price": "Tickets",
+   "blurb": "The city's zoo and aquarium in Swope Park, southeast Kansas City.",
+   "blurbEs": "El zoológico y acuario de la ciudad en Swope Park, en el sureste de Kansas City."
   }
  ]
 }

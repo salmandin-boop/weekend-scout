@@ -1,7 +1,7 @@
 {
  "city": "salt-lake-city",
- "updated": "2026-11-24",
- "source": "Dinner and bar picks from OpenTable's best romantic restaurants in downtown Salt Lake City list, lunch from Visit Salt Lake's kid-friendly restaurants guide; restaurant coordinates from OpenTable listing metadata, attraction coordinates from Wikipedia (Nov 2026)",
+ "updated": "2026-12-02",
+ "source": "Dinner and bar picks from OpenTable's best romantic restaurants in downtown Salt Lake City list, lunch from Visit Salt Lake's kid-friendly restaurants guide; restaurant coordinates from OpenTable listing metadata, attraction coordinates from Wikipedia (Nov 2026); Tracy Aviary, This Is The Place Heritage Park and UMOCA coordinates from KSL.com event listings (Dec 2026)",
  "spots": [
   {
    "name": "Caffe Molise",
@@ -94,6 +94,39 @@
    "price": "Paid admission",
    "blurb": "Salt Lake City's zoo on the east side of town, about 15 minutes from downtown.",
    "blurbEs": "El zoológico de Salt Lake City, en el lado este de la ciudad, a unos 15 minutos del centro."
+  },
+  {
+   "name": "Tracy Aviary",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Liberty Park",
+   "lat": 40.74165,
+   "lon": -111.87666,
+   "price": "Paid admission",
+   "blurb": "A bird park inside Liberty Park, south of downtown, home to birds from around the world.",
+   "blurbEs": "Un parque de aves dentro de Liberty Park, al sur del centro, con aves de todo el mundo."
+  },
+  {
+   "name": "This Is The Place Heritage Park",
+   "kind": "always",
+   "cuisine": "",
+   "area": "East Bench",
+   "lat": 40.75076,
+   "lon": -111.81223,
+   "price": "Varies by event",
+   "blurb": "A pioneer-era heritage village at the mouth of Emigration Canyon, across the road from Hogle Zoo.",
+   "blurbEs": "Una aldea histórica de la época pionera a la entrada de Emigration Canyon, frente al zoológico Hogle."
+  },
+  {
+   "name": "Utah Museum of Contemporary Art",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Downtown",
+   "lat": 40.76825,
+   "lon": -111.89477,
+   "price": "Suggested donation",
+   "blurb": "A downtown contemporary art museum on West Temple, steps from Abravanel Hall.",
+   "blurbEs": "Un museo de arte contemporáneo en West Temple, en el centro, a pasos de Abravanel Hall."
   }
  ]
 }
