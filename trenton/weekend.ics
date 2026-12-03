@@ -8,179 +8,184 @@ X-WR-CALDESC:Hand-checked weekend picks in Trenton, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:trenton-palmer-square-tree-lighting-2026-fri-0@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART:20261127T220000Z
-DTEND:20261127T230000Z
-SUMMARY:Palmer Square Annual Tree Lighting
+UID:trenton-trenton-ironhawks-norfolk-2026-12-04-fri-0@weekendscout.app
+DTSTAMP:20261203T044026Z
+DTSTART:20261205T000000Z
+DTEND:20261205T020000Z
+SUMMARY:Trenton Ironhawks vs. Norfolk Admirals
+LOCATION:CURE Insurance Arena\, 81 Hamilton Ave\, Trenton\, NJ 08611
+DESCRIPTION:ECHL hockey downtown on Friday (Union Night) and Saturday (All
+  Levels Hockey Night)\, the first two games of a three-game weekend set. T
+ ickets. Details: https://weekendscout.app/e/trenton/trenton-ironhawks-norf
+ olk-2026-12-04/
+URL:https://weekendscout.app/e/trenton/trenton-ironhawks-norfolk-2026-12-04/
+END:VEVENT
+BEGIN:VEVENT
+UID:trenton-trenton-ironhawks-norfolk-2026-12-04-sat-0@weekendscout.app
+DTSTAMP:20261203T044026Z
+DTSTART:20261205T230000Z
+DTEND:20261206T010000Z
+SUMMARY:Trenton Ironhawks vs. Norfolk Admirals
+LOCATION:CURE Insurance Arena\, 81 Hamilton Ave\, Trenton\, NJ 08611
+DESCRIPTION:ECHL hockey downtown on Friday (Union Night) and Saturday (All
+  Levels Hockey Night)\, the first two games of a three-game weekend set. T
+ ickets. Details: https://weekendscout.app/e/trenton/trenton-ironhawks-norf
+ olk-2026-12-04/
+URL:https://weekendscout.app/e/trenton/trenton-ironhawks-norfolk-2026-12-04/
+END:VEVENT
+BEGIN:VEVENT
+UID:trenton-trenton-ironhawks-holiday-party-2026-12-06-sun-0@weekendscout.app
+DTSTAMP:20261203T044026Z
+DTSTART:20261206T200000Z
+DTEND:20261206T220000Z
+SUMMARY:Ironhawks vs. Norfolk: Hawkey's Holiday Party
+LOCATION:CURE Insurance Arena\, 81 Hamilton Ave\, Trenton\, NJ 08611
+DESCRIPTION:A Sunday-afternoon hockey matinee with a holiday party theme h
+ osted by mascot Hawkey. Tickets. Details: https://weekendscout.app/e/trent
+ on/trenton-ironhawks-holiday-party-2026-12-06/
+URL:https://weekendscout.app/e/trenton/trenton-ironhawks-holiday-party-2026-12-06/
+END:VEVENT
+BEGIN:VEVENT
+UID:trenton-twas-the-night-before-christmas-kelsey-2026-fri-0@weekendscout.app
+DTSTAMP:20261203T044026Z
+DTSTART:20261205T000000Z
+DTEND:20261205T020000Z
+SUMMARY:'Twas the Night Before Christmas
+LOCATION:Kelsey Theatre\, 1200 Old Trenton Rd\, West Windsor\, NJ 08550
+DESCRIPTION:The Kelsey Players' family musical based on Clement Moore's po
+ em\, made for the youngest theatergoers\, with photos with Santa afterward
+ . Rated G. $16–$18. Details: https://weekendscout.app/e/trenton/twas-the
+ -night-before-christmas-kelsey-2026/
+URL:https://weekendscout.app/e/trenton/twas-the-night-before-christmas-kelsey-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:trenton-twas-the-night-before-christmas-kelsey-2026-sat-0@weekendscout.app
+DTSTAMP:20261203T044026Z
+DTSTART:20261205T180000Z
+DTEND:20261205T200000Z
+SUMMARY:'Twas the Night Before Christmas
+LOCATION:Kelsey Theatre\, 1200 Old Trenton Rd\, West Windsor\, NJ 08550
+DESCRIPTION:The Kelsey Players' family musical based on Clement Moore's po
+ em\, made for the youngest theatergoers\, with photos with Santa afterward
+ . Rated G. $16–$18. Details: https://weekendscout.app/e/trenton/twas-the
+ -night-before-christmas-kelsey-2026/
+URL:https://weekendscout.app/e/trenton/twas-the-night-before-christmas-kelsey-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:trenton-twas-the-night-before-christmas-kelsey-2026-sat-1@weekendscout.app
+DTSTAMP:20261203T044026Z
+DTSTART:20261205T210000Z
+DTEND:20261205T230000Z
+SUMMARY:'Twas the Night Before Christmas
+LOCATION:Kelsey Theatre\, 1200 Old Trenton Rd\, West Windsor\, NJ 08550
+DESCRIPTION:The Kelsey Players' family musical based on Clement Moore's po
+ em\, made for the youngest theatergoers\, with photos with Santa afterward
+ . Rated G. $16–$18. Details: https://weekendscout.app/e/trenton/twas-the
+ -night-before-christmas-kelsey-2026/
+URL:https://weekendscout.app/e/trenton/twas-the-night-before-christmas-kelsey-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:trenton-twas-the-night-before-christmas-kelsey-2026-sun-0@weekendscout.app
+DTSTAMP:20261203T044026Z
+DTSTART:20261206T180000Z
+DTEND:20261206T200000Z
+SUMMARY:'Twas the Night Before Christmas
+LOCATION:Kelsey Theatre\, 1200 Old Trenton Rd\, West Windsor\, NJ 08550
+DESCRIPTION:The Kelsey Players' family musical based on Clement Moore's po
+ em\, made for the youngest theatergoers\, with photos with Santa afterward
+ . Rated G. $16–$18. Details: https://weekendscout.app/e/trenton/twas-the
+ -night-before-christmas-kelsey-2026/
+URL:https://weekendscout.app/e/trenton/twas-the-night-before-christmas-kelsey-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:trenton-twas-the-night-before-christmas-kelsey-2026-sun-1@weekendscout.app
+DTSTAMP:20261203T044026Z
+DTSTART:20261206T210000Z
+DTEND:20261206T230000Z
+SUMMARY:'Twas the Night Before Christmas
+LOCATION:Kelsey Theatre\, 1200 Old Trenton Rd\, West Windsor\, NJ 08550
+DESCRIPTION:The Kelsey Players' family musical based on Clement Moore's po
+ em\, made for the youngest theatergoers\, with photos with Santa afterward
+ . Rated G. $16–$18. Details: https://weekendscout.app/e/trenton/twas-the
+ -night-before-christmas-kelsey-2026/
+URL:https://weekendscout.app/e/trenton/twas-the-night-before-christmas-kelsey-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:trenton-grounds-for-sculpture-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T044026Z
+DTSTART:20261204T150000Z
+DTEND:20261204T220000Z
+SUMMARY:Grounds For Sculpture & Family Open Studios
+LOCATION:Grounds For Sculpture\, 80 Sculptors Way\, Hamilton\, NJ 08619
+DESCRIPTION:The sculpture park is open all weekend\; on Saturday\, 11 a.m.
+ –3 p.m.\, Family Open Studios: Flurry of Flakes is included with admissi
+ on. Adults $15\, ages 6–17 $12\, 5 and under free. $15. Details: https:/
+ /weekendscout.app/e/trenton/grounds-for-sculpture-2026-12/
+URL:https://weekendscout.app/e/trenton/grounds-for-sculpture-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:trenton-grounds-for-sculpture-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T044026Z
+DTSTART:20261205T150000Z
+DTEND:20261205T220000Z
+SUMMARY:Grounds For Sculpture & Family Open Studios
+LOCATION:Grounds For Sculpture\, 80 Sculptors Way\, Hamilton\, NJ 08619
+DESCRIPTION:The sculpture park is open all weekend\; on Saturday\, 11 a.m.
+ –3 p.m.\, Family Open Studios: Flurry of Flakes is included with admissi
+ on. Adults $15\, ages 6–17 $12\, 5 and under free. $15. Details: https:/
+ /weekendscout.app/e/trenton/grounds-for-sculpture-2026-12/
+URL:https://weekendscout.app/e/trenton/grounds-for-sculpture-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:trenton-grounds-for-sculpture-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T044026Z
+DTSTART:20261206T150000Z
+DTEND:20261206T220000Z
+SUMMARY:Grounds For Sculpture & Family Open Studios
+LOCATION:Grounds For Sculpture\, 80 Sculptors Way\, Hamilton\, NJ 08619
+DESCRIPTION:The sculpture park is open all weekend\; on Saturday\, 11 a.m.
+ –3 p.m.\, Family Open Studios: Flurry of Flakes is included with admissi
+ on. Adults $15\, ages 6–17 $12\, 5 and under free. $15. Details: https:/
+ /weekendscout.app/e/trenton/grounds-for-sculpture-2026-12/
+URL:https://weekendscout.app/e/trenton/grounds-for-sculpture-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:trenton-nj-state-museum-meteor-showers-talk-2026-sat-0@weekendscout.app
+DTSTAMP:20261203T044026Z
+DTSTART:20261205T211500Z
+DTEND:20261205T231500Z
+SUMMARY:Winter Meteor Showers Talk at the State Museum Planetarium
+LOCATION:New Jersey State Museum\, 205 W State St\, Trenton\, NJ 08608
+DESCRIPTION:A free planetarium talk on the winter meteor showers\; reserve
+  a seat on Humanitix. Regular planetarium shows run Saturday and Sunday at
+  noon\, 1\, 2 and 3 p.m. Free (reserve). Details: https://weekendscout.app
+ /e/trenton/nj-state-museum-meteor-showers-talk-2026/
+URL:https://weekendscout.app/e/trenton/nj-state-museum-meteor-showers-talk-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:trenton-palmer-square-strolling-entertainment-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T044026Z
+DTSTART:20261205T180000Z
+DTEND:20261205T200000Z
+SUMMARY:Holiday Strolling Entertainment at Palmer Square
 LOCATION:Palmer Square\, 40 Nassau St\, Princeton\, NJ 08542
-DESCRIPTION:Princeton's holiday season starts with the tree lighting on th
- e Green\, about 12 miles from Trenton. Strolling holiday entertainment fol
- lows Saturday and Sunday\, 1–3 p.m. Free. Details: https://weekendscout.
- app/e/trenton/palmer-square-tree-lighting-2026/
-URL:https://weekendscout.app/e/trenton/palmer-square-tree-lighting-2026/
+DESCRIPTION:Holiday performers stroll Princeton's decorated town square ev
+ ery December weekend afternoon\, about 12 miles from Trenton. Free. Detail
+ s: https://weekendscout.app/e/trenton/palmer-square-strolling-entertainmen
+ t-2026-12/
+URL:https://weekendscout.app/e/trenton/palmer-square-strolling-entertainment-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:trenton-nj-state-museum-thanksgiving-drop-in-2026-fri-0@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART:20261127T170000Z
-DTEND:20261127T200000Z
-SUMMARY:Thanksgiving Weekend Drop-in at the State Museum
-LOCATION:New Jersey State Museum\, 205 W State St\, Trenton\, NJ 08608
-DESCRIPTION:Free drop-in crafts in the Imagination Studio: a birch-bark-st
- yle box on Friday and a 3D painted owl on Saturday. Museum admission is fr
- ee\; planetarium shows are extra. Free. Details: https://weekendscout.app/
- e/trenton/nj-state-museum-thanksgiving-drop-in-2026/
-URL:https://weekendscout.app/e/trenton/nj-state-museum-thanksgiving-drop-in-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:trenton-nj-state-museum-thanksgiving-drop-in-2026-sat-0@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART:20261128T170000Z
-DTEND:20261128T200000Z
-SUMMARY:Thanksgiving Weekend Drop-in at the State Museum
-LOCATION:New Jersey State Museum\, 205 W State St\, Trenton\, NJ 08608
-DESCRIPTION:Free drop-in crafts in the Imagination Studio: a birch-bark-st
- yle box on Friday and a 3D painted owl on Saturday. Museum admission is fr
- ee\; planetarium shows are extra. Free. Details: https://weekendscout.app/
- e/trenton/nj-state-museum-thanksgiving-drop-in-2026/
-URL:https://weekendscout.app/e/trenton/nj-state-museum-thanksgiving-drop-in-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:trenton-grounds-for-sculpture-holiday-artisan-market-2026-fri-0@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART:20261127T150000Z
-DTEND:20261127T220000Z
-SUMMARY:Grounds For Sculpture & Holiday Artisan Market
-LOCATION:Grounds For Sculpture\, 80 Sculptors Way\, Hamilton\, NJ 08619
-DESCRIPTION:The sculpture park is open all weekend\, and its indoor Holida
- y Artisan Market runs Saturday and Sunday (included with admission). Adult
- s $25\, ages 6–17 $12\, 5 and under free. $25. Details: https://weekends
- cout.app/e/trenton/grounds-for-sculpture-holiday-artisan-market-2026/
-URL:https://weekendscout.app/e/trenton/grounds-for-sculpture-holiday-artisan-market-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:trenton-grounds-for-sculpture-holiday-artisan-market-2026-sat-0@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART:20261128T150000Z
-DTEND:20261128T220000Z
-SUMMARY:Grounds For Sculpture & Holiday Artisan Market
-LOCATION:Grounds For Sculpture\, 80 Sculptors Way\, Hamilton\, NJ 08619
-DESCRIPTION:The sculpture park is open all weekend\, and its indoor Holida
- y Artisan Market runs Saturday and Sunday (included with admission). Adult
- s $25\, ages 6–17 $12\, 5 and under free. $25. Details: https://weekends
- cout.app/e/trenton/grounds-for-sculpture-holiday-artisan-market-2026/
-URL:https://weekendscout.app/e/trenton/grounds-for-sculpture-holiday-artisan-market-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:trenton-grounds-for-sculpture-holiday-artisan-market-2026-sun-0@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART:20261129T150000Z
-DTEND:20261129T220000Z
-SUMMARY:Grounds For Sculpture & Holiday Artisan Market
-LOCATION:Grounds For Sculpture\, 80 Sculptors Way\, Hamilton\, NJ 08619
-DESCRIPTION:The sculpture park is open all weekend\, and its indoor Holida
- y Artisan Market runs Saturday and Sunday (included with admission). Adult
- s $25\, ages 6–17 $12\, 5 and under free. $25. Details: https://weekends
- cout.app/e/trenton/grounds-for-sculpture-holiday-artisan-market-2026/
-URL:https://weekendscout.app/e/trenton/grounds-for-sculpture-holiday-artisan-market-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:trenton-descendants-musical-kelsey-2026-sat-0@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART:20261128T190000Z
-DTEND:20261128T210000Z
-SUMMARY:Disney's Descendants\, The Musical
-LOCATION:Kelsey Theatre\, 1200 Old Trenton Rd\, West Windsor\, NJ 08550
-DESCRIPTION:Thank You 5 Productions stages the Disney musical at Mercer Co
- unty Community College's Kelsey Theatre. Rated G. $24–$26. Details: http
- s://weekendscout.app/e/trenton/descendants-musical-kelsey-2026/
-URL:https://weekendscout.app/e/trenton/descendants-musical-kelsey-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:trenton-descendants-musical-kelsey-2026-sat-1@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART:20261129T010000Z
-DTEND:20261129T030000Z
-SUMMARY:Disney's Descendants\, The Musical
-LOCATION:Kelsey Theatre\, 1200 Old Trenton Rd\, West Windsor\, NJ 08550
-DESCRIPTION:Thank You 5 Productions stages the Disney musical at Mercer Co
- unty Community College's Kelsey Theatre. Rated G. $24–$26. Details: http
- s://weekendscout.app/e/trenton/descendants-musical-kelsey-2026/
-URL:https://weekendscout.app/e/trenton/descendants-musical-kelsey-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:trenton-descendants-musical-kelsey-2026-sun-0@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART:20261129T190000Z
-DTEND:20261129T210000Z
-SUMMARY:Disney's Descendants\, The Musical
-LOCATION:Kelsey Theatre\, 1200 Old Trenton Rd\, West Windsor\, NJ 08550
-DESCRIPTION:Thank You 5 Productions stages the Disney musical at Mercer Co
- unty Community College's Kelsey Theatre. Rated G. $24–$26. Details: http
- s://weekendscout.app/e/trenton/descendants-musical-kelsey-2026/
-URL:https://weekendscout.app/e/trenton/descendants-musical-kelsey-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:trenton-trenton-ironhawks-hockey-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART:20261128T000000Z
-DTEND:20261128T020000Z
-SUMMARY:Trenton Ironhawks vs. Trois-Rivières Lions
-LOCATION:CURE Insurance Arena\, 81 Hamilton Ave\, Trenton\, NJ 08611
-DESCRIPTION:Friday-night ECHL hockey downtown\; it's Teachers & Educators 
- Appreciation Night. Tickets. Details: https://weekendscout.app/e/trenton/t
- renton-ironhawks-hockey-2026-11/
-URL:https://weekendscout.app/e/trenton/trenton-ironhawks-hockey-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:trenton-trenton-ironhawks-reading-2026-11-29-sun-0@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART:20261129T200000Z
-DTEND:20261129T220000Z
-SUMMARY:Trenton Ironhawks vs. Reading Royals
-LOCATION:CURE Insurance Arena\, 81 Hamilton Ave\, Trenton\, NJ 08611
-DESCRIPTION:A Sunday Family Matinee with a Peanuts theme. Tickets. Details
- : https://weekendscout.app/e/trenton/trenton-ironhawks-reading-2026-11-29/
-URL:https://weekendscout.app/e/trenton/trenton-ironhawks-reading-2026-11-29/
-END:VEVENT
-BEGIN:VEVENT
-UID:trenton-cadwalader-park-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-TRANSP:TRANSPARENT
-SUMMARY:Cadwalader Park
-LOCATION:Cadwalader Park\, 299 Parkside Ave\, Trenton\, NJ 08618
-DESCRIPTION:The Olmsted-designed city park\, with trails and the Trenton C
- ity Museum in Ellarslie mansion. Free. Details: https://weekendscout.app/e
- /trenton/cadwalader-park-2026-11/
-URL:https://weekendscout.app/e/trenton/cadwalader-park-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:trenton-cadwalader-park-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-TRANSP:TRANSPARENT
-SUMMARY:Cadwalader Park
-LOCATION:Cadwalader Park\, 299 Parkside Ave\, Trenton\, NJ 08618
-DESCRIPTION:The Olmsted-designed city park\, with trails and the Trenton C
- ity Museum in Ellarslie mansion. Free. Details: https://weekendscout.app/e
- /trenton/cadwalader-park-2026-11/
-URL:https://weekendscout.app/e/trenton/cadwalader-park-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:trenton-cadwalader-park-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-TRANSP:TRANSPARENT
-SUMMARY:Cadwalader Park
-LOCATION:Cadwalader Park\, 299 Parkside Ave\, Trenton\, NJ 08618
-DESCRIPTION:The Olmsted-designed city park\, with trails and the Trenton C
- ity Museum in Ellarslie mansion. Free. Details: https://weekendscout.app/e
- /trenton/cadwalader-park-2026-11/
-URL:https://weekendscout.app/e/trenton/cadwalader-park-2026-11/
+UID:trenton-palmer-square-strolling-entertainment-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T044026Z
+DTSTART:20261206T180000Z
+DTEND:20261206T200000Z
+SUMMARY:Holiday Strolling Entertainment at Palmer Square
+LOCATION:Palmer Square\, 40 Nassau St\, Princeton\, NJ 08542
+DESCRIPTION:Holiday performers stroll Princeton's decorated town square ev
+ ery December weekend afternoon\, about 12 miles from Trenton. Free. Detail
+ s: https://weekendscout.app/e/trenton/palmer-square-strolling-entertainmen
+ t-2026-12/
+URL:https://weekendscout.app/e/trenton/palmer-square-strolling-entertainment-2026-12/
 END:VEVENT
 END:VCALENDAR

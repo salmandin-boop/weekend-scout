@@ -8,163 +8,216 @@ X-WR-CALDESC:Hand-checked weekend picks in Atlantic City, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:atlantic-city-atlantic-city-boardwalk-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-TRANSP:TRANSPARENT
-SUMMARY:Atlantic City Boardwalk
-LOCATION:Atlantic City Boardwalk\, Boardwalk\, Atlantic City\, NJ 08401
-DESCRIPTION:The original boardwalk: 5.5 miles of ocean views\, arcades\, s
- altwater taffy and casinos. Free. Details: https://weekendscout.app/e/atla
- ntic-city/atlantic-city-boardwalk-2026-11/
-URL:https://weekendscout.app/e/atlantic-city/atlantic-city-boardwalk-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:atlantic-city-atlantic-city-boardwalk-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-TRANSP:TRANSPARENT
-SUMMARY:Atlantic City Boardwalk
-LOCATION:Atlantic City Boardwalk\, Boardwalk\, Atlantic City\, NJ 08401
-DESCRIPTION:The original boardwalk: 5.5 miles of ocean views\, arcades\, s
- altwater taffy and casinos. Free. Details: https://weekendscout.app/e/atla
- ntic-city/atlantic-city-boardwalk-2026-11/
-URL:https://weekendscout.app/e/atlantic-city/atlantic-city-boardwalk-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:atlantic-city-atlantic-city-boardwalk-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-TRANSP:TRANSPARENT
-SUMMARY:Atlantic City Boardwalk
-LOCATION:Atlantic City Boardwalk\, Boardwalk\, Atlantic City\, NJ 08401
-DESCRIPTION:The original boardwalk: 5.5 miles of ocean views\, arcades\, s
- altwater taffy and casinos. Free. Details: https://weekendscout.app/e/atla
- ntic-city/atlantic-city-boardwalk-2026-11/
-URL:https://weekendscout.app/e/atlantic-city/atlantic-city-boardwalk-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:atlantic-city-kem-borgata-2026-11-27-fri-0@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART:20261128T010000Z
-DTEND:20261128T030000Z
-SUMMARY:Kem
+UID:atlantic-city-derek-hough-borgata-2026-12-04-fri-0@weekendscout.app
+DTSTAMP:20261203T044026Z
+DTSTART:20261205T010000Z
+DTEND:20261205T030000Z
+SUMMARY:Derek Hough: Dance for the Holidays
 LOCATION:Borgata Event Center\, 1 Borgata Way\, Atlantic City\, NJ 08401
-DESCRIPTION:The Detroit R&B singer behind “Love Calls” and “Share My
-  Life” plays Borgata on Black Friday night. Tickets. Details: https://we
- ekendscout.app/e/atlantic-city/kem-borgata-2026-11-27/
-URL:https://weekendscout.app/e/atlantic-city/kem-borgata-2026-11-27/
+DESCRIPTION:The Dancing with the Stars judge leads a full dance company th
+ rough holiday classics and pop hits. Tickets. Details: https://weekendscou
+ t.app/e/atlantic-city/derek-hough-borgata-2026-12-04/
+URL:https://weekendscout.app/e/atlantic-city/derek-hough-borgata-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
-UID:atlantic-city-chris-isaak-borgata-2026-11-27-fri-0@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART:20261128T010000Z
-DTEND:20261128T030000Z
-SUMMARY:Chris Isaak: On Tour for the Holidays
-LOCATION:Borgata Music Box\, 1 Borgata Way\, Atlantic City\, NJ 08401
-DESCRIPTION:The “Wicked Game” crooner brings his holiday tour\, mixing
-  rockabilly hits with Christmas songs\, to the intimate Music Box. Tickets
- . Details: https://weekendscout.app/e/atlantic-city/chris-isaak-borgata-20
- 26-11-27/
-URL:https://weekendscout.app/e/atlantic-city/chris-isaak-borgata-2026-11-27/
-END:VEVENT
-BEGIN:VEVENT
-UID:atlantic-city-temptations-four-tops-hard-rock-2026-11-27-fri-0@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART:20261128T020000Z
-DTEND:20261128T040000Z
-SUMMARY:The Temptations and The Four Tops
+UID:atlantic-city-paul-anka-hard-rock-2026-12-04-fri-0@weekendscout.app
+DTSTAMP:20261203T044026Z
+DTSTART:20261205T010000Z
+DTEND:20261205T030000Z
+SUMMARY:Paul Anka
 LOCATION:Hard Rock Live at Etess Arena\, 1000 Boardwalk\, Atlantic City\, 
  NJ 08401
-DESCRIPTION:Two Motown legends share one bill on Black Friday: “My Girl\
- ,” “I Can’t Help Myself” and a night of sing-alongs. Tickets. Deta
- ils: https://weekendscout.app/e/atlantic-city/temptations-four-tops-hard-r
- ock-2026-11-27/
-URL:https://weekendscout.app/e/atlantic-city/temptations-four-tops-hard-rock-2026-11-27/
+DESCRIPTION:The singer-songwriter behind “Diana\,” “Put Your Head on
+  My Shoulder” and the words to “My Way” plays Hard Rock’s arena. T
+ ickets. Details: https://weekendscout.app/e/atlantic-city/paul-anka-hard-r
+ ock-2026-12-04/
+URL:https://weekendscout.app/e/atlantic-city/paul-anka-hard-rock-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
-UID:atlantic-city-magical-cirque-christmas-tropicana-2026-11-28-sat-0@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART:20261129T010000Z
-DTEND:20261129T030000Z
-SUMMARY:A Magical Cirque Christmas
-LOCATION:Tropicana Showroom\, 2831 Boardwalk\, Atlantic City\, NJ 08401
-DESCRIPTION:Acrobats\, aerialists\, contortionists and jugglers perform to
-  well-known Christmas songs\, hosted by magician Mark Clearview. Billed as
-  suitable for all ages. Tickets. Details: https://weekendscout.app/e/atlan
- tic-city/magical-cirque-christmas-tropicana-2026-11-28/
-URL:https://weekendscout.app/e/atlantic-city/magical-cirque-christmas-tropicana-2026-11-28/
-END:VEVENT
-BEGIN:VEVENT
-UID:atlantic-city-jason-bonham-led-zeppelin-hard-rock-2026-11-28-sat-0@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART:20261129T010000Z
-DTEND:20261129T030000Z
-SUMMARY:Jason Bonham’s Led Zeppelin Evening
+UID:atlantic-city-hanson-sound-waves-2026-12-04-fri-0@weekendscout.app
+DTSTAMP:20261203T044026Z
+DTSTART:20261205T010000Z
+DTEND:20261205T030000Z
+SUMMARY:Hanson
 LOCATION:Sound Waves at Hard Rock\, 1000 Boardwalk\, Atlantic City\, NJ 08
  401
-DESCRIPTION:John Bonham’s son leads a full-throttle night of Led Zeppeli
- n songs in Hard Rock’s Sound Waves room. From $79. Details: https://week
- endscout.app/e/atlantic-city/jason-bonham-led-zeppelin-hard-rock-2026-11-2
- 8/
-URL:https://weekendscout.app/e/atlantic-city/jason-bonham-led-zeppelin-hard-rock-2026-11-28/
+DESCRIPTION:Brothers Isaac\, Taylor and Zac Hanson bring “MMMBop” and 
+ three decades of pop-rock to the intimate Sound Waves room. From $99. Deta
+ ils: https://weekendscout.app/e/atlantic-city/hanson-sound-waves-2026-12-0
+ 4/
+URL:https://weekendscout.app/e/atlantic-city/hanson-sound-waves-2026-12-04/
+END:VEVENT
+BEGIN:VEVENT
+UID:atlantic-city-jerry-seinfeld-borgata-2026-12-05-sat-0@weekendscout.app
+DTSTAMP:20261203T044026Z
+DTSTART:20261206T010000Z
+DTEND:20261206T030000Z
+SUMMARY:Jerry Seinfeld
+LOCATION:Borgata Event Center\, 1 Borgata Way\, Atlantic City\, NJ 08401
+DESCRIPTION:The king of observational stand-up returns to Borgata for a Sa
+ turday night set. Tickets. Details: https://weekendscout.app/e/atlantic-ci
+ ty/jerry-seinfeld-borgata-2026-12-05/
+URL:https://weekendscout.app/e/atlantic-city/jerry-seinfeld-borgata-2026-12-05/
+END:VEVENT
+BEGIN:VEVENT
+UID:atlantic-city-christmas-story-musical-borgata-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T044026Z
+DTSTART:20261205T200000Z
+DTEND:20261205T220000Z
+SUMMARY:A Christmas Story: The Musical
+LOCATION:Borgata Music Box\, 1 Borgata Way\, Atlantic City\, NJ 08401
+DESCRIPTION:Ralphie’s quest for a Red Ryder BB gun\, set to song\, opens
+  its December run at the Music Box: two shows Saturday and one Sunday. Tic
+ kets. Details: https://weekendscout.app/e/atlantic-city/christmas-story-mu
+ sical-borgata-2026-12/
+URL:https://weekendscout.app/e/atlantic-city/christmas-story-musical-borgata-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:atlantic-city-christmas-story-musical-borgata-2026-12-sat-1@weekendscout.app
+DTSTAMP:20261203T044026Z
+DTSTART:20261206T010000Z
+DTEND:20261206T030000Z
+SUMMARY:A Christmas Story: The Musical
+LOCATION:Borgata Music Box\, 1 Borgata Way\, Atlantic City\, NJ 08401
+DESCRIPTION:Ralphie’s quest for a Red Ryder BB gun\, set to song\, opens
+  its December run at the Music Box: two shows Saturday and one Sunday. Tic
+ kets. Details: https://weekendscout.app/e/atlantic-city/christmas-story-mu
+ sical-borgata-2026-12/
+URL:https://weekendscout.app/e/atlantic-city/christmas-story-musical-borgata-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:atlantic-city-christmas-story-musical-borgata-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T044026Z
+DTSTART:20261206T210000Z
+DTEND:20261206T230000Z
+SUMMARY:A Christmas Story: The Musical
+LOCATION:Borgata Music Box\, 1 Borgata Way\, Atlantic City\, NJ 08401
+DESCRIPTION:Ralphie’s quest for a Red Ryder BB gun\, set to song\, opens
+  its December run at the Music Box: two shows Saturday and one Sunday. Tic
+ kets. Details: https://weekendscout.app/e/atlantic-city/christmas-story-mu
+ sical-borgata-2026-12/
+URL:https://weekendscout.app/e/atlantic-city/christmas-story-musical-borgata-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:atlantic-city-noyes-holiday-market-2026-sat-0@weekendscout.app
+DTSTAMP:20261203T044026Z
+DTSTART:20261205T170000Z
+DTEND:20261205T220000Z
+SUMMARY:Noyes Holiday Market & Gingerbread Village
+LOCATION:Noyes Arts Garage of Stockton University\, 2200 Fairmount Ave\, A
+ tlantic City\, NJ 08401
+DESCRIPTION:Local artists and crafters\, live holiday music\, a gingerbrea
+ d house contest and a beer garden with a hot chocolate bar. Free Santa sel
+ fie station Sunday 2–3 p.m. Free. Details: https://weekendscout.app/e/at
+ lantic-city/noyes-holiday-market-2026/
+URL:https://weekendscout.app/e/atlantic-city/noyes-holiday-market-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:atlantic-city-noyes-holiday-market-2026-sun-0@weekendscout.app
+DTSTAMP:20261203T044026Z
+DTSTART:20261206T170000Z
+DTEND:20261206T220000Z
+SUMMARY:Noyes Holiday Market & Gingerbread Village
+LOCATION:Noyes Arts Garage of Stockton University\, 2200 Fairmount Ave\, A
+ tlantic City\, NJ 08401
+DESCRIPTION:Local artists and crafters\, live holiday music\, a gingerbrea
+ d house contest and a beer garden with a hot chocolate bar. Free Santa sel
+ fie station Sunday 2–3 p.m. Free. Details: https://weekendscout.app/e/at
+ lantic-city/noyes-holiday-market-2026/
+URL:https://weekendscout.app/e/atlantic-city/noyes-holiday-market-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:atlantic-city-ocean-holiday-village-2026-12-05-sat-0@weekendscout.app
+DTSTAMP:20261203T044026Z
+DTSTART:20261205T170000Z
+DTEND:20261206T000000Z
+SUMMARY:Ocean’s Holiday Village
+LOCATION:Ocean Casino Resort\, 500 Boardwalk\, Atlantic City\, NJ 08401
+DESCRIPTION:Ocean’s Saturday holiday market at The Shops at The Row\, wi
+ th more than 30 local businesses\; the first 200 shoppers get a limited-ed
+ ition gift. Check details. Details: https://weekendscout.app/e/atlantic-ci
+ ty/ocean-holiday-village-2026-12-05/
+URL:https://weekendscout.app/e/atlantic-city/ocean-holiday-village-2026-12-05/
 END:VEVENT
 BEGIN:VEVENT
 UID:atlantic-city-santas-hideaway-ocean-2026-fri-0@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
+DTSTAMP:20261203T044026Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
 TRANSP:TRANSPARENT
 SUMMARY:Santa’s Hideaway Adventure
 LOCATION:Ocean Casino Resort\, 500 Boardwalk\, Atlantic City\, NJ 08401
 DESCRIPTION:Ride an “elevator to the North Pole” at The Shops at The R
- ow\, then meet Santa and take photos. Advance tickets recommended\; it sel
- ls out. Tickets. Details: https://weekendscout.app/e/atlantic-city/santas-
- hideaway-ocean-2026/
+ ow\, then meet Santa and take photos. Runs through Dec 24\; advance ticket
+ s recommended. Tickets. Details: https://weekendscout.app/e/atlantic-city/
+ santas-hideaway-ocean-2026/
 URL:https://weekendscout.app/e/atlantic-city/santas-hideaway-ocean-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:atlantic-city-santas-hideaway-ocean-2026-sat-0@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
+DTSTAMP:20261203T044026Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
 TRANSP:TRANSPARENT
 SUMMARY:Santa’s Hideaway Adventure
 LOCATION:Ocean Casino Resort\, 500 Boardwalk\, Atlantic City\, NJ 08401
 DESCRIPTION:Ride an “elevator to the North Pole” at The Shops at The R
- ow\, then meet Santa and take photos. Advance tickets recommended\; it sel
- ls out. Tickets. Details: https://weekendscout.app/e/atlantic-city/santas-
- hideaway-ocean-2026/
+ ow\, then meet Santa and take photos. Runs through Dec 24\; advance ticket
+ s recommended. Tickets. Details: https://weekendscout.app/e/atlantic-city/
+ santas-hideaway-ocean-2026/
 URL:https://weekendscout.app/e/atlantic-city/santas-hideaway-ocean-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:atlantic-city-santas-hideaway-ocean-2026-sun-0@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
+DTSTAMP:20261203T044026Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT
 SUMMARY:Santa’s Hideaway Adventure
 LOCATION:Ocean Casino Resort\, 500 Boardwalk\, Atlantic City\, NJ 08401
 DESCRIPTION:Ride an “elevator to the North Pole” at The Shops at The R
- ow\, then meet Santa and take photos. Advance tickets recommended\; it sel
- ls out. Tickets. Details: https://weekendscout.app/e/atlantic-city/santas-
- hideaway-ocean-2026/
+ ow\, then meet Santa and take photos. Runs through Dec 24\; advance ticket
+ s recommended. Tickets. Details: https://weekendscout.app/e/atlantic-city/
+ santas-hideaway-ocean-2026/
 URL:https://weekendscout.app/e/atlantic-city/santas-hideaway-ocean-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:atlantic-city-ocean-holiday-village-2026-11-28-sat-0@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART:20261128T170000Z
-DTEND:20261129T000000Z
-SUMMARY:Ocean’s Holiday Village
-LOCATION:Ocean Casino Resort\, 500 Boardwalk\, Atlantic City\, NJ 08401
-DESCRIPTION:Opening day of Ocean’s holiday market at The Shops at The Ro
- w\, with more than 30 local businesses\; the first 200 shoppers get a limi
- ted-edition gift. Check details. Details: https://weekendscout.app/e/atlan
- tic-city/ocean-holiday-village-2026-11-28/
-URL:https://weekendscout.app/e/atlantic-city/ocean-holiday-village-2026-11-28/
+UID:atlantic-city-atlantic-city-boardwalk-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T044026Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+TRANSP:TRANSPARENT
+SUMMARY:Atlantic City Boardwalk
+LOCATION:Atlantic City Boardwalk\, Boardwalk\, Atlantic City\, NJ 08401
+DESCRIPTION:The original boardwalk: 5.5 miles of ocean views\, arcades\, s
+ altwater taffy and casinos\, decked out for the holidays. Free. Details: h
+ ttps://weekendscout.app/e/atlantic-city/atlantic-city-boardwalk-2026-12/
+URL:https://weekendscout.app/e/atlantic-city/atlantic-city-boardwalk-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:atlantic-city-atlantic-city-boardwalk-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T044026Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+TRANSP:TRANSPARENT
+SUMMARY:Atlantic City Boardwalk
+LOCATION:Atlantic City Boardwalk\, Boardwalk\, Atlantic City\, NJ 08401
+DESCRIPTION:The original boardwalk: 5.5 miles of ocean views\, arcades\, s
+ altwater taffy and casinos\, decked out for the holidays. Free. Details: h
+ ttps://weekendscout.app/e/atlantic-city/atlantic-city-boardwalk-2026-12/
+URL:https://weekendscout.app/e/atlantic-city/atlantic-city-boardwalk-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:atlantic-city-atlantic-city-boardwalk-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T044026Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+TRANSP:TRANSPARENT
+SUMMARY:Atlantic City Boardwalk
+LOCATION:Atlantic City Boardwalk\, Boardwalk\, Atlantic City\, NJ 08401
+DESCRIPTION:The original boardwalk: 5.5 miles of ocean views\, arcades\, s
+ altwater taffy and casinos\, decked out for the holidays. Free. Details: h
+ ttps://weekendscout.app/e/atlantic-city/atlantic-city-boardwalk-2026-12/
+URL:https://weekendscout.app/e/atlantic-city/atlantic-city-boardwalk-2026-12/
 END:VEVENT
 END:VCALENDAR

@@ -8,177 +8,248 @@ X-WR-CALDESC:Hand-checked weekend picks in Portsmouth, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:portsmouth-nh-prescott-park-market-square-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
+UID:portsmouth-nh-candlelight-stroll-2026-12-04-fri-0@weekendscout.app
+DTSTAMP:20261203T044026Z
+DTSTART:20261204T223000Z
+DTEND:20261205T013000Z
+SUMMARY:Candlelight Stroll
+LOCATION:Strawbery Banke Museum\, 14 Hancock St\, Portsmouth\, NH 03801
+DESCRIPTION:A self-guided evening on the candlelit museum grounds\, with f
+ urnished historic houses\, costumed roleplayers\, carolers and warm cider.
+  Book an arrival window\; under 3 free. $35 adults · $17.50 kids (Sat $38
+ /$19). Details: https://weekendscout.app/e/portsmouth-nh/candlelight-strol
+ l-2026-12-04/
+URL:https://weekendscout.app/e/portsmouth-nh/candlelight-stroll-2026-12-04/
+END:VEVENT
+BEGIN:VEVENT
+UID:portsmouth-nh-candlelight-stroll-2026-12-04-sat-0@weekendscout.app
+DTSTAMP:20261203T044026Z
+DTSTART:20261205T213000Z
+DTEND:20261206T013000Z
+SUMMARY:Candlelight Stroll
+LOCATION:Strawbery Banke Museum\, 14 Hancock St\, Portsmouth\, NH 03801
+DESCRIPTION:A self-guided evening on the candlelit museum grounds\, with f
+ urnished historic houses\, costumed roleplayers\, carolers and warm cider.
+  Book an arrival window\; under 3 free. $35 adults · $17.50 kids (Sat $38
+ /$19). Details: https://weekendscout.app/e/portsmouth-nh/candlelight-strol
+ l-2026-12-04/
+URL:https://weekendscout.app/e/portsmouth-nh/candlelight-stroll-2026-12-04/
+END:VEVENT
+BEGIN:VEVENT
+UID:portsmouth-nh-candlelight-stroll-2026-12-04-sun-0@weekendscout.app
+DTSTAMP:20261203T044026Z
+DTSTART:20261206T190000Z
+DTEND:20261206T233000Z
+SUMMARY:Candlelight Stroll
+LOCATION:Strawbery Banke Museum\, 14 Hancock St\, Portsmouth\, NH 03801
+DESCRIPTION:A self-guided evening on the candlelit museum grounds\, with f
+ urnished historic houses\, costumed roleplayers\, carolers and warm cider.
+  Book an arrival window\; under 3 free. $35 adults · $17.50 kids (Sat $38
+ /$19). Details: https://weekendscout.app/e/portsmouth-nh/candlelight-strol
+ l-2026-12-04/
+URL:https://weekendscout.app/e/portsmouth-nh/candlelight-stroll-2026-12-04/
+END:VEVENT
+BEGIN:VEVENT
+UID:portsmouth-nh-illuminated-holiday-parade-2026-12-05-sat-0@weekendscout.app
+DTSTAMP:20261203T044026Z
+DTSTART:20261205T220000Z
+DTEND:20261206T000000Z
+SUMMARY:Illuminated Holiday Parade & Tree Lighting
+LOCATION:Market Square\, Market Square\, Portsmouth\, NH 03801
+DESCRIPTION:The mayor lights the tree in Market Square at 5\, then the lig
+ hted parade leaves Goodwin Park at 6 and heads down Islington Street to th
+ e square. Free. Details: https://weekendscout.app/e/portsmouth-nh/illumina
+ ted-holiday-parade-2026-12-05/
+URL:https://weekendscout.app/e/portsmouth-nh/illuminated-holiday-parade-2026-12-05/
+END:VEVENT
+BEGIN:VEVENT
+UID:portsmouth-nh-players-ring-christmas-carol-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T044026Z
+DTSTART:20261205T000000Z
+DTEND:20261205T020000Z
+SUMMARY:A Christmas Carol
+LOCATION:The Players' Ring\, 105 Marcy St\, Portsmouth\, NH 03801
+DESCRIPTION:The Players' Ring's 90-minute Dickens adaptation\; seating is 
+ unassigned\, doors open 30 minutes ahead and there is no late seating. $25
+ –$36. Details: https://weekendscout.app/e/portsmouth-nh/players-ring-chr
+ istmas-carol-2026-12/
+URL:https://weekendscout.app/e/portsmouth-nh/players-ring-christmas-carol-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:portsmouth-nh-players-ring-christmas-carol-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T044026Z
+DTSTART:20261205T190000Z
+DTEND:20261205T210000Z
+SUMMARY:A Christmas Carol
+LOCATION:The Players' Ring\, 105 Marcy St\, Portsmouth\, NH 03801
+DESCRIPTION:The Players' Ring's 90-minute Dickens adaptation\; seating is 
+ unassigned\, doors open 30 minutes ahead and there is no late seating. $25
+ –$36. Details: https://weekendscout.app/e/portsmouth-nh/players-ring-chr
+ istmas-carol-2026-12/
+URL:https://weekendscout.app/e/portsmouth-nh/players-ring-christmas-carol-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:portsmouth-nh-players-ring-christmas-carol-2026-12-sat-1@weekendscout.app
+DTSTAMP:20261203T044026Z
+DTSTART:20261206T000000Z
+DTEND:20261206T020000Z
+SUMMARY:A Christmas Carol
+LOCATION:The Players' Ring\, 105 Marcy St\, Portsmouth\, NH 03801
+DESCRIPTION:The Players' Ring's 90-minute Dickens adaptation\; seating is 
+ unassigned\, doors open 30 minutes ahead and there is no late seating. $25
+ –$36. Details: https://weekendscout.app/e/portsmouth-nh/players-ring-chr
+ istmas-carol-2026-12/
+URL:https://weekendscout.app/e/portsmouth-nh/players-ring-christmas-carol-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:portsmouth-nh-players-ring-christmas-carol-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T044026Z
+DTSTART:20261206T190000Z
+DTEND:20261206T210000Z
+SUMMARY:A Christmas Carol
+LOCATION:The Players' Ring\, 105 Marcy St\, Portsmouth\, NH 03801
+DESCRIPTION:The Players' Ring's 90-minute Dickens adaptation\; seating is 
+ unassigned\, doors open 30 minutes ahead and there is no late seating. $25
+ –$36. Details: https://weekendscout.app/e/portsmouth-nh/players-ring-chr
+ istmas-carol-2026-12/
+URL:https://weekendscout.app/e/portsmouth-nh/players-ring-christmas-carol-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:portsmouth-nh-a-christmas-carol-rep-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T044026Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+TRANSP:TRANSPARENT
+SUMMARY:Alan Menken's A Christmas Carol
+LOCATION:Seacoast Repertory Theatre\, 125 Bow St\, Portsmouth\, NH 03801
+DESCRIPTION:The Rep's singing-and-dancing family holiday musical runs thro
+ ugh Dec. 20\; check the ticket page for this weekend's showtimes. Tickets.
+  Details: https://weekendscout.app/e/portsmouth-nh/a-christmas-carol-rep-2
+ 026-12/
+URL:https://weekendscout.app/e/portsmouth-nh/a-christmas-carol-rep-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:portsmouth-nh-a-christmas-carol-rep-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T044026Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+TRANSP:TRANSPARENT
+SUMMARY:Alan Menken's A Christmas Carol
+LOCATION:Seacoast Repertory Theatre\, 125 Bow St\, Portsmouth\, NH 03801
+DESCRIPTION:The Rep's singing-and-dancing family holiday musical runs thro
+ ugh Dec. 20\; check the ticket page for this weekend's showtimes. Tickets.
+  Details: https://weekendscout.app/e/portsmouth-nh/a-christmas-carol-rep-2
+ 026-12/
+URL:https://weekendscout.app/e/portsmouth-nh/a-christmas-carol-rep-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:portsmouth-nh-mary-poppins-music-hall-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T044026Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+TRANSP:TRANSPARENT
+SUMMARY:Disney's Mary Poppins
+LOCATION:The Music Hall\, 28 Chestnut St\, Portsmouth\, NH 03801
+DESCRIPTION:Ogunquit Playhouse brings its family production of the musical
+  to the Historic Theater through Dec. 20\; it runs about three hours with 
+ intermission. Check the ticket page for showtimes. Tickets. Details: https
+ ://weekendscout.app/e/portsmouth-nh/mary-poppins-music-hall-2026-12/
+URL:https://weekendscout.app/e/portsmouth-nh/mary-poppins-music-hall-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:portsmouth-nh-mary-poppins-music-hall-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T044026Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+TRANSP:TRANSPARENT
+SUMMARY:Disney's Mary Poppins
+LOCATION:The Music Hall\, 28 Chestnut St\, Portsmouth\, NH 03801
+DESCRIPTION:Ogunquit Playhouse brings its family production of the musical
+  to the Historic Theater through Dec. 20\; it runs about three hours with 
+ intermission. Check the ticket page for showtimes. Tickets. Details: https
+ ://weekendscout.app/e/portsmouth-nh/mary-poppins-music-hall-2026-12/
+URL:https://weekendscout.app/e/portsmouth-nh/mary-poppins-music-hall-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:portsmouth-nh-mary-poppins-music-hall-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T044026Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+TRANSP:TRANSPARENT
+SUMMARY:Disney's Mary Poppins
+LOCATION:The Music Hall\, 28 Chestnut St\, Portsmouth\, NH 03801
+DESCRIPTION:Ogunquit Playhouse brings its family production of the musical
+  to the Historic Theater through Dec. 20\; it runs about three hours with 
+ intermission. Check the ticket page for showtimes. Tickets. Details: https
+ ://weekendscout.app/e/portsmouth-nh/mary-poppins-music-hall-2026-12/
+URL:https://weekendscout.app/e/portsmouth-nh/mary-poppins-music-hall-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:portsmouth-nh-welcome-to-night-vale-2026-12-05-sat-0@weekendscout.app
+DTSTAMP:20261203T044026Z
+DTSTART:20261206T010000Z
+DTEND:20261206T030000Z
+SUMMARY:Welcome to Night Vale: Murder Night in Blood Forest
+LOCATION:3S Artspace\, 319 Vaughan St\, Portsmouth\, NH 03801
+DESCRIPTION:The cult podcast's live touring show: a masked killer stalks a
+  crow-and-raven party while Cecil and Tamika try to crack the case. All ag
+ es\, partly seated\; doors at 7. $30–$50. Details: https://weekendscout.
+ app/e/portsmouth-nh/welcome-to-night-vale-2026-12-05/
+URL:https://weekendscout.app/e/portsmouth-nh/welcome-to-night-vale-2026-12-05/
+END:VEVENT
+BEGIN:VEVENT
+UID:portsmouth-nh-grace-kelly-2026-12-06-sun-0@weekendscout.app
+DTSTAMP:20261203T044026Z
+DTSTART:20261207T003000Z
+DTEND:20261207T023000Z
+SUMMARY:Grace Kelly
+LOCATION:Jimmy’s Jazz & Blues Club\, 135 Congress St\, Portsmouth\, NH 0
+ 3801
+DESCRIPTION:The jazz saxophonist\, singer and bandleader plays a Sunday ni
+ ght show at the supper club. Tickets. Details: https://weekendscout.app/e/
+ portsmouth-nh/grace-kelly-2026-12-06/
+URL:https://weekendscout.app/e/portsmouth-nh/grace-kelly-2026-12-06/
+END:VEVENT
+BEGIN:VEVENT
+UID:portsmouth-nh-prescott-park-market-square-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T044026Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
 TRANSP:TRANSPARENT
 SUMMARY:Prescott Park & Market Square
 LOCATION:Prescott Park\, 105 Marcy St\, Portsmouth\, NH 03801
 DESCRIPTION:The waterfront park across Marcy Street from Strawbery Banke\,
   a short walk from the historic shops and cafés around Market Square. Fre
  e. Details: https://weekendscout.app/e/portsmouth-nh/prescott-park-market-
- square-2026-11/
-URL:https://weekendscout.app/e/portsmouth-nh/prescott-park-market-square-2026-11/
+ square-2026-12/
+URL:https://weekendscout.app/e/portsmouth-nh/prescott-park-market-square-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:portsmouth-nh-prescott-park-market-square-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
+UID:portsmouth-nh-prescott-park-market-square-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T044026Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
 TRANSP:TRANSPARENT
 SUMMARY:Prescott Park & Market Square
 LOCATION:Prescott Park\, 105 Marcy St\, Portsmouth\, NH 03801
 DESCRIPTION:The waterfront park across Marcy Street from Strawbery Banke\,
   a short walk from the historic shops and cafés around Market Square. Fre
  e. Details: https://weekendscout.app/e/portsmouth-nh/prescott-park-market-
- square-2026-11/
-URL:https://weekendscout.app/e/portsmouth-nh/prescott-park-market-square-2026-11/
+ square-2026-12/
+URL:https://weekendscout.app/e/portsmouth-nh/prescott-park-market-square-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:portsmouth-nh-prescott-park-market-square-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
+UID:portsmouth-nh-prescott-park-market-square-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T044026Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT
 SUMMARY:Prescott Park & Market Square
 LOCATION:Prescott Park\, 105 Marcy St\, Portsmouth\, NH 03801
 DESCRIPTION:The waterfront park across Marcy Street from Strawbery Banke\,
   a short walk from the historic shops and cafés around Market Square. Fre
  e. Details: https://weekendscout.app/e/portsmouth-nh/prescott-park-market-
- square-2026-11/
-URL:https://weekendscout.app/e/portsmouth-nh/prescott-park-market-square-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:portsmouth-nh-a-christmas-carol-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-TRANSP:TRANSPARENT
-SUMMARY:Alan Menken's A Christmas Carol
-LOCATION:Seacoast Repertory Theatre\, 125 Bow St\, Portsmouth\, NH 03801
-DESCRIPTION:The Rep's family holiday musical runs through Dec. 20\; check 
- the ticket page for this weekend's showtimes. Tickets. Details: https://we
- ekendscout.app/e/portsmouth-nh/a-christmas-carol-2026-11/
-URL:https://weekendscout.app/e/portsmouth-nh/a-christmas-carol-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:portsmouth-nh-a-christmas-carol-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-TRANSP:TRANSPARENT
-SUMMARY:Alan Menken's A Christmas Carol
-LOCATION:Seacoast Repertory Theatre\, 125 Bow St\, Portsmouth\, NH 03801
-DESCRIPTION:The Rep's family holiday musical runs through Dec. 20\; check 
- the ticket page for this weekend's showtimes. Tickets. Details: https://we
- ekendscout.app/e/portsmouth-nh/a-christmas-carol-2026-11/
-URL:https://weekendscout.app/e/portsmouth-nh/a-christmas-carol-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:portsmouth-nh-a-christmas-carol-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-TRANSP:TRANSPARENT
-SUMMARY:Alan Menken's A Christmas Carol
-LOCATION:Seacoast Repertory Theatre\, 125 Bow St\, Portsmouth\, NH 03801
-DESCRIPTION:The Rep's family holiday musical runs through Dec. 20\; check 
- the ticket page for this weekend's showtimes. Tickets. Details: https://we
- ekendscout.app/e/portsmouth-nh/a-christmas-carol-2026-11/
-URL:https://weekendscout.app/e/portsmouth-nh/a-christmas-carol-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:portsmouth-nh-players-ring-christmas-carol-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART:20261128T190000Z
-DTEND:20261128T210000Z
-SUMMARY:A Christmas Carol
-LOCATION:The Players' Ring\, 105 Marcy St\, Portsmouth\, NH 03801
-DESCRIPTION:The Players' Ring opens its 90-minute Dickens adaptation Satur
- day\; seating is unassigned and there is no late seating. $25–$36. Detai
- ls: https://weekendscout.app/e/portsmouth-nh/players-ring-christmas-carol-
- 2026-11/
-URL:https://weekendscout.app/e/portsmouth-nh/players-ring-christmas-carol-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:portsmouth-nh-players-ring-christmas-carol-2026-11-sat-1@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART:20261129T000000Z
-DTEND:20261129T020000Z
-SUMMARY:A Christmas Carol
-LOCATION:The Players' Ring\, 105 Marcy St\, Portsmouth\, NH 03801
-DESCRIPTION:The Players' Ring opens its 90-minute Dickens adaptation Satur
- day\; seating is unassigned and there is no late seating. $25–$36. Detai
- ls: https://weekendscout.app/e/portsmouth-nh/players-ring-christmas-carol-
- 2026-11/
-URL:https://weekendscout.app/e/portsmouth-nh/players-ring-christmas-carol-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:portsmouth-nh-players-ring-christmas-carol-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART:20261129T190000Z
-DTEND:20261129T210000Z
-SUMMARY:A Christmas Carol
-LOCATION:The Players' Ring\, 105 Marcy St\, Portsmouth\, NH 03801
-DESCRIPTION:The Players' Ring opens its 90-minute Dickens adaptation Satur
- day\; seating is unassigned and there is no late seating. $25–$36. Detai
- ls: https://weekendscout.app/e/portsmouth-nh/players-ring-christmas-carol-
- 2026-11/
-URL:https://weekendscout.app/e/portsmouth-nh/players-ring-christmas-carol-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:portsmouth-nh-lyle-brewer-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART:20261128T003000Z
-DTEND:20261128T023000Z
-SUMMARY:Lyle Brewer
-LOCATION:Jimmy’s Jazz & Blues Club\, 135 Congress St\, Portsmouth\, NH 0
- 3801
-DESCRIPTION:The Berklee guitarist plays fingerstyle\, jazz and folk instru
- mentals from his new album. General admission\; doors and dinner service a
- t 5:30. Tickets. Details: https://weekendscout.app/e/portsmouth-nh/lyle-br
- ewer-2026-11/
-URL:https://weekendscout.app/e/portsmouth-nh/lyle-brewer-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:portsmouth-nh-nate-smith-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART:20261129T000000Z
-DTEND:20261129T020000Z
-SUMMARY:Nate Smith
-LOCATION:Jimmy’s Jazz & Blues Club\, 135 Congress St\, Portsmouth\, NH 0
- 3801
-DESCRIPTION:The jazz drummer and composer plays two Saturday sets at the s
- upper club. Tickets. Details: https://weekendscout.app/e/portsmouth-nh/nat
- e-smith-2026-11/
-URL:https://weekendscout.app/e/portsmouth-nh/nate-smith-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:portsmouth-nh-nate-smith-2026-11-sat-1@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART:20261129T023000Z
-DTEND:20261129T043000Z
-SUMMARY:Nate Smith
-LOCATION:Jimmy’s Jazz & Blues Club\, 135 Congress St\, Portsmouth\, NH 0
- 3801
-DESCRIPTION:The jazz drummer and composer plays two Saturday sets at the s
- upper club. Tickets. Details: https://weekendscout.app/e/portsmouth-nh/nat
- e-smith-2026-11/
-URL:https://weekendscout.app/e/portsmouth-nh/nate-smith-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:portsmouth-nh-jimmys-jazz-brunch-2026-11-29-sun-0@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART:20261129T150000Z
-DTEND:20261129T190000Z
-SUMMARY:Jimmy's Jazz Brunch: Johanna Landis Trio
-LOCATION:Jimmy’s Jazz & Blues Club\, 135 Congress St\, Portsmouth\, NH 0
- 3801
-DESCRIPTION:A Sunday buffet brunch with omelet stations and a Bloody Mary 
- bar\, plus live jazz\; last seating 1:30 and reservations are recommended.
-  $70\; kids 12 & under $25. Details: https://weekendscout.app/e/portsmouth
- -nh/jimmys-jazz-brunch-2026-11-29/
-URL:https://weekendscout.app/e/portsmouth-nh/jimmys-jazz-brunch-2026-11-29/
+ square-2026-12/
+URL:https://weekendscout.app/e/portsmouth-nh/prescott-park-market-square-2026-12/
 END:VEVENT
 END:VCALENDAR

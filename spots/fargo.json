@@ -1,0 +1,80 @@
+{
+ "city": "fargo",
+ "updated": "2026-12-02",
+ "source": "OpenTable Fargo date-night and lunch lists and Visit Fargo-Moorhead cocktail guide (Aug 2026); coordinates from OpenTable listings and existing event venues",
+ "spots": [
+  {
+   "name": "Rosewild",
+   "kind": "dinner",
+   "cuisine": "Dakotan/Plains, American",
+   "area": "Downtown (Jasper Hotel)",
+   "lat": 46.8786801,
+   "lon": -96.7875107
+  },
+  {
+   "name": "Mezzaluna",
+   "kind": "dinner",
+   "cuisine": "Contemporary American, craft cocktails",
+   "area": "Downtown",
+   "lat": 46.8793827,
+   "lon": -96.7887861
+  },
+  {
+   "name": "Maxwells",
+   "kind": "dinner",
+   "cuisine": "Contemporary American",
+   "area": "West Fargo",
+   "lat": 46.8610505,
+   "lon": -96.8838831
+  },
+  {
+   "name": "Doolittles Woodfire Grill",
+   "kind": "lunch",
+   "cuisine": "Wood-fired American grill",
+   "area": "South Fargo",
+   "lat": 46.8463834,
+   "lon": -96.8191464
+  },
+  {
+   "name": "The Drawing Room",
+   "kind": "drinks",
+   "cuisine": "Speakeasy cocktails & whiskey",
+   "area": "Downtown (below Mezzaluna)",
+   "lat": 46.8793827,
+   "lon": -96.7887861
+  },
+  {
+   "name": "Plains Art Museum",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Downtown",
+   "lat": 46.876832,
+   "lon": -96.792185,
+   "price": "Free",
+   "blurb": "Regional and contemporary art in a restored downtown warehouse, free every day",
+   "blurbEs": "Arte regional y contemporáneo en un almacén restaurado del centro, gratis todos los días"
+  },
+  {
+   "name": "Red River Zoo",
+   "kind": "always",
+   "cuisine": "",
+   "area": "South Fargo",
+   "lat": 46.839,
+   "lon": -96.859,
+   "price": "Admission",
+   "blurb": "Cold-climate zoo with red pandas, wolves and camels, open daily",
+   "blurbEs": "Zoológico de clima frío con pandas rojos, lobos y camellos, abierto todos los días"
+  },
+  {
+   "name": "Fargo Theatre",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Downtown",
+   "lat": 46.87917,
+   "lon": -96.78778,
+   "price": "Tickets",
+   "blurb": "1926 Art Deco movie palace on Broadway with films, concerts and a Mighty Wurlitzer organ",
+   "blurbEs": "Cine Art Deco de 1926 en Broadway con películas, conciertos y un órgano Mighty Wurlitzer"
+  }
+ ]
+}

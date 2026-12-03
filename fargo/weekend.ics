@@ -8,209 +8,211 @@ X-WR-CALDESC:Hand-checked weekend picks in Fargo, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:fargo-christkindlmarkt-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-TRANSP:TRANSPARENT
-SUMMARY:Christkindlmarkt
-LOCATION:Fargo Civic Center\, 207 4th St N\, Fargo\, ND 58102
-DESCRIPTION:Folkways’ German-style holiday market is back for its second
-  weekend: local vendors\, fire pits\, food\, drinks and live music. $10 (1
- 2 and under free). Details: https://weekendscout.app/e/fargo/christkindlma
- rkt-2026-11/
-URL:https://weekendscout.app/e/fargo/christkindlmarkt-2026-11/
+UID:fargo-xcel-holiday-lights-parade-2026-sat-0@weekendscout.app
+DTSTAMP:20261203T044027Z
+DTSTART:20261206T003000Z
+DTEND:20261206T020000Z
+SUMMARY:Xcel Energy Holiday Lights Parade
+LOCATION:Downtown Fargo\, Downtown Fargo\, Fargo\, ND 58102
+DESCRIPTION:Lighted floats roll through downtown Fargo on Saturday evening
+ . Hosted by the Downtown Community Partnership\; dress warm. Free. Details
+ : https://weekendscout.app/e/fargo/xcel-holiday-lights-parade-2026/
+URL:https://weekendscout.app/e/fargo/xcel-holiday-lights-parade-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:fargo-christkindlmarkt-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-TRANSP:TRANSPARENT
-SUMMARY:Christkindlmarkt
-LOCATION:Fargo Civic Center\, 207 4th St N\, Fargo\, ND 58102
-DESCRIPTION:Folkways’ German-style holiday market is back for its second
-  weekend: local vendors\, fire pits\, food\, drinks and live music. $10 (1
- 2 and under free). Details: https://weekendscout.app/e/fargo/christkindlma
- rkt-2026-11/
-URL:https://weekendscout.app/e/fargo/christkindlmarkt-2026-11/
+UID:fargo-concordia-christmas-concert-2026-fri-0@weekendscout.app
+DTSTAMP:20261203T044027Z
+DTSTART:20261205T013000Z
+DTEND:20261205T033000Z
+SUMMARY:100th Annual Concordia Christmas Concert
+LOCATION:Memorial Auditorium\, Concordia College\, 901 8th St S\, Moorhead
+ \, MN 56562
+DESCRIPTION:Concordia’s choirs and orchestra mark the 100th year of the 
+ college’s Christmas concert\, themed “Child of Promise\, Shine Through
+  Us!” Four performances across the weekend. Tickets. Details: https://we
+ ekendscout.app/e/fargo/concordia-christmas-concert-2026/
+URL:https://weekendscout.app/e/fargo/concordia-christmas-concert-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:fargo-christkindlmarkt-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-TRANSP:TRANSPARENT
-SUMMARY:Christkindlmarkt
-LOCATION:Fargo Civic Center\, 207 4th St N\, Fargo\, ND 58102
-DESCRIPTION:Folkways’ German-style holiday market is back for its second
-  weekend: local vendors\, fire pits\, food\, drinks and live music. $10 (1
- 2 and under free). Details: https://weekendscout.app/e/fargo/christkindlma
- rkt-2026-11/
-URL:https://weekendscout.app/e/fargo/christkindlmarkt-2026-11/
+UID:fargo-concordia-christmas-concert-2026-sat-0@weekendscout.app
+DTSTAMP:20261203T044027Z
+DTSTART:20261205T200000Z
+DTEND:20261205T220000Z
+SUMMARY:100th Annual Concordia Christmas Concert
+LOCATION:Memorial Auditorium\, Concordia College\, 901 8th St S\, Moorhead
+ \, MN 56562
+DESCRIPTION:Concordia’s choirs and orchestra mark the 100th year of the 
+ college’s Christmas concert\, themed “Child of Promise\, Shine Through
+  Us!” Four performances across the weekend. Tickets. Details: https://we
+ ekendscout.app/e/fargo/concordia-christmas-concert-2026/
+URL:https://weekendscout.app/e/fargo/concordia-christmas-concert-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:fargo-fargo-force-tri-city-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART:20261128T010500Z
-DTEND:20261128T030500Z
-SUMMARY:Fargo Force vs. Tri-City Storm
-LOCATION:SCHEELS Arena\, 5225 31st Ave S\, Fargo\, ND 58104
-DESCRIPTION:The USHL Fargo Force host the Tri-City Storm in back-to-back j
- unior hockey games. Doors open about an hour before puck drop. From $5. De
- tails: https://weekendscout.app/e/fargo/fargo-force-tri-city-2026-11/
-URL:https://weekendscout.app/e/fargo/fargo-force-tri-city-2026-11/
+UID:fargo-concordia-christmas-concert-2026-sat-1@weekendscout.app
+DTSTAMP:20261203T044027Z
+DTSTART:20261206T013000Z
+DTEND:20261206T033000Z
+SUMMARY:100th Annual Concordia Christmas Concert
+LOCATION:Memorial Auditorium\, Concordia College\, 901 8th St S\, Moorhead
+ \, MN 56562
+DESCRIPTION:Concordia’s choirs and orchestra mark the 100th year of the 
+ college’s Christmas concert\, themed “Child of Promise\, Shine Through
+  Us!” Four performances across the weekend. Tickets. Details: https://we
+ ekendscout.app/e/fargo/concordia-christmas-concert-2026/
+URL:https://weekendscout.app/e/fargo/concordia-christmas-concert-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:fargo-fargo-force-tri-city-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART:20261129T000500Z
-DTEND:20261129T020500Z
-SUMMARY:Fargo Force vs. Tri-City Storm
-LOCATION:SCHEELS Arena\, 5225 31st Ave S\, Fargo\, ND 58104
-DESCRIPTION:The USHL Fargo Force host the Tri-City Storm in back-to-back j
- unior hockey games. Doors open about an hour before puck drop. From $5. De
- tails: https://weekendscout.app/e/fargo/fargo-force-tri-city-2026-11/
-URL:https://weekendscout.app/e/fargo/fargo-force-tri-city-2026-11/
+UID:fargo-concordia-christmas-concert-2026-sun-0@weekendscout.app
+DTSTAMP:20261203T044027Z
+DTSTART:20261206T200000Z
+DTEND:20261206T220000Z
+SUMMARY:100th Annual Concordia Christmas Concert
+LOCATION:Memorial Auditorium\, Concordia College\, 901 8th St S\, Moorhead
+ \, MN 56562
+DESCRIPTION:Concordia’s choirs and orchestra mark the 100th year of the 
+ college’s Christmas concert\, themed “Child of Promise\, Shine Through
+  Us!” Four performances across the weekend. Tickets. Details: https://we
+ ekendscout.app/e/fargo/concordia-christmas-concert-2026/
+URL:https://weekendscout.app/e/fargo/concordia-christmas-concert-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:fargo-deuces-wild-dueling-pianos-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART:20261129T013000Z
-DTEND:20261129T033000Z
-SUMMARY:Deuces Wild Dueling Pianos
-LOCATION:Fargo Theatre\, 314 Broadway N\, Fargo\, ND 58102
-DESCRIPTION:Dave and Ted’s 25th-anniversary tour: two pianos\, comedy an
- d audience requests from classic rock and country to rap and show tunes. F
- rom $39.50. Details: https://weekendscout.app/e/fargo/deuces-wild-dueling-
- pianos-2026-11/
-URL:https://weekendscout.app/e/fargo/deuces-wild-dueling-pianos-2026-11/
+UID:fargo-christmas-on-the-prairie-2026-sat-0@weekendscout.app
+DTSTAMP:20261203T044027Z
+DTSTART:20261205T160000Z
+DTEND:20261205T230000Z
+SUMMARY:Christmas on the Prairie
+LOCATION:Bonanzaville\, 1351 Main Ave W\, West Fargo\, ND 58078
+DESCRIPTION:Bonanzaville’s pioneer village celebrates Christmas with hor
+ se-drawn wagon rides\, carolers\, cookies from a wood-burning oven and kid
+ s making homemade presents. $6 adults\, $3 ages 6–18\, $15 family. Detai
+ ls: https://weekendscout.app/e/fargo/christmas-on-the-prairie-2026/
+URL:https://weekendscout.app/e/fargo/christmas-on-the-prairie-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:fargo-emo-orchestra-spill-canvas-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART:20261130T010000Z
-DTEND:20261130T030000Z
-SUMMARY:Emo Orchestra w/ The Spill Canvas: An Evening of Emo
-LOCATION:Fargo Theatre\, 314 Broadway N\, Fargo\, ND 58102
-DESCRIPTION:A full orchestra plays emo anthems\, with The Spill Canvas as 
- featured guest covering their own hits and songs by Fall Out Boy\, Taking 
- Back Sunday and more. All ages. From $45. Details: https://weekendscout.ap
- p/e/fargo/emo-orchestra-spill-canvas-2026-11/
-URL:https://weekendscout.app/e/fargo/emo-orchestra-spill-canvas-2026-11/
+UID:fargo-fraser-festival-of-trees-2026-fri-0@weekendscout.app
+DTSTAMP:20261203T044027Z
+DTSTART:20261204T140000Z
+DTEND:20261204T230000Z
+SUMMARY:Fraser\, Ltd.’s 26th Annual Festival of Trees
+LOCATION:Fargodome\, 1800 N University Dr\, Fargo\, ND 58102
+DESCRIPTION:Last day to walk among Christmas trees decorated by local busi
+ nesses and families\, and for kids to drop letters in Santa’s mailbox. F
+ ree. Details: https://weekendscout.app/e/fargo/fraser-festival-of-trees-20
+ 26/
+URL:https://weekendscout.app/e/fargo/fraser-festival-of-trees-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:fargo-holiday-lights-fairgrounds-2026-fri-0@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART:20261127T230000Z
-DTEND:20261128T040000Z
+DTSTAMP:20261203T044027Z
+DTSTART:20261204T230000Z
+DTEND:20261205T040000Z
 SUMMARY:Holiday Lights at the Fairgrounds
 LOCATION:Red River Valley Fairgrounds\, 1805 Main Ave W\, West Fargo\, ND 
  58078
-DESCRIPTION:The drive-thru holiday light show opens Black Friday and runs 
- nightly through Dec. 31. Stay warm in the car with the radio on. $25 per c
- ar online\, $30 at the gate. Details: https://weekendscout.app/e/fargo/hol
- iday-lights-fairgrounds-2026/
+DESCRIPTION:Drive-thru holiday light show open every night 5–10 p.m. Sta
+ y warm in the car with the radio on. $25 per car online\, $30 at the gate.
+  Details: https://weekendscout.app/e/fargo/holiday-lights-fairgrounds-2026
+ /
 URL:https://weekendscout.app/e/fargo/holiday-lights-fairgrounds-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:fargo-holiday-lights-fairgrounds-2026-sat-0@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART:20261128T230000Z
-DTEND:20261129T040000Z
+DTSTAMP:20261203T044027Z
+DTSTART:20261205T230000Z
+DTEND:20261206T040000Z
 SUMMARY:Holiday Lights at the Fairgrounds
 LOCATION:Red River Valley Fairgrounds\, 1805 Main Ave W\, West Fargo\, ND 
  58078
-DESCRIPTION:The drive-thru holiday light show opens Black Friday and runs 
- nightly through Dec. 31. Stay warm in the car with the radio on. $25 per c
- ar online\, $30 at the gate. Details: https://weekendscout.app/e/fargo/hol
- iday-lights-fairgrounds-2026/
+DESCRIPTION:Drive-thru holiday light show open every night 5–10 p.m. Sta
+ y warm in the car with the radio on. $25 per car online\, $30 at the gate.
+  Details: https://weekendscout.app/e/fargo/holiday-lights-fairgrounds-2026
+ /
 URL:https://weekendscout.app/e/fargo/holiday-lights-fairgrounds-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:fargo-holiday-lights-fairgrounds-2026-sun-0@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART:20261129T230000Z
-DTEND:20261130T040000Z
+DTSTAMP:20261203T044027Z
+DTSTART:20261206T230000Z
+DTEND:20261207T040000Z
 SUMMARY:Holiday Lights at the Fairgrounds
 LOCATION:Red River Valley Fairgrounds\, 1805 Main Ave W\, West Fargo\, ND 
  58078
-DESCRIPTION:The drive-thru holiday light show opens Black Friday and runs 
- nightly through Dec. 31. Stay warm in the car with the radio on. $25 per c
- ar online\, $30 at the gate. Details: https://weekendscout.app/e/fargo/hol
- iday-lights-fairgrounds-2026/
+DESCRIPTION:Drive-thru holiday light show open every night 5–10 p.m. Sta
+ y warm in the car with the radio on. $25 per car online\, $30 at the gate.
+  Details: https://weekendscout.app/e/fargo/holiday-lights-fairgrounds-2026
+ /
 URL:https://weekendscout.app/e/fargo/holiday-lights-fairgrounds-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:fargo-plains-art-museum-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART:20261127T170000Z
-DTEND:20261127T230000Z
+UID:fargo-plains-art-museum-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T044027Z
+DTSTART:20261204T170000Z
+DTEND:20261204T230000Z
 SUMMARY:Plains Art Museum
 LOCATION:Plains Art Museum\, 704 First Avenue North\, Fargo\, ND 58102
 DESCRIPTION:Downtown Fargo’s art museum in a restored warehouse\, free e
- very day. Closed Thanksgiving\, open again Friday. Free admission. Details
- : https://weekendscout.app/e/fargo/plains-art-museum-2026-11/
-URL:https://weekendscout.app/e/fargo/plains-art-museum-2026-11/
+ very day. Free admission. Details: https://weekendscout.app/e/fargo/plains
+ -art-museum-2026-12/
+URL:https://weekendscout.app/e/fargo/plains-art-museum-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:fargo-plains-art-museum-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART:20261128T170000Z
-DTEND:20261128T230000Z
+UID:fargo-plains-art-museum-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T044027Z
+DTSTART:20261205T170000Z
+DTEND:20261205T230000Z
 SUMMARY:Plains Art Museum
 LOCATION:Plains Art Museum\, 704 First Avenue North\, Fargo\, ND 58102
 DESCRIPTION:Downtown Fargo’s art museum in a restored warehouse\, free e
- very day. Closed Thanksgiving\, open again Friday. Free admission. Details
- : https://weekendscout.app/e/fargo/plains-art-museum-2026-11/
-URL:https://weekendscout.app/e/fargo/plains-art-museum-2026-11/
+ very day. Free admission. Details: https://weekendscout.app/e/fargo/plains
+ -art-museum-2026-12/
+URL:https://weekendscout.app/e/fargo/plains-art-museum-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:fargo-plains-art-museum-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART:20261129T170000Z
-DTEND:20261129T230000Z
+UID:fargo-plains-art-museum-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T044027Z
+DTSTART:20261206T170000Z
+DTEND:20261206T230000Z
 SUMMARY:Plains Art Museum
 LOCATION:Plains Art Museum\, 704 First Avenue North\, Fargo\, ND 58102
 DESCRIPTION:Downtown Fargo’s art museum in a restored warehouse\, free e
- very day. Closed Thanksgiving\, open again Friday. Free admission. Details
- : https://weekendscout.app/e/fargo/plains-art-museum-2026-11/
-URL:https://weekendscout.app/e/fargo/plains-art-museum-2026-11/
+ very day. Free admission. Details: https://weekendscout.app/e/fargo/plains
+ -art-museum-2026-12/
+URL:https://weekendscout.app/e/fargo/plains-art-museum-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:fargo-red-river-zoo-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART:20261127T160000Z
-DTEND:20261127T220000Z
+UID:fargo-red-river-zoo-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T044027Z
+DTSTART:20261204T160000Z
+DTEND:20261204T220000Z
 SUMMARY:Red River Zoo
 LOCATION:Red River Zoo\, 4255 23rd Ave S\, Fargo\, ND 58104
 DESCRIPTION:A cold-climate zoo with red pandas\, wolves and camels\, open 
- year-round. Admission. Details: https://weekendscout.app/e/fargo/red-river
- -zoo-2026-11/
-URL:https://weekendscout.app/e/fargo/red-river-zoo-2026-11/
+ daily 10 a.m. to 4 p.m. Admission. Details: https://weekendscout.app/e/far
+ go/red-river-zoo-2026-12/
+URL:https://weekendscout.app/e/fargo/red-river-zoo-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:fargo-red-river-zoo-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART:20261128T160000Z
-DTEND:20261128T220000Z
+UID:fargo-red-river-zoo-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T044027Z
+DTSTART:20261205T160000Z
+DTEND:20261205T220000Z
 SUMMARY:Red River Zoo
 LOCATION:Red River Zoo\, 4255 23rd Ave S\, Fargo\, ND 58104
 DESCRIPTION:A cold-climate zoo with red pandas\, wolves and camels\, open 
- year-round. Admission. Details: https://weekendscout.app/e/fargo/red-river
- -zoo-2026-11/
-URL:https://weekendscout.app/e/fargo/red-river-zoo-2026-11/
+ daily 10 a.m. to 4 p.m. Admission. Details: https://weekendscout.app/e/far
+ go/red-river-zoo-2026-12/
+URL:https://weekendscout.app/e/fargo/red-river-zoo-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:fargo-red-river-zoo-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART:20261129T160000Z
-DTEND:20261129T220000Z
+UID:fargo-red-river-zoo-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T044027Z
+DTSTART:20261206T160000Z
+DTEND:20261206T220000Z
 SUMMARY:Red River Zoo
 LOCATION:Red River Zoo\, 4255 23rd Ave S\, Fargo\, ND 58104
 DESCRIPTION:A cold-climate zoo with red pandas\, wolves and camels\, open 
- year-round. Admission. Details: https://weekendscout.app/e/fargo/red-river
- -zoo-2026-11/
-URL:https://weekendscout.app/e/fargo/red-river-zoo-2026-11/
+ daily 10 a.m. to 4 p.m. Admission. Details: https://weekendscout.app/e/far
+ go/red-river-zoo-2026-12/
+URL:https://weekendscout.app/e/fargo/red-river-zoo-2026-12/
 END:VEVENT
 END:VCALENDAR

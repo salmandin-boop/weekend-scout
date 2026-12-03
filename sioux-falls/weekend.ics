@@ -8,154 +8,193 @@ X-WR-CALDESC:Hand-checked weekend picks in Sioux Falls, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:sioux-falls-parade-of-lights-2026-fri-0@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART:20261128T000000Z
-DTEND:20261128T013000Z
-SUMMARY:34th Annual First Bank & Trust Parade of Lights
-LOCATION:Downtown Sioux Falls\, Phillips Ave\, 13th St to 5th St\, Sioux F
- alls\, SD 57104
-DESCRIPTION:Lighted floats roll north on Phillips Avenue from 13th Street 
- to 5th Street. It starts at 6 p.m. this year\, an hour earlier than before
- . Free. Details: https://weekendscout.app/e/sioux-falls/parade-of-lights-2
- 026/
-URL:https://weekendscout.app/e/sioux-falls/parade-of-lights-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:sioux-falls-winter-wonderland-falls-park-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART:20261127T230000Z
-DTEND:20261128T010000Z
-SUMMARY:Winter Wonderland at Falls Park
-LOCATION:Falls Park\, 131 E Falls Park Dr\, Sioux Falls\, SD 57104
-DESCRIPTION:The falls and park are lit up with holiday lights and music ev
- ery night from 5 p.m. to midnight\, through January 3. Free. Details: http
- s://weekendscout.app/e/sioux-falls/winter-wonderland-falls-park-2026-11/
-URL:https://weekendscout.app/e/sioux-falls/winter-wonderland-falls-park-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:sioux-falls-winter-wonderland-falls-park-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART:20261128T230000Z
-DTEND:20261129T010000Z
-SUMMARY:Winter Wonderland at Falls Park
-LOCATION:Falls Park\, 131 E Falls Park Dr\, Sioux Falls\, SD 57104
-DESCRIPTION:The falls and park are lit up with holiday lights and music ev
- ery night from 5 p.m. to midnight\, through January 3. Free. Details: http
- s://weekendscout.app/e/sioux-falls/winter-wonderland-falls-park-2026-11/
-URL:https://weekendscout.app/e/sioux-falls/winter-wonderland-falls-park-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:sioux-falls-winter-wonderland-falls-park-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART:20261129T230000Z
-DTEND:20261130T010000Z
-SUMMARY:Winter Wonderland at Falls Park
-LOCATION:Falls Park\, 131 E Falls Park Dr\, Sioux Falls\, SD 57104
-DESCRIPTION:The falls and park are lit up with holiday lights and music ev
- ery night from 5 p.m. to midnight\, through January 3. Free. Details: http
- s://weekendscout.app/e/sioux-falls/winter-wonderland-falls-park-2026-11/
-URL:https://weekendscout.app/e/sioux-falls/winter-wonderland-falls-park-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:sioux-falls-el-riad-feztival-of-trees-2026-fri-0@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART:20261127T170000Z
-DTEND:20261128T040000Z
-SUMMARY:El Riad Feztival of Trees
-LOCATION:El Riad Shrine\, 510 S Phillips Ave\, Sioux Falls\, SD 57104
-DESCRIPTION:The El Riad Shriners' holiday tree festival downtown\, open 11
-  a.m. to 10 p.m. Friday and Saturday. See details. Details: https://weeken
- dscout.app/e/sioux-falls/el-riad-feztival-of-trees-2026/
-URL:https://weekendscout.app/e/sioux-falls/el-riad-feztival-of-trees-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:sioux-falls-el-riad-feztival-of-trees-2026-sat-0@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART:20261128T170000Z
-DTEND:20261129T040000Z
-SUMMARY:El Riad Feztival of Trees
-LOCATION:El Riad Shrine\, 510 S Phillips Ave\, Sioux Falls\, SD 57104
-DESCRIPTION:The El Riad Shriners' holiday tree festival downtown\, open 11
-  a.m. to 10 p.m. Friday and Saturday. See details. Details: https://weeken
- dscout.app/e/sioux-falls/el-riad-feztival-of-trees-2026/
-URL:https://weekendscout.app/e/sioux-falls/el-riad-feztival-of-trees-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:sioux-falls-steve-payne-home-for-the-holidays-2026-sat-0@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART:20261129T010000Z
-DTEND:20261129T030000Z
-SUMMARY:Steve Payne and Friends: Home for the Holidays
-LOCATION:Washington Pavilion\, 301 S Main Ave\, Sioux Falls\, SD 57104
-DESCRIPTION:Guitarist Steve Payne hosts local musicians and singers for on
- e night of classic\, contemporary and holiday music in the Belbas Theater.
-  Tickets. Details: https://weekendscout.app/e/sioux-falls/steve-payne-home
- -for-the-holidays-2026/
-URL:https://weekendscout.app/e/sioux-falls/steve-payne-home-for-the-holidays-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:sioux-falls-lorie-line-christmas-2026-sun-0@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-TRANSP:TRANSPARENT
-SUMMARY:Christmas with Lorie Line 2026
-LOCATION:Washington Pavilion\, 301 S Main Ave\, Sioux Falls\, SD 57104
-DESCRIPTION:Pianist Lorie Line brings her annual Christmas concert to the 
- Washington Pavilion on Sunday. Tickets. Details: https://weekendscout.app/
- e/sioux-falls/lorie-line-christmas-2026/
-URL:https://weekendscout.app/e/sioux-falls/lorie-line-christmas-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:sioux-falls-sioux-falls-stampede-vs-lincoln-stars-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART:20261129T000500Z
-DTEND:20261129T020500Z
-SUMMARY:Sioux Falls Stampede vs. Lincoln Stars
+UID:sioux-falls-disney-on-ice-find-your-hero-2026-fri-0@weekendscout.app
+DTSTAMP:20261203T044027Z
+DTSTART:20261205T010000Z
+DTEND:20261205T030000Z
+SUMMARY:Disney On Ice: Find Your Hero
 LOCATION:Denny Sanford Premier Center\, 1201 N West Ave\, Sioux Falls\, SD
   57104
-DESCRIPTION:The defending Clark Cup champions host Lincoln in USHL hockey 
- on Thanksgiving Saturday. Tickets. Details: https://weekendscout.app/e/sio
- ux-falls/sioux-falls-stampede-vs-lincoln-stars-2026-11/
-URL:https://weekendscout.app/e/sioux-falls/sioux-falls-stampede-vs-lincoln-stars-2026-11/
+DESCRIPTION:Mickey\, Minnie and friends skate with characters from Encanto
+ \, Moana and Frozen in six shows over the weekend. Tickets. Details: https
+ ://weekendscout.app/e/sioux-falls/disney-on-ice-find-your-hero-2026/
+URL:https://weekendscout.app/e/sioux-falls/disney-on-ice-find-your-hero-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:sioux-falls-minnesota-vs-california-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART:20261129T010000Z
-DTEND:20261129T030000Z
-SUMMARY:Minnesota vs. California
-LOCATION:Sanford Pentagon\, 2131 S Minnesota Ave\, Sioux Falls\, SD 57105
-DESCRIPTION:Big Ten meets ACC: the Minnesota Golden Gophers play the Calif
- ornia Golden Bears in men's college basketball. Tickets. Details: https://
- weekendscout.app/e/sioux-falls/minnesota-vs-california-2026-11/
-URL:https://weekendscout.app/e/sioux-falls/minnesota-vs-california-2026-11/
+UID:sioux-falls-disney-on-ice-find-your-hero-2026-sat-0@weekendscout.app
+DTSTAMP:20261203T044027Z
+DTSTART:20261205T160000Z
+DTEND:20261205T180000Z
+SUMMARY:Disney On Ice: Find Your Hero
+LOCATION:Denny Sanford Premier Center\, 1201 N West Ave\, Sioux Falls\, SD
+  57104
+DESCRIPTION:Mickey\, Minnie and friends skate with characters from Encanto
+ \, Moana and Frozen in six shows over the weekend. Tickets. Details: https
+ ://weekendscout.app/e/sioux-falls/disney-on-ice-find-your-hero-2026/
+URL:https://weekendscout.app/e/sioux-falls/disney-on-ice-find-your-hero-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:sioux-falls-sioux-falls-skyforce-vs-wisconsin-herd-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
+UID:sioux-falls-disney-on-ice-find-your-hero-2026-sat-1@weekendscout.app
+DTSTAMP:20261203T044027Z
+DTSTART:20261205T200000Z
+DTEND:20261205T220000Z
+SUMMARY:Disney On Ice: Find Your Hero
+LOCATION:Denny Sanford Premier Center\, 1201 N West Ave\, Sioux Falls\, SD
+  57104
+DESCRIPTION:Mickey\, Minnie and friends skate with characters from Encanto
+ \, Moana and Frozen in six shows over the weekend. Tickets. Details: https
+ ://weekendscout.app/e/sioux-falls/disney-on-ice-find-your-hero-2026/
+URL:https://weekendscout.app/e/sioux-falls/disney-on-ice-find-your-hero-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:sioux-falls-disney-on-ice-find-your-hero-2026-sat-2@weekendscout.app
+DTSTAMP:20261203T044027Z
+DTSTART:20261206T000000Z
+DTEND:20261206T020000Z
+SUMMARY:Disney On Ice: Find Your Hero
+LOCATION:Denny Sanford Premier Center\, 1201 N West Ave\, Sioux Falls\, SD
+  57104
+DESCRIPTION:Mickey\, Minnie and friends skate with characters from Encanto
+ \, Moana and Frozen in six shows over the weekend. Tickets. Details: https
+ ://weekendscout.app/e/sioux-falls/disney-on-ice-find-your-hero-2026/
+URL:https://weekendscout.app/e/sioux-falls/disney-on-ice-find-your-hero-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:sioux-falls-disney-on-ice-find-your-hero-2026-sun-0@weekendscout.app
+DTSTAMP:20261203T044027Z
+DTSTART:20261206T190000Z
+DTEND:20261206T210000Z
+SUMMARY:Disney On Ice: Find Your Hero
+LOCATION:Denny Sanford Premier Center\, 1201 N West Ave\, Sioux Falls\, SD
+  57104
+DESCRIPTION:Mickey\, Minnie and friends skate with characters from Encanto
+ \, Moana and Frozen in six shows over the weekend. Tickets. Details: https
+ ://weekendscout.app/e/sioux-falls/disney-on-ice-find-your-hero-2026/
+URL:https://weekendscout.app/e/sioux-falls/disney-on-ice-find-your-hero-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:sioux-falls-disney-on-ice-find-your-hero-2026-sun-1@weekendscout.app
+DTSTAMP:20261203T044027Z
+DTSTART:20261206T230000Z
+DTEND:20261207T010000Z
+SUMMARY:Disney On Ice: Find Your Hero
+LOCATION:Denny Sanford Premier Center\, 1201 N West Ave\, Sioux Falls\, SD
+  57104
+DESCRIPTION:Mickey\, Minnie and friends skate with characters from Encanto
+ \, Moana and Frozen in six shows over the weekend. Tickets. Details: https
+ ://weekendscout.app/e/sioux-falls/disney-on-ice-find-your-hero-2026/
+URL:https://weekendscout.app/e/sioux-falls/disney-on-ice-find-your-hero-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:sioux-falls-skyforce-vs-motor-city-cruise-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T044027Z
+DTSTART:20261205T010000Z
+DTEND:20261205T030000Z
+SUMMARY:Sioux Falls Skyforce vs. Motor City Cruise
+LOCATION:Sanford Pentagon\, 2210 W Pentagon Pl\, Sioux Falls\, SD 57107
+DESCRIPTION:The Miami Heat’s G League affiliate hosts the Detroit Piston
+ s’ Motor City Cruise to close its Tip-Off Tournament homestand. Tickets.
+  Details: https://weekendscout.app/e/sioux-falls/skyforce-vs-motor-city-cr
+ uise-2026-12/
+URL:https://weekendscout.app/e/sioux-falls/skyforce-vs-motor-city-cruise-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:sioux-falls-sdso-handels-messiah-2026-fri-0@weekendscout.app
+DTSTAMP:20261203T044027Z
+DTSTART:20261205T010000Z
+DTEND:20261205T030000Z
+SUMMARY:Handel’s Messiah
+LOCATION:First Lutheran Church\, 327 S Dakota Ave\, Sioux Falls\, SD 57104
+DESCRIPTION:The South Dakota Symphony Orchestra and Chorus perform Handel
+ ’s Messiah in downtown’s First Lutheran Church. Tickets. Details: http
+ s://weekendscout.app/e/sioux-falls/sdso-handels-messiah-2026/
+URL:https://weekendscout.app/e/sioux-falls/sdso-handels-messiah-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:sioux-falls-sdso-handels-messiah-2026-sat-0@weekendscout.app
+DTSTAMP:20261203T044027Z
+DTSTART:20261206T010000Z
+DTEND:20261206T030000Z
+SUMMARY:Handel’s Messiah
+LOCATION:First Lutheran Church\, 327 S Dakota Ave\, Sioux Falls\, SD 57104
+DESCRIPTION:The South Dakota Symphony Orchestra and Chorus perform Handel
+ ’s Messiah in downtown’s First Lutheran Church. Tickets. Details: http
+ s://weekendscout.app/e/sioux-falls/sdso-handels-messiah-2026/
+URL:https://weekendscout.app/e/sioux-falls/sdso-handels-messiah-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:sioux-falls-blue-violin-retro-christmas-2026-fri-0@weekendscout.app
+DTSTAMP:20261203T044027Z
+DTSTART:20261205T010000Z
+DTEND:20261205T023000Z
+SUMMARY:Blue Violin’s Retro Rock & Roll Christmas
+LOCATION:Washington Pavilion\, 301 S Main Ave\, Sioux Falls\, SD 57104
+DESCRIPTION:Violinist Blue Violin’s holiday show mixes 80s arena rock wi
+ th Christmas classics\, with a live band\, a choir and projection mapping.
+  Tickets. Details: https://weekendscout.app/e/sioux-falls/blue-violin-retr
+ o-christmas-2026/
+URL:https://weekendscout.app/e/sioux-falls/blue-violin-retro-christmas-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:sioux-falls-shaun-johnson-run-run-rudolph-2026-sat-0@weekendscout.app
+DTSTAMP:20261203T044027Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
 TRANSP:TRANSPARENT
-SUMMARY:Sioux Falls Skyforce vs. Wisconsin Herd
-LOCATION:Sanford Pentagon\, 2131 S Minnesota Ave\, Sioux Falls\, SD 57105
-DESCRIPTION:NBA G League basketball\, with games Friday and Sunday. Check 
- the team site for tip-off times. Tickets. Details: https://weekendscout.ap
- p/e/sioux-falls/sioux-falls-skyforce-vs-wisconsin-herd-2026-11/
-URL:https://weekendscout.app/e/sioux-falls/sioux-falls-skyforce-vs-wisconsin-herd-2026-11/
+SUMMARY:Shaun Johnson: Run\, Run Rudolph Tour
+LOCATION:Washington Pavilion\, 301 S Main Ave\, Sioux Falls\, SD 57104
+DESCRIPTION:Singer Shaun Johnson brings his big-band Christmas show to the
+  Washington Pavilion on Saturday. Tickets. Details: https://weekendscout.a
+ pp/e/sioux-falls/shaun-johnson-run-run-rudolph-2026/
+URL:https://weekendscout.app/e/sioux-falls/shaun-johnson-run-run-rudolph-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:sioux-falls-sioux-falls-skyforce-vs-wisconsin-herd-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T041713Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-TRANSP:TRANSPARENT
-SUMMARY:Sioux Falls Skyforce vs. Wisconsin Herd
-LOCATION:Sanford Pentagon\, 2131 S Minnesota Ave\, Sioux Falls\, SD 57105
-DESCRIPTION:NBA G League basketball\, with games Friday and Sunday. Check 
- the team site for tip-off times. Tickets. Details: https://weekendscout.ap
- p/e/sioux-falls/sioux-falls-skyforce-vs-wisconsin-herd-2026-11/
-URL:https://weekendscout.app/e/sioux-falls/sioux-falls-skyforce-vs-wisconsin-herd-2026-11/
+UID:sioux-falls-downtown-christmas-market-2026-sat-0@weekendscout.app
+DTSTAMP:20261203T044027Z
+DTSTART:20261205T210000Z
+DTEND:20261206T030000Z
+SUMMARY:Downtown Christmas Market
+LOCATION:Cherapa Place Plaza\, 300 N Cherapa Pl\, Sioux Falls\, SD 57103
+DESCRIPTION:Downtown Sioux Falls’ first Christmas market: an outdoor pla
+ za with lights\, carolers\, holiday food and drinks\, and local vendors. S
+ ee details. Details: https://weekendscout.app/e/sioux-falls/downtown-chris
+ tmas-market-2026/
+URL:https://weekendscout.app/e/sioux-falls/downtown-christmas-market-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:sioux-falls-winter-wonderland-falls-park-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T044027Z
+DTSTART:20261204T230000Z
+DTEND:20261205T010000Z
+SUMMARY:Winter Wonderland at Falls Park
+LOCATION:Falls Park\, 131 E Falls Park Dr\, Sioux Falls\, SD 57104
+DESCRIPTION:The falls and park are lit up with holiday lights and music ev
+ ery night from 5 p.m. to midnight\, through January 3. Free. Details: http
+ s://weekendscout.app/e/sioux-falls/winter-wonderland-falls-park-2026-12/
+URL:https://weekendscout.app/e/sioux-falls/winter-wonderland-falls-park-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:sioux-falls-winter-wonderland-falls-park-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T044027Z
+DTSTART:20261205T230000Z
+DTEND:20261206T010000Z
+SUMMARY:Winter Wonderland at Falls Park
+LOCATION:Falls Park\, 131 E Falls Park Dr\, Sioux Falls\, SD 57104
+DESCRIPTION:The falls and park are lit up with holiday lights and music ev
+ ery night from 5 p.m. to midnight\, through January 3. Free. Details: http
+ s://weekendscout.app/e/sioux-falls/winter-wonderland-falls-park-2026-12/
+URL:https://weekendscout.app/e/sioux-falls/winter-wonderland-falls-park-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:sioux-falls-winter-wonderland-falls-park-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T044027Z
+DTSTART:20261206T230000Z
+DTEND:20261207T010000Z
+SUMMARY:Winter Wonderland at Falls Park
+LOCATION:Falls Park\, 131 E Falls Park Dr\, Sioux Falls\, SD 57104
+DESCRIPTION:The falls and park are lit up with holiday lights and music ev
+ ery night from 5 p.m. to midnight\, through January 3. Free. Details: http
+ s://weekendscout.app/e/sioux-falls/winter-wonderland-falls-park-2026-12/
+URL:https://weekendscout.app/e/sioux-falls/winter-wonderland-falls-park-2026-12/
 END:VEVENT
 END:VCALENDAR

@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:pittsburgh-pbt-nutcracker-fri-0@weekendscout.app
-DTSTAMP:20261203T041712Z
+DTSTAMP:20261203T044026Z
 DTSTART:20261205T000000Z
 DTEND:20261205T020000Z
 SUMMARY:Pittsburgh Ballet Theatre: The Nutcracker
@@ -22,7 +22,7 @@ URL:https://weekendscout.app/e/pittsburgh/pbt-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-pbt-nutcracker-sat-0@weekendscout.app
-DTSTAMP:20261203T041712Z
+DTSTAMP:20261203T044026Z
 DTSTART:20261205T190000Z
 DTEND:20261205T210000Z
 SUMMARY:Pittsburgh Ballet Theatre: The Nutcracker
@@ -35,7 +35,7 @@ URL:https://weekendscout.app/e/pittsburgh/pbt-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-pbt-nutcracker-sat-1@weekendscout.app
-DTSTAMP:20261203T041712Z
+DTSTAMP:20261203T044026Z
 DTSTART:20261206T000000Z
 DTEND:20261206T020000Z
 SUMMARY:Pittsburgh Ballet Theatre: The Nutcracker
@@ -48,7 +48,7 @@ URL:https://weekendscout.app/e/pittsburgh/pbt-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-pbt-nutcracker-sun-0@weekendscout.app
-DTSTAMP:20261203T041712Z
+DTSTAMP:20261203T044026Z
 DTSTART:20261206T170000Z
 DTEND:20261206T190000Z
 SUMMARY:Pittsburgh Ballet Theatre: The Nutcracker
@@ -61,7 +61,7 @@ URL:https://weekendscout.app/e/pittsburgh/pbt-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-pbt-nutcracker-sun-1@weekendscout.app
-DTSTAMP:20261203T041712Z
+DTSTAMP:20261203T044026Z
 DTSTART:20261206T213000Z
 DTEND:20261206T233000Z
 SUMMARY:Pittsburgh Ballet Theatre: The Nutcracker
@@ -74,7 +74,7 @@ URL:https://weekendscout.app/e/pittsburgh/pbt-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-pso-beethoven-mass-fri-0@weekendscout.app
-DTSTAMP:20261203T041712Z
+DTSTAMP:20261203T044026Z
 DTSTART:20261205T003000Z
 DTEND:20261205T023000Z
 SUMMARY:Pittsburgh Symphony: Beethoven's Mass
@@ -87,7 +87,7 @@ URL:https://weekendscout.app/e/pittsburgh/pso-beethoven-mass/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-pso-beethoven-mass-sun-0@weekendscout.app
-DTSTAMP:20261203T041712Z
+DTSTAMP:20261203T044026Z
 DTSTART:20261206T193000Z
 DTEND:20261206T213000Z
 SUMMARY:Pittsburgh Symphony: Beethoven's Mass
@@ -100,7 +100,7 @@ URL:https://weekendscout.app/e/pittsburgh/pso-beethoven-mass/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-pso-messiah-sat-0@weekendscout.app
-DTSTAMP:20261203T041712Z
+DTSTAMP:20261203T044026Z
 DTSTART:20261206T003000Z
 DTEND:20261206T023000Z
 SUMMARY:Pittsburgh Symphony: Messiah
@@ -113,7 +113,7 @@ URL:https://weekendscout.app/e/pittsburgh/pso-messiah/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-george-willborn-improv-fri-0@weekendscout.app
-DTSTAMP:20261203T041712Z
+DTSTAMP:20261203T044026Z
 DTSTART:20261205T000000Z
 DTEND:20261205T020000Z
 SUMMARY:George Willborn
@@ -126,7 +126,7 @@ URL:https://weekendscout.app/e/pittsburgh/george-willborn-improv/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-george-willborn-improv-fri-1@weekendscout.app
-DTSTAMP:20261203T041712Z
+DTSTAMP:20261203T044026Z
 DTSTART:20261205T021500Z
 DTEND:20261205T041500Z
 SUMMARY:George Willborn
@@ -139,7 +139,7 @@ URL:https://weekendscout.app/e/pittsburgh/george-willborn-improv/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-george-willborn-improv-sat-0@weekendscout.app
-DTSTAMP:20261203T041712Z
+DTSTAMP:20261203T044026Z
 DTSTART:20261205T233000Z
 DTEND:20261206T013000Z
 SUMMARY:George Willborn
@@ -152,7 +152,7 @@ URL:https://weekendscout.app/e/pittsburgh/george-willborn-improv/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-george-willborn-improv-sat-1@weekendscout.app
-DTSTAMP:20261203T041712Z
+DTSTAMP:20261203T044026Z
 DTSTART:20261206T020000Z
 DTEND:20261206T040000Z
 SUMMARY:George Willborn
@@ -165,7 +165,7 @@ URL:https://weekendscout.app/e/pittsburgh/george-willborn-improv/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-penguins-devils-sat-0@weekendscout.app
-DTSTAMP:20261203T041712Z
+DTSTAMP:20261203T044026Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 TRANSP:TRANSPARENT
@@ -178,7 +178,7 @@ URL:https://weekendscout.app/e/pittsburgh/penguins-devils/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-penguins-sharks-star-wars-sun-0@weekendscout.app
-DTSTAMP:20261203T041712Z
+DTSTAMP:20261203T044026Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT
@@ -191,7 +191,7 @@ URL:https://weekendscout.app/e/pittsburgh/penguins-sharks-star-wars/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-peoples-gas-holiday-market-fri-0@weekendscout.app
-DTSTAMP:20261203T041712Z
+DTSTAMP:20261203T044026Z
 DTSTART:20261204T160000Z
 DTEND:20261205T023000Z
 SUMMARY:Peoples Gas Holiday Market
@@ -203,7 +203,7 @@ URL:https://weekendscout.app/e/pittsburgh/peoples-gas-holiday-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-peoples-gas-holiday-market-sat-0@weekendscout.app
-DTSTAMP:20261203T041712Z
+DTSTAMP:20261203T044026Z
 DTSTART:20261205T160000Z
 DTEND:20261206T023000Z
 SUMMARY:Peoples Gas Holiday Market
@@ -215,7 +215,7 @@ URL:https://weekendscout.app/e/pittsburgh/peoples-gas-holiday-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-peoples-gas-holiday-market-sun-0@weekendscout.app
-DTSTAMP:20261203T041712Z
+DTSTAMP:20261203T044026Z
 DTSTART:20261206T160000Z
 DTEND:20261206T230000Z
 SUMMARY:Peoples Gas Holiday Market
@@ -227,7 +227,7 @@ URL:https://weekendscout.app/e/pittsburgh/peoples-gas-holiday-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-phipps-holiday-magic-fri-0@weekendscout.app
-DTSTAMP:20261203T041712Z
+DTSTAMP:20261203T044026Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 TRANSP:TRANSPARENT
@@ -242,7 +242,7 @@ URL:https://weekendscout.app/e/pittsburgh/phipps-holiday-magic/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-phipps-holiday-magic-sat-0@weekendscout.app
-DTSTAMP:20261203T041712Z
+DTSTAMP:20261203T044026Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 TRANSP:TRANSPARENT
@@ -257,7 +257,7 @@ URL:https://weekendscout.app/e/pittsburgh/phipps-holiday-magic/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-phipps-holiday-magic-sun-0@weekendscout.app
-DTSTAMP:20261203T041712Z
+DTSTAMP:20261203T044026Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT
@@ -272,7 +272,7 @@ URL:https://weekendscout.app/e/pittsburgh/phipps-holiday-magic/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-messfest-kamin-sat-0@weekendscout.app
-DTSTAMP:20261203T041712Z
+DTSTAMP:20261203T044026Z
 DTSTART:20261205T150000Z
 DTEND:20261205T200000Z
 SUMMARY:MessFest

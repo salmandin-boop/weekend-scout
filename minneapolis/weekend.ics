@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:minneapolis-wild-vs-flyers-sat-0@weekendscout.app
-DTSTAMP:20261203T041712Z
+DTSTAMP:20261203T044026Z
 DTSTART:20261206T010000Z
 DTEND:20261206T030000Z
 SUMMARY:Minnesota Wild vs. Philadelphia Flyers
@@ -21,7 +21,7 @@ URL:https://weekendscout.app/e/minneapolis/wild-vs-flyers/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-vikings-vs-panthers-sun-0@weekendscout.app
-DTSTAMP:20261203T041712Z
+DTSTAMP:20261203T044026Z
 DTSTART:20261206T212500Z
 DTEND:20261206T232500Z
 SUMMARY:Vikings vs. Carolina Panthers
@@ -34,7 +34,7 @@ URL:https://weekendscout.app/e/minneapolis/vikings-vs-panthers/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-st-olaf-christmas-festival-fri-0@weekendscout.app
-DTSTAMP:20261203T041712Z
+DTSTAMP:20261203T044026Z
 DTSTART:20261205T020000Z
 DTEND:20261205T040000Z
 SUMMARY:St. Olaf Christmas Festival
@@ -47,7 +47,7 @@ URL:https://weekendscout.app/e/minneapolis/st-olaf-christmas-festival/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-st-olaf-christmas-festival-sat-0@weekendscout.app
-DTSTAMP:20261203T041712Z
+DTSTAMP:20261203T044026Z
 DTSTART:20261205T200000Z
 DTEND:20261205T220000Z
 SUMMARY:St. Olaf Christmas Festival
@@ -60,7 +60,7 @@ URL:https://weekendscout.app/e/minneapolis/st-olaf-christmas-festival/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-st-olaf-christmas-festival-sat-1@weekendscout.app
-DTSTAMP:20261203T041712Z
+DTSTAMP:20261203T044026Z
 DTSTART:20261206T013000Z
 DTEND:20261206T033000Z
 SUMMARY:St. Olaf Christmas Festival
@@ -73,7 +73,7 @@ URL:https://weekendscout.app/e/minneapolis/st-olaf-christmas-festival/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-acme-bengt-washburn-fri-0@weekendscout.app
-DTSTAMP:20261203T041712Z
+DTSTAMP:20261203T044026Z
 DTSTART:20261205T010000Z
 DTEND:20261205T030000Z
 SUMMARY:Bengt Washburn
@@ -85,7 +85,7 @@ URL:https://weekendscout.app/e/minneapolis/acme-bengt-washburn/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-acme-bengt-washburn-fri-1@weekendscout.app
-DTSTAMP:20261203T041712Z
+DTSTAMP:20261203T044026Z
 DTSTART:20261205T033000Z
 DTEND:20261205T053000Z
 SUMMARY:Bengt Washburn
@@ -97,7 +97,7 @@ URL:https://weekendscout.app/e/minneapolis/acme-bengt-washburn/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-acme-bengt-washburn-sat-0@weekendscout.app
-DTSTAMP:20261203T041712Z
+DTSTAMP:20261203T044026Z
 DTSTART:20261206T010000Z
 DTEND:20261206T030000Z
 SUMMARY:Bengt Washburn
@@ -109,7 +109,7 @@ URL:https://weekendscout.app/e/minneapolis/acme-bengt-washburn/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-acme-bengt-washburn-sat-1@weekendscout.app
-DTSTAMP:20261203T041712Z
+DTSTAMP:20261203T044026Z
 DTSTART:20261206T033000Z
 DTEND:20261206T053000Z
 SUMMARY:Bengt Washburn
@@ -121,7 +121,7 @@ URL:https://weekendscout.app/e/minneapolis/acme-bengt-washburn/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-guthrie-christmas-carol-sun-0@weekendscout.app
-DTSTAMP:20261203T041712Z
+DTSTAMP:20261203T044026Z
 DTSTART:20261206T190000Z
 DTEND:20261206T210000Z
 SUMMARY:A Christmas Carol
@@ -134,7 +134,7 @@ URL:https://weekendscout.app/e/minneapolis/guthrie-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-ctc-grinch-fri-0@weekendscout.app
-DTSTAMP:20261203T041712Z
+DTSTAMP:20261203T044026Z
 DTSTART:20261205T010000Z
 DTEND:20261205T030000Z
 SUMMARY:Dr. Seuss's How the Grinch Stole Christmas
@@ -148,7 +148,7 @@ URL:https://weekendscout.app/e/minneapolis/ctc-grinch/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-ctc-grinch-sat-0@weekendscout.app
-DTSTAMP:20261203T041712Z
+DTSTAMP:20261203T044026Z
 DTSTART:20261205T170000Z
 DTEND:20261205T190000Z
 SUMMARY:Dr. Seuss's How the Grinch Stole Christmas
@@ -162,7 +162,7 @@ URL:https://weekendscout.app/e/minneapolis/ctc-grinch/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-ctc-grinch-sun-0@weekendscout.app
-DTSTAMP:20261203T041712Z
+DTSTAMP:20261203T044026Z
 DTSTART:20261206T170000Z
 DTEND:20261206T190000Z
 SUMMARY:Dr. Seuss's How the Grinch Stole Christmas
@@ -176,7 +176,7 @@ URL:https://weekendscout.app/e/minneapolis/ctc-grinch/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-ctc-grinch-sun-1@weekendscout.app
-DTSTAMP:20261203T041712Z
+DTSTAMP:20261203T044026Z
 DTSTART:20261206T200000Z
 DTEND:20261206T220000Z
 SUMMARY:Dr. Seuss's How the Grinch Stole Christmas
@@ -190,7 +190,7 @@ URL:https://weekendscout.app/e/minneapolis/ctc-grinch/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-european-christmas-market-fri-0@weekendscout.app
-DTSTAMP:20261203T041712Z
+DTSTAMP:20261203T044026Z
 DTSTART:20261204T210000Z
 DTEND:20261205T030000Z
 SUMMARY:European Christmas Market
@@ -203,7 +203,7 @@ URL:https://weekendscout.app/e/minneapolis/european-christmas-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-european-christmas-market-sat-0@weekendscout.app
-DTSTAMP:20261203T041712Z
+DTSTAMP:20261203T044026Z
 DTSTART:20261205T170000Z
 DTEND:20261206T030000Z
 SUMMARY:European Christmas Market
@@ -216,7 +216,7 @@ URL:https://weekendscout.app/e/minneapolis/european-christmas-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-european-christmas-market-sun-0@weekendscout.app
-DTSTAMP:20261203T041712Z
+DTSTAMP:20261203T044026Z
 DTSTART:20261206T170000Z
 DTEND:20261207T000000Z
 SUMMARY:European Christmas Market
@@ -229,7 +229,7 @@ URL:https://weekendscout.app/e/minneapolis/european-christmas-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-minneapolis-christkindl-market-fri-0@weekendscout.app
-DTSTAMP:20261203T041712Z
+DTSTAMP:20261203T044026Z
 DTSTART:20261204T220000Z
 DTEND:20261205T030000Z
 SUMMARY:Minneapolis Christkindl Market
@@ -241,7 +241,7 @@ URL:https://weekendscout.app/e/minneapolis/minneapolis-christkindl-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-minneapolis-christkindl-market-sat-0@weekendscout.app
-DTSTAMP:20261203T041712Z
+DTSTAMP:20261203T044026Z
 DTSTART:20261205T170000Z
 DTEND:20261206T030000Z
 SUMMARY:Minneapolis Christkindl Market
@@ -253,7 +253,7 @@ URL:https://weekendscout.app/e/minneapolis/minneapolis-christkindl-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-minneapolis-christkindl-market-sun-0@weekendscout.app
-DTSTAMP:20261203T041712Z
+DTSTAMP:20261203T044026Z
 DTSTART:20261206T170000Z
 DTEND:20261207T010000Z
 SUMMARY:Minneapolis Christkindl Market
@@ -265,7 +265,7 @@ URL:https://weekendscout.app/e/minneapolis/minneapolis-christkindl-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-union-depot-tree-lighting-sat-0@weekendscout.app
-DTSTAMP:20261203T041712Z
+DTSTAMP:20261203T044026Z
 DTSTART:20261205T220000Z
 DTEND:20261206T023000Z
 SUMMARY:Holiday Tree Lighting & Movie Night
@@ -278,7 +278,7 @@ URL:https://weekendscout.app/e/minneapolis/union-depot-tree-lighting/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-gai-christmas-in-germany-sat-0@weekendscout.app
-DTSTAMP:20261203T041712Z
+DTSTAMP:20261203T044026Z
 DTSTART:20261205T160000Z
 DTEND:20261205T220000Z
 SUMMARY:Christmas in Germany
@@ -292,7 +292,7 @@ URL:https://weekendscout.app/e/minneapolis/gai-christmas-in-germany/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-gai-christmas-in-germany-sun-0@weekendscout.app
-DTSTAMP:20261203T041712Z
+DTSTAMP:20261203T044026Z
 DTSTART:20261206T160000Z
 DTEND:20261206T220000Z
 SUMMARY:Christmas in Germany
@@ -306,7 +306,7 @@ URL:https://weekendscout.app/e/minneapolis/gai-christmas-in-germany/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-norway-house-gingerbread-wonderland-fri-0@weekendscout.app
-DTSTAMP:20261203T041712Z
+DTSTAMP:20261203T044026Z
 DTSTART:20261204T160000Z
 DTEND:20261204T230000Z
 SUMMARY:Gingerbread Wonderland
@@ -318,7 +318,7 @@ URL:https://weekendscout.app/e/minneapolis/norway-house-gingerbread-wonderland/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-norway-house-gingerbread-wonderland-sat-0@weekendscout.app
-DTSTAMP:20261203T041712Z
+DTSTAMP:20261203T044026Z
 DTSTART:20261205T160000Z
 DTEND:20261205T230000Z
 SUMMARY:Gingerbread Wonderland
@@ -330,7 +330,7 @@ URL:https://weekendscout.app/e/minneapolis/norway-house-gingerbread-wonderland/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-norway-house-gingerbread-wonderland-sun-0@weekendscout.app
-DTSTAMP:20261203T041712Z
+DTSTAMP:20261203T044026Z
 DTSTART:20261206T180000Z
 DTEND:20261206T230000Z
 SUMMARY:Gingerbread Wonderland
@@ -342,7 +342,7 @@ URL:https://weekendscout.app/e/minneapolis/norway-house-gingerbread-wonderland/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-arboretum-northern-lights-fri-0@weekendscout.app
-DTSTAMP:20261203T041712Z
+DTSTAMP:20261203T044026Z
 DTSTART:20261204T223000Z
 DTEND:20261205T033000Z
 SUMMARY:Northern Lights at the Arboretum
@@ -357,7 +357,7 @@ URL:https://weekendscout.app/e/minneapolis/arboretum-northern-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-arboretum-northern-lights-sat-0@weekendscout.app
-DTSTAMP:20261203T041712Z
+DTSTAMP:20261203T044026Z
 DTSTART:20261205T223000Z
 DTEND:20261206T033000Z
 SUMMARY:Northern Lights at the Arboretum
@@ -372,7 +372,7 @@ URL:https://weekendscout.app/e/minneapolis/arboretum-northern-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-arboretum-northern-lights-sun-0@weekendscout.app
-DTSTAMP:20261203T041712Z
+DTSTAMP:20261203T044026Z
 DTSTART:20261206T223000Z
 DTEND:20261207T033000Z
 SUMMARY:Northern Lights at the Arboretum
