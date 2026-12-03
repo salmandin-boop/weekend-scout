@@ -8,135 +8,119 @@ X-WR-CALDESC:Hand-checked weekend picks in Billings, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:billings-downtown-billings-holiday-parade-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART:20261128T013000Z
-DTEND:20261128T030000Z
-SUMMARY:Downtown Billings Holiday Parade
-LOCATION:Downtown Billings\, N Broadway & 2nd Ave N\, Billings\, MT 59101
-DESCRIPTION:The 41st annual holiday parade loops through downtown on the F
- riday after Thanksgiving and ends with Santa's arrival. Photos with Santa 
- run from 4:30 to 6 p.m. before the parade. Free. Details: https://weekends
- cout.app/e/billings/downtown-billings-holiday-parade-2026-11/
-URL:https://weekendscout.app/e/billings/downtown-billings-holiday-parade-2026-11/
+UID:billings-styx-billings-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261205T020000Z
+DTEND:20261205T040000Z
+SUMMARY:Styx
+LOCATION:First Interstate Arena\, 308 6th Ave N\, Billings\, MT 59101
+DESCRIPTION:The classic-rock band behind "Come Sail Away" and "Renegade" p
+ lays the arena at MetraPark. Tickets are sold through AXS. Check ticket pr
+ ices. Details: https://weekendscout.app/e/billings/styx-billings-2026-12/
+URL:https://weekendscout.app/e/billings/styx-billings-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:billings-billings-symphony-nutcracker-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART:20261128T210000Z
-DTEND:20261128T230000Z
-SUMMARY:Billings Symphony Presents The Nutcracker Ballet
+UID:billings-michael-cavanaugh-merry-rockin-christmas-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261206T023000Z
+DTEND:20261206T043000Z
+SUMMARY:A Merry Rockin' Christmas Starring Michael Cavanaugh
 LOCATION:Alberta Bair Theater\, 2801 3rd Ave N\, Billings\, MT 59101
-DESCRIPTION:Tchaikovsky's ballet with the Billings Symphony Orchestra play
- ing live\, San Diego Ballet and the Billings School of Classical Ballet. T
- hree shows this weekend. $27–$80. Details: https://weekendscout.app/e/bi
- llings/billings-symphony-nutcracker-2026-11/
-URL:https://weekendscout.app/e/billings/billings-symphony-nutcracker-2026-11/
+DESCRIPTION:Piano man Michael Cavanaugh\, star of Broadway's Movin' Out\, 
+ plays holiday favorites and rock hits. One show Saturday night. $32–$62.
+  Details: https://weekendscout.app/e/billings/michael-cavanaugh-merry-rock
+ in-christmas-2026-12/
+URL:https://weekendscout.app/e/billings/michael-cavanaugh-merry-rockin-christmas-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:billings-billings-symphony-nutcracker-2026-11-sat-1@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART:20261129T020000Z
-DTEND:20261129T040000Z
-SUMMARY:Billings Symphony Presents The Nutcracker Ballet
-LOCATION:Alberta Bair Theater\, 2801 3rd Ave N\, Billings\, MT 59101
-DESCRIPTION:Tchaikovsky's ballet with the Billings Symphony Orchestra play
- ing live\, San Diego Ballet and the Billings School of Classical Ballet. T
- hree shows this weekend. $27–$80. Details: https://weekendscout.app/e/bi
- llings/billings-symphony-nutcracker-2026-11/
-URL:https://weekendscout.app/e/billings/billings-symphony-nutcracker-2026-11/
+UID:billings-winterfair-yellowstone-art-museum-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261204T180000Z
+DTEND:20261205T030000Z
+SUMMARY:WinterFair: A Winter Arts & Crafts Market
+LOCATION:Yellowstone Art Museum\, 401 N 27th St\, Billings\, MT 59101
+DESCRIPTION:Local artists and vendors fill the museum with handmade gifts\
+ , plus holiday refreshments and entertainment. It overlaps with the downto
+ wn Holiday Stroll and ArtWalk in the evening. Free. Details: https://weeke
+ ndscout.app/e/billings/winterfair-yellowstone-art-museum-2026-12/
+URL:https://weekendscout.app/e/billings/winterfair-yellowstone-art-museum-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:billings-billings-symphony-nutcracker-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART:20261129T210000Z
-DTEND:20261129T230000Z
-SUMMARY:Billings Symphony Presents The Nutcracker Ballet
-LOCATION:Alberta Bair Theater\, 2801 3rd Ave N\, Billings\, MT 59101
-DESCRIPTION:Tchaikovsky's ballet with the Billings Symphony Orchestra play
- ing live\, San Diego Ballet and the Billings School of Classical Ballet. T
- hree shows this weekend. $27–$80. Details: https://weekendscout.app/e/bi
- llings/billings-symphony-nutcracker-2026-11/
-URL:https://weekendscout.app/e/billings/billings-symphony-nutcracker-2026-11/
+UID:billings-downtown-billings-holiday-stroll-artwalk-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261204T230000Z
+DTEND:20261205T030000Z
+SUMMARY:Downtown Billings Holiday Stroll & December ArtWalk
+LOCATION:Downtown Billings\, Downtown Billings\, MT 59101
+DESCRIPTION:Downtown shops and galleries stay open late on the first Frida
+ y of December for the Holiday Stroll and ArtWalk. Wander between storefron
+ ts\, galleries and the art museum's WinterFair. Free. Details: https://wee
+ kendscout.app/e/billings/downtown-billings-holiday-stroll-artwalk-2026-12/
+URL:https://weekendscout.app/e/billings/downtown-billings-holiday-stroll-artwalk-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:billings-holiday-nights-zoomontana-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART:20261128T000000Z
-DTEND:20261128T040000Z
+UID:billings-holiday-nights-zoomontana-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261205T000000Z
+DTEND:20261205T040000Z
 SUMMARY:Holiday Nights at ZooMontana
 LOCATION:ZooMontana\, 2100 Shiloh Rd\, Billings\, MT 59106
-DESCRIPTION:A walk-through light show at the zoo opens Friday for the seas
- on. Saturday is Nightmare Before Christmas night\; tickets are sold by dat
- e and children 3 and under get in free. Adults $22–$25. Details: https:/
- /weekendscout.app/e/billings/holiday-nights-zoomontana-2026-11/
-URL:https://weekendscout.app/e/billings/holiday-nights-zoomontana-2026-11/
+DESCRIPTION:A walk-through holiday light show at the zoo\, open Friday thr
+ ough Sunday evenings. Sunday is Wizarding World night\; tickets are sold b
+ y date and children 3 and under get in free. Adults $22–$25. Details: ht
+ tps://weekendscout.app/e/billings/holiday-nights-zoomontana-2026-12/
+URL:https://weekendscout.app/e/billings/holiday-nights-zoomontana-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:billings-holiday-nights-zoomontana-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART:20261129T000000Z
-DTEND:20261129T040000Z
+UID:billings-holiday-nights-zoomontana-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261206T000000Z
+DTEND:20261206T040000Z
 SUMMARY:Holiday Nights at ZooMontana
 LOCATION:ZooMontana\, 2100 Shiloh Rd\, Billings\, MT 59106
-DESCRIPTION:A walk-through light show at the zoo opens Friday for the seas
- on. Saturday is Nightmare Before Christmas night\; tickets are sold by dat
- e and children 3 and under get in free. Adults $22–$25. Details: https:/
- /weekendscout.app/e/billings/holiday-nights-zoomontana-2026-11/
-URL:https://weekendscout.app/e/billings/holiday-nights-zoomontana-2026-11/
+DESCRIPTION:A walk-through holiday light show at the zoo\, open Friday thr
+ ough Sunday evenings. Sunday is Wizarding World night\; tickets are sold b
+ y date and children 3 and under get in free. Adults $22–$25. Details: ht
+ tps://weekendscout.app/e/billings/holiday-nights-zoomontana-2026-12/
+URL:https://weekendscout.app/e/billings/holiday-nights-zoomontana-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:billings-holiday-nights-zoomontana-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART:20261130T000000Z
-DTEND:20261130T040000Z
+UID:billings-holiday-nights-zoomontana-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261207T000000Z
+DTEND:20261207T040000Z
 SUMMARY:Holiday Nights at ZooMontana
 LOCATION:ZooMontana\, 2100 Shiloh Rd\, Billings\, MT 59106
-DESCRIPTION:A walk-through light show at the zoo opens Friday for the seas
- on. Saturday is Nightmare Before Christmas night\; tickets are sold by dat
- e and children 3 and under get in free. Adults $22–$25. Details: https:/
- /weekendscout.app/e/billings/holiday-nights-zoomontana-2026-11/
-URL:https://weekendscout.app/e/billings/holiday-nights-zoomontana-2026-11/
+DESCRIPTION:A walk-through holiday light show at the zoo\, open Friday thr
+ ough Sunday evenings. Sunday is Wizarding World night\; tickets are sold b
+ y date and children 3 and under get in free. Adults $22–$25. Details: ht
+ tps://weekendscout.app/e/billings/holiday-nights-zoomontana-2026-12/
+URL:https://weekendscout.app/e/billings/holiday-nights-zoomontana-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:billings-yellowstone-art-museum-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART:20261127T170000Z
-DTEND:20261128T000000Z
+UID:billings-yellowstone-art-museum-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261205T170000Z
+DTEND:20261206T000000Z
 SUMMARY:Yellowstone Art Museum
 LOCATION:Yellowstone Art Museum\, 401 N 27th St\, Billings\, MT 59101
-DESCRIPTION:Contemporary art of Montana and the Rocky Mountain West\, with
-  current shows including Will James in Hollywood and Visions of America. F
- ree for Yellowstone County residents and anyone 18 and under. $8 (county r
- esidents free). Details: https://weekendscout.app/e/billings/yellowstone-a
- rt-museum-2026-11/
-URL:https://weekendscout.app/e/billings/yellowstone-art-museum-2026-11/
+DESCRIPTION:Contemporary art of Montana and the Rocky Mountain West in a d
+ owntown museum. Free for Yellowstone County residents and anyone 18 and un
+ der. $8 (county residents free). Details: https://weekendscout.app/e/billi
+ ngs/yellowstone-art-museum-2026-12/
+URL:https://weekendscout.app/e/billings/yellowstone-art-museum-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:billings-yellowstone-art-museum-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART:20261128T170000Z
-DTEND:20261129T000000Z
-SUMMARY:Yellowstone Art Museum
-LOCATION:Yellowstone Art Museum\, 401 N 27th St\, Billings\, MT 59101
-DESCRIPTION:Contemporary art of Montana and the Rocky Mountain West\, with
-  current shows including Will James in Hollywood and Visions of America. F
- ree for Yellowstone County residents and anyone 18 and under. $8 (county r
- esidents free). Details: https://weekendscout.app/e/billings/yellowstone-a
- rt-museum-2026-11/
-URL:https://weekendscout.app/e/billings/yellowstone-art-museum-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:billings-western-heritage-center-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART:20261128T170000Z
-DTEND:20261129T000000Z
+UID:billings-western-heritage-center-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261205T170000Z
+DTEND:20261206T000000Z
 SUMMARY:Western Heritage Center
 LOCATION:Western Heritage Center\, 2822 Montana Ave\, Billings\, MT 59101
 DESCRIPTION:A history museum of the Yellowstone River valley in a historic
   downtown building. Adults $8\, students and seniors $5\, under 6 free. $8
  . Details: https://weekendscout.app/e/billings/western-heritage-center-202
- 6-11/
-URL:https://weekendscout.app/e/billings/western-heritage-center-2026-11/
+ 6-12/
+URL:https://weekendscout.app/e/billings/western-heritage-center-2026-12/
 END:VEVENT
 END:VCALENDAR

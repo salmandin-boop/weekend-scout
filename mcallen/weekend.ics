@@ -8,152 +8,138 @@ X-WR-CALDESC:Hand-checked weekend picks in McAllen, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:mcallen-south-pole-illuminated-festival-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART:20261127T233000Z
-DTEND:20261128T043000Z
+UID:mcallen-mcallen-holiday-parade-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261206T000000Z
+DTEND:20261206T020000Z
+SUMMARY:McAllen Holiday Parade
+LOCATION:McAllen Veterans Memorial Stadium\, Bicentennial Blvd\, McAllen\,
+  TX
+DESCRIPTION:Illuminated floats\, giant helium balloons\, marching bands an
+ d a stadium fireworks show along 1.5 miles of Bicentennial Boulevard. Stad
+ ium gates open at 3:30 p.m.\; tickets are required for ages 3 and up in ti
+ cketed sections\, and a free Polar Express shuttle runs from the STC Coope
+ r Center (3201 W. Pecan Blvd.). Tickets. Details: https://weekendscout.app
+ /e/mcallen/mcallen-holiday-parade-2026-12/
+URL:https://weekendscout.app/e/mcallen/mcallen-holiday-parade-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:mcallen-christmas-in-the-park-mcallen-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261204T230000Z
+DTEND:20261205T050000Z
+SUMMARY:Christmas in the Park
+LOCATION:McAllen Municipal Park\, 1921 Bicentennial Blvd\, McAllen\, TX 78
+ 501
+DESCRIPTION:The parade's free festival with carnival rides\, festival food
+ \, artisan vendors\, free live entertainment and a sneak peek at the parad
+ e balloons. Unlimited ride wristbands are $25. Free. Details: https://week
+ endscout.app/e/mcallen/christmas-in-the-park-mcallen-2026-12/
+URL:https://weekendscout.app/e/mcallen/christmas-in-the-park-mcallen-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:mcallen-christmas-in-the-park-mcallen-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261205T180000Z
+DTEND:20261206T050000Z
+SUMMARY:Christmas in the Park
+LOCATION:McAllen Municipal Park\, 1921 Bicentennial Blvd\, McAllen\, TX 78
+ 501
+DESCRIPTION:The parade's free festival with carnival rides\, festival food
+ \, artisan vendors\, free live entertainment and a sneak peek at the parad
+ e balloons. Unlimited ride wristbands are $25. Free. Details: https://week
+ endscout.app/e/mcallen/christmas-in-the-park-mcallen-2026-12/
+URL:https://weekendscout.app/e/mcallen/christmas-in-the-park-mcallen-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:mcallen-south-pole-illuminated-festival-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261204T233000Z
+DTEND:20261205T043000Z
 SUMMARY:South Pole Illuminated Festival
 LOCATION:McAllen Convention Center\, 700 Convention Center Blvd\, McAllen\
  , TX 78501
-DESCRIPTION:McAllen's holiday lights festival opens Friday at the Conventi
- on Center and runs nightly through Dec 27. Organizers note opening-night h
- ours may vary. Tickets. Details: https://weekendscout.app/e/mcallen/south-
- pole-illuminated-festival-2026-11/
-URL:https://weekendscout.app/e/mcallen/south-pole-illuminated-festival-2026-11/
+DESCRIPTION:McAllen's holiday lights festival at the Convention Center run
+ s nightly through Dec 27. Tickets. Details: https://weekendscout.app/e/mca
+ llen/south-pole-illuminated-festival-2026-12/
+URL:https://weekendscout.app/e/mcallen/south-pole-illuminated-festival-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:mcallen-south-pole-illuminated-festival-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART:20261128T233000Z
-DTEND:20261129T043000Z
+UID:mcallen-south-pole-illuminated-festival-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261205T233000Z
+DTEND:20261206T043000Z
 SUMMARY:South Pole Illuminated Festival
 LOCATION:McAllen Convention Center\, 700 Convention Center Blvd\, McAllen\
  , TX 78501
-DESCRIPTION:McAllen's holiday lights festival opens Friday at the Conventi
- on Center and runs nightly through Dec 27. Organizers note opening-night h
- ours may vary. Tickets. Details: https://weekendscout.app/e/mcallen/south-
- pole-illuminated-festival-2026-11/
-URL:https://weekendscout.app/e/mcallen/south-pole-illuminated-festival-2026-11/
+DESCRIPTION:McAllen's holiday lights festival at the Convention Center run
+ s nightly through Dec 27. Tickets. Details: https://weekendscout.app/e/mca
+ llen/south-pole-illuminated-festival-2026-12/
+URL:https://weekendscout.app/e/mcallen/south-pole-illuminated-festival-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:mcallen-south-pole-illuminated-festival-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART:20261129T233000Z
-DTEND:20261130T033000Z
+UID:mcallen-south-pole-illuminated-festival-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261206T233000Z
+DTEND:20261207T033000Z
 SUMMARY:South Pole Illuminated Festival
 LOCATION:McAllen Convention Center\, 700 Convention Center Blvd\, McAllen\
  , TX 78501
-DESCRIPTION:McAllen's holiday lights festival opens Friday at the Conventi
- on Center and runs nightly through Dec 27. Organizers note opening-night h
- ours may vary. Tickets. Details: https://weekendscout.app/e/mcallen/south-
- pole-illuminated-festival-2026-11/
-URL:https://weekendscout.app/e/mcallen/south-pole-illuminated-festival-2026-11/
+DESCRIPTION:McAllen's holiday lights festival at the Convention Center run
+ s nightly through Dec 27. Tickets. Details: https://weekendscout.app/e/mca
+ llen/south-pole-illuminated-festival-2026-12/
+URL:https://weekendscout.app/e/mcallen/south-pole-illuminated-festival-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:mcallen-intocable-cultura-tour-payne-arena-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-TRANSP:TRANSPARENT
-SUMMARY:Intocable – Cultura Tour 2026
-LOCATION:Payne Arena\, 2600 N 10th St\, Hidalgo\, TX 78557
-DESCRIPTION:The Grammy-winning Tejano and norteño band from Zapata\, Texa
- s\, brings its Cultura Tour to Hidalgo. Check ticket prices. Details: http
- s://weekendscout.app/e/mcallen/intocable-cultura-tour-payne-arena-2026-11/
-URL:https://weekendscout.app/e/mcallen/intocable-cultura-tour-payne-arena-2026-11/
+UID:mcallen-vso-a-touch-of-frost-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261205T020000Z
+DTEND:20261205T040000Z
+SUMMARY:Valley Symphony Orchestra: A Touch of Frost
+LOCATION:McAllen Performing Arts Center\, 801 Convention Center Blvd\, McA
+ llen\, TX 78501
+DESCRIPTION:The Valley Symphony Orchestra and Chorale open the holiday sea
+ son with their annual winter concert. Check ticket prices. Details: https:
+ //weekendscout.app/e/mcallen/vso-a-touch-of-frost-2026-12/
+URL:https://weekendscout.app/e/mcallen/vso-a-touch-of-frost-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:mcallen-yuri-lucero-entre-amigas-payne-arena-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-TRANSP:TRANSPARENT
-SUMMARY:Yuri & Lucero – Entre Amigas Tour
-LOCATION:Payne Arena\, 2600 N 10th St\, Hidalgo\, TX 78557
-DESCRIPTION:Mexican pop stars Yuri and Lucero share the stage on their joi
- nt Entre Amigas tour. Check ticket prices. Details: https://weekendscout.a
- pp/e/mcallen/yuri-lucero-entre-amigas-payne-arena-2026-11/
-URL:https://weekendscout.app/e/mcallen/yuri-lucero-entre-amigas-payne-arena-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:mcallen-imas-international-museum-of-art-science-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART:20261127T160000Z
-DTEND:20261127T230000Z
+UID:mcallen-imas-international-museum-of-art-science-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261204T160000Z
+DTEND:20261204T230000Z
 SUMMARY:International Museum of Art & Science (IMAS)
 LOCATION:International Museum of Art & Science\, 1900 W Nolana Ave\, McAll
  en\, TX 78504
 DESCRIPTION:Art and hands-on science exhibits under one roof\; kids 3–12
-  are $5 and under 3 free. Closed Thanksgiving Day only. $9. Details: https
- ://weekendscout.app/e/mcallen/imas-international-museum-of-art-science-202
- 6-11/
-URL:https://weekendscout.app/e/mcallen/imas-international-museum-of-art-science-2026-11/
+  are $5 and under 3 free. $9. Details: https://weekendscout.app/e/mcallen/
+ imas-international-museum-of-art-science-2026-12/
+URL:https://weekendscout.app/e/mcallen/imas-international-museum-of-art-science-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:mcallen-imas-international-museum-of-art-science-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART:20261128T160000Z
-DTEND:20261128T230000Z
+UID:mcallen-imas-international-museum-of-art-science-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261205T160000Z
+DTEND:20261205T230000Z
 SUMMARY:International Museum of Art & Science (IMAS)
 LOCATION:International Museum of Art & Science\, 1900 W Nolana Ave\, McAll
  en\, TX 78504
 DESCRIPTION:Art and hands-on science exhibits under one roof\; kids 3–12
-  are $5 and under 3 free. Closed Thanksgiving Day only. $9. Details: https
- ://weekendscout.app/e/mcallen/imas-international-museum-of-art-science-202
- 6-11/
-URL:https://weekendscout.app/e/mcallen/imas-international-museum-of-art-science-2026-11/
+  are $5 and under 3 free. $9. Details: https://weekendscout.app/e/mcallen/
+ imas-international-museum-of-art-science-2026-12/
+URL:https://weekendscout.app/e/mcallen/imas-international-museum-of-art-science-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:mcallen-imas-international-museum-of-art-science-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART:20261129T190000Z
-DTEND:20261129T230000Z
+UID:mcallen-imas-international-museum-of-art-science-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261206T190000Z
+DTEND:20261206T230000Z
 SUMMARY:International Museum of Art & Science (IMAS)
 LOCATION:International Museum of Art & Science\, 1900 W Nolana Ave\, McAll
  en\, TX 78504
 DESCRIPTION:Art and hands-on science exhibits under one roof\; kids 3–12
-  are $5 and under 3 free. Closed Thanksgiving Day only. $9. Details: https
- ://weekendscout.app/e/mcallen/imas-international-museum-of-art-science-202
- 6-11/
-URL:https://weekendscout.app/e/mcallen/imas-international-museum-of-art-science-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:mcallen-mcallen-public-library-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-TRANSP:TRANSPARENT
-SUMMARY:McAllen Public Library
-LOCATION:McAllen Public Library\, 4001 N 23rd St\, McAllen\, TX 78504
-DESCRIPTION:An award-winning library built inside a former Walmart\, with 
- a big kids’ area. Free. Details: https://weekendscout.app/e/mcallen/mcal
- len-public-library-2026-11/
-URL:https://weekendscout.app/e/mcallen/mcallen-public-library-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:mcallen-quinta-mazatl-n-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-TRANSP:TRANSPARENT
-SUMMARY:Quinta Mazatlán
-LOCATION:Quinta Mazatlán\, 600 Sunset Dr\, McAllen\, TX 78503
-DESCRIPTION:A 1930s adobe estate with trails through native thorn forest\;
-  good birding. Admission. Details: https://weekendscout.app/e/mcallen/quin
- ta-mazatl-n-2026-11/
-URL:https://weekendscout.app/e/mcallen/quinta-mazatl-n-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:mcallen-quinta-mazatl-n-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-TRANSP:TRANSPARENT
-SUMMARY:Quinta Mazatlán
-LOCATION:Quinta Mazatlán\, 600 Sunset Dr\, McAllen\, TX 78503
-DESCRIPTION:A 1930s adobe estate with trails through native thorn forest\;
-  good birding. Admission. Details: https://weekendscout.app/e/mcallen/quin
- ta-mazatl-n-2026-11/
-URL:https://weekendscout.app/e/mcallen/quinta-mazatl-n-2026-11/
+  are $5 and under 3 free. $9. Details: https://weekendscout.app/e/mcallen/
+ imas-international-museum-of-art-science-2026-12/
+URL:https://weekendscout.app/e/mcallen/imas-international-museum-of-art-science-2026-12/
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,62 @@
+{
+ "city": "palm-springs",
+ "updated": "2026-12-02",
+ "source": "Attractions confirmed on official sites (Dec 2026); coordinates from Wikipedia. Restaurants and bars still to add.",
+ "spots": [
+  {
+   "kind": "always",
+   "cuisine": "",
+   "name": "Palm Springs Art Museum",
+   "area": "Downtown",
+   "lat": 33.82417,
+   "lon": -116.55,
+   "price": "$25; free under 18",
+   "blurb": "Downtown art museum; closed Tue–Wed",
+   "blurbEs": "Museo de arte en el centro; cerrado martes y miércoles"
+  },
+  {
+   "kind": "always",
+   "cuisine": "",
+   "name": "Palm Springs Aerial Tramway",
+   "area": "Chino Canyon",
+   "lat": 33.8372,
+   "lon": -116.6142,
+   "price": "Tickets",
+   "blurb": "Rotating tram up Mount San Jacinto to trails and views",
+   "blurbEs": "Teleférico giratorio que sube al monte San Jacinto, con senderos y vistas"
+  },
+  {
+   "kind": "always",
+   "cuisine": "",
+   "name": "Palm Springs Air Museum",
+   "area": "Airport",
+   "lat": 33.8325,
+   "lon": -116.5047,
+   "price": "$24; kids 12 & under free with adult",
+   "blurb": "Historic military aircraft in hangars by the airport, open daily",
+   "blurbEs": "Aviones militares históricos en hangares junto al aeropuerto, abierto todos los días"
+  },
+  {
+   "kind": "always",
+   "cuisine": "",
+   "name": "The Living Desert",
+   "area": "Palm Desert",
+   "lat": 33.69583,
+   "lon": -116.37028,
+   "price": "Tickets",
+   "blurb": "Zoo and botanical gardens devoted to desert wildlife",
+   "blurbEs": "Zoológico y jardines botánicos dedicados a la fauna del desierto"
+  },
+  {
+   "kind": "always",
+   "cuisine": "",
+   "name": "Palm Canyon Drive & Walk of Stars",
+   "area": "Downtown",
+   "lat": 33.824,
+   "lon": -116.547,
+   "price": "Free",
+   "blurb": "Mid-century shops, galleries and the Walk of Stars",
+   "blurbEs": "Tiendas de mediados de siglo, galerías y el Paseo de las Estrellas"
+  }
+ ]
+}

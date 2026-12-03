@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:colorado-springs-electric-safari-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261203T044026Z
+DTSTAMP:20261203T045642Z
 DTSTART:20261205T000000Z
 DTEND:20261205T033000Z
 SUMMARY:Electric Safari
@@ -23,7 +23,7 @@ URL:https://weekendscout.app/e/colorado-springs/electric-safari-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:colorado-springs-electric-safari-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261203T044026Z
+DTSTAMP:20261203T045642Z
 DTSTART:20261206T000000Z
 DTEND:20261206T033000Z
 SUMMARY:Electric Safari
@@ -37,7 +37,7 @@ URL:https://weekendscout.app/e/colorado-springs/electric-safari-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:colorado-springs-electric-safari-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261203T044026Z
+DTSTAMP:20261203T045642Z
 DTSTART:20261207T000000Z
 DTEND:20261207T033000Z
 SUMMARY:Electric Safari
@@ -51,7 +51,7 @@ URL:https://weekendscout.app/e/colorado-springs/electric-safari-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:colorado-springs-old-colorado-city-christkindlmarket-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261203T044026Z
+DTSTAMP:20261203T045642Z
 DTSTART:20261204T190000Z
 DTEND:20261205T030000Z
 SUMMARY:Old Colorado City Christkindlmarket
@@ -64,7 +64,7 @@ URL:https://weekendscout.app/e/colorado-springs/old-colorado-city-christkindlmar
 END:VEVENT
 BEGIN:VEVENT
 UID:colorado-springs-old-colorado-city-christkindlmarket-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261203T044026Z
+DTSTAMP:20261203T045642Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 TRANSP:TRANSPARENT
@@ -78,7 +78,7 @@ URL:https://weekendscout.app/e/colorado-springs/old-colorado-city-christkindlmar
 END:VEVENT
 BEGIN:VEVENT
 UID:colorado-springs-old-colorado-city-christkindlmarket-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261203T044026Z
+DTSTAMP:20261203T045642Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT
@@ -92,7 +92,7 @@ URL:https://weekendscout.app/e/colorado-springs/old-colorado-city-christkindlmar
 END:VEVENT
 BEGIN:VEVENT
 UID:colorado-springs-festival-of-lights-parade-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261203T044026Z
+DTSTAMP:20261203T045642Z
 DTSTART:20261206T005000Z
 DTEND:20261206T025000Z
 SUMMARY:Festival of Lights Parade
@@ -106,7 +106,7 @@ URL:https://weekendscout.app/e/colorado-springs/festival-of-lights-parade-2026-1
 END:VEVENT
 BEGIN:VEVENT
 UID:colorado-springs-festival-of-lights-family-fun-day-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261203T044026Z
+DTSTAMP:20261203T045642Z
 DTSTART:20261205T170000Z
 DTEND:20261205T210000Z
 SUMMARY:Festival of Lights Family Fun Day
@@ -120,7 +120,7 @@ URL:https://weekendscout.app/e/colorado-springs/festival-of-lights-family-fun-da
 END:VEVENT
 BEGIN:VEVENT
 UID:colorado-springs-white-christmas-fac-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261203T044026Z
+DTSTAMP:20261203T045642Z
 DTSTART:20261206T000000Z
 DTEND:20261206T020000Z
 SUMMARY:Irving Berlin's White Christmas
@@ -135,7 +135,7 @@ URL:https://weekendscout.app/e/colorado-springs/white-christmas-fac-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:colorado-springs-white-christmas-fac-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261203T044026Z
+DTSTAMP:20261203T045642Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT
@@ -151,7 +151,7 @@ URL:https://weekendscout.app/e/colorado-springs/white-christmas-fac-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:colorado-springs-air-force-navy-mbb-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261203T044026Z
+DTSTAMP:20261203T045642Z
 DTSTART:20261206T190000Z
 DTEND:20261206T210000Z
 SUMMARY:Air Force Falcons vs. Navy (men's basketball)
@@ -163,7 +163,7 @@ URL:https://weekendscout.app/e/colorado-springs/air-force-navy-mbb-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:colorado-springs-harp-twins-rockin-christmas-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261203T044026Z
+DTSTAMP:20261203T045642Z
 DTSTART:20261206T020000Z
 DTEND:20261206T040000Z
 SUMMARY:Harp Twins Rockin' Christmas Concert
@@ -176,7 +176,7 @@ URL:https://weekendscout.app/e/colorado-springs/harp-twins-rockin-christmas-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:colorado-springs-collective-groove-holiday-dance-party-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261203T044026Z
+DTSTAMP:20261203T045642Z
 DTSTART:20261205T020000Z
 DTEND:20261205T060000Z
 SUMMARY:Collective Groove Holiday Dance Party
@@ -190,7 +190,7 @@ URL:https://weekendscout.app/e/colorado-springs/collective-groove-holiday-dance-
 END:VEVENT
 BEGIN:VEVENT
 UID:colorado-springs-darci-lynne-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261203T044026Z
+DTSTAMP:20261203T045642Z
 DTSTART:20261206T010000Z
 DTEND:20261206T030000Z
 SUMMARY:Darci Lynne

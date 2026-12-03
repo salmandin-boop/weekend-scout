@@ -8,93 +8,85 @@ X-WR-CALDESC:Hand-checked weekend picks in Stockton, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:stockton-mariachazo-2026-bob-hope-theatre-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART:20261129T040000Z
-DTEND:20261129T060000Z
-SUMMARY:Mariachazo 2026: Mariachi Vargas de Tecalitlán & Mariachi Nuevo T
- ecalitlán
-LOCATION:Bob Hope Theatre\, 242 E Main St\, Stockton\, CA 95202
-DESCRIPTION:Two famed mariachi ensembles share the stage at the historic d
- owntown theater. Doors at 7 pm\; the $53.50 starting price is at the box o
- ffice\, and online tickets add fees. From $53.50. Details: https://weekend
- scout.app/e/stockton/mariachazo-2026-bob-hope-theatre-2026-11/
-URL:https://weekendscout.app/e/stockton/mariachazo-2026-bob-hope-theatre-2026-11/
+UID:stockton-stockton-tree-lighting-boat-parade-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261205T230000Z
+DTEND:20261206T030000Z
+SUMMARY:Annual Tree Lighting Ceremony & Lighted Boat Parade
+LOCATION:Weber Point Events Center\, 221 N Center St\, Stockton\, CA 95202
+DESCRIPTION:Downtown's free holiday evening by the water with snow\, cooki
+ es\, hot cocoa\, live performances and local vendors. The tree is lit at 5
+ :30 pm and the Delta Reflections Lighted Boat Parade passes around 6:30 pm
+ . Free. Details: https://weekendscout.app/e/stockton/stockton-tree-lightin
+ g-boat-parade-2026-12/
+URL:https://weekendscout.app/e/stockton/stockton-tree-lighting-boat-parade-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:stockton-stockton-thunder-vs-oceanside-shock-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART:20261128T031100Z
-DTEND:20261128T051100Z
-SUMMARY:Stockton Thunder vs. Oceanside
+UID:stockton-stockton-symphony-holiday-pops-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261206T020000Z
+DTEND:20261206T040000Z
+SUMMARY:Stockton Symphony Holiday Pops: Celebrate the Season
+LOCATION:Atherton Auditorium\, 5151 Pacific Ave\, Stockton\, CA 95207
+DESCRIPTION:The Stockton Symphony's holiday pops concert at Delta College\
+ , Saturday evening at 6 pm or a Sunday 2:30 pm matinee. Tickets. Details: 
+ https://weekendscout.app/e/stockton/stockton-symphony-holiday-pops-2026-12
+ /
+URL:https://weekendscout.app/e/stockton/stockton-symphony-holiday-pops-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:stockton-stockton-symphony-holiday-pops-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261206T223000Z
+DTEND:20261207T003000Z
+SUMMARY:Stockton Symphony Holiday Pops: Celebrate the Season
+LOCATION:Atherton Auditorium\, 5151 Pacific Ave\, Stockton\, CA 95207
+DESCRIPTION:The Stockton Symphony's holiday pops concert at Delta College\
+ , Saturday evening at 6 pm or a Sunday 2:30 pm matinee. Tickets. Details: 
+ https://weekendscout.app/e/stockton/stockton-symphony-holiday-pops-2026-12
+ /
+URL:https://weekendscout.app/e/stockton/stockton-symphony-holiday-pops-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:stockton-stockton-santa-dash-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261205T170000Z
+DTEND:20261205T200000Z
+SUMMARY:Stockton Santa Dash! 5K & 10K
+LOCATION:University of the Pacific\, 3621 W Stagg Way\, Stockton\, CA 9521
+ 1
+DESCRIPTION:A festive 5K and 10K plus a Little Helper 1K for kids\, starti
+ ng from the Wendell Phillips Center lawn at Pacific. 5K and 10K entries ar
+ e $48.70 until prices rise after Dec 4\, and spectators are free. From $16
+ .90. Details: https://weekendscout.app/e/stockton/stockton-santa-dash-2026
+ -12/
+URL:https://weekendscout.app/e/stockton/stockton-santa-dash-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:stockton-haggin-museum-free-first-saturday-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261205T200000Z
+DTEND:20261206T010000Z
+SUMMARY:Free First Saturday at the Haggin Museum
+LOCATION:Haggin Museum\, 1201 N Pershing Ave\, Stockton\, CA 95203
+DESCRIPTION:Stockton's art and history museum in Victory Park admits every
+ one free on the first Saturday of the month\, open noon to 5 pm. Free. Det
+ ails: https://weekendscout.app/e/stockton/haggin-museum-free-first-saturda
+ y-2026-12/
+URL:https://weekendscout.app/e/stockton/haggin-museum-free-first-saturday-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:stockton-our-lady-of-guadalupe-celebration-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261206T193000Z
+DTEND:20261206T213000Z
+SUMMARY:Our Lady of Guadalupe Celebration
 LOCATION:Adventist Health Arena\, 248 W Fremont St\, Stockton\, CA 95203
-DESCRIPTION:Pro hockey downtown on Friday and Saturday night against Ocean
- side. Saturday is Pet Appreciation Night. Tickets. Details: https://weeken
- dscout.app/e/stockton/stockton-thunder-vs-oceanside-shock-2026-11/
-URL:https://weekendscout.app/e/stockton/stockton-thunder-vs-oceanside-shock-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:stockton-stockton-thunder-vs-oceanside-shock-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART:20261129T021100Z
-DTEND:20261129T041100Z
-SUMMARY:Stockton Thunder vs. Oceanside
-LOCATION:Adventist Health Arena\, 248 W Fremont St\, Stockton\, CA 95203
-DESCRIPTION:Pro hockey downtown on Friday and Saturday night against Ocean
- side. Saturday is Pet Appreciation Night. Tickets. Details: https://weeken
- dscout.app/e/stockton/stockton-thunder-vs-oceanside-shock-2026-11/
-URL:https://weekendscout.app/e/stockton/stockton-thunder-vs-oceanside-shock-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:stockton-pacific-vs-saint-mary-s-volleyball-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-TRANSP:TRANSPARENT
-SUMMARY:Pacific vs. Saint Mary’s volleyball
-LOCATION:Alex G. Spanos Center\, 3601 Pacific Ave\, Stockton\, CA 95211
-DESCRIPTION:Pacific women’s volleyball closes its regular-season home st
- and against Saint Mary’s on Saturday. Tickets. Details: https://weekends
- cout.app/e/stockton/pacific-vs-saint-mary-s-volleyball-2026-11/
-URL:https://weekendscout.app/e/stockton/pacific-vs-saint-mary-s-volleyball-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:stockton-downtown-waterfront-weber-point-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-TRANSP:TRANSPARENT
-SUMMARY:Downtown waterfront & Weber Point
-LOCATION:Weber Point Events Center\, 221 N Center St\, Stockton\, CA 95202
-DESCRIPTION:The downtown waterfront park at the head of the deep-water cha
- nnel\, good for a free stroll any day of the weekend. Free. Details: https
- ://weekendscout.app/e/stockton/downtown-waterfront-weber-point-2026-11/
-URL:https://weekendscout.app/e/stockton/downtown-waterfront-weber-point-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:stockton-downtown-waterfront-weber-point-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-TRANSP:TRANSPARENT
-SUMMARY:Downtown waterfront & Weber Point
-LOCATION:Weber Point Events Center\, 221 N Center St\, Stockton\, CA 95202
-DESCRIPTION:The downtown waterfront park at the head of the deep-water cha
- nnel\, good for a free stroll any day of the weekend. Free. Details: https
- ://weekendscout.app/e/stockton/downtown-waterfront-weber-point-2026-11/
-URL:https://weekendscout.app/e/stockton/downtown-waterfront-weber-point-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:stockton-downtown-waterfront-weber-point-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-TRANSP:TRANSPARENT
-SUMMARY:Downtown waterfront & Weber Point
-LOCATION:Weber Point Events Center\, 221 N Center St\, Stockton\, CA 95202
-DESCRIPTION:The downtown waterfront park at the head of the deep-water cha
- nnel\, good for a free stroll any day of the weekend. Free. Details: https
- ://weekendscout.app/e/stockton/downtown-waterfront-weber-point-2026-11/
-URL:https://weekendscout.app/e/stockton/downtown-waterfront-weber-point-2026-11/
+DESCRIPTION:The Diocese of Stockton's annual celebration: a downtown pilgr
+ image from St. Mary's Church at 11:30 am\, then Holy Mass at the arena at 
+ 2 pm. It usually draws more than ten thousand people. Check details. Detai
+ ls: https://weekendscout.app/e/stockton/our-lady-of-guadalupe-celebration-
+ 2026-12/
+URL:https://weekendscout.app/e/stockton/our-lady-of-guadalupe-celebration-2026-12/
 END:VEVENT
 END:VCALENDAR

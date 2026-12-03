@@ -1,0 +1,51 @@
+{
+ "city": "oakland",
+ "updated": "2026-12-02",
+ "source": "Evergreen picks verified on official sites (Oakland Zoo, OMCA, Agricultural Institute of Marin), Dec 2026; restaurants and bars still to add",
+ "spots": [
+  {
+   "name": "Lake Merritt",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Downtown / Grand Lake",
+   "lat": 37.802,
+   "lon": -122.258,
+   "price": "Free",
+   "blurb": "3.4-mile loop around the city’s tidal lake, lit by the Necklace of Lights after dark",
+   "blurbEs": "Circuito de 5,5 km alrededor del lago de marea de la ciudad, iluminado por el “collar de luces” al anochecer"
+  },
+  {
+   "name": "Oakland Museum of California",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Lake Merritt",
+   "lat": 37.79862,
+   "lon": -122.26354,
+   "price": "Tickets",
+   "blurb": "California art, history and natural science under one roof; free on the first Sunday of each month",
+   "blurbEs": "Arte, historia y ciencias naturales de California bajo un mismo techo; gratis el primer domingo de cada mes"
+  },
+  {
+   "name": "Oakland Zoo",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Knowland Park",
+   "lat": 37.7509,
+   "lon": -122.1467,
+   "price": "Tickets",
+   "blurb": "Hillside zoo with free parking; its Glowfari lantern festival runs on winter evenings",
+   "blurbEs": "Zoológico en las colinas con estacionamiento gratis; su festival de linternas Glowfari se celebra en las noches de invierno"
+  },
+  {
+   "name": "Grand Lake Farmers Market",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Grand Lake",
+   "lat": 37.811,
+   "lon": -122.247,
+   "price": "Free",
+   "blurb": "Big Saturday farmers market at Splash Pad Park, 9 a.m.–2 p.m., rain or shine",
+   "blurbEs": "Gran mercado de agricultores de los sábados en Splash Pad Park, de 9 a.m. a 2 p.m., con lluvia o sol"
+  }
+ ]
+}

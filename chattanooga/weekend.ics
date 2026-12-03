@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:chattanooga-asian-lantern-festival-chattanooga-zoo-2026-12-04-fri-0@weekendscout.app
-DTSTAMP:20261203T044026Z
+DTSTAMP:20261203T045642Z
 DTSTART:20261204T223000Z
 DTEND:20261205T023000Z
 SUMMARY:Asian Lantern Festival: Wildlife Wonderland
@@ -22,7 +22,7 @@ URL:https://weekendscout.app/e/chattanooga/asian-lantern-festival-chattanooga-zo
 END:VEVENT
 BEGIN:VEVENT
 UID:chattanooga-asian-lantern-festival-chattanooga-zoo-2026-12-04-sat-0@weekendscout.app
-DTSTAMP:20261203T044026Z
+DTSTAMP:20261203T045642Z
 DTSTART:20261205T223000Z
 DTEND:20261206T023000Z
 SUMMARY:Asian Lantern Festival: Wildlife Wonderland
@@ -35,7 +35,7 @@ URL:https://weekendscout.app/e/chattanooga/asian-lantern-festival-chattanooga-zo
 END:VEVENT
 BEGIN:VEVENT
 UID:chattanooga-asian-lantern-festival-chattanooga-zoo-2026-12-04-sun-0@weekendscout.app
-DTSTAMP:20261203T044026Z
+DTSTAMP:20261203T045642Z
 DTSTART:20261206T223000Z
 DTEND:20261207T023000Z
 SUMMARY:Asian Lantern Festival: Wildlife Wonderland
@@ -48,7 +48,7 @@ URL:https://weekendscout.app/e/chattanooga/asian-lantern-festival-chattanooga-zo
 END:VEVENT
 BEGIN:VEVENT
 UID:chattanooga-rock-city-enchanted-garden-of-lights-2026-12-04-fri-0@weekendscout.app
-DTSTAMP:20261203T044026Z
+DTSTAMP:20261203T045642Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 TRANSP:TRANSPARENT
@@ -63,7 +63,7 @@ URL:https://weekendscout.app/e/chattanooga/rock-city-enchanted-garden-of-lights-
 END:VEVENT
 BEGIN:VEVENT
 UID:chattanooga-rock-city-enchanted-garden-of-lights-2026-12-04-sat-0@weekendscout.app
-DTSTAMP:20261203T044026Z
+DTSTAMP:20261203T045642Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 TRANSP:TRANSPARENT
@@ -78,7 +78,7 @@ URL:https://weekendscout.app/e/chattanooga/rock-city-enchanted-garden-of-lights-
 END:VEVENT
 BEGIN:VEVENT
 UID:chattanooga-rock-city-enchanted-garden-of-lights-2026-12-04-sun-0@weekendscout.app
-DTSTAMP:20261203T044026Z
+DTSTAMP:20261203T045642Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT
@@ -93,7 +93,7 @@ URL:https://weekendscout.app/e/chattanooga/rock-city-enchanted-garden-of-lights-
 END:VEVENT
 BEGIN:VEVENT
 UID:chattanooga-tommy-emmanuel-walker-theatre-2026-12-05-sat-0@weekendscout.app
-DTSTAMP:20261203T044026Z
+DTSTAMP:20261203T045642Z
 DTSTART:20261206T003000Z
 DTEND:20261206T023000Z
 SUMMARY:Tommy Emmanuel\, CGP: Living in the Light Tour
@@ -105,7 +105,7 @@ URL:https://weekendscout.app/e/chattanooga/tommy-emmanuel-walker-theatre-2026-12
 END:VEVENT
 BEGIN:VEVENT
 UID:chattanooga-mr-showtime-david-scott-comedy-catch-2026-12-04-fri-0@weekendscout.app
-DTSTAMP:20261203T044026Z
+DTSTAMP:20261203T045642Z
 DTSTART:20261205T000000Z
 DTEND:20261205T020000Z
 SUMMARY:Mr. Showtime David Scott
@@ -118,7 +118,7 @@ URL:https://weekendscout.app/e/chattanooga/mr-showtime-david-scott-comedy-catch-
 END:VEVENT
 BEGIN:VEVENT
 UID:chattanooga-mr-showtime-david-scott-comedy-catch-2026-12-04-fri-1@weekendscout.app
-DTSTAMP:20261203T044026Z
+DTSTAMP:20261203T045642Z
 DTSTART:20261205T021500Z
 DTEND:20261205T041500Z
 SUMMARY:Mr. Showtime David Scott
@@ -131,7 +131,7 @@ URL:https://weekendscout.app/e/chattanooga/mr-showtime-david-scott-comedy-catch-
 END:VEVENT
 BEGIN:VEVENT
 UID:chattanooga-mr-showtime-david-scott-comedy-catch-2026-12-04-sat-0@weekendscout.app
-DTSTAMP:20261203T044026Z
+DTSTAMP:20261203T045642Z
 DTSTART:20261206T000000Z
 DTEND:20261206T020000Z
 SUMMARY:Mr. Showtime David Scott
@@ -144,7 +144,7 @@ URL:https://weekendscout.app/e/chattanooga/mr-showtime-david-scott-comedy-catch-
 END:VEVENT
 BEGIN:VEVENT
 UID:chattanooga-handels-messiah-chattanooga-symphony-2026-12-05-sat-0@weekendscout.app
-DTSTAMP:20261203T044026Z
+DTSTAMP:20261203T045642Z
 DTSTART:20261205T200000Z
 DTEND:20261205T220000Z
 SUMMARY:Handel's Messiah — Chattanooga Symphony & Opera
@@ -158,7 +158,7 @@ URL:https://weekendscout.app/e/chattanooga/handels-messiah-chattanooga-symphony-
 END:VEVENT
 BEGIN:VEVENT
 UID:chattanooga-handels-messiah-chattanooga-symphony-2026-12-05-sun-0@weekendscout.app
-DTSTAMP:20261203T044026Z
+DTSTAMP:20261203T045642Z
 DTSTART:20261206T200000Z
 DTEND:20261206T220000Z
 SUMMARY:Handel's Messiah — Chattanooga Symphony & Opera
@@ -172,7 +172,7 @@ URL:https://weekendscout.app/e/chattanooga/handels-messiah-chattanooga-symphony-
 END:VEVENT
 BEGIN:VEVENT
 UID:chattanooga-scuba-claus-tennessee-aquarium-2026-12-05-sat-0@weekendscout.app
-DTSTAMP:20261203T044026Z
+DTSTAMP:20261203T045642Z
 DTSTART:20261205T190000Z
 DTEND:20261205T210000Z
 SUMMARY:SCUBA Claus Dives at Holidays Under the Peaks
@@ -186,7 +186,7 @@ URL:https://weekendscout.app/e/chattanooga/scuba-claus-tennessee-aquarium-2026-1
 END:VEVENT
 BEGIN:VEVENT
 UID:chattanooga-scuba-claus-tennessee-aquarium-2026-12-05-sun-0@weekendscout.app
-DTSTAMP:20261203T044026Z
+DTSTAMP:20261203T045642Z
 DTSTART:20261206T190000Z
 DTEND:20261206T210000Z
 SUMMARY:SCUBA Claus Dives at Holidays Under the Peaks
@@ -200,7 +200,7 @@ URL:https://weekendscout.app/e/chattanooga/scuba-claus-tennessee-aquarium-2026-1
 END:VEVENT
 BEGIN:VEVENT
 UID:chattanooga-mocs-vs-brescia-mbb-2026-12-05-sat-0@weekendscout.app
-DTSTAMP:20261203T044026Z
+DTSTAMP:20261203T045642Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 TRANSP:TRANSPARENT
@@ -214,7 +214,7 @@ URL:https://weekendscout.app/e/chattanooga/mocs-vs-brescia-mbb-2026-12-05/
 END:VEVENT
 BEGIN:VEVENT
 UID:chattanooga-walnut-street-bridge-2026-12-04-fri-0@weekendscout.app
-DTSTAMP:20261203T044026Z
+DTSTAMP:20261203T045642Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 TRANSP:TRANSPARENT
@@ -227,7 +227,7 @@ URL:https://weekendscout.app/e/chattanooga/walnut-street-bridge-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
 UID:chattanooga-walnut-street-bridge-2026-12-04-sat-0@weekendscout.app
-DTSTAMP:20261203T044026Z
+DTSTAMP:20261203T045642Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 TRANSP:TRANSPARENT
@@ -240,7 +240,7 @@ URL:https://weekendscout.app/e/chattanooga/walnut-street-bridge-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
 UID:chattanooga-walnut-street-bridge-2026-12-04-sun-0@weekendscout.app
-DTSTAMP:20261203T044026Z
+DTSTAMP:20261203T045642Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT

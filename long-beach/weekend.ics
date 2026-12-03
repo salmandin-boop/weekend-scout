@@ -8,114 +8,158 @@ X-WR-CALDESC:Hand-checked weekend picks in Long Beach, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:long-beach-aquarium-of-the-pacific-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART:20261127T170000Z
-DTEND:20261128T020000Z
-SUMMARY:Aquarium of the Pacific
+UID:long-beach-aquarium-holidays-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261204T170000Z
+DTEND:20261205T020000Z
+SUMMARY:Aquarium Holidays at the Aquarium of the Pacific
 LOCATION:Aquarium of the Pacific\, 100 Aquarium Way\, Long Beach\, CA 9080
  2
-DESCRIPTION:Sea lions\, sharks\, jellies and a lorikeet aviary on Rainbow 
- Harbor. Open 9 a.m. to 6 p.m. daily\; adults $49.95\, kids 3–11 $34.95. 
- From $34.95. Details: https://weekendscout.app/e/long-beach/aquarium-of-th
- e-pacific-2026-11/
-URL:https://weekendscout.app/e/long-beach/aquarium-of-the-pacific-2026-11/
+DESCRIPTION:Sharks\, sea lions and jellies on Rainbow Harbor\, with Aquari
+ um Holidays decorations\, Elf in the Kelp and Surfer Santa photos starting
+  Saturday\, all included with admission. Reservations required\; adults $4
+ 9.95\, kids 3–11 $34.95. From $34.95. Details: https://weekendscout.app/
+ e/long-beach/aquarium-holidays-2026-12/
+URL:https://weekendscout.app/e/long-beach/aquarium-holidays-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:long-beach-aquarium-of-the-pacific-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART:20261128T170000Z
-DTEND:20261129T020000Z
-SUMMARY:Aquarium of the Pacific
+UID:long-beach-aquarium-holidays-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261205T170000Z
+DTEND:20261206T020000Z
+SUMMARY:Aquarium Holidays at the Aquarium of the Pacific
 LOCATION:Aquarium of the Pacific\, 100 Aquarium Way\, Long Beach\, CA 9080
  2
-DESCRIPTION:Sea lions\, sharks\, jellies and a lorikeet aviary on Rainbow 
- Harbor. Open 9 a.m. to 6 p.m. daily\; adults $49.95\, kids 3–11 $34.95. 
- From $34.95. Details: https://weekendscout.app/e/long-beach/aquarium-of-th
- e-pacific-2026-11/
-URL:https://weekendscout.app/e/long-beach/aquarium-of-the-pacific-2026-11/
+DESCRIPTION:Sharks\, sea lions and jellies on Rainbow Harbor\, with Aquari
+ um Holidays decorations\, Elf in the Kelp and Surfer Santa photos starting
+  Saturday\, all included with admission. Reservations required\; adults $4
+ 9.95\, kids 3–11 $34.95. From $34.95. Details: https://weekendscout.app/
+ e/long-beach/aquarium-holidays-2026-12/
+URL:https://weekendscout.app/e/long-beach/aquarium-holidays-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:long-beach-aquarium-of-the-pacific-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART:20261129T170000Z
-DTEND:20261130T020000Z
-SUMMARY:Aquarium of the Pacific
+UID:long-beach-aquarium-holidays-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261206T170000Z
+DTEND:20261207T020000Z
+SUMMARY:Aquarium Holidays at the Aquarium of the Pacific
 LOCATION:Aquarium of the Pacific\, 100 Aquarium Way\, Long Beach\, CA 9080
  2
-DESCRIPTION:Sea lions\, sharks\, jellies and a lorikeet aviary on Rainbow 
- Harbor. Open 9 a.m. to 6 p.m. daily\; adults $49.95\, kids 3–11 $34.95. 
- From $34.95. Details: https://weekendscout.app/e/long-beach/aquarium-of-th
- e-pacific-2026-11/
-URL:https://weekendscout.app/e/long-beach/aquarium-of-the-pacific-2026-11/
+DESCRIPTION:Sharks\, sea lions and jellies on Rainbow Harbor\, with Aquari
+ um Holidays decorations\, Elf in the Kelp and Surfer Santa photos starting
+  Saturday\, all included with admission. Reservations required\; adults $4
+ 9.95\, kids 3–11 $34.95. From $34.95. Details: https://weekendscout.app/
+ e/long-beach/aquarium-holidays-2026-12/
+URL:https://weekendscout.app/e/long-beach/aquarium-holidays-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:long-beach-forever-tour-barbara-mason-war-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
+UID:long-beach-belmont-shore-christmas-parade-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261206T020000Z
+DTEND:20261206T050000Z
+SUMMARY:Belmont Shore Christmas Parade
+LOCATION:Belmont Shore\, E 2nd St between Livingston Dr & Bayshore Ave\, L
+ ong Beach\, CA 90803
+DESCRIPTION:The 42nd annual parade of floats\, bands and Santa rolls down 
+ Second Street in Belmont Shore\, rain or shine. Free\, no tickets needed\;
+  2nd Street closes to traffic at 5 p.m. Free. Details: https://weekendscou
+ t.app/e/long-beach/belmont-shore-christmas-parade-2026-12/
+URL:https://weekendscout.app/e/long-beach/belmont-shore-christmas-parade-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:long-beach-a-christmas-carol-long-beach-playhouse-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261205T040000Z
+DTEND:20261205T060000Z
+SUMMARY:A Christmas Carol
+LOCATION:Long Beach Playhouse\, 5021 E Anaheim St\, Long Beach\, CA 90804
+DESCRIPTION:The Playhouse's holiday staging of Dickens opens on the Mainst
+ age: a half-price preview Friday\, an opening-night champagne gala Saturda
+ y and a Sunday matinee. Tickets. Details: https://weekendscout.app/e/long-
+ beach/a-christmas-carol-long-beach-playhouse-2026-12/
+URL:https://weekendscout.app/e/long-beach/a-christmas-carol-long-beach-playhouse-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:long-beach-a-christmas-carol-long-beach-playhouse-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261206T040000Z
+DTEND:20261206T060000Z
+SUMMARY:A Christmas Carol
+LOCATION:Long Beach Playhouse\, 5021 E Anaheim St\, Long Beach\, CA 90804
+DESCRIPTION:The Playhouse's holiday staging of Dickens opens on the Mainst
+ age: a half-price preview Friday\, an opening-night champagne gala Saturda
+ y and a Sunday matinee. Tickets. Details: https://weekendscout.app/e/long-
+ beach/a-christmas-carol-long-beach-playhouse-2026-12/
+URL:https://weekendscout.app/e/long-beach/a-christmas-carol-long-beach-playhouse-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:long-beach-a-christmas-carol-long-beach-playhouse-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261206T220000Z
+DTEND:20261207T000000Z
+SUMMARY:A Christmas Carol
+LOCATION:Long Beach Playhouse\, 5021 E Anaheim St\, Long Beach\, CA 90804
+DESCRIPTION:The Playhouse's holiday staging of Dickens opens on the Mainst
+ age: a half-price preview Friday\, an opening-night champagne gala Saturda
+ y and a Sunday matinee. Tickets. Details: https://weekendscout.app/e/long-
+ beach/a-christmas-carol-long-beach-playhouse-2026-12/
+URL:https://weekendscout.app/e/long-beach/a-christmas-carol-long-beach-playhouse-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:long-beach-dwight-yoakam-terrace-theater-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261206T040000Z
+DTEND:20261206T060000Z
+SUMMARY:Dwight Yoakam with Wynn Williams
+LOCATION:Terrace Theater\, 300 E Ocean Blvd\, Long Beach\, CA 90802
+DESCRIPTION:Country great Dwight Yoakam plays the Terrace Theater at the L
+ ong Beach Convention Center on Saturday night\, with Wynn Williams opening
+ . Check ticket prices. Details: https://weekendscout.app/e/long-beach/dwig
+ ht-yoakam-terrace-theater-2026-12/
+URL:https://weekendscout.app/e/long-beach/dwight-yoakam-terrace-theater-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:long-beach-rancho-voices-holiday-celebration-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
 TRANSP:TRANSPARENT
-SUMMARY:Forever Tour: Barbara Mason & War
-LOCATION:Long Beach Arena\, 300 E Ocean Blvd\, Long Beach\, CA 90802
-DESCRIPTION:The Forever Tour brings soul singer Barbara Mason and funk ban
- d War\, which formed in Long Beach\, to the arena on Saturday night. Check
-  ticket prices. Details: https://weekendscout.app/e/long-beach/forever-tou
- r-barbara-mason-war-2026-11/
-URL:https://weekendscout.app/e/long-beach/forever-tour-barbara-mason-war-2026-11/
+SUMMARY:Rancho Voices: A Holiday Celebration
+LOCATION:Rancho Los Alamitos\, 6400 E Bixby Hill Rd\, Long Beach\, CA 9081
+ 5
+DESCRIPTION:Tour the historic Ranch House dressed for a 1920s holiday part
+ y\, with docents\, light refreshments\, a craft table and an artisan holid
+ ay market on the Barns Lawn. Register online. Details: https://weekendscou
+ t.app/e/long-beach/rancho-voices-holiday-celebration-2026-12/
+URL:https://weekendscout.app/e/long-beach/rancho-voices-holiday-celebration-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:long-beach-shoreline-village-rainbow-harbor-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
+UID:long-beach-rancho-voices-holiday-celebration-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
 TRANSP:TRANSPARENT
-SUMMARY:Shoreline Village & Rainbow Harbor
-LOCATION:Shoreline Village\, 419 Shoreline Village Dr\, Long Beach\, CA 90
- 802
-DESCRIPTION:The waterfront promenade with harbor views\, the lighthouse an
- d the Queen Mary across the bay. Free. Details: https://weekendscout.app/e
- /long-beach/shoreline-village-rainbow-harbor-2026-11/
-URL:https://weekendscout.app/e/long-beach/shoreline-village-rainbow-harbor-2026-11/
+SUMMARY:Rancho Voices: A Holiday Celebration
+LOCATION:Rancho Los Alamitos\, 6400 E Bixby Hill Rd\, Long Beach\, CA 9081
+ 5
+DESCRIPTION:Tour the historic Ranch House dressed for a 1920s holiday part
+ y\, with docents\, light refreshments\, a craft table and an artisan holid
+ ay market on the Barns Lawn. Register online. Details: https://weekendscou
+ t.app/e/long-beach/rancho-voices-holiday-celebration-2026-12/
+URL:https://weekendscout.app/e/long-beach/rancho-voices-holiday-celebration-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:long-beach-shoreline-village-rainbow-harbor-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-TRANSP:TRANSPARENT
-SUMMARY:Shoreline Village & Rainbow Harbor
-LOCATION:Shoreline Village\, 419 Shoreline Village Dr\, Long Beach\, CA 90
- 802
-DESCRIPTION:The waterfront promenade with harbor views\, the lighthouse an
- d the Queen Mary across the bay. Free. Details: https://weekendscout.app/e
- /long-beach/shoreline-village-rainbow-harbor-2026-11/
-URL:https://weekendscout.app/e/long-beach/shoreline-village-rainbow-harbor-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:long-beach-shoreline-village-rainbow-harbor-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-TRANSP:TRANSPARENT
-SUMMARY:Shoreline Village & Rainbow Harbor
-LOCATION:Shoreline Village\, 419 Shoreline Village Dr\, Long Beach\, CA 90
- 802
-DESCRIPTION:The waterfront promenade with harbor views\, the lighthouse an
- d the Queen Mary across the bay. Free. Details: https://weekendscout.app/e
- /long-beach/shoreline-village-rainbow-harbor-2026-11/
-URL:https://weekendscout.app/e/long-beach/shoreline-village-rainbow-harbor-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:long-beach-80-s-with-knyght-ryder-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
+UID:long-beach-80-s-with-knyght-ryder-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
 TRANSP:TRANSPARENT
 SUMMARY:80’s with Knyght Ryder
 LOCATION:Gaslamp Restaurant & Bar\, 6251 E Pacific Coast Hwy\, Long Beach\
  , CA 90803
-DESCRIPTION:An ’80s cover band plays Friday night. Tickets. Details: htt
- ps://weekendscout.app/e/long-beach/80-s-with-knyght-ryder-2026-11/
-URL:https://weekendscout.app/e/long-beach/80-s-with-knyght-ryder-2026-11/
+DESCRIPTION:Long-running ’80s cover band Knyght Ryder plays its Friday n
+ ight set at Gaslamp. Tickets. Details: https://weekendscout.app/e/long-bea
+ ch/80-s-with-knyght-ryder-2026-12/
+URL:https://weekendscout.app/e/long-beach/80-s-with-knyght-ryder-2026-12/
 END:VEVENT
 END:VCALENDAR

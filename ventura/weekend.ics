@@ -8,114 +8,149 @@ X-WR-CALDESC:Hand-checked weekend picks in Ventura, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:ventura-goth-night-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART:20261128T050000Z
-DTEND:20261128T070000Z
-SUMMARY:Goth Night ft. Riki\, Tania Cassette\, The Crystal Tears
+UID:ventura-downtown-ventura-tree-lighting-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261205T003000Z
+DTEND:20261205T043000Z
+SUMMARY:Downtown Ventura Holiday Tree Lighting
+LOCATION:Downtown Ventura\, Figueroa Plaza\, Ventura\, CA 93001
+DESCRIPTION:Downtown's free holiday kickoff with performances including A 
+ Charlie Brown Christmas. Santa arrives at 6:55 pm and snow falls downtown 
+ at 7:05 pm. Free. Details: https://weekendscout.app/e/ventura/downtown-ven
+ tura-tree-lighting-2026-12/
+URL:https://weekendscout.app/e/ventura/downtown-ventura-tree-lighting-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:ventura-winter-wine-walk-holiday-street-fair-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261205T200000Z
+DTEND:20261206T040000Z
+SUMMARY:Ventura Winter Wine Walk & Holiday Street Fair
+LOCATION:Downtown Ventura\, Main St & California St\, Ventura\, CA 93001
+DESCRIPTION:Hundreds of local vendors and live entertainment fill Main Str
+ eet\, with a holiday show and snowfall on the main stage from 6:45 pm. The
+  ticketed Wine Walk checks in 3–6 pm\, and tastings end at 7 pm. Free st
+ reet fair\; Wine Walk tickets extra. Details: https://weekendscout.app/e/v
+ entura/winter-wine-walk-holiday-street-fair-2026-12/
+URL:https://weekendscout.app/e/ventura/winter-wine-walk-holiday-street-fair-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:ventura-a-christmas-carol-rubicon-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261205T030000Z
+DTEND:20261205T050000Z
+SUMMARY:A Christmas Carol: A Ghost Story
+LOCATION:Rubicon Theatre\, 1006 E Main St\, Ventura\, CA 93001
+DESCRIPTION:Tony winner Jefferson Mays plays more than 50 roles in this on
+ e-man take on Dickens. The run continues through late December. Tickets. D
+ etails: https://weekendscout.app/e/ventura/a-christmas-carol-rubicon-2026-
+ 12/
+URL:https://weekendscout.app/e/ventura/a-christmas-carol-rubicon-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:ventura-a-christmas-carol-rubicon-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261206T030000Z
+DTEND:20261206T050000Z
+SUMMARY:A Christmas Carol: A Ghost Story
+LOCATION:Rubicon Theatre\, 1006 E Main St\, Ventura\, CA 93001
+DESCRIPTION:Tony winner Jefferson Mays plays more than 50 roles in this on
+ e-man take on Dickens. The run continues through late December. Tickets. D
+ etails: https://weekendscout.app/e/ventura/a-christmas-carol-rubicon-2026-
+ 12/
+URL:https://weekendscout.app/e/ventura/a-christmas-carol-rubicon-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:ventura-a-christmas-carol-rubicon-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261206T220000Z
+DTEND:20261207T000000Z
+SUMMARY:A Christmas Carol: A Ghost Story
+LOCATION:Rubicon Theatre\, 1006 E Main St\, Ventura\, CA 93001
+DESCRIPTION:Tony winner Jefferson Mays plays more than 50 roles in this on
+ e-man take on Dickens. The run continues through late December. Tickets. D
+ etails: https://weekendscout.app/e/ventura/a-christmas-carol-rubicon-2026-
+ 12/
+URL:https://weekendscout.app/e/ventura/a-christmas-carol-rubicon-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:ventura-ventura-county-ballet-nutcracker-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261205T190000Z
+DTEND:20261205T210000Z
+SUMMARY:Ventura County Ballet: The Nutcracker
+LOCATION:Oxnard Performing Arts Center\, Oxnard Performing Arts Center\, O
+ xnard\, CA
+DESCRIPTION:Ventura County Ballet's holiday Nutcracker\, with a sensory-fr
+ iendly performance Saturday at 11 am. Buy through the company's site to av
+ oid resellers. Tickets. Details: https://weekendscout.app/e/ventura/ventur
+ a-county-ballet-nutcracker-2026-12/
+URL:https://weekendscout.app/e/ventura/ventura-county-ballet-nutcracker-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:ventura-ventura-county-ballet-nutcracker-2026-12-sat-1@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261205T230000Z
+DTEND:20261206T010000Z
+SUMMARY:Ventura County Ballet: The Nutcracker
+LOCATION:Oxnard Performing Arts Center\, Oxnard Performing Arts Center\, O
+ xnard\, CA
+DESCRIPTION:Ventura County Ballet's holiday Nutcracker\, with a sensory-fr
+ iendly performance Saturday at 11 am. Buy through the company's site to av
+ oid resellers. Tickets. Details: https://weekendscout.app/e/ventura/ventur
+ a-county-ballet-nutcracker-2026-12/
+URL:https://weekendscout.app/e/ventura/ventura-county-ballet-nutcracker-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:ventura-ventura-county-ballet-nutcracker-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261206T220000Z
+DTEND:20261207T000000Z
+SUMMARY:Ventura County Ballet: The Nutcracker
+LOCATION:Oxnard Performing Arts Center\, Oxnard Performing Arts Center\, O
+ xnard\, CA
+DESCRIPTION:Ventura County Ballet's holiday Nutcracker\, with a sensory-fr
+ iendly performance Saturday at 11 am. Buy through the company's site to av
+ oid resellers. Tickets. Details: https://weekendscout.app/e/ventura/ventur
+ a-county-ballet-nutcracker-2026-12/
+URL:https://weekendscout.app/e/ventura/ventura-county-ballet-nutcracker-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:ventura-elijah-fox-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+TRANSP:TRANSPARENT
+SUMMARY:Elijah Fox (fully seated)
 LOCATION:Ventura Music Hall\, 26 S Chestnut St\, Ventura\, CA 93001
-DESCRIPTION:A Black Friday goth and darkwave night with LA's Riki headlini
- ng. Doors at 8 pm\, all ages. Tickets. Details: https://weekendscout.app/e
- /ventura/goth-night-2026-11/
-URL:https://weekendscout.app/e/ventura/goth-night-2026-11/
+DESCRIPTION:The pianist and songwriter plays a fully seated show. Tickets.
+  Details: https://weekendscout.app/e/ventura/elijah-fox-2026-12/
+URL:https://weekendscout.app/e/ventura/elijah-fox-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:ventura-las-cafeteras-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART:20261129T050000Z
-DTEND:20261129T070000Z
-SUMMARY:Las Cafeteras
+UID:ventura-save-ferris-skalidays-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+TRANSP:TRANSPARENT
+SUMMARY:Save Ferris' Annual Happy Skalidays Tour
 LOCATION:Ventura Music Hall\, 26 S Chestnut St\, Ventura\, CA 93001
-DESCRIPTION:The East LA band mixing son jarocho\, hip-hop and cumbia. Door
- s at 8 pm\, all ages. Tickets. Details: https://weekendscout.app/e/ventura
- /las-cafeteras-2026-11/
-URL:https://weekendscout.app/e/ventura/las-cafeteras-2026-11/
+DESCRIPTION:The Orange County ska-punk band brings its yearly holiday tour
+  to Ventura. Tickets. Details: https://weekendscout.app/e/ventura/save-fer
+ ris-skalidays-2026-12/
+URL:https://weekendscout.app/e/ventura/save-ferris-skalidays-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:ventura-rita-wilson-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART:20261130T040000Z
-DTEND:20261130T060000Z
-SUMMARY:Rita Wilson: Sound of a Woman Tour
+UID:ventura-spike-and-the-gimme-gimmes-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+TRANSP:TRANSPARENT
+SUMMARY:Spike and the Gimme Gimmes
 LOCATION:Ventura Music Hall\, 26 S Chestnut St\, Ventura\, CA 93001
-DESCRIPTION:The singer-songwriter and actor plays a fully seated show. Doo
- rs at 7 pm. Tickets. Details: https://weekendscout.app/e/ventura/rita-wils
- on-2026-11/
-URL:https://weekendscout.app/e/ventura/rita-wilson-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:ventura-ventura-pier-promenade-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-TRANSP:TRANSPARENT
-SUMMARY:Ventura Pier & Promenade
-LOCATION:Ventura Pier\, 668 Harbor Blvd\, Ventura\, CA 93001
-DESCRIPTION:The 1\,600-foot wooden pier and beachfront promenade. Free. De
- tails: https://weekendscout.app/e/ventura/ventura-pier-promenade-2026-11/
-URL:https://weekendscout.app/e/ventura/ventura-pier-promenade-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:ventura-ventura-pier-promenade-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-TRANSP:TRANSPARENT
-SUMMARY:Ventura Pier & Promenade
-LOCATION:Ventura Pier\, 668 Harbor Blvd\, Ventura\, CA 93001
-DESCRIPTION:The 1\,600-foot wooden pier and beachfront promenade. Free. De
- tails: https://weekendscout.app/e/ventura/ventura-pier-promenade-2026-11/
-URL:https://weekendscout.app/e/ventura/ventura-pier-promenade-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:ventura-ventura-pier-promenade-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-TRANSP:TRANSPARENT
-SUMMARY:Ventura Pier & Promenade
-LOCATION:Ventura Pier\, 668 Harbor Blvd\, Ventura\, CA 93001
-DESCRIPTION:The 1\,600-foot wooden pier and beachfront promenade. Free. De
- tails: https://weekendscout.app/e/ventura/ventura-pier-promenade-2026-11/
-URL:https://weekendscout.app/e/ventura/ventura-pier-promenade-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:ventura-grant-park-serra-cross-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-TRANSP:TRANSPARENT
-SUMMARY:Grant Park & Serra Cross
-LOCATION:Grant Park\, Ferro Dr\, Ventura\, CA 93001
-DESCRIPTION:A hilltop park above downtown with views of the coast and Chan
- nel Islands. Free. Details: https://weekendscout.app/e/ventura/grant-park-
- serra-cross-2026-11/
-URL:https://weekendscout.app/e/ventura/grant-park-serra-cross-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:ventura-grant-park-serra-cross-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-TRANSP:TRANSPARENT
-SUMMARY:Grant Park & Serra Cross
-LOCATION:Grant Park\, Ferro Dr\, Ventura\, CA 93001
-DESCRIPTION:A hilltop park above downtown with views of the coast and Chan
- nel Islands. Free. Details: https://weekendscout.app/e/ventura/grant-park-
- serra-cross-2026-11/
-URL:https://weekendscout.app/e/ventura/grant-park-serra-cross-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:ventura-grant-park-serra-cross-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-TRANSP:TRANSPARENT
-SUMMARY:Grant Park & Serra Cross
-LOCATION:Grant Park\, Ferro Dr\, Ventura\, CA 93001
-DESCRIPTION:A hilltop park above downtown with views of the coast and Chan
- nel Islands. Free. Details: https://weekendscout.app/e/ventura/grant-park-
- serra-cross-2026-11/
-URL:https://weekendscout.app/e/ventura/grant-park-serra-cross-2026-11/
+DESCRIPTION:The punk cover band\, formerly Me First and the Gimme Gimmes\,
+  turns pop hits into fast punk songs. Tickets. Details: https://weekendsco
+ ut.app/e/ventura/spike-and-the-gimme-gimmes-2026-12/
+URL:https://weekendscout.app/e/ventura/spike-and-the-gimme-gimmes-2026-12/
 END:VEVENT
 END:VCALENDAR

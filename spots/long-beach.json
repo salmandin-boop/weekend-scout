@@ -1,0 +1,40 @@
+{
+ "city": "long-beach",
+ "updated": "2026-12-02",
+ "source": "Visit Long Beach and venue pages (Dec 2026); partial list, restaurants pending",
+ "spots": [
+  {
+   "name": "Aquarium of the Pacific",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Rainbow Harbor",
+   "lat": 33.762,
+   "lon": -118.197,
+   "price": "From $34.95",
+   "blurb": "Sharks, sea lions, jellies and a lorikeet aviary on the harbor; reservations required.",
+   "blurbEs": "Tiburones, leones marinos, medusas y un aviario de loris junto al puerto; se requiere reservación."
+  },
+  {
+   "name": "Shoreline Village",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Rainbow Harbor",
+   "lat": 33.761,
+   "lon": -118.191,
+   "price": "Free",
+   "blurb": "Waterfront promenade with shops, the lighthouse and views of the Queen Mary across the bay.",
+   "blurbEs": "Paseo frente al mar con tiendas, el faro y vista al Queen Mary al otro lado de la bahía."
+  },
+  {
+   "name": "Rancho Los Alamitos",
+   "kind": "always",
+   "cuisine": "",
+   "area": "East Long Beach",
+   "lat": 33.77696,
+   "lon": -118.10678,
+   "price": "Check hours",
+   "blurb": "Historic ranch house, barns and gardens on Bixby Hill.",
+   "blurbEs": "Histórica casa de rancho, establos y jardines en Bixby Hill."
+  }
+ ]
+}

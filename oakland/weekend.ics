@@ -8,107 +8,256 @@ X-WR-CALDESC:Hand-checked weekend picks in Oakland, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:oakland-lake-merritt-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-TRANSP:TRANSPARENT
-SUMMARY:Lake Merritt
-LOCATION:Lake Merritt\, Lakeside Dr\, Oakland\, CA 94612
-DESCRIPTION:A 3.4-mile loop around the city’s tidal lake\, with the Neck
- lace of Lights after dark. Free. Details: https://weekendscout.app/e/oakla
- nd/lake-merritt-2026-11/
-URL:https://weekendscout.app/e/oakland/lake-merritt-2026-11/
+UID:oakland-the-string-cheese-incident-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261205T030000Z
+DTEND:20261205T050000Z
+SUMMARY:The String Cheese Incident
+LOCATION:Fox Theater\, 1807 Telegraph Ave\, Oakland\, CA 94612
+DESCRIPTION:The jam-band favorites play two nights at the restored 1928 Fo
+ x Theater on their Just Keep Spinning tour. All ages\; doors open an hour 
+ before the show. Check ticket prices. Details: https://weekendscout.app/e/
+ oakland/the-string-cheese-incident-2026-12/
+URL:https://weekendscout.app/e/oakland/the-string-cheese-incident-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:oakland-lake-merritt-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
+UID:oakland-the-string-cheese-incident-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
 TRANSP:TRANSPARENT
-SUMMARY:Lake Merritt
-LOCATION:Lake Merritt\, Lakeside Dr\, Oakland\, CA 94612
-DESCRIPTION:A 3.4-mile loop around the city’s tidal lake\, with the Neck
- lace of Lights after dark. Free. Details: https://weekendscout.app/e/oakla
- nd/lake-merritt-2026-11/
-URL:https://weekendscout.app/e/oakland/lake-merritt-2026-11/
+SUMMARY:The String Cheese Incident
+LOCATION:Fox Theater\, 1807 Telegraph Ave\, Oakland\, CA 94612
+DESCRIPTION:The jam-band favorites play two nights at the restored 1928 Fo
+ x Theater on their Just Keep Spinning tour. All ages\; doors open an hour 
+ before the show. Check ticket prices. Details: https://weekendscout.app/e/
+ oakland/the-string-cheese-incident-2026-12/
+URL:https://weekendscout.app/e/oakland/the-string-cheese-incident-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:oakland-lake-merritt-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-TRANSP:TRANSPARENT
-SUMMARY:Lake Merritt
-LOCATION:Lake Merritt\, Lakeside Dr\, Oakland\, CA 94612
-DESCRIPTION:A 3.4-mile loop around the city’s tidal lake\, with the Neck
- lace of Lights after dark. Free. Details: https://weekendscout.app/e/oakla
- nd/lake-merritt-2026-11/
-URL:https://weekendscout.app/e/oakland/lake-merritt-2026-11/
+UID:oakland-john-summit-ctrl-escape-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261205T030000Z
+DTEND:20261205T050000Z
+SUMMARY:John Summit: CTRL ESCAPE Arena Tour
+LOCATION:Oakland Arena\, 7000 Coliseum Way\, Oakland\, CA 94621
+DESCRIPTION:The house-music DJ brings his first arena tour to Oakland\, wi
+ th Cassian and Mesto opening. Doors 6 p.m. Check ticket prices. Details: h
+ ttps://weekendscout.app/e/oakland/john-summit-ctrl-escape-2026-12/
+URL:https://weekendscout.app/e/oakland/john-summit-ctrl-escape-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:oakland-grand-lake-farmers-market-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART:20261128T170000Z
-DTEND:20261128T220000Z
+UID:oakland-gracie-abrams-look-at-my-life-tour-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+TRANSP:TRANSPARENT
+SUMMARY:Gracie Abrams: The Look at My Life Tour
+LOCATION:Oakland Arena\, 7000 Coliseum Way\, Oakland\, CA 94621
+DESCRIPTION:The singer-songwriter opens a two-night stand at Oakland Arena
+  (a second show follows Monday). Check ticket prices. Details: https://wee
+ kendscout.app/e/oakland/gracie-abrams-look-at-my-life-tour-2026-12/
+URL:https://weekendscout.app/e/oakland/gracie-abrams-look-at-my-life-tour-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:oakland-demola-the-violinist-yoshis-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261205T033000Z
+DTEND:20261205T053000Z
+SUMMARY:Demola the Violinist
+LOCATION:Yoshi's\, 510 Embarcadero West\, Oakland\, CA 94607
+DESCRIPTION:The Lagos-born violinist blends Afrobeat\, R&B\, reggae and po
+ p at Jack London Square’s jazz club and restaurant. The early shows are 
+ sold out\; the 9:30 p.m. sets Friday and Saturday still had tickets. From 
+ $49. Details: https://weekendscout.app/e/oakland/demola-the-violinist-yosh
+ is-2026-12/
+URL:https://weekendscout.app/e/oakland/demola-the-violinist-yoshis-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:oakland-demola-the-violinist-yoshis-2026-12-fri-1@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261205T053000Z
+DTEND:20261205T073000Z
+SUMMARY:Demola the Violinist
+LOCATION:Yoshi's\, 510 Embarcadero West\, Oakland\, CA 94607
+DESCRIPTION:The Lagos-born violinist blends Afrobeat\, R&B\, reggae and po
+ p at Jack London Square’s jazz club and restaurant. The early shows are 
+ sold out\; the 9:30 p.m. sets Friday and Saturday still had tickets. From 
+ $49. Details: https://weekendscout.app/e/oakland/demola-the-violinist-yosh
+ is-2026-12/
+URL:https://weekendscout.app/e/oakland/demola-the-violinist-yoshis-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:oakland-demola-the-violinist-yoshis-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261206T033000Z
+DTEND:20261206T053000Z
+SUMMARY:Demola the Violinist
+LOCATION:Yoshi's\, 510 Embarcadero West\, Oakland\, CA 94607
+DESCRIPTION:The Lagos-born violinist blends Afrobeat\, R&B\, reggae and po
+ p at Jack London Square’s jazz club and restaurant. The early shows are 
+ sold out\; the 9:30 p.m. sets Friday and Saturday still had tickets. From 
+ $49. Details: https://weekendscout.app/e/oakland/demola-the-violinist-yosh
+ is-2026-12/
+URL:https://weekendscout.app/e/oakland/demola-the-violinist-yoshis-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:oakland-demola-the-violinist-yoshis-2026-12-sat-1@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261206T053000Z
+DTEND:20261206T073000Z
+SUMMARY:Demola the Violinist
+LOCATION:Yoshi's\, 510 Embarcadero West\, Oakland\, CA 94607
+DESCRIPTION:The Lagos-born violinist blends Afrobeat\, R&B\, reggae and po
+ p at Jack London Square’s jazz club and restaurant. The early shows are 
+ sold out\; the 9:30 p.m. sets Friday and Saturday still had tickets. From 
+ $49. Details: https://weekendscout.app/e/oakland/demola-the-violinist-yosh
+ is-2026-12/
+URL:https://weekendscout.app/e/oakland/demola-the-violinist-yoshis-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:oakland-demola-the-violinist-yoshis-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261207T030000Z
+DTEND:20261207T050000Z
+SUMMARY:Demola the Violinist
+LOCATION:Yoshi's\, 510 Embarcadero West\, Oakland\, CA 94607
+DESCRIPTION:The Lagos-born violinist blends Afrobeat\, R&B\, reggae and po
+ p at Jack London Square’s jazz club and restaurant. The early shows are 
+ sold out\; the 9:30 p.m. sets Friday and Saturday still had tickets. From 
+ $49. Details: https://weekendscout.app/e/oakland/demola-the-violinist-yosh
+ is-2026-12/
+URL:https://weekendscout.app/e/oakland/demola-the-violinist-yoshis-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:oakland-the-wizard-of-oz-paramount-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261205T230000Z
+DTEND:20261206T010000Z
+SUMMARY:The Wizard of Oz (1939) on 35mm
+LOCATION:Paramount Theatre\, 2025 Broadway\, Oakland\, CA 94612
+DESCRIPTION:A Paramount Movie Classics screening of the G-rated film in 35
+ mm\, with a Mighty Wurlitzer organ concert\, classic cartoons and a Dec-O-
+ Win prize game first. Doors 2 p.m. Tickets. Details: https://weekendscout.
+ app/e/oakland/the-wizard-of-oz-paramount-2026-12/
+URL:https://weekendscout.app/e/oakland/the-wizard-of-oz-paramount-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:oakland-glowfari-at-oakland-zoo-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261205T003000Z
+DTEND:20261205T050000Z
+SUMMARY:Glowfari at Oakland Zoo
+LOCATION:Oakland Zoo\, 9777 Golf Links Rd\, Oakland\, CA 94605
+DESCRIPTION:Giant glowing animal lanterns light the zoo paths. Timed entry
+  4:30–6:30 p.m.\, everyone out by 9\; tickets go on sale 28 days ahead\,
+  kids under 2 free and parking is free. Timed tickets. Details: https://we
+ ekendscout.app/e/oakland/glowfari-at-oakland-zoo-2026-12/
+URL:https://weekendscout.app/e/oakland/glowfari-at-oakland-zoo-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:oakland-glowfari-at-oakland-zoo-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261206T003000Z
+DTEND:20261206T050000Z
+SUMMARY:Glowfari at Oakland Zoo
+LOCATION:Oakland Zoo\, 9777 Golf Links Rd\, Oakland\, CA 94605
+DESCRIPTION:Giant glowing animal lanterns light the zoo paths. Timed entry
+  4:30–6:30 p.m.\, everyone out by 9\; tickets go on sale 28 days ahead\,
+  kids under 2 free and parking is free. Timed tickets. Details: https://we
+ ekendscout.app/e/oakland/glowfari-at-oakland-zoo-2026-12/
+URL:https://weekendscout.app/e/oakland/glowfari-at-oakland-zoo-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:oakland-glowfari-at-oakland-zoo-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261207T003000Z
+DTEND:20261207T050000Z
+SUMMARY:Glowfari at Oakland Zoo
+LOCATION:Oakland Zoo\, 9777 Golf Links Rd\, Oakland\, CA 94605
+DESCRIPTION:Giant glowing animal lanterns light the zoo paths. Timed entry
+  4:30–6:30 p.m.\, everyone out by 9\; tickets go on sale 28 days ahead\,
+  kids under 2 free and parking is free. Timed tickets. Details: https://we
+ ekendscout.app/e/oakland/glowfari-at-oakland-zoo-2026-12/
+URL:https://weekendscout.app/e/oakland/glowfari-at-oakland-zoo-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:oakland-omca-free-first-sunday-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261206T190000Z
+DTEND:20261207T010000Z
+SUMMARY:Free First Sunday at the Oakland Museum of California
+LOCATION:Oakland Museum of California\, 1000 Oak St\, Oakland\, CA 94607
+DESCRIPTION:General admission to OMCA’s art\, history and natural scienc
+ e galleries is free on the first Sunday of the month\; special exhibitions
+  are $6. Reserving an entry time online is encouraged. Free. Details: http
+ s://weekendscout.app/e/oakland/omca-free-first-sunday-2026-12/
+URL:https://weekendscout.app/e/oakland/omca-free-first-sunday-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:oakland-black-sunday-holiday-shopping-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261206T200000Z
+DTEND:20261207T010000Z
+SUMMARY:9th Annual Black Sunday Holiday Shopping Experience
+LOCATION:Henry J. Kaiser Center for the Arts\, 10 Tenth St\, Oakland\, CA 
+ 94607
+DESCRIPTION:Black-owned businesses fill two floors of the Kaiser Center fo
+ r a holiday market with food\, music\, wine tasting and kids’ activities
+ . Free admission. Details: https://weekendscout.app/e/oakland/black-sunday
+ -holiday-shopping-2026-12/
+URL:https://weekendscout.app/e/oakland/black-sunday-holiday-shopping-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:oakland-grand-lake-farmers-market-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261205T170000Z
+DTEND:20261205T220000Z
 SUMMARY:Grand Lake Farmers Market
 LOCATION:Splash Pad Park\, Grand Ave & Lake Park Ave\, Oakland\, CA 94610
 DESCRIPTION:One of the Bay Area’s biggest Saturday farmers markets\, hel
- d rain or shine next to Lake Merritt’s Grand Lake end. Free to browse. D
- etails: https://weekendscout.app/e/oakland/grand-lake-farmers-market-2026-
- 11/
-URL:https://weekendscout.app/e/oakland/grand-lake-farmers-market-2026-11/
+ d rain or shine at the Grand Lake end of Lake Merritt. No pets. Free to br
+ owse. Details: https://weekendscout.app/e/oakland/grand-lake-farmers-marke
+ t-2026-12/
+URL:https://weekendscout.app/e/oakland/grand-lake-farmers-market-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:oakland-scott-bradlee-s-postmodern-jukebox-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART:20261130T040000Z
-DTEND:20261130T060000Z
-SUMMARY:Scott Bradlee’s Postmodern Jukebox
-LOCATION:Calvin Simmons Theatre\, 10 Tenth St\, Oakland\, CA 94607
-DESCRIPTION:The Future Is Vintage tour turns pop hits into vintage jazz an
- d swing numbers at the Henry J. Kaiser Center for the Arts. Check ticket p
- rices. Details: https://weekendscout.app/e/oakland/scott-bradlee-s-postmod
- ern-jukebox-2026-11/
-URL:https://weekendscout.app/e/oakland/scott-bradlee-s-postmodern-jukebox-2026-11/
+UID:oakland-lake-merritt-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+TRANSP:TRANSPARENT
+SUMMARY:Lake Merritt
+LOCATION:Lake Merritt\, Lakeside Dr\, Oakland\, CA 94612
+DESCRIPTION:A 3.4-mile loop around the city’s tidal lake\, with the Neck
+ lace of Lights after dark. Free. Details: https://weekendscout.app/e/oakla
+ nd/lake-merritt-2026-12/
+URL:https://weekendscout.app/e/oakland/lake-merritt-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:oakland-glowfari-at-oakland-zoo-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART:20261128T003000Z
-DTEND:20261128T050000Z
-SUMMARY:Glowfari at Oakland Zoo
-LOCATION:Oakland Zoo\, 9777 Golf Links Rd\, Oakland\, CA 94605
-DESCRIPTION:Giant glowing animal lanterns along the zoo paths. Timed entry
-  4:30–6:30 p.m.\, open until 9\; tickets go on sale 28 days ahead. Timed
-  tickets. Details: https://weekendscout.app/e/oakland/glowfari-at-oakland-
- zoo-2026-11/
-URL:https://weekendscout.app/e/oakland/glowfari-at-oakland-zoo-2026-11/
+UID:oakland-lake-merritt-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+TRANSP:TRANSPARENT
+SUMMARY:Lake Merritt
+LOCATION:Lake Merritt\, Lakeside Dr\, Oakland\, CA 94612
+DESCRIPTION:A 3.4-mile loop around the city’s tidal lake\, with the Neck
+ lace of Lights after dark. Free. Details: https://weekendscout.app/e/oakla
+ nd/lake-merritt-2026-12/
+URL:https://weekendscout.app/e/oakland/lake-merritt-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:oakland-glowfari-at-oakland-zoo-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART:20261129T003000Z
-DTEND:20261129T050000Z
-SUMMARY:Glowfari at Oakland Zoo
-LOCATION:Oakland Zoo\, 9777 Golf Links Rd\, Oakland\, CA 94605
-DESCRIPTION:Giant glowing animal lanterns along the zoo paths. Timed entry
-  4:30–6:30 p.m.\, open until 9\; tickets go on sale 28 days ahead. Timed
-  tickets. Details: https://weekendscout.app/e/oakland/glowfari-at-oakland-
- zoo-2026-11/
-URL:https://weekendscout.app/e/oakland/glowfari-at-oakland-zoo-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:oakland-glowfari-at-oakland-zoo-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART:20261130T003000Z
-DTEND:20261130T050000Z
-SUMMARY:Glowfari at Oakland Zoo
-LOCATION:Oakland Zoo\, 9777 Golf Links Rd\, Oakland\, CA 94605
-DESCRIPTION:Giant glowing animal lanterns along the zoo paths. Timed entry
-  4:30–6:30 p.m.\, open until 9\; tickets go on sale 28 days ahead. Timed
-  tickets. Details: https://weekendscout.app/e/oakland/glowfari-at-oakland-
- zoo-2026-11/
-URL:https://weekendscout.app/e/oakland/glowfari-at-oakland-zoo-2026-11/
+UID:oakland-lake-merritt-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+TRANSP:TRANSPARENT
+SUMMARY:Lake Merritt
+LOCATION:Lake Merritt\, Lakeside Dr\, Oakland\, CA 94612
+DESCRIPTION:A 3.4-mile loop around the city’s tidal lake\, with the Neck
+ lace of Lights after dark. Free. Details: https://weekendscout.app/e/oakla
+ nd/lake-merritt-2026-12/
+URL:https://weekendscout.app/e/oakland/lake-merritt-2026-12/
 END:VEVENT
 END:VCALENDAR

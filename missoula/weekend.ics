@@ -8,119 +8,186 @@ X-WR-CALDESC:Hand-checked weekend picks in Missoula, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:missoula-missoula-art-museum-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-TRANSP:TRANSPARENT
-SUMMARY:Missoula Art Museum
-LOCATION:Missoula Art Museum\, 335 N Pattee St\, Missoula\, MT 59802
-DESCRIPTION:Contemporary and Native American art\, always free. Free admis
- sion. Details: https://weekendscout.app/e/missoula/missoula-art-museum-202
- 6-11/
-URL:https://weekendscout.app/e/missoula/missoula-art-museum-2026-11/
+UID:missoula-holidays-on-higgins-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261205T220000Z
+DTEND:20261206T020000Z
+SUMMARY:Holidays on Higgins
+LOCATION:Downtown Missoula\, N Higgins Ave (Broadway to the XXXXs)\, Misso
+ ula\, MT 59802
+DESCRIPTION:Downtown's holiday celebration replaces the old Parade of Ligh
+ ts: lit floats stay parked along North Higgins from 3 to 7 p.m.\, with fre
+ e Santa photos and carriage rides\, and Santa and the mayor light the big 
+ tree at 6 p.m. Free. Details: https://weekendscout.app/e/missoula/holidays
+ -on-higgins-2026-12/
+URL:https://weekendscout.app/e/missoula/holidays-on-higgins-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:missoula-missoula-art-museum-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
+UID:missoula-european-christmas-market-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
 TRANSP:TRANSPARENT
-SUMMARY:Missoula Art Museum
-LOCATION:Missoula Art Museum\, 335 N Pattee St\, Missoula\, MT 59802
-DESCRIPTION:Contemporary and Native American art\, always free. Free admis
- sion. Details: https://weekendscout.app/e/missoula/missoula-art-museum-202
- 6-11/
-URL:https://weekendscout.app/e/missoula/missoula-art-museum-2026-11/
+SUMMARY:Little Red Truck's European Christmas Market
+LOCATION:Missoula County Fairgrounds\, 1101 South Ave W\, Missoula\, MT 59
+ 801
+DESCRIPTION:The 12th annual holiday market\, with Friday's early-bird nigh
+ t (Santa visits 6–8 p.m.) and a full Saturday of vendors. $5 Sat\, $10 F
+ ri early bird\; kids 12 and under free. Details: https://weekendscout.app/
+ e/missoula/european-christmas-market-2026-12/
+URL:https://weekendscout.app/e/missoula/european-christmas-market-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:missoula-caras-park-riverfront-trail-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-TRANSP:TRANSPARENT
-SUMMARY:Caras Park & Riverfront Trail
-LOCATION:Caras Park\, Caras Park\, Missoula\, MT 59802
-DESCRIPTION:Downtown’s park on the Clark Fork River\, the start of the r
- iverfront trail. Free. Details: https://weekendscout.app/e/missoula/caras-
- park-riverfront-trail-2026-11/
-URL:https://weekendscout.app/e/missoula/caras-park-riverfront-trail-2026-11/
+UID:missoula-european-christmas-market-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261205T170000Z
+DTEND:20261205T230000Z
+SUMMARY:Little Red Truck's European Christmas Market
+LOCATION:Missoula County Fairgrounds\, 1101 South Ave W\, Missoula\, MT 59
+ 801
+DESCRIPTION:The 12th annual holiday market\, with Friday's early-bird nigh
+ t (Santa visits 6–8 p.m.) and a full Saturday of vendors. $5 Sat\, $10 F
+ ri early bird\; kids 12 and under free. Details: https://weekendscout.app/
+ e/missoula/european-christmas-market-2026-12/
+URL:https://weekendscout.app/e/missoula/european-christmas-market-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:missoula-caras-park-riverfront-trail-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-TRANSP:TRANSPARENT
-SUMMARY:Caras Park & Riverfront Trail
-LOCATION:Caras Park\, Caras Park\, Missoula\, MT 59802
-DESCRIPTION:Downtown’s park on the Clark Fork River\, the start of the r
- iverfront trail. Free. Details: https://weekendscout.app/e/missoula/caras-
- park-riverfront-trail-2026-11/
-URL:https://weekendscout.app/e/missoula/caras-park-riverfront-trail-2026-11/
+UID:missoula-frozen-missoula-childrens-theatre-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261205T023000Z
+DTEND:20261205T043000Z
+SUMMARY:Disney's Frozen the Broadway Musical
+LOCATION:Missoula Children's Theatre\, 200 N Adams St\, Missoula\, MT 5980
+ 2
+DESCRIPTION:MCT's community production of the Disney musical\, rated G\, r
+ uns through December 20. Check ticket prices. Details: https://weekendscou
+ t.app/e/missoula/frozen-missoula-childrens-theatre-2026-12/
+URL:https://weekendscout.app/e/missoula/frozen-missoula-childrens-theatre-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:missoula-caras-park-riverfront-trail-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-TRANSP:TRANSPARENT
-SUMMARY:Caras Park & Riverfront Trail
-LOCATION:Caras Park\, Caras Park\, Missoula\, MT 59802
-DESCRIPTION:Downtown’s park on the Clark Fork River\, the start of the r
- iverfront trail. Free. Details: https://weekendscout.app/e/missoula/caras-
- park-riverfront-trail-2026-11/
-URL:https://weekendscout.app/e/missoula/caras-park-riverfront-trail-2026-11/
+UID:missoula-frozen-missoula-childrens-theatre-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261205T210000Z
+DTEND:20261205T230000Z
+SUMMARY:Disney's Frozen the Broadway Musical
+LOCATION:Missoula Children's Theatre\, 200 N Adams St\, Missoula\, MT 5980
+ 2
+DESCRIPTION:MCT's community production of the Disney musical\, rated G\, r
+ uns through December 20. Check ticket prices. Details: https://weekendscou
+ t.app/e/missoula/frozen-missoula-childrens-theatre-2026-12/
+URL:https://weekendscout.app/e/missoula/frozen-missoula-childrens-theatre-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:missoula-a-carousel-for-missoula-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-TRANSP:TRANSPARENT
-SUMMARY:A Carousel for Missoula
-LOCATION:A Carousel for Missoula\, 101 Carousel Dr\, Missoula\, MT 59802
-DESCRIPTION:A hand-carved carousel built by local volunteers\, next to Dra
- gon Hollow play area. Rides. Details: https://weekendscout.app/e/missoula/
- a-carousel-for-missoula-2026-11/
-URL:https://weekendscout.app/e/missoula/a-carousel-for-missoula-2026-11/
+UID:missoula-frozen-missoula-childrens-theatre-2026-12-sat-1@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261206T023000Z
+DTEND:20261206T043000Z
+SUMMARY:Disney's Frozen the Broadway Musical
+LOCATION:Missoula Children's Theatre\, 200 N Adams St\, Missoula\, MT 5980
+ 2
+DESCRIPTION:MCT's community production of the Disney musical\, rated G\, r
+ uns through December 20. Check ticket prices. Details: https://weekendscou
+ t.app/e/missoula/frozen-missoula-childrens-theatre-2026-12/
+URL:https://weekendscout.app/e/missoula/frozen-missoula-childrens-theatre-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:missoula-a-carousel-for-missoula-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-TRANSP:TRANSPARENT
-SUMMARY:A Carousel for Missoula
-LOCATION:A Carousel for Missoula\, 101 Carousel Dr\, Missoula\, MT 59802
-DESCRIPTION:A hand-carved carousel built by local volunteers\, next to Dra
- gon Hollow play area. Rides. Details: https://weekendscout.app/e/missoula/
- a-carousel-for-missoula-2026-11/
-URL:https://weekendscout.app/e/missoula/a-carousel-for-missoula-2026-11/
+UID:missoula-frozen-missoula-childrens-theatre-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261206T210000Z
+DTEND:20261206T230000Z
+SUMMARY:Disney's Frozen the Broadway Musical
+LOCATION:Missoula Children's Theatre\, 200 N Adams St\, Missoula\, MT 5980
+ 2
+DESCRIPTION:MCT's community production of the Disney musical\, rated G\, r
+ uns through December 20. Check ticket prices. Details: https://weekendscou
+ t.app/e/missoula/frozen-missoula-childrens-theatre-2026-12/
+URL:https://weekendscout.app/e/missoula/frozen-missoula-childrens-theatre-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:missoula-a-carousel-for-missoula-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-TRANSP:TRANSPARENT
-SUMMARY:A Carousel for Missoula
-LOCATION:A Carousel for Missoula\, 101 Carousel Dr\, Missoula\, MT 59802
-DESCRIPTION:A hand-carved carousel built by local volunteers\, next to Dra
- gon Hollow play area. Rides. Details: https://weekendscout.app/e/missoula/
- a-carousel-for-missoula-2026-11/
-URL:https://weekendscout.app/e/missoula/a-carousel-for-missoula-2026-11/
+UID:missoula-frozen-missoula-childrens-theatre-2026-12-sun-1@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261207T013000Z
+DTEND:20261207T033000Z
+SUMMARY:Disney's Frozen the Broadway Musical
+LOCATION:Missoula Children's Theatre\, 200 N Adams St\, Missoula\, MT 5980
+ 2
+DESCRIPTION:MCT's community production of the Disney musical\, rated G\, r
+ uns through December 20. Check ticket prices. Details: https://weekendscou
+ t.app/e/missoula/frozen-missoula-childrens-theatre-2026-12/
+URL:https://weekendscout.app/e/missoula/frozen-missoula-childrens-theatre-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:missoula-fcs-playoffs-montana-grizzlies-vs-incarnate-word-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART:20261129T010000Z
-DTEND:20261129T030000Z
-SUMMARY:FCS Playoffs: Montana Grizzlies vs. Incarnate Word
-LOCATION:Washington-Grizzly Stadium\, 32 Campus Dr\, Missoula\, MT 59812
-DESCRIPTION:First-round FCS playoff football at Washington-Grizzly Stadium
- . Tickets. Details: https://weekendscout.app/e/missoula/fcs-playoffs-monta
- na-grizzlies-vs-incarnate-word-2026-11/
-URL:https://weekendscout.app/e/missoula/fcs-playoffs-montana-grizzlies-vs-incarnate-word-2026-11/
+UID:missoula-atliens-wilma-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261205T030000Z
+DTEND:20261205T050000Z
+SUMMARY:ATLiens
+LOCATION:The Wilma\, 131 S Higgins Ave\, Missoula\, MT 59802
+DESCRIPTION:The masked electronic duo brings its dark\, cinematic bass sho
+ w\, with Habstrakt\, Benda and SUKA opening. All ages\; doors at 7. $43 ad
+ vance\, $51 day of show. Details: https://weekendscout.app/e/missoula/atli
+ ens-wilma-2026-12/
+URL:https://weekendscout.app/e/missoula/atliens-wilma-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:missoula-kip-moore-wilma-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261206T030000Z
+DTEND:20261206T050000Z
+SUMMARY:Kip Moore
+LOCATION:The Wilma\, 131 S Higgins Ave\, Missoula\, MT 59802
+DESCRIPTION:The country singer-songwriter plays the historic Wilma. All ag
+ es\; doors at 7. $54–$83. Details: https://weekendscout.app/e/missoula/k
+ ip-moore-wilma-2026-12/
+URL:https://weekendscout.app/e/missoula/kip-moore-wilma-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:missoula-holiday-swing-set-wilma-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261206T210000Z
+DTEND:20261206T230000Z
+SUMMARY:Holiday Swing Set
+LOCATION:The Wilma\, 131 S Higgins Ave\, Missoula\, MT 59802
+DESCRIPTION:UM Jazz Band II plays holiday favorites at a free afternoon sh
+ ow for parents and young kids\, with dancing\, games and prizes. Free. Det
+ ails: https://weekendscout.app/e/missoula/holiday-swing-set-wilma-2026-12/
+URL:https://weekendscout.app/e/missoula/holiday-swing-set-wilma-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:missoula-holiday-swing-wilma-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261207T013000Z
+DTEND:20261207T033000Z
+SUMMARY:Holiday Swing with Brad Leali
+LOCATION:The Wilma\, 131 S Higgins Ave\, Missoula\, MT 59802
+DESCRIPTION:The UM Jazz Program's annual big band holiday evening\, with G
+ rammy-nominated saxophonist Brad Leali\, appetizers and an auction. Reserv
+ ed seating\; doors at 5:30. From $25. Details: https://weekendscout.app/e/
+ missoula/holiday-swing-wilma-2026-12/
+URL:https://weekendscout.app/e/missoula/holiday-swing-wilma-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:missoula-jampoke-top-hat-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261206T053000Z
+DTEND:20261206T073000Z
+SUMMARY:Jampoke
+LOCATION:Top Hat\, 134 W Front St\, Missoula\, MT 59802
+DESCRIPTION:A free late show from the six-piece Rocky Mountain band that m
+ ixes deep grooves with Americana storytelling. Free. Details: https://week
+ endscout.app/e/missoula/jampoke-top-hat-2026-12/
+URL:https://weekendscout.app/e/missoula/jampoke-top-hat-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:missoula-waawa-yam-jam-band-top-hat-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261205T053000Z
+DTEND:20261205T073000Z
+SUMMARY:WAAWA & the Yam Jam Band
+LOCATION:Top Hat\, 134 W Front St\, Missoula\, MT 59802
+DESCRIPTION:New- and old-school hip-hop with a live band\, free as part of
+  the Groove Concert Series. Free. Details: https://weekendscout.app/e/miss
+ oula/waawa-yam-jam-band-top-hat-2026-12/
+URL:https://weekendscout.app/e/missoula/waawa-yam-jam-band-top-hat-2026-12/
 END:VEVENT
 END:VCALENDAR

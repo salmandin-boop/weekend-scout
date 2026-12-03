@@ -8,90 +8,166 @@ X-WR-CALDESC:Hand-checked weekend picks in Palm Springs, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:palm-springs-palm-canyon-drive-walk-of-stars-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-TRANSP:TRANSPARENT
-SUMMARY:Palm Canyon Drive & Walk of Stars
+UID:palm-springs-festival-of-lights-parade-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261206T014500Z
+DTEND:20261206T040000Z
+SUMMARY:Palm Springs Festival of Lights Parade
 LOCATION:Downtown Palm Springs\, Palm Canyon Dr\, Palm Springs\, CA 92262
-DESCRIPTION:Mid-century shops\, galleries and the Walk of Stars along down
- town’s main street. Free. Details: https://weekendscout.app/e/palm-sprin
- gs/palm-canyon-drive-walk-of-stars-2026-11/
-URL:https://weekendscout.app/e/palm-springs/palm-canyon-drive-walk-of-stars-2026-11/
+DESCRIPTION:The city's big holiday parade lights up Palm Canyon Drive with
+  marching bands\, floats and Santa. Free. Details: https://weekendscout.ap
+ p/e/palm-springs/festival-of-lights-parade-2026-12/
+URL:https://weekendscout.app/e/palm-springs/festival-of-lights-parade-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:palm-springs-palm-canyon-drive-walk-of-stars-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-TRANSP:TRANSPARENT
-SUMMARY:Palm Canyon Drive & Walk of Stars
-LOCATION:Downtown Palm Springs\, Palm Canyon Dr\, Palm Springs\, CA 92262
-DESCRIPTION:Mid-century shops\, galleries and the Walk of Stars along down
- town’s main street. Free. Details: https://weekendscout.app/e/palm-sprin
- gs/palm-canyon-drive-walk-of-stars-2026-11/
-URL:https://weekendscout.app/e/palm-springs/palm-canyon-drive-walk-of-stars-2026-11/
+UID:palm-springs-firebirds-wranglers-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261205T030000Z
+DTEND:20261205T050000Z
+SUMMARY:Coachella Valley Firebirds vs. Calgary Wranglers
+LOCATION:Acrisure Arena\, 75702 Varner Rd\, Thousand Palms\, CA 92276
+DESCRIPTION:Friday night AHL hockey on the Firebirds' MargaritaValley them
+ e night. Tickets. Details: https://weekendscout.app/e/palm-springs/firebir
+ ds-wranglers-2026-12/
+URL:https://weekendscout.app/e/palm-springs/firebirds-wranglers-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:palm-springs-palm-canyon-drive-walk-of-stars-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-TRANSP:TRANSPARENT
-SUMMARY:Palm Canyon Drive & Walk of Stars
-LOCATION:Downtown Palm Springs\, Palm Canyon Dr\, Palm Springs\, CA 92262
-DESCRIPTION:Mid-century shops\, galleries and the Walk of Stars along down
- town’s main street. Free. Details: https://weekendscout.app/e/palm-sprin
- gs/palm-canyon-drive-walk-of-stars-2026-11/
-URL:https://weekendscout.app/e/palm-springs/palm-canyon-drive-walk-of-stars-2026-11/
+UID:palm-springs-firebirds-condors-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261207T010000Z
+DTEND:20261207T030000Z
+SUMMARY:Coachella Valley Firebirds vs. Bakersfield Condors
+LOCATION:Acrisure Arena\, 75702 Varner Rd\, Thousand Palms\, CA 92276
+DESCRIPTION:Sunday evening AHL hockey on Route 66 Night. Tickets. Details:
+  https://weekendscout.app/e/palm-springs/firebirds-condors-2026-12/
+URL:https://weekendscout.app/e/palm-springs/firebirds-condors-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:palm-springs-the-drifters-the-coasters-the-platters-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART:20261128T033000Z
-DTEND:20261128T053000Z
-SUMMARY:The Drifters\, The Coasters & The Platters
-LOCATION:Historic Plaza Theatre\, 128 S Palm Canyon Dr\, Palm Springs\, CA
-  92262
-DESCRIPTION:Three doo-wop groups’ hits. Tickets. Details: https://weeken
- dscout.app/e/palm-springs/the-drifters-the-coasters-the-platters-2026-11/
-URL:https://weekendscout.app/e/palm-springs/the-drifters-the-coasters-the-platters-2026-11/
+UID:palm-springs-herb-alpert-tijuana-brass-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261205T040000Z
+DTEND:20261205T060000Z
+SUMMARY:Herb Alpert & The Tijuana Brass
+LOCATION:The Show at Agua Caliente\, 32250 Bob Hope Dr\, Rancho Mirage\, C
+ A 92270
+DESCRIPTION:The trumpet legend plays his Tijuana Brass hits in the casino'
+ s showroom. Tickets. Details: https://weekendscout.app/e/palm-springs/herb
+ -alpert-tijuana-brass-2026-12/
+URL:https://weekendscout.app/e/palm-springs/herb-alpert-tijuana-brass-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:palm-springs-maria-bamford-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART:20261129T033000Z
-DTEND:20261129T053000Z
-SUMMARY:Maria Bamford
-LOCATION:Historic Plaza Theatre\, 128 S Palm Canyon Dr\, Palm Springs\, CA
-  92262
-DESCRIPTION:The stand-up comic on Saturday night. Tickets. Details: https:
- //weekendscout.app/e/palm-springs/maria-bamford-2026-11/
-URL:https://weekendscout.app/e/palm-springs/maria-bamford-2026-11/
+UID:palm-springs-band-perry-very-perry-christmas-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261206T040000Z
+DTEND:20261206T060000Z
+SUMMARY:The Band Perry: A Very Perry Christmas
+LOCATION:The Show at Agua Caliente\, 32250 Bob Hope Dr\, Rancho Mirage\, C
+ A 92270
+DESCRIPTION:The sibling country trio brings its holiday show to Rancho Mir
+ age. Tickets. Details: https://weekendscout.app/e/palm-springs/band-perry-
+ very-perry-christmas-2026-12/
+URL:https://weekendscout.app/e/palm-springs/band-perry-very-perry-christmas-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:palm-springs-big-bad-voodoo-daddy-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART:20261130T033000Z
-DTEND:20261130T053000Z
-SUMMARY:Big Bad Voodoo Daddy
-LOCATION:Historic Plaza Theatre\, 128 S Palm Canyon Dr\, Palm Springs\, CA
-  92262
-DESCRIPTION:The swing revival band. Tickets. Details: https://weekendscout
- .app/e/palm-springs/big-bad-voodoo-daddy-2026-11/
-URL:https://weekendscout.app/e/palm-springs/big-bad-voodoo-daddy-2026-11/
+UID:palm-springs-wildlights-living-desert-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261205T020000Z
+DTEND:20261205T050000Z
+SUMMARY:WildLights at The Living Desert
+LOCATION:The Living Desert\, 47900 Portola Ave\, Palm Desert\, CA 92260
+DESCRIPTION:The zoo's paths glow with holiday light displays after dark. L
+ ast entry 8:30 p.m.\; under 3 free. $25\, kids 3–17 $20. Details: https:
+ //weekendscout.app/e/palm-springs/wildlights-living-desert-2026-12/
+URL:https://weekendscout.app/e/palm-springs/wildlights-living-desert-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:palm-springs-the-producers-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T044027Z
-DTSTART:20261129T220000Z
-DTEND:20261130T000000Z
-SUMMARY:The Producers
-LOCATION:Palm Canyon Theatre\, 538 N Palm Canyon Dr\, Palm Springs\, CA 92
- 262
-DESCRIPTION:Mel Brooks’ musical comedy\, Sunday matinee. Tickets. Detail
- s: https://weekendscout.app/e/palm-springs/the-producers-2026-11/
-URL:https://weekendscout.app/e/palm-springs/the-producers-2026-11/
+UID:palm-springs-wildlights-living-desert-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261206T020000Z
+DTEND:20261206T050000Z
+SUMMARY:WildLights at The Living Desert
+LOCATION:The Living Desert\, 47900 Portola Ave\, Palm Desert\, CA 92260
+DESCRIPTION:The zoo's paths glow with holiday light displays after dark. L
+ ast entry 8:30 p.m.\; under 3 free. $25\, kids 3–17 $20. Details: https:
+ //weekendscout.app/e/palm-springs/wildlights-living-desert-2026-12/
+URL:https://weekendscout.app/e/palm-springs/wildlights-living-desert-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:palm-springs-palm-springs-art-museum-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261204T180000Z
+DTEND:20261205T010000Z
+SUMMARY:Palm Springs Art Museum
+LOCATION:Palm Springs Art Museum\, 101 Museum Dr\, Palm Springs\, CA 92262
+DESCRIPTION:Downtown art museum with rotating exhibitions. Free for anyone
+  under 18. $25\; free under 18. Details: https://weekendscout.app/e/palm-s
+ prings/palm-springs-art-museum-2026-12/
+URL:https://weekendscout.app/e/palm-springs/palm-springs-art-museum-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:palm-springs-palm-springs-art-museum-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261205T180000Z
+DTEND:20261206T010000Z
+SUMMARY:Palm Springs Art Museum
+LOCATION:Palm Springs Art Museum\, 101 Museum Dr\, Palm Springs\, CA 92262
+DESCRIPTION:Downtown art museum with rotating exhibitions. Free for anyone
+  under 18. $25\; free under 18. Details: https://weekendscout.app/e/palm-s
+ prings/palm-springs-art-museum-2026-12/
+URL:https://weekendscout.app/e/palm-springs/palm-springs-art-museum-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:palm-springs-palm-springs-art-museum-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261206T180000Z
+DTEND:20261207T010000Z
+SUMMARY:Palm Springs Art Museum
+LOCATION:Palm Springs Art Museum\, 101 Museum Dr\, Palm Springs\, CA 92262
+DESCRIPTION:Downtown art museum with rotating exhibitions. Free for anyone
+  under 18. $25\; free under 18. Details: https://weekendscout.app/e/palm-s
+ prings/palm-springs-art-museum-2026-12/
+URL:https://weekendscout.app/e/palm-springs/palm-springs-art-museum-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:palm-springs-palm-springs-aerial-tramway-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261204T180000Z
+DTEND:20261205T053000Z
+SUMMARY:Palm Springs Aerial Tramway
+LOCATION:Palm Springs Aerial Tramway\, 1 Tram Way\, Palm Springs\, CA 9226
+ 2
+DESCRIPTION:The rotating tram climbs to the cool pines of Mount San Jacint
+ o. Last tram up 8 p.m.\, last down 9:30 p.m. Check ticket prices. Details:
+  https://weekendscout.app/e/palm-springs/palm-springs-aerial-tramway-2026-
+ 12/
+URL:https://weekendscout.app/e/palm-springs/palm-springs-aerial-tramway-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:palm-springs-palm-springs-aerial-tramway-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261205T160000Z
+DTEND:20261206T053000Z
+SUMMARY:Palm Springs Aerial Tramway
+LOCATION:Palm Springs Aerial Tramway\, 1 Tram Way\, Palm Springs\, CA 9226
+ 2
+DESCRIPTION:The rotating tram climbs to the cool pines of Mount San Jacint
+ o. Last tram up 8 p.m.\, last down 9:30 p.m. Check ticket prices. Details:
+  https://weekendscout.app/e/palm-springs/palm-springs-aerial-tramway-2026-
+ 12/
+URL:https://weekendscout.app/e/palm-springs/palm-springs-aerial-tramway-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:palm-springs-palm-springs-aerial-tramway-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T045642Z
+DTSTART:20261206T160000Z
+DTEND:20261207T053000Z
+SUMMARY:Palm Springs Aerial Tramway
+LOCATION:Palm Springs Aerial Tramway\, 1 Tram Way\, Palm Springs\, CA 9226
+ 2
+DESCRIPTION:The rotating tram climbs to the cool pines of Mount San Jacint
+ o. Last tram up 8 p.m.\, last down 9:30 p.m. Check ticket prices. Details:
+  https://weekendscout.app/e/palm-springs/palm-springs-aerial-tramway-2026-
+ 12/
+URL:https://weekendscout.app/e/palm-springs/palm-springs-aerial-tramway-2026-12/
 END:VEVENT
 END:VCALENDAR
