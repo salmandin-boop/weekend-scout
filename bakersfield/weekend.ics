@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:bakersfield-bmoa-first-friday-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064518Z
 DTSTART:20261204T190000Z
 DTEND:20261205T040000Z
 SUMMARY:First Friday: Free Admission at BMoA
@@ -21,7 +21,7 @@ URL:https://weekendscout.app/e/bakersfield/bmoa-first-friday-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:bakersfield-bso-home-for-the-holidays-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064518Z
 DTSTART:20261205T023000Z
 DTEND:20261205T043000Z
 SUMMARY:Bakersfield Symphony: Home for the Holidays
@@ -36,7 +36,7 @@ URL:https://weekendscout.app/e/bakersfield/bso-home-for-the-holidays-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:bakersfield-holidaylights-at-calm-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064518Z
 DTSTART:20261205T013000Z
 DTEND:20261205T060000Z
 SUMMARY:HolidayLights at CALM
@@ -50,7 +50,7 @@ URL:https://weekendscout.app/e/bakersfield/holidaylights-at-calm-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:bakersfield-holidaylights-at-calm-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064518Z
 DTSTART:20261206T013000Z
 DTEND:20261206T060000Z
 SUMMARY:HolidayLights at CALM
@@ -64,7 +64,7 @@ URL:https://weekendscout.app/e/bakersfield/holidaylights-at-calm-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:bakersfield-holidaylights-at-calm-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064518Z
 DTSTART:20261207T013000Z
 DTEND:20261207T050000Z
 SUMMARY:HolidayLights at CALM
@@ -78,7 +78,7 @@ URL:https://weekendscout.app/e/bakersfield/holidaylights-at-calm-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:bakersfield-holiday-gnome-paint-party-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064518Z
 DTSTART:20261205T210000Z
 DTEND:20261205T223000Z
 SUMMARY:"Holiday Gnome" Paint Party
@@ -92,7 +92,7 @@ URL:https://weekendscout.app/e/bakersfield/holiday-gnome-paint-party-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:bakersfield-talib-kweli-nile-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064518Z
 DTSTART:20261206T040000Z
 DTEND:20261206T060000Z
 SUMMARY:Talib Kweli: One Night Only in Bakersfield
@@ -104,7 +104,7 @@ URL:https://weekendscout.app/e/bakersfield/talib-kweli-nile-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:bakersfield-bakersfield-condors-vs-ontario-reign-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064518Z
 DTSTART:20261206T030000Z
 DTEND:20261206T050000Z
 SUMMARY:Bakersfield Condors vs. Ontario Reign
@@ -116,7 +116,7 @@ URL:https://weekendscout.app/e/bakersfield/bakersfield-condors-vs-ontario-reign-
 END:VEVENT
 BEGIN:VEVENT
 UID:bakersfield-gary-allan-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064518Z
 DTSTART:20261207T030000Z
 DTEND:20261207T050000Z
 SUMMARY:Gary Allan

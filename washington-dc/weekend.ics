@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:washington-dc-zoolights-national-zoo-fri-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064518Z
 DTSTART:20261204T220000Z
 DTEND:20261205T020000Z
 SUMMARY:ZooLights
@@ -22,7 +22,7 @@ URL:https://weekendscout.app/e/washington-dc/zoolights-national-zoo/
 END:VEVENT
 BEGIN:VEVENT
 UID:washington-dc-zoolights-national-zoo-sat-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064518Z
 DTSTART:20261205T220000Z
 DTEND:20261206T020000Z
 SUMMARY:ZooLights
@@ -35,7 +35,7 @@ URL:https://weekendscout.app/e/washington-dc/zoolights-national-zoo/
 END:VEVENT
 BEGIN:VEVENT
 UID:washington-dc-zoolights-national-zoo-sun-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064518Z
 DTSTART:20261206T220000Z
 DTEND:20261207T010000Z
 SUMMARY:ZooLights
@@ -48,7 +48,7 @@ URL:https://weekendscout.app/e/washington-dc/zoolights-national-zoo/
 END:VEVENT
 BEGIN:VEVENT
 UID:washington-dc-downtowndc-holiday-market-fri-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064518Z
 DTSTART:20261204T160000Z
 DTEND:20261205T020000Z
 SUMMARY:DowntownDC Holiday Market
@@ -61,7 +61,7 @@ URL:https://weekendscout.app/e/washington-dc/downtowndc-holiday-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:washington-dc-downtowndc-holiday-market-sat-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064518Z
 DTSTART:20261205T160000Z
 DTEND:20261206T020000Z
 SUMMARY:DowntownDC Holiday Market
@@ -74,7 +74,7 @@ URL:https://weekendscout.app/e/washington-dc/downtowndc-holiday-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:washington-dc-downtowndc-holiday-market-sun-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064518Z
 DTSTART:20261206T160000Z
 DTEND:20261207T010000Z
 SUMMARY:DowntownDC Holiday Market
@@ -87,7 +87,7 @@ URL:https://weekendscout.app/e/washington-dc/downtowndc-holiday-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:washington-dc-usbg-seasons-greenings-fri-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064518Z
 DTSTART:20261204T150000Z
 DTEND:20261204T220000Z
 SUMMARY:Season's Greenings: National Parks and Historic Places
@@ -99,7 +99,7 @@ URL:https://weekendscout.app/e/washington-dc/usbg-seasons-greenings/
 END:VEVENT
 BEGIN:VEVENT
 UID:washington-dc-usbg-seasons-greenings-sat-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064518Z
 DTSTART:20261205T150000Z
 DTEND:20261205T220000Z
 SUMMARY:Season's Greenings: National Parks and Historic Places
@@ -111,7 +111,7 @@ URL:https://weekendscout.app/e/washington-dc/usbg-seasons-greenings/
 END:VEVENT
 BEGIN:VEVENT
 UID:washington-dc-usbg-seasons-greenings-sun-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064518Z
 DTSTART:20261206T150000Z
 DTEND:20261206T220000Z
 SUMMARY:Season's Greenings: National Parks and Historic Places
@@ -123,7 +123,7 @@ URL:https://weekendscout.app/e/washington-dc/usbg-seasons-greenings/
 END:VEVENT
 BEGIN:VEVENT
 UID:washington-dc-wharf-holiday-boat-parade-sat-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064518Z
 DTSTART:20261205T220000Z
 DTEND:20261206T020000Z
 SUMMARY:Holiday Boat Parade & Party at The Wharf
@@ -136,7 +136,7 @@ URL:https://weekendscout.app/e/washington-dc/wharf-holiday-boat-parade/
 END:VEVENT
 BEGIN:VEVENT
 UID:washington-dc-washington-ballet-nutcracker-fri-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064518Z
 DTSTART:20261205T000000Z
 DTEND:20261205T020000Z
 SUMMARY:The Washington Ballet's The Nutcracker
@@ -149,7 +149,7 @@ URL:https://weekendscout.app/e/washington-dc/washington-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:washington-dc-washington-ballet-nutcracker-sat-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064518Z
 DTSTART:20261205T190000Z
 DTEND:20261205T210000Z
 SUMMARY:The Washington Ballet's The Nutcracker
@@ -162,7 +162,7 @@ URL:https://weekendscout.app/e/washington-dc/washington-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:washington-dc-washington-ballet-nutcracker-sat-1@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064518Z
 DTSTART:20261206T000000Z
 DTEND:20261206T020000Z
 SUMMARY:The Washington Ballet's The Nutcracker
@@ -175,7 +175,7 @@ URL:https://weekendscout.app/e/washington-dc/washington-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:washington-dc-washington-ballet-nutcracker-sun-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064518Z
 DTSTART:20261206T180000Z
 DTEND:20261206T200000Z
 SUMMARY:The Washington Ballet's The Nutcracker
@@ -188,7 +188,7 @@ URL:https://weekendscout.app/e/washington-dc/washington-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:washington-dc-washington-ballet-nutcracker-sun-1@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064518Z
 DTSTART:20261206T230000Z
 DTEND:20261207T010000Z
 SUMMARY:The Washington Ballet's The Nutcracker
@@ -201,7 +201,7 @@ URL:https://weekendscout.app/e/washington-dc/washington-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:washington-dc-fords-christmas-carol-fri-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064518Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 TRANSP:TRANSPARENT
@@ -215,7 +215,7 @@ URL:https://weekendscout.app/e/washington-dc/fords-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:washington-dc-fords-christmas-carol-sat-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064518Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 TRANSP:TRANSPARENT
@@ -229,7 +229,7 @@ URL:https://weekendscout.app/e/washington-dc/fords-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:washington-dc-fords-christmas-carol-sun-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064518Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT
@@ -243,7 +243,7 @@ URL:https://weekendscout.app/e/washington-dc/fords-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:washington-dc-leslie-odom-jr-strathmore-sat-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064518Z
 DTSTART:20261206T010000Z
 DTEND:20261206T030000Z
 SUMMARY:Leslie Odom Jr.
@@ -256,7 +256,7 @@ URL:https://weekendscout.app/e/washington-dc/leslie-odom-jr-strathmore/
 END:VEVENT
 BEGIN:VEVENT
 UID:washington-dc-maz-jobrani-dc-improv-fri-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064518Z
 DTSTART:20261205T000000Z
 DTEND:20261205T020000Z
 SUMMARY:Maz Jobrani
@@ -268,7 +268,7 @@ URL:https://weekendscout.app/e/washington-dc/maz-jobrani-dc-improv/
 END:VEVENT
 BEGIN:VEVENT
 UID:washington-dc-maz-jobrani-dc-improv-fri-1@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064518Z
 DTSTART:20261205T023000Z
 DTEND:20261205T043000Z
 SUMMARY:Maz Jobrani
@@ -280,7 +280,7 @@ URL:https://weekendscout.app/e/washington-dc/maz-jobrani-dc-improv/
 END:VEVENT
 BEGIN:VEVENT
 UID:washington-dc-maz-jobrani-dc-improv-sat-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064518Z
 DTSTART:20261206T000000Z
 DTEND:20261206T020000Z
 SUMMARY:Maz Jobrani
@@ -292,7 +292,7 @@ URL:https://weekendscout.app/e/washington-dc/maz-jobrani-dc-improv/
 END:VEVENT
 BEGIN:VEVENT
 UID:washington-dc-maz-jobrani-dc-improv-sat-1@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064518Z
 DTSTART:20261206T023000Z
 DTEND:20261206T043000Z
 SUMMARY:Maz Jobrani

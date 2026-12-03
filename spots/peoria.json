@@ -1,0 +1,77 @@
+{
+ "city": "peoria",
+ "updated": "2026-12-03",
+ "source": "Picked from OpenTable's Peoria date-night list, Discover Peoria (CVB) guides and Enjoy Illinois listings (Dec 2026)",
+ "spots": [
+  {
+   "name": "Fox and Ford",
+   "kind": "dinner",
+   "cuisine": "Contemporary American steakhouse",
+   "area": "Downtown (Pere Marquette)",
+   "lat": 40.69387,
+   "lon": -89.59238
+  },
+  {
+   "name": "Jonah's Seafood House",
+   "kind": "dinner",
+   "cuisine": "Seafood",
+   "area": "East Peoria riverfront",
+   "lat": 40.69569,
+   "lon": -89.54244
+  },
+  {
+   "name": "Obed & Isaac's Microbrewery and Eatery",
+   "kind": "lunch",
+   "cuisine": "Brewpub",
+   "area": "Downtown",
+   "lat": 40.69625,
+   "lon": -89.58854
+  },
+  {
+   "name": "Avanti's Ristorante - East Peoria",
+   "kind": "lunch",
+   "cuisine": "Italian",
+   "area": "East Peoria",
+   "lat": 40.67394,
+   "lon": -89.54036
+  },
+  {
+   "name": "Martinis on Water",
+   "kind": "drinks",
+   "cuisine": "Cocktail bar",
+   "area": "Riverfront",
+   "lat": 40.6883,
+   "lon": -89.58917
+  },
+  {
+   "name": "Matilda's Cocktail Lounge",
+   "kind": "drinks",
+   "cuisine": "Cocktail lounge",
+   "area": "Warehouse District",
+   "lat": 40.68552,
+   "lon": -89.595
+  },
+  {
+   "name": "Peoria Riverfront Museum",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Riverfront",
+   "lat": 40.69,
+   "lon": -89.59,
+   "price": "$16–$20",
+   "blurb": "Art, science and history galleries with a planetarium and giant screen theater",
+   "blurbEs": "Galerías de arte, ciencia e historia con planetario y pantalla gigante"
+  },
+  {
+   "name": "Luthy Botanical Garden",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Glen Oak Park",
+   "lat": 40.721,
+   "lon": -89.577,
+   "price": "Free (donations welcome)",
+   "blurb": "Conservatory and gardens in Glen Oak Park, lit up for Luthy Lights in December",
+   "blurbEs": "Invernadero y jardines en Glen Oak Park, iluminados para Luthy Lights en diciembre"
+  }
+ ]
+}

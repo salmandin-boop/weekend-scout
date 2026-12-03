@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:college-station-bryan-first-friday-2026-12-04-fri-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064519Z
 DTSTART:20261204T230000Z
 DTEND:20261205T040000Z
 SUMMARY:December First Friday in Downtown Bryan
@@ -22,7 +22,7 @@ URL:https://weekendscout.app/e/college-station/bryan-first-friday-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
 UID:college-station-downtown-bryan-holiday-lights-2026-12-04-fri-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064519Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 TRANSP:TRANSPARENT
@@ -37,7 +37,7 @@ URL:https://weekendscout.app/e/college-station/downtown-bryan-holiday-lights-202
 END:VEVENT
 BEGIN:VEVENT
 UID:college-station-downtown-bryan-holiday-lights-2026-12-04-sat-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064519Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 TRANSP:TRANSPARENT
@@ -52,7 +52,7 @@ URL:https://weekendscout.app/e/college-station/downtown-bryan-holiday-lights-202
 END:VEVENT
 BEGIN:VEVENT
 UID:college-station-downtown-bryan-holiday-lights-2026-12-04-sun-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064519Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT
@@ -67,7 +67,7 @@ URL:https://weekendscout.app/e/college-station/downtown-bryan-holiday-lights-202
 END:VEVENT
 BEGIN:VEVENT
 UID:college-station-reindeer-on-the-run-bryan-2026-12-04-fri-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064519Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 TRANSP:TRANSPARENT
@@ -81,7 +81,7 @@ URL:https://weekendscout.app/e/college-station/reindeer-on-the-run-bryan-2026-12
 END:VEVENT
 BEGIN:VEVENT
 UID:college-station-reindeer-on-the-run-bryan-2026-12-04-sat-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064519Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 TRANSP:TRANSPARENT
@@ -95,7 +95,7 @@ URL:https://weekendscout.app/e/college-station/reindeer-on-the-run-bryan-2026-12
 END:VEVENT
 BEGIN:VEVENT
 UID:college-station-reindeer-on-the-run-bryan-2026-12-04-sun-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064519Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT
@@ -109,7 +109,7 @@ URL:https://weekendscout.app/e/college-station/reindeer-on-the-run-bryan-2026-12
 END:VEVENT
 BEGIN:VEVENT
 UID:college-station-farmers-market-brazos-county-2026-12-05-sat-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064519Z
 DTSTART:20261205T140000Z
 DTEND:20261205T180000Z
 SUMMARY:The Farmers' Market in Brazos County
@@ -123,7 +123,7 @@ URL:https://weekendscout.app/e/college-station/farmers-market-brazos-county-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:college-station-bush-library-museum-2026-12-04-fri-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064519Z
 DTSTART:20261204T153000Z
 DTEND:20261204T230000Z
 SUMMARY:George H.W. Bush Presidential Library and Museum
@@ -137,7 +137,7 @@ URL:https://weekendscout.app/e/college-station/bush-library-museum-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
 UID:college-station-bush-library-museum-2026-12-04-sat-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064519Z
 DTSTART:20261205T153000Z
 DTEND:20261205T230000Z
 SUMMARY:George H.W. Bush Presidential Library and Museum
@@ -151,7 +151,7 @@ URL:https://weekendscout.app/e/college-station/bush-library-museum-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
 UID:college-station-bush-library-museum-2026-12-04-sun-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064519Z
 DTSTART:20261206T180000Z
 DTEND:20261206T230000Z
 SUMMARY:George H.W. Bush Presidential Library and Museum

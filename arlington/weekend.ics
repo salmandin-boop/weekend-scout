@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:arlington-big-12-football-championship-2026-12-04-fri-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064519Z
 DTSTART:20261205T010000Z
 DTEND:20261205T030000Z
 SUMMARY:Big 12 Football Championship: Utah vs. Texas Tech
@@ -21,7 +21,7 @@ URL:https://weekendscout.app/e/arlington/big-12-football-championship-2026-12-04
 END:VEVENT
 BEGIN:VEVENT
 UID:arlington-hooray-for-holidays-3-2026-12-04-fri-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064519Z
 DTSTART:20261205T013000Z
 DTEND:20261205T033000Z
 SUMMARY:Hooray for Holidays 3
@@ -34,7 +34,7 @@ URL:https://weekendscout.app/e/arlington/hooray-for-holidays-3-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
 UID:arlington-hooray-for-holidays-3-2026-12-04-sat-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064519Z
 DTSTART:20261206T013000Z
 DTEND:20261206T033000Z
 SUMMARY:Hooray for Holidays 3
@@ -47,7 +47,7 @@ URL:https://weekendscout.app/e/arlington/hooray-for-holidays-3-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
 UID:arlington-hooray-for-holidays-3-2026-12-04-sun-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064519Z
 DTSTART:20261206T200000Z
 DTEND:20261206T220000Z
 SUMMARY:Hooray for Holidays 3
@@ -60,7 +60,7 @@ URL:https://weekendscout.app/e/arlington/hooray-for-holidays-3-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
 UID:arlington-a-magical-cirque-christmas-2026-12-06-sun-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064519Z
 DTSTART:20261206T220000Z
 DTEND:20261207T000000Z
 SUMMARY:A Magical Cirque Christmas
@@ -72,7 +72,7 @@ URL:https://weekendscout.app/e/arlington/a-magical-cirque-christmas-2026-12-06/
 END:VEVENT
 BEGIN:VEVENT
 UID:arlington-texas-christkindl-market-2026-12-04-fri-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064519Z
 DTSTART:20261204T170000Z
 DTEND:20261205T020000Z
 SUMMARY:Texas Christkindl Market
@@ -86,7 +86,7 @@ URL:https://weekendscout.app/e/arlington/texas-christkindl-market-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
 UID:arlington-texas-christkindl-market-2026-12-04-sat-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064519Z
 DTSTART:20261205T170000Z
 DTEND:20261206T020000Z
 SUMMARY:Texas Christkindl Market
@@ -100,7 +100,7 @@ URL:https://weekendscout.app/e/arlington/texas-christkindl-market-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
 UID:arlington-texas-christkindl-market-2026-12-04-sun-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064519Z
 DTSTART:20261206T170000Z
 DTEND:20261207T020000Z
 SUMMARY:Texas Christkindl Market
@@ -114,7 +114,7 @@ URL:https://weekendscout.app/e/arlington/texas-christkindl-market-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
 UID:arlington-miracle-at-live-2026-12-04-fri-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064519Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 TRANSP:TRANSPARENT
@@ -128,7 +128,7 @@ URL:https://weekendscout.app/e/arlington/miracle-at-live-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
 UID:arlington-miracle-at-live-2026-12-04-sat-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064519Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 TRANSP:TRANSPARENT
@@ -142,7 +142,7 @@ URL:https://weekendscout.app/e/arlington/miracle-at-live-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
 UID:arlington-miracle-at-live-2026-12-04-sun-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064519Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT
@@ -156,7 +156,7 @@ URL:https://weekendscout.app/e/arlington/miracle-at-live-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
 UID:arlington-six-flags-holiday-in-the-park-2026-12-05-sat-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064519Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 TRANSP:TRANSPARENT

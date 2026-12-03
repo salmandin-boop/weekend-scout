@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:long-beach-aquarium-holidays-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064519Z
 DTSTART:20261204T170000Z
 DTEND:20261205T020000Z
 SUMMARY:Aquarium Holidays at the Aquarium of the Pacific
@@ -24,7 +24,7 @@ URL:https://weekendscout.app/e/long-beach/aquarium-holidays-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:long-beach-aquarium-holidays-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064519Z
 DTSTART:20261205T170000Z
 DTEND:20261206T020000Z
 SUMMARY:Aquarium Holidays at the Aquarium of the Pacific
@@ -39,7 +39,7 @@ URL:https://weekendscout.app/e/long-beach/aquarium-holidays-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:long-beach-aquarium-holidays-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064519Z
 DTSTART:20261206T170000Z
 DTEND:20261207T020000Z
 SUMMARY:Aquarium Holidays at the Aquarium of the Pacific
@@ -54,7 +54,7 @@ URL:https://weekendscout.app/e/long-beach/aquarium-holidays-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:long-beach-belmont-shore-christmas-parade-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064519Z
 DTSTART:20261206T020000Z
 DTEND:20261206T050000Z
 SUMMARY:Belmont Shore Christmas Parade
@@ -68,7 +68,7 @@ URL:https://weekendscout.app/e/long-beach/belmont-shore-christmas-parade-2026-12
 END:VEVENT
 BEGIN:VEVENT
 UID:long-beach-a-christmas-carol-long-beach-playhouse-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064519Z
 DTSTART:20261205T040000Z
 DTEND:20261205T060000Z
 SUMMARY:A Christmas Carol
@@ -81,7 +81,7 @@ URL:https://weekendscout.app/e/long-beach/a-christmas-carol-long-beach-playhouse
 END:VEVENT
 BEGIN:VEVENT
 UID:long-beach-a-christmas-carol-long-beach-playhouse-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064519Z
 DTSTART:20261206T040000Z
 DTEND:20261206T060000Z
 SUMMARY:A Christmas Carol
@@ -94,7 +94,7 @@ URL:https://weekendscout.app/e/long-beach/a-christmas-carol-long-beach-playhouse
 END:VEVENT
 BEGIN:VEVENT
 UID:long-beach-a-christmas-carol-long-beach-playhouse-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064519Z
 DTSTART:20261206T220000Z
 DTEND:20261207T000000Z
 SUMMARY:A Christmas Carol
@@ -107,7 +107,7 @@ URL:https://weekendscout.app/e/long-beach/a-christmas-carol-long-beach-playhouse
 END:VEVENT
 BEGIN:VEVENT
 UID:long-beach-dwight-yoakam-terrace-theater-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064519Z
 DTSTART:20261206T040000Z
 DTEND:20261206T060000Z
 SUMMARY:Dwight Yoakam with Wynn Williams
@@ -120,7 +120,7 @@ URL:https://weekendscout.app/e/long-beach/dwight-yoakam-terrace-theater-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:long-beach-rancho-voices-holiday-celebration-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064519Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 TRANSP:TRANSPARENT
@@ -135,7 +135,7 @@ URL:https://weekendscout.app/e/long-beach/rancho-voices-holiday-celebration-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:long-beach-rancho-voices-holiday-celebration-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064519Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 TRANSP:TRANSPARENT
@@ -150,7 +150,7 @@ URL:https://weekendscout.app/e/long-beach/rancho-voices-holiday-celebration-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:long-beach-80-s-with-knyght-ryder-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064519Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 TRANSP:TRANSPARENT

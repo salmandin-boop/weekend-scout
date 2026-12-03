@@ -8,199 +8,181 @@ X-WR-CALDESC:Hand-checked weekend picks in Rockford, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:rockford-stroll-on-state-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T052957Z
-DTSTART:20261128T200000Z
-DTEND:20261129T030000Z
-SUMMARY:Stroll on State
-LOCATION:Downtown Rockford\, State St & N Main St\, Rockford\, IL 61101
-DESCRIPTION:Rockford's one-day holiday kickoff downtown\, with a balloon p
- arade\, tree lighting\, drone show and fireworks. Santa visits\, local sho
- pping and seasonal food fill the afternoon and evening. Free. Details: htt
- ps://weekendscout.app/e/rockford/stroll-on-state-2026-11/
-URL:https://weekendscout.app/e/rockford/stroll-on-state-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:rockford-icehogs-texas-stars-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T052957Z
-DTSTART:20261128T010000Z
-DTEND:20261128T030000Z
-SUMMARY:Rockford IceHogs vs. Texas Stars
+UID:rockford-icehogs-manitoba-moose-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T064519Z
+DTSTART:20261205T010000Z
+DTEND:20261205T030000Z
+SUMMARY:Rockford IceHogs vs. Manitoba Moose
 LOCATION:BMO Center\, 300 Elm St\, Rockford\, IL 61101
-DESCRIPTION:Friday night AHL hockey with the Teddy Bear Toss\, an artist h
- at giveaway for the first 3\,000 fans\, and $3 beer and soft drinks. Check
-  ticket prices. Details: https://weekendscout.app/e/rockford/icehogs-texas
- -stars-2026-11/
-URL:https://weekendscout.app/e/rockford/icehogs-texas-stars-2026-11/
+DESCRIPTION:Friday night AHL hockey downtown\, with $25 tickets for most s
+ eats and $3 beer and soft drinks. Bring warm clothing for the Share the Wa
+ rmth drive to get a team store coupon. $25 most seats (excl. lower center 
+ & premium). Details: https://weekendscout.app/e/rockford/icehogs-manitoba-
+ moose-2026-12/
+URL:https://weekendscout.app/e/rockford/icehogs-manitoba-moose-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:rockford-holiday-festival-of-lights-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T052957Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-TRANSP:TRANSPARENT
+UID:rockford-icehogs-milwaukee-admirals-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T064519Z
+DTSTART:20261206T220000Z
+DTEND:20261207T000000Z
+SUMMARY:Rockford IceHogs vs. Milwaukee Admirals
+LOCATION:BMO Center\, 300 Elm St\, Rockford\, IL 61101
+DESCRIPTION:Sunday afternoon hockey against rival Milwaukee\, with family 
+ packs and a postgame skate with IceHogs players. Check ticket prices. Deta
+ ils: https://weekendscout.app/e/rockford/icehogs-milwaukee-admirals-2026-1
+ 2/
+URL:https://weekendscout.app/e/rockford/icehogs-milwaukee-admirals-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:rockford-nutcracker-rso-rdc-coronado-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T064519Z
+DTSTART:20261205T210000Z
+DTEND:20261205T230000Z
+SUMMARY:The Nutcracker (Rockford Symphony Orchestra & Rockford Dance Compa
+ ny)
+LOCATION:The Coronado\, 314 N Main St\, Rockford\, IL 61101
+DESCRIPTION:Rockford Dance Company performs the holiday ballet with the Ro
+ ckford Symphony Orchestra live in the historic Coronado theater. One Satur
+ day matinee. Tickets. Details: https://weekendscout.app/e/rockford/nutcrac
+ ker-rso-rdc-coronado-2026-12/
+URL:https://weekendscout.app/e/rockford/nutcracker-rso-rdc-coronado-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:rockford-illuminated-anderson-japanese-gardens-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T064519Z
+DTSTART:20261204T230000Z
+DTEND:20261205T023000Z
+SUMMARY:Illuminated
+LOCATION:Anderson Japanese Gardens\, 318 Spring Creek Rd\, Rockford\, IL 6
+ 1107
+DESCRIPTION:Anderson Japanese Gardens glows with up-lighting and thousands
+  of white string lights\, plus woodfire pizza and fireside dining. Tickets
+  are sold in person at the visitors center\; last admission is 7:45 p.m. $
+ 13–$15 (5 and under free). Details: https://weekendscout.app/e/rockford/
+ illuminated-anderson-japanese-gardens-2026-12/
+URL:https://weekendscout.app/e/rockford/illuminated-anderson-japanese-gardens-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:rockford-illuminated-anderson-japanese-gardens-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T064519Z
+DTSTART:20261205T230000Z
+DTEND:20261206T023000Z
+SUMMARY:Illuminated
+LOCATION:Anderson Japanese Gardens\, 318 Spring Creek Rd\, Rockford\, IL 6
+ 1107
+DESCRIPTION:Anderson Japanese Gardens glows with up-lighting and thousands
+  of white string lights\, plus woodfire pizza and fireside dining. Tickets
+  are sold in person at the visitors center\; last admission is 7:45 p.m. $
+ 13–$15 (5 and under free). Details: https://weekendscout.app/e/rockford/
+ illuminated-anderson-japanese-gardens-2026-12/
+URL:https://weekendscout.app/e/rockford/illuminated-anderson-japanese-gardens-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:rockford-illuminated-anderson-japanese-gardens-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T064519Z
+DTSTART:20261206T230000Z
+DTEND:20261207T023000Z
+SUMMARY:Illuminated
+LOCATION:Anderson Japanese Gardens\, 318 Spring Creek Rd\, Rockford\, IL 6
+ 1107
+DESCRIPTION:Anderson Japanese Gardens glows with up-lighting and thousands
+  of white string lights\, plus woodfire pizza and fireside dining. Tickets
+  are sold in person at the visitors center\; last admission is 7:45 p.m. $
+ 13–$15 (5 and under free). Details: https://weekendscout.app/e/rockford/
+ illuminated-anderson-japanese-gardens-2026-12/
+URL:https://weekendscout.app/e/rockford/illuminated-anderson-japanese-gardens-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:rockford-holiday-festival-of-lights-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T064519Z
+DTSTART:20261204T230000Z
+DTEND:20261205T043000Z
 SUMMARY:Holiday Festival of Lights
 LOCATION:Sinnissippi Park\, 1401 N 2nd St\, Rockford\, IL 61107
 DESCRIPTION:A free drive-through holiday light display in Sinnissippi Park
-  that opens Friday and runs through Dec. 31. Free. Details: https://weeken
- dscout.app/e/rockford/holiday-festival-of-lights-2026-11/
-URL:https://weekendscout.app/e/rockford/holiday-festival-of-lights-2026-11/
+ \, open Thursday through Sunday evenings. Free. Details: https://weekendsc
+ out.app/e/rockford/holiday-festival-of-lights-2026-12/
+URL:https://weekendscout.app/e/rockford/holiday-festival-of-lights-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:rockford-holiday-festival-of-lights-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T052957Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-TRANSP:TRANSPARENT
+UID:rockford-holiday-festival-of-lights-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T064519Z
+DTSTART:20261205T230000Z
+DTEND:20261206T043000Z
 SUMMARY:Holiday Festival of Lights
 LOCATION:Sinnissippi Park\, 1401 N 2nd St\, Rockford\, IL 61107
 DESCRIPTION:A free drive-through holiday light display in Sinnissippi Park
-  that opens Friday and runs through Dec. 31. Free. Details: https://weeken
- dscout.app/e/rockford/holiday-festival-of-lights-2026-11/
-URL:https://weekendscout.app/e/rockford/holiday-festival-of-lights-2026-11/
+ \, open Thursday through Sunday evenings. Free. Details: https://weekendsc
+ out.app/e/rockford/holiday-festival-of-lights-2026-12/
+URL:https://weekendscout.app/e/rockford/holiday-festival-of-lights-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:rockford-holiday-festival-of-lights-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T052957Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-TRANSP:TRANSPARENT
+UID:rockford-holiday-festival-of-lights-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T064519Z
+DTSTART:20261206T230000Z
+DTEND:20261207T043000Z
 SUMMARY:Holiday Festival of Lights
 LOCATION:Sinnissippi Park\, 1401 N 2nd St\, Rockford\, IL 61107
 DESCRIPTION:A free drive-through holiday light display in Sinnissippi Park
-  that opens Friday and runs through Dec. 31. Free. Details: https://weeken
- dscout.app/e/rockford/holiday-festival-of-lights-2026-11/
-URL:https://weekendscout.app/e/rockford/holiday-festival-of-lights-2026-11/
+ \, open Thursday through Sunday evenings. Free. Details: https://weekendsc
+ out.app/e/rockford/holiday-festival-of-lights-2026-12/
+URL:https://weekendscout.app/e/rockford/holiday-festival-of-lights-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:rockford-all-aglow-nicholas-conservatory-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T052957Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
+UID:rockford-all-aglow-nicholas-conservatory-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T064519Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
 TRANSP:TRANSPARENT
 SUMMARY:All Aglow
 LOCATION:Nicholas Conservatory & Gardens\, 1354 N 2nd St\, Rockford\, IL 6
  1107
-DESCRIPTION:The holiday light display at Nicholas Conservatory opens Satur
- day\, with lights on from dusk to dawn through Jan. 10. Free (donations we
- lcome). Details: https://weekendscout.app/e/rockford/all-aglow-nicholas-co
- nservatory-2026-11/
-URL:https://weekendscout.app/e/rockford/all-aglow-nicholas-conservatory-2026-11/
+DESCRIPTION:More than 500\,000 LED lights around Nicholas Conservatory\, o
+ n from dusk to dawn through Jan. 10. Free (donations welcome). Details: ht
+ tps://weekendscout.app/e/rockford/all-aglow-nicholas-conservatory-2026-12/
+URL:https://weekendscout.app/e/rockford/all-aglow-nicholas-conservatory-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:rockford-all-aglow-nicholas-conservatory-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T052957Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
+UID:rockford-all-aglow-nicholas-conservatory-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T064519Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
 TRANSP:TRANSPARENT
 SUMMARY:All Aglow
 LOCATION:Nicholas Conservatory & Gardens\, 1354 N 2nd St\, Rockford\, IL 6
  1107
-DESCRIPTION:The holiday light display at Nicholas Conservatory opens Satur
- day\, with lights on from dusk to dawn through Jan. 10. Free (donations we
- lcome). Details: https://weekendscout.app/e/rockford/all-aglow-nicholas-co
- nservatory-2026-11/
-URL:https://weekendscout.app/e/rockford/all-aglow-nicholas-conservatory-2026-11/
+DESCRIPTION:More than 500\,000 LED lights around Nicholas Conservatory\, o
+ n from dusk to dawn through Jan. 10. Free (donations welcome). Details: ht
+ tps://weekendscout.app/e/rockford/all-aglow-nicholas-conservatory-2026-12/
+URL:https://weekendscout.app/e/rockford/all-aglow-nicholas-conservatory-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:rockford-second-city-hard-rock-live-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T052957Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
+UID:rockford-all-aglow-nicholas-conservatory-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T064519Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT
-SUMMARY:The Second City
-LOCATION:Hard Rock Live\, 7801 E State St\, Rockford\, IL 61108
-DESCRIPTION:The Chicago sketch and improv troupe plays two nights at the H
- ard Rock Casino showroom. Doors open at 7 p.m. Tickets. Details: https://w
- eekendscout.app/e/rockford/second-city-hard-rock-live-2026-11/
-URL:https://weekendscout.app/e/rockford/second-city-hard-rock-live-2026-11/
+SUMMARY:All Aglow
+LOCATION:Nicholas Conservatory & Gardens\, 1354 N 2nd St\, Rockford\, IL 6
+ 1107
+DESCRIPTION:More than 500\,000 LED lights around Nicholas Conservatory\, o
+ n from dusk to dawn through Jan. 10. Free (donations welcome). Details: ht
+ tps://weekendscout.app/e/rockford/all-aglow-nicholas-conservatory-2026-12/
+URL:https://weekendscout.app/e/rockford/all-aglow-nicholas-conservatory-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:rockford-second-city-hard-rock-live-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T052957Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-TRANSP:TRANSPARENT
-SUMMARY:The Second City
-LOCATION:Hard Rock Live\, 7801 E State St\, Rockford\, IL 61108
-DESCRIPTION:The Chicago sketch and improv troupe plays two nights at the H
- ard Rock Casino showroom. Doors open at 7 p.m. Tickets. Details: https://w
- eekendscout.app/e/rockford/second-city-hard-rock-live-2026-11/
-URL:https://weekendscout.app/e/rockford/second-city-hard-rock-live-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:rockford-burpee-museum-of-natural-history-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T052957Z
-DTSTART:20261127T160000Z
-DTEND:20261127T230000Z
-SUMMARY:Burpee Museum of Natural History
-LOCATION:Burpee Museum\, 737 N Main St\, Rockford\, IL 61103
-DESCRIPTION:Home of “Jane\,” a juvenile T. rex\, plus fossils and natu
- ral history exhibits. Open daily except Thanksgiving Day. $13–$15 (3 and
-  under free). Details: https://weekendscout.app/e/rockford/burpee-museum-o
- f-natural-history-2026-11/
-URL:https://weekendscout.app/e/rockford/burpee-museum-of-natural-history-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:rockford-burpee-museum-of-natural-history-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T052957Z
-DTSTART:20261128T160000Z
-DTEND:20261128T230000Z
-SUMMARY:Burpee Museum of Natural History
-LOCATION:Burpee Museum\, 737 N Main St\, Rockford\, IL 61103
-DESCRIPTION:Home of “Jane\,” a juvenile T. rex\, plus fossils and natu
- ral history exhibits. Open daily except Thanksgiving Day. $13–$15 (3 and
-  under free). Details: https://weekendscout.app/e/rockford/burpee-museum-o
- f-natural-history-2026-11/
-URL:https://weekendscout.app/e/rockford/burpee-museum-of-natural-history-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:rockford-burpee-museum-of-natural-history-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T052957Z
-DTSTART:20261129T160000Z
-DTEND:20261129T230000Z
-SUMMARY:Burpee Museum of Natural History
-LOCATION:Burpee Museum\, 737 N Main St\, Rockford\, IL 61103
-DESCRIPTION:Home of “Jane\,” a juvenile T. rex\, plus fossils and natu
- ral history exhibits. Open daily except Thanksgiving Day. $13–$15 (3 and
-  under free). Details: https://weekendscout.app/e/rockford/burpee-museum-o
- f-natural-history-2026-11/
-URL:https://weekendscout.app/e/rockford/burpee-museum-of-natural-history-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:rockford-discovery-center-museum-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T052957Z
-DTSTART:20261127T153000Z
-DTEND:20261127T223000Z
-SUMMARY:Discovery Center Museum
-LOCATION:Discovery Center Museum\, 711 N Main St\, Rockford\, IL 61103
-DESCRIPTION:Hands-on science and play museum for kids in Riverfront Museum
-  Park\, next to Burpee. $12 (1 and under free). Details: https://weekendsc
- out.app/e/rockford/discovery-center-museum-2026-11/
-URL:https://weekendscout.app/e/rockford/discovery-center-museum-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:rockford-discovery-center-museum-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T052957Z
-DTSTART:20261128T153000Z
-DTEND:20261128T223000Z
-SUMMARY:Discovery Center Museum
-LOCATION:Discovery Center Museum\, 711 N Main St\, Rockford\, IL 61103
-DESCRIPTION:Hands-on science and play museum for kids in Riverfront Museum
-  Park\, next to Burpee. $12 (1 and under free). Details: https://weekendsc
- out.app/e/rockford/discovery-center-museum-2026-11/
-URL:https://weekendscout.app/e/rockford/discovery-center-museum-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:rockford-discovery-center-museum-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T052957Z
-DTSTART:20261129T153000Z
-DTEND:20261129T223000Z
-SUMMARY:Discovery Center Museum
-LOCATION:Discovery Center Museum\, 711 N Main St\, Rockford\, IL 61103
-DESCRIPTION:Hands-on science and play museum for kids in Riverfront Museum
-  Park\, next to Burpee. $12 (1 and under free). Details: https://weekendsc
- out.app/e/rockford/discovery-center-museum-2026-11/
-URL:https://weekendscout.app/e/rockford/discovery-center-museum-2026-11/
+UID:rockford-julmarknad-swedish-pancake-breakfast-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T064519Z
+DTSTART:20261205T150000Z
+DTEND:20261205T190000Z
+SUMMARY:Julmarknad & Swedish Pancake Breakfast
+LOCATION:Our Savior's Lutheran Church\, 3300 Rural St\, Rockford\, IL 6110
+ 7
+DESCRIPTION:A Swedish Christmas market with a pancake breakfast on Saturda
+ y morning. Market entry is free\; breakfast is $12\, cash or check preferr
+ ed. Free market\; breakfast $12. Details: https://weekendscout.app/e/rockf
+ ord/julmarknad-swedish-pancake-breakfast-2026-12/
+URL:https://weekendscout.app/e/rockford/julmarknad-swedish-pancake-breakfast-2026-12/
 END:VEVENT
 END:VCALENDAR

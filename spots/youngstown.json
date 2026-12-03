@@ -1,0 +1,70 @@
+{
+ "city": "youngstown",
+ "updated": "2026-12-03",
+ "source": "Partial list: evergreen picks from Youngstown Live (Mahoning County CVB) and venue sites; restaurants and bars to be added once their coordinates are verified",
+ "spots": [
+  {
+   "name": "Garden Cafe at Fellows Riverside Gardens",
+   "kind": "lunch",
+   "cuisine": "Cafe, family friendly",
+   "area": "Mill Creek Park",
+   "lat": 41.09948,
+   "lon": -80.67627
+  },
+  {
+   "name": "Butler Institute of American Art",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Wick Avenue / YSU",
+   "lat": 41.11,
+   "lon": -80.648,
+   "price": "Free",
+   "blurb": "The first museum devoted to American art, with free admission and a free lot next door",
+   "blurbEs": "El primer museo dedicado al arte estadounidense, con entrada gratuita y estacionamiento gratis al lado"
+  },
+  {
+   "name": "Mill Creek Park",
+   "kind": "always",
+   "cuisine": "",
+   "area": "West Side",
+   "lat": 41.087,
+   "lon": -80.676,
+   "price": "Free",
+   "blurb": "Gorges, waterfalls, Lanterman's Mill and a covered bridge in a 4,400-acre park",
+   "blurbEs": "Desfiladeros, cascadas, el molino Lanterman's Mill y un puente cubierto en un parque de 1.800 hectáreas"
+  },
+  {
+   "name": "Fellows Riverside Gardens",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Mill Creek Park",
+   "lat": 41.09948,
+   "lon": -80.67627,
+   "price": "Free",
+   "blurb": "Free public gardens above the Mahoning River with a visitor center and seasonal displays",
+   "blurbEs": "Jardines públicos gratuitos sobre el río Mahoning, con centro de visitantes y exhibiciones de temporada"
+  },
+  {
+   "name": "Arms Family Museum",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Wick Avenue / YSU",
+   "lat": 41.1069,
+   "lon": -80.6442,
+   "price": "Tickets",
+   "blurb": "A 1905 Arts and Crafts mansion run by the Mahoning Valley Historical Society",
+   "blurbEs": "Una mansión de estilo Arts and Crafts de 1905 administrada por la Mahoning Valley Historical Society"
+  },
+  {
+   "name": "Stambaugh Auditorium",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Wick Park",
+   "lat": 41.1136,
+   "lon": -80.6514,
+   "price": "Varies",
+   "blurb": "Youngstown's 1926 neoclassical concert hall, celebrating its centennial with concerts year-round",
+   "blurbEs": "La sala de conciertos neoclásica de Youngstown de 1926, que celebra su centenario con conciertos todo el año"
+  }
+ ]
+}

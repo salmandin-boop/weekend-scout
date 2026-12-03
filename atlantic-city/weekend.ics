@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:atlantic-city-derek-hough-borgata-2026-12-04-fri-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064518Z
 DTSTART:20261205T010000Z
 DTEND:20261205T030000Z
 SUMMARY:Derek Hough: Dance for the Holidays
@@ -21,7 +21,7 @@ URL:https://weekendscout.app/e/atlantic-city/derek-hough-borgata-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
 UID:atlantic-city-paul-anka-hard-rock-2026-12-04-fri-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064518Z
 DTSTART:20261205T010000Z
 DTEND:20261205T030000Z
 SUMMARY:Paul Anka
@@ -35,7 +35,7 @@ URL:https://weekendscout.app/e/atlantic-city/paul-anka-hard-rock-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
 UID:atlantic-city-hanson-sound-waves-2026-12-04-fri-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064518Z
 DTSTART:20261205T010000Z
 DTEND:20261205T030000Z
 SUMMARY:Hanson
@@ -49,7 +49,7 @@ URL:https://weekendscout.app/e/atlantic-city/hanson-sound-waves-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
 UID:atlantic-city-jerry-seinfeld-borgata-2026-12-05-sat-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064518Z
 DTSTART:20261206T010000Z
 DTEND:20261206T030000Z
 SUMMARY:Jerry Seinfeld
@@ -61,7 +61,7 @@ URL:https://weekendscout.app/e/atlantic-city/jerry-seinfeld-borgata-2026-12-05/
 END:VEVENT
 BEGIN:VEVENT
 UID:atlantic-city-christmas-story-musical-borgata-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064518Z
 DTSTART:20261205T200000Z
 DTEND:20261205T220000Z
 SUMMARY:A Christmas Story: The Musical
@@ -74,7 +74,7 @@ URL:https://weekendscout.app/e/atlantic-city/christmas-story-musical-borgata-202
 END:VEVENT
 BEGIN:VEVENT
 UID:atlantic-city-christmas-story-musical-borgata-2026-12-sat-1@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064518Z
 DTSTART:20261206T010000Z
 DTEND:20261206T030000Z
 SUMMARY:A Christmas Story: The Musical
@@ -87,7 +87,7 @@ URL:https://weekendscout.app/e/atlantic-city/christmas-story-musical-borgata-202
 END:VEVENT
 BEGIN:VEVENT
 UID:atlantic-city-christmas-story-musical-borgata-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064518Z
 DTSTART:20261206T210000Z
 DTEND:20261206T230000Z
 SUMMARY:A Christmas Story: The Musical
@@ -100,7 +100,7 @@ URL:https://weekendscout.app/e/atlantic-city/christmas-story-musical-borgata-202
 END:VEVENT
 BEGIN:VEVENT
 UID:atlantic-city-noyes-holiday-market-2026-sat-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064518Z
 DTSTART:20261205T170000Z
 DTEND:20261205T220000Z
 SUMMARY:Noyes Holiday Market & Gingerbread Village
@@ -114,7 +114,7 @@ URL:https://weekendscout.app/e/atlantic-city/noyes-holiday-market-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:atlantic-city-noyes-holiday-market-2026-sun-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064518Z
 DTSTART:20261206T170000Z
 DTEND:20261206T220000Z
 SUMMARY:Noyes Holiday Market & Gingerbread Village
@@ -128,7 +128,7 @@ URL:https://weekendscout.app/e/atlantic-city/noyes-holiday-market-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:atlantic-city-ocean-holiday-village-2026-12-05-sat-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064518Z
 DTSTART:20261205T170000Z
 DTEND:20261206T000000Z
 SUMMARY:Ocean’s Holiday Village
@@ -141,7 +141,7 @@ URL:https://weekendscout.app/e/atlantic-city/ocean-holiday-village-2026-12-05/
 END:VEVENT
 BEGIN:VEVENT
 UID:atlantic-city-santas-hideaway-ocean-2026-fri-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064518Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 TRANSP:TRANSPARENT
@@ -155,7 +155,7 @@ URL:https://weekendscout.app/e/atlantic-city/santas-hideaway-ocean-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:atlantic-city-santas-hideaway-ocean-2026-sat-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064518Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 TRANSP:TRANSPARENT
@@ -169,7 +169,7 @@ URL:https://weekendscout.app/e/atlantic-city/santas-hideaway-ocean-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:atlantic-city-santas-hideaway-ocean-2026-sun-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064518Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT
@@ -183,7 +183,7 @@ URL:https://weekendscout.app/e/atlantic-city/santas-hideaway-ocean-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:atlantic-city-atlantic-city-boardwalk-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064518Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 TRANSP:TRANSPARENT
@@ -196,7 +196,7 @@ URL:https://weekendscout.app/e/atlantic-city/atlantic-city-boardwalk-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:atlantic-city-atlantic-city-boardwalk-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064518Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 TRANSP:TRANSPARENT
@@ -209,7 +209,7 @@ URL:https://weekendscout.app/e/atlantic-city/atlantic-city-boardwalk-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:atlantic-city-atlantic-city-boardwalk-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064518Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT

@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:oakland-the-string-cheese-incident-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064519Z
 DTSTART:20261205T030000Z
 DTEND:20261205T050000Z
 SUMMARY:The String Cheese Incident
@@ -22,7 +22,7 @@ URL:https://weekendscout.app/e/oakland/the-string-cheese-incident-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-the-string-cheese-incident-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064519Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 TRANSP:TRANSPARENT
@@ -36,7 +36,7 @@ URL:https://weekendscout.app/e/oakland/the-string-cheese-incident-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-john-summit-ctrl-escape-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064519Z
 DTSTART:20261205T030000Z
 DTEND:20261205T050000Z
 SUMMARY:John Summit: CTRL ESCAPE Arena Tour
@@ -48,7 +48,7 @@ URL:https://weekendscout.app/e/oakland/john-summit-ctrl-escape-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-gracie-abrams-look-at-my-life-tour-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064519Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT
@@ -61,7 +61,7 @@ URL:https://weekendscout.app/e/oakland/gracie-abrams-look-at-my-life-tour-2026-1
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-demola-the-violinist-yoshis-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064519Z
 DTSTART:20261205T033000Z
 DTEND:20261205T053000Z
 SUMMARY:Demola the Violinist
@@ -75,7 +75,7 @@ URL:https://weekendscout.app/e/oakland/demola-the-violinist-yoshis-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-demola-the-violinist-yoshis-2026-12-fri-1@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064519Z
 DTSTART:20261205T053000Z
 DTEND:20261205T073000Z
 SUMMARY:Demola the Violinist
@@ -89,7 +89,7 @@ URL:https://weekendscout.app/e/oakland/demola-the-violinist-yoshis-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-demola-the-violinist-yoshis-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064519Z
 DTSTART:20261206T033000Z
 DTEND:20261206T053000Z
 SUMMARY:Demola the Violinist
@@ -103,7 +103,7 @@ URL:https://weekendscout.app/e/oakland/demola-the-violinist-yoshis-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-demola-the-violinist-yoshis-2026-12-sat-1@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064519Z
 DTSTART:20261206T053000Z
 DTEND:20261206T073000Z
 SUMMARY:Demola the Violinist
@@ -117,7 +117,7 @@ URL:https://weekendscout.app/e/oakland/demola-the-violinist-yoshis-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-demola-the-violinist-yoshis-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064519Z
 DTSTART:20261207T030000Z
 DTEND:20261207T050000Z
 SUMMARY:Demola the Violinist
@@ -131,7 +131,7 @@ URL:https://weekendscout.app/e/oakland/demola-the-violinist-yoshis-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-the-wizard-of-oz-paramount-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064519Z
 DTSTART:20261205T230000Z
 DTEND:20261206T010000Z
 SUMMARY:The Wizard of Oz (1939) on 35mm
@@ -144,7 +144,7 @@ URL:https://weekendscout.app/e/oakland/the-wizard-of-oz-paramount-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-glowfari-at-oakland-zoo-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064519Z
 DTSTART:20261205T003000Z
 DTEND:20261205T050000Z
 SUMMARY:Glowfari at Oakland Zoo
@@ -157,7 +157,7 @@ URL:https://weekendscout.app/e/oakland/glowfari-at-oakland-zoo-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-glowfari-at-oakland-zoo-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064519Z
 DTSTART:20261206T003000Z
 DTEND:20261206T050000Z
 SUMMARY:Glowfari at Oakland Zoo
@@ -170,7 +170,7 @@ URL:https://weekendscout.app/e/oakland/glowfari-at-oakland-zoo-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-glowfari-at-oakland-zoo-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064519Z
 DTSTART:20261207T003000Z
 DTEND:20261207T050000Z
 SUMMARY:Glowfari at Oakland Zoo
@@ -183,7 +183,7 @@ URL:https://weekendscout.app/e/oakland/glowfari-at-oakland-zoo-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-omca-free-first-sunday-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064519Z
 DTSTART:20261206T190000Z
 DTEND:20261207T010000Z
 SUMMARY:Free First Sunday at the Oakland Museum of California
@@ -196,7 +196,7 @@ URL:https://weekendscout.app/e/oakland/omca-free-first-sunday-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-black-sunday-holiday-shopping-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064519Z
 DTSTART:20261206T200000Z
 DTEND:20261207T010000Z
 SUMMARY:9th Annual Black Sunday Holiday Shopping Experience
@@ -210,7 +210,7 @@ URL:https://weekendscout.app/e/oakland/black-sunday-holiday-shopping-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-grand-lake-farmers-market-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064519Z
 DTSTART:20261205T170000Z
 DTEND:20261205T220000Z
 SUMMARY:Grand Lake Farmers Market
@@ -223,7 +223,7 @@ URL:https://weekendscout.app/e/oakland/grand-lake-farmers-market-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-lake-merritt-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064519Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 TRANSP:TRANSPARENT
@@ -236,7 +236,7 @@ URL:https://weekendscout.app/e/oakland/lake-merritt-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-lake-merritt-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064519Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 TRANSP:TRANSPARENT
@@ -249,7 +249,7 @@ URL:https://weekendscout.app/e/oakland/lake-merritt-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:oakland-lake-merritt-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261203T052957Z
+DTSTAMP:20261203T064519Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT
