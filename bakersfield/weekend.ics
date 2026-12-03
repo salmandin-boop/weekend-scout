@@ -8,72 +8,122 @@ X-WR-CALDESC:Hand-checked weekend picks in Bakersfield, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:bakersfield-becky-robinson-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T023149Z
-DTSTART:20261128T040000Z
-DTEND:20261128T060000Z
-SUMMARY:Becky Robinson's: Holiday Spectacular
-LOCATION:The Bakersfield Fox Theater\, 2001 H St\, Bakersfield\, CA 93301
-DESCRIPTION:A holiday-themed stand-up show from the comedian behind the vi
- ral character videos\, in the restored 1930 theater. Doors open at 7 p.m. 
- Tickets. Details: https://weekendscout.app/e/bakersfield/becky-robinson-20
- 26-11/
-URL:https://weekendscout.app/e/bakersfield/becky-robinson-2026-11/
+UID:bakersfield-bmoa-first-friday-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T025946Z
+DTSTART:20261204T190000Z
+DTEND:20261205T040000Z
+SUMMARY:First Friday: Free Admission at BMoA
+LOCATION:Bakersfield Museum of Art\, 1930 R St\, Bakersfield\, CA 93301
+DESCRIPTION:The Bakersfield Museum of Art is free all day on First Friday 
+ and stays open late\, until 8 p.m. Free. Details: https://weekendscout.app
+ /e/bakersfield/bmoa-first-friday-2026-12/
+URL:https://weekendscout.app/e/bakersfield/bmoa-first-friday-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:bakersfield-bakersfield-condors-vs-abbotsford-canucks-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T023149Z
-DTSTART:20261129T030000Z
-DTEND:20261129T050000Z
-SUMMARY:Bakersfield Condors vs. Abbotsford Canucks
+UID:bakersfield-bso-home-for-the-holidays-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T025946Z
+DTSTART:20261205T023000Z
+DTEND:20261205T043000Z
+SUMMARY:Bakersfield Symphony: Home for the Holidays
+LOCATION:Dignity Health Theater\, 1001 Truxtun Ave\, Bakersfield\, CA 9330
+ 1
+DESCRIPTION:The symphony's family holiday concert with the Bakersfield Col
+ lege choirs\, the Bakersfield Master Chorale and The Children's Voice Stud
+ io. Doors open at 5:30 p.m. $41.20–$66.95 · kids 12 & under $25.75. Det
+ ails: https://weekendscout.app/e/bakersfield/bso-home-for-the-holidays-202
+ 6-12/
+URL:https://weekendscout.app/e/bakersfield/bso-home-for-the-holidays-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:bakersfield-holidaylights-at-calm-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T025946Z
+DTSTART:20261205T013000Z
+DTEND:20261205T060000Z
+SUMMARY:HolidayLights at CALM
+LOCATION:California Living Museum (CALM)\, 10500 Alfred Harrell Hwy\, Bake
+ rsfield\, CA 93306
+DESCRIPTION:CALM's 24th annual walk-through light show\, with Santa visits
+ \, the Candy Cane Express and a craft area included. Buy timed tickets ahe
+ ad online for Friday and Saturday. $19 adults · $16 kids 3–12. Details:
+  https://weekendscout.app/e/bakersfield/holidaylights-at-calm-2026-12/
+URL:https://weekendscout.app/e/bakersfield/holidaylights-at-calm-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:bakersfield-holidaylights-at-calm-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T025946Z
+DTSTART:20261206T013000Z
+DTEND:20261206T060000Z
+SUMMARY:HolidayLights at CALM
+LOCATION:California Living Museum (CALM)\, 10500 Alfred Harrell Hwy\, Bake
+ rsfield\, CA 93306
+DESCRIPTION:CALM's 24th annual walk-through light show\, with Santa visits
+ \, the Candy Cane Express and a craft area included. Buy timed tickets ahe
+ ad online for Friday and Saturday. $19 adults · $16 kids 3–12. Details:
+  https://weekendscout.app/e/bakersfield/holidaylights-at-calm-2026-12/
+URL:https://weekendscout.app/e/bakersfield/holidaylights-at-calm-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:bakersfield-holidaylights-at-calm-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T025946Z
+DTSTART:20261207T013000Z
+DTEND:20261207T050000Z
+SUMMARY:HolidayLights at CALM
+LOCATION:California Living Museum (CALM)\, 10500 Alfred Harrell Hwy\, Bake
+ rsfield\, CA 93306
+DESCRIPTION:CALM's 24th annual walk-through light show\, with Santa visits
+ \, the Candy Cane Express and a craft area included. Buy timed tickets ahe
+ ad online for Friday and Saturday. $19 adults · $16 kids 3–12. Details:
+  https://weekendscout.app/e/bakersfield/holidaylights-at-calm-2026-12/
+URL:https://weekendscout.app/e/bakersfield/holidaylights-at-calm-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:bakersfield-holiday-gnome-paint-party-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T025946Z
+DTSTART:20261205T210000Z
+DTEND:20261205T223000Z
+SUMMARY:"Holiday Gnome" Paint Party
+LOCATION:Corks & Strokes Studio\, 2623 F St\, Suite M\, Bakersfield\, CA 9
+ 3301
+DESCRIPTION:A guided 90-minute painting class where you take home a holida
+ y gnome canvas. The studio is upstairs with no elevator\; the entrance is 
+ behind the building. $35. Details: https://weekendscout.app/e/bakersfield/
+ holiday-gnome-paint-party-2026-12/
+URL:https://weekendscout.app/e/bakersfield/holiday-gnome-paint-party-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:bakersfield-talib-kweli-nile-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T025946Z
+DTSTART:20261206T040000Z
+DTEND:20261206T060000Z
+SUMMARY:Talib Kweli: One Night Only in Bakersfield
+LOCATION:Nile Theater\, 1721 19th St\, Bakersfield\, CA 93301
+DESCRIPTION:The Brooklyn rapper plays the downtown Nile Theater on Saturda
+ y night. Tickets. Details: https://weekendscout.app/e/bakersfield/talib-kw
+ eli-nile-2026-12/
+URL:https://weekendscout.app/e/bakersfield/talib-kweli-nile-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:bakersfield-bakersfield-condors-vs-ontario-reign-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T025946Z
+DTSTART:20261206T030000Z
+DTEND:20261206T050000Z
+SUMMARY:Bakersfield Condors vs. Ontario Reign
 LOCATION:Dignity Health Arena\, 1001 Truxtun Ave\, Bakersfield\, CA 93301
-DESCRIPTION:AHL hockey downtown on Saturday night. Tickets. Details: https
- ://weekendscout.app/e/bakersfield/bakersfield-condors-vs-abbotsford-canuck
- s-2026-11/
-URL:https://weekendscout.app/e/bakersfield/bakersfield-condors-vs-abbotsford-canucks-2026-11/
+DESCRIPTION:AHL hockey downtown as the Condors host Southern California ri
+ val Ontario on Saturday night. Tickets. Details: https://weekendscout.app/
+ e/bakersfield/bakersfield-condors-vs-ontario-reign-2026-12/
+URL:https://weekendscout.app/e/bakersfield/bakersfield-condors-vs-ontario-reign-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:bakersfield-holidaylights-at-calm-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T023149Z
-DTSTART:20261129T013000Z
-DTEND:20261129T060000Z
-SUMMARY:HolidayLights at CALM
-LOCATION:California Living Museum (CALM)\, 10500 Alfred Harrell Hwy\, Bake
- rsfield\, CA 93306
-DESCRIPTION:CALM's 24th annual walk-through light show opens Saturday\, wi
- th Santa visits\, the Candy Cane Express and a craft area included. Friday
-  and Saturday need timed tickets\; buy ahead online. $19 adults · $16 kid
- s 3–12. Details: https://weekendscout.app/e/bakersfield/holidaylights-at
- -calm-2026-11/
-URL:https://weekendscout.app/e/bakersfield/holidaylights-at-calm-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:bakersfield-holidaylights-at-calm-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T023149Z
-DTSTART:20261130T013000Z
-DTEND:20261130T050000Z
-SUMMARY:HolidayLights at CALM
-LOCATION:California Living Museum (CALM)\, 10500 Alfred Harrell Hwy\, Bake
- rsfield\, CA 93306
-DESCRIPTION:CALM's 24th annual walk-through light show opens Saturday\, wi
- th Santa visits\, the Candy Cane Express and a craft area included. Friday
-  and Saturday need timed tickets\; buy ahead online. $19 adults · $16 kid
- s 3–12. Details: https://weekendscout.app/e/bakersfield/holidaylights-at
- -calm-2026-11/
-URL:https://weekendscout.app/e/bakersfield/holidaylights-at-calm-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:bakersfield-small-business-saturday-in-downtown-bakersfield-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T023149Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-TRANSP:TRANSPARENT
-SUMMARY:Small Business Saturday in Downtown Bakersfield
-LOCATION:Downtown Bakersfield\, Downtown Bakersfield\, CA 93301
-DESCRIPTION:Shop downtown’s independent stores\, cafés and antique shop
- s on Small Business Saturday. Free to browse. Details: https://weekendscou
- t.app/e/bakersfield/small-business-saturday-in-downtown-bakersfield-2026-1
- 1/
-URL:https://weekendscout.app/e/bakersfield/small-business-saturday-in-downtown-bakersfield-2026-11/
+UID:bakersfield-gary-allan-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T025946Z
+DTSTART:20261207T030000Z
+DTEND:20261207T050000Z
+SUMMARY:Gary Allan
+LOCATION:The Bakersfield Fox Theater\, 2001 H St\, Bakersfield\, CA 93301
+DESCRIPTION:The country hitmaker behind "Right Where I Need to Be" and "Ev
+ ery Storm" plays the restored 1930 Fox on Sunday night. Tickets. Details: 
+ https://weekendscout.app/e/bakersfield/gary-allan-2026-12/
+URL:https://weekendscout.app/e/bakersfield/gary-allan-2026-12/
 END:VEVENT
 END:VCALENDAR

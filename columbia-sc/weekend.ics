@@ -8,171 +8,154 @@ X-WR-CALDESC:Hand-checked weekend picks in Columbia, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:columbia-sc-soda-city-market-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T023149Z
-DTSTART:20261128T140000Z
-DTEND:20261128T180000Z
+UID:columbia-sc-carolina-carillon-holiday-parade-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T025946Z
+DTSTART:20261205T150000Z
+DTEND:20261205T170000Z
+SUMMARY:Carolina Carillon Holiday Parade
+LOCATION:Downtown Columbia\, Sumter St & Laurel St to Senate St\, Columbia
+ \, SC 29201
+DESCRIPTION:Columbia's big holiday parade rolls through downtown toward th
+ e State House with marching bands\, dancers\, floats and Santa. This year'
+ s theme is "Light Up the Holidays\," and it goes on rain or shine. Free. D
+ etails: https://weekendscout.app/e/columbia-sc/carolina-carillon-holiday-p
+ arade-2026-12/
+URL:https://weekendscout.app/e/columbia-sc/carolina-carillon-holiday-parade-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:columbia-sc-pentatonix-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T025946Z
+DTSTART:20261206T000000Z
+DTEND:20261206T020000Z
+SUMMARY:Pentatonix: Christmas in the City Tour
+LOCATION:Colonial Life Arena\, 801 Lincoln St\, Columbia\, SC 29201
+DESCRIPTION:The Grammy-winning a cappella group brings its holiday tour to
+  Colonial Life Arena. Doors open at 6 p.m. Check ticket prices. Details: h
+ ttps://weekendscout.app/e/columbia-sc/pentatonix-2026-12/
+URL:https://weekendscout.app/e/columbia-sc/pentatonix-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:columbia-sc-steve-martin-martin-short-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T025946Z
+DTSTART:20261206T010000Z
+DTEND:20261206T030000Z
+SUMMARY:Steve Martin & Martin Short: The Best of
+LOCATION:Township Auditorium\, 1703 Taylor St\, Columbia\, SC 29201
+DESCRIPTION:The two comedy legends bring a greatest-hits night of stand-up
+ \, banjo and banter to the Township. $89.50–$279.50. Details: https://we
+ ekendscout.app/e/columbia-sc/steve-martin-martin-short-2026-12/
+URL:https://weekendscout.app/e/columbia-sc/steve-martin-martin-short-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:columbia-sc-fireflies-holiday-lights-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T025946Z
+DTSTART:20261204T230000Z
+DTEND:20261205T020000Z
+SUMMARY:Fireflies Holiday Lights
+LOCATION:Prisma Health Park (Segra Park)\, 1640 Freed St\, Columbia\, SC 2
+ 9201
+DESCRIPTION:Over 2 million lights fill the Columbia Fireflies' ballpark\, 
+ with a walk-through display on the field\, s'mores pits\, light tunnels an
+ d a kids' train. Kids 2 and under free\; last entry 8:30 p.m. $12 (Dec) ·
+  +$2 day-of. Details: https://weekendscout.app/e/columbia-sc/fireflies-hol
+ iday-lights-2026-12/
+URL:https://weekendscout.app/e/columbia-sc/fireflies-holiday-lights-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:columbia-sc-fireflies-holiday-lights-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T025946Z
+DTSTART:20261205T230000Z
+DTEND:20261206T020000Z
+SUMMARY:Fireflies Holiday Lights
+LOCATION:Prisma Health Park (Segra Park)\, 1640 Freed St\, Columbia\, SC 2
+ 9201
+DESCRIPTION:Over 2 million lights fill the Columbia Fireflies' ballpark\, 
+ with a walk-through display on the field\, s'mores pits\, light tunnels an
+ d a kids' train. Kids 2 and under free\; last entry 8:30 p.m. $12 (Dec) ·
+  +$2 day-of. Details: https://weekendscout.app/e/columbia-sc/fireflies-hol
+ iday-lights-2026-12/
+URL:https://weekendscout.app/e/columbia-sc/fireflies-holiday-lights-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:columbia-sc-fireflies-holiday-lights-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T025946Z
+DTSTART:20261206T230000Z
+DTEND:20261207T020000Z
+SUMMARY:Fireflies Holiday Lights
+LOCATION:Prisma Health Park (Segra Park)\, 1640 Freed St\, Columbia\, SC 2
+ 9201
+DESCRIPTION:Over 2 million lights fill the Columbia Fireflies' ballpark\, 
+ with a walk-through display on the field\, s'mores pits\, light tunnels an
+ d a kids' train. Kids 2 and under free\; last entry 8:30 p.m. $12 (Dec) ·
+  +$2 day-of. Details: https://weekendscout.app/e/columbia-sc/fireflies-hol
+ iday-lights-2026-12/
+URL:https://weekendscout.app/e/columbia-sc/fireflies-holiday-lights-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:columbia-sc-soda-city-market-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T025946Z
+DTSTART:20261205T140000Z
+DTEND:20261205T180000Z
 SUMMARY:Soda City Market
 LOCATION:Main Street\, 1500 Main St\, Columbia\, SC 29201
-DESCRIPTION:Columbia’s Saturday street market fills the 1300–1700 bloc
- ks of Main Street with farmers\, food stalls and local makers\, rain or sh
- ine. Street parking is free on Saturdays. Free to browse. Details: https:/
- /weekendscout.app/e/columbia-sc/soda-city-market-2026-11/
-URL:https://weekendscout.app/e/columbia-sc/soda-city-market-2026-11/
+DESCRIPTION:Columbia's Saturday street market fills the 1300–1500 blocks
+  of Main Street with farmers\, food stalls and local makers\, rain or shin
+ e. Leashed dogs are welcome. Free to browse. Details: https://weekendscout
+ .app/e/columbia-sc/soda-city-market-2026-12/
+URL:https://weekendscout.app/e/columbia-sc/soda-city-market-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:columbia-sc-the-nutcracker-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T023149Z
-DTSTART:20261128T003000Z
-DTEND:20261128T023000Z
-SUMMARY:The Nutcracker
-LOCATION:Township Auditorium\, 1703 Taylor St\, Columbia\, SC 29201
-DESCRIPTION:Ann Brodie’s Carolina Ballet stages the holiday classic\, pr
- esented by the Carolina Music Festival Association\, with a Friday evening
-  show and a Sunday matinee. Tickets. Details: https://weekendscout.app/e/c
- olumbia-sc/the-nutcracker-2026-11/
-URL:https://weekendscout.app/e/columbia-sc/the-nutcracker-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:columbia-sc-the-nutcracker-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T023149Z
-DTSTART:20261129T200000Z
-DTEND:20261129T220000Z
-SUMMARY:The Nutcracker
-LOCATION:Township Auditorium\, 1703 Taylor St\, Columbia\, SC 29201
-DESCRIPTION:Ann Brodie’s Carolina Ballet stages the holiday classic\, pr
- esented by the Carolina Music Festival Association\, with a Friday evening
-  show and a Sunday matinee. Tickets. Details: https://weekendscout.app/e/c
- olumbia-sc/the-nutcracker-2026-11/
-URL:https://weekendscout.app/e/columbia-sc/the-nutcracker-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:columbia-sc-powher-player-classic-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T023149Z
-DTSTART:20261128T193000Z
-DTEND:20261128T213000Z
-SUMMARY:PowHER Player Classic
+UID:columbia-sc-gamecocks-wbb-oklahoma-state-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T025946Z
+DTSTART:20261206T210000Z
+DTEND:20261206T230000Z
+SUMMARY:South Carolina vs. Oklahoma State (women's basketball)
 LOCATION:Colonial Life Arena\, 801 Lincoln St\, Columbia\, SC 29201
-DESCRIPTION:South Carolina hosts the first PowHER Player Classic with NC C
- entral\, Alabama A&M and Tennessee State. The Gamecocks play Tennessee Sta
- te Saturday at 2:30 p.m. after the NC Central–Alabama A&M game\; the con
- solation and title games are Sunday. Tickets. Details: https://weekendscou
- t.app/e/columbia-sc/powher-player-classic-2026-11/
-URL:https://weekendscout.app/e/columbia-sc/powher-player-classic-2026-11/
+DESCRIPTION:The Gamecocks host Oklahoma State in a nonconference game Sund
+ ay afternoon at Colonial Life Arena. Check ticket prices. Details: https:/
+ /weekendscout.app/e/columbia-sc/gamecocks-wbb-oklahoma-state-2026-12/
+URL:https://weekendscout.app/e/columbia-sc/gamecocks-wbb-oklahoma-state-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:columbia-sc-powher-player-classic-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T023149Z
-DTSTART:20261129T170000Z
-DTEND:20261129T190000Z
-SUMMARY:PowHER Player Classic
-LOCATION:Colonial Life Arena\, 801 Lincoln St\, Columbia\, SC 29201
-DESCRIPTION:South Carolina hosts the first PowHER Player Classic with NC C
- entral\, Alabama A&M and Tennessee State. The Gamecocks play Tennessee Sta
- te Saturday at 2:30 p.m. after the NC Central–Alabama A&M game\; the con
- solation and title games are Sunday. Tickets. Details: https://weekendscou
- t.app/e/columbia-sc/powher-player-classic-2026-11/
-URL:https://weekendscout.app/e/columbia-sc/powher-player-classic-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:columbia-sc-powher-player-classic-2026-11-sun-1@weekendscout.app
-DTSTAMP:20261203T023149Z
-DTSTART:20261129T193000Z
-DTEND:20261129T213000Z
-SUMMARY:PowHER Player Classic
-LOCATION:Colonial Life Arena\, 801 Lincoln St\, Columbia\, SC 29201
-DESCRIPTION:South Carolina hosts the first PowHER Player Classic with NC C
- entral\, Alabama A&M and Tennessee State. The Gamecocks play Tennessee Sta
- te Saturday at 2:30 p.m. after the NC Central–Alabama A&M game\; the con
- solation and title games are Sunday. Tickets. Details: https://weekendscou
- t.app/e/columbia-sc/powher-player-classic-2026-11/
-URL:https://weekendscout.app/e/columbia-sc/powher-player-classic-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:columbia-sc-fireflies-holiday-lights-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T023149Z
-DTSTART:20261127T230000Z
-DTEND:20261128T020000Z
-SUMMARY:Fireflies Holiday Lights
-LOCATION:Prisma Health Park (Segra Park)\, 1640 Freed St\, Columbia\, SC 2
- 9201
-DESCRIPTION:About 2 million lights fill the Columbia Fireflies’ ballpark
- \, with a walk-through display on the field\, s’mores pits\, light tunne
- ls and a kids’ train. Kids 2 and under free\; last entry 8:30 p.m. $10 (
- Nov) · +$2 day-of. Details: https://weekendscout.app/e/columbia-sc/firefl
- ies-holiday-lights-2026-11/
-URL:https://weekendscout.app/e/columbia-sc/fireflies-holiday-lights-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:columbia-sc-fireflies-holiday-lights-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T023149Z
-DTSTART:20261128T230000Z
-DTEND:20261129T020000Z
-SUMMARY:Fireflies Holiday Lights
-LOCATION:Prisma Health Park (Segra Park)\, 1640 Freed St\, Columbia\, SC 2
- 9201
-DESCRIPTION:About 2 million lights fill the Columbia Fireflies’ ballpark
- \, with a walk-through display on the field\, s’mores pits\, light tunne
- ls and a kids’ train. Kids 2 and under free\; last entry 8:30 p.m. $10 (
- Nov) · +$2 day-of. Details: https://weekendscout.app/e/columbia-sc/firefl
- ies-holiday-lights-2026-11/
-URL:https://weekendscout.app/e/columbia-sc/fireflies-holiday-lights-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:columbia-sc-fireflies-holiday-lights-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T023149Z
-DTSTART:20261129T230000Z
-DTEND:20261130T020000Z
-SUMMARY:Fireflies Holiday Lights
-LOCATION:Prisma Health Park (Segra Park)\, 1640 Freed St\, Columbia\, SC 2
- 9201
-DESCRIPTION:About 2 million lights fill the Columbia Fireflies’ ballpark
- \, with a walk-through display on the field\, s’mores pits\, light tunne
- ls and a kids’ train. Kids 2 and under free\; last entry 8:30 p.m. $10 (
- Nov) · +$2 day-of. Details: https://weekendscout.app/e/columbia-sc/firefl
- ies-holiday-lights-2026-11/
-URL:https://weekendscout.app/e/columbia-sc/fireflies-holiday-lights-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:columbia-sc-sc-state-museum-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T023149Z
-DTSTART:20261127T150000Z
-DTEND:20261127T220000Z
+UID:columbia-sc-sc-state-museum-santa-saturday-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T025946Z
+DTSTART:20261204T150000Z
+DTEND:20261204T220000Z
 SUMMARY:South Carolina State Museum: Santa Saturday
 LOCATION:South Carolina State Museum\, 301 Gervais St\, Columbia\, SC 2920
  1
-DESCRIPTION:Four floors of science\, history and art\, open all holiday we
- ekend. Santa visits Saturday from 11 a.m. to 3 p.m. with holiday shows\, i
- ncluded with admission. $13 adults · $10 kids 3–12. Details: https://we
- ekendscout.app/e/columbia-sc/sc-state-museum-2026-11/
-URL:https://weekendscout.app/e/columbia-sc/sc-state-museum-2026-11/
+DESCRIPTION:Four floors of science\, history and art\, open all weekend. S
+ anta visits Saturday from 11 a.m. to 3 p.m.\, included with admission\; ki
+ ds 2 and under free. $13 adults · $10 kids 3–12. Details: https://weeke
+ ndscout.app/e/columbia-sc/sc-state-museum-santa-saturday-2026-12/
+URL:https://weekendscout.app/e/columbia-sc/sc-state-museum-santa-saturday-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:columbia-sc-sc-state-museum-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T023149Z
-DTSTART:20261128T150000Z
-DTEND:20261128T220000Z
+UID:columbia-sc-sc-state-museum-santa-saturday-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T025946Z
+DTSTART:20261205T150000Z
+DTEND:20261205T220000Z
 SUMMARY:South Carolina State Museum: Santa Saturday
 LOCATION:South Carolina State Museum\, 301 Gervais St\, Columbia\, SC 2920
  1
-DESCRIPTION:Four floors of science\, history and art\, open all holiday we
- ekend. Santa visits Saturday from 11 a.m. to 3 p.m. with holiday shows\, i
- ncluded with admission. $13 adults · $10 kids 3–12. Details: https://we
- ekendscout.app/e/columbia-sc/sc-state-museum-2026-11/
-URL:https://weekendscout.app/e/columbia-sc/sc-state-museum-2026-11/
+DESCRIPTION:Four floors of science\, history and art\, open all weekend. S
+ anta visits Saturday from 11 a.m. to 3 p.m.\, included with admission\; ki
+ ds 2 and under free. $13 adults · $10 kids 3–12. Details: https://weeke
+ ndscout.app/e/columbia-sc/sc-state-museum-santa-saturday-2026-12/
+URL:https://weekendscout.app/e/columbia-sc/sc-state-museum-santa-saturday-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:columbia-sc-sc-state-museum-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T023149Z
-DTSTART:20261129T170000Z
-DTEND:20261129T220000Z
+UID:columbia-sc-sc-state-museum-santa-saturday-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T025946Z
+DTSTART:20261206T170000Z
+DTEND:20261206T220000Z
 SUMMARY:South Carolina State Museum: Santa Saturday
 LOCATION:South Carolina State Museum\, 301 Gervais St\, Columbia\, SC 2920
  1
-DESCRIPTION:Four floors of science\, history and art\, open all holiday we
- ekend. Santa visits Saturday from 11 a.m. to 3 p.m. with holiday shows\, i
- ncluded with admission. $13 adults · $10 kids 3–12. Details: https://we
- ekendscout.app/e/columbia-sc/sc-state-museum-2026-11/
-URL:https://weekendscout.app/e/columbia-sc/sc-state-museum-2026-11/
+DESCRIPTION:Four floors of science\, history and art\, open all weekend. S
+ anta visits Saturday from 11 a.m. to 3 p.m.\, included with admission\; ki
+ ds 2 and under free. $13 adults · $10 kids 3–12. Details: https://weeke
+ ndscout.app/e/columbia-sc/sc-state-museum-santa-saturday-2026-12/
+URL:https://weekendscout.app/e/columbia-sc/sc-state-museum-santa-saturday-2026-12/
 END:VEVENT
 END:VCALENDAR

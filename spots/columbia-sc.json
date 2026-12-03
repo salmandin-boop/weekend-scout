@@ -1,0 +1,42 @@
+{
+ "city": "columbia-sc",
+ "updated": "2026-12-02",
+ "source": "OpenTable listings and Michelin Guide (Motor Supply), Wanderlog/Google ratings for Bourbon and Lula Drake, SC State Museum official site (Dec 2026)",
+ "spots": [
+  {
+   "name": "Motor Supply Company Bistro",
+   "kind": "dinner",
+   "cuisine": "Contemporary Southern",
+   "area": "The Vista",
+   "lat": 33.99983,
+   "lon": -81.03731
+  },
+  {
+   "name": "Bourbon",
+   "kind": "dinner",
+   "cuisine": "Cajun & Creole, whiskey bar",
+   "area": "Main Street",
+   "lat": 34.00186,
+   "lon": -81.03362
+  },
+  {
+   "name": "Lula Drake Wine Parlour",
+   "kind": "drinks",
+   "cuisine": "Wine bar",
+   "area": "Main Street",
+   "lat": 34.00741,
+   "lon": -81.0365
+  },
+  {
+   "name": "South Carolina State Museum",
+   "kind": "always",
+   "cuisine": "",
+   "area": "The Vista",
+   "lat": 33.99906,
+   "lon": -81.04808,
+   "price": "$13 adults · $10 kids 3–12",
+   "blurb": "Four floors of science, history and art, plus a planetarium and 4D theater",
+   "blurbEs": "Cuatro pisos de ciencia, historia y arte, con planetario y cine 4D"
+  }
+ ]
+}

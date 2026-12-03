@@ -1,0 +1,18 @@
+{
+ "city": "el-paso",
+ "updated": "2026-12-02",
+ "source": "Partial: only one evergreen pick (San Jacinto Plaza, coordinates from tools/venues.json); restaurant/bar picks not researched because the web search budget ran out",
+ "spots": [
+  {
+   "name": "San Jacinto Plaza",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Downtown",
+   "lat": 31.759,
+   "lon": -106.489,
+   "price": "Free",
+   "blurb": "Downtown’s central plaza, home to the WinterFest tree through Jan. 3",
+   "blurbEs": "La plaza central del centro, donde está el árbol de WinterFest hasta el 3 de enero"
+  }
+ ]
+}

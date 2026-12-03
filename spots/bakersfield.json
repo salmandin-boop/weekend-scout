@@ -1,0 +1,42 @@
+{
+ "city": "bakersfield",
+ "updated": "2026-12-02",
+ "source": "Fodor's Bakersfield restaurant picks and Visit Bakersfield listings (Dec 2026); BMoA hours from bmoa.org",
+ "spots": [
+  {
+   "name": "The Mark",
+   "kind": "dinner",
+   "cuisine": "Seafood, steaks & pasta",
+   "area": "Downtown Arts District",
+   "lat": 35.375984,
+   "lon": -119.020897
+  },
+  {
+   "name": "Wool Growers Restaurant",
+   "kind": "dinner",
+   "cuisine": "Basque, family style",
+   "area": "East 19th St",
+   "lat": 35.375168,
+   "lon": -118.994449
+  },
+  {
+   "name": "Brimstone at The Padre Hotel",
+   "kind": "drinks",
+   "cuisine": "Whiskey & cocktails",
+   "area": "Downtown",
+   "lat": 35.3754,
+   "lon": -119.0217
+  },
+  {
+   "name": "Bakersfield Museum of Art",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Downtown",
+   "lat": 35.377,
+   "lon": -119.009,
+   "price": "$12 adults · free 5 & under",
+   "blurb": "Regional art museum with rotating exhibitions, open Wednesday to Sunday 11 a.m.–5 p.m.; free on First Fridays",
+   "blurbEs": "Museo de arte regional con exposiciones temporales, abierto de miércoles a domingo de 11 a.m. a 5 p.m.; gratis los First Fridays"
+  }
+ ]
+}
