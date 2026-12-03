@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:lexington-lil-wayne-rupp-arena-2026-12-04-fri-0@weekendscout.app
-DTSTAMP:20261203T073421Z
+DTSTAMP:20261203T071917Z
 DTSTART:20261205T013000Z
 DTEND:20261205T033000Z
 SUMMARY:Lil Wayne: 20 Years of Carter Classics
@@ -21,7 +21,7 @@ URL:https://weekendscout.app/e/lexington/lil-wayne-rupp-arena-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
 UID:lexington-kentucky-wildcats-vs-appalachian-state-2026-12-05-sat-0@weekendscout.app
-DTSTAMP:20261203T073421Z
+DTSTAMP:20261203T071917Z
 DTSTART:20261205T180000Z
 DTEND:20261205T200000Z
 SUMMARY:Kentucky Wildcats vs. Appalachian State
@@ -33,7 +33,7 @@ URL:https://weekendscout.app/e/lexington/kentucky-wildcats-vs-appalachian-state-
 END:VEVENT
 BEGIN:VEVENT
 UID:lexington-best-christmas-pageant-ever-lct-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261203T073421Z
+DTSTAMP:20261203T071917Z
 DTSTART:20261205T190000Z
 DTEND:20261205T210000Z
 SUMMARY:The Best Christmas Pageant Ever: The Musical
@@ -47,7 +47,7 @@ URL:https://weekendscout.app/e/lexington/best-christmas-pageant-ever-lct-2026-12
 END:VEVENT
 BEGIN:VEVENT
 UID:lexington-best-christmas-pageant-ever-lct-2026-12-sat-1@weekendscout.app
-DTSTAMP:20261203T073421Z
+DTSTAMP:20261203T071917Z
 DTSTART:20261206T000000Z
 DTEND:20261206T020000Z
 SUMMARY:The Best Christmas Pageant Ever: The Musical
@@ -61,7 +61,7 @@ URL:https://weekendscout.app/e/lexington/best-christmas-pageant-ever-lct-2026-12
 END:VEVENT
 BEGIN:VEVENT
 UID:lexington-best-christmas-pageant-ever-lct-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261203T073421Z
+DTSTAMP:20261203T071917Z
 DTSTART:20261206T190000Z
 DTEND:20261206T210000Z
 SUMMARY:The Best Christmas Pageant Ever: The Musical
@@ -75,7 +75,7 @@ URL:https://weekendscout.app/e/lexington/best-christmas-pageant-ever-lct-2026-12
 END:VEVENT
 BEGIN:VEVENT
 UID:lexington-drew-lynch-comedy-off-broadway-2026-12-04-fri-0@weekendscout.app
-DTSTAMP:20261203T073421Z
+DTSTAMP:20261203T071917Z
 DTSTART:20261205T023000Z
 DTEND:20261205T043000Z
 SUMMARY:Drew Lynch
@@ -88,7 +88,7 @@ URL:https://weekendscout.app/e/lexington/drew-lynch-comedy-off-broadway-2026-12-
 END:VEVENT
 BEGIN:VEVENT
 UID:lexington-lexington-holiday-parade-2026-12-06-sun-0@weekendscout.app
-DTSTAMP:20261203T073421Z
+DTSTAMP:20261203T071917Z
 DTSTART:20261206T200000Z
 DTEND:20261207T000000Z
 SUMMARY:Lexington Holiday Parade & Lighting
@@ -102,7 +102,7 @@ URL:https://weekendscout.app/e/lexington/lexington-holiday-parade-2026-12-06/
 END:VEVENT
 BEGIN:VEVENT
 UID:lexington-southern-lights-kentucky-horse-park-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261203T073421Z
+DTSTAMP:20261203T071917Z
 DTSTART:20261204T223000Z
 DTEND:20261205T030000Z
 SUMMARY:Southern Lights Holiday Festival
@@ -116,7 +116,7 @@ URL:https://weekendscout.app/e/lexington/southern-lights-kentucky-horse-park-202
 END:VEVENT
 BEGIN:VEVENT
 UID:lexington-southern-lights-kentucky-horse-park-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261203T073421Z
+DTSTAMP:20261203T071917Z
 DTSTART:20261205T223000Z
 DTEND:20261206T030000Z
 SUMMARY:Southern Lights Holiday Festival
@@ -130,7 +130,7 @@ URL:https://weekendscout.app/e/lexington/southern-lights-kentucky-horse-park-202
 END:VEVENT
 BEGIN:VEVENT
 UID:lexington-southern-lights-kentucky-horse-park-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261203T073421Z
+DTSTAMP:20261203T071917Z
 DTSTART:20261206T223000Z
 DTEND:20261207T030000Z
 SUMMARY:Southern Lights Holiday Festival
@@ -144,7 +144,7 @@ URL:https://weekendscout.app/e/lexington/southern-lights-kentucky-horse-park-202
 END:VEVENT
 BEGIN:VEVENT
 UID:lexington-holly-day-market-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261203T073421Z
+DTSTAMP:20261203T071917Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 TRANSP:TRANSPARENT
@@ -157,7 +157,7 @@ URL:https://weekendscout.app/e/lexington/holly-day-market-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:lexington-holly-day-market-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261203T073421Z
+DTSTAMP:20261203T071917Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 TRANSP:TRANSPARENT
@@ -170,7 +170,7 @@ URL:https://weekendscout.app/e/lexington/holly-day-market-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:lexington-holly-day-market-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261203T073421Z
+DTSTAMP:20261203T071917Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT
@@ -183,7 +183,7 @@ URL:https://weekendscout.app/e/lexington/holly-day-market-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:lexington-arboretum-lexington-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261203T073421Z
+DTSTAMP:20261203T071917Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 TRANSP:TRANSPARENT
@@ -196,7 +196,7 @@ URL:https://weekendscout.app/e/lexington/arboretum-lexington-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:lexington-arboretum-lexington-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261203T073421Z
+DTSTAMP:20261203T071917Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 TRANSP:TRANSPARENT
@@ -209,7 +209,7 @@ URL:https://weekendscout.app/e/lexington/arboretum-lexington-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:lexington-arboretum-lexington-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261203T073421Z
+DTSTAMP:20261203T071917Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT

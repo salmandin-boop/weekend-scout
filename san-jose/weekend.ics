@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:san-jose-christmas-in-the-park-fri-0@weekendscout.app
-DTSTAMP:20261203T073421Z
+DTSTAMP:20261203T071917Z
 DTSTART:20261204T200000Z
 DTEND:20261205T060000Z
 SUMMARY:Christmas in the Park
@@ -22,7 +22,7 @@ URL:https://weekendscout.app/e/san-jose/christmas-in-the-park/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-jose-christmas-in-the-park-sat-0@weekendscout.app
-DTSTAMP:20261203T073421Z
+DTSTAMP:20261203T071917Z
 DTSTART:20261205T200000Z
 DTEND:20261206T060000Z
 SUMMARY:Christmas in the Park
@@ -35,7 +35,7 @@ URL:https://weekendscout.app/e/san-jose/christmas-in-the-park/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-jose-christmas-in-the-park-sun-0@weekendscout.app
-DTSTAMP:20261203T073421Z
+DTSTAMP:20261203T071917Z
 DTSTART:20261206T200000Z
 DTEND:20261207T060000Z
 SUMMARY:Christmas in the Park
@@ -48,7 +48,7 @@ URL:https://weekendscout.app/e/san-jose/christmas-in-the-park/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-jose-san-jose-holiday-lights-fri-0@weekendscout.app
-DTSTAMP:20261203T073421Z
+DTSTAMP:20261203T071917Z
 DTSTART:20261205T003000Z
 DTEND:20261205T063000Z
 SUMMARY:San Jose Holiday Lights
@@ -61,7 +61,7 @@ URL:https://weekendscout.app/e/san-jose/san-jose-holiday-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-jose-san-jose-holiday-lights-sat-0@weekendscout.app
-DTSTAMP:20261203T073421Z
+DTSTAMP:20261203T071917Z
 DTSTART:20261206T003000Z
 DTEND:20261206T063000Z
 SUMMARY:San Jose Holiday Lights
@@ -74,7 +74,7 @@ URL:https://weekendscout.app/e/san-jose/san-jose-holiday-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-jose-san-jose-holiday-lights-sun-0@weekendscout.app
-DTSTAMP:20261203T073421Z
+DTSTAMP:20261203T071917Z
 DTSTART:20261207T003000Z
 DTEND:20261207T063000Z
 SUMMARY:San Jose Holiday Lights
@@ -87,7 +87,7 @@ URL:https://weekendscout.app/e/san-jose/san-jose-holiday-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-jose-sjma-first-fridays-dec-fri-0@weekendscout.app
-DTSTAMP:20261203T073421Z
+DTSTAMP:20261203T071917Z
 DTSTART:20261205T020000Z
 DTEND:20261205T050000Z
 SUMMARY:First Fridays at SJMA
@@ -100,7 +100,7 @@ URL:https://weekendscout.app/e/san-jose/sjma-first-fridays-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-jose-south-first-fridays-art-walk-fri-0@weekendscout.app
-DTSTAMP:20261203T073421Z
+DTSTAMP:20261203T071917Z
 DTSTART:20261205T010000Z
 DTEND:20261205T050000Z
 SUMMARY:South First Fridays Art Walk
@@ -113,7 +113,7 @@ URL:https://weekendscout.app/e/san-jose/south-first-fridays-art-walk/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-jose-polar-play-days-tech-fri-0@weekendscout.app
-DTSTAMP:20261203T073421Z
+DTSTAMP:20261203T071917Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 TRANSP:TRANSPARENT
@@ -128,7 +128,7 @@ URL:https://weekendscout.app/e/san-jose/polar-play-days-tech/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-jose-polar-play-days-tech-sat-0@weekendscout.app
-DTSTAMP:20261203T073421Z
+DTSTAMP:20261203T071917Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 TRANSP:TRANSPARENT
@@ -143,7 +143,7 @@ URL:https://weekendscout.app/e/san-jose/polar-play-days-tech/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-jose-polar-play-days-tech-sun-0@weekendscout.app
-DTSTAMP:20261203T073421Z
+DTSTAMP:20261203T071917Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT
@@ -158,7 +158,7 @@ URL:https://weekendscout.app/e/san-jose/polar-play-days-tech/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-jose-barracuda-vs-texas-stars-fri-0@weekendscout.app
-DTSTAMP:20261203T073421Z
+DTSTAMP:20261203T071917Z
 DTSTART:20261205T030000Z
 DTEND:20261205T050000Z
 SUMMARY:San Jose Barracuda vs. Texas Stars
@@ -170,7 +170,7 @@ URL:https://weekendscout.app/e/san-jose/barracuda-vs-texas-stars/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-jose-barracuda-vs-texas-stars-sat-0@weekendscout.app
-DTSTAMP:20261203T073421Z
+DTSTAMP:20261203T071917Z
 DTSTART:20261206T020000Z
 DTEND:20261206T040000Z
 SUMMARY:San Jose Barracuda vs. Texas Stars

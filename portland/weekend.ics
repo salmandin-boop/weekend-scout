@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:portland-portland-public-menorah-fri-0@weekendscout.app
-DTSTAMP:20261203T073421Z
+DTSTAMP:20261203T071917Z
 DTSTART:20261205T000000Z
 DTEND:20261205T023000Z
 SUMMARY:Portland's Public Menorah at The Square
@@ -22,7 +22,7 @@ URL:https://weekendscout.app/e/portland/portland-public-menorah/
 END:VEVENT
 BEGIN:VEVENT
 UID:portland-portland-public-menorah-sat-0@weekendscout.app
-DTSTAMP:20261203T073421Z
+DTSTAMP:20261203T071917Z
 DTSTART:20261206T000000Z
 DTEND:20261206T023000Z
 SUMMARY:Portland's Public Menorah at The Square
@@ -35,7 +35,7 @@ URL:https://weekendscout.app/e/portland/portland-public-menorah/
 END:VEVENT
 BEGIN:VEVENT
 UID:portland-portland-public-menorah-sun-0@weekendscout.app
-DTSTAMP:20261203T073421Z
+DTSTAMP:20261203T071917Z
 DTSTART:20261207T000000Z
 DTEND:20261207T020000Z
 SUMMARY:Portland's Public Menorah at The Square
@@ -48,7 +48,7 @@ URL:https://weekendscout.app/e/portland/portland-public-menorah/
 END:VEVENT
 BEGIN:VEVENT
 UID:portland-holiday-performances-square-sat-sat-0@weekendscout.app
-DTSTAMP:20261203T073421Z
+DTSTAMP:20261203T071917Z
 DTSTART:20261205T200000Z
 DTEND:20261205T210000Z
 SUMMARY:Holiday Performances at The Square
@@ -60,7 +60,7 @@ URL:https://weekendscout.app/e/portland/holiday-performances-square-sat/
 END:VEVENT
 BEGIN:VEVENT
 UID:portland-holiday-performances-square-sat-sat-1@weekendscout.app
-DTSTAMP:20261203T073421Z
+DTSTAMP:20261203T071917Z
 DTSTART:20261206T010000Z
 DTEND:20261206T020000Z
 SUMMARY:Holiday Performances at The Square
@@ -72,7 +72,7 @@ URL:https://weekendscout.app/e/portland/holiday-performances-square-sat/
 END:VEVENT
 BEGIN:VEVENT
 UID:portland-winterhawks-royals-fri-0@weekendscout.app
-DTSTAMP:20261203T073421Z
+DTSTAMP:20261203T071917Z
 DTSTART:20261205T030000Z
 DTEND:20261205T050000Z
 SUMMARY:Winterhawks vs. Victoria Royals
@@ -85,7 +85,7 @@ URL:https://weekendscout.app/e/portland/winterhawks-royals/
 END:VEVENT
 BEGIN:VEVENT
 UID:portland-winterhawks-royals-sat-0@weekendscout.app
-DTSTAMP:20261203T073421Z
+DTSTAMP:20261203T071917Z
 DTSTART:20261206T020000Z
 DTEND:20261206T040000Z
 SUMMARY:Winterhawks vs. Victoria Royals
@@ -98,7 +98,7 @@ URL:https://weekendscout.app/e/portland/winterhawks-royals/
 END:VEVENT
 BEGIN:VEVENT
 UID:portland-oregon-zoo-zoolights-fri-0@weekendscout.app
-DTSTAMP:20261203T073421Z
+DTSTAMP:20261203T071917Z
 DTSTART:20261205T003000Z
 DTEND:20261205T063000Z
 SUMMARY:ZooLights
@@ -111,7 +111,7 @@ URL:https://weekendscout.app/e/portland/oregon-zoo-zoolights/
 END:VEVENT
 BEGIN:VEVENT
 UID:portland-oregon-zoo-zoolights-sat-0@weekendscout.app
-DTSTAMP:20261203T073421Z
+DTSTAMP:20261203T071917Z
 DTSTART:20261206T003000Z
 DTEND:20261206T063000Z
 SUMMARY:ZooLights
@@ -124,7 +124,7 @@ URL:https://weekendscout.app/e/portland/oregon-zoo-zoolights/
 END:VEVENT
 BEGIN:VEVENT
 UID:portland-oregon-zoo-zoolights-sun-0@weekendscout.app
-DTSTAMP:20261203T073421Z
+DTSTAMP:20261203T071917Z
 DTSTART:20261207T003000Z
 DTEND:20261207T053000Z
 SUMMARY:ZooLights
@@ -137,7 +137,7 @@ URL:https://weekendscout.app/e/portland/oregon-zoo-zoolights/
 END:VEVENT
 BEGIN:VEVENT
 UID:portland-grotto-christmas-festival-of-lights-fri-0@weekendscout.app
-DTSTAMP:20261203T073421Z
+DTSTAMP:20261203T071917Z
 DTSTART:20261205T010000Z
 DTEND:20261205T053000Z
 SUMMARY:Christmas Festival of Lights
@@ -151,7 +151,7 @@ URL:https://weekendscout.app/e/portland/grotto-christmas-festival-of-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:portland-grotto-christmas-festival-of-lights-sat-0@weekendscout.app
-DTSTAMP:20261203T073421Z
+DTSTAMP:20261203T071917Z
 DTSTART:20261206T010000Z
 DTEND:20261206T053000Z
 SUMMARY:Christmas Festival of Lights
@@ -165,7 +165,7 @@ URL:https://weekendscout.app/e/portland/grotto-christmas-festival-of-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:portland-grotto-christmas-festival-of-lights-sun-0@weekendscout.app
-DTSTAMP:20261203T073421Z
+DTSTAMP:20261203T071917Z
 DTSTART:20261207T010000Z
 DTEND:20261207T053000Z
 SUMMARY:Christmas Festival of Lights
@@ -179,7 +179,7 @@ URL:https://weekendscout.app/e/portland/grotto-christmas-festival-of-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:portland-pittock-home-for-the-holidays-fri-0@weekendscout.app
-DTSTAMP:20261203T073421Z
+DTSTAMP:20261203T071917Z
 DTSTART:20261204T170000Z
 DTEND:20261205T000000Z
 SUMMARY:Pittock Mansion: Home for the Holidays
@@ -193,7 +193,7 @@ URL:https://weekendscout.app/e/portland/pittock-home-for-the-holidays/
 END:VEVENT
 BEGIN:VEVENT
 UID:portland-pittock-home-for-the-holidays-sat-0@weekendscout.app
-DTSTAMP:20261203T073421Z
+DTSTAMP:20261203T071917Z
 DTSTART:20261205T170000Z
 DTEND:20261206T000000Z
 SUMMARY:Pittock Mansion: Home for the Holidays
@@ -207,7 +207,7 @@ URL:https://weekendscout.app/e/portland/pittock-home-for-the-holidays/
 END:VEVENT
 BEGIN:VEVENT
 UID:portland-pittock-home-for-the-holidays-sun-0@weekendscout.app
-DTSTAMP:20261203T073421Z
+DTSTAMP:20261203T071917Z
 DTSTART:20261206T170000Z
 DTEND:20261207T000000Z
 SUMMARY:Pittock Mansion: Home for the Holidays
@@ -221,7 +221,7 @@ URL:https://weekendscout.app/e/portland/pittock-home-for-the-holidays/
 END:VEVENT
 BEGIN:VEVENT
 UID:portland-pcs-little-shop-of-horrors-fri-0@weekendscout.app
-DTSTAMP:20261203T073421Z
+DTSTAMP:20261203T071917Z
 DTSTART:20261205T033000Z
 DTEND:20261205T053000Z
 SUMMARY:Little Shop of Horrors
@@ -235,7 +235,7 @@ URL:https://weekendscout.app/e/portland/pcs-little-shop-of-horrors/
 END:VEVENT
 BEGIN:VEVENT
 UID:portland-pcs-little-shop-of-horrors-sat-0@weekendscout.app
-DTSTAMP:20261203T073421Z
+DTSTAMP:20261203T071917Z
 DTSTART:20261205T220000Z
 DTEND:20261206T000000Z
 SUMMARY:Little Shop of Horrors
@@ -249,7 +249,7 @@ URL:https://weekendscout.app/e/portland/pcs-little-shop-of-horrors/
 END:VEVENT
 BEGIN:VEVENT
 UID:portland-pcs-little-shop-of-horrors-sat-1@weekendscout.app
-DTSTAMP:20261203T073421Z
+DTSTAMP:20261203T071917Z
 DTSTART:20261206T033000Z
 DTEND:20261206T053000Z
 SUMMARY:Little Shop of Horrors
@@ -263,7 +263,7 @@ URL:https://weekendscout.app/e/portland/pcs-little-shop-of-horrors/
 END:VEVENT
 BEGIN:VEVENT
 UID:portland-pcs-little-shop-of-horrors-sun-0@weekendscout.app
-DTSTAMP:20261203T073421Z
+DTSTAMP:20261203T071917Z
 DTSTART:20261206T220000Z
 DTEND:20261207T000000Z
 SUMMARY:Little Shop of Horrors
@@ -277,7 +277,7 @@ URL:https://weekendscout.app/e/portland/pcs-little-shop-of-horrors/
 END:VEVENT
 BEGIN:VEVENT
 UID:portland-pcs-little-shop-of-horrors-sun-1@weekendscout.app
-DTSTAMP:20261203T073421Z
+DTSTAMP:20261203T071917Z
 DTSTART:20261207T033000Z
 DTEND:20261207T053000Z
 SUMMARY:Little Shop of Horrors
@@ -291,7 +291,7 @@ URL:https://weekendscout.app/e/portland/pcs-little-shop-of-horrors/
 END:VEVENT
 BEGIN:VEVENT
 UID:portland-oregon-symphony-gospel-christmas-sat-0@weekendscout.app
-DTSTAMP:20261203T073421Z
+DTSTAMP:20261203T071917Z
 DTSTART:20261206T033000Z
 DTEND:20261206T053000Z
 SUMMARY:Oregon Symphony: Gospel Christmas
@@ -305,7 +305,7 @@ URL:https://weekendscout.app/e/portland/oregon-symphony-gospel-christmas/
 END:VEVENT
 BEGIN:VEVENT
 UID:portland-oregon-symphony-gospel-christmas-sun-0@weekendscout.app
-DTSTAMP:20261203T073421Z
+DTSTAMP:20261203T071917Z
 DTSTART:20261207T000000Z
 DTEND:20261207T020000Z
 SUMMARY:Oregon Symphony: Gospel Christmas
