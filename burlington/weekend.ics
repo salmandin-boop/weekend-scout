@@ -8,197 +8,217 @@ X-WR-CALDESC:Hand-checked weekend picks in Burlington, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:burlington-church-street-marketplace-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART:20261127T170000Z
-DTEND:20261127T190000Z
-SUMMARY:Church Street Marketplace
+UID:burlington-church-street-holidays-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART:20261204T220000Z
+DTEND:20261205T000000Z
+SUMMARY:Holiday Weekend on Church Street
 LOCATION:Church Street Marketplace\, Church St\, Burlington\, VT 05401
-DESCRIPTION:Burlington's pedestrian street of shops and restaurants\, lit 
- up for the holidays. The Santa Parade leaves City Hall at noon Friday\, an
- d Sunday brings Santa visits at Homeport and a free kids' train ride on th
- e Top Block\, 10 a.m.–2 p.m. Free to browse. Details: https://weekendsco
- ut.app/e/burlington/church-street-marketplace-2026-11/
-URL:https://weekendscout.app/e/burlington/church-street-marketplace-2026-11/
+DESCRIPTION:Friday's Sweet Stroll (5–7 p.m.) has treats at participating
+  shops\, which stay open until 8 p.m.\; pick up a card at the info tent ou
+ tside Homeport. Saturday's Snowflake Hunt runs 11 a.m.–3 p.m. for kids 1
+ –12\, and Sunday brings the free Kids Train on the Top Block and Santa a
+ t Homeport\, 10 a.m.–2 p.m. Free. Details: https://weekendscout.app/e/bu
+ rlington/church-street-holidays-2026-12/
+URL:https://weekendscout.app/e/burlington/church-street-holidays-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:burlington-church-street-marketplace-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-TRANSP:TRANSPARENT
-SUMMARY:Church Street Marketplace
+UID:burlington-church-street-holidays-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART:20261205T160000Z
+DTEND:20261205T200000Z
+SUMMARY:Holiday Weekend on Church Street
 LOCATION:Church Street Marketplace\, Church St\, Burlington\, VT 05401
-DESCRIPTION:Burlington's pedestrian street of shops and restaurants\, lit 
- up for the holidays. The Santa Parade leaves City Hall at noon Friday\, an
- d Sunday brings Santa visits at Homeport and a free kids' train ride on th
- e Top Block\, 10 a.m.–2 p.m. Free to browse. Details: https://weekendsco
- ut.app/e/burlington/church-street-marketplace-2026-11/
-URL:https://weekendscout.app/e/burlington/church-street-marketplace-2026-11/
+DESCRIPTION:Friday's Sweet Stroll (5–7 p.m.) has treats at participating
+  shops\, which stay open until 8 p.m.\; pick up a card at the info tent ou
+ tside Homeport. Saturday's Snowflake Hunt runs 11 a.m.–3 p.m. for kids 1
+ –12\, and Sunday brings the free Kids Train on the Top Block and Santa a
+ t Homeport\, 10 a.m.–2 p.m. Free. Details: https://weekendscout.app/e/bu
+ rlington/church-street-holidays-2026-12/
+URL:https://weekendscout.app/e/burlington/church-street-holidays-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:burlington-church-street-marketplace-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART:20261129T150000Z
-DTEND:20261129T190000Z
-SUMMARY:Church Street Marketplace
+UID:burlington-church-street-holidays-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART:20261206T150000Z
+DTEND:20261206T190000Z
+SUMMARY:Holiday Weekend on Church Street
 LOCATION:Church Street Marketplace\, Church St\, Burlington\, VT 05401
-DESCRIPTION:Burlington's pedestrian street of shops and restaurants\, lit 
- up for the holidays. The Santa Parade leaves City Hall at noon Friday\, an
- d Sunday brings Santa visits at Homeport and a free kids' train ride on th
- e Top Block\, 10 a.m.–2 p.m. Free to browse. Details: https://weekendsco
- ut.app/e/burlington/church-street-marketplace-2026-11/
-URL:https://weekendscout.app/e/burlington/church-street-marketplace-2026-11/
+DESCRIPTION:Friday's Sweet Stroll (5–7 p.m.) has treats at participating
+  shops\, which stay open until 8 p.m.\; pick up a card at the info tent ou
+ tside Homeport. Saturday's Snowflake Hunt runs 11 a.m.–3 p.m. for kids 1
+ –12\, and Sunday brings the free Kids Train on the Top Block and Santa a
+ t Homeport\, 10 a.m.–2 p.m. Free. Details: https://weekendscout.app/e/bu
+ rlington/church-street-holidays-2026-12/
+URL:https://weekendscout.app/e/burlington/church-street-holidays-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:burlington-church-street-tree-lighting-2026-11-27-fri-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART:20261127T221500Z
-DTEND:20261128T001500Z
-SUMMARY:Church Street Tree Lighting Ceremony
+UID:burlington-krampusnacht-2026-12-05-sat-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART:20261206T000000Z
+DTEND:20261206T020000Z
+SUMMARY:10th Annual Krampusnacht
 LOCATION:Church Street Marketplace\, Church St\, Burlington\, VT 05401
-DESCRIPTION:Carols and a holiday performance start at 5:15 p.m. on the Top
-  Block\, and the 30-plus-foot tree's 100\,000 lights switch on at 6 p.m. M
- any shops stay open until 8 p.m. for the Festive Fridays kickoff. Free. De
- tails: https://weekendscout.app/e/burlington/church-street-tree-lighting-2
- 026-11-27/
-URL:https://weekendscout.app/e/burlington/church-street-tree-lighting-2026-11-27/
+DESCRIPTION:Krampus\, the horned companion of St. Nicholas\, takes over Ch
+ urch Street for the 10th year. It starts at 7 p.m. on the City Hall Block.
+  Check ticket prices. Details: https://weekendscout.app/e/burlington/kramp
+ usnacht-2026-12-05/
+URL:https://weekendscout.app/e/burlington/krampusnacht-2026-12-05/
 END:VEVENT
 BEGIN:VEVENT
-UID:burlington-the-nutcracker-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART:20261128T180000Z
-DTEND:20261128T200000Z
-SUMMARY:The Nutcracker
+UID:burlington-vso-holiday-pops-2026-12-06-sun-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART:20261206T200000Z
+DTEND:20261206T220000Z
+SUMMARY:Holiday Pops
 LOCATION:The Flynn\, 153 Main St\, Burlington\, VT 05401
-DESCRIPTION:Albany Berkshire Ballet dances the holiday classic with more t
- han 100 Burlington-area students. Two shows Saturday. $39.50–$64.50. Det
- ails: https://weekendscout.app/e/burlington/the-nutcracker-2026-11/
-URL:https://weekendscout.app/e/burlington/the-nutcracker-2026-11/
+DESCRIPTION:The Vermont Symphony Orchestra and the 80-voice VSO Chorus\, l
+ ed by Andrew Crust\, play Leroy Anderson\, Handel\, Duke Ellington and car
+ ols\, with sing-alongs. The Flynn calls it a family-friendly holiday tradi
+ tion. $12–$67. Details: https://weekendscout.app/e/burlington/vso-holida
+ y-pops-2026-12-06/
+URL:https://weekendscout.app/e/burlington/vso-holiday-pops-2026-12-06/
 END:VEVENT
 BEGIN:VEVENT
-UID:burlington-the-nutcracker-2026-11-sat-1@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART:20261128T220000Z
-DTEND:20261129T000000Z
-SUMMARY:The Nutcracker
-LOCATION:The Flynn\, 153 Main St\, Burlington\, VT 05401
-DESCRIPTION:Albany Berkshire Ballet dances the holiday classic with more t
- han 100 Burlington-area students. Two shows Saturday. $39.50–$64.50. Det
- ails: https://weekendscout.app/e/burlington/the-nutcracker-2026-11/
-URL:https://weekendscout.app/e/burlington/the-nutcracker-2026-11/
+UID:burlington-ariel-elias-vermont-comedy-club-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART:20261204T233000Z
+DTEND:20261205T013000Z
+SUMMARY:Ariel Elias
+LOCATION:Vermont Comedy Club\, 101 Main St\, Burlington\, VT 05401
+DESCRIPTION:The Kentucky-raised\, New York-based comic seen on Jimmy Kimme
+ l Live! brings personal stories and wry observations\, with two shows Frid
+ ay and Saturday. The club recommends it for 18 and up. $25. Details: https
+ ://weekendscout.app/e/burlington/ariel-elias-vermont-comedy-club-2026-12/
+URL:https://weekendscout.app/e/burlington/ariel-elias-vermont-comedy-club-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:burlington-the-eyetraps-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART:20261129T003000Z
-DTEND:20261129T023000Z
-SUMMARY:Chin Ho! with The Eyetraps
+UID:burlington-ariel-elias-vermont-comedy-club-2026-12-fri-1@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART:20261205T013000Z
+DTEND:20261205T033000Z
+SUMMARY:Ariel Elias
+LOCATION:Vermont Comedy Club\, 101 Main St\, Burlington\, VT 05401
+DESCRIPTION:The Kentucky-raised\, New York-based comic seen on Jimmy Kimme
+ l Live! brings personal stories and wry observations\, with two shows Frid
+ ay and Saturday. The club recommends it for 18 and up. $25. Details: https
+ ://weekendscout.app/e/burlington/ariel-elias-vermont-comedy-club-2026-12/
+URL:https://weekendscout.app/e/burlington/ariel-elias-vermont-comedy-club-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:burlington-ariel-elias-vermont-comedy-club-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART:20261205T233000Z
+DTEND:20261206T013000Z
+SUMMARY:Ariel Elias
+LOCATION:Vermont Comedy Club\, 101 Main St\, Burlington\, VT 05401
+DESCRIPTION:The Kentucky-raised\, New York-based comic seen on Jimmy Kimme
+ l Live! brings personal stories and wry observations\, with two shows Frid
+ ay and Saturday. The club recommends it for 18 and up. $25. Details: https
+ ://weekendscout.app/e/burlington/ariel-elias-vermont-comedy-club-2026-12/
+URL:https://weekendscout.app/e/burlington/ariel-elias-vermont-comedy-club-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:burlington-ariel-elias-vermont-comedy-club-2026-12-sat-1@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART:20261206T013000Z
+DTEND:20261206T033000Z
+SUMMARY:Ariel Elias
+LOCATION:Vermont Comedy Club\, 101 Main St\, Burlington\, VT 05401
+DESCRIPTION:The Kentucky-raised\, New York-based comic seen on Jimmy Kimme
+ l Live! brings personal stories and wry observations\, with two shows Frid
+ ay and Saturday. The club recommends it for 18 and up. $25. Details: https
+ ://weekendscout.app/e/burlington/ariel-elias-vermont-comedy-club-2026-12/
+URL:https://weekendscout.app/e/burlington/ariel-elias-vermont-comedy-club-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:burlington-karina-rykman-2026-12-05-sat-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART:20261206T010000Z
+DTEND:20261206T030000Z
+SUMMARY:Karina Rykman
 LOCATION:Higher Ground\, 1214 Williston Rd\, South Burlington\, VT 05403
-DESCRIPTION:Vermont indie rock veterans Chin Ho! return to Higher Ground b
- ehind their first new album in over 25 years\, with The Eyetraps opening. 
- All ages. $20–$25. Details: https://weekendscout.app/e/burlington/the-ey
- etraps-2026-11/
-URL:https://weekendscout.app/e/burlington/the-eyetraps-2026-11/
+DESCRIPTION:The New York bassist and bandleader mixes jam rock and psyched
+ elic indie pop\; her debut album was co-produced by Trey Anastasio. Rigome
+ trics opens\; doors at 7:30 p.m.\, all ages. $25–$30. Details: https://w
+ eekendscout.app/e/burlington/karina-rykman-2026-12-05/
+URL:https://weekendscout.app/e/burlington/karina-rykman-2026-12-05/
 END:VEVENT
 BEGIN:VEVENT
-UID:burlington-nate-smith-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART:20261130T003000Z
-DTEND:20261130T023000Z
-SUMMARY:Nate Smith
+UID:burlington-lespecial-2026-12-04-fri-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART:20261205T003000Z
+DTEND:20261205T023000Z
+SUMMARY:lespecial
 LOCATION:Higher Ground\, 1214 Williston Rd\, South Burlington\, VT 05403
-DESCRIPTION:The Grammy-nominated jazz drummer\, bandleader and producer\, 
- touring his album LIVE ACTION. Doors at 7 p.m.\; all ages. $30–$35. Deta
- ils: https://weekendscout.app/e/burlington/nate-smith-2026-11/
-URL:https://weekendscout.app/e/burlington/nate-smith-2026-11/
+DESCRIPTION:The genre-bending jam trio plays Higher Ground with Strange Ma
+ chines and Canopy. Doors at 7 p.m. $25–$30. Details: https://weekendscou
+ t.app/e/burlington/lespecial-2026-12-04/
+URL:https://weekendscout.app/e/burlington/lespecial-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
-UID:burlington-house-of-sparkle-2026-11-27-fri-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART:20261128T010000Z
-DTEND:20261128T030000Z
-SUMMARY:House of Sparkle with Cheetatah
-LOCATION:Higher Ground\, 1214 Williston Rd\, South Burlington\, VT 05403
-DESCRIPTION:A Black Friday house and disco dance party with Cheetatah and 
- a lineup of local DJs. Sparkle dress code\; all ages. $15–$20. Details: 
- https://weekendscout.app/e/burlington/house-of-sparkle-2026-11-27/
-URL:https://weekendscout.app/e/burlington/house-of-sparkle-2026-11-27/
-END:VEVENT
-BEGIN:VEVENT
-UID:burlington-uvm-st-cloud-state-2026-11-27-fri-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART:20261128T000000Z
-DTEND:20261128T020000Z
-SUMMARY:Vermont Catamounts vs. St. Cloud State
+UID:burlington-uvm-providence-2026-12-05-sat-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART:20261205T220000Z
+DTEND:20261206T000000Z
+SUMMARY:Vermont Catamounts vs. Providence
 LOCATION:Gutterson Fieldhouse\, 97 Spear St\, Burlington\, VT 05405
-DESCRIPTION:UVM men's hockey hosts St. Cloud State in a two-game series\, 
- with 7 p.m. puck drops Friday and Saturday. Check ticket prices. Details: 
- https://weekendscout.app/e/burlington/uvm-st-cloud-state-2026-11-27/
-URL:https://weekendscout.app/e/burlington/uvm-st-cloud-state-2026-11-27/
+DESCRIPTION:UVM men's hockey hosts Providence in a Hockey East first-place
+  showdown at 5 p.m. Saturday\, followed by a Skate with the Cats session. 
+ Check ticket prices. Details: https://weekendscout.app/e/burlington/uvm-pr
+ ovidence-2026-12-05/
+URL:https://weekendscout.app/e/burlington/uvm-providence-2026-12-05/
 END:VEVENT
 BEGIN:VEVENT
-UID:burlington-uvm-st-cloud-state-2026-11-27-sat-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART:20261129T000000Z
-DTEND:20261129T020000Z
-SUMMARY:Vermont Catamounts vs. St. Cloud State
-LOCATION:Gutterson Fieldhouse\, 97 Spear St\, Burlington\, VT 05405
-DESCRIPTION:UVM men's hockey hosts St. Cloud State in a two-game series\, 
- with 7 p.m. puck drops Friday and Saturday. Check ticket prices. Details: 
- https://weekendscout.app/e/burlington/uvm-st-cloud-state-2026-11-27/
-URL:https://weekendscout.app/e/burlington/uvm-st-cloud-state-2026-11-27/
+UID:burlington-spectacular-spectacular-2026-12-06-sun-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART:20261206T170000Z
+DTEND:20261206T190000Z
+SUMMARY:Spectacular Spectacular: Kids VT Talent Show
+LOCATION:Higher Ground\, 1214 Williston Rd\, South Burlington\, VT 05403
+DESCRIPTION:Kids VT's 2026 talent show\, where young performers chosen by 
+ a panel of judges take the stage live. All ages\; doors at 11:30 a.m. $7
+ –$10. Details: https://weekendscout.app/e/burlington/spectacular-spectac
+ ular-2026-12-06/
+URL:https://weekendscout.app/e/burlington/spectacular-spectacular-2026-12-06/
 END:VEVENT
 BEGIN:VEVENT
-UID:burlington-drew-dunn-vermont-comedy-club-2026-11-27-fri-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART:20261127T233000Z
-DTEND:20261128T013000Z
-SUMMARY:Drew Dunn
-LOCATION:Vermont Comedy Club\, 101 Main St\, Burlington\, VT 05401
-DESCRIPTION:Stand-up from the New Hampshire-born comic seen on The Tonight
-  Show\, with one show Friday and two Saturday. The club recommends it for 
- 18 and up. $30. Details: https://weekendscout.app/e/burlington/drew-dunn-v
- ermont-comedy-club-2026-11-27/
-URL:https://weekendscout.app/e/burlington/drew-dunn-vermont-comedy-club-2026-11-27/
+UID:burlington-shelburne-winter-lights-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART:20261204T213000Z
+DTEND:20261205T010000Z
+SUMMARY:Winter Lights at Shelburne Museum
+LOCATION:Shelburne Museum\, 6000 Shelburne Rd\, Shelburne\, VT 05482
+DESCRIPTION:A half-mile walk through light installations across the museum
+  grounds\, 4:30–8 p.m. with last entry at 7. Walk-up tickets cost $25 ad
+ ults and $12 kids\; under 3 free. $20 adults\, $10 kids (advance). Details
+ : https://weekendscout.app/e/burlington/shelburne-winter-lights-2026-12/
+URL:https://weekendscout.app/e/burlington/shelburne-winter-lights-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:burlington-drew-dunn-vermont-comedy-club-2026-11-27-sat-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART:20261128T233000Z
-DTEND:20261129T013000Z
-SUMMARY:Drew Dunn
-LOCATION:Vermont Comedy Club\, 101 Main St\, Burlington\, VT 05401
-DESCRIPTION:Stand-up from the New Hampshire-born comic seen on The Tonight
-  Show\, with one show Friday and two Saturday. The club recommends it for 
- 18 and up. $30. Details: https://weekendscout.app/e/burlington/drew-dunn-v
- ermont-comedy-club-2026-11-27/
-URL:https://weekendscout.app/e/burlington/drew-dunn-vermont-comedy-club-2026-11-27/
+UID:burlington-shelburne-winter-lights-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART:20261205T213000Z
+DTEND:20261206T010000Z
+SUMMARY:Winter Lights at Shelburne Museum
+LOCATION:Shelburne Museum\, 6000 Shelburne Rd\, Shelburne\, VT 05482
+DESCRIPTION:A half-mile walk through light installations across the museum
+  grounds\, 4:30–8 p.m. with last entry at 7. Walk-up tickets cost $25 ad
+ ults and $12 kids\; under 3 free. $20 adults\, $10 kids (advance). Details
+ : https://weekendscout.app/e/burlington/shelburne-winter-lights-2026-12/
+URL:https://weekendscout.app/e/burlington/shelburne-winter-lights-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:burlington-drew-dunn-vermont-comedy-club-2026-11-27-sat-1@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART:20261129T013000Z
-DTEND:20261129T033000Z
-SUMMARY:Drew Dunn
-LOCATION:Vermont Comedy Club\, 101 Main St\, Burlington\, VT 05401
-DESCRIPTION:Stand-up from the New Hampshire-born comic seen on The Tonight
-  Show\, with one show Friday and two Saturday. The club recommends it for 
- 18 and up. $30. Details: https://weekendscout.app/e/burlington/drew-dunn-v
- ermont-comedy-club-2026-11-27/
-URL:https://weekendscout.app/e/burlington/drew-dunn-vermont-comedy-club-2026-11-27/
-END:VEVENT
-BEGIN:VEVENT
-UID:burlington-btv-winter-market-2026-11-28-sat-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART:20261128T160000Z
-DTEND:20261128T220000Z
-SUMMARY:BTV Winter Market
-LOCATION:BCA Studios\, 405 Pine St\, Burlington\, VT 05401
-DESCRIPTION:Local makers\, artists and food vendors fill the Community Roo
- m at BCA Studios for Small Business Saturday\, run by Burlington City Arts
-  and Love Burlington. Check ticket prices. Details: https://weekendscout.a
- pp/e/burlington/btv-winter-market-2026-11-28/
-URL:https://weekendscout.app/e/burlington/btv-winter-market-2026-11-28/
+UID:burlington-shelburne-winter-lights-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART:20261206T213000Z
+DTEND:20261207T010000Z
+SUMMARY:Winter Lights at Shelburne Museum
+LOCATION:Shelburne Museum\, 6000 Shelburne Rd\, Shelburne\, VT 05482
+DESCRIPTION:A half-mile walk through light installations across the museum
+  grounds\, 4:30–8 p.m. with last entry at 7. Walk-up tickets cost $25 ad
+ ults and $12 kids\; under 3 free. $20 adults\, $10 kids (advance). Details
+ : https://weekendscout.app/e/burlington/shelburne-winter-lights-2026-12/
+URL:https://weekendscout.app/e/burlington/shelburne-winter-lights-2026-12/
 END:VEVENT
 END:VCALENDAR

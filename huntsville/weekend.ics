@@ -8,181 +8,239 @@ X-WR-CALDESC:Hand-checked weekend picks in Huntsville, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:huntsville-huntsville-havoc-vs-pensacola-ice-flyers-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART:20261128T010000Z
-DTEND:20261128T030000Z
-SUMMARY:Huntsville Havoc vs. Pensacola Ice Flyers
+UID:huntsville-huntsville-havoc-vs-evansville-thunderbolts-2026-12-04-fri-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART:20261205T010000Z
+DTEND:20261205T030000Z
+SUMMARY:Huntsville Havoc vs. Evansville Thunderbolts
 LOCATION:Propst Arena at the Von Braun Center\, 700 Monroe St SW\, Huntsvi
  lle\, AL 35801
-DESCRIPTION:SPHL hockey on Black Friday\, with merchandise deals at the ga
- me. Doors open 90 minutes early\; clear bags only. Tickets. Details: https
- ://weekendscout.app/e/huntsville/huntsville-havoc-vs-pensacola-ice-flyers-
- 2026-11/
-URL:https://weekendscout.app/e/huntsville/huntsville-havoc-vs-pensacola-ice-flyers-2026-11/
+DESCRIPTION:SPHL hockey downtown as the Havoc host Evansville. Doors open 
+ 90 minutes before puck drop\, and it's clear bags only. Tickets. Details: 
+ https://weekendscout.app/e/huntsville/huntsville-havoc-vs-evansville-thund
+ erbolts-2026-12-04/
+URL:https://weekendscout.app/e/huntsville/huntsville-havoc-vs-evansville-thunderbolts-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
-UID:huntsville-mustache-the-band-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART:20261128T020000Z
-DTEND:20261128T040000Z
-SUMMARY:Mustache the Band
+UID:huntsville-fpcta-a-christmas-carol-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART:20261205T010000Z
+DTEND:20261205T030000Z
+SUMMARY:FPCTA presents "A Christmas Carol"
+LOCATION:Von Braun Center Playhouse\, 700 Monroe St SW\, Huntsville\, AL 3
+ 5801
+DESCRIPTION:Fantasy Playhouse's original retelling of Dickens' holiday cla
+ ssic\, with an evening show Friday and matinees Saturday and Sunday. Ticke
+ ts are $25 for adults and $19 for kids 17 and under. $19–$25. Details: h
+ ttps://weekendscout.app/e/huntsville/fpcta-a-christmas-carol-2026-12/
+URL:https://weekendscout.app/e/huntsville/fpcta-a-christmas-carol-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:huntsville-fpcta-a-christmas-carol-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART:20261205T190000Z
+DTEND:20261205T210000Z
+SUMMARY:FPCTA presents "A Christmas Carol"
+LOCATION:Von Braun Center Playhouse\, 700 Monroe St SW\, Huntsville\, AL 3
+ 5801
+DESCRIPTION:Fantasy Playhouse's original retelling of Dickens' holiday cla
+ ssic\, with an evening show Friday and matinees Saturday and Sunday. Ticke
+ ts are $25 for adults and $19 for kids 17 and under. $19–$25. Details: h
+ ttps://weekendscout.app/e/huntsville/fpcta-a-christmas-carol-2026-12/
+URL:https://weekendscout.app/e/huntsville/fpcta-a-christmas-carol-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:huntsville-fpcta-a-christmas-carol-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART:20261206T190000Z
+DTEND:20261206T210000Z
+SUMMARY:FPCTA presents "A Christmas Carol"
+LOCATION:Von Braun Center Playhouse\, 700 Monroe St SW\, Huntsville\, AL 3
+ 5801
+DESCRIPTION:Fantasy Playhouse's original retelling of Dickens' holiday cla
+ ssic\, with an evening show Friday and matinees Saturday and Sunday. Ticke
+ ts are $25 for adults and $19 for kids 17 and under. $19–$25. Details: h
+ ttps://weekendscout.app/e/huntsville/fpcta-a-christmas-carol-2026-12/
+URL:https://weekendscout.app/e/huntsville/fpcta-a-christmas-carol-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:huntsville-a-fly-christmas-adia-2026-12-05-sat-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART:20261206T010000Z
+DTEND:20261206T030000Z
+SUMMARY:2nd Annual A Fly Christmas featuring Adia
 LOCATION:Mars Music Hall at the Von Braun Center\, 700 Monroe St SW\, Hunt
  sville\, AL 35801
-DESCRIPTION:The '70s and '80s hits cover band plays Mars Music Hall. Doors
-  open an hour before the show. Tickets. Details: https://weekendscout.app/
- e/huntsville/mustache-the-band-2026-11/
-URL:https://weekendscout.app/e/huntsville/mustache-the-band-2026-11/
+DESCRIPTION:Singer Adia performs holiday classics with a full band of Hunt
+ sville musicians and guests including TA Thomas and Carvena Jones. Doors o
+ pen an hour before the show. Tickets. Details: https://weekendscout.app/e/
+ huntsville/a-fly-christmas-adia-2026-12-05/
+URL:https://weekendscout.app/e/huntsville/a-fly-christmas-adia-2026-12-05/
 END:VEVENT
 BEGIN:VEVENT
-UID:huntsville-galaxy-of-lights-2026-11-27-fri-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART:20261127T223000Z
-DTEND:20261128T040000Z
+UID:huntsville-ali-siddiq-custom-fit-tour-2026-12-05-sat-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART:20261206T020000Z
+DTEND:20261206T040000Z
+SUMMARY:Ali Siddiq: The Custom Fit Tour
+LOCATION:Mark C. Smith Concert Hall at the Von Braun Center\, 700 Monroe S
+ t SW\, Huntsville\, AL 35801
+DESCRIPTION:Stand-up from Ali Siddiq in the VBC Concert Hall. It's a phone
+ -free show\, and doors open at 7 p.m. Tickets. Details: https://weekendsco
+ ut.app/e/huntsville/ali-siddiq-custom-fit-tour-2026-12-05/
+URL:https://weekendscout.app/e/huntsville/ali-siddiq-custom-fit-tour-2026-12-05/
+END:VEVENT
+BEGIN:VEVENT
+UID:huntsville-galaxy-of-lights-2026-12-04-fri-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART:20261204T223000Z
+DTEND:20261205T040000Z
 SUMMARY:Galaxy of Lights
 LOCATION:Huntsville Botanical Garden\, 4747 Bob Wallace Ave SW\, Huntsvill
  e\, AL 35805
-DESCRIPTION:The garden's holiday light show on a walking night\, with time
- d-entry tickets from 4:30 to 8:45 p.m. Saturday and Sunday open with a 4:3
- 0 p.m. sensory hour with reduced music. Tickets. Details: https://weekends
- cout.app/e/huntsville/galaxy-of-lights-2026-11-27/
-URL:https://weekendscout.app/e/huntsville/galaxy-of-lights-2026-11-27/
+DESCRIPTION:The garden's holiday light show: walking nights Friday and Sat
+ urday with timed entry from 4:30 to 8:45 p.m.\, then the first driving nig
+ ht Sunday\, 5:30 to 9 p.m.\, at $40 per vehicle ($30 for members). Tickets
+ . Details: https://weekendscout.app/e/huntsville/galaxy-of-lights-2026-12-
+ 04/
+URL:https://weekendscout.app/e/huntsville/galaxy-of-lights-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
-UID:huntsville-galaxy-of-lights-2026-11-27-sat-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART:20261128T223000Z
-DTEND:20261129T040000Z
+UID:huntsville-galaxy-of-lights-2026-12-04-sat-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART:20261205T223000Z
+DTEND:20261206T040000Z
 SUMMARY:Galaxy of Lights
 LOCATION:Huntsville Botanical Garden\, 4747 Bob Wallace Ave SW\, Huntsvill
  e\, AL 35805
-DESCRIPTION:The garden's holiday light show on a walking night\, with time
- d-entry tickets from 4:30 to 8:45 p.m. Saturday and Sunday open with a 4:3
- 0 p.m. sensory hour with reduced music. Tickets. Details: https://weekends
- cout.app/e/huntsville/galaxy-of-lights-2026-11-27/
-URL:https://weekendscout.app/e/huntsville/galaxy-of-lights-2026-11-27/
+DESCRIPTION:The garden's holiday light show: walking nights Friday and Sat
+ urday with timed entry from 4:30 to 8:45 p.m.\, then the first driving nig
+ ht Sunday\, 5:30 to 9 p.m.\, at $40 per vehicle ($30 for members). Tickets
+ . Details: https://weekendscout.app/e/huntsville/galaxy-of-lights-2026-12-
+ 04/
+URL:https://weekendscout.app/e/huntsville/galaxy-of-lights-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
-UID:huntsville-galaxy-of-lights-2026-11-27-sun-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART:20261129T223000Z
-DTEND:20261130T040000Z
+UID:huntsville-galaxy-of-lights-2026-12-04-sun-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART:20261206T233000Z
+DTEND:20261207T030000Z
 SUMMARY:Galaxy of Lights
 LOCATION:Huntsville Botanical Garden\, 4747 Bob Wallace Ave SW\, Huntsvill
  e\, AL 35805
-DESCRIPTION:The garden's holiday light show on a walking night\, with time
- d-entry tickets from 4:30 to 8:45 p.m. Saturday and Sunday open with a 4:3
- 0 p.m. sensory hour with reduced music. Tickets. Details: https://weekends
- cout.app/e/huntsville/galaxy-of-lights-2026-11-27/
-URL:https://weekendscout.app/e/huntsville/galaxy-of-lights-2026-11-27/
+DESCRIPTION:The garden's holiday light show: walking nights Friday and Sat
+ urday with timed entry from 4:30 to 8:45 p.m.\, then the first driving nig
+ ht Sunday\, 5:30 to 9 p.m.\, at $40 per vehicle ($30 for members). Tickets
+ . Details: https://weekendscout.app/e/huntsville/galaxy-of-lights-2026-12-
+ 04/
+URL:https://weekendscout.app/e/huntsville/galaxy-of-lights-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
-UID:huntsville-lowe-mill-small-business-saturday-2026-11-28-sat-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART:20261128T170000Z
-DTEND:20261129T010000Z
-SUMMARY:Small Business Saturday at Lowe Mill
+UID:huntsville-yule-yall-lowe-mill-2026-12-05-sat-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART:20261205T170000Z
+DTEND:20261206T010000Z
+SUMMARY:Yule Y'all Christmas Market and Spirit Sampling
 LOCATION:Lowe Mill ARTS & Entertainment\, 2211 Seminole Dr SW\, Huntsville
  \, AL 35805
-DESCRIPTION:Shop handmade gifts from the artists in the old mill's studios
- \, with skill demos\, a Christmas boutique and a free drop-in cigar box gu
- itar lesson at noon. Free. Details: https://weekendscout.app/e/huntsville/
- lowe-mill-small-business-saturday-2026-11-28/
-URL:https://weekendscout.app/e/huntsville/lowe-mill-small-business-saturday-2026-11-28/
+DESCRIPTION:Lowe Mill's annual holiday market with local spirit sampling\,
+  running 11 a.m. to 7 p.m.\, with the water tower lighting at 5 p.m. Check
+  details. Details: https://weekendscout.app/e/huntsville/yule-yall-lowe-mi
+ ll-2026-12-05/
+URL:https://weekendscout.app/e/huntsville/yule-yall-lowe-mill-2026-12-05/
 END:VEVENT
 BEGIN:VEVENT
-UID:huntsville-freaksgiving-2-0-2026-11-28-sat-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART:20261128T170000Z
-DTEND:20261129T070000Z
-SUMMARY:Freaksgiving 2.0
+UID:huntsville-jobros-blues-christmas-2026-12-05-sat-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART:20261206T003000Z
+DTEND:20261206T023000Z
+SUMMARY:The Jobros Blues Christmas in Concert
 LOCATION:Lowe Mill ARTS & Entertainment\, 2211 Seminole Dr SW\, Huntsville
  \, AL 35805
-DESCRIPTION:A free alternative makers' market by day\, then a night of bin
- go\, comedy\, music and camp performance benefiting Shenanigans Comedy The
- atre. Free day market\; $25 at night. Details: https://weekendscout.app/e/
- huntsville/freaksgiving-2-0-2026-11-28/
-URL:https://weekendscout.app/e/huntsville/freaksgiving-2-0-2026-11-28/
+DESCRIPTION:A blues Christmas concert at Lowe Mill on Saturday evening\, 6
+ :30 to 8:30 p.m. $20. Details: https://weekendscout.app/e/huntsville/jobro
+ s-blues-christmas-2026-12-05/
+URL:https://weekendscout.app/e/huntsville/jobros-blues-christmas-2026-12-05/
 END:VEVENT
 BEGIN:VEVENT
-UID:huntsville-us-space-rocket-center-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART:20261127T160000Z
-DTEND:20261127T220000Z
+UID:huntsville-us-space-rocket-center-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART:20261204T160000Z
+DTEND:20261204T220000Z
 SUMMARY:U.S. Space & Rocket Center
 LOCATION:U.S. Space & Rocket Center\, One Tranquility Base\, Huntsville\, 
  AL 35805
 DESCRIPTION:Rockets\, the Saturn V hall and space history exhibits\; open 
- 10 a.m. to 4 p.m. all weekend. Kids 4 and under get in free. $20–$30. De
- tails: https://weekendscout.app/e/huntsville/us-space-rocket-center-2026-1
- 1/
-URL:https://weekendscout.app/e/huntsville/us-space-rocket-center-2026-11/
+ 10 a.m. to 4 p.m. all weekend on winter hours. Kids 4 and under get in fre
+ e. $20–$30. Details: https://weekendscout.app/e/huntsville/us-space-rock
+ et-center-2026-12/
+URL:https://weekendscout.app/e/huntsville/us-space-rocket-center-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:huntsville-us-space-rocket-center-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART:20261128T160000Z
-DTEND:20261128T220000Z
+UID:huntsville-us-space-rocket-center-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART:20261205T160000Z
+DTEND:20261205T220000Z
 SUMMARY:U.S. Space & Rocket Center
 LOCATION:U.S. Space & Rocket Center\, One Tranquility Base\, Huntsville\, 
  AL 35805
 DESCRIPTION:Rockets\, the Saturn V hall and space history exhibits\; open 
- 10 a.m. to 4 p.m. all weekend. Kids 4 and under get in free. $20–$30. De
- tails: https://weekendscout.app/e/huntsville/us-space-rocket-center-2026-1
- 1/
-URL:https://weekendscout.app/e/huntsville/us-space-rocket-center-2026-11/
+ 10 a.m. to 4 p.m. all weekend on winter hours. Kids 4 and under get in fre
+ e. $20–$30. Details: https://weekendscout.app/e/huntsville/us-space-rock
+ et-center-2026-12/
+URL:https://weekendscout.app/e/huntsville/us-space-rocket-center-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:huntsville-us-space-rocket-center-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART:20261129T160000Z
-DTEND:20261129T220000Z
+UID:huntsville-us-space-rocket-center-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART:20261206T160000Z
+DTEND:20261206T220000Z
 SUMMARY:U.S. Space & Rocket Center
 LOCATION:U.S. Space & Rocket Center\, One Tranquility Base\, Huntsville\, 
  AL 35805
 DESCRIPTION:Rockets\, the Saturn V hall and space history exhibits\; open 
- 10 a.m. to 4 p.m. all weekend. Kids 4 and under get in free. $20–$30. De
- tails: https://weekendscout.app/e/huntsville/us-space-rocket-center-2026-1
- 1/
-URL:https://weekendscout.app/e/huntsville/us-space-rocket-center-2026-11/
+ 10 a.m. to 4 p.m. all weekend on winter hours. Kids 4 and under get in fre
+ e. $20–$30. Details: https://weekendscout.app/e/huntsville/us-space-rock
+ et-center-2026-12/
+URL:https://weekendscout.app/e/huntsville/us-space-rocket-center-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:huntsville-big-spring-park-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
+UID:huntsville-big-spring-park-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
 TRANSP:TRANSPARENT
 SUMMARY:Big Spring Park
 LOCATION:Big Spring Park\, 200 Church St SW\, Huntsville\, AL 35801
 DESCRIPTION:Downtown's park around the spring where Huntsville began\, nex
  t to the Von Braun Center. Free. Details: https://weekendscout.app/e/hunts
- ville/big-spring-park-2026-11/
-URL:https://weekendscout.app/e/huntsville/big-spring-park-2026-11/
+ ville/big-spring-park-2026-12/
+URL:https://weekendscout.app/e/huntsville/big-spring-park-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:huntsville-big-spring-park-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
+UID:huntsville-big-spring-park-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
 TRANSP:TRANSPARENT
 SUMMARY:Big Spring Park
 LOCATION:Big Spring Park\, 200 Church St SW\, Huntsville\, AL 35801
 DESCRIPTION:Downtown's park around the spring where Huntsville began\, nex
  t to the Von Braun Center. Free. Details: https://weekendscout.app/e/hunts
- ville/big-spring-park-2026-11/
-URL:https://weekendscout.app/e/huntsville/big-spring-park-2026-11/
+ ville/big-spring-park-2026-12/
+URL:https://weekendscout.app/e/huntsville/big-spring-park-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:huntsville-big-spring-park-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
+UID:huntsville-big-spring-park-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT
 SUMMARY:Big Spring Park
 LOCATION:Big Spring Park\, 200 Church St SW\, Huntsville\, AL 35801
 DESCRIPTION:Downtown's park around the spring where Huntsville began\, nex
  t to the Von Braun Center. Free. Details: https://weekendscout.app/e/hunts
- ville/big-spring-park-2026-11/
-URL:https://weekendscout.app/e/huntsville/big-spring-park-2026-11/
+ ville/big-spring-park-2026-12/
+URL:https://weekendscout.app/e/huntsville/big-spring-park-2026-12/
 END:VEVENT
 END:VCALENDAR

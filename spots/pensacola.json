@@ -1,0 +1,126 @@
+{
+ "city": "pensacola",
+ "updated": "2026-12-02",
+ "source": "Dinner picks from OpenTable's Pensacola date-night and lunch lists; bars from Visit Pensacola's downtown cocktail guide; evergreen picks from official venue pages (Dec 2026)",
+ "spots": [
+  {
+   "name": "Jackson's Steakhouse",
+   "kind": "dinner",
+   "cuisine": "Steakhouse",
+   "area": "Downtown",
+   "lat": 30.40811,
+   "lon": -87.21381
+  },
+  {
+   "name": "Restaurant IRON",
+   "kind": "dinner",
+   "cuisine": "Southern",
+   "area": "Downtown",
+   "lat": 30.41375,
+   "lon": -87.2153
+  },
+  {
+   "name": "Angelena's Ristorante Italiano",
+   "kind": "dinner",
+   "cuisine": "Italian",
+   "area": "Southtowne",
+   "lat": 30.41048,
+   "lon": -87.21348
+  },
+  {
+   "name": "The Fish House",
+   "kind": "dinner",
+   "cuisine": "Seafood",
+   "area": "Waterfront",
+   "lat": 30.40682,
+   "lon": -87.21032
+  },
+  {
+   "name": "McGuire's Irish Pub",
+   "kind": "lunch",
+   "cuisine": "Irish pub, family friendly",
+   "area": "Downtown",
+   "lat": 30.4181,
+   "lon": -87.2024
+  },
+  {
+   "name": "Five Sisters Blues Cafe",
+   "kind": "lunch",
+   "cuisine": "Southern",
+   "area": "Belmont-DeVilliers",
+   "lat": 30.41631,
+   "lon": -87.22274
+  },
+  {
+   "name": "Old Hickory Whiskey Bar",
+   "kind": "drinks",
+   "cuisine": "Whiskey & cocktails",
+   "area": "Palafox",
+   "lat": 30.4105,
+   "lon": -87.21507
+  },
+  {
+   "name": "The Union Public House",
+   "kind": "drinks",
+   "cuisine": "Gastropub & cocktails",
+   "area": "Downtown",
+   "lat": 30.41344,
+   "lon": -87.21424
+  },
+  {
+   "name": "Historic Pensacola Village",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Downtown",
+   "lat": 30.40912,
+   "lon": -87.21256,
+   "price": "Tickets",
+   "blurb": "Museums and historic homes in the old Spanish quarter",
+   "blurbEs": "Museos y casas históricas en el antiguo barrio español"
+  },
+  {
+   "name": "Plaza Ferdinand VII",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Downtown",
+   "lat": 30.4075,
+   "lon": -87.21389,
+   "price": "Free",
+   "blurb": "Shady historic plaza where Florida was handed to the U.S. in 1821",
+   "blurbEs": "Plaza histórica con sombra donde Florida pasó a Estados Unidos en 1821"
+  },
+  {
+   "name": "Palafox Market",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Downtown",
+   "lat": 30.414,
+   "lon": -87.215,
+   "price": "Free",
+   "blurb": "Saturday open-air market with produce, food and local makers",
+   "blurbEs": "Mercado al aire libre de los sábados con productos, comida y artesanos locales"
+  },
+  {
+   "name": "Gulf Breeze Zoo",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Gulf Breeze",
+   "lat": 30.39964,
+   "lon": -86.98368,
+   "price": "Tickets",
+   "blurb": "50-acre zoo with animal feedings, open daily",
+   "blurbEs": "Zoológico de 50 acres donde puedes alimentar animales, abierto a diario"
+  },
+  {
+   "name": "Fort Pickens",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Santa Rosa Island",
+   "lat": 30.327,
+   "lon": -87.2907,
+   "price": "Park entrance fee",
+   "blurb": "Civil War-era brick fort on the Gulf Islands National Seashore",
+   "blurbEs": "Fuerte de ladrillo de la época de la Guerra Civil en Gulf Islands National Seashore"
+  }
+ ]
+}

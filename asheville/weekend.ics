@@ -8,228 +8,263 @@ X-WR-CALDESC:Hand-checked weekend picks in Asheville, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:asheville-david-wilcox-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART:20261128T000000Z
-DTEND:20261128T020000Z
-SUMMARY:David Wilcox Annual Thanksgiving Homecoming Concert
-LOCATION:The Grey Eagle\, 185 Clingman Ave\, Asheville\, NC 28801
-DESCRIPTION:The Asheville singer-songwriter's yearly Thanksgiving homecomi
- ng show. All ages\; doors at 6 p.m. $35.90–$46.20. Details: https://week
- endscout.app/e/asheville/david-wilcox-2026-11/
-URL:https://weekendscout.app/e/asheville/david-wilcox-2026-11/
+UID:asheville-frozen-act-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART:20261205T003000Z
+DTEND:20261205T023000Z
+SUMMARY:Frozen
+LOCATION:Asheville Community Theatre\, 35 E Walnut St\, Asheville\, NC 288
+ 01
+DESCRIPTION:Asheville Community Theatre opens its holiday staging of the D
+ isney musical\, running through Dec. 20. About 2 hours 15 minutes with one
+  intermission. Tickets. Details: https://weekendscout.app/e/asheville/froz
+ en-act-2026-12/
+URL:https://weekendscout.app/e/asheville/frozen-act-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:asheville-fireside-collective-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART:20261129T010000Z
-DTEND:20261129T030000Z
-SUMMARY:Fireside Collective's Family Jamboree
+UID:asheville-frozen-act-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART:20261205T193000Z
+DTEND:20261205T213000Z
+SUMMARY:Frozen
+LOCATION:Asheville Community Theatre\, 35 E Walnut St\, Asheville\, NC 288
+ 01
+DESCRIPTION:Asheville Community Theatre opens its holiday staging of the D
+ isney musical\, running through Dec. 20. About 2 hours 15 minutes with one
+  intermission. Tickets. Details: https://weekendscout.app/e/asheville/froz
+ en-act-2026-12/
+URL:https://weekendscout.app/e/asheville/frozen-act-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:asheville-frozen-act-2026-12-sat-1@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART:20261206T003000Z
+DTEND:20261206T023000Z
+SUMMARY:Frozen
+LOCATION:Asheville Community Theatre\, 35 E Walnut St\, Asheville\, NC 288
+ 01
+DESCRIPTION:Asheville Community Theatre opens its holiday staging of the D
+ isney musical\, running through Dec. 20. About 2 hours 15 minutes with one
+  intermission. Tickets. Details: https://weekendscout.app/e/asheville/froz
+ en-act-2026-12/
+URL:https://weekendscout.app/e/asheville/frozen-act-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:asheville-frozen-act-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART:20261206T193000Z
+DTEND:20261206T213000Z
+SUMMARY:Frozen
+LOCATION:Asheville Community Theatre\, 35 E Walnut St\, Asheville\, NC 288
+ 01
+DESCRIPTION:Asheville Community Theatre opens its holiday staging of the D
+ isney musical\, running through Dec. 20. About 2 hours 15 minutes with one
+  intermission. Tickets. Details: https://weekendscout.app/e/asheville/froz
+ en-act-2026-12/
+URL:https://weekendscout.app/e/asheville/frozen-act-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:asheville-southern-culture-skids-grey-eagle-2026-12-04-fri-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART:20261205T010000Z
+DTEND:20261205T030000Z
+SUMMARY:Southern Culture on the Skids w/ It's Snakes
+LOCATION:The Grey Eagle\, 185 Clingman Ave\, Asheville\, NC 28801
+DESCRIPTION:The North Carolina swamp-rock and surf trio plays a standing-r
+ oom show near the River Arts District. All ages\; doors at 7 p.m. $27.06. 
+ Details: https://weekendscout.app/e/asheville/southern-culture-skids-grey-
+ eagle-2026-12-04/
+URL:https://weekendscout.app/e/asheville/southern-culture-skids-grey-eagle-2026-12-04/
+END:VEVENT
+BEGIN:VEVENT
+UID:asheville-winter-lights-nc-arboretum-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART:20261204T230000Z
+DTEND:20261205T030000Z
+SUMMARY:Winter Lights
+LOCATION:The North Carolina Arboretum\, 100 Frederick Law Olmsted Way\, As
+ heville\, NC 28806
+DESCRIPTION:More than half a million lights along a walking trail through 
+ the Arboretum gardens\, running through Jan. 3. Peak dates sell out\, so b
+ ook ahead. Tickets. Details: https://weekendscout.app/e/asheville/winter-l
+ ights-nc-arboretum-2026-12/
+URL:https://weekendscout.app/e/asheville/winter-lights-nc-arboretum-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:asheville-winter-lights-nc-arboretum-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART:20261205T230000Z
+DTEND:20261206T030000Z
+SUMMARY:Winter Lights
+LOCATION:The North Carolina Arboretum\, 100 Frederick Law Olmsted Way\, As
+ heville\, NC 28806
+DESCRIPTION:More than half a million lights along a walking trail through 
+ the Arboretum gardens\, running through Jan. 3. Peak dates sell out\, so b
+ ook ahead. Tickets. Details: https://weekendscout.app/e/asheville/winter-l
+ ights-nc-arboretum-2026-12/
+URL:https://weekendscout.app/e/asheville/winter-lights-nc-arboretum-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:asheville-winter-lights-nc-arboretum-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART:20261206T230000Z
+DTEND:20261207T030000Z
+SUMMARY:Winter Lights
+LOCATION:The North Carolina Arboretum\, 100 Frederick Law Olmsted Way\, As
+ heville\, NC 28806
+DESCRIPTION:More than half a million lights along a walking trail through 
+ the Arboretum gardens\, running through Jan. 3. Peak dates sell out\, so b
+ ook ahead. Tickets. Details: https://weekendscout.app/e/asheville/winter-l
+ ights-nc-arboretum-2026-12/
+URL:https://weekendscout.app/e/asheville/winter-lights-nc-arboretum-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:asheville-holiday-ice-rink-asheville-yards-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART:20261204T200000Z
+DTEND:20261205T030000Z
+SUMMARY:Holiday Ice Rink & Winter Wonderland
+LOCATION:Asheville Yards\, 75 Coxe Ave\, Asheville\, NC 28801
+DESCRIPTION:Downtown outdoor skating in 70-minute sessions with skate rent
+ al included\; buy ahead\, capacity is limited. Non-skaters can enter the W
+ inter Wonderland free. $15 Fri\, $20 Sat–Sun. Details: https://weekendsc
+ out.app/e/asheville/holiday-ice-rink-asheville-yards-2026-12/
+URL:https://weekendscout.app/e/asheville/holiday-ice-rink-asheville-yards-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:asheville-holiday-ice-rink-asheville-yards-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART:20261205T150000Z
+DTEND:20261206T030000Z
+SUMMARY:Holiday Ice Rink & Winter Wonderland
+LOCATION:Asheville Yards\, 75 Coxe Ave\, Asheville\, NC 28801
+DESCRIPTION:Downtown outdoor skating in 70-minute sessions with skate rent
+ al included\; buy ahead\, capacity is limited. Non-skaters can enter the W
+ inter Wonderland free. $15 Fri\, $20 Sat–Sun. Details: https://weekendsc
+ out.app/e/asheville/holiday-ice-rink-asheville-yards-2026-12/
+URL:https://weekendscout.app/e/asheville/holiday-ice-rink-asheville-yards-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:asheville-holiday-ice-rink-asheville-yards-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART:20261206T150000Z
+DTEND:20261207T030000Z
+SUMMARY:Holiday Ice Rink & Winter Wonderland
+LOCATION:Asheville Yards\, 75 Coxe Ave\, Asheville\, NC 28801
+DESCRIPTION:Downtown outdoor skating in 70-minute sessions with skate rent
+ al included\; buy ahead\, capacity is limited. Non-skaters can enter the W
+ inter Wonderland free. $15 Fri\, $20 Sat–Sun. Details: https://weekendsc
+ out.app/e/asheville/holiday-ice-rink-asheville-yards-2026-12/
+URL:https://weekendscout.app/e/asheville/holiday-ice-rink-asheville-yards-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:asheville-big-crafty-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART:20261205T170000Z
+DTEND:20261205T230000Z
+SUMMARY:The Big Crafty
+LOCATION:Harrah's Cherokee Center Asheville\, 87 Haywood St\, Asheville\, 
+ NC 28801
+DESCRIPTION:Asheville's big indie craft fair fills the downtown arena with
+  handmade gifts from regional makers. Saturday admission is $10\; Sunday i
+ s free. $10 Sat\, free Sun. Details: https://weekendscout.app/e/asheville/
+ big-crafty-2026-12/
+URL:https://weekendscout.app/e/asheville/big-crafty-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:asheville-big-crafty-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART:20261206T170000Z
+DTEND:20261206T230000Z
+SUMMARY:The Big Crafty
+LOCATION:Harrah's Cherokee Center Asheville\, 87 Haywood St\, Asheville\, 
+ NC 28801
+DESCRIPTION:Asheville's big indie craft fair fills the downtown arena with
+  handmade gifts from regional makers. Saturday admission is $10\; Sunday i
+ s free. $10 Sat\, free Sun. Details: https://weekendscout.app/e/asheville/
+ big-crafty-2026-12/
+URL:https://weekendscout.app/e/asheville/big-crafty-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:asheville-home-for-the-holidays-orange-peel-2026-12-05-sat-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART:20261205T220000Z
+DTEND:20261206T020000Z
+SUMMARY:Home For The Holidays Fundraiser
 LOCATION:The Orange Peel\, 101 Biltmore Ave\, Asheville\, NC 28801
-DESCRIPTION:The Asheville progressive bluegrass band's post-Thanksgiving s
- how with Jon Stickley & Lyndsey Pruett and The Asheville Horns. All ages\;
-  under-12s need venue approval. Tickets. Details: https://weekendscout.app
- /e/asheville/fireside-collective-2026-11/
-URL:https://weekendscout.app/e/asheville/fireside-collective-2026-11/
+DESCRIPTION:A family-friendly benefit for five local nonprofits with Peggy
+  Ratusz and Daddy LongLegs\, DJ Oso Rey\, Santa and Mrs. Claus\, face pain
+ ting\, a silent auction and free food while it lasts. $10 suggested donati
+ on. Details: https://weekendscout.app/e/asheville/home-for-the-holidays-or
+ ange-peel-2026-12-05/
+URL:https://weekendscout.app/e/asheville/home-for-the-holidays-orange-peel-2026-12-05/
 END:VEVENT
 BEGIN:VEVENT
-UID:asheville-ellis-paul-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART:20261130T010000Z
-DTEND:20261130T030000Z
-SUMMARY:An Evening With Ellis Paul
-LOCATION:The Grey Eagle\, 185 Clingman Ave\, Asheville\, NC 28801
-DESCRIPTION:The folk songwriter on Sunday night. All ages\; doors at 7 p.m
- . $30.75–$41.05. Details: https://weekendscout.app/e/asheville/ellis-pau
- l-2026-11/
-URL:https://weekendscout.app/e/asheville/ellis-paul-2026-11/
+UID:asheville-santa-in-the-square-biltmore-park-2026-12-05-sat-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART:20261205T200000Z
+DTEND:20261206T000000Z
+SUMMARY:Santa in the Square & Holiday Market
+LOCATION:Biltmore Park Town Square\, 1 Town Square Blvd\, Asheville\, NC 2
+ 8803
+DESCRIPTION:A holiday market in south Asheville's town square\, with visit
+ s with Santa from 3 to 6 p.m. and a complimentary digital photo. Free Sant
+ a photo. Details: https://weekendscout.app/e/asheville/santa-in-the-square
+ -biltmore-park-2026-12-05/
+URL:https://weekendscout.app/e/asheville/santa-in-the-square-biltmore-park-2026-12-05/
 END:VEVENT
 BEGIN:VEVENT
-UID:asheville-unca-vs-georgia-southern-2026-11-28-sat-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART:20261128T190000Z
-DTEND:20261128T210000Z
-SUMMARY:UNC Asheville vs. Georgia Southern (Holiday Game)
+UID:asheville-unca-vs-alice-lloyd-2026-12-06-sun-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART:20261206T190000Z
+DTEND:20261206T210000Z
+SUMMARY:UNC Asheville vs. Alice Lloyd
 LOCATION:Kimmel Arena\, 227 Campus Dr\, Asheville\, NC 28804
-DESCRIPTION:Bulldogs men's basketball with Santa\, a children's holiday ma
- rket and a teddy bear toss. Kids get in free. Tickets (kids free). Details
- : https://weekendscout.app/e/asheville/unca-vs-georgia-southern-2026-11-28
- /
-URL:https://weekendscout.app/e/asheville/unca-vs-georgia-southern-2026-11-28/
+DESCRIPTION:Bulldogs men's basketball hosts Alice Lloyd on Sunday afternoo
+ n on campus in north Asheville. Tickets. Details: https://weekendscout.app
+ /e/asheville/unca-vs-alice-lloyd-2026-12-06/
+URL:https://weekendscout.app/e/asheville/unca-vs-alice-lloyd-2026-12-06/
 END:VEVENT
 BEGIN:VEVENT
-UID:asheville-winter-lights-nc-arboretum-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART:20261127T230000Z
-DTEND:20261128T030000Z
-SUMMARY:Winter Lights
-LOCATION:The North Carolina Arboretum\, 100 Frederick Law Olmsted Way\, As
- heville\, NC 28806
-DESCRIPTION:A walk-through holiday light show on a mile-long trail through
-  the gardens\, with live local music and cocoa. Last entry 9 p.m.\; peak d
- ates sell out. Tickets. Details: https://weekendscout.app/e/asheville/wint
- er-lights-nc-arboretum-2026-11/
-URL:https://weekendscout.app/e/asheville/winter-lights-nc-arboretum-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:asheville-winter-lights-nc-arboretum-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART:20261128T230000Z
-DTEND:20261129T030000Z
-SUMMARY:Winter Lights
-LOCATION:The North Carolina Arboretum\, 100 Frederick Law Olmsted Way\, As
- heville\, NC 28806
-DESCRIPTION:A walk-through holiday light show on a mile-long trail through
-  the gardens\, with live local music and cocoa. Last entry 9 p.m.\; peak d
- ates sell out. Tickets. Details: https://weekendscout.app/e/asheville/wint
- er-lights-nc-arboretum-2026-11/
-URL:https://weekendscout.app/e/asheville/winter-lights-nc-arboretum-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:asheville-winter-lights-nc-arboretum-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART:20261129T230000Z
-DTEND:20261130T030000Z
-SUMMARY:Winter Lights
-LOCATION:The North Carolina Arboretum\, 100 Frederick Law Olmsted Way\, As
- heville\, NC 28806
-DESCRIPTION:A walk-through holiday light show on a mile-long trail through
-  the gardens\, with live local music and cocoa. Last entry 9 p.m.\; peak d
- ates sell out. Tickets. Details: https://weekendscout.app/e/asheville/wint
- er-lights-nc-arboretum-2026-11/
-URL:https://weekendscout.app/e/asheville/winter-lights-nc-arboretum-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:asheville-holiday-ice-rink-asheville-yards-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART:20261127T200000Z
-DTEND:20261127T220000Z
-SUMMARY:Holiday Ice Rink & Winter Wonderland
-LOCATION:Asheville Yards\, 75 Coxe Ave\, Asheville\, NC 28801
-DESCRIPTION:Downtown outdoor skating in 70-minute sessions with skate rent
- al included\; buy ahead\, sessions sell out. Non-skaters can enter the Win
- ter Wonderland free. $15–$25. Details: https://weekendscout.app/e/ashevi
- lle/holiday-ice-rink-asheville-yards-2026-11/
-URL:https://weekendscout.app/e/asheville/holiday-ice-rink-asheville-yards-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:asheville-holiday-ice-rink-asheville-yards-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART:20261128T150000Z
-DTEND:20261128T170000Z
-SUMMARY:Holiday Ice Rink & Winter Wonderland
-LOCATION:Asheville Yards\, 75 Coxe Ave\, Asheville\, NC 28801
-DESCRIPTION:Downtown outdoor skating in 70-minute sessions with skate rent
- al included\; buy ahead\, sessions sell out. Non-skaters can enter the Win
- ter Wonderland free. $15–$25. Details: https://weekendscout.app/e/ashevi
- lle/holiday-ice-rink-asheville-yards-2026-11/
-URL:https://weekendscout.app/e/asheville/holiday-ice-rink-asheville-yards-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:asheville-holiday-ice-rink-asheville-yards-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART:20261129T150000Z
-DTEND:20261129T170000Z
-SUMMARY:Holiday Ice Rink & Winter Wonderland
-LOCATION:Asheville Yards\, 75 Coxe Ave\, Asheville\, NC 28801
-DESCRIPTION:Downtown outdoor skating in 70-minute sessions with skate rent
- al included\; buy ahead\, sessions sell out. Non-skaters can enter the Win
- ter Wonderland free. $15–$25. Details: https://weekendscout.app/e/ashevi
- lle/holiday-ice-rink-asheville-yards-2026-11/
-URL:https://weekendscout.app/e/asheville/holiday-ice-rink-asheville-yards-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:asheville-grove-arcade-tree-lighting-2026-11-28-sat-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART:20261128T200000Z
-DTEND:20261129T000000Z
-SUMMARY:Holiday Tree Lighting Block Party
-LOCATION:Grove Arcade\, 1 Page Ave\, Asheville\, NC 28801
-DESCRIPTION:Downtown kicks off the season with Asheville Ballet\, jazz\, c
- aroling\, Santa photos\, a DJ and pop-up bars on Restaurant Row. Check det
- ails. Details: https://weekendscout.app/e/asheville/grove-arcade-tree-ligh
- ting-2026-11-28/
-URL:https://weekendscout.app/e/asheville/grove-arcade-tree-lighting-2026-11-28/
-END:VEVENT
-BEGIN:VEVENT
-UID:asheville-lazoom-holiday-comedy-tour-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-TRANSP:TRANSPARENT
-SUMMARY:LaZoom Hey Asheville Holiday Comedy Tour
-LOCATION:LaZoom Room\, 76 Biltmore Ave\, Asheville\, NC 28801
-DESCRIPTION:The purple comedy bus's holiday version of its city tour\, mix
- ing local history with sketch comedy. For guests 13 and older. From $52. D
- etails: https://weekendscout.app/e/asheville/lazoom-holiday-comedy-tour-20
- 26-11/
-URL:https://weekendscout.app/e/asheville/lazoom-holiday-comedy-tour-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:asheville-lazoom-holiday-comedy-tour-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-TRANSP:TRANSPARENT
-SUMMARY:LaZoom Hey Asheville Holiday Comedy Tour
-LOCATION:LaZoom Room\, 76 Biltmore Ave\, Asheville\, NC 28801
-DESCRIPTION:The purple comedy bus's holiday version of its city tour\, mix
- ing local history with sketch comedy. For guests 13 and older. From $52. D
- etails: https://weekendscout.app/e/asheville/lazoom-holiday-comedy-tour-20
- 26-11/
-URL:https://weekendscout.app/e/asheville/lazoom-holiday-comedy-tour-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:asheville-lazoom-holiday-comedy-tour-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-TRANSP:TRANSPARENT
-SUMMARY:LaZoom Hey Asheville Holiday Comedy Tour
-LOCATION:LaZoom Room\, 76 Biltmore Ave\, Asheville\, NC 28801
-DESCRIPTION:The purple comedy bus's holiday version of its city tour\, mix
- ing local history with sketch comedy. For guests 13 and older. From $52. D
- etails: https://weekendscout.app/e/asheville/lazoom-holiday-comedy-tour-20
- 26-11/
-URL:https://weekendscout.app/e/asheville/lazoom-holiday-comedy-tour-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:asheville-river-arts-district-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
+UID:asheville-river-arts-district-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
 TRANSP:TRANSPARENT
 SUMMARY:River Arts District
 LOCATION:River Arts District\, Depot St\, Asheville\, NC 28801
 DESCRIPTION:More than 200 working artists in old riverside warehouses\; ma
- ny studios open to visitors on weekends. Free to browse. Details: https://
- weekendscout.app/e/asheville/river-arts-district-2026-11/
-URL:https://weekendscout.app/e/asheville/river-arts-district-2026-11/
+ ny studios open to visitors on weekends\, handy for holiday gifts. Free to
+  browse. Details: https://weekendscout.app/e/asheville/river-arts-district
+ -2026-12/
+URL:https://weekendscout.app/e/asheville/river-arts-district-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:asheville-river-arts-district-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
+UID:asheville-river-arts-district-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
 TRANSP:TRANSPARENT
 SUMMARY:River Arts District
 LOCATION:River Arts District\, Depot St\, Asheville\, NC 28801
 DESCRIPTION:More than 200 working artists in old riverside warehouses\; ma
- ny studios open to visitors on weekends. Free to browse. Details: https://
- weekendscout.app/e/asheville/river-arts-district-2026-11/
-URL:https://weekendscout.app/e/asheville/river-arts-district-2026-11/
+ ny studios open to visitors on weekends\, handy for holiday gifts. Free to
+  browse. Details: https://weekendscout.app/e/asheville/river-arts-district
+ -2026-12/
+URL:https://weekendscout.app/e/asheville/river-arts-district-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:asheville-river-arts-district-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
+UID:asheville-river-arts-district-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT
 SUMMARY:River Arts District
 LOCATION:River Arts District\, Depot St\, Asheville\, NC 28801
 DESCRIPTION:More than 200 working artists in old riverside warehouses\; ma
- ny studios open to visitors on weekends. Free to browse. Details: https://
- weekendscout.app/e/asheville/river-arts-district-2026-11/
-URL:https://weekendscout.app/e/asheville/river-arts-district-2026-11/
+ ny studios open to visitors on weekends\, handy for holiday gifts. Free to
+  browse. Details: https://weekendscout.app/e/asheville/river-arts-district
+ -2026-12/
+URL:https://weekendscout.app/e/asheville/river-arts-district-2026-12/
 END:VEVENT
 END:VCALENDAR

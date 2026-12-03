@@ -8,179 +8,137 @@ X-WR-CALDESC:Hand-checked weekend picks in Provo, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:provo-byu-cougars-vs-cincinnati-bearcats-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART:20261128T203000Z
-DTEND:20261128T223000Z
-SUMMARY:BYU Cougars vs. Cincinnati Bearcats
-LOCATION:LaVell Edwards Stadium\, 1700 N Canyon Rd\, Provo\, UT 84604
-DESCRIPTION:BYU's final home football game of the regular season\, a Big 1
- 2 matchup with Cincinnati that kicks off at 1:30 p.m. on FOX. Tickets. Det
- ails: https://weekendscout.app/e/provo/byu-cougars-vs-cincinnati-bearcats-
- 2026-11/
-URL:https://weekendscout.app/e/provo/byu-cougars-vs-cincinnati-bearcats-2026-11/
+UID:provo-byu-christmas-around-the-world-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART:20261205T023000Z
+DTEND:20261205T043000Z
+SUMMARY:Christmas Around the World
+LOCATION:Marriott Center\, 701 E University Pkwy\, Provo\, UT 84604
+DESCRIPTION:BYU's International Folk Dance Ensembles mark the show's 70th 
+ year with cultural dance and music\, joined by Living Legends and the Rock
+ y Mountain Express Cloggers. Preshow activities start an hour before each 
+ show in the concourse. $20–$25. Details: https://weekendscout.app/e/prov
+ o/byu-christmas-around-the-world-2026-12/
+URL:https://weekendscout.app/e/provo/byu-christmas-around-the-world-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:provo-byu-women-s-volleyball-vs-tcu-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART:20261128T013000Z
-DTEND:20261128T033000Z
-SUMMARY:BYU women's volleyball vs. TCU
-LOCATION:Smith Fieldhouse\, BYU campus\, Provo\, UT 84602
-DESCRIPTION:The No. 10 Cougars close their regular season on senior night 
- against No. 17 TCU. Tickets. Details: https://weekendscout.app/e/provo/byu
- -women-s-volleyball-vs-tcu-2026-11/
-URL:https://weekendscout.app/e/provo/byu-women-s-volleyball-vs-tcu-2026-11/
+UID:provo-byu-christmas-around-the-world-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART:20261205T210000Z
+DTEND:20261205T230000Z
+SUMMARY:Christmas Around the World
+LOCATION:Marriott Center\, 701 E University Pkwy\, Provo\, UT 84604
+DESCRIPTION:BYU's International Folk Dance Ensembles mark the show's 70th 
+ year with cultural dance and music\, joined by Living Legends and the Rock
+ y Mountain Express Cloggers. Preshow activities start an hour before each 
+ show in the concourse. $20–$25. Details: https://weekendscout.app/e/prov
+ o/byu-christmas-around-the-world-2026-12/
+URL:https://weekendscout.app/e/provo/byu-christmas-around-the-world-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:provo-luminaria-thanksgiving-point-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART:20261127T230000Z
-DTEND:20261128T043000Z
+UID:provo-byu-christmas-around-the-world-2026-12-sat-1@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART:20261206T023000Z
+DTEND:20261206T043000Z
+SUMMARY:Christmas Around the World
+LOCATION:Marriott Center\, 701 E University Pkwy\, Provo\, UT 84604
+DESCRIPTION:BYU's International Folk Dance Ensembles mark the show's 70th 
+ year with cultural dance and music\, joined by Living Legends and the Rock
+ y Mountain Express Cloggers. Preshow activities start an hour before each 
+ show in the concourse. $20–$25. Details: https://weekendscout.app/e/prov
+ o/byu-christmas-around-the-world-2026-12/
+URL:https://weekendscout.app/e/provo/byu-christmas-around-the-world-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:provo-byu-celebration-of-christmas-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART:20261205T023000Z
+DTEND:20261205T043000Z
+SUMMARY:Celebration of Christmas
+LOCATION:BYU Music Building Concert Hall\, BYU campus\, Provo\, UT 84602
+DESCRIPTION:BYU's choirs and Philharmonic perform their annual Christmas c
+ oncert\, with three performances over two days. $21–$34. Details: https:
+ //weekendscout.app/e/provo/byu-celebration-of-christmas-2026-12/
+URL:https://weekendscout.app/e/provo/byu-celebration-of-christmas-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:provo-byu-celebration-of-christmas-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART:20261205T220000Z
+DTEND:20261206T000000Z
+SUMMARY:Celebration of Christmas
+LOCATION:BYU Music Building Concert Hall\, BYU campus\, Provo\, UT 84602
+DESCRIPTION:BYU's choirs and Philharmonic perform their annual Christmas c
+ oncert\, with three performances over two days. $21–$34. Details: https:
+ //weekendscout.app/e/provo/byu-celebration-of-christmas-2026-12/
+URL:https://weekendscout.app/e/provo/byu-celebration-of-christmas-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:provo-byu-celebration-of-christmas-2026-12-sat-1@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART:20261206T023000Z
+DTEND:20261206T043000Z
+SUMMARY:Celebration of Christmas
+LOCATION:BYU Music Building Concert Hall\, BYU campus\, Provo\, UT 84602
+DESCRIPTION:BYU's choirs and Philharmonic perform their annual Christmas c
+ oncert\, with three performances over two days. $21–$34. Details: https:
+ //weekendscout.app/e/provo/byu-celebration-of-christmas-2026-12/
+URL:https://weekendscout.app/e/provo/byu-celebration-of-christmas-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:provo-a-christmas-story-scera-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART:20261205T023000Z
+DTEND:20261205T043000Z
+SUMMARY:A Christmas Story: The Musical
+LOCATION:SCERA Center for the Arts\, 745 S State St\, Orem\, UT 84058
+DESCRIPTION:SCERA's holiday musical about Ralphie and his Red Ryder BB gun
+  opens Friday and runs through Dec 19. Adults $16\; kids 3–11 and senior
+ s $12. $12–$16. Details: https://weekendscout.app/e/provo/a-christmas-st
+ ory-scera-2026-12/
+URL:https://weekendscout.app/e/provo/a-christmas-story-scera-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:provo-a-christmas-story-scera-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART:20261206T023000Z
+DTEND:20261206T043000Z
+SUMMARY:A Christmas Story: The Musical
+LOCATION:SCERA Center for the Arts\, 745 S State St\, Orem\, UT 84058
+DESCRIPTION:SCERA's holiday musical about Ralphie and his Red Ryder BB gun
+  opens Friday and runs through Dec 19. Adults $16\; kids 3–11 and senior
+ s $12. $12–$16. Details: https://weekendscout.app/e/provo/a-christmas-st
+ ory-scera-2026-12/
+URL:https://weekendscout.app/e/provo/a-christmas-story-scera-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:provo-luminaria-thanksgiving-point-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+TRANSP:TRANSPARENT
 SUMMARY:Luminaria
 LOCATION:Ashton Gardens at Thanksgiving Point\, 3900 N Garden Dr\, Lehi\, 
  UT 84048
-DESCRIPTION:A walk-through holiday light show across Ashton Gardens\; Frid
- ay and Saturday hours are 4 to 9:30 p.m.\, with last entry at 9:45. Prices
-  vary by date\, and it's closed Sundays. From $17. Details: https://weeken
- dscout.app/e/provo/luminaria-thanksgiving-point-2026-11/
-URL:https://weekendscout.app/e/provo/luminaria-thanksgiving-point-2026-11/
+DESCRIPTION:A walk-through holiday light show across 50 acres of Ashton Ga
+ rdens. Prices vary by date\; check the ticket page for this weekend's entr
+ y times. From $17. Details: https://weekendscout.app/e/provo/luminaria-tha
+ nksgiving-point-2026-12/
+URL:https://weekendscout.app/e/provo/luminaria-thanksgiving-point-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:provo-luminaria-thanksgiving-point-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART:20261128T230000Z
-DTEND:20261129T043000Z
+UID:provo-luminaria-thanksgiving-point-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+TRANSP:TRANSPARENT
 SUMMARY:Luminaria
 LOCATION:Ashton Gardens at Thanksgiving Point\, 3900 N Garden Dr\, Lehi\, 
  UT 84048
-DESCRIPTION:A walk-through holiday light show across Ashton Gardens\; Frid
- ay and Saturday hours are 4 to 9:30 p.m.\, with last entry at 9:45. Prices
-  vary by date\, and it's closed Sundays. From $17. Details: https://weeken
- dscout.app/e/provo/luminaria-thanksgiving-point-2026-11/
-URL:https://weekendscout.app/e/provo/luminaria-thanksgiving-point-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:provo-museum-of-natural-curiosity-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART:20261127T160000Z
-DTEND:20261127T180000Z
-SUMMARY:Museum of Natural Curiosity
-LOCATION:Museum of Natural Curiosity at Thanksgiving Point\, 3605 Garden D
- r\, Lehi\, UT 84048
-DESCRIPTION:A hands-on science museum with a rainforest\, a water play are
- a and a toddler zone\; it opens at 9 a.m. Friday and Saturday and is close
- d Sunday. Kids under 3 get in free. From $17. Details: https://weekendscou
- t.app/e/provo/museum-of-natural-curiosity-2026-11/
-URL:https://weekendscout.app/e/provo/museum-of-natural-curiosity-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:provo-museum-of-natural-curiosity-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART:20261128T160000Z
-DTEND:20261128T180000Z
-SUMMARY:Museum of Natural Curiosity
-LOCATION:Museum of Natural Curiosity at Thanksgiving Point\, 3605 Garden D
- r\, Lehi\, UT 84048
-DESCRIPTION:A hands-on science museum with a rainforest\, a water play are
- a and a toddler zone\; it opens at 9 a.m. Friday and Saturday and is close
- d Sunday. Kids under 3 get in free. From $17. Details: https://weekendscou
- t.app/e/provo/museum-of-natural-curiosity-2026-11/
-URL:https://weekendscout.app/e/provo/museum-of-natural-curiosity-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:provo-santas-grand-arrival-university-place-2026-11-27-fri-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART:20261127T163000Z
-DTEND:20261127T183000Z
-SUMMARY:Santa's Grand Arrival
-LOCATION:University Place\, 575 E University Pkwy\, Orem\, UT 84097
-DESCRIPTION:Santa arrives at 9:30 a.m. Friday in the parking lot between T
- ucano's and The Cheesecake Factory\, which kicks off his village season at
-  the mall. Check details. Details: https://weekendscout.app/e/provo/santas
- -grand-arrival-university-place-2026-11-27/
-URL:https://weekendscout.app/e/provo/santas-grand-arrival-university-place-2026-11-27/
-END:VEVENT
-BEGIN:VEVENT
-UID:provo-bryan-callen-wiseguys-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART:20261128T013000Z
-DTEND:20261128T033000Z
-SUMMARY:Bryan Callen
-LOCATION:Wiseguys Comedy Club (The Gateway)\, 190 S 400 W\, Salt Lake City
- \, UT 84101
-DESCRIPTION:The actor and stand-up comedian plays four shows in The Showro
- om at the Gateway\, about 45 minutes north of Provo. Bring an ID that matc
- hes the card used to buy the tickets. Tickets. Details: https://weekendsco
- ut.app/e/provo/bryan-callen-wiseguys-2026-11/
-URL:https://weekendscout.app/e/provo/bryan-callen-wiseguys-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:provo-bryan-callen-wiseguys-2026-11-fri-1@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART:20261128T040000Z
-DTEND:20261128T060000Z
-SUMMARY:Bryan Callen
-LOCATION:Wiseguys Comedy Club (The Gateway)\, 190 S 400 W\, Salt Lake City
- \, UT 84101
-DESCRIPTION:The actor and stand-up comedian plays four shows in The Showro
- om at the Gateway\, about 45 minutes north of Provo. Bring an ID that matc
- hes the card used to buy the tickets. Tickets. Details: https://weekendsco
- ut.app/e/provo/bryan-callen-wiseguys-2026-11/
-URL:https://weekendscout.app/e/provo/bryan-callen-wiseguys-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:provo-bryan-callen-wiseguys-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART:20261129T013000Z
-DTEND:20261129T033000Z
-SUMMARY:Bryan Callen
-LOCATION:Wiseguys Comedy Club (The Gateway)\, 190 S 400 W\, Salt Lake City
- \, UT 84101
-DESCRIPTION:The actor and stand-up comedian plays four shows in The Showro
- om at the Gateway\, about 45 minutes north of Provo. Bring an ID that matc
- hes the card used to buy the tickets. Tickets. Details: https://weekendsco
- ut.app/e/provo/bryan-callen-wiseguys-2026-11/
-URL:https://weekendscout.app/e/provo/bryan-callen-wiseguys-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:provo-bryan-callen-wiseguys-2026-11-sat-1@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART:20261129T040000Z
-DTEND:20261129T060000Z
-SUMMARY:Bryan Callen
-LOCATION:Wiseguys Comedy Club (The Gateway)\, 190 S 400 W\, Salt Lake City
- \, UT 84101
-DESCRIPTION:The actor and stand-up comedian plays four shows in The Showro
- om at the Gateway\, about 45 minutes north of Provo. Bring an ID that matc
- hes the card used to buy the tickets. Tickets. Details: https://weekendsco
- ut.app/e/provo/bryan-callen-wiseguys-2026-11/
-URL:https://weekendscout.app/e/provo/bryan-callen-wiseguys-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:provo-monte-l-bean-museum-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART:20261127T170000Z
-DTEND:20261128T040000Z
-SUMMARY:Monte L. Bean Life Science Museum
-LOCATION:Monte L. Bean Life Science Museum\, 645 E 1430 N\, Provo\, UT 846
- 02
-DESCRIPTION:BYU's free natural history museum with animal exhibits\; close
- d Sundays. Free. Details: https://weekendscout.app/e/provo/monte-l-bean-mu
- seum-2026-11/
-URL:https://weekendscout.app/e/provo/monte-l-bean-museum-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:provo-monte-l-bean-museum-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART:20261128T170000Z
-DTEND:20261129T000000Z
-SUMMARY:Monte L. Bean Life Science Museum
-LOCATION:Monte L. Bean Life Science Museum\, 645 E 1430 N\, Provo\, UT 846
- 02
-DESCRIPTION:BYU's free natural history museum with animal exhibits\; close
- d Sundays. Free. Details: https://weekendscout.app/e/provo/monte-l-bean-mu
- seum-2026-11/
-URL:https://weekendscout.app/e/provo/monte-l-bean-museum-2026-11/
+DESCRIPTION:A walk-through holiday light show across 50 acres of Ashton Ga
+ rdens. Prices vary by date\; check the ticket page for this weekend's entr
+ y times. From $17. Details: https://weekendscout.app/e/provo/luminaria-tha
+ nksgiving-point-2026-12/
+URL:https://weekendscout.app/e/provo/luminaria-thanksgiving-point-2026-12/
 END:VEVENT
 END:VCALENDAR

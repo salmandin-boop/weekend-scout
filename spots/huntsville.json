@@ -1,0 +1,99 @@
+{
+ "city": "huntsville",
+ "updated": "2026-12-02",
+ "source": "OpenTable listings and Huntsville/Madison County CVB bar guide (Dec 2026)",
+ "spots": [
+  {
+   "name": "Revivalist",
+   "kind": "dinner",
+   "cuisine": "American",
+   "area": "Downtown",
+   "lat": 34.73078,
+   "lon": -86.58641
+  },
+  {
+   "name": "Purveyor",
+   "kind": "dinner",
+   "cuisine": "American small plates",
+   "area": "Downtown",
+   "lat": 34.73233,
+   "lon": -86.58851
+  },
+  {
+   "name": "Commerce Kitchen",
+   "kind": "dinner",
+   "cuisine": "Southern",
+   "area": "Downtown",
+   "lat": 34.72985,
+   "lon": -86.58425
+  },
+  {
+   "name": "Char",
+   "kind": "dinner",
+   "cuisine": "Steakhouse",
+   "area": "Bob Wallace Ave",
+   "lat": 34.71084,
+   "lon": -86.58897
+  },
+  {
+   "name": "Baker & Able",
+   "kind": "drinks",
+   "cuisine": "Rooftop cocktails",
+   "area": "Downtown",
+   "lat": 34.73087,
+   "lon": -86.58646
+  },
+  {
+   "name": "Stella's Elixir Lounge",
+   "kind": "drinks",
+   "cuisine": "Cocktail lounge",
+   "area": "Downtown",
+   "lat": 34.73143,
+   "lon": -86.58772
+  },
+  {
+   "name": "U.S. Space & Rocket Center",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Research Park",
+   "lat": 34.71139,
+   "lon": -86.65417,
+   "price": "Tickets",
+   "blurb": "Rockets, a Saturn V hall and hands-on space exhibits",
+   "blurbEs": "Cohetes, una sala del Saturn V y exhibiciones interactivas del espacio"
+  },
+  {
+   "name": "Huntsville Botanical Garden",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Bob Wallace Ave",
+   "lat": 34.71278,
+   "lon": -86.63292,
+   "price": "Tickets",
+   "blurb": "Themed gardens and trails, with a holiday light show in winter",
+   "blurbEs": "Jardines temáticos y senderos, con un espectáculo de luces navideñas en invierno"
+  },
+  {
+   "name": "Big Spring Park",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Downtown",
+   "lat": 34.729,
+   "lon": -86.588,
+   "price": "Free",
+   "blurb": "Downtown park around the spring where Huntsville began",
+   "blurbEs": "Parque del centro alrededor del manantial donde nació Huntsville"
+  },
+  {
+   "name": "Lowe Mill ARTS & Entertainment",
+   "kind": "always",
+   "cuisine": "",
+   "area": "West Huntsville",
+   "lat": 34.71655,
+   "lon": -86.59808,
+   "price": "Free entry",
+   "blurb": "Old cotton mill full of working artist studios, galleries and shops",
+   "blurbEs": "Antigua fábrica de algodón llena de estudios de artistas, galerías y tiendas"
+  }
+ ]
+}

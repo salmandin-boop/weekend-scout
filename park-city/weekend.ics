@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:park-city-yonder-mountain-string-band-egyptian-2026-fri-0@weekendscout.app
-DTSTAMP:20261203T035310Z
+DTSTAMP:20261203T041713Z
 DTSTART:20261205T030000Z
 DTEND:20261205T050000Z
 SUMMARY:Yonder Mountain String Band
@@ -22,7 +22,7 @@ URL:https://weekendscout.app/e/park-city/yonder-mountain-string-band-egyptian-20
 END:VEVENT
 BEGIN:VEVENT
 UID:park-city-yonder-mountain-string-band-egyptian-2026-sat-0@weekendscout.app
-DTSTAMP:20261203T035310Z
+DTSTAMP:20261203T041713Z
 DTSTART:20261206T030000Z
 DTEND:20261206T050000Z
 SUMMARY:Yonder Mountain String Band
@@ -35,7 +35,7 @@ URL:https://weekendscout.app/e/park-city/yonder-mountain-string-band-egyptian-20
 END:VEVENT
 BEGIN:VEVENT
 UID:park-city-yonder-mountain-string-band-egyptian-2026-sun-0@weekendscout.app
-DTSTAMP:20261203T035310Z
+DTSTAMP:20261203T041713Z
 DTSTART:20261207T000000Z
 DTEND:20261207T020000Z
 SUMMARY:Yonder Mountain String Band
@@ -48,7 +48,7 @@ URL:https://weekendscout.app/e/park-city/yonder-mountain-string-band-egyptian-20
 END:VEVENT
 BEGIN:VEVENT
 UID:park-city-corey-obrien-comedy-bar-downstairs-2026-fri-0@weekendscout.app
-DTSTAMP:20261203T035310Z
+DTSTAMP:20261203T041713Z
 DTSTART:20261205T020000Z
 DTEND:20261205T031500Z
 SUMMARY:Corey O'Brien: Red Tour
@@ -61,7 +61,7 @@ URL:https://weekendscout.app/e/park-city/corey-obrien-comedy-bar-downstairs-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:park-city-santa-pub-crawl-park-city-2026-sat-0@weekendscout.app
-DTSTAMP:20261203T035310Z
+DTSTAMP:20261203T041713Z
 DTSTART:20261206T010000Z
 DTEND:20261206T030000Z
 SUMMARY:Santa Pub Crawl
@@ -76,7 +76,7 @@ URL:https://weekendscout.app/e/park-city/santa-pub-crawl-park-city-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:park-city-snow-globe-stroll-main-street-2026-fri-0@weekendscout.app
-DTSTAMP:20261203T035310Z
+DTSTAMP:20261203T041713Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 TRANSP:TRANSPARENT
@@ -91,7 +91,7 @@ URL:https://weekendscout.app/e/park-city/snow-globe-stroll-main-street-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:park-city-snow-globe-stroll-main-street-2026-sat-0@weekendscout.app
-DTSTAMP:20261203T035310Z
+DTSTAMP:20261203T041713Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 TRANSP:TRANSPARENT
@@ -106,7 +106,7 @@ URL:https://weekendscout.app/e/park-city/snow-globe-stroll-main-street-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:park-city-snow-globe-stroll-main-street-2026-sun-0@weekendscout.app
-DTSTAMP:20261203T035310Z
+DTSTAMP:20261203T041713Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT
@@ -121,7 +121,7 @@ URL:https://weekendscout.app/e/park-city/snow-globe-stroll-main-street-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:park-city-deer-valley-opening-day-2026-sat-0@weekendscout.app
-DTSTAMP:20261203T035310Z
+DTSTAMP:20261203T041713Z
 DTSTART:20261205T160000Z
 DTEND:20261205T180000Z
 SUMMARY:Deer Valley Public Opening Day
@@ -135,7 +135,7 @@ URL:https://weekendscout.app/e/park-city/deer-valley-opening-day-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:park-city-deer-valley-opening-day-2026-sun-0@weekendscout.app
-DTSTAMP:20261203T035310Z
+DTSTAMP:20261203T041713Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT
@@ -150,7 +150,7 @@ URL:https://weekendscout.app/e/park-city/deer-valley-opening-day-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:park-city-apres-at-the-airstream-canyons-2026-fri-0@weekendscout.app
-DTSTAMP:20261203T035310Z
+DTSTAMP:20261203T041713Z
 DTSTART:20261204T210000Z
 DTEND:20261205T000000Z
 SUMMARY:Après at the Airstream
@@ -164,7 +164,7 @@ URL:https://weekendscout.app/e/park-city/apres-at-the-airstream-canyons-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:park-city-apres-at-the-airstream-canyons-2026-sat-0@weekendscout.app
-DTSTAMP:20261203T035310Z
+DTSTAMP:20261203T041713Z
 DTSTART:20261205T210000Z
 DTEND:20261206T000000Z
 SUMMARY:Après at the Airstream
@@ -178,7 +178,7 @@ URL:https://weekendscout.app/e/park-city/apres-at-the-airstream-canyons-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:park-city-apres-at-the-airstream-canyons-2026-sun-0@weekendscout.app
-DTSTAMP:20261203T035310Z
+DTSTAMP:20261203T041713Z
 DTSTART:20261206T210000Z
 DTEND:20261207T000000Z
 SUMMARY:Après at the Airstream
@@ -192,7 +192,7 @@ URL:https://weekendscout.app/e/park-city/apres-at-the-airstream-canyons-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:park-city-gondola-art-stroll-canyons-village-2026-fri-0@weekendscout.app
-DTSTAMP:20261203T035310Z
+DTSTAMP:20261203T041713Z
 DTSTART:20261204T150000Z
 DTEND:20261205T050000Z
 SUMMARY:Gondola Art Stroll
@@ -205,7 +205,7 @@ URL:https://weekendscout.app/e/park-city/gondola-art-stroll-canyons-village-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:park-city-gondola-art-stroll-canyons-village-2026-sat-0@weekendscout.app
-DTSTAMP:20261203T035310Z
+DTSTAMP:20261203T041713Z
 DTSTART:20261205T150000Z
 DTEND:20261206T050000Z
 SUMMARY:Gondola Art Stroll
@@ -218,7 +218,7 @@ URL:https://weekendscout.app/e/park-city/gondola-art-stroll-canyons-village-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:park-city-gondola-art-stroll-canyons-village-2026-sun-0@weekendscout.app
-DTSTAMP:20261203T035310Z
+DTSTAMP:20261203T041713Z
 DTSTART:20261206T150000Z
 DTEND:20261207T050000Z
 SUMMARY:Gondola Art Stroll
@@ -231,7 +231,7 @@ URL:https://weekendscout.app/e/park-city/gondola-art-stroll-canyons-village-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:park-city-park-city-museum-2026-fri-0@weekendscout.app
-DTSTAMP:20261203T035310Z
+DTSTAMP:20261203T041713Z
 DTSTART:20261204T170000Z
 DTEND:20261205T000000Z
 SUMMARY:Park City Museum
@@ -244,7 +244,7 @@ URL:https://weekendscout.app/e/park-city/park-city-museum-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:park-city-park-city-museum-2026-sat-0@weekendscout.app
-DTSTAMP:20261203T035310Z
+DTSTAMP:20261203T041713Z
 DTSTART:20261205T170000Z
 DTEND:20261206T000000Z
 SUMMARY:Park City Museum
@@ -257,7 +257,7 @@ URL:https://weekendscout.app/e/park-city/park-city-museum-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:park-city-park-city-museum-2026-sun-0@weekendscout.app
-DTSTAMP:20261203T035310Z
+DTSTAMP:20261203T041713Z
 DTSTART:20261206T170000Z
 DTEND:20261207T000000Z
 SUMMARY:Park City Museum

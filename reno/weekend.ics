@@ -8,248 +8,211 @@ X-WR-CALDESC:Hand-checked weekend picks in Reno, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:reno-truckee-river-walk-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-TRANSP:TRANSPARENT
-SUMMARY:Truckee River Walk
-LOCATION:Truckee River Walk\, Riverwalk District\, Reno\, NV 89501
-DESCRIPTION:The downtown path along the Truckee River\, with shops\, bars 
- and Wingfield Park. Free. Details: https://weekendscout.app/e/reno/truckee
- -river-walk-2026-11/
-URL:https://weekendscout.app/e/reno/truckee-river-walk-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:reno-truckee-river-walk-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-TRANSP:TRANSPARENT
-SUMMARY:Truckee River Walk
-LOCATION:Truckee River Walk\, Riverwalk District\, Reno\, NV 89501
-DESCRIPTION:The downtown path along the Truckee River\, with shops\, bars 
- and Wingfield Park. Free. Details: https://weekendscout.app/e/reno/truckee
- -river-walk-2026-11/
-URL:https://weekendscout.app/e/reno/truckee-river-walk-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:reno-truckee-river-walk-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-TRANSP:TRANSPARENT
-SUMMARY:Truckee River Walk
-LOCATION:Truckee River Walk\, Riverwalk District\, Reno\, NV 89501
-DESCRIPTION:The downtown path along the Truckee River\, with shops\, bars 
- and Wingfield Park. Free. Details: https://weekendscout.app/e/reno/truckee
- -river-walk-2026-11/
-URL:https://weekendscout.app/e/reno/truckee-river-walk-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:reno-the-greatest-christmas-show-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART:20261128T030000Z
-DTEND:20261128T050000Z
-SUMMARY:The Greatest Christmas Show
-LOCATION:Eldorado Showroom\, 345 N Virginia St\, Reno\, NV 89501
-DESCRIPTION:A festive holiday variety show with sing-along songs and a vis
- it from Santa\, with five performances this weekend. Tickets. Details: htt
- ps://weekendscout.app/e/reno/the-greatest-christmas-show-2026-11/
-URL:https://weekendscout.app/e/reno/the-greatest-christmas-show-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:reno-the-greatest-christmas-show-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART:20261129T000000Z
-DTEND:20261129T020000Z
-SUMMARY:The Greatest Christmas Show
-LOCATION:Eldorado Showroom\, 345 N Virginia St\, Reno\, NV 89501
-DESCRIPTION:A festive holiday variety show with sing-along songs and a vis
- it from Santa\, with five performances this weekend. Tickets. Details: htt
- ps://weekendscout.app/e/reno/the-greatest-christmas-show-2026-11/
-URL:https://weekendscout.app/e/reno/the-greatest-christmas-show-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:reno-the-greatest-christmas-show-2026-11-sat-1@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART:20261129T030000Z
-DTEND:20261129T050000Z
-SUMMARY:The Greatest Christmas Show
-LOCATION:Eldorado Showroom\, 345 N Virginia St\, Reno\, NV 89501
-DESCRIPTION:A festive holiday variety show with sing-along songs and a vis
- it from Santa\, with five performances this weekend. Tickets. Details: htt
- ps://weekendscout.app/e/reno/the-greatest-christmas-show-2026-11/
-URL:https://weekendscout.app/e/reno/the-greatest-christmas-show-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:reno-the-greatest-christmas-show-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART:20261129T210000Z
-DTEND:20261129T230000Z
-SUMMARY:The Greatest Christmas Show
-LOCATION:Eldorado Showroom\, 345 N Virginia St\, Reno\, NV 89501
-DESCRIPTION:A festive holiday variety show with sing-along songs and a vis
- it from Santa\, with five performances this weekend. Tickets. Details: htt
- ps://weekendscout.app/e/reno/the-greatest-christmas-show-2026-11/
-URL:https://weekendscout.app/e/reno/the-greatest-christmas-show-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:reno-the-greatest-christmas-show-2026-11-sun-1@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART:20261130T000000Z
-DTEND:20261130T020000Z
-SUMMARY:The Greatest Christmas Show
-LOCATION:Eldorado Showroom\, 345 N Virginia St\, Reno\, NV 89501
-DESCRIPTION:A festive holiday variety show with sing-along songs and a vis
- it from Santa\, with five performances this weekend. Tickets. Details: htt
- ps://weekendscout.app/e/reno/the-greatest-christmas-show-2026-11/
-URL:https://weekendscout.app/e/reno/the-greatest-christmas-show-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:reno-nevada-wolf-pack-vs-humboldt-state-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART:20261128T220000Z
-DTEND:20261129T000000Z
-SUMMARY:Nevada Wolf Pack vs. Cal Poly Humboldt
-LOCATION:Lawlor Events Center\, 1500 N Virginia St\, Reno\, NV 89503
-DESCRIPTION:Wolf Pack men's basketball hosts Cal Poly Humboldt on Saturday
-  afternoon at Lawlor. Tickets. Details: https://weekendscout.app/e/reno/ne
- vada-wolf-pack-vs-humboldt-state-2026-11/
-URL:https://weekendscout.app/e/reno/nevada-wolf-pack-vs-humboldt-state-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:reno-scott-bradlee-s-postmodern-jukebox-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART:20261129T040000Z
-DTEND:20261129T060000Z
-SUMMARY:Scott Bradlee’s Postmodern Jukebox
-LOCATION:Silver Legacy\, 407 N Virginia St\, Reno\, NV 89501
-DESCRIPTION:Pop songs reimagined as vintage jazz and swing. Tickets. Detai
- ls: https://weekendscout.app/e/reno/scott-bradlee-s-postmodern-jukebox-202
- 6-11/
-URL:https://weekendscout.app/e/reno/scott-bradlee-s-postmodern-jukebox-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:reno-peanutcracker-the-story-in-a-nutshell-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART:20261129T210000Z
-DTEND:20261129T230000Z
-SUMMARY:Peanutcracker: The Story in a Nutshell
+UID:reno-reno-phil-spirit-of-the-season-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART:20261205T030000Z
+DTEND:20261205T050000Z
+SUMMARY:Reno Phil: Spirit of the Season – Hometown Holidays
 LOCATION:Pioneer Center for the Performing Arts\, 100 S Virginia St\, Reno
  \, NV 89501
-DESCRIPTION:Sierra Nevada Ballet's short\, kid-sized take on The Nutcracke
- r\, with two Sunday shows. Tickets. Details: https://weekendscout.app/e/re
- no/peanutcracker-the-story-in-a-nutshell-2026-11/
-URL:https://weekendscout.app/e/reno/peanutcracker-the-story-in-a-nutshell-2026-11/
+DESCRIPTION:The Reno Philharmonic's family-friendly holiday concert\, with
+  four performances this weekend. Doors open an hour before each show. Tick
+ ets. Details: https://weekendscout.app/e/reno/reno-phil-spirit-of-the-seas
+ on-2026-12/
+URL:https://weekendscout.app/e/reno/reno-phil-spirit-of-the-season-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:reno-peanutcracker-the-story-in-a-nutshell-2026-11-sun-1@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART:20261130T010000Z
-DTEND:20261130T030000Z
-SUMMARY:Peanutcracker: The Story in a Nutshell
+UID:reno-reno-phil-spirit-of-the-season-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART:20261205T220000Z
+DTEND:20261206T000000Z
+SUMMARY:Reno Phil: Spirit of the Season – Hometown Holidays
 LOCATION:Pioneer Center for the Performing Arts\, 100 S Virginia St\, Reno
  \, NV 89501
-DESCRIPTION:Sierra Nevada Ballet's short\, kid-sized take on The Nutcracke
- r\, with two Sunday shows. Tickets. Details: https://weekendscout.app/e/re
- no/peanutcracker-the-story-in-a-nutshell-2026-11/
-URL:https://weekendscout.app/e/reno/peanutcracker-the-story-in-a-nutshell-2026-11/
+DESCRIPTION:The Reno Philharmonic's family-friendly holiday concert\, with
+  four performances this weekend. Doors open an hour before each show. Tick
+ ets. Details: https://weekendscout.app/e/reno/reno-phil-spirit-of-the-seas
+ on-2026-12/
+URL:https://weekendscout.app/e/reno/reno-phil-spirit-of-the-season-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:reno-home-for-the-holidays-greater-nevada-field-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART:20261128T010000Z
-DTEND:20261128T050000Z
+UID:reno-reno-phil-spirit-of-the-season-2026-12-sat-1@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART:20261206T030000Z
+DTEND:20261206T050000Z
+SUMMARY:Reno Phil: Spirit of the Season – Hometown Holidays
+LOCATION:Pioneer Center for the Performing Arts\, 100 S Virginia St\, Reno
+ \, NV 89501
+DESCRIPTION:The Reno Philharmonic's family-friendly holiday concert\, with
+  four performances this weekend. Doors open an hour before each show. Tick
+ ets. Details: https://weekendscout.app/e/reno/reno-phil-spirit-of-the-seas
+ on-2026-12/
+URL:https://weekendscout.app/e/reno/reno-phil-spirit-of-the-season-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:reno-reno-phil-spirit-of-the-season-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART:20261206T220000Z
+DTEND:20261207T000000Z
+SUMMARY:Reno Phil: Spirit of the Season – Hometown Holidays
+LOCATION:Pioneer Center for the Performing Arts\, 100 S Virginia St\, Reno
+ \, NV 89501
+DESCRIPTION:The Reno Philharmonic's family-friendly holiday concert\, with
+  four performances this weekend. Doors open an hour before each show. Tick
+ ets. Details: https://weekendscout.app/e/reno/reno-phil-spirit-of-the-seas
+ on-2026-12/
+URL:https://weekendscout.app/e/reno/reno-phil-spirit-of-the-season-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:reno-home-for-the-holidays-greater-nevada-field-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART:20261205T010000Z
+DTEND:20261205T050000Z
 SUMMARY:Home for the Holidays
 LOCATION:Greater Nevada Field\, 250 Evans Ave\, Reno\, NV 89501
-DESCRIPTION:The Reno Aces' ballpark light show opens Black Friday\, with a
-  100-foot tree on the field\, lights on every seat and free hot chocolate 
- with each ticket. Kids 2 and under are free. Tickets. Details: https://wee
- kendscout.app/e/reno/home-for-the-holidays-greater-nevada-field-2026-11/
-URL:https://weekendscout.app/e/reno/home-for-the-holidays-greater-nevada-field-2026-11/
+DESCRIPTION:The Reno Aces' ballpark light show\, with a 100-foot tree on t
+ he field\, lights on every seat and free hot chocolate with each ticket. K
+ ids 2 and under are free. $22.60–$27.75. Details: https://weekendscout.a
+ pp/e/reno/home-for-the-holidays-greater-nevada-field-2026-12/
+URL:https://weekendscout.app/e/reno/home-for-the-holidays-greater-nevada-field-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:reno-home-for-the-holidays-greater-nevada-field-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART:20261129T010000Z
-DTEND:20261129T050000Z
+UID:reno-home-for-the-holidays-greater-nevada-field-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART:20261206T010000Z
+DTEND:20261206T050000Z
 SUMMARY:Home for the Holidays
 LOCATION:Greater Nevada Field\, 250 Evans Ave\, Reno\, NV 89501
-DESCRIPTION:The Reno Aces' ballpark light show opens Black Friday\, with a
-  100-foot tree on the field\, lights on every seat and free hot chocolate 
- with each ticket. Kids 2 and under are free. Tickets. Details: https://wee
- kendscout.app/e/reno/home-for-the-holidays-greater-nevada-field-2026-11/
-URL:https://weekendscout.app/e/reno/home-for-the-holidays-greater-nevada-field-2026-11/
+DESCRIPTION:The Reno Aces' ballpark light show\, with a 100-foot tree on t
+ he field\, lights on every seat and free hot chocolate with each ticket. K
+ ids 2 and under are free. $22.60–$27.75. Details: https://weekendscout.a
+ pp/e/reno/home-for-the-holidays-greater-nevada-field-2026-12/
+URL:https://weekendscout.app/e/reno/home-for-the-holidays-greater-nevada-field-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:reno-home-for-the-holidays-greater-nevada-field-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART:20261130T010000Z
-DTEND:20261130T050000Z
+UID:reno-home-for-the-holidays-greater-nevada-field-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART:20261207T010000Z
+DTEND:20261207T050000Z
 SUMMARY:Home for the Holidays
 LOCATION:Greater Nevada Field\, 250 Evans Ave\, Reno\, NV 89501
-DESCRIPTION:The Reno Aces' ballpark light show opens Black Friday\, with a
-  100-foot tree on the field\, lights on every seat and free hot chocolate 
- with each ticket. Kids 2 and under are free. Tickets. Details: https://wee
- kendscout.app/e/reno/home-for-the-holidays-greater-nevada-field-2026-11/
-URL:https://weekendscout.app/e/reno/home-for-the-holidays-greater-nevada-field-2026-11/
+DESCRIPTION:The Reno Aces' ballpark light show\, with a 100-foot tree on t
+ he field\, lights on every seat and free hot chocolate with each ticket. K
+ ids 2 and under are free. $22.60–$27.75. Details: https://weekendscout.a
+ pp/e/reno/home-for-the-holidays-greater-nevada-field-2026-12/
+URL:https://weekendscout.app/e/reno/home-for-the-holidays-greater-nevada-field-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:reno-laugh-factory-silver-legacy-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
+UID:reno-dweezil-zappa-grand-sierra-2026-12-04-fri-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART:20261205T040000Z
+DTEND:20261205T060000Z
+SUMMARY:Dweezil Zappa
+LOCATION:Grand Theatre at Grand Sierra Resort\, 2500 E 2nd St\, Reno\, NV 
+ 89595
+DESCRIPTION:The guitarist plays the music of his father\, Frank Zappa\, in
+  the resort's Grand Theatre. Doors at 7 p.m. Tickets. Details: https://wee
+ kendscout.app/e/reno/dweezil-zappa-grand-sierra-2026-12-04/
+URL:https://weekendscout.app/e/reno/dweezil-zappa-grand-sierra-2026-12-04/
+END:VEVENT
+BEGIN:VEVENT
+UID:reno-marcus-king-band-grand-sierra-2026-12-05-sat-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART:20261206T040000Z
+DTEND:20261206T060000Z
+SUMMARY:The Marcus King Band
+LOCATION:Grand Theatre at Grand Sierra Resort\, 2500 E 2nd St\, Reno\, NV 
+ 89595
+DESCRIPTION:The Southern rock and soul guitarist and his band on Saturday 
+ night. Doors at 7 p.m. From $34.50 + fees. Details: https://weekendscout.a
+ pp/e/reno/marcus-king-band-grand-sierra-2026-12-05/
+URL:https://weekendscout.app/e/reno/marcus-king-band-grand-sierra-2026-12-05/
+END:VEVENT
+BEGIN:VEVENT
+UID:reno-jessimae-peluso-laugh-factory-reno-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
 TRANSP:TRANSPARENT
-SUMMARY:Laugh Factory Stand-Up
+SUMMARY:Jessimae Peluso
 LOCATION:Laugh Factory at Silver Legacy\, 407 N Virginia St\, Reno\, NV 89
  501
-DESCRIPTION:Touring stand-up comics at the Silver Legacy's comedy club\, w
- ith shows Friday through Sunday. Friday and Saturday seats are $37.24 and 
- Sunday seats are $32.24\, plus fees. $32.24–$37.24 + fees. Details: http
- s://weekendscout.app/e/reno/laugh-factory-silver-legacy-2026-11/
-URL:https://weekendscout.app/e/reno/laugh-factory-silver-legacy-2026-11/
+DESCRIPTION:Stand-up from the comedian and podcaster\, with two shows Frid
+ ay and Saturday and one Sunday. Seating is first come\, first served. $32.
+ 24–$37.24 + fees. Details: https://weekendscout.app/e/reno/jessimae-pelu
+ so-laugh-factory-reno-2026-12/
+URL:https://weekendscout.app/e/reno/jessimae-peluso-laugh-factory-reno-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:reno-laugh-factory-silver-legacy-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
+UID:reno-jessimae-peluso-laugh-factory-reno-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
 TRANSP:TRANSPARENT
-SUMMARY:Laugh Factory Stand-Up
+SUMMARY:Jessimae Peluso
 LOCATION:Laugh Factory at Silver Legacy\, 407 N Virginia St\, Reno\, NV 89
  501
-DESCRIPTION:Touring stand-up comics at the Silver Legacy's comedy club\, w
- ith shows Friday through Sunday. Friday and Saturday seats are $37.24 and 
- Sunday seats are $32.24\, plus fees. $32.24–$37.24 + fees. Details: http
- s://weekendscout.app/e/reno/laugh-factory-silver-legacy-2026-11/
-URL:https://weekendscout.app/e/reno/laugh-factory-silver-legacy-2026-11/
+DESCRIPTION:Stand-up from the comedian and podcaster\, with two shows Frid
+ ay and Saturday and one Sunday. Seating is first come\, first served. $32.
+ 24–$37.24 + fees. Details: https://weekendscout.app/e/reno/jessimae-pelu
+ so-laugh-factory-reno-2026-12/
+URL:https://weekendscout.app/e/reno/jessimae-peluso-laugh-factory-reno-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:reno-laugh-factory-silver-legacy-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
+UID:reno-jessimae-peluso-laugh-factory-reno-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT
-SUMMARY:Laugh Factory Stand-Up
+SUMMARY:Jessimae Peluso
 LOCATION:Laugh Factory at Silver Legacy\, 407 N Virginia St\, Reno\, NV 89
  501
-DESCRIPTION:Touring stand-up comics at the Silver Legacy's comedy club\, w
- ith shows Friday through Sunday. Friday and Saturday seats are $37.24 and 
- Sunday seats are $32.24\, plus fees. $32.24–$37.24 + fees. Details: http
- s://weekendscout.app/e/reno/laugh-factory-silver-legacy-2026-11/
-URL:https://weekendscout.app/e/reno/laugh-factory-silver-legacy-2026-11/
+DESCRIPTION:Stand-up from the comedian and podcaster\, with two shows Frid
+ ay and Saturday and one Sunday. Seating is first come\, first served. $32.
+ 24–$37.24 + fees. Details: https://weekendscout.app/e/reno/jessimae-pelu
+ so-laugh-factory-reno-2026-12/
+URL:https://weekendscout.app/e/reno/jessimae-peluso-laugh-factory-reno-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:reno-riverside-farmers-market-2026-11-29-sun-0@weekendscout.app
-DTSTAMP:20261203T035310Z
-DTSTART:20261129T170000Z
-DTEND:20261129T210000Z
-SUMMARY:Riverside Farmers Market
-LOCATION:Idlewild Park\, 1000 Cowan Dr\, Reno\, NV 89509
-DESCRIPTION:Local farmers\, ranchers and food makers set up in Idlewild Pa
- rk on Sunday morning\, the last market of the fall season. Free. Details: 
- https://weekendscout.app/e/reno/riverside-farmers-market-2026-11-29/
-URL:https://weekendscout.app/e/reno/riverside-farmers-market-2026-11-29/
+UID:reno-truckee-river-walk-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+TRANSP:TRANSPARENT
+SUMMARY:Truckee River Walk
+LOCATION:Truckee River Walk\, Riverwalk District\, Reno\, NV 89501
+DESCRIPTION:The downtown path along the Truckee River\, with shops\, bars 
+ and Wingfield Park\; a short walk from the Pioneer Center and the ballpark
+ . Free. Details: https://weekendscout.app/e/reno/truckee-river-walk-2026-1
+ 2/
+URL:https://weekendscout.app/e/reno/truckee-river-walk-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:reno-truckee-river-walk-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+TRANSP:TRANSPARENT
+SUMMARY:Truckee River Walk
+LOCATION:Truckee River Walk\, Riverwalk District\, Reno\, NV 89501
+DESCRIPTION:The downtown path along the Truckee River\, with shops\, bars 
+ and Wingfield Park\; a short walk from the Pioneer Center and the ballpark
+ . Free. Details: https://weekendscout.app/e/reno/truckee-river-walk-2026-1
+ 2/
+URL:https://weekendscout.app/e/reno/truckee-river-walk-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:reno-truckee-river-walk-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T041713Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+TRANSP:TRANSPARENT
+SUMMARY:Truckee River Walk
+LOCATION:Truckee River Walk\, Riverwalk District\, Reno\, NV 89501
+DESCRIPTION:The downtown path along the Truckee River\, with shops\, bars 
+ and Wingfield Park\; a short walk from the Pioneer Center and the ballpark
+ . Free. Details: https://weekendscout.app/e/reno/truckee-river-walk-2026-1
+ 2/
+URL:https://weekendscout.app/e/reno/truckee-river-walk-2026-12/
 END:VEVENT
 END:VCALENDAR

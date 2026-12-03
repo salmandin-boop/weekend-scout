@@ -1,0 +1,118 @@
+{
+ "city": "burlington",
+ "updated": "2026-12-02",
+ "source": "Hello Burlington 2026 downtown foodie guide, Wanderlog Burlington lists (place pages for coordinates), Mapcarta/OSM and official museum pages; Nominatim blocked",
+ "spots": [
+  {
+   "name": "Hen of the Wood",
+   "kind": "dinner",
+   "cuisine": "Farm-to-table",
+   "area": "Downtown (Cherry St)",
+   "lat": 44.47911,
+   "lon": -73.21746
+  },
+  {
+   "name": "Honey Road",
+   "kind": "dinner",
+   "cuisine": "Eastern Mediterranean small plates",
+   "area": "Church Street",
+   "lat": 44.47611,
+   "lon": -73.21225
+  },
+  {
+   "name": "Pizzeria Verità",
+   "kind": "dinner",
+   "cuisine": "Neapolitan pizza & cocktails",
+   "area": "Downtown (St Paul St)",
+   "lat": 44.4752,
+   "lon": -73.2136
+  },
+  {
+   "name": "Leunig's Bistro",
+   "kind": "dinner",
+   "cuisine": "French bistro",
+   "area": "Church Street",
+   "lat": 44.47725,
+   "lon": -73.21283
+  },
+  {
+   "name": "American Flatbread Burlington",
+   "kind": "lunch",
+   "cuisine": "Wood-fired flatbread pizza",
+   "area": "Downtown (St Paul St)",
+   "lat": 44.47662,
+   "lon": -73.21426
+  },
+  {
+   "name": "Farmhouse Tap & Grill",
+   "kind": "lunch",
+   "cuisine": "Burgers & local fare",
+   "area": "Downtown (Bank St)",
+   "lat": 44.4784,
+   "lon": -73.21331
+  },
+  {
+   "name": "Juniper",
+   "kind": "drinks",
+   "cuisine": "Cocktails (Hotel Vermont)",
+   "area": "Downtown (Cherry St)",
+   "lat": 44.47877,
+   "lon": -73.21744
+  },
+  {
+   "name": "Church Street Marketplace",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Downtown",
+   "lat": 44.478,
+   "lon": -73.213,
+   "price": "Free",
+   "blurb": "Burlington's four-block pedestrian street of shops, restaurants and street performers, lit up for the holidays.",
+   "blurbEs": "La calle peatonal de cuatro cuadras de Burlington, con tiendas, restaurantes y artistas callejeros, iluminada para las fiestas."
+  },
+  {
+   "name": "ECHO, Leahy Center for Lake Champlain",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Waterfront",
+   "lat": 44.47651,
+   "lon": -73.22107,
+   "price": "Tickets",
+   "blurb": "Hands-on science and nature museum on the Lake Champlain waterfront, a good pick for kids on a cold day.",
+   "blurbEs": "Museo interactivo de ciencia y naturaleza junto al lago Champlain, una buena opción para niños en un día frío."
+  },
+  {
+   "name": "Battery Park",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Downtown / Waterfront",
+   "lat": 44.4797,
+   "lon": -73.22019,
+   "price": "Free",
+   "blurb": "Public park on the western edge of downtown with Lake Champlain views, a playground and a bandshell.",
+   "blurbEs": "Parque público en el borde oeste del centro con vistas al lago Champlain, área de juegos y un escenario al aire libre."
+  },
+  {
+   "name": "Fleming Museum of Art",
+   "kind": "always",
+   "cuisine": "",
+   "area": "UVM campus",
+   "lat": 44.47991,
+   "lon": -73.19713,
+   "price": "Free",
+   "blurb": "UVM's art museum, free and open to all; open Tuesday–Saturday through Dec. 12, then closed for winter recess until Feb. 1.",
+   "blurbEs": "El museo de arte de UVM, gratis y abierto a todos; abre de martes a sábado hasta el 12 de diciembre y luego cierra por el receso de invierno hasta el 1 de febrero."
+  },
+  {
+   "name": "Shelburne Museum",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Shelburne",
+   "lat": 44.3709,
+   "lon": -73.2315,
+   "price": "Tickets",
+   "blurb": "Sprawling museum campus south of Burlington; through Jan. 3 its grounds glow with the Winter Lights walk, 4:30–8 p.m.",
+   "blurbEs": "Amplio museo al sur de Burlington; hasta el 3 de enero sus terrenos se iluminan con el recorrido Winter Lights, de 4:30 a 8 p.m."
+  }
+ ]
+}
