@@ -8,198 +8,222 @@ X-WR-CALDESC:Hand-checked weekend picks in Honolulu, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:honolulu-waikiki-holiday-parade-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T020927Z
-DTSTART:20261128T050000Z
-DTEND:20261128T070000Z
-SUMMARY:Waikiki Holiday Parade
-LOCATION:Kalakaua Avenue\, Kalakaua Ave\, Fort DeRussy to Kapiolani Park\,
-  Honolulu\, HI 96815
-DESCRIPTION:Marching bands from across the country parade 1.5 miles down K
- alakaua Avenue the night after Thanksgiving. Free. Details: https://weeken
- dscout.app/e/honolulu/waikiki-holiday-parade-2026-11/
-URL:https://weekendscout.app/e/honolulu/waikiki-holiday-parade-2026-11/
+UID:honolulu-honolulu-city-lights-opening-2026-12-05-sat-0@weekendscout.app
+DTSTAMP:20261203T023149Z
+DTSTART:20261206T020000Z
+DTEND:20261206T080000Z
+SUMMARY:Honolulu City Lights Opening Night
+LOCATION:Honolulu Hale\, 530 S King St\, Honolulu\, HI 96813
+DESCRIPTION:The holiday season kicks off downtown with the Mayor's tree li
+ ghting at 6 p.m.\, the Public Workers' Electric Light Parade from ʻAʻala
+  Park\, food vendors on Punchbowl Street and free photos with Santa (7–9
+  p.m.). The tree and wreath exhibits inside Honolulu Hale stay open until 
+ 10 p.m. Free. Details: https://weekendscout.app/e/honolulu/honolulu-city-l
+ ights-opening-2026-12-05/
+URL:https://weekendscout.app/e/honolulu/honolulu-city-lights-opening-2026-12-05/
 END:VEVENT
 BEGIN:VEVENT
-UID:honolulu-jo-koy-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T020927Z
-DTSTART:20261128T060000Z
-DTEND:20261128T080000Z
-SUMMARY:Jo Koy
-LOCATION:Neal S. Blaisdell Center Arena\, 777 Ward Ave\, Honolulu\, HI 968
- 14
-DESCRIPTION:The Honolulu-favorite comedian plays two nights at the Blaisde
- ll Arena. Tickets. Details: https://weekendscout.app/e/honolulu/jo-koy-202
- 6-11/
-URL:https://weekendscout.app/e/honolulu/jo-koy-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:honolulu-jo-koy-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T020927Z
-DTSTART:20261129T060000Z
-DTEND:20261129T080000Z
-SUMMARY:Jo Koy
-LOCATION:Neal S. Blaisdell Center Arena\, 777 Ward Ave\, Honolulu\, HI 968
- 14
-DESCRIPTION:The Honolulu-favorite comedian plays two nights at the Blaisde
- ll Arena. Tickets. Details: https://weekendscout.app/e/honolulu/jo-koy-202
- 6-11/
-URL:https://weekendscout.app/e/honolulu/jo-koy-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:honolulu-josh-johnson-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T020927Z
-DTSTART:20261128T050000Z
-DTEND:20261128T070000Z
-SUMMARY:Josh Johnson's Comedy Band Camp
-LOCATION:Hawaii Theatre\, 1130 Bethel St\, Honolulu\, HI 96813
-DESCRIPTION:Stand-up from the Daily Show writer and comic\, two nights in 
- the historic downtown theater. Tickets. Details: https://weekendscout.app/
- e/honolulu/josh-johnson-2026-11/
-URL:https://weekendscout.app/e/honolulu/josh-johnson-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:honolulu-josh-johnson-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T020927Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-TRANSP:TRANSPARENT
-SUMMARY:Josh Johnson's Comedy Band Camp
-LOCATION:Hawaii Theatre\, 1130 Bethel St\, Honolulu\, HI 96813
-DESCRIPTION:Stand-up from the Daily Show writer and comic\, two nights in 
- the historic downtown theater. Tickets. Details: https://weekendscout.app/
- e/honolulu/josh-johnson-2026-11/
-URL:https://weekendscout.app/e/honolulu/josh-johnson-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:honolulu-the-book-of-mormon-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T020927Z
-DTSTART:20261128T000000Z
-DTEND:20261128T020000Z
-SUMMARY:The Book of Mormon
-LOCATION:Neal S. Blaisdell Center Concert Hall\, 777 Ward Ave\, Honolulu\,
-  HI 96814
-DESCRIPTION:The Tony-winning musical comedy runs through December 6\; adul
- t humor. Tickets. Details: https://weekendscout.app/e/honolulu/the-book-of
- -mormon-2026-11/
-URL:https://weekendscout.app/e/honolulu/the-book-of-mormon-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:honolulu-the-book-of-mormon-2026-11-fri-1@weekendscout.app
-DTSTAMP:20261203T020927Z
-DTSTART:20261128T060000Z
-DTEND:20261128T080000Z
-SUMMARY:The Book of Mormon
-LOCATION:Neal S. Blaisdell Center Concert Hall\, 777 Ward Ave\, Honolulu\,
-  HI 96814
-DESCRIPTION:The Tony-winning musical comedy runs through December 6\; adul
- t humor. Tickets. Details: https://weekendscout.app/e/honolulu/the-book-of
- -mormon-2026-11/
-URL:https://weekendscout.app/e/honolulu/the-book-of-mormon-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:honolulu-the-book-of-mormon-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T020927Z
-DTSTART:20261129T000000Z
-DTEND:20261129T020000Z
-SUMMARY:The Book of Mormon
-LOCATION:Neal S. Blaisdell Center Concert Hall\, 777 Ward Ave\, Honolulu\,
-  HI 96814
-DESCRIPTION:The Tony-winning musical comedy runs through December 6\; adul
- t humor. Tickets. Details: https://weekendscout.app/e/honolulu/the-book-of
- -mormon-2026-11/
-URL:https://weekendscout.app/e/honolulu/the-book-of-mormon-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:honolulu-the-book-of-mormon-2026-11-sat-1@weekendscout.app
-DTSTAMP:20261203T020927Z
-DTSTART:20261129T060000Z
-DTEND:20261129T080000Z
-SUMMARY:The Book of Mormon
-LOCATION:Neal S. Blaisdell Center Concert Hall\, 777 Ward Ave\, Honolulu\,
-  HI 96814
-DESCRIPTION:The Tony-winning musical comedy runs through December 6\; adul
- t humor. Tickets. Details: https://weekendscout.app/e/honolulu/the-book-of
- -mormon-2026-11/
-URL:https://weekendscout.app/e/honolulu/the-book-of-mormon-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:honolulu-the-book-of-mormon-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T020927Z
-DTSTART:20261129T230000Z
-DTEND:20261130T010000Z
-SUMMARY:The Book of Mormon
-LOCATION:Neal S. Blaisdell Center Concert Hall\, 777 Ward Ave\, Honolulu\,
-  HI 96814
-DESCRIPTION:The Tony-winning musical comedy runs through December 6\; adul
- t humor. Tickets. Details: https://weekendscout.app/e/honolulu/the-book-of
- -mormon-2026-11/
-URL:https://weekendscout.app/e/honolulu/the-book-of-mormon-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:honolulu-the-book-of-mormon-2026-11-sun-1@weekendscout.app
-DTSTAMP:20261203T020927Z
-DTSTART:20261130T043000Z
-DTEND:20261130T063000Z
-SUMMARY:The Book of Mormon
-LOCATION:Neal S. Blaisdell Center Concert Hall\, 777 Ward Ave\, Honolulu\,
-  HI 96814
-DESCRIPTION:The Tony-winning musical comedy runs through December 6\; adul
- t humor. Tickets. Details: https://weekendscout.app/e/honolulu/the-book-of
- -mormon-2026-11/
-URL:https://weekendscout.app/e/honolulu/the-book-of-mormon-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:honolulu-hawai-i-rainbow-warriors-football-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T020927Z
-DTSTART:20261129T040000Z
-DTEND:20261129T060000Z
-SUMMARY:Hawaiʻi Rainbow Warriors vs. Sacramento State
-LOCATION:Clarence T.C. Ching Athletics Complex\, 1337 Lower Campus Rd\, Ho
- nolulu\, HI 96822
-DESCRIPTION:UH closes its home season with Senior Night\, a White Out game
-  on Saturday night in Mānoa. Tickets. Details: https://weekendscout.app/e
- /honolulu/hawai-i-rainbow-warriors-football-2026-11/
-URL:https://weekendscout.app/e/honolulu/hawai-i-rainbow-warriors-football-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:honolulu-anuhea-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T020927Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-TRANSP:TRANSPARENT
-SUMMARY:Anuhea's Grateful & Grooving Thanksgiving Celebration
-LOCATION:Blue Note Hawaii\, 2335 Kalakaua Ave\, Honolulu\, HI 96815
-DESCRIPTION:The Maui-born singer-songwriter’s Thanksgiving-weekend show 
- in Waikīkī’s intimate jazz club. Tickets. Details: https://weekendscou
- t.app/e/honolulu/anuhea-2026-11/
-URL:https://weekendscout.app/e/honolulu/anuhea-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:honolulu-holiday-craft-fair-mission-houses-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T020927Z
-DTSTART:20261128T183000Z
-DTEND:20261129T010000Z
-SUMMARY:55th Annual Holiday Craft Fair
+UID:honolulu-city-lights-family-evening-mission-houses-2026-12-05-sat-0@weekendscout.app
+DTSTAMP:20261203T023149Z
+DTSTART:20261206T023000Z
+DTEND:20261206T070000Z
+SUMMARY:Honolulu City Lights Family Evening
 LOCATION:Hawaiian Mission Houses Historic Site and Archives\, 553 S King S
  t\, Honolulu\, HI 96813
-DESCRIPTION:Local makers sell handmade gifts on the grounds of the histori
- c Mission Houses downtown. Guided site tours are extra. Free entry. Detail
- s: https://weekendscout.app/e/honolulu/holiday-craft-fair-mission-houses-2
- 026-11/
-URL:https://weekendscout.app/e/honolulu/holiday-craft-fair-mission-houses-2026-11/
+DESCRIPTION:Watch the Electric Light Parade from the lawn across from Hono
+ lulu Hale\, with keiki games and candle making from 4:30 to 6 p.m. and sel
+ f-guided house tours. Bring chairs or blankets\; outside food is allowed. 
+ $10\, under 5 free. Details: https://weekendscout.app/e/honolulu/city-ligh
+ ts-family-evening-mission-houses-2026-12-05/
+URL:https://weekendscout.app/e/honolulu/city-lights-family-evening-mission-houses-2026-12-05/
 END:VEVENT
 BEGIN:VEVENT
-UID:honolulu-kapolei-city-lights-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T020927Z
-DTSTART:20261129T030000Z
-DTEND:20261129T070000Z
-SUMMARY:Kapolei City Lights Block Party
+UID:honolulu-kapolei-city-lights-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T023149Z
+DTSTART:20261204T173000Z
+DTEND:20261205T080000Z
+SUMMARY:Kapolei City Lights
 LOCATION:Kapolei Hale\, 1000 Uluohia St\, Kapolei\, HI 96707
-DESCRIPTION:Opening night of Kapolei City Lights: a street block party wit
- h local vendors\, food and live music around Kapolei Hale\, plus a holiday
-  parade. Free. Details: https://weekendscout.app/e/honolulu/kapolei-city-l
- ights-2026-11/
-URL:https://weekendscout.app/e/honolulu/kapolei-city-lights-2026-11/
+DESCRIPTION:Kapolei Hale is decked out for the holidays with a 50-foot tre
+ e and "Paniolo Nights & Holiday Lights" displays\, free to stroll through 
+ the season. Free. Details: https://weekendscout.app/e/honolulu/kapolei-cit
+ y-lights-2026-12/
+URL:https://weekendscout.app/e/honolulu/kapolei-city-lights-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:honolulu-kapolei-city-lights-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T023149Z
+DTSTART:20261205T200000Z
+DTEND:20261206T080000Z
+SUMMARY:Kapolei City Lights
+LOCATION:Kapolei Hale\, 1000 Uluohia St\, Kapolei\, HI 96707
+DESCRIPTION:Kapolei Hale is decked out for the holidays with a 50-foot tre
+ e and "Paniolo Nights & Holiday Lights" displays\, free to stroll through 
+ the season. Free. Details: https://weekendscout.app/e/honolulu/kapolei-cit
+ y-lights-2026-12/
+URL:https://weekendscout.app/e/honolulu/kapolei-city-lights-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:honolulu-kapolei-city-lights-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T023149Z
+DTSTART:20261206T200000Z
+DTEND:20261207T080000Z
+SUMMARY:Kapolei City Lights
+LOCATION:Kapolei Hale\, 1000 Uluohia St\, Kapolei\, HI 96707
+DESCRIPTION:Kapolei Hale is decked out for the holidays with a 50-foot tre
+ e and "Paniolo Nights & Holiday Lights" displays\, free to stroll through 
+ the season. Free. Details: https://weekendscout.app/e/honolulu/kapolei-cit
+ y-lights-2026-12/
+URL:https://weekendscout.app/e/honolulu/kapolei-city-lights-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:honolulu-atsuko-okatsuka-2026-12-04-fri-0@weekendscout.app
+DTSTAMP:20261203T023149Z
+DTSTART:20261205T050000Z
+DTEND:20261205T070000Z
+SUMMARY:Atsuko Okatsuka: The Big Bowl Tour
+LOCATION:Hawaii Theatre\, 1130 Bethel St\, Honolulu\, HI 96813
+DESCRIPTION:Comedian Atsuko Okatsuka brings her Big Bowl Tour stand-up sho
+ w to the historic downtown theater. Tickets. Details: https://weekendscout
+ .app/e/honolulu/atsuko-okatsuka-2026-12-04/
+URL:https://weekendscout.app/e/honolulu/atsuko-okatsuka-2026-12-04/
+END:VEVENT
+BEGIN:VEVENT
+UID:honolulu-josh-tatofi-blue-note-2026-12-04-fri-0@weekendscout.app
+DTSTAMP:20261203T023149Z
+DTSTART:20261205T043000Z
+DTEND:20261205T063000Z
+SUMMARY:Josh Tatofi
+LOCATION:Blue Note Hawaii\, 2335 Kalakaua Ave\, Honolulu\, HI 96815
+DESCRIPTION:The local island R&B singer plays two shows a night at Waikīk
+ ī's intimate jazz club. $55–$75. Details: https://weekendscout.app/e/ho
+ nolulu/josh-tatofi-blue-note-2026-12-04/
+URL:https://weekendscout.app/e/honolulu/josh-tatofi-blue-note-2026-12-04/
+END:VEVENT
+BEGIN:VEVENT
+UID:honolulu-josh-tatofi-blue-note-2026-12-04-fri-1@weekendscout.app
+DTSTAMP:20261203T023149Z
+DTSTART:20261205T070000Z
+DTEND:20261205T090000Z
+SUMMARY:Josh Tatofi
+LOCATION:Blue Note Hawaii\, 2335 Kalakaua Ave\, Honolulu\, HI 96815
+DESCRIPTION:The local island R&B singer plays two shows a night at Waikīk
+ ī's intimate jazz club. $55–$75. Details: https://weekendscout.app/e/ho
+ nolulu/josh-tatofi-blue-note-2026-12-04/
+URL:https://weekendscout.app/e/honolulu/josh-tatofi-blue-note-2026-12-04/
+END:VEVENT
+BEGIN:VEVENT
+UID:honolulu-josh-tatofi-blue-note-2026-12-04-sat-0@weekendscout.app
+DTSTAMP:20261203T023149Z
+DTSTART:20261206T043000Z
+DTEND:20261206T063000Z
+SUMMARY:Josh Tatofi
+LOCATION:Blue Note Hawaii\, 2335 Kalakaua Ave\, Honolulu\, HI 96815
+DESCRIPTION:The local island R&B singer plays two shows a night at Waikīk
+ ī's intimate jazz club. $55–$75. Details: https://weekendscout.app/e/ho
+ nolulu/josh-tatofi-blue-note-2026-12-04/
+URL:https://weekendscout.app/e/honolulu/josh-tatofi-blue-note-2026-12-04/
+END:VEVENT
+BEGIN:VEVENT
+UID:honolulu-josh-tatofi-blue-note-2026-12-04-sat-1@weekendscout.app
+DTSTAMP:20261203T023149Z
+DTSTART:20261206T070000Z
+DTEND:20261206T090000Z
+SUMMARY:Josh Tatofi
+LOCATION:Blue Note Hawaii\, 2335 Kalakaua Ave\, Honolulu\, HI 96815
+DESCRIPTION:The local island R&B singer plays two shows a night at Waikīk
+ ī's intimate jazz club. $55–$75. Details: https://weekendscout.app/e/ho
+ nolulu/josh-tatofi-blue-note-2026-12-04/
+URL:https://weekendscout.app/e/honolulu/josh-tatofi-blue-note-2026-12-04/
+END:VEVENT
+BEGIN:VEVENT
+UID:honolulu-hookena-holidays-blue-note-2026-12-06-sun-0@weekendscout.app
+DTSTAMP:20261203T023149Z
+DTSTART:20261207T040000Z
+DTEND:20261207T053000Z
+SUMMARY:Hoʻokena for the Holidays featuring Maila Gibson
+LOCATION:Blue Note Hawaii\, 2335 Kalakaua Ave\, Honolulu\, HI 96815
+DESCRIPTION:Hawaiian music group Hoʻokena plays a holiday set with specia
+ l guest Maila Gibson. $35–$45. Details: https://weekendscout.app/e/honol
+ ulu/hookena-holidays-blue-note-2026-12-06/
+URL:https://weekendscout.app/e/honolulu/hookena-holidays-blue-note-2026-12-06/
+END:VEVENT
+BEGIN:VEVENT
+UID:honolulu-the-book-of-mormon-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T023149Z
+DTSTART:20261205T053000Z
+DTEND:20261205T073000Z
+SUMMARY:The Book of Mormon
+LOCATION:Neal S. Blaisdell Center Concert Hall\, 777 Ward Ave\, Honolulu\,
+  HI 96814
+DESCRIPTION:Final weekend for the Tony-winning musical comedy from the cre
+ ators of South Park\; adult humor. Tickets. Details: https://weekendscout.
+ app/e/honolulu/the-book-of-mormon-2026-12/
+URL:https://weekendscout.app/e/honolulu/the-book-of-mormon-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:honolulu-the-book-of-mormon-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T023149Z
+DTSTART:20261206T000000Z
+DTEND:20261206T020000Z
+SUMMARY:The Book of Mormon
+LOCATION:Neal S. Blaisdell Center Concert Hall\, 777 Ward Ave\, Honolulu\,
+  HI 96814
+DESCRIPTION:Final weekend for the Tony-winning musical comedy from the cre
+ ators of South Park\; adult humor. Tickets. Details: https://weekendscout.
+ app/e/honolulu/the-book-of-mormon-2026-12/
+URL:https://weekendscout.app/e/honolulu/the-book-of-mormon-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:honolulu-the-book-of-mormon-2026-12-sat-1@weekendscout.app
+DTSTAMP:20261203T023149Z
+DTSTART:20261206T060000Z
+DTEND:20261206T080000Z
+SUMMARY:The Book of Mormon
+LOCATION:Neal S. Blaisdell Center Concert Hall\, 777 Ward Ave\, Honolulu\,
+  HI 96814
+DESCRIPTION:Final weekend for the Tony-winning musical comedy from the cre
+ ators of South Park\; adult humor. Tickets. Details: https://weekendscout.
+ app/e/honolulu/the-book-of-mormon-2026-12/
+URL:https://weekendscout.app/e/honolulu/the-book-of-mormon-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:honolulu-the-book-of-mormon-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T023149Z
+DTSTART:20261206T230000Z
+DTEND:20261207T010000Z
+SUMMARY:The Book of Mormon
+LOCATION:Neal S. Blaisdell Center Concert Hall\, 777 Ward Ave\, Honolulu\,
+  HI 96814
+DESCRIPTION:Final weekend for the Tony-winning musical comedy from the cre
+ ators of South Park\; adult humor. Tickets. Details: https://weekendscout.
+ app/e/honolulu/the-book-of-mormon-2026-12/
+URL:https://weekendscout.app/e/honolulu/the-book-of-mormon-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:honolulu-the-book-of-mormon-2026-12-sun-1@weekendscout.app
+DTSTAMP:20261203T023149Z
+DTSTART:20261207T043000Z
+DTEND:20261207T063000Z
+SUMMARY:The Book of Mormon
+LOCATION:Neal S. Blaisdell Center Concert Hall\, 777 Ward Ave\, Honolulu\,
+  HI 96814
+DESCRIPTION:Final weekend for the Tony-winning musical comedy from the cre
+ ators of South Park\; adult humor. Tickets. Details: https://weekendscout.
+ app/e/honolulu/the-book-of-mormon-2026-12/
+URL:https://weekendscout.app/e/honolulu/the-book-of-mormon-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:honolulu-mele-kalikimaka-ei-nei-2026-12-05-sat-0@weekendscout.app
+DTSTAMP:20261203T023149Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+TRANSP:TRANSPARENT
+SUMMARY:Mele Kalikimaka\, Ei Nei
+LOCATION:Hawaii Theatre\, 1130 Bethel St\, Honolulu\, HI 96813
+DESCRIPTION:An island holiday concert in the restored 1922 Hawaii Theatre 
+ downtown\, a few blocks from the City Lights festivities. Tickets. Details
+ : https://weekendscout.app/e/honolulu/mele-kalikimaka-ei-nei-2026-12-05/
+URL:https://weekendscout.app/e/honolulu/mele-kalikimaka-ei-nei-2026-12-05/
 END:VEVENT
 END:VCALENDAR

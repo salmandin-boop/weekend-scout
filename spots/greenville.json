@@ -1,0 +1,18 @@
+{
+ "city": "greenville",
+ "updated": "2026-12-02",
+ "source": "Starter file, Dec 2026: only places with verified coordinates (from the Nov 2026 events file); restaurants and bars still to be added",
+ "spots": [
+  {
+   "name": "Falls Park on the Reedy",
+   "kind": "always",
+   "cuisine": "Park & waterfalls",
+   "area": "Downtown / West End",
+   "lat": 34.8443,
+   "lon": -82.4011,
+   "price": "Free",
+   "blurb": "Downtown waterfalls, gardens and the curved Liberty Bridge over the Reedy River.",
+   "blurbEs": "Cascadas en pleno centro, jardines y el puente curvo Liberty Bridge sobre el río Reedy."
+  }
+ ]
+}

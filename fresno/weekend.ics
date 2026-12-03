@@ -8,66 +8,234 @@ X-WR-CALDESC:Hand-checked weekend picks in Fresno, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:fresno-small-business-saturday-in-old-town-clovis-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T020927Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-TRANSP:TRANSPARENT
-SUMMARY:Small Business Saturday in Old Town Clovis
+UID:fresno-clovis-childrens-electric-christmas-parade-2026-12-05-sat-0@weekendscout.app
+DTSTAMP:20261203T023149Z
+DTSTART:20261206T023000Z
+DTEND:20261206T043000Z
+SUMMARY:Clovis Children's Electric Christmas Parade
 LOCATION:Old Town Clovis\, Pollasky Ave\, Clovis\, CA 93612
-DESCRIPTION:Shop the independent boutiques\, antique stores and cafés of 
- Old Town Clovis on Small Business Saturday. Free to browse. Details: https
- ://weekendscout.app/e/fresno/small-business-saturday-in-old-town-clovis-20
- 26-11/
-URL:https://weekendscout.app/e/fresno/small-business-saturday-in-old-town-clovis-2026-11/
+DESCRIPTION:Lit-up floats\, bands and community groups roll through Old To
+ wn Clovis in the Kiwanis Club's annual nighttime holiday parade. Free. Det
+ ails: https://weekendscout.app/e/fresno/clovis-childrens-electric-christma
+ s-parade-2026-12-05/
+URL:https://weekendscout.app/e/fresno/clovis-childrens-electric-christmas-parade-2026-12-05/
 END:VEVENT
 BEGIN:VEVENT
-UID:fresno-the-music-of-hey-arnold-live-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T020927Z
-DTSTART:20261129T040000Z
-DTEND:20261129T060000Z
-SUMMARY:The Music of Hey Arnold! Live!
+UID:fresno-fresno-phil-home-for-the-holidays-2026-12-05-sat-0@weekendscout.app
+DTSTAMP:20261203T023149Z
+DTSTART:20261206T033000Z
+DTEND:20261206T053000Z
+SUMMARY:Fresno Philharmonic: Home for the Holidays
+LOCATION:William Saroyan Theatre\, 730 M St\, Fresno\, CA 93721
+DESCRIPTION:The Philharmonic's annual holiday concert with the Fresno Mast
+ er Chorale and mezzo-soprano Laurel Semerdjian: music from A Charlie Brown
+  Christmas\, Frozen and Sleigh Ride. Come early for hot chocolate and tree
+  photos. Tickets. Details: https://weekendscout.app/e/fresno/fresno-phil-h
+ ome-for-the-holidays-2026-12-05/
+URL:https://weekendscout.app/e/fresno/fresno-phil-home-for-the-holidays-2026-12-05/
+END:VEVENT
+BEGIN:VEVENT
+UID:fresno-zoolights-fresno-chaffee-zoo-2026-12-04-fri-0@weekendscout.app
+DTSTAMP:20261203T023149Z
+DTSTART:20261205T010000Z
+DTEND:20261205T050000Z
+SUMMARY:ZooLights at Fresno Chaffee Zoo
+LOCATION:Fresno Chaffee Zoo\, 894 W Belmont Ave\, Fresno\, CA 93728
+DESCRIPTION:The zoo glows with holiday light displays\, Santa photos and t
+ he new Snowball & Flurry projection show. Adults $19\, kids 2–11 $14. $1
+ 4–$19. Details: https://weekendscout.app/e/fresno/zoolights-fresno-chaff
+ ee-zoo-2026-12-04/
+URL:https://weekendscout.app/e/fresno/zoolights-fresno-chaffee-zoo-2026-12-04/
+END:VEVENT
+BEGIN:VEVENT
+UID:fresno-zoolights-fresno-chaffee-zoo-2026-12-04-sat-0@weekendscout.app
+DTSTAMP:20261203T023149Z
+DTSTART:20261206T010000Z
+DTEND:20261206T050000Z
+SUMMARY:ZooLights at Fresno Chaffee Zoo
+LOCATION:Fresno Chaffee Zoo\, 894 W Belmont Ave\, Fresno\, CA 93728
+DESCRIPTION:The zoo glows with holiday light displays\, Santa photos and t
+ he new Snowball & Flurry projection show. Adults $19\, kids 2–11 $14. $1
+ 4–$19. Details: https://weekendscout.app/e/fresno/zoolights-fresno-chaff
+ ee-zoo-2026-12-04/
+URL:https://weekendscout.app/e/fresno/zoolights-fresno-chaffee-zoo-2026-12-04/
+END:VEVENT
+BEGIN:VEVENT
+UID:fresno-zoolights-fresno-chaffee-zoo-2026-12-04-sun-0@weekendscout.app
+DTSTAMP:20261203T023149Z
+DTSTART:20261207T010000Z
+DTEND:20261207T050000Z
+SUMMARY:ZooLights at Fresno Chaffee Zoo
+LOCATION:Fresno Chaffee Zoo\, 894 W Belmont Ave\, Fresno\, CA 93728
+DESCRIPTION:The zoo glows with holiday light displays\, Santa photos and t
+ he new Snowball & Flurry projection show. Adults $19\, kids 2–11 $14. $1
+ 4–$19. Details: https://weekendscout.app/e/fresno/zoolights-fresno-chaff
+ ee-zoo-2026-12-04/
+URL:https://weekendscout.app/e/fresno/zoolights-fresno-chaffee-zoo-2026-12-04/
+END:VEVENT
+BEGIN:VEVENT
+UID:fresno-fresno-state-mbb-vs-southern-2026-12-05-sat-0@weekendscout.app
+DTSTAMP:20261203T023149Z
+DTSTART:20261205T193000Z
+DTEND:20261205T213000Z
+SUMMARY:Fresno State vs. Southern (men's basketball)
+LOCATION:Save Mart Center\, 2650 E Shaw Ave\, Fresno\, CA 93710
+DESCRIPTION:Bulldogs men's basketball hosts the Southern Jaguars in a Satu
+ rday late-morning tip-off. Tickets. Details: https://weekendscout.app/e/fr
+ esno/fresno-state-mbb-vs-southern-2026-12-05/
+URL:https://weekendscout.app/e/fresno/fresno-state-mbb-vs-southern-2026-12-05/
+END:VEVENT
+BEGIN:VEVENT
+UID:fresno-shrek-the-musical-roger-rockas-2026-12-04-fri-0@weekendscout.app
+DTSTAMP:20261203T023149Z
+DTSTART:20261205T040000Z
+DTEND:20261205T060000Z
+SUMMARY:Shrek the Musical
+LOCATION:Roger Rocka's Dinner Theater\, 1226 N Wishon Ave\, Fresno\, CA 93
+ 728
+DESCRIPTION:Good Company Players' dinner-theater run of the ogre musical i
+ n the Tower District. Fri–Sat dinner from 5:30 p.m.\, pre-show cabaret 7
+ :30\, show 8 p.m. Tickets. Details: https://weekendscout.app/e/fresno/shre
+ k-the-musical-roger-rockas-2026-12-04/
+URL:https://weekendscout.app/e/fresno/shrek-the-musical-roger-rockas-2026-12-04/
+END:VEVENT
+BEGIN:VEVENT
+UID:fresno-shrek-the-musical-roger-rockas-2026-12-04-sat-0@weekendscout.app
+DTSTAMP:20261203T023149Z
+DTSTART:20261206T040000Z
+DTEND:20261206T060000Z
+SUMMARY:Shrek the Musical
+LOCATION:Roger Rocka's Dinner Theater\, 1226 N Wishon Ave\, Fresno\, CA 93
+ 728
+DESCRIPTION:Good Company Players' dinner-theater run of the ogre musical i
+ n the Tower District. Fri–Sat dinner from 5:30 p.m.\, pre-show cabaret 7
+ :30\, show 8 p.m. Tickets. Details: https://weekendscout.app/e/fresno/shre
+ k-the-musical-roger-rockas-2026-12-04/
+URL:https://weekendscout.app/e/fresno/shrek-the-musical-roger-rockas-2026-12-04/
+END:VEVENT
+BEGIN:VEVENT
+UID:fresno-shrek-the-musical-roger-rockas-2026-12-04-sun-0@weekendscout.app
+DTSTAMP:20261203T023149Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+TRANSP:TRANSPARENT
+SUMMARY:Shrek the Musical
+LOCATION:Roger Rocka's Dinner Theater\, 1226 N Wishon Ave\, Fresno\, CA 93
+ 728
+DESCRIPTION:Good Company Players' dinner-theater run of the ogre musical i
+ n the Tower District. Fri–Sat dinner from 5:30 p.m.\, pre-show cabaret 7
+ :30\, show 8 p.m. Tickets. Details: https://weekendscout.app/e/fresno/shre
+ k-the-musical-roger-rockas-2026-12-04/
+URL:https://weekendscout.app/e/fresno/shrek-the-musical-roger-rockas-2026-12-04/
+END:VEVENT
+BEGIN:VEVENT
+UID:fresno-christmas-tree-lane-2026-12-04-fri-0@weekendscout.app
+DTSTAMP:20261203T023149Z
+DTSTART:20261205T020000Z
+DTEND:20261205T070000Z
+SUMMARY:Christmas Tree Lane
+LOCATION:Christmas Tree Lane\, N Van Ness Blvd (Shields to Shaw)\, Fresno\
+ , CA 93704
+DESCRIPTION:Fresno's century-old holiday tradition: about two miles of dec
+ orated homes and lit trees along Van Ness Boulevard in Old Fig Garden\, dr
+ iven one way. Free. Details: https://weekendscout.app/e/fresno/christmas-t
+ ree-lane-2026-12-04/
+URL:https://weekendscout.app/e/fresno/christmas-tree-lane-2026-12-04/
+END:VEVENT
+BEGIN:VEVENT
+UID:fresno-christmas-tree-lane-2026-12-04-sat-0@weekendscout.app
+DTSTAMP:20261203T023149Z
+DTSTART:20261206T020000Z
+DTEND:20261206T070000Z
+SUMMARY:Christmas Tree Lane
+LOCATION:Christmas Tree Lane\, N Van Ness Blvd (Shields to Shaw)\, Fresno\
+ , CA 93704
+DESCRIPTION:Fresno's century-old holiday tradition: about two miles of dec
+ orated homes and lit trees along Van Ness Boulevard in Old Fig Garden\, dr
+ iven one way. Free. Details: https://weekendscout.app/e/fresno/christmas-t
+ ree-lane-2026-12-04/
+URL:https://weekendscout.app/e/fresno/christmas-tree-lane-2026-12-04/
+END:VEVENT
+BEGIN:VEVENT
+UID:fresno-christmas-tree-lane-2026-12-04-sun-0@weekendscout.app
+DTSTAMP:20261203T023149Z
+DTSTART:20261207T020000Z
+DTEND:20261207T060000Z
+SUMMARY:Christmas Tree Lane
+LOCATION:Christmas Tree Lane\, N Van Ness Blvd (Shields to Shaw)\, Fresno\
+ , CA 93704
+DESCRIPTION:Fresno's century-old holiday tradition: about two miles of dec
+ orated homes and lit trees along Van Ness Boulevard in Old Fig Garden\, dr
+ iven one way. Free. Details: https://weekendscout.app/e/fresno/christmas-t
+ ree-lane-2026-12-04/
+URL:https://weekendscout.app/e/fresno/christmas-tree-lane-2026-12-04/
+END:VEVENT
+BEGIN:VEVENT
+UID:fresno-mariposa-winter-village-2026-12-04-fri-0@weekendscout.app
+DTSTAMP:20261203T023149Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+TRANSP:TRANSPARENT
+SUMMARY:Mariposa Winter Village Ice Rink
+LOCATION:Mariposa Winter Village\, 1940 Mariposa St\, Fresno\, CA 93721
+DESCRIPTION:Downtown Fresno's outdoor ice rink returns to Mariposa Plaza f
+ or the season\, with lights\, vendors and heated igloo lounges. Book a ska
+ te time slot online. Tickets. Details: https://weekendscout.app/e/fresno/m
+ ariposa-winter-village-2026-12-04/
+URL:https://weekendscout.app/e/fresno/mariposa-winter-village-2026-12-04/
+END:VEVENT
+BEGIN:VEVENT
+UID:fresno-mariposa-winter-village-2026-12-04-sat-0@weekendscout.app
+DTSTAMP:20261203T023149Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+TRANSP:TRANSPARENT
+SUMMARY:Mariposa Winter Village Ice Rink
+LOCATION:Mariposa Winter Village\, 1940 Mariposa St\, Fresno\, CA 93721
+DESCRIPTION:Downtown Fresno's outdoor ice rink returns to Mariposa Plaza f
+ or the season\, with lights\, vendors and heated igloo lounges. Book a ska
+ te time slot online. Tickets. Details: https://weekendscout.app/e/fresno/m
+ ariposa-winter-village-2026-12-04/
+URL:https://weekendscout.app/e/fresno/mariposa-winter-village-2026-12-04/
+END:VEVENT
+BEGIN:VEVENT
+UID:fresno-mariposa-winter-village-2026-12-04-sun-0@weekendscout.app
+DTSTAMP:20261203T023149Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+TRANSP:TRANSPARENT
+SUMMARY:Mariposa Winter Village Ice Rink
+LOCATION:Mariposa Winter Village\, 1940 Mariposa St\, Fresno\, CA 93721
+DESCRIPTION:Downtown Fresno's outdoor ice rink returns to Mariposa Plaza f
+ or the season\, with lights\, vendors and heated igloo lounges. Book a ska
+ te time slot online. Tickets. Details: https://weekendscout.app/e/fresno/m
+ ariposa-winter-village-2026-12-04/
+URL:https://weekendscout.app/e/fresno/mariposa-winter-village-2026-12-04/
+END:VEVENT
+BEGIN:VEVENT
+UID:fresno-gremlins-film-screening-2026-12-04-fri-0@weekendscout.app
+DTSTAMP:20261203T023149Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+TRANSP:TRANSPARENT
+SUMMARY:GREMLINS Film Screening
 LOCATION:Tower Theatre\, 815 E Olive Ave\, Fresno\, CA 93728
-DESCRIPTION:Composer Jim Lang and the PS 118 AllStars play the cartoon’s
-  soundtrack\, with creator Craig Bartlett as special guest. Doors at 7 p.m
- .\, all ages. Tickets. Details: https://weekendscout.app/e/fresno/the-musi
- c-of-hey-arnold-live-2026-11/
-URL:https://weekendscout.app/e/fresno/the-music-of-hey-arnold-live-2026-11/
+DESCRIPTION:The 1984 holiday creature comedy back on the big screen at the
+  Tower District's historic movie palace. Tickets. Details: https://weekend
+ scout.app/e/fresno/gremlins-film-screening-2026-12-04/
+URL:https://weekendscout.app/e/fresno/gremlins-film-screening-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
-UID:fresno-becky-robinson-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T020927Z
-DTSTART:20261130T030000Z
-DTEND:20261130T050000Z
-SUMMARY:Becky Robinson's Holiday Spectacular
+UID:fresno-infinity-rush-2026-12-05-sat-0@weekendscout.app
+DTSTAMP:20261203T023149Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+TRANSP:TRANSPARENT
+SUMMARY:RUSH Tribute – Infinity Rush
 LOCATION:Tower Theatre\, 815 E Olive Ave\, Fresno\, CA 93728
-DESCRIPTION:Holiday-themed stand-up from the comedian behind the viral cha
- racter videos. Doors at 6 p.m.\, show at 7 p.m. Tickets. Details: https://
- weekendscout.app/e/fresno/becky-robinson-2026-11/
-URL:https://weekendscout.app/e/fresno/becky-robinson-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:fresno-fresno-state-vs-oregon-state-football-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T020927Z
-DTSTART:20261129T030000Z
-DTEND:20261129T050000Z
-SUMMARY:Fresno State vs. Oregon State (football)
-LOCATION:Valley Children's Stadium\, 1620 Bulldog Lane\, Fresno\, CA 93740
-DESCRIPTION:Bulldogs football at home on Thanksgiving Saturday. Tickets. D
- etails: https://weekendscout.app/e/fresno/fresno-state-vs-oregon-state-foo
- tball-2026-11/
-URL:https://weekendscout.app/e/fresno/fresno-state-vs-oregon-state-football-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:fresno-the-exploited-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T020927Z
-DTSTART:20261128T040000Z
-DTEND:20261128T060000Z
-SUMMARY:The Exploited
-LOCATION:Strummer's\, 833 E Fern Ave\, Fresno\, CA 93728
-DESCRIPTION:Scottish punk legends play the Tower District's rock club on B
- lack Friday. Tickets. Details: https://weekendscout.app/e/fresno/the-explo
- ited-2026-11/
-URL:https://weekendscout.app/e/fresno/the-exploited-2026-11/
+DESCRIPTION:Infinity Rush recreates the prog-rock trio's catalog live at t
+ he Tower Theatre. Tickets. Details: https://weekendscout.app/e/fresno/infi
+ nity-rush-2026-12-05/
+URL:https://weekendscout.app/e/fresno/infinity-rush-2026-12-05/
 END:VEVENT
 END:VCALENDAR

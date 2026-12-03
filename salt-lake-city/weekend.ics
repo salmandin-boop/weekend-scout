@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:salt-lake-city-jazz-vs-bucks-sun-0@weekendscout.app
-DTSTAMP:20261203T020927Z
+DTSTAMP:20261203T023149Z
 DTSTART:20261206T220000Z
 DTEND:20261207T000000Z
 SUMMARY:Utah Jazz vs. Milwaukee Bucks
@@ -21,7 +21,7 @@ URL:https://weekendscout.app/e/salt-lake-city/jazz-vs-bucks/
 END:VEVENT
 BEGIN:VEVENT
 UID:salt-lake-city-utah-symphony-reformation-fri-0@weekendscout.app
-DTSTAMP:20261203T020927Z
+DTSTAMP:20261203T023149Z
 DTSTART:20261205T023000Z
 DTEND:20261205T043000Z
 SUMMARY:Utah Symphony: Mendelssohn's "Reformation" Symphony
@@ -34,7 +34,7 @@ URL:https://weekendscout.app/e/salt-lake-city/utah-symphony-reformation/
 END:VEVENT
 BEGIN:VEVENT
 UID:salt-lake-city-utah-symphony-reformation-sat-0@weekendscout.app
-DTSTAMP:20261203T020927Z
+DTSTAMP:20261203T023149Z
 DTSTART:20261206T023000Z
 DTEND:20261206T043000Z
 SUMMARY:Utah Symphony: Mendelssohn's "Reformation" Symphony
@@ -47,7 +47,7 @@ URL:https://weekendscout.app/e/salt-lake-city/utah-symphony-reformation/
 END:VEVENT
 BEGIN:VEVENT
 UID:salt-lake-city-pete-lee-wiseguys-fri-0@weekendscout.app
-DTSTAMP:20261203T020927Z
+DTSTAMP:20261203T023149Z
 DTSTART:20261205T013000Z
 DTEND:20261205T033000Z
 SUMMARY:Pete Lee
@@ -60,7 +60,7 @@ URL:https://weekendscout.app/e/salt-lake-city/pete-lee-wiseguys/
 END:VEVENT
 BEGIN:VEVENT
 UID:salt-lake-city-pete-lee-wiseguys-fri-1@weekendscout.app
-DTSTAMP:20261203T020927Z
+DTSTAMP:20261203T023149Z
 DTSTART:20261205T040000Z
 DTEND:20261205T060000Z
 SUMMARY:Pete Lee
@@ -73,7 +73,7 @@ URL:https://weekendscout.app/e/salt-lake-city/pete-lee-wiseguys/
 END:VEVENT
 BEGIN:VEVENT
 UID:salt-lake-city-pete-lee-wiseguys-sat-0@weekendscout.app
-DTSTAMP:20261203T020927Z
+DTSTAMP:20261203T023149Z
 DTSTART:20261206T013000Z
 DTEND:20261206T033000Z
 SUMMARY:Pete Lee
@@ -86,7 +86,7 @@ URL:https://weekendscout.app/e/salt-lake-city/pete-lee-wiseguys/
 END:VEVENT
 BEGIN:VEVENT
 UID:salt-lake-city-pete-lee-wiseguys-sat-1@weekendscout.app
-DTSTAMP:20261203T020927Z
+DTSTAMP:20261203T023149Z
 DTSTART:20261206T040000Z
 DTEND:20261206T060000Z
 SUMMARY:Pete Lee
@@ -99,7 +99,7 @@ URL:https://weekendscout.app/e/salt-lake-city/pete-lee-wiseguys/
 END:VEVENT
 BEGIN:VEVENT
 UID:salt-lake-city-temple-square-christmas-lights-fri-0@weekendscout.app
-DTSTAMP:20261203T020927Z
+DTSTAMP:20261203T023149Z
 DTSTART:20261204T233000Z
 DTEND:20261205T050000Z
 SUMMARY:Christmas Lights at Temple Square
@@ -112,7 +112,7 @@ URL:https://weekendscout.app/e/salt-lake-city/temple-square-christmas-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:salt-lake-city-temple-square-christmas-lights-sat-0@weekendscout.app
-DTSTAMP:20261203T020927Z
+DTSTAMP:20261203T023149Z
 DTSTART:20261205T233000Z
 DTEND:20261206T050000Z
 SUMMARY:Christmas Lights at Temple Square
@@ -125,7 +125,7 @@ URL:https://weekendscout.app/e/salt-lake-city/temple-square-christmas-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:salt-lake-city-temple-square-christmas-lights-sun-0@weekendscout.app
-DTSTAMP:20261203T020927Z
+DTSTAMP:20261203T023149Z
 DTSTART:20261206T233000Z
 DTEND:20261207T050000Z
 SUMMARY:Christmas Lights at Temple Square
@@ -138,7 +138,7 @@ URL:https://weekendscout.app/e/salt-lake-city/temple-square-christmas-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:salt-lake-city-hogle-zoolights-fri-0@weekendscout.app
-DTSTAMP:20261203T020927Z
+DTSTAMP:20261203T023149Z
 DTSTART:20261205T003000Z
 DTEND:20261205T040000Z
 SUMMARY:Hogle Holidays: A ZooLights Experience
@@ -152,7 +152,7 @@ URL:https://weekendscout.app/e/salt-lake-city/hogle-zoolights/
 END:VEVENT
 BEGIN:VEVENT
 UID:salt-lake-city-hogle-zoolights-sat-0@weekendscout.app
-DTSTAMP:20261203T020927Z
+DTSTAMP:20261203T023149Z
 DTSTART:20261206T003000Z
 DTEND:20261206T040000Z
 SUMMARY:Hogle Holidays: A ZooLights Experience
@@ -166,7 +166,7 @@ URL:https://weekendscout.app/e/salt-lake-city/hogle-zoolights/
 END:VEVENT
 BEGIN:VEVENT
 UID:salt-lake-city-hogle-zoolights-sun-0@weekendscout.app
-DTSTAMP:20261203T020927Z
+DTSTAMP:20261203T023149Z
 DTSTART:20261207T003000Z
 DTEND:20261207T040000Z
 SUMMARY:Hogle Holidays: A ZooLights Experience
@@ -180,7 +180,7 @@ URL:https://weekendscout.app/e/salt-lake-city/hogle-zoolights/
 END:VEVENT
 BEGIN:VEVENT
 UID:salt-lake-city-christkindlmarkt-slc-fri-0@weekendscout.app
-DTSTAMP:20261203T020927Z
+DTSTAMP:20261203T023149Z
 DTSTART:20261204T180000Z
 DTEND:20261205T030000Z
 SUMMARY:Christkindlmarkt SLC
@@ -194,7 +194,7 @@ URL:https://weekendscout.app/e/salt-lake-city/christkindlmarkt-slc/
 END:VEVENT
 BEGIN:VEVENT
 UID:salt-lake-city-christkindlmarkt-slc-sat-0@weekendscout.app
-DTSTAMP:20261203T020927Z
+DTSTAMP:20261203T023149Z
 DTSTART:20261205T180000Z
 DTEND:20261206T030000Z
 SUMMARY:Christkindlmarkt SLC
@@ -208,7 +208,7 @@ URL:https://weekendscout.app/e/salt-lake-city/christkindlmarkt-slc/
 END:VEVENT
 BEGIN:VEVENT
 UID:salt-lake-city-tracy-aviary-lightwalk-fri-0@weekendscout.app
-DTSTAMP:20261203T020927Z
+DTSTAMP:20261203T023149Z
 DTSTART:20261205T003000Z
 DTEND:20261205T040000Z
 SUMMARY:Lightwalk at Tracy Aviary
@@ -221,7 +221,7 @@ URL:https://weekendscout.app/e/salt-lake-city/tracy-aviary-lightwalk/
 END:VEVENT
 BEGIN:VEVENT
 UID:salt-lake-city-tracy-aviary-lightwalk-sat-0@weekendscout.app
-DTSTAMP:20261203T020927Z
+DTSTAMP:20261203T023149Z
 DTSTART:20261206T003000Z
 DTEND:20261206T040000Z
 SUMMARY:Lightwalk at Tracy Aviary
@@ -234,7 +234,7 @@ URL:https://weekendscout.app/e/salt-lake-city/tracy-aviary-lightwalk/
 END:VEVENT
 BEGIN:VEVENT
 UID:salt-lake-city-tracy-aviary-lightwalk-sun-0@weekendscout.app
-DTSTAMP:20261203T020927Z
+DTSTAMP:20261203T023149Z
 DTSTART:20261207T003000Z
 DTEND:20261207T040000Z
 SUMMARY:Lightwalk at Tracy Aviary
@@ -247,7 +247,7 @@ URL:https://weekendscout.app/e/salt-lake-city/tracy-aviary-lightwalk/
 END:VEVENT
 BEGIN:VEVENT
 UID:salt-lake-city-slac-pigeon-holiday-sat-0@weekendscout.app
-DTSTAMP:20261203T020927Z
+DTSTAMP:20261203T023149Z
 DTSTART:20261205T190000Z
 DTEND:20261205T210000Z
 SUMMARY:The Pigeon Gets a Big Time Holiday Extravaganza!

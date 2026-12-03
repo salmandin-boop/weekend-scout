@@ -8,161 +8,274 @@ X-WR-CALDESC:Hand-checked weekend picks in Tulsa, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:tulsa-rhema-christmas-lights-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T020927Z
-DTSTART:20261127T233000Z
-DTEND:20261128T053000Z
+UID:tulsa-christkindlmarkt-2026-12-04-fri-0@weekendscout.app
+DTSTAMP:20261203T023149Z
+DTSTART:20261204T160000Z
+DTEND:20261205T010000Z
+SUMMARY:Christkindlmarkt
+LOCATION:German American Society of Tulsa\, 2301 E 15th St\, Tulsa\, OK 74
+ 104
+DESCRIPTION:The German American Society's traditional Christmas market\, w
+ ith handmade gifts\, German collectibles\, a visit from Saint Nikolaus\, a
+ nd bratwurst\, potato pancakes\, goulash and strudel. Free. Details: https
+ ://weekendscout.app/e/tulsa/christkindlmarkt-2026-12-04/
+URL:https://weekendscout.app/e/tulsa/christkindlmarkt-2026-12-04/
+END:VEVENT
+BEGIN:VEVENT
+UID:tulsa-christkindlmarkt-2026-12-04-sat-0@weekendscout.app
+DTSTAMP:20261203T023149Z
+DTSTART:20261205T160000Z
+DTEND:20261206T010000Z
+SUMMARY:Christkindlmarkt
+LOCATION:German American Society of Tulsa\, 2301 E 15th St\, Tulsa\, OK 74
+ 104
+DESCRIPTION:The German American Society's traditional Christmas market\, w
+ ith handmade gifts\, German collectibles\, a visit from Saint Nikolaus\, a
+ nd bratwurst\, potato pancakes\, goulash and strudel. Free. Details: https
+ ://weekendscout.app/e/tulsa/christkindlmarkt-2026-12-04/
+URL:https://weekendscout.app/e/tulsa/christkindlmarkt-2026-12-04/
+END:VEVENT
+BEGIN:VEVENT
+UID:tulsa-christkindlmarkt-2026-12-04-sun-0@weekendscout.app
+DTSTAMP:20261203T023149Z
+DTSTART:20261206T170000Z
+DTEND:20261206T230000Z
+SUMMARY:Christkindlmarkt
+LOCATION:German American Society of Tulsa\, 2301 E 15th St\, Tulsa\, OK 74
+ 104
+DESCRIPTION:The German American Society's traditional Christmas market\, w
+ ith handmade gifts\, German collectibles\, a visit from Saint Nikolaus\, a
+ nd bratwurst\, potato pancakes\, goulash and strudel. Free. Details: https
+ ://weekendscout.app/e/tulsa/christkindlmarkt-2026-12-04/
+URL:https://weekendscout.app/e/tulsa/christkindlmarkt-2026-12-04/
+END:VEVENT
+BEGIN:VEVENT
+UID:tulsa-botanic-garden-of-lights-2026-12-04-fri-0@weekendscout.app
+DTSTAMP:20261203T023149Z
+DTSTART:20261204T230000Z
+DTEND:20261205T030000Z
+SUMMARY:Botanic Garden of Lights
+LOCATION:Tulsa Botanic Garden\, 3900 Tulsa Botanic Dr\, Tulsa\, OK 74127
+DESCRIPTION:The garden glows with holiday lights from 5 to 9 p.m. Sunday a
+ dds Cocoa & Concerts with The Bison Band (6–8:30 p.m.)\; kids 2 and unde
+ r free\, and SNAP/WIC families get in free while supplies last. $20 adults
+ \, $9 kids. Details: https://weekendscout.app/e/tulsa/botanic-garden-of-li
+ ghts-2026-12-04/
+URL:https://weekendscout.app/e/tulsa/botanic-garden-of-lights-2026-12-04/
+END:VEVENT
+BEGIN:VEVENT
+UID:tulsa-botanic-garden-of-lights-2026-12-04-sat-0@weekendscout.app
+DTSTAMP:20261203T023149Z
+DTSTART:20261205T230000Z
+DTEND:20261206T030000Z
+SUMMARY:Botanic Garden of Lights
+LOCATION:Tulsa Botanic Garden\, 3900 Tulsa Botanic Dr\, Tulsa\, OK 74127
+DESCRIPTION:The garden glows with holiday lights from 5 to 9 p.m. Sunday a
+ dds Cocoa & Concerts with The Bison Band (6–8:30 p.m.)\; kids 2 and unde
+ r free\, and SNAP/WIC families get in free while supplies last. $20 adults
+ \, $9 kids. Details: https://weekendscout.app/e/tulsa/botanic-garden-of-li
+ ghts-2026-12-04/
+URL:https://weekendscout.app/e/tulsa/botanic-garden-of-lights-2026-12-04/
+END:VEVENT
+BEGIN:VEVENT
+UID:tulsa-botanic-garden-of-lights-2026-12-04-sun-0@weekendscout.app
+DTSTAMP:20261203T023149Z
+DTSTART:20261206T230000Z
+DTEND:20261207T030000Z
+SUMMARY:Botanic Garden of Lights
+LOCATION:Tulsa Botanic Garden\, 3900 Tulsa Botanic Dr\, Tulsa\, OK 74127
+DESCRIPTION:The garden glows with holiday lights from 5 to 9 p.m. Sunday a
+ dds Cocoa & Concerts with The Bison Band (6–8:30 p.m.)\; kids 2 and unde
+ r free\, and SNAP/WIC families get in free while supplies last. $20 adults
+ \, $9 kids. Details: https://weekendscout.app/e/tulsa/botanic-garden-of-li
+ ghts-2026-12-04/
+URL:https://weekendscout.app/e/tulsa/botanic-garden-of-lights-2026-12-04/
+END:VEVENT
+BEGIN:VEVENT
+UID:tulsa-philbrook-festival-night-2026-12-04-fri-0@weekendscout.app
+DTSTAMP:20261203T023149Z
+DTSTART:20261204T233000Z
+DTEND:20261205T033000Z
+SUMMARY:Philbrook Festival Night
+LOCATION:Philbrook Museum of Art\, 2727 S Rockford Rd\, Tulsa\, OK 74114
+DESCRIPTION:Thousands of lights fill the Philbrook gardens\, with cocoa\, 
+ music\, a make-and-take art project and photos with Santa from 6 to 8:30 p
+ .m. Dress warmly. Tickets. Details: https://weekendscout.app/e/tulsa/philb
+ rook-festival-night-2026-12-04/
+URL:https://weekendscout.app/e/tulsa/philbrook-festival-night-2026-12-04/
+END:VEVENT
+BEGIN:VEVENT
+UID:tulsa-rhema-christmas-lights-2026-12-04-fri-0@weekendscout.app
+DTSTAMP:20261203T023149Z
+DTSTART:20261204T233000Z
+DTEND:20261205T053000Z
 SUMMARY:Rhema Christmas Lights
 LOCATION:Rhema Bible Church\, 1025 W Kenosha St\, Broken Arrow\, OK 74012
 DESCRIPTION:More than 2 million lights on the Rhema campus\, a Tulsa-area 
  tradition for over 40 years. Express train rides are extra. Free (train $5
  –$10). Details: https://weekendscout.app/e/tulsa/rhema-christmas-lights-
- 2026-11/
-URL:https://weekendscout.app/e/tulsa/rhema-christmas-lights-2026-11/
+ 2026-12-04/
+URL:https://weekendscout.app/e/tulsa/rhema-christmas-lights-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
-UID:tulsa-rhema-christmas-lights-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T020927Z
-DTSTART:20261128T233000Z
-DTEND:20261129T053000Z
+UID:tulsa-rhema-christmas-lights-2026-12-04-sat-0@weekendscout.app
+DTSTAMP:20261203T023149Z
+DTSTART:20261205T233000Z
+DTEND:20261206T053000Z
 SUMMARY:Rhema Christmas Lights
 LOCATION:Rhema Bible Church\, 1025 W Kenosha St\, Broken Arrow\, OK 74012
 DESCRIPTION:More than 2 million lights on the Rhema campus\, a Tulsa-area 
  tradition for over 40 years. Express train rides are extra. Free (train $5
  –$10). Details: https://weekendscout.app/e/tulsa/rhema-christmas-lights-
- 2026-11/
-URL:https://weekendscout.app/e/tulsa/rhema-christmas-lights-2026-11/
+ 2026-12-04/
+URL:https://weekendscout.app/e/tulsa/rhema-christmas-lights-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
-UID:tulsa-rhema-christmas-lights-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T020927Z
-DTSTART:20261129T233000Z
-DTEND:20261130T053000Z
+UID:tulsa-rhema-christmas-lights-2026-12-04-sun-0@weekendscout.app
+DTSTAMP:20261203T023149Z
+DTSTART:20261206T233000Z
+DTEND:20261207T053000Z
 SUMMARY:Rhema Christmas Lights
 LOCATION:Rhema Bible Church\, 1025 W Kenosha St\, Broken Arrow\, OK 74012
 DESCRIPTION:More than 2 million lights on the Rhema campus\, a Tulsa-area 
  tradition for over 40 years. Express train rides are extra. Free (train $5
  –$10). Details: https://weekendscout.app/e/tulsa/rhema-christmas-lights-
- 2026-11/
-URL:https://weekendscout.app/e/tulsa/rhema-christmas-lights-2026-11/
+ 2026-12-04/
+URL:https://weekendscout.app/e/tulsa/rhema-christmas-lights-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
-UID:tulsa-the-phantom-of-the-opera-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T020927Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-TRANSP:TRANSPARENT
-SUMMARY:The Phantom of the Opera
+UID:tulsa-tulsa-ballet-nutcracker-2026-12-05-sat-0@weekendscout.app
+DTSTAMP:20261203T023149Z
+DTSTART:20261205T200000Z
+DTEND:20261205T220000Z
+SUMMARY:Tulsa Ballet: The Nutcracker
 LOCATION:Chapman Music Hall\, Tulsa PAC\, 110 E 2nd St\, Tulsa\, OK 74103
-DESCRIPTION:The touring Broadway classic plays its final weekend in Tulsa\
- ; recommended for ages 8 and up. Tickets. Details: https://weekendscout.ap
- p/e/tulsa/the-phantom-of-the-opera-2026-11/
-URL:https://weekendscout.app/e/tulsa/the-phantom-of-the-opera-2026-11/
+DESCRIPTION:Tulsa Ballet opens its holiday Nutcracker with weekend matinee
+ s\; performances continue through Dec. 20. Tickets. Details: https://weeke
+ ndscout.app/e/tulsa/tulsa-ballet-nutcracker-2026-12-05/
+URL:https://weekendscout.app/e/tulsa/tulsa-ballet-nutcracker-2026-12-05/
 END:VEVENT
 BEGIN:VEVENT
-UID:tulsa-the-phantom-of-the-opera-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T020927Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-TRANSP:TRANSPARENT
-SUMMARY:The Phantom of the Opera
+UID:tulsa-tulsa-ballet-nutcracker-2026-12-05-sun-0@weekendscout.app
+DTSTAMP:20261203T023149Z
+DTSTART:20261206T200000Z
+DTEND:20261206T220000Z
+SUMMARY:Tulsa Ballet: The Nutcracker
 LOCATION:Chapman Music Hall\, Tulsa PAC\, 110 E 2nd St\, Tulsa\, OK 74103
-DESCRIPTION:The touring Broadway classic plays its final weekend in Tulsa\
- ; recommended for ages 8 and up. Tickets. Details: https://weekendscout.ap
- p/e/tulsa/the-phantom-of-the-opera-2026-11/
-URL:https://weekendscout.app/e/tulsa/the-phantom-of-the-opera-2026-11/
+DESCRIPTION:Tulsa Ballet opens its holiday Nutcracker with weekend matinee
+ s\; performances continue through Dec. 20. Tickets. Details: https://weeke
+ ndscout.app/e/tulsa/tulsa-ballet-nutcracker-2026-12-05/
+URL:https://weekendscout.app/e/tulsa/tulsa-ballet-nutcracker-2026-12-05/
 END:VEVENT
 BEGIN:VEVENT
-UID:tulsa-the-phantom-of-the-opera-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T020927Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-TRANSP:TRANSPARENT
-SUMMARY:The Phantom of the Opera
-LOCATION:Chapman Music Hall\, Tulsa PAC\, 110 E 2nd St\, Tulsa\, OK 74103
-DESCRIPTION:The touring Broadway classic plays its final weekend in Tulsa\
- ; recommended for ages 8 and up. Tickets. Details: https://weekendscout.ap
- p/e/tulsa/the-phantom-of-the-opera-2026-11/
-URL:https://weekendscout.app/e/tulsa/the-phantom-of-the-opera-2026-11/
+UID:tulsa-atc-a-christmas-carol-2026-12-04-fri-0@weekendscout.app
+DTSTAMP:20261203T023149Z
+DTSTART:20261205T013000Z
+DTEND:20261205T033000Z
+SUMMARY:A Christmas Carol
+LOCATION:John H. Williams Theatre\, Tulsa PAC\, 110 E 2nd St\, Tulsa\, OK 
+ 74103
+DESCRIPTION:American Theatre Company's long-running holiday staging of the
+  Dickens classic opens Friday and runs through Dec. 23. Tickets. Details: 
+ https://weekendscout.app/e/tulsa/atc-a-christmas-carol-2026-12-04/
+URL:https://weekendscout.app/e/tulsa/atc-a-christmas-carol-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
-UID:tulsa-the-leftover-last-waltz-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T020927Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-TRANSP:TRANSPARENT
-SUMMARY:The Leftover Last Waltz
-LOCATION:Cain’s Ballroom\, 423 N Main St\, Tulsa\, OK 74103
-DESCRIPTION:An all-star band plays the music of The Last Waltz at this all
- -ages fundraiser for Tulsa school music programs\; tickets include a Thank
- sgiving meal. Doors at 5 p.m. Tickets. Details: https://weekendscout.app/e
- /tulsa/the-leftover-last-waltz-2026-11/
-URL:https://weekendscout.app/e/tulsa/the-leftover-last-waltz-2026-11/
+UID:tulsa-vienna-light-orchestra-christmas-2026-12-04-fri-0@weekendscout.app
+DTSTAMP:20261203T023149Z
+DTSTART:20261204T210000Z
+DTEND:20261204T230000Z
+SUMMARY:Vienna Light Orchestra Christmas Tour
+LOCATION:Tulsa Theater\, 105 W Reconciliation Way\, Tulsa\, OK 74103
+DESCRIPTION:A Christmas concert by the Vienna Light Orchestra\, with a 3 p
+ .m. matinee and a 7 p.m. show. Doors open an hour before. From $66.86. Det
+ ails: https://weekendscout.app/e/tulsa/vienna-light-orchestra-christmas-20
+ 26-12-04/
+URL:https://weekendscout.app/e/tulsa/vienna-light-orchestra-christmas-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
-UID:tulsa-leftover-turkey-jason-boland-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T020927Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-TRANSP:TRANSPARENT
-SUMMARY:Leftover Turkey featuring Jason Boland & The Stragglers
-LOCATION:Cain’s Ballroom\, 423 N Main St\, Tulsa\, OK 74103
-DESCRIPTION:The 21st annual Leftover Turkey show: Red Dirt favorites Jason
-  Boland & The Stragglers with Johnny Mullenax. All ages\, standing room\; 
- doors at 7 p.m. Tickets. Details: https://weekendscout.app/e/tulsa/leftove
- r-turkey-jason-boland-2026-11/
-URL:https://weekendscout.app/e/tulsa/leftover-turkey-jason-boland-2026-11/
+UID:tulsa-vienna-light-orchestra-christmas-2026-12-04-fri-1@weekendscout.app
+DTSTAMP:20261203T023149Z
+DTSTART:20261205T010000Z
+DTEND:20261205T030000Z
+SUMMARY:Vienna Light Orchestra Christmas Tour
+LOCATION:Tulsa Theater\, 105 W Reconciliation Way\, Tulsa\, OK 74103
+DESCRIPTION:A Christmas concert by the Vienna Light Orchestra\, with a 3 p
+ .m. matinee and a 7 p.m. show. Doors open an hour before. From $66.86. Det
+ ails: https://weekendscout.app/e/tulsa/vienna-light-orchestra-christmas-20
+ 26-12-04/
+URL:https://weekendscout.app/e/tulsa/vienna-light-orchestra-christmas-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
-UID:tulsa-cancer-sucks-dirty-honey-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T020927Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-TRANSP:TRANSPARENT
-SUMMARY:Cancer Sucks Concert featuring Dirty Honey
-LOCATION:Cain’s Ballroom\, 423 N Main St\, Tulsa\, OK 74103
-DESCRIPTION:Rock band Dirty Honey headlines this benefit show with Ozzolut
- ion and Cirkus. All ages\, standing room\; doors at 6 p.m. Tickets. Detail
- s: https://weekendscout.app/e/tulsa/cancer-sucks-dirty-honey-2026-11/
-URL:https://weekendscout.app/e/tulsa/cancer-sucks-dirty-honey-2026-11/
+UID:tulsa-for-king-and-country-drummer-boy-christmas-2026-12-06-sun-0@weekendscout.app
+DTSTAMP:20261203T023149Z
+DTSTART:20261207T010000Z
+DTEND:20261207T030000Z
+SUMMARY:for KING & COUNTRY: A Drummer Boy Christmas
+LOCATION:BOK Center\, 200 S Denver Ave\, Tulsa\, OK 74103
+DESCRIPTION:The Grammy-winning duo brings its Drummer Boy Christmas Tour t
+ o downtown Tulsa on Sunday night. From $42.95. Details: https://weekendsco
+ ut.app/e/tulsa/for-king-and-country-drummer-boy-christmas-2026-12-06/
+URL:https://weekendscout.app/e/tulsa/for-king-and-country-drummer-boy-christmas-2026-12-06/
 END:VEVENT
 BEGIN:VEVENT
-UID:tulsa-philbrook-festival-nights-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T020927Z
-DTSTART:20261127T233000Z
-DTEND:20261128T033000Z
-SUMMARY:Philbrook Festival Nights
-LOCATION:Philbrook Museum of Art\, 2727 S Rockford Rd\, Tulsa\, OK 74114
-DESCRIPTION:Thousands of lights fill the Philbrook gardens\, with hot coco
- a\, musical light shows\, take-and-make art and Santa visits (6–8:30 p.m
- .). Timed-entry tickets\; dress warmly. Tickets. Details: https://weekends
- cout.app/e/tulsa/philbrook-festival-nights-2026-11/
-URL:https://weekendscout.app/e/tulsa/philbrook-festival-nights-2026-11/
+UID:tulsa-eric-andre-bricktown-comedy-tulsa-2026-12-04-fri-0@weekendscout.app
+DTSTAMP:20261203T023149Z
+DTSTART:20261205T010000Z
+DTEND:20261205T030000Z
+SUMMARY:Eric Andre
+LOCATION:Bricktown Comedy Club Tulsa\, 5982 S Yale Ave\, Tulsa\, OK 74135
+DESCRIPTION:The comedian and host of The Eric Andre Show plays four shows.
+  18+ with ID and a two-item food or drink minimum. Tickets. Details: https
+ ://weekendscout.app/e/tulsa/eric-andre-bricktown-comedy-tulsa-2026-12-04/
+URL:https://weekendscout.app/e/tulsa/eric-andre-bricktown-comedy-tulsa-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
-UID:tulsa-philbrook-festival-nights-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T020927Z
-DTSTART:20261128T233000Z
-DTEND:20261129T013000Z
-SUMMARY:Philbrook Festival Nights
-LOCATION:Philbrook Museum of Art\, 2727 S Rockford Rd\, Tulsa\, OK 74114
-DESCRIPTION:Thousands of lights fill the Philbrook gardens\, with hot coco
- a\, musical light shows\, take-and-make art and Santa visits (6–8:30 p.m
- .). Timed-entry tickets\; dress warmly. Tickets. Details: https://weekends
- cout.app/e/tulsa/philbrook-festival-nights-2026-11/
-URL:https://weekendscout.app/e/tulsa/philbrook-festival-nights-2026-11/
+UID:tulsa-eric-andre-bricktown-comedy-tulsa-2026-12-04-fri-1@weekendscout.app
+DTSTAMP:20261203T023149Z
+DTSTART:20261205T034500Z
+DTEND:20261205T054500Z
+SUMMARY:Eric Andre
+LOCATION:Bricktown Comedy Club Tulsa\, 5982 S Yale Ave\, Tulsa\, OK 74135
+DESCRIPTION:The comedian and host of The Eric Andre Show plays four shows.
+  18+ with ID and a two-item food or drink minimum. Tickets. Details: https
+ ://weekendscout.app/e/tulsa/eric-andre-bricktown-comedy-tulsa-2026-12-04/
+URL:https://weekendscout.app/e/tulsa/eric-andre-bricktown-comedy-tulsa-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
-UID:tulsa-philbrook-festival-nights-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T020927Z
-DTSTART:20261129T233000Z
-DTEND:20261130T013000Z
-SUMMARY:Philbrook Festival Nights
-LOCATION:Philbrook Museum of Art\, 2727 S Rockford Rd\, Tulsa\, OK 74114
-DESCRIPTION:Thousands of lights fill the Philbrook gardens\, with hot coco
- a\, musical light shows\, take-and-make art and Santa visits (6–8:30 p.m
- .). Timed-entry tickets\; dress warmly. Tickets. Details: https://weekends
- cout.app/e/tulsa/philbrook-festival-nights-2026-11/
-URL:https://weekendscout.app/e/tulsa/philbrook-festival-nights-2026-11/
+UID:tulsa-eric-andre-bricktown-comedy-tulsa-2026-12-04-sat-0@weekendscout.app
+DTSTAMP:20261203T023149Z
+DTSTART:20261206T000000Z
+DTEND:20261206T020000Z
+SUMMARY:Eric Andre
+LOCATION:Bricktown Comedy Club Tulsa\, 5982 S Yale Ave\, Tulsa\, OK 74135
+DESCRIPTION:The comedian and host of The Eric Andre Show plays four shows.
+  18+ with ID and a two-item food or drink minimum. Tickets. Details: https
+ ://weekendscout.app/e/tulsa/eric-andre-bricktown-comedy-tulsa-2026-12-04/
+URL:https://weekendscout.app/e/tulsa/eric-andre-bricktown-comedy-tulsa-2026-12-04/
+END:VEVENT
+BEGIN:VEVENT
+UID:tulsa-eric-andre-bricktown-comedy-tulsa-2026-12-04-sat-1@weekendscout.app
+DTSTAMP:20261203T023149Z
+DTSTART:20261206T024500Z
+DTEND:20261206T044500Z
+SUMMARY:Eric Andre
+LOCATION:Bricktown Comedy Club Tulsa\, 5982 S Yale Ave\, Tulsa\, OK 74135
+DESCRIPTION:The comedian and host of The Eric Andre Show plays four shows.
+  18+ with ID and a two-item food or drink minimum. Tickets. Details: https
+ ://weekendscout.app/e/tulsa/eric-andre-bricktown-comedy-tulsa-2026-12-04/
+URL:https://weekendscout.app/e/tulsa/eric-andre-bricktown-comedy-tulsa-2026-12-04/
+END:VEVENT
+BEGIN:VEVENT
+UID:tulsa-tulsa-oilers-vs-kansas-city-2026-12-04-fri-0@weekendscout.app
+DTSTAMP:20261203T023149Z
+DTSTART:20261205T010500Z
+DTEND:20261205T030500Z
+SUMMARY:Tulsa Oilers vs. Kansas City Mavericks
+LOCATION:BOK Center\, 200 S Denver Ave\, Tulsa\, OK 74103
+DESCRIPTION:The Oilers host Kansas City in ECHL hockey at the BOK Center d
+ uring the club's 75th season. Tickets. Details: https://weekendscout.app/e
+ /tulsa/tulsa-oilers-vs-kansas-city-2026-12-04/
+URL:https://weekendscout.app/e/tulsa/tulsa-oilers-vs-kansas-city-2026-12-04/
 END:VEVENT
 END:VCALENDAR

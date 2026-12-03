@@ -1,0 +1,40 @@
+{
+ "city": "birmingham",
+ "updated": "2026-12-02",
+ "source": "Starter list of evergreen picks confirmed via official sites (Dec 2026); dinner, lunch and drinks spots still to be added",
+ "spots": [
+  {
+   "name": "Birmingham Museum of Art",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Downtown",
+   "lat": 33.5221,
+   "lon": -86.8099,
+   "price": "Free",
+   "blurb": "One of the Southeast's largest art collections, with free general admission.",
+   "blurbEs": "Una de las colecciones de arte más grandes del sureste, con entrada general gratis."
+  },
+  {
+   "name": "Vulcan Park & Museum",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Red Mountain",
+   "lat": 33.49057,
+   "lon": -86.79473,
+   "price": "Tickets",
+   "blurb": "The world's largest cast-iron statue stands over the city, with a museum and a lookout over Birmingham.",
+   "blurbEs": "La estatua de hierro fundido más grande del mundo se alza sobre la ciudad, con un museo y un mirador sobre Birmingham."
+  },
+  {
+   "name": "Birmingham Zoo",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Mountain Brook",
+   "lat": 33.48682,
+   "lon": -86.77963,
+   "price": "Tickets",
+   "blurb": "Birmingham's zoo, with regular hours of 9 a.m.–4 p.m.; in the holiday season the Glow Wild lantern festival lights it up on select evenings.",
+   "blurbEs": "El zoológico de Birmingham, con horario regular de 9 a.m. a 4 p.m.; en temporada navideña el festival de faroles Glow Wild lo ilumina algunas noches."
+  }
+ ]
+}

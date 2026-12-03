@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:indianapolis-iso-yuletide-celebration-fri-0@weekendscout.app
-DTSTAMP:20261203T020927Z
+DTSTAMP:20261203T023149Z
 DTSTART:20261205T003000Z
 DTEND:20261205T023000Z
 SUMMARY:AES Indiana Yuletide Celebration
@@ -22,7 +22,7 @@ URL:https://weekendscout.app/e/indianapolis/iso-yuletide-celebration/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-iso-yuletide-celebration-sat-0@weekendscout.app
-DTSTAMP:20261203T020927Z
+DTSTAMP:20261203T023149Z
 DTSTART:20261205T190000Z
 DTEND:20261205T210000Z
 SUMMARY:AES Indiana Yuletide Celebration
@@ -35,7 +35,7 @@ URL:https://weekendscout.app/e/indianapolis/iso-yuletide-celebration/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-iso-yuletide-celebration-sat-1@weekendscout.app
-DTSTAMP:20261203T020927Z
+DTSTAMP:20261203T023149Z
 DTSTART:20261206T000000Z
 DTEND:20261206T020000Z
 SUMMARY:AES Indiana Yuletide Celebration
@@ -48,7 +48,7 @@ URL:https://weekendscout.app/e/indianapolis/iso-yuletide-celebration/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-iso-yuletide-celebration-sun-0@weekendscout.app
-DTSTAMP:20261203T020927Z
+DTSTAMP:20261203T023149Z
 DTSTART:20261206T190000Z
 DTEND:20261206T210000Z
 SUMMARY:AES Indiana Yuletide Celebration
@@ -61,7 +61,7 @@ URL:https://weekendscout.app/e/indianapolis/iso-yuletide-celebration/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-iso-yuletide-celebration-sun-1@weekendscout.app
-DTSTAMP:20261203T020927Z
+DTSTAMP:20261203T023149Z
 DTSTART:20261206T233000Z
 DTEND:20261207T013000Z
 SUMMARY:AES Indiana Yuletide Celebration
@@ -74,7 +74,7 @@ URL:https://weekendscout.app/e/indianapolis/iso-yuletide-celebration/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-irt-christmas-carol-fri-0@weekendscout.app
-DTSTAMP:20261203T020927Z
+DTSTAMP:20261203T023149Z
 DTSTART:20261205T000000Z
 DTEND:20261205T020000Z
 SUMMARY:Charles Dickens' A Christmas Carol
@@ -89,7 +89,7 @@ URL:https://weekendscout.app/e/indianapolis/irt-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-irt-christmas-carol-sat-0@weekendscout.app
-DTSTAMP:20261203T020927Z
+DTSTAMP:20261203T023149Z
 DTSTART:20261205T190000Z
 DTEND:20261205T210000Z
 SUMMARY:Charles Dickens' A Christmas Carol
@@ -104,7 +104,7 @@ URL:https://weekendscout.app/e/indianapolis/irt-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-irt-christmas-carol-sun-0@weekendscout.app
-DTSTAMP:20261203T020927Z
+DTSTAMP:20261203T023149Z
 DTSTART:20261206T190000Z
 DTEND:20261206T210000Z
 SUMMARY:Charles Dickens' A Christmas Carol
@@ -119,7 +119,7 @@ URL:https://weekendscout.app/e/indianapolis/irt-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-irt-christmas-carol-sun-1@weekendscout.app
-DTSTAMP:20261203T020927Z
+DTSTAMP:20261203T023149Z
 DTSTART:20261206T230000Z
 DTEND:20261207T010000Z
 SUMMARY:Charles Dickens' A Christmas Carol
@@ -134,7 +134,7 @@ URL:https://weekendscout.app/e/indianapolis/irt-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-dustin-nickerson-helium-fri-0@weekendscout.app
-DTSTAMP:20261203T020927Z
+DTSTAMP:20261203T023149Z
 DTSTART:20261205T000000Z
 DTEND:20261205T020000Z
 SUMMARY:Dustin Nickerson
@@ -146,7 +146,7 @@ URL:https://weekendscout.app/e/indianapolis/dustin-nickerson-helium/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-dustin-nickerson-helium-sat-0@weekendscout.app
-DTSTAMP:20261203T020927Z
+DTSTAMP:20261203T023149Z
 DTSTART:20261205T230000Z
 DTEND:20261206T010000Z
 SUMMARY:Dustin Nickerson
@@ -158,7 +158,7 @@ URL:https://weekendscout.app/e/indianapolis/dustin-nickerson-helium/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-big-ten-championship-2026-sat-0@weekendscout.app
-DTSTAMP:20261203T020927Z
+DTSTAMP:20261203T023149Z
 DTSTART:20261206T010000Z
 DTEND:20261206T030000Z
 SUMMARY:Big Ten Football Championship Game
@@ -171,7 +171,7 @@ URL:https://weekendscout.app/e/indianapolis/big-ten-championship-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-big-ten-fan-fest-2026-fri-0@weekendscout.app
-DTSTAMP:20261203T020927Z
+DTSTAMP:20261203T023149Z
 DTSTART:20261204T210000Z
 DTEND:20261205T020000Z
 SUMMARY:Big Ten Fan Fest
@@ -184,7 +184,7 @@ URL:https://weekendscout.app/e/indianapolis/big-ten-fan-fest-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-big-ten-fan-fest-2026-sat-0@weekendscout.app
-DTSTAMP:20261203T020927Z
+DTSTAMP:20261203T023149Z
 DTSTART:20261205T160000Z
 DTEND:20261206T010000Z
 SUMMARY:Big Ten Fan Fest
@@ -197,7 +197,7 @@ URL:https://weekendscout.app/e/indianapolis/big-ten-fan-fest-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-christmas-at-the-zoo-fri-0@weekendscout.app
-DTSTAMP:20261203T020927Z
+DTSTAMP:20261203T023149Z
 DTSTART:20261204T220000Z
 DTEND:20261205T000000Z
 SUMMARY:Christmas at the Zoo
@@ -210,7 +210,7 @@ URL:https://weekendscout.app/e/indianapolis/christmas-at-the-zoo/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-christmas-at-the-zoo-sat-0@weekendscout.app
-DTSTAMP:20261203T020927Z
+DTSTAMP:20261203T023149Z
 DTSTART:20261205T220000Z
 DTEND:20261206T000000Z
 SUMMARY:Christmas at the Zoo
@@ -223,7 +223,7 @@ URL:https://weekendscout.app/e/indianapolis/christmas-at-the-zoo/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-christmas-at-the-zoo-sun-0@weekendscout.app
-DTSTAMP:20261203T020927Z
+DTSTAMP:20261203T023149Z
 DTSTART:20261206T220000Z
 DTEND:20261207T000000Z
 SUMMARY:Christmas at the Zoo
@@ -236,7 +236,7 @@ URL:https://weekendscout.app/e/indianapolis/christmas-at-the-zoo/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-jingle-rails-eiteljorg-fri-0@weekendscout.app
-DTSTAMP:20261203T020927Z
+DTSTAMP:20261203T023149Z
 DTSTART:20261204T150000Z
 DTEND:20261204T220000Z
 SUMMARY:Jingle Rails: The Great Western Adventure
@@ -249,7 +249,7 @@ URL:https://weekendscout.app/e/indianapolis/jingle-rails-eiteljorg/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-jingle-rails-eiteljorg-sat-0@weekendscout.app
-DTSTAMP:20261203T020927Z
+DTSTAMP:20261203T023149Z
 DTSTART:20261205T150000Z
 DTEND:20261206T000000Z
 SUMMARY:Jingle Rails: The Great Western Adventure
@@ -262,7 +262,7 @@ URL:https://weekendscout.app/e/indianapolis/jingle-rails-eiteljorg/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-jingle-rails-eiteljorg-sun-0@weekendscout.app
-DTSTAMP:20261203T020927Z
+DTSTAMP:20261203T023149Z
 DTSTART:20261206T170000Z
 DTEND:20261206T190000Z
 SUMMARY:Jingle Rails: The Great Western Adventure
@@ -275,7 +275,7 @@ URL:https://weekendscout.app/e/indianapolis/jingle-rails-eiteljorg/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-winterlights-newfields-fri-0@weekendscout.app
-DTSTAMP:20261203T020927Z
+DTSTAMP:20261203T023149Z
 DTSTART:20261204T220000Z
 DTEND:20261205T000000Z
 SUMMARY:Winterlights
@@ -288,7 +288,7 @@ URL:https://weekendscout.app/e/indianapolis/winterlights-newfields/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-winterlights-newfields-sat-0@weekendscout.app
-DTSTAMP:20261203T020927Z
+DTSTAMP:20261203T023149Z
 DTSTART:20261205T220000Z
 DTEND:20261206T000000Z
 SUMMARY:Winterlights
@@ -301,7 +301,7 @@ URL:https://weekendscout.app/e/indianapolis/winterlights-newfields/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-carmel-christkindlmarkt-fri-0@weekendscout.app
-DTSTAMP:20261203T020927Z
+DTSTAMP:20261203T023149Z
 DTSTART:20261204T170000Z
 DTEND:20261205T020000Z
 SUMMARY:Carmel Christkindlmarkt
@@ -314,7 +314,7 @@ URL:https://weekendscout.app/e/indianapolis/carmel-christkindlmarkt/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-carmel-christkindlmarkt-sat-0@weekendscout.app
-DTSTAMP:20261203T020927Z
+DTSTAMP:20261203T023149Z
 DTSTART:20261205T170000Z
 DTEND:20261206T020000Z
 SUMMARY:Carmel Christkindlmarkt
@@ -327,7 +327,7 @@ URL:https://weekendscout.app/e/indianapolis/carmel-christkindlmarkt/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-carmel-christkindlmarkt-sun-0@weekendscout.app
-DTSTAMP:20261203T020927Z
+DTSTAMP:20261203T023149Z
 DTSTART:20261206T170000Z
 DTEND:20261207T010000Z
 SUMMARY:Carmel Christkindlmarkt
@@ -340,7 +340,7 @@ URL:https://weekendscout.app/e/indianapolis/carmel-christkindlmarkt/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-indy-fuel-vs-walleye-sun-0@weekendscout.app
-DTSTAMP:20261203T020927Z
+DTSTAMP:20261203T023149Z
 DTSTART:20261206T210000Z
 DTEND:20261206T230000Z
 SUMMARY:Indy Fuel vs. Toledo Walleye

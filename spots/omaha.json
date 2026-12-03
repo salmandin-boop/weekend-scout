@@ -1,0 +1,40 @@
+{
+ "city": "omaha",
+ "updated": "2026-12-02",
+ "source": "Official venue sites (Joslyn, Durham Museum, Henry Doorly Zoo), Dec 2026; dinner/lunch/drinks picks still to be added",
+ "spots": [
+  {
+   "name": "Joslyn Art Museum",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Midtown",
+   "lat": 41.2604,
+   "lon": -95.9455,
+   "price": "Free",
+   "blurb": "Omaha’s art museum, free general admission in its newly expanded building.",
+   "blurbEs": "El museo de arte de Omaha, con entrada general gratis en su edificio recién ampliado."
+  },
+  {
+   "name": "The Durham Museum",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Downtown",
+   "lat": 41.2516,
+   "lon": -95.93123,
+   "price": "$17 adults, $10 ages 3–12",
+   "blurb": "History museum in the restored Art Deco Union Station, with vintage train cars and a working soda fountain.",
+   "blurbEs": "Museo de historia en la restaurada Union Station de estilo art déco, con vagones de tren antiguos y una fuente de sodas."
+  },
+  {
+   "name": "Omaha’s Henry Doorly Zoo and Aquarium",
+   "kind": "always",
+   "cuisine": "",
+   "area": "South Omaha",
+   "lat": 41.226,
+   "lon": -95.928,
+   "price": "Tickets",
+   "blurb": "One of the country’s best-known zoos, with an indoor desert dome, jungle and aquarium for cold days.",
+   "blurbEs": "Uno de los zoológicos más conocidos del país, con un domo desértico, una selva y un acuario bajo techo para los días fríos."
+  }
+ ]
+}

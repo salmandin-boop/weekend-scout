@@ -8,128 +8,98 @@ X-WR-CALDESC:Hand-checked weekend picks in Birmingham, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:birmingham-birmingham-museum-of-art-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T020927Z
-DTSTART:20261128T160000Z
-DTEND:20261128T230000Z
+UID:birmingham-ali-siddiq-bjcc-2026-12-04-fri-0@weekendscout.app
+DTSTAMP:20261203T023149Z
+DTSTART:20261205T010000Z
+DTEND:20261205T030000Z
+SUMMARY:Ali Siddiq: The Custom Fit Tour
+LOCATION:BJCC Concert Hall\, 2100 Richard Arrington Jr Blvd N\, Birmingham
+ \, AL 35203
+DESCRIPTION:The Houston storyteller brings his new stand-up tour to the BJ
+ CC Concert Hall. It is a phone-free show\, so no recording. Tickets. Detai
+ ls: https://weekendscout.app/e/birmingham/ali-siddiq-bjcc-2026-12-04/
+URL:https://weekendscout.app/e/birmingham/ali-siddiq-bjcc-2026-12-04/
+END:VEVENT
+BEGIN:VEVENT
+UID:birmingham-act-of-congress-aso-2026-12-04-fri-0@weekendscout.app
+DTSTAMP:20261203T023149Z
+DTSTART:20261205T013000Z
+DTEND:20261205T033000Z
+SUMMARY:Act of Congress with the Alabama Symphony Orchestra
+LOCATION:Alabama Theatre\, 1817 3rd Ave N\, Birmingham\, AL 35203
+DESCRIPTION:Birmingham's acoustic band joins the Alabama Symphony Orchestr
+ a for a SuperPOPS! night at the historic Alabama Theatre. Doors open at 6:
+ 30 p.m. Tickets. Details: https://weekendscout.app/e/birmingham/act-of-con
+ gress-aso-2026-12-04/
+URL:https://weekendscout.app/e/birmingham/act-of-congress-aso-2026-12-04/
+END:VEVENT
+BEGIN:VEVENT
+UID:birmingham-los-tigres-del-norte-bjcc-2026-12-05-sat-0@weekendscout.app
+DTSTAMP:20261203T023149Z
+DTSTART:20261206T020000Z
+DTEND:20261206T040000Z
+SUMMARY:Los Tigres del Norte
+LOCATION:BJCC Concert Hall\, 2100 Richard Arrington Jr Blvd N\, Birmingham
+ \, AL 35203
+DESCRIPTION:The norteño legends play a Saturday night concert at the BJCC
+  Concert Hall. Check ticket prices. Details: https://weekendscout.app/e/bi
+ rmingham/los-tigres-del-norte-bjcc-2026-12-05/
+URL:https://weekendscout.app/e/birmingham/los-tigres-del-norte-bjcc-2026-12-05/
+END:VEVENT
+BEGIN:VEVENT
+UID:birmingham-vulcan-holidays-on-the-mountain-2026-12-05-sat-0@weekendscout.app
+DTSTAMP:20261203T023149Z
+DTSTART:20261205T220000Z
+DTEND:20261206T020000Z
+SUMMARY:Vulcan's Holidays on the Mountain
+LOCATION:Vulcan Park & Museum\, 1701 Valley View Dr\, Birmingham\, AL 3520
+ 9
+DESCRIPTION:Santa photos\, a holiday market with 25+ local vendors\, live 
+ music\, food trucks and kids' activities like crafts\, a bounce house and 
+ face painting\, with free hot chocolate while it lasts. Under 5 free\; cas
+ h bar for adults. $10 adults\, $6 ages 5–12. Details: https://weekendsco
+ ut.app/e/birmingham/vulcan-holidays-on-the-mountain-2026-12-05/
+URL:https://weekendscout.app/e/birmingham/vulcan-holidays-on-the-mountain-2026-12-05/
+END:VEVENT
+BEGIN:VEVENT
+UID:birmingham-vienna-light-orchestra-bjcc-2026-12-06-sun-0@weekendscout.app
+DTSTAMP:20261203T023149Z
+DTSTART:20261206T210000Z
+DTEND:20261206T230000Z
+SUMMARY:Vienna Light Orchestra Christmas Tour 2026
+LOCATION:BJCC Concert Hall\, 2100 Richard Arrington Jr Blvd N\, Birmingham
+ \, AL 35203
+DESCRIPTION:A Sunday afternoon Christmas concert at the BJCC Concert Hall.
+  Check ticket prices. Details: https://weekendscout.app/e/birmingham/vienn
+ a-light-orchestra-bjcc-2026-12-06/
+URL:https://weekendscout.app/e/birmingham/vienna-light-orchestra-bjcc-2026-12-06/
+END:VEVENT
+BEGIN:VEVENT
+UID:birmingham-birmingham-museum-of-art-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T023149Z
+DTSTART:20261205T160000Z
+DTEND:20261205T230000Z
 SUMMARY:Birmingham Museum of Art
 LOCATION:Birmingham Museum of Art\, 2000 Rev. Abraham Woods Jr. Blvd\, Bir
  mingham\, AL 35203
-DESCRIPTION:One of the Southeast’s largest art collections\, with free g
- eneral admission. Closed the day after Thanksgiving\; open Saturday 10 a.m
- .–5 p.m. and Sunday noon–5 p.m. Free admission. Details: https://weeke
- ndscout.app/e/birmingham/birmingham-museum-of-art-2026-11/
-URL:https://weekendscout.app/e/birmingham/birmingham-museum-of-art-2026-11/
+DESCRIPTION:One of the Southeast's largest art collections\, with free gen
+ eral admission. Open Saturday 10 a.m.–5 p.m. and Sunday noon–5 p.m. Fr
+ ee admission. Details: https://weekendscout.app/e/birmingham/birmingham-mu
+ seum-of-art-2026-12/
+URL:https://weekendscout.app/e/birmingham/birmingham-museum-of-art-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:birmingham-birmingham-museum-of-art-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T020927Z
-DTSTART:20261129T180000Z
-DTEND:20261129T230000Z
+UID:birmingham-birmingham-museum-of-art-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T023149Z
+DTSTART:20261206T180000Z
+DTEND:20261206T230000Z
 SUMMARY:Birmingham Museum of Art
 LOCATION:Birmingham Museum of Art\, 2000 Rev. Abraham Woods Jr. Blvd\, Bir
  mingham\, AL 35203
-DESCRIPTION:One of the Southeast’s largest art collections\, with free g
- eneral admission. Closed the day after Thanksgiving\; open Saturday 10 a.m
- .–5 p.m. and Sunday noon–5 p.m. Free admission. Details: https://weeke
- ndscout.app/e/birmingham/birmingham-museum-of-art-2026-11/
-URL:https://weekendscout.app/e/birmingham/birmingham-museum-of-art-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:birmingham-uab-blazers-vs-auburn-montgomery-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T020927Z
-DTSTART:20261127T200000Z
-DTEND:20261127T220000Z
-SUMMARY:UAB Blazers vs. Auburn Montgomery
-LOCATION:Bartow Arena\, 617 13th St S\, Birmingham\, AL 35233
-DESCRIPTION:UAB men’s basketball on Black Friday afternoon. Tickets. Det
- ails: https://weekendscout.app/e/birmingham/uab-blazers-vs-auburn-montgome
- ry-2026-11/
-URL:https://weekendscout.app/e/birmingham/uab-blazers-vs-auburn-montgomery-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:birmingham-the-brook-and-the-bluff-saturn-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T020927Z
-DTSTART:20261128T020000Z
-DTEND:20261128T040000Z
-SUMMARY:The Brook & The Bluff: Ten Year Jamiversary
-LOCATION:Saturn\, 200 41st St S\, Birmingham\, AL 35222
-DESCRIPTION:The Birmingham-born indie band celebrates ten years with a hom
- etown show at Saturn in Avondale. Check ticket prices. Details: https://we
- ekendscout.app/e/birmingham/the-brook-and-the-bluff-saturn-2026-11/
-URL:https://weekendscout.app/e/birmingham/the-brook-and-the-bluff-saturn-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:birmingham-haha-davis-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T020927Z
-DTSTART:20261128T010000Z
-DTEND:20261128T030000Z
-SUMMARY:HaHa Davis
-LOCATION:StarDome Comedy Club\, 1818 Data Dr\, Hoover\, AL 35244
-DESCRIPTION:The viral comedian plays five shows at Birmingham’s big come
- dy club. Tickets. Details: https://weekendscout.app/e/birmingham/haha-davi
- s-2026-11/
-URL:https://weekendscout.app/e/birmingham/haha-davis-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:birmingham-haha-davis-2026-11-fri-1@weekendscout.app
-DTSTAMP:20261203T020927Z
-DTSTART:20261128T031500Z
-DTEND:20261128T051500Z
-SUMMARY:HaHa Davis
-LOCATION:StarDome Comedy Club\, 1818 Data Dr\, Hoover\, AL 35244
-DESCRIPTION:The viral comedian plays five shows at Birmingham’s big come
- dy club. Tickets. Details: https://weekendscout.app/e/birmingham/haha-davi
- s-2026-11/
-URL:https://weekendscout.app/e/birmingham/haha-davis-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:birmingham-haha-davis-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T020927Z
-DTSTART:20261129T010000Z
-DTEND:20261129T030000Z
-SUMMARY:HaHa Davis
-LOCATION:StarDome Comedy Club\, 1818 Data Dr\, Hoover\, AL 35244
-DESCRIPTION:The viral comedian plays five shows at Birmingham’s big come
- dy club. Tickets. Details: https://weekendscout.app/e/birmingham/haha-davi
- s-2026-11/
-URL:https://weekendscout.app/e/birmingham/haha-davis-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:birmingham-haha-davis-2026-11-sat-1@weekendscout.app
-DTSTAMP:20261203T020927Z
-DTSTART:20261129T033000Z
-DTEND:20261129T053000Z
-SUMMARY:HaHa Davis
-LOCATION:StarDome Comedy Club\, 1818 Data Dr\, Hoover\, AL 35244
-DESCRIPTION:The viral comedian plays five shows at Birmingham’s big come
- dy club. Tickets. Details: https://weekendscout.app/e/birmingham/haha-davi
- s-2026-11/
-URL:https://weekendscout.app/e/birmingham/haha-davis-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:birmingham-haha-davis-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T020927Z
-DTSTART:20261130T010000Z
-DTEND:20261130T030000Z
-SUMMARY:HaHa Davis
-LOCATION:StarDome Comedy Club\, 1818 Data Dr\, Hoover\, AL 35244
-DESCRIPTION:The viral comedian plays five shows at Birmingham’s big come
- dy club. Tickets. Details: https://weekendscout.app/e/birmingham/haha-davi
- s-2026-11/
-URL:https://weekendscout.app/e/birmingham/haha-davis-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:birmingham-samford-bulldogs-vs-point-university-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T020927Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-TRANSP:TRANSPARENT
-SUMMARY:Samford Bulldogs vs. Point University
-LOCATION:Pete Hanna Center\, 800 Lakeshore Dr\, Homewood\, AL 35229
-DESCRIPTION:Samford men’s basketball hosts Point University on Sunday\; 
- check the tip time before you go. Tickets. Details: https://weekendscout.a
- pp/e/birmingham/samford-bulldogs-vs-point-university-2026-11/
-URL:https://weekendscout.app/e/birmingham/samford-bulldogs-vs-point-university-2026-11/
+DESCRIPTION:One of the Southeast's largest art collections\, with free gen
+ eral admission. Open Saturday 10 a.m.–5 p.m. and Sunday noon–5 p.m. Fr
+ ee admission. Details: https://weekendscout.app/e/birmingham/birmingham-mu
+ seum-of-art-2026-12/
+URL:https://weekendscout.app/e/birmingham/birmingham-museum-of-art-2026-12/
 END:VEVENT
 END:VCALENDAR
