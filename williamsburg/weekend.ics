@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:williamsburg-colonial-williamsburg-grand-illumination-2026-sat-0@weekendscout.app
-DTSTAMP:20261203T025947Z
+DTSTAMP:20261203T032552Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 TRANSP:TRANSPARENT
@@ -25,7 +25,7 @@ URL:https://weekendscout.app/e/williamsburg/colonial-williamsburg-grand-illumina
 END:VEVENT
 BEGIN:VEVENT
 UID:williamsburg-williamsburg-christmas-market-2026-fri-0@weekendscout.app
-DTSTAMP:20261203T025947Z
+DTSTAMP:20261203T032552Z
 DTSTART:20261204T160000Z
 DTEND:20261205T000000Z
 SUMMARY:Williamsburg Christmas Market
@@ -39,7 +39,7 @@ URL:https://weekendscout.app/e/williamsburg/williamsburg-christmas-market-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:williamsburg-williamsburg-christmas-market-2026-sat-0@weekendscout.app
-DTSTAMP:20261203T025947Z
+DTSTAMP:20261203T032552Z
 DTSTART:20261205T150000Z
 DTEND:20261206T000000Z
 SUMMARY:Williamsburg Christmas Market
@@ -53,7 +53,7 @@ URL:https://weekendscout.app/e/williamsburg/williamsburg-christmas-market-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:williamsburg-williamsburg-christmas-market-2026-sun-0@weekendscout.app
-DTSTAMP:20261203T025947Z
+DTSTAMP:20261203T032552Z
 DTSTART:20261206T160000Z
 DTEND:20261206T230000Z
 SUMMARY:Williamsburg Christmas Market
@@ -67,7 +67,7 @@ URL:https://weekendscout.app/e/williamsburg/williamsburg-christmas-market-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:williamsburg-jamestown-winter-lantern-festival-2026-fri-0@weekendscout.app
-DTSTAMP:20261203T025947Z
+DTSTAMP:20261203T032552Z
 DTSTART:20261204T223000Z
 DTEND:20261205T030000Z
 SUMMARY:Winter Lantern Festival
@@ -82,7 +82,7 @@ URL:https://weekendscout.app/e/williamsburg/jamestown-winter-lantern-festival-20
 END:VEVENT
 BEGIN:VEVENT
 UID:williamsburg-jamestown-winter-lantern-festival-2026-sat-0@weekendscout.app
-DTSTAMP:20261203T025947Z
+DTSTAMP:20261203T032552Z
 DTSTART:20261205T223000Z
 DTEND:20261206T030000Z
 SUMMARY:Winter Lantern Festival
@@ -97,7 +97,7 @@ URL:https://weekendscout.app/e/williamsburg/jamestown-winter-lantern-festival-20
 END:VEVENT
 BEGIN:VEVENT
 UID:williamsburg-jamestown-winter-lantern-festival-2026-sun-0@weekendscout.app
-DTSTAMP:20261203T025947Z
+DTSTAMP:20261203T032552Z
 DTSTART:20261206T223000Z
 DTEND:20261207T030000Z
 SUMMARY:Winter Lantern Festival
@@ -112,7 +112,7 @@ URL:https://weekendscout.app/e/williamsburg/jamestown-winter-lantern-festival-20
 END:VEVENT
 BEGIN:VEVENT
 UID:williamsburg-virginia-symphony-classical-christmas-williamsburg-2026-sun-0@weekendscout.app
-DTSTAMP:20261203T025947Z
+DTSTAMP:20261203T032552Z
 DTSTART:20261206T190000Z
 DTEND:20261206T210000Z
 SUMMARY:Virginia Symphony Orchestra: Classical Christmas
@@ -126,7 +126,7 @@ URL:https://weekendscout.app/e/williamsburg/virginia-symphony-classical-christma
 END:VEVENT
 BEGIN:VEVENT
 UID:williamsburg-virginia-symphony-classical-christmas-williamsburg-2026-sun-1@weekendscout.app
-DTSTAMP:20261203T025947Z
+DTSTAMP:20261203T032552Z
 DTSTART:20261206T210000Z
 DTEND:20261206T230000Z
 SUMMARY:Virginia Symphony Orchestra: Classical Christmas
@@ -140,7 +140,7 @@ URL:https://weekendscout.app/e/williamsburg/virginia-symphony-classical-christma
 END:VEVENT
 BEGIN:VEVENT
 UID:williamsburg-williamsburg-christmas-parade-2026-sun-0@weekendscout.app
-DTSTAMP:20261203T025947Z
+DTSTAMP:20261203T032552Z
 DTSTART:20261206T220000Z
 DTEND:20261207T000000Z
 SUMMARY:Williamsburg Christmas Parade: "Twinkle Through Time"
@@ -154,7 +154,7 @@ URL:https://weekendscout.app/e/williamsburg/williamsburg-christmas-parade-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:williamsburg-yorktown-christmas-tree-lighting-2026-fri-0@weekendscout.app
-DTSTAMP:20261203T025947Z
+DTSTAMP:20261203T032552Z
 DTSTART:20261205T003000Z
 DTEND:20261205T023000Z
 SUMMARY:Yorktown Christmas Tree Lighting
@@ -168,7 +168,7 @@ URL:https://weekendscout.app/e/williamsburg/yorktown-christmas-tree-lighting-202
 END:VEVENT
 BEGIN:VEVENT
 UID:williamsburg-yorktown-lighted-boat-parade-2026-sat-0@weekendscout.app
-DTSTAMP:20261203T025947Z
+DTSTAMP:20261203T032552Z
 DTSTART:20261206T000000Z
 DTEND:20261206T020000Z
 SUMMARY:Yorktown Lighted Boat Parade
@@ -182,7 +182,7 @@ URL:https://weekendscout.app/e/williamsburg/yorktown-lighted-boat-parade-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:williamsburg-yorktown-christmas-market-on-main-2026-sat-0@weekendscout.app
-DTSTAMP:20261203T025947Z
+DTSTAMP:20261203T032552Z
 DTSTART:20261205T150000Z
 DTEND:20261205T200000Z
 SUMMARY:Christmas Market on Main
@@ -195,7 +195,7 @@ URL:https://weekendscout.app/e/williamsburg/yorktown-christmas-market-on-main-20
 END:VEVENT
 BEGIN:VEVENT
 UID:williamsburg-yorktown-christmas-market-on-main-2026-sun-0@weekendscout.app
-DTSTAMP:20261203T025947Z
+DTSTAMP:20261203T032552Z
 DTSTART:20261206T160000Z
 DTEND:20261206T200000Z
 SUMMARY:Christmas Market on Main

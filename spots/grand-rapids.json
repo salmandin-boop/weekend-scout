@@ -1,0 +1,40 @@
+{
+ "city": "grand-rapids",
+ "updated": "2026-12-02",
+ "source": "Partial first pass (Dec 2026): evergreen picks confirmed on official/tourism pages; restaurant and bar picks pending verification",
+ "spots": [
+  {
+   "name": "Frederik Meijer Gardens & Sculpture Park",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Northeast Grand Rapids",
+   "lat": 42.981,
+   "lon": -85.591,
+   "price": "$25 adults, $14 ages 3–13",
+   "blurb": "Gardens and sculpture park with seasonal exhibitions; closed only on a few holidays",
+   "blurbEs": "Jardines y parque de esculturas con exposiciones de temporada; cerrado solo algunos feriados"
+  },
+  {
+   "name": "Grand Rapids Public Museum",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Downtown",
+   "lat": 42.96556,
+   "lon": -85.67694,
+   "price": "Tickets; Kent County kids free",
+   "blurb": "Downtown history and science museum with the Roger B. Chaffee Planetarium",
+   "blurbEs": "Museo de historia y ciencia en el centro, con el Planetario Roger B. Chaffee"
+  },
+  {
+   "name": "Downtown Market Grand Rapids",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Heartside",
+   "lat": 42.953,
+   "lon": -85.669,
+   "price": "Free to browse",
+   "blurb": "Indoor market hall with local merchants and restaurants",
+   "blurbEs": "Mercado techado con comerciantes y restaurantes locales"
+  }
+ ]
+}

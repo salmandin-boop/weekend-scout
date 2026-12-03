@@ -1,0 +1,118 @@
+{
+ "city": "des-moines",
+ "updated": "2026-12-02",
+ "source": "Catch Des Moines date-spot guide (Feb 2026), OpenTable romantic-restaurant list, Des Moines Parent family dining list; hours/coords from venue pages and Wanderlog/Wikipedia/latlong.net (Dec 2026)",
+ "spots": [
+  {
+   "name": "801 Chophouse",
+   "kind": "dinner",
+   "cuisine": "Steakhouse",
+   "area": "Downtown",
+   "lat": 41.587507,
+   "lon": -93.628667
+  },
+  {
+   "name": "Proudfoot & Bird",
+   "kind": "dinner",
+   "cuisine": "American",
+   "area": "Downtown (Hotel Fort Des Moines)",
+   "lat": 41.584472,
+   "lon": -93.62975
+  },
+  {
+   "name": "Fleming's Prime Steakhouse & Wine Bar",
+   "kind": "dinner",
+   "cuisine": "Steakhouse",
+   "area": "West Des Moines",
+   "lat": 41.5661011,
+   "lon": -93.8034537
+  },
+  {
+   "name": "Hello, Marjorie",
+   "kind": "drinks",
+   "cuisine": "Cocktails",
+   "area": "Downtown",
+   "lat": 41.586575,
+   "lon": -93.626938
+  },
+  {
+   "name": "In Confidence",
+   "kind": "drinks",
+   "cuisine": "Speakeasy cocktails",
+   "area": "Downtown (Hotel Fort Des Moines)",
+   "lat": 41.584472,
+   "lon": -93.62975
+  },
+  {
+   "name": "Zombie Burger",
+   "kind": "lunch",
+   "cuisine": "Burgers & shakes, family friendly",
+   "area": "East Village",
+   "lat": 41.590421,
+   "lon": -93.61326
+  },
+  {
+   "name": "Gateway Market",
+   "kind": "lunch",
+   "cuisine": "Market café, family friendly",
+   "area": "Sherman Hill",
+   "lat": 41.58748,
+   "lon": -93.644073
+  },
+  {
+   "name": "Des Moines Art Center",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Grand Ave",
+   "lat": 41.583889,
+   "lon": -93.681667,
+   "price": "Free",
+   "blurb": "Free art museum in buildings by Saarinen, Pei and Meier",
+   "blurbEs": "Museo de arte gratuito en edificios de Saarinen, Pei y Meier"
+  },
+  {
+   "name": "Pappajohn Sculpture Park",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Downtown",
+   "lat": 41.585,
+   "lon": -93.637,
+   "price": "Free",
+   "blurb": "Downtown park full of monumental sculptures, open sunrise to midnight",
+   "blurbEs": "Parque del centro lleno de esculturas monumentales, abierto del amanecer a la medianoche"
+  },
+  {
+   "name": "Science Center of Iowa",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Downtown",
+   "lat": 41.5826,
+   "lon": -93.6219,
+   "price": "Tickets",
+   "blurb": "Hands-on science museum, open Wednesday to Sunday",
+   "blurbEs": "Museo de ciencia interactivo, abierto de miércoles a domingo"
+  },
+  {
+   "name": "Hoyt Sherman Place",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Sherman Hill",
+   "lat": 41.58861,
+   "lon": -93.63833,
+   "price": "Tickets",
+   "blurb": "Historic mansion and theater in Sherman Hill, with shows year-round",
+   "blurbEs": "Mansión y teatro históricos en Sherman Hill, con espectáculos todo el año"
+  },
+  {
+   "name": "Historic East Village",
+   "kind": "always",
+   "cuisine": "",
+   "area": "East Village",
+   "lat": 41.59,
+   "lon": -93.613,
+   "price": "Free",
+   "blurb": "Walkable blocks of local shops, cafés and bars below the Capitol",
+   "blurbEs": "Cuadras caminables con tiendas locales, cafés y bares al pie del Capitolio"
+  }
+ ]
+}

@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:baton-rouge-festival-of-lights-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261203T025946Z
+DTSTAMP:20261203T032552Z
 DTSTART:20261205T180000Z
 DTEND:20261206T010000Z
 SUMMARY:Festival of Lights
@@ -24,7 +24,7 @@ URL:https://weekendscout.app/e/baton-rouge/festival-of-lights-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:baton-rouge-george-bell-holiday-jazz-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261203T025946Z
+DTSTAMP:20261203T032552Z
 DTSTART:20261205T013000Z
 DTEND:20261205T033000Z
 SUMMARY:George Bell and Friends 14th Annual Holiday Jazz Concert Series
@@ -38,7 +38,7 @@ URL:https://weekendscout.app/e/baton-rouge/george-bell-holiday-jazz-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:baton-rouge-george-bell-holiday-jazz-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261203T025946Z
+DTSTAMP:20261203T032552Z
 DTSTART:20261206T013000Z
 DTEND:20261206T033000Z
 SUMMARY:George Bell and Friends 14th Annual Holiday Jazz Concert Series
@@ -52,7 +52,7 @@ URL:https://weekendscout.app/e/baton-rouge/george-bell-holiday-jazz-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:baton-rouge-doktor-kaboom-science-of-santa-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261203T025946Z
+DTSTAMP:20261203T032552Z
 DTSTART:20261206T200000Z
 DTEND:20261206T220000Z
 SUMMARY:Doktor Kaboom's Science of Santa
@@ -65,7 +65,7 @@ URL:https://weekendscout.app/e/baton-rouge/doktor-kaboom-science-of-santa-2026-1
 END:VEVENT
 BEGIN:VEVENT
 UID:baton-rouge-lsu-hofstra-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261203T025946Z
+DTSTAMP:20261203T032552Z
 DTSTART:20261205T190000Z
 DTEND:20261205T210000Z
 SUMMARY:LSU Men’s Basketball vs. Hofstra
@@ -78,7 +78,7 @@ URL:https://weekendscout.app/e/baton-rouge/lsu-hofstra-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:baton-rouge-lasm-coca-cola-christmas-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261203T025946Z
+DTSTAMP:20261203T032552Z
 DTSTART:20261206T190000Z
 DTEND:20261206T230000Z
 SUMMARY:Coca-Cola Christmas Opening Day (Free First Sunday)
@@ -93,7 +93,7 @@ URL:https://weekendscout.app/e/baton-rouge/lasm-coca-cola-christmas-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:baton-rouge-zoo-lights-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261203T025946Z
+DTSTAMP:20261203T032552Z
 DTSTART:20261204T233000Z
 DTEND:20261205T030000Z
 SUMMARY:Zoo Lights
@@ -107,7 +107,7 @@ URL:https://weekendscout.app/e/baton-rouge/zoo-lights-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:baton-rouge-zoo-lights-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261203T025946Z
+DTSTAMP:20261203T032552Z
 DTSTART:20261205T233000Z
 DTEND:20261206T030000Z
 SUMMARY:Zoo Lights
@@ -121,7 +121,7 @@ URL:https://weekendscout.app/e/baton-rouge/zoo-lights-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:baton-rouge-zoo-lights-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261203T025946Z
+DTSTAMP:20261203T032552Z
 DTSTART:20261206T233000Z
 DTEND:20261207T030000Z
 SUMMARY:Zoo Lights
@@ -135,7 +135,7 @@ URL:https://weekendscout.app/e/baton-rouge/zoo-lights-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:baton-rouge-rural-life-christmas-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261203T025946Z
+DTSTAMP:20261203T032552Z
 DTSTART:20261206T160000Z
 DTEND:20261206T230000Z
 SUMMARY:A Rural Life Christmas
@@ -147,7 +147,7 @@ URL:https://weekendscout.app/e/baton-rouge/rural-life-christmas-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:baton-rouge-john-crist-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261203T025946Z
+DTSTAMP:20261203T032552Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 TRANSP:TRANSPARENT

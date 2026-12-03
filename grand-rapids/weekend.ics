@@ -8,251 +8,291 @@ X-WR-CALDESC:Hand-checked weekend picks in Grand Rapids, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:grand-rapids-grand-rapids-christkindl-markt-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T025946Z
-DTSTART:20261127T160000Z
-DTEND:20261128T020000Z
+UID:grand-rapids-grand-rapids-christkindl-markt-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T032552Z
+DTSTART:20261204T160000Z
+DTEND:20261205T020000Z
 SUMMARY:Grand Rapids Christkindl Markt
 LOCATION:Downtown Market Grand Rapids\, 435 Ionia Ave SW\, Grand Rapids\, 
  MI 49503
-DESCRIPTION:A German-style Christmas market with 60+ vendors at the Downto
- wn Market\, open Wednesday–Sunday through Dec. 24. Free to browse. Detai
- ls: https://weekendscout.app/e/grand-rapids/grand-rapids-christkindl-markt
- -2026-11/
-URL:https://weekendscout.app/e/grand-rapids/grand-rapids-christkindl-markt-2026-11/
+DESCRIPTION:A German-style Christmas market at the Downtown Market with ho
+ liday vendors\, a fire pit for s'mores and a Beverage Hall. Leashed pets a
+ re welcome outside. Free to browse. Details: https://weekendscout.app/e/gr
+ and-rapids/grand-rapids-christkindl-markt-2026-12/
+URL:https://weekendscout.app/e/grand-rapids/grand-rapids-christkindl-markt-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:grand-rapids-grand-rapids-christkindl-markt-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T025946Z
-DTSTART:20261128T150000Z
-DTEND:20261129T020000Z
+UID:grand-rapids-grand-rapids-christkindl-markt-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T032552Z
+DTSTART:20261205T150000Z
+DTEND:20261206T020000Z
 SUMMARY:Grand Rapids Christkindl Markt
 LOCATION:Downtown Market Grand Rapids\, 435 Ionia Ave SW\, Grand Rapids\, 
  MI 49503
-DESCRIPTION:A German-style Christmas market with 60+ vendors at the Downto
- wn Market\, open Wednesday–Sunday through Dec. 24. Free to browse. Detai
- ls: https://weekendscout.app/e/grand-rapids/grand-rapids-christkindl-markt
- -2026-11/
-URL:https://weekendscout.app/e/grand-rapids/grand-rapids-christkindl-markt-2026-11/
+DESCRIPTION:A German-style Christmas market at the Downtown Market with ho
+ liday vendors\, a fire pit for s'mores and a Beverage Hall. Leashed pets a
+ re welcome outside. Free to browse. Details: https://weekendscout.app/e/gr
+ and-rapids/grand-rapids-christkindl-markt-2026-12/
+URL:https://weekendscout.app/e/grand-rapids/grand-rapids-christkindl-markt-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:grand-rapids-grand-rapids-christkindl-markt-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T025946Z
-DTSTART:20261129T150000Z
-DTEND:20261130T010000Z
+UID:grand-rapids-grand-rapids-christkindl-markt-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T032552Z
+DTSTART:20261206T150000Z
+DTEND:20261207T010000Z
 SUMMARY:Grand Rapids Christkindl Markt
 LOCATION:Downtown Market Grand Rapids\, 435 Ionia Ave SW\, Grand Rapids\, 
  MI 49503
-DESCRIPTION:A German-style Christmas market with 60+ vendors at the Downto
- wn Market\, open Wednesday–Sunday through Dec. 24. Free to browse. Detai
- ls: https://weekendscout.app/e/grand-rapids/grand-rapids-christkindl-markt
- -2026-11/
-URL:https://weekendscout.app/e/grand-rapids/grand-rapids-christkindl-markt-2026-11/
+DESCRIPTION:A German-style Christmas market at the Downtown Market with ho
+ liday vendors\, a fire pit for s'mores and a Beverage Hall. Leashed pets a
+ re welcome outside. Free to browse. Details: https://weekendscout.app/e/gr
+ and-rapids/grand-rapids-christkindl-markt-2026-12/
+URL:https://weekendscout.app/e/grand-rapids/grand-rapids-christkindl-markt-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:grand-rapids-cirque-dreams-holidaze-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T025946Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
+UID:grand-rapids-annie-grct-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T032552Z
+DTSTART:20261205T003000Z
+DTEND:20261205T023000Z
+SUMMARY:Annie
+LOCATION:Grand Rapids Civic Theatre\, 30 N Division Ave\, Grand Rapids\, M
+ I 49503
+DESCRIPTION:Grand Rapids Civic Theatre's holiday production of the family 
+ musical\, with evening shows Friday and Saturday and matinees Saturday and
+  Sunday. Tickets. Details: https://weekendscout.app/e/grand-rapids/annie-g
+ rct-2026-12/
+URL:https://weekendscout.app/e/grand-rapids/annie-grct-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:grand-rapids-annie-grct-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T032552Z
+DTSTART:20261205T190000Z
+DTEND:20261205T210000Z
+SUMMARY:Annie
+LOCATION:Grand Rapids Civic Theatre\, 30 N Division Ave\, Grand Rapids\, M
+ I 49503
+DESCRIPTION:Grand Rapids Civic Theatre's holiday production of the family 
+ musical\, with evening shows Friday and Saturday and matinees Saturday and
+  Sunday. Tickets. Details: https://weekendscout.app/e/grand-rapids/annie-g
+ rct-2026-12/
+URL:https://weekendscout.app/e/grand-rapids/annie-grct-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:grand-rapids-annie-grct-2026-12-sat-1@weekendscout.app
+DTSTAMP:20261203T032552Z
+DTSTART:20261206T003000Z
+DTEND:20261206T023000Z
+SUMMARY:Annie
+LOCATION:Grand Rapids Civic Theatre\, 30 N Division Ave\, Grand Rapids\, M
+ I 49503
+DESCRIPTION:Grand Rapids Civic Theatre's holiday production of the family 
+ musical\, with evening shows Friday and Saturday and matinees Saturday and
+  Sunday. Tickets. Details: https://weekendscout.app/e/grand-rapids/annie-g
+ rct-2026-12/
+URL:https://weekendscout.app/e/grand-rapids/annie-grct-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:grand-rapids-annie-grct-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T032552Z
+DTSTART:20261206T190000Z
+DTEND:20261206T210000Z
+SUMMARY:Annie
+LOCATION:Grand Rapids Civic Theatre\, 30 N Division Ave\, Grand Rapids\, M
+ I 49503
+DESCRIPTION:Grand Rapids Civic Theatre's holiday production of the family 
+ musical\, with evening shows Friday and Saturday and matinees Saturday and
+  Sunday. Tickets. Details: https://weekendscout.app/e/grand-rapids/annie-g
+ rct-2026-12/
+URL:https://weekendscout.app/e/grand-rapids/annie-grct-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:grand-rapids-wwe-smackdown-grand-rapids-2026-12-04-fri-0@weekendscout.app
+DTSTAMP:20261203T032552Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
 TRANSP:TRANSPARENT
-SUMMARY:Cirque Dreams Holidaze
-LOCATION:DeVos Performance Hall\, 303 Monroe Ave NW\, Grand Rapids\, MI 49
- 503
-DESCRIPTION:The touring holiday circus spectacular with acrobats\, juggler
- s and circus acts\, for one night only. Tickets. Details: https://weekends
- cout.app/e/grand-rapids/cirque-dreams-holidaze-2026-11/
-URL:https://weekendscout.app/e/grand-rapids/cirque-dreams-holidaze-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:grand-rapids-annie-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T025946Z
-DTSTART:20261128T003000Z
-DTEND:20261128T023000Z
-SUMMARY:Annie
-LOCATION:Grand Rapids Civic Theatre\, 30 N Division Ave\, Grand Rapids\, M
- I 49503
-DESCRIPTION:Grand Rapids Civic Theatre’s holiday production of the famil
- y musical\, set during Christmas 1933. Rated PG\; Friday’s show has ASL 
- interpretation. Tickets. Details: https://weekendscout.app/e/grand-rapids/
- annie-2026-11/
-URL:https://weekendscout.app/e/grand-rapids/annie-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:grand-rapids-annie-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T025946Z
-DTSTART:20261128T190000Z
-DTEND:20261128T210000Z
-SUMMARY:Annie
-LOCATION:Grand Rapids Civic Theatre\, 30 N Division Ave\, Grand Rapids\, M
- I 49503
-DESCRIPTION:Grand Rapids Civic Theatre’s holiday production of the famil
- y musical\, set during Christmas 1933. Rated PG\; Friday’s show has ASL 
- interpretation. Tickets. Details: https://weekendscout.app/e/grand-rapids/
- annie-2026-11/
-URL:https://weekendscout.app/e/grand-rapids/annie-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:grand-rapids-annie-2026-11-sat-1@weekendscout.app
-DTSTAMP:20261203T025946Z
-DTSTART:20261129T003000Z
-DTEND:20261129T023000Z
-SUMMARY:Annie
-LOCATION:Grand Rapids Civic Theatre\, 30 N Division Ave\, Grand Rapids\, M
- I 49503
-DESCRIPTION:Grand Rapids Civic Theatre’s holiday production of the famil
- y musical\, set during Christmas 1933. Rated PG\; Friday’s show has ASL 
- interpretation. Tickets. Details: https://weekendscout.app/e/grand-rapids/
- annie-2026-11/
-URL:https://weekendscout.app/e/grand-rapids/annie-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:grand-rapids-annie-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T025946Z
-DTSTART:20261129T190000Z
-DTEND:20261129T210000Z
-SUMMARY:Annie
-LOCATION:Grand Rapids Civic Theatre\, 30 N Division Ave\, Grand Rapids\, M
- I 49503
-DESCRIPTION:Grand Rapids Civic Theatre’s holiday production of the famil
- y musical\, set during Christmas 1933. Rated PG\; Friday’s show has ASL 
- interpretation. Tickets. Details: https://weekendscout.app/e/grand-rapids/
- annie-2026-11/
-URL:https://weekendscout.app/e/grand-rapids/annie-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:grand-rapids-griffins-vs-iowa-wild-2026-11-27-fri-0@weekendscout.app
-DTSTAMP:20261203T025946Z
-DTSTART:20261128T000000Z
-DTEND:20261128T020000Z
-SUMMARY:Grand Rapids Griffins vs. Iowa Wild: Teddy Bear Toss
+SUMMARY:WWE SmackDown
 LOCATION:Van Andel Arena\, 130 Fulton St W\, Grand Rapids\, MI 49503
-DESCRIPTION:AHL hockey on Black Friday: fans toss teddy bears onto the ice
-  after the first Griffins goal\, with $3 beers and $3 hot dogs. From $24. 
- Details: https://weekendscout.app/e/grand-rapids/griffins-vs-iowa-wild-202
- 6-11-27/
-URL:https://weekendscout.app/e/grand-rapids/griffins-vs-iowa-wild-2026-11-27/
+DESCRIPTION:Friday Night SmackDown comes to Van Andel Arena for a live TV 
+ show. Check ticket prices. Details: https://weekendscout.app/e/grand-rapid
+ s/wwe-smackdown-grand-rapids-2026-12-04/
+URL:https://weekendscout.app/e/grand-rapids/wwe-smackdown-grand-rapids-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
-UID:grand-rapids-griffins-vs-iowa-wild-2026-11-29-sun-0@weekendscout.app
-DTSTAMP:20261203T025946Z
-DTSTART:20261129T210000Z
-DTEND:20261129T230000Z
-SUMMARY:Grand Rapids Griffins vs. Iowa Wild: Hot Wheels Game Day
+UID:grand-rapids-brian-simpson-dr-grins-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T032552Z
+DTSTART:20261205T001500Z
+DTEND:20261205T021500Z
+SUMMARY:Brian Simpson
+LOCATION:Dr. Grins Comedy Club at The B.O.B.\, 20 Monroe Ave NW\, Grand Ra
+ pids\, MI 49503
+DESCRIPTION:Stand-up from the comedian\, with two shows Friday and Saturda
+ y. The 7:15 p.m. shows are 18+\; the 9:45 p.m. shows are 21+. $27.95. Deta
+ ils: https://weekendscout.app/e/grand-rapids/brian-simpson-dr-grins-2026-1
+ 2/
+URL:https://weekendscout.app/e/grand-rapids/brian-simpson-dr-grins-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:grand-rapids-brian-simpson-dr-grins-2026-12-fri-1@weekendscout.app
+DTSTAMP:20261203T032552Z
+DTSTART:20261205T024500Z
+DTEND:20261205T044500Z
+SUMMARY:Brian Simpson
+LOCATION:Dr. Grins Comedy Club at The B.O.B.\, 20 Monroe Ave NW\, Grand Ra
+ pids\, MI 49503
+DESCRIPTION:Stand-up from the comedian\, with two shows Friday and Saturda
+ y. The 7:15 p.m. shows are 18+\; the 9:45 p.m. shows are 21+. $27.95. Deta
+ ils: https://weekendscout.app/e/grand-rapids/brian-simpson-dr-grins-2026-1
+ 2/
+URL:https://weekendscout.app/e/grand-rapids/brian-simpson-dr-grins-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:grand-rapids-brian-simpson-dr-grins-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T032552Z
+DTSTART:20261206T001500Z
+DTEND:20261206T021500Z
+SUMMARY:Brian Simpson
+LOCATION:Dr. Grins Comedy Club at The B.O.B.\, 20 Monroe Ave NW\, Grand Ra
+ pids\, MI 49503
+DESCRIPTION:Stand-up from the comedian\, with two shows Friday and Saturda
+ y. The 7:15 p.m. shows are 18+\; the 9:45 p.m. shows are 21+. $27.95. Deta
+ ils: https://weekendscout.app/e/grand-rapids/brian-simpson-dr-grins-2026-1
+ 2/
+URL:https://weekendscout.app/e/grand-rapids/brian-simpson-dr-grins-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:grand-rapids-brian-simpson-dr-grins-2026-12-sat-1@weekendscout.app
+DTSTAMP:20261203T032552Z
+DTSTART:20261206T024500Z
+DTEND:20261206T044500Z
+SUMMARY:Brian Simpson
+LOCATION:Dr. Grins Comedy Club at The B.O.B.\, 20 Monroe Ave NW\, Grand Ra
+ pids\, MI 49503
+DESCRIPTION:Stand-up from the comedian\, with two shows Friday and Saturda
+ y. The 7:15 p.m. shows are 18+\; the 9:45 p.m. shows are 21+. $27.95. Deta
+ ils: https://weekendscout.app/e/grand-rapids/brian-simpson-dr-grins-2026-1
+ 2/
+URL:https://weekendscout.app/e/grand-rapids/brian-simpson-dr-grins-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:grand-rapids-trans-siberian-orchestra-grand-rapids-2026-sun-0@weekendscout.app
+DTSTAMP:20261203T032552Z
+DTSTART:20261206T200000Z
+DTEND:20261206T220000Z
+SUMMARY:Trans-Siberian Orchestra: The Ghosts of Christmas Eve
 LOCATION:Van Andel Arena\, 130 Fulton St W\, Grand Rapids\, MI 49503
-DESCRIPTION:Sunday afternoon AHL hockey with a Hot Wheels car giveaway\, $
- 1 Pepsi drinks and $1 ice cream. From $24. Details: https://weekendscout.a
- pp/e/grand-rapids/griffins-vs-iowa-wild-2026-11-29/
-URL:https://weekendscout.app/e/grand-rapids/griffins-vs-iowa-wild-2026-11-29/
+DESCRIPTION:The rock orchestra's holiday tour plays two arena shows on Sun
+ day. Check ticket prices. Details: https://weekendscout.app/e/grand-rapids
+ /trans-siberian-orchestra-grand-rapids-2026/
+URL:https://weekendscout.app/e/grand-rapids/trans-siberian-orchestra-grand-rapids-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:grand-rapids-straight-no-chaser-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T025946Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-TRANSP:TRANSPARENT
-SUMMARY:Straight No Chaser: Making Spirits Bright Tour
-LOCATION:DeVos Performance Hall\, 303 Monroe Ave NW\, Grand Rapids\, MI 49
- 503
-DESCRIPTION:The a cappella group brings its holiday tour to DeVos Performa
- nce Hall. Tickets. Details: https://weekendscout.app/e/grand-rapids/straig
- ht-no-chaser-2026-11/
-URL:https://weekendscout.app/e/grand-rapids/straight-no-chaser-2026-11/
+UID:grand-rapids-trans-siberian-orchestra-grand-rapids-2026-sun-1@weekendscout.app
+DTSTAMP:20261203T032552Z
+DTSTART:20261207T003000Z
+DTEND:20261207T023000Z
+SUMMARY:Trans-Siberian Orchestra: The Ghosts of Christmas Eve
+LOCATION:Van Andel Arena\, 130 Fulton St W\, Grand Rapids\, MI 49503
+DESCRIPTION:The rock orchestra's holiday tour plays two arena shows on Sun
+ day. Check ticket prices. Details: https://weekendscout.app/e/grand-rapids
+ /trans-siberian-orchestra-grand-rapids-2026/
+URL:https://weekendscout.app/e/grand-rapids/trans-siberian-orchestra-grand-rapids-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:grand-rapids-love-actually-in-concert-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T025946Z
-DTSTART:20261129T200000Z
-DTEND:20261129T220000Z
-SUMMARY:Love Actually In Concert
-LOCATION:DeVos Performance Hall\, 303 Monroe Ave NW\, Grand Rapids\, MI 49
- 503
-DESCRIPTION:The holiday rom-com screened on the big screen with its score 
- performed live. Tickets. Details: https://weekendscout.app/e/grand-rapids/
- love-actually-in-concert-2026-11/
-URL:https://weekendscout.app/e/grand-rapids/love-actually-in-concert-2026-11/
+UID:grand-rapids-lord-huron-glc-live-2026-12-06-sun-0@weekendscout.app
+DTSTAMP:20261203T032552Z
+DTSTART:20261207T010000Z
+DTEND:20261207T040000Z
+SUMMARY:Lord Huron: 23 Nights at the Broken Bottle
+LOCATION:GLC Live at 20 Monroe\, 11 Ottawa Ave NW\, Grand Rapids\, MI 4950
+ 3
+DESCRIPTION:The Michigan-rooted indie folk band brings its traveling resid
+ ency tour home to Grand Rapids. Tickets. Details: https://weekendscout.app
+ /e/grand-rapids/lord-huron-glc-live-2026-12-06/
+URL:https://weekendscout.app/e/grand-rapids/lord-huron-glc-live-2026-12-06/
 END:VEVENT
 BEGIN:VEVENT
-UID:grand-rapids-meijer-gardens-christmas-holiday-traditions-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T025946Z
-DTSTART:20261127T140000Z
-DTEND:20261127T220000Z
+UID:grand-rapids-meijer-gardens-christmas-holiday-traditions-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T032552Z
+DTSTART:20261204T140000Z
+DTEND:20261204T220000Z
 SUMMARY:Christmas & Holiday Traditions
 LOCATION:Frederik Meijer Gardens & Sculpture Park\, 1000 E Beltline Ave NE
  \, Grand Rapids\, MI 49525
-DESCRIPTION:Meijer Gardens’ annual exhibition of 40+ holiday traditions 
- from around the world\, with a miniature railway\; included with general a
- dmission. $25 adults\, $14 ages 3–13. Details: https://weekendscout.app/
- e/grand-rapids/meijer-gardens-christmas-holiday-traditions-2026-11/
-URL:https://weekendscout.app/e/grand-rapids/meijer-gardens-christmas-holiday-traditions-2026-11/
+DESCRIPTION:Meijer Gardens' holiday exhibition of décor\, displays and st
+ ories about traditions from around the world\; included with general admis
+ sion. $25 adults\, $14 ages 3–13. Details: https://weekendscout.app/e/gr
+ and-rapids/meijer-gardens-christmas-holiday-traditions-2026-12/
+URL:https://weekendscout.app/e/grand-rapids/meijer-gardens-christmas-holiday-traditions-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:grand-rapids-meijer-gardens-christmas-holiday-traditions-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T025946Z
-DTSTART:20261128T140000Z
-DTEND:20261128T220000Z
+UID:grand-rapids-meijer-gardens-christmas-holiday-traditions-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T032552Z
+DTSTART:20261205T140000Z
+DTEND:20261205T220000Z
 SUMMARY:Christmas & Holiday Traditions
 LOCATION:Frederik Meijer Gardens & Sculpture Park\, 1000 E Beltline Ave NE
  \, Grand Rapids\, MI 49525
-DESCRIPTION:Meijer Gardens’ annual exhibition of 40+ holiday traditions 
- from around the world\, with a miniature railway\; included with general a
- dmission. $25 adults\, $14 ages 3–13. Details: https://weekendscout.app/
- e/grand-rapids/meijer-gardens-christmas-holiday-traditions-2026-11/
-URL:https://weekendscout.app/e/grand-rapids/meijer-gardens-christmas-holiday-traditions-2026-11/
+DESCRIPTION:Meijer Gardens' holiday exhibition of décor\, displays and st
+ ories about traditions from around the world\; included with general admis
+ sion. $25 adults\, $14 ages 3–13. Details: https://weekendscout.app/e/gr
+ and-rapids/meijer-gardens-christmas-holiday-traditions-2026-12/
+URL:https://weekendscout.app/e/grand-rapids/meijer-gardens-christmas-holiday-traditions-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:grand-rapids-meijer-gardens-christmas-holiday-traditions-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T025946Z
-DTSTART:20261129T160000Z
-DTEND:20261129T220000Z
+UID:grand-rapids-meijer-gardens-christmas-holiday-traditions-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T032552Z
+DTSTART:20261206T160000Z
+DTEND:20261206T220000Z
 SUMMARY:Christmas & Holiday Traditions
 LOCATION:Frederik Meijer Gardens & Sculpture Park\, 1000 E Beltline Ave NE
  \, Grand Rapids\, MI 49525
-DESCRIPTION:Meijer Gardens’ annual exhibition of 40+ holiday traditions 
- from around the world\, with a miniature railway\; included with general a
- dmission. $25 adults\, $14 ages 3–13. Details: https://weekendscout.app/
- e/grand-rapids/meijer-gardens-christmas-holiday-traditions-2026-11/
-URL:https://weekendscout.app/e/grand-rapids/meijer-gardens-christmas-holiday-traditions-2026-11/
+DESCRIPTION:Meijer Gardens' holiday exhibition of décor\, displays and st
+ ories about traditions from around the world\; included with general admis
+ sion. $25 adults\, $14 ages 3–13. Details: https://weekendscout.app/e/gr
+ and-rapids/meijer-gardens-christmas-holiday-traditions-2026-12/
+URL:https://weekendscout.app/e/grand-rapids/meijer-gardens-christmas-holiday-traditions-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:grand-rapids-grand-rapids-public-museum-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T025946Z
-DTSTART:20261127T140000Z
-DTEND:20261127T220000Z
-SUMMARY:Grand Rapids Public Museum
-LOCATION:Grand Rapids Public Museum\, 272 Pearl St NW\, Grand Rapids\, MI 
- 49504
-DESCRIPTION:Downtown history and science museum\; current exhibits include
-  a LEGO display of historic Grand Rapids. Kent County kids get free genera
- l admission. Check ticket prices. Details: https://weekendscout.app/e/gran
- d-rapids/grand-rapids-public-museum-2026-11/
-URL:https://weekendscout.app/e/grand-rapids/grand-rapids-public-museum-2026-11/
+UID:grand-rapids-rosa-parks-circle-ice-rink-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T032552Z
+DTSTART:20261204T150000Z
+DTEND:20261205T023000Z
+SUMMARY:Rosa Parks Circle Ice Rink: Opening Weekend
+LOCATION:Rosa Parks Circle\, 135 Monroe Center St NW\, Grand Rapids\, MI 4
+ 9503
+DESCRIPTION:The city's downtown outdoor rink opens for the season Friday\,
+  weather permitting\, with 90-minute skate sessions\; skate rental is incl
+ uded. $6 adults\, $3 youth (skates included). Details: https://weekendscou
+ t.app/e/grand-rapids/rosa-parks-circle-ice-rink-2026-12/
+URL:https://weekendscout.app/e/grand-rapids/rosa-parks-circle-ice-rink-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:grand-rapids-grand-rapids-public-museum-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T025946Z
-DTSTART:20261128T150000Z
-DTEND:20261128T220000Z
-SUMMARY:Grand Rapids Public Museum
-LOCATION:Grand Rapids Public Museum\, 272 Pearl St NW\, Grand Rapids\, MI 
- 49504
-DESCRIPTION:Downtown history and science museum\; current exhibits include
-  a LEGO display of historic Grand Rapids. Kent County kids get free genera
- l admission. Check ticket prices. Details: https://weekendscout.app/e/gran
- d-rapids/grand-rapids-public-museum-2026-11/
-URL:https://weekendscout.app/e/grand-rapids/grand-rapids-public-museum-2026-11/
+UID:grand-rapids-rosa-parks-circle-ice-rink-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T032552Z
+DTSTART:20261205T150000Z
+DTEND:20261206T023000Z
+SUMMARY:Rosa Parks Circle Ice Rink: Opening Weekend
+LOCATION:Rosa Parks Circle\, 135 Monroe Center St NW\, Grand Rapids\, MI 4
+ 9503
+DESCRIPTION:The city's downtown outdoor rink opens for the season Friday\,
+  weather permitting\, with 90-minute skate sessions\; skate rental is incl
+ uded. $6 adults\, $3 youth (skates included). Details: https://weekendscou
+ t.app/e/grand-rapids/rosa-parks-circle-ice-rink-2026-12/
+URL:https://weekendscout.app/e/grand-rapids/rosa-parks-circle-ice-rink-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:grand-rapids-grand-rapids-public-museum-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T025946Z
-DTSTART:20261129T150000Z
-DTEND:20261129T220000Z
-SUMMARY:Grand Rapids Public Museum
-LOCATION:Grand Rapids Public Museum\, 272 Pearl St NW\, Grand Rapids\, MI 
- 49504
-DESCRIPTION:Downtown history and science museum\; current exhibits include
-  a LEGO display of historic Grand Rapids. Kent County kids get free genera
- l admission. Check ticket prices. Details: https://weekendscout.app/e/gran
- d-rapids/grand-rapids-public-museum-2026-11/
-URL:https://weekendscout.app/e/grand-rapids/grand-rapids-public-museum-2026-11/
+UID:grand-rapids-rosa-parks-circle-ice-rink-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T032552Z
+DTSTART:20261206T160000Z
+DTEND:20261207T013000Z
+SUMMARY:Rosa Parks Circle Ice Rink: Opening Weekend
+LOCATION:Rosa Parks Circle\, 135 Monroe Center St NW\, Grand Rapids\, MI 4
+ 9503
+DESCRIPTION:The city's downtown outdoor rink opens for the season Friday\,
+  weather permitting\, with 90-minute skate sessions\; skate rental is incl
+ uded. $6 adults\, $3 youth (skates included). Details: https://weekendscou
+ t.app/e/grand-rapids/rosa-parks-circle-ice-rink-2026-12/
+URL:https://weekendscout.app/e/grand-rapids/rosa-parks-circle-ice-rink-2026-12/
 END:VEVENT
 END:VCALENDAR

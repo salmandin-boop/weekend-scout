@@ -1,7 +1,7 @@
 {
  "city": "boise",
- "updated": "2026-11-25",
- "source": "Dinner picks from OpenTable's Boise date-night list; bars from Visit Boise; attractions from official sites (Nov 2026)",
+ "updated": "2026-12-02",
+ "source": "Dinner picks from OpenTable's Boise date-night list; bars from Visit Boise; attractions from official sites (Nov 2026; Barbacoa and Pengilly's added Dec 2026 from OpenTable/Visit Boise listings)",
  "spots": [
   {
    "name": "ALAVITA",
@@ -36,6 +36,14 @@
    "lon": -116.2023165
   },
   {
+   "name": "Barbacoa",
+   "kind": "dinner",
+   "cuisine": "Argentine-inspired steakhouse",
+   "area": "ParkCenter",
+   "lat": 43.5976294,
+   "lon": -116.1835731
+  },
+  {
    "name": "Bombay Grill",
    "kind": "lunch",
    "cuisine": "Indian",
@@ -60,6 +68,14 @@
    "lon": -116.201231
   },
   {
+   "name": "Pengilly's Saloon",
+   "kind": "drinks",
+   "cuisine": "Historic saloon, live music",
+   "area": "Downtown",
+   "lat": 43.614074,
+   "lon": -116.200702
+  },
+  {
    "name": "Julia Davis Park",
    "kind": "always",
    "cuisine": "",
@@ -78,8 +94,8 @@
    "lat": 43.609968,
    "lon": -116.206243,
    "price": "$9",
-   "blurb": "Art museum; closed Fri Nov 27, open Sat–Sun",
-   "blurbEs": "Museo de arte; cerrado el viernes 27 de noviembre, abierto sábado y domingo"
+   "blurb": "Art museum in Julia Davis Park",
+   "blurbEs": "Museo de arte en Julia Davis Park"
   },
   {
    "name": "Old Idaho Penitentiary",
@@ -89,8 +105,8 @@
    "lat": 43.6027,
    "lon": -116.162,
    "price": "$9",
-   "blurb": "Historic 1872 prison site; closed Fri Nov 27, open Sat–Sun noon–5",
-   "blurbEs": "Antigua prisión histórica de 1872; cerrada el viernes 27 de noviembre, abierta sábado y domingo de 12 a 5"
+   "blurb": "Historic 1872 prison site in the East End",
+   "blurbEs": "Antigua prisión histórica de 1872 en el East End"
   },
   {
    "name": "Freak Alley Gallery",

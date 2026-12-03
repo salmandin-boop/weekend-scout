@@ -1,15 +1,15 @@
 {
  "city": "wichita",
- "updated": "2026-11-30",
- "source": "Well-known year-round attractions; coordinates from OpenStreetMap Nominatim (Nov 30, 2026)",
+ "updated": "2026-12-02",
+ "source": "Well-known year-round attractions; coordinates from OpenStreetMap Nominatim (Nov 30, 2026); Botanica coordinates corrected to match tools/venues.json (701 N Amidon St) on Dec 2, 2026",
  "spots": [
   {
    "name": "Botanica Wichita",
    "kind": "always",
    "cuisine": "",
    "area": "Riverside",
-   "lat": 37.68691,
-   "lon": -97.2807,
+   "lat": 37.6997,
+   "lon": -97.3616,
    "price": "Tickets",
    "blurb": "Gardens with a big holiday lights show in season",
    "blurbEs": "Jardines con un gran show de luces en temporada"

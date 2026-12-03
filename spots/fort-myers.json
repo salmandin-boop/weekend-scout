@@ -1,0 +1,40 @@
+{
+ "city": "fort-myers",
+ "updated": "2026-12-02",
+ "source": "Partial first pass (Dec 2, 2026): evergreen picks confirmed on official venue pages; dinner, lunch and drinks spots still to be added by the weekly update",
+ "spots": [
+  {
+   "name": "Edison and Ford Winter Estates",
+   "kind": "always",
+   "cuisine": "",
+   "area": "McGregor Blvd",
+   "lat": 26.634,
+   "lon": -81.88,
+   "price": "Tickets",
+   "blurb": "The riverfront winter homes, lab and gardens of Thomas Edison and Henry Ford",
+   "blurbEs": "Las casas de invierno, el laboratorio y los jardines de Thomas Edison y Henry Ford junto al río"
+  },
+  {
+   "name": "Six Mile Cypress Slough Preserve",
+   "kind": "always",
+   "cuisine": "",
+   "area": "South Fort Myers",
+   "lat": 26.5705,
+   "lon": -81.8263,
+   "price": "Free (parking $1/hour)",
+   "blurb": "A 1.2-mile boardwalk through a cypress wetland full of birds and wildlife",
+   "blurbEs": "Una pasarela de 1.2 millas por un humedal de cipreses lleno de aves y fauna"
+  },
+  {
+   "name": "Coconut Point",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Estero",
+   "lat": 26.40421,
+   "lon": -81.80771,
+   "price": "Free entry",
+   "blurb": "Open-air shopping and dining village off US 41",
+   "blurbEs": "Centro comercial y de restaurantes al aire libre junto a la US 41"
+  }
+ ]
+}
