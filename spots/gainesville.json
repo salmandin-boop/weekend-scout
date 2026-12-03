@@ -1,0 +1,51 @@
+{
+ "city": "gainesville",
+ "updated": "2026-12-03",
+ "source": "Evergreen picks from the City of Gainesville, Florida State Parks and UF (Nov–Dec 2026), coordinates reused from earlier events files; restaurant and bar picks pending (could not be verified this run)",
+ "spots": [
+  {
+   "name": "Harn Museum of Art",
+   "kind": "always",
+   "cuisine": "",
+   "area": "UF campus",
+   "lat": 29.63693,
+   "lon": -82.37007,
+   "price": "Free",
+   "blurb": "UF's free art museum with Asian, African and modern collections plus gardens.",
+   "blurbEs": "El museo de arte gratuito de UF con colecciones asiáticas, africanas y modernas, además de jardines."
+  },
+  {
+   "name": "Depot Park",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Downtown",
+   "lat": 29.644,
+   "lon": -82.32,
+   "price": "Free",
+   "blurb": "Big downtown park with a playground, splash area and trails.",
+   "blurbEs": "Gran parque en el centro con juegos infantiles, área de agua y senderos."
+  },
+  {
+   "name": "Devil's Millhopper Geological State Park",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Northwest Gainesville",
+   "lat": 29.7069,
+   "lon": -82.3943,
+   "price": "$4 per vehicle",
+   "blurb": "A 120-foot sinkhole with a mini rainforest, reached by a wooden staircase.",
+   "blurbEs": "Una dolina de 36 metros con un pequeño bosque lluvioso, accesible por una escalera de madera."
+  },
+  {
+   "name": "Paynes Prairie Preserve State Park",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Micanopy",
+   "lat": 29.548,
+   "lon": -82.3,
+   "price": "Park entry",
+   "blurb": "Savanna with wild horses, bison and alligators, and an observation tower.",
+   "blurbEs": "Sabana con caballos salvajes, bisontes y caimanes, y una torre de observación."
+  }
+ ]
+}

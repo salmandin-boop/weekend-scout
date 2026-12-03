@@ -8,161 +8,180 @@ X-WR-CALDESC:Hand-checked weekend picks in Waco, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:waco-magnolia-silos-christmas-2026-11-27-fri-0@weekendscout.app
-DTSTAMP:20261203T045642Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-TRANSP:TRANSPARENT
-SUMMARY:Magnolia Market at the Silos: Christmas at the Silos
+UID:waco-magnolia-silos-christmas-2026-12-04-fri-0@weekendscout.app
+DTSTAMP:20261203T052957Z
+DTSTART:20261204T180000Z
+DTEND:20261204T230000Z
+SUMMARY:Christmas at the Silos: Santa under the barn
 LOCATION:Magnolia Market at the Silos\, 601 Webster Ave\, Waco\, TX 76706
-DESCRIPTION:Chip and Joanna Gaines' shops\, bakery\, food trucks and lawn 
- around the silos\, with the Christmas at the Silos season starting this we
- ekend. Closed Sunday. Free to browse. Details: https://weekendscout.app/e/
- waco/magnolia-silos-christmas-2026-11-27/
-URL:https://weekendscout.app/e/waco/magnolia-silos-christmas-2026-11-27/
+DESCRIPTION:Santa visits under the historic barn from noon to 5 pm on Frid
+ ay and Saturday\, with holiday menus at the Silos shops and bakery. Magnol
+ ia is closed Sunday. Free to browse. Details: https://weekendscout.app/e/w
+ aco/magnolia-silos-christmas-2026-12-04/
+URL:https://weekendscout.app/e/waco/magnolia-silos-christmas-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
-UID:waco-magnolia-silos-christmas-2026-11-27-sat-0@weekendscout.app
-DTSTAMP:20261203T045642Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-TRANSP:TRANSPARENT
-SUMMARY:Magnolia Market at the Silos: Christmas at the Silos
+UID:waco-magnolia-silos-christmas-2026-12-04-sat-0@weekendscout.app
+DTSTAMP:20261203T052957Z
+DTSTART:20261205T180000Z
+DTEND:20261205T230000Z
+SUMMARY:Christmas at the Silos: Santa under the barn
 LOCATION:Magnolia Market at the Silos\, 601 Webster Ave\, Waco\, TX 76706
-DESCRIPTION:Chip and Joanna Gaines' shops\, bakery\, food trucks and lawn 
- around the silos\, with the Christmas at the Silos season starting this we
- ekend. Closed Sunday. Free to browse. Details: https://weekendscout.app/e/
- waco/magnolia-silos-christmas-2026-11-27/
-URL:https://weekendscout.app/e/waco/magnolia-silos-christmas-2026-11-27/
+DESCRIPTION:Santa visits under the historic barn from noon to 5 pm on Frid
+ ay and Saturday\, with holiday menus at the Silos shops and bakery. Magnol
+ ia is closed Sunday. Free to browse. Details: https://weekendscout.app/e/w
+ aco/magnolia-silos-christmas-2026-12-04/
+URL:https://weekendscout.app/e/waco/magnolia-silos-christmas-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
-UID:waco-waco-downtown-farmers-market-2026-11-28-sat-0@weekendscout.app
-DTSTAMP:20261203T045642Z
-DTSTART:20261128T150000Z
-DTEND:20261128T190000Z
+UID:waco-wild-lights-cameron-park-zoo-2026-12-04-fri-0@weekendscout.app
+DTSTAMP:20261203T052957Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+TRANSP:TRANSPARENT
+SUMMARY:Wild Lights at Cameron Park Zoo
+LOCATION:Cameron Park Zoo\, 1701 N 4th St\, Waco\, TX 76707
+DESCRIPTION:Waco's big holiday light show\, with more than 3 million light
+ s along the zoo's inner loop\, runs evenings through Dec. 30. Check the zo
+ o for nightly hours and tickets. Tickets. Details: https://weekendscout.ap
+ p/e/waco/wild-lights-cameron-park-zoo-2026-12-04/
+URL:https://weekendscout.app/e/waco/wild-lights-cameron-park-zoo-2026-12-04/
+END:VEVENT
+BEGIN:VEVENT
+UID:waco-wild-lights-cameron-park-zoo-2026-12-04-sat-0@weekendscout.app
+DTSTAMP:20261203T052957Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+TRANSP:TRANSPARENT
+SUMMARY:Wild Lights at Cameron Park Zoo
+LOCATION:Cameron Park Zoo\, 1701 N 4th St\, Waco\, TX 76707
+DESCRIPTION:Waco's big holiday light show\, with more than 3 million light
+ s along the zoo's inner loop\, runs evenings through Dec. 30. Check the zo
+ o for nightly hours and tickets. Tickets. Details: https://weekendscout.ap
+ p/e/waco/wild-lights-cameron-park-zoo-2026-12-04/
+URL:https://weekendscout.app/e/waco/wild-lights-cameron-park-zoo-2026-12-04/
+END:VEVENT
+BEGIN:VEVENT
+UID:waco-wild-lights-cameron-park-zoo-2026-12-04-sun-0@weekendscout.app
+DTSTAMP:20261203T052957Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+TRANSP:TRANSPARENT
+SUMMARY:Wild Lights at Cameron Park Zoo
+LOCATION:Cameron Park Zoo\, 1701 N 4th St\, Waco\, TX 76707
+DESCRIPTION:Waco's big holiday light show\, with more than 3 million light
+ s along the zoo's inner loop\, runs evenings through Dec. 30. Check the zo
+ o for nightly hours and tickets. Tickets. Details: https://weekendscout.ap
+ p/e/waco/wild-lights-cameron-park-zoo-2026-12-04/
+URL:https://weekendscout.app/e/waco/wild-lights-cameron-park-zoo-2026-12-04/
+END:VEVENT
+BEGIN:VEVENT
+UID:waco-annie-waco-civic-theatre-2026-12-04-fri-0@weekendscout.app
+DTSTAMP:20261203T052957Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+TRANSP:TRANSPARENT
+SUMMARY:Annie
+LOCATION:Waco Civic Theatre\, 1517 Lake Air Dr\, Waco\, TX 76710
+DESCRIPTION:Waco Civic Theatre's holiday-season production of the musical 
+ Annie runs through Dec. 20. Check the theater for this weekend's evening a
+ nd matinee times. $27.50. Details: https://weekendscout.app/e/waco/annie-w
+ aco-civic-theatre-2026-12-04/
+URL:https://weekendscout.app/e/waco/annie-waco-civic-theatre-2026-12-04/
+END:VEVENT
+BEGIN:VEVENT
+UID:waco-annie-waco-civic-theatre-2026-12-04-sat-0@weekendscout.app
+DTSTAMP:20261203T052957Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+TRANSP:TRANSPARENT
+SUMMARY:Annie
+LOCATION:Waco Civic Theatre\, 1517 Lake Air Dr\, Waco\, TX 76710
+DESCRIPTION:Waco Civic Theatre's holiday-season production of the musical 
+ Annie runs through Dec. 20. Check the theater for this weekend's evening a
+ nd matinee times. $27.50. Details: https://weekendscout.app/e/waco/annie-w
+ aco-civic-theatre-2026-12-04/
+URL:https://weekendscout.app/e/waco/annie-waco-civic-theatre-2026-12-04/
+END:VEVENT
+BEGIN:VEVENT
+UID:waco-annie-waco-civic-theatre-2026-12-04-sun-0@weekendscout.app
+DTSTAMP:20261203T052957Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+TRANSP:TRANSPARENT
+SUMMARY:Annie
+LOCATION:Waco Civic Theatre\, 1517 Lake Air Dr\, Waco\, TX 76710
+DESCRIPTION:Waco Civic Theatre's holiday-season production of the musical 
+ Annie runs through Dec. 20. Check the theater for this weekend's evening a
+ nd matinee times. $27.50. Details: https://weekendscout.app/e/waco/annie-w
+ aco-civic-theatre-2026-12-04/
+URL:https://weekendscout.app/e/waco/annie-waco-civic-theatre-2026-12-04/
+END:VEVENT
+BEGIN:VEVENT
+UID:waco-baylor-mbb-memphis-2026-12-05-sat-0@weekendscout.app
+DTSTAMP:20261203T052957Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+TRANSP:TRANSPARENT
+SUMMARY:Baylor Men's Basketball vs. Memphis
+LOCATION:Foster Pavilion\, Foster Pavilion\, Waco\, TX 76706
+DESCRIPTION:The Bears host Memphis at their riverfront arena in a Saturday
+  non-conference game. Check Baylor Athletics for tip time. Tickets. Detail
+ s: https://weekendscout.app/e/waco/baylor-mbb-memphis-2026-12-05/
+URL:https://weekendscout.app/e/waco/baylor-mbb-memphis-2026-12-05/
+END:VEVENT
+BEGIN:VEVENT
+UID:waco-waco-downtown-farmers-market-2026-12-05-sat-0@weekendscout.app
+DTSTAMP:20261203T052957Z
+DTSTART:20261205T150000Z
+DTEND:20261205T190000Z
 SUMMARY:Waco Downtown Farmers Market
 LOCATION:Waco Downtown Farmers Market\, 200 E Bridge St\, Waco\, TX 76704
 DESCRIPTION:The weekly year-round Saturday market with local produce\, bak
  ed goods and crafts at Bridge Street Plaza. Free. Details: https://weekend
- scout.app/e/waco/waco-downtown-farmers-market-2026-11-28/
-URL:https://weekendscout.app/e/waco/waco-downtown-farmers-market-2026-11-28/
+ scout.app/e/waco/waco-downtown-farmers-market-2026-12-05/
+URL:https://weekendscout.app/e/waco/waco-downtown-farmers-market-2026-12-05/
 END:VEVENT
 BEGIN:VEVENT
-UID:waco-homestead-fair-2026-11-27-fri-0@weekendscout.app
-DTSTAMP:20261203T045642Z
-DTSTART:20261127T150000Z
-DTEND:20261127T230000Z
-SUMMARY:39th Annual Homestead Fair
-LOCATION:Homestead Heritage\, 608 Dry Creek Rd\, Waco\, TX 76705
-DESCRIPTION:Homestead Heritage's Thanksgiving-weekend fair with traditiona
- l crafts\, demonstrations\, farm food and shopping in the craft village no
- rth of Waco. Check prices. Details: https://weekendscout.app/e/waco/homest
- ead-fair-2026-11-27/
-URL:https://weekendscout.app/e/waco/homestead-fair-2026-11-27/
+UID:waco-mayborn-museum-2026-12-04-fri-0@weekendscout.app
+DTSTAMP:20261203T052957Z
+DTSTART:20261204T160000Z
+DTEND:20261204T230000Z
+SUMMARY:Mayborn Museum Complex
+LOCATION:Mayborn Museum Complex\, 1300 S University Parks Dr\, Waco\, TX 7
+ 6706
+DESCRIPTION:Baylor's natural and cultural history museum\, with hands-on d
+ iscovery rooms and a historic village. The village closes at 5 pm and may 
+ close in bad weather. $12 adults\, $10 ages 2–15. Details: https://weeke
+ ndscout.app/e/waco/mayborn-museum-2026-12-04/
+URL:https://weekendscout.app/e/waco/mayborn-museum-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
-UID:waco-homestead-fair-2026-11-27-sat-0@weekendscout.app
-DTSTAMP:20261203T045642Z
-DTSTART:20261128T150000Z
-DTEND:20261128T230000Z
-SUMMARY:39th Annual Homestead Fair
-LOCATION:Homestead Heritage\, 608 Dry Creek Rd\, Waco\, TX 76705
-DESCRIPTION:Homestead Heritage's Thanksgiving-weekend fair with traditiona
- l crafts\, demonstrations\, farm food and shopping in the craft village no
- rth of Waco. Check prices. Details: https://weekendscout.app/e/waco/homest
- ead-fair-2026-11-27/
-URL:https://weekendscout.app/e/waco/homestead-fair-2026-11-27/
+UID:waco-mayborn-museum-2026-12-04-sat-0@weekendscout.app
+DTSTAMP:20261203T052957Z
+DTSTART:20261205T160000Z
+DTEND:20261205T230000Z
+SUMMARY:Mayborn Museum Complex
+LOCATION:Mayborn Museum Complex\, 1300 S University Parks Dr\, Waco\, TX 7
+ 6706
+DESCRIPTION:Baylor's natural and cultural history museum\, with hands-on d
+ iscovery rooms and a historic village. The village closes at 5 pm and may 
+ close in bad weather. $12 adults\, $10 ages 2–15. Details: https://weeke
+ ndscout.app/e/waco/mayborn-museum-2026-12-04/
+URL:https://weekendscout.app/e/waco/mayborn-museum-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
-UID:waco-homestead-fair-2026-11-27-sun-0@weekendscout.app
-DTSTAMP:20261203T045642Z
-DTSTART:20261129T150000Z
-DTEND:20261129T230000Z
-SUMMARY:39th Annual Homestead Fair
-LOCATION:Homestead Heritage\, 608 Dry Creek Rd\, Waco\, TX 76705
-DESCRIPTION:Homestead Heritage's Thanksgiving-weekend fair with traditiona
- l crafts\, demonstrations\, farm food and shopping in the craft village no
- rth of Waco. Check prices. Details: https://weekendscout.app/e/waco/homest
- ead-fair-2026-11-27/
-URL:https://weekendscout.app/e/waco/homestead-fair-2026-11-27/
-END:VEVENT
-BEGIN:VEVENT
-UID:waco-wild-lights-cameron-park-zoo-2026-11-27-fri-0@weekendscout.app
-DTSTAMP:20261203T045642Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-TRANSP:TRANSPARENT
-SUMMARY:Wild Lights at Cameron Park Zoo
-LOCATION:Cameron Park Zoo\, 1701 N 4th St\, Waco\, TX 76707
-DESCRIPTION:Waco's largest holiday light show opens the day after Thanksgi
- ving\, with more than 3 million lights along the zoo's inner loop and visi
- ts with Santa. Tickets. Details: https://weekendscout.app/e/waco/wild-ligh
- ts-cameron-park-zoo-2026-11-27/
-URL:https://weekendscout.app/e/waco/wild-lights-cameron-park-zoo-2026-11-27/
-END:VEVENT
-BEGIN:VEVENT
-UID:waco-wild-lights-cameron-park-zoo-2026-11-27-sat-0@weekendscout.app
-DTSTAMP:20261203T045642Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-TRANSP:TRANSPARENT
-SUMMARY:Wild Lights at Cameron Park Zoo
-LOCATION:Cameron Park Zoo\, 1701 N 4th St\, Waco\, TX 76707
-DESCRIPTION:Waco's largest holiday light show opens the day after Thanksgi
- ving\, with more than 3 million lights along the zoo's inner loop and visi
- ts with Santa. Tickets. Details: https://weekendscout.app/e/waco/wild-ligh
- ts-cameron-park-zoo-2026-11-27/
-URL:https://weekendscout.app/e/waco/wild-lights-cameron-park-zoo-2026-11-27/
-END:VEVENT
-BEGIN:VEVENT
-UID:waco-wild-lights-cameron-park-zoo-2026-11-27-sun-0@weekendscout.app
-DTSTAMP:20261203T045642Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-TRANSP:TRANSPARENT
-SUMMARY:Wild Lights at Cameron Park Zoo
-LOCATION:Cameron Park Zoo\, 1701 N 4th St\, Waco\, TX 76707
-DESCRIPTION:Waco's largest holiday light show opens the day after Thanksgi
- ving\, with more than 3 million lights along the zoo's inner loop and visi
- ts with Santa. Tickets. Details: https://weekendscout.app/e/waco/wild-ligh
- ts-cameron-park-zoo-2026-11-27/
-URL:https://weekendscout.app/e/waco/wild-lights-cameron-park-zoo-2026-11-27/
-END:VEVENT
-BEGIN:VEVENT
-UID:waco-aj-castillo-2026-11-27-fri-0@weekendscout.app
-DTSTAMP:20261203T045642Z
-DTSTART:20261128T000000Z
-DTEND:20261128T020000Z
-SUMMARY:AJ Castillo
-LOCATION:The Backyard\, 511 S 8th St\, Waco\, TX 76706
-DESCRIPTION:The Texas accordion player and Tejano bandleader plays The Bac
- kyard. Doors at 6 pm. Tickets. Details: https://weekendscout.app/e/waco/aj
- -castillo-2026-11-27/
-URL:https://weekendscout.app/e/waco/aj-castillo-2026-11-27/
-END:VEVENT
-BEGIN:VEVENT
-UID:waco-reverend-horton-heat-2026-11-28-sat-0@weekendscout.app
-DTSTAMP:20261203T045642Z
-DTSTART:20261129T000000Z
-DTEND:20261129T020000Z
-SUMMARY:Reverend Horton Heat
-LOCATION:The Backyard\, 511 S 8th St\, Waco\, TX 76706
-DESCRIPTION:The Texas psychobilly trio plays The Backyard on Saturday even
- ing. Tickets. Details: https://weekendscout.app/e/waco/reverend-horton-hea
- t-2026-11-28/
-URL:https://weekendscout.app/e/waco/reverend-horton-heat-2026-11-28/
-END:VEVENT
-BEGIN:VEVENT
-UID:waco-improv-against-humanity-2026-11-28-sat-0@weekendscout.app
-DTSTAMP:20261203T045642Z
-DTSTART:20261129T013000Z
-DTEND:20261129T033000Z
-SUMMARY:Improv Against Humanity
-LOCATION:The PACC\, 924 Austin Ave\, Ste 150\, Waco\, TX 76701
-DESCRIPTION:Brazos Theatre's hard-R improv show\, built on audience sugges
- tions. Doors at 6:45 pm\; under 17 only with a parent or guardian\, and it
-  often sells out. Tickets. Details: https://weekendscout.app/e/waco/improv
- -against-humanity-2026-11-28/
-URL:https://weekendscout.app/e/waco/improv-against-humanity-2026-11-28/
+UID:waco-mayborn-museum-2026-12-04-sun-0@weekendscout.app
+DTSTAMP:20261203T052957Z
+DTSTART:20261206T190000Z
+DTEND:20261206T230000Z
+SUMMARY:Mayborn Museum Complex
+LOCATION:Mayborn Museum Complex\, 1300 S University Parks Dr\, Waco\, TX 7
+ 6706
+DESCRIPTION:Baylor's natural and cultural history museum\, with hands-on d
+ iscovery rooms and a historic village. The village closes at 5 pm and may 
+ close in bad weather. $12 adults\, $10 ages 2–15. Details: https://weeke
+ ndscout.app/e/waco/mayborn-museum-2026-12-04/
+URL:https://weekendscout.app/e/waco/mayborn-museum-2026-12-04/
 END:VEVENT
 END:VCALENDAR

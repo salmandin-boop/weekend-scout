@@ -8,159 +8,101 @@ X-WR-CALDESC:Hand-checked weekend picks in Gainesville, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:gainesville-depot-park-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T045642Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-TRANSP:TRANSPARENT
-SUMMARY:Depot Park
-LOCATION:Depot Park\, 874 SE 4th St\, Gainesville\, FL 32601
-DESCRIPTION:A big downtown park with a playground\, splash area and trails
- . Free. Details: https://weekendscout.app/e/gainesville/depot-park-2026-11
- /
-URL:https://weekendscout.app/e/gainesville/depot-park-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:gainesville-depot-park-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T045642Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-TRANSP:TRANSPARENT
-SUMMARY:Depot Park
-LOCATION:Depot Park\, 874 SE 4th St\, Gainesville\, FL 32601
-DESCRIPTION:A big downtown park with a playground\, splash area and trails
- . Free. Details: https://weekendscout.app/e/gainesville/depot-park-2026-11
- /
-URL:https://weekendscout.app/e/gainesville/depot-park-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:gainesville-depot-park-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T045642Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-TRANSP:TRANSPARENT
-SUMMARY:Depot Park
-LOCATION:Depot Park\, 874 SE 4th St\, Gainesville\, FL 32601
-DESCRIPTION:A big downtown park with a playground\, splash area and trails
- . Free. Details: https://weekendscout.app/e/gainesville/depot-park-2026-11
- /
-URL:https://weekendscout.app/e/gainesville/depot-park-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:gainesville-paynes-prairie-preserve-state-park-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T045642Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-TRANSP:TRANSPARENT
-SUMMARY:Paynes Prairie Preserve State Park
-LOCATION:Paynes Prairie Preserve\, 100 Savannah Blvd\, Micanopy\, FL 32667
-DESCRIPTION:A savanna with wild horses\, bison and alligators\, and an obs
- ervation tower. Park entry. Details: https://weekendscout.app/e/gainesvill
- e/paynes-prairie-preserve-state-park-2026-11/
-URL:https://weekendscout.app/e/gainesville/paynes-prairie-preserve-state-park-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:gainesville-paynes-prairie-preserve-state-park-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T045642Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-TRANSP:TRANSPARENT
-SUMMARY:Paynes Prairie Preserve State Park
-LOCATION:Paynes Prairie Preserve\, 100 Savannah Blvd\, Micanopy\, FL 32667
-DESCRIPTION:A savanna with wild horses\, bison and alligators\, and an obs
- ervation tower. Park entry. Details: https://weekendscout.app/e/gainesvill
- e/paynes-prairie-preserve-state-park-2026-11/
-URL:https://weekendscout.app/e/gainesville/paynes-prairie-preserve-state-park-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:gainesville-paynes-prairie-preserve-state-park-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T045642Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-TRANSP:TRANSPARENT
-SUMMARY:Paynes Prairie Preserve State Park
-LOCATION:Paynes Prairie Preserve\, 100 Savannah Blvd\, Micanopy\, FL 32667
-DESCRIPTION:A savanna with wild horses\, bison and alligators\, and an obs
- ervation tower. Park entry. Details: https://weekendscout.app/e/gainesvill
- e/paynes-prairie-preserve-state-park-2026-11/
-URL:https://weekendscout.app/e/gainesville/paynes-prairie-preserve-state-park-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:gainesville-devil-s-millhopper-geological-state-park-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T045642Z
-DTSTART:20261127T130000Z
-DTEND:20261127T223000Z
-SUMMARY:Devil's Millhopper Geological State Park
-LOCATION:Devil's Millhopper Geological State Park\, 4732 Millhopper Rd\, G
- ainesville\, FL 32653
-DESCRIPTION:A 120-foot sinkhole with a mini rainforest at the bottom\, rea
- ched by a wooden staircase. Open 8 a.m. to sundown every day. $4 per vehic
- le. Details: https://weekendscout.app/e/gainesville/devil-s-millhopper-geo
- logical-state-park-2026-11/
-URL:https://weekendscout.app/e/gainesville/devil-s-millhopper-geological-state-park-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:gainesville-devil-s-millhopper-geological-state-park-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T045642Z
-DTSTART:20261128T130000Z
-DTEND:20261128T223000Z
-SUMMARY:Devil's Millhopper Geological State Park
-LOCATION:Devil's Millhopper Geological State Park\, 4732 Millhopper Rd\, G
- ainesville\, FL 32653
-DESCRIPTION:A 120-foot sinkhole with a mini rainforest at the bottom\, rea
- ched by a wooden staircase. Open 8 a.m. to sundown every day. $4 per vehic
- le. Details: https://weekendscout.app/e/gainesville/devil-s-millhopper-geo
- logical-state-park-2026-11/
-URL:https://weekendscout.app/e/gainesville/devil-s-millhopper-geological-state-park-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:gainesville-devil-s-millhopper-geological-state-park-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T045642Z
-DTSTART:20261129T130000Z
-DTEND:20261129T223000Z
-SUMMARY:Devil's Millhopper Geological State Park
-LOCATION:Devil's Millhopper Geological State Park\, 4732 Millhopper Rd\, G
- ainesville\, FL 32653
-DESCRIPTION:A 120-foot sinkhole with a mini rainforest at the bottom\, rea
- ched by a wooden staircase. Open 8 a.m. to sundown every day. $4 per vehic
- le. Details: https://weekendscout.app/e/gainesville/devil-s-millhopper-geo
- logical-state-park-2026-11/
-URL:https://weekendscout.app/e/gainesville/devil-s-millhopper-geological-state-park-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:gainesville-harn-museum-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T045642Z
-DTSTART:20261127T150000Z
-DTEND:20261127T220000Z
+UID:gainesville-harn-museum-2026-12-04-fri-0@weekendscout.app
+DTSTAMP:20261203T052957Z
+DTSTART:20261204T150000Z
+DTEND:20261204T220000Z
 SUMMARY:Harn Museum of Art
 LOCATION:Harn Museum of Art\, 3259 Hull Rd\, Gainesville\, FL 32608
 DESCRIPTION:UF's free art museum with Asian\, African and modern collectio
  ns plus gardens. Free. Details: https://weekendscout.app/e/gainesville/har
- n-museum-2026-11/
-URL:https://weekendscout.app/e/gainesville/harn-museum-2026-11/
+ n-museum-2026-12-04/
+URL:https://weekendscout.app/e/gainesville/harn-museum-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
-UID:gainesville-harn-museum-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T045642Z
-DTSTART:20261128T150000Z
-DTEND:20261128T220000Z
+UID:gainesville-harn-museum-2026-12-04-sat-0@weekendscout.app
+DTSTAMP:20261203T052957Z
+DTSTART:20261205T150000Z
+DTEND:20261205T220000Z
 SUMMARY:Harn Museum of Art
 LOCATION:Harn Museum of Art\, 3259 Hull Rd\, Gainesville\, FL 32608
 DESCRIPTION:UF's free art museum with Asian\, African and modern collectio
  ns plus gardens. Free. Details: https://weekendscout.app/e/gainesville/har
- n-museum-2026-11/
-URL:https://weekendscout.app/e/gainesville/harn-museum-2026-11/
+ n-museum-2026-12-04/
+URL:https://weekendscout.app/e/gainesville/harn-museum-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
-UID:gainesville-harn-museum-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T045642Z
-DTSTART:20261129T180000Z
-DTEND:20261129T220000Z
+UID:gainesville-harn-museum-2026-12-04-sun-0@weekendscout.app
+DTSTAMP:20261203T052957Z
+DTSTART:20261206T180000Z
+DTEND:20261206T220000Z
 SUMMARY:Harn Museum of Art
 LOCATION:Harn Museum of Art\, 3259 Hull Rd\, Gainesville\, FL 32608
 DESCRIPTION:UF's free art museum with Asian\, African and modern collectio
  ns plus gardens. Free. Details: https://weekendscout.app/e/gainesville/har
- n-museum-2026-11/
-URL:https://weekendscout.app/e/gainesville/harn-museum-2026-11/
+ n-museum-2026-12-04/
+URL:https://weekendscout.app/e/gainesville/harn-museum-2026-12-04/
+END:VEVENT
+BEGIN:VEVENT
+UID:gainesville-a-very-gnv-holiday-parade-2026-12-05-sat-0@weekendscout.app
+DTSTAMP:20261203T052957Z
+DTSTART:20261205T170000Z
+DTEND:20261205T190000Z
+SUMMARY:A Very GNV Holiday Parade
+LOCATION:University Ave\, University Ave\, Gainesville\, FL 32601
+DESCRIPTION:The city's holiday parade rolls along University Avenue from W
+ . Sixth Street to E. University at noon. A kids' holiday dance party follo
+ ws at Bo Diddley Plaza from 1:30 to 3 p.m. Free. Details: https://weekends
+ cout.app/e/gainesville/a-very-gnv-holiday-parade-2026-12-05/
+URL:https://weekendscout.app/e/gainesville/a-very-gnv-holiday-parade-2026-12-05/
+END:VEVENT
+BEGIN:VEVENT
+UID:gainesville-holiday-fantasy-2026-12-05-sat-0@weekendscout.app
+DTSTAMP:20261203T052957Z
+DTSTART:20261205T180000Z
+DTEND:20261205T200000Z
+SUMMARY:Holiday Fantasy (Momentum Dance Arts)
+LOCATION:Phillips Center\, 3201 Hull Rd\, Gainesville\, FL 32611
+DESCRIPTION:Momentum Dance Arts' sixth annual holiday dance show on the Ph
+ illips Center mainstage. $15–$30. Details: https://weekendscout.app/e/ga
+ inesville/holiday-fantasy-2026-12-05/
+URL:https://weekendscout.app/e/gainesville/holiday-fantasy-2026-12-05/
+END:VEVENT
+BEGIN:VEVENT
+UID:gainesville-holiday-lights-celebration-2026-12-05-sat-0@weekendscout.app
+DTSTAMP:20261203T052957Z
+DTSTART:20261205T220000Z
+DTEND:20261206T010000Z
+SUMMARY:Holiday Lights Celebration
+LOCATION:City Hall Plaza\, 200 E University Ave\, Gainesville\, FL 32601
+DESCRIPTION:The city's evening holiday lights celebration downtown at City
+  Hall Plaza\, the last part of parade day. Free. Details: https://weekends
+ cout.app/e/gainesville/holiday-lights-celebration-2026-12-05/
+URL:https://weekendscout.app/e/gainesville/holiday-lights-celebration-2026-12-05/
+END:VEVENT
+BEGIN:VEVENT
+UID:gainesville-florida-gators-vs-vermont-2026-12-06-sun-0@weekendscout.app
+DTSTAMP:20261203T052957Z
+DTSTART:20261206T170000Z
+DTEND:20261206T190000Z
+SUMMARY:Florida Gators vs. Vermont (men's basketball)
+LOCATION:Tower Hill Arena\, 250 Gale Lemerand Dr\, Gainesville\, FL 32611
+DESCRIPTION:The Gators host Vermont in a non-conference game. Tip-off is l
+ isted at noon. Tickets. Details: https://weekendscout.app/e/gainesville/fl
+ orida-gators-vs-vermont-2026-12-06/
+URL:https://weekendscout.app/e/gainesville/florida-gators-vs-vermont-2026-12-06/
+END:VEVENT
+BEGIN:VEVENT
+UID:gainesville-hayden-coffman-2026-12-06-sun-0@weekendscout.app
+DTSTAMP:20261203T052957Z
+DTSTART:20261207T000000Z
+DTEND:20261207T020000Z
+SUMMARY:Hayden Coffman with Bryce Mauldin
+LOCATION:Heartwood Soundstage\, 619 S Main St\, Gainesville\, FL 32601
+DESCRIPTION:Country singer-songwriter Hayden Coffman plays the indoor stag
+ e at Heartwood\, with Bryce Mauldin opening. Show at 7 p.m. Check ticket p
+ rices. Details: https://weekendscout.app/e/gainesville/hayden-coffman-2026
+ -12-06/
+URL:https://weekendscout.app/e/gainesville/hayden-coffman-2026-12-06/
 END:VEVENT
 END:VCALENDAR

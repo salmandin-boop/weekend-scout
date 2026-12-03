@@ -8,123 +8,126 @@ X-WR-CALDESC:Hand-checked weekend picks in Lubbock, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:lubbock-dolly-parton-smoky-mountain-christmas-carol-2026-11-29-sun-0@weekendscout.app
-DTSTAMP:20261203T045642Z
-DTSTART:20261129T223000Z
-DTEND:20261130T003000Z
-SUMMARY:Dolly Parton’s Smoky Mountain Christmas Carol
-LOCATION:Buddy Holly Hall\, 1300 Mac Davis Ln\, Lubbock\, TX 79401
-DESCRIPTION:A touring musical that retells Dickens’s A Christmas Carol i
- n the Smoky Mountains with songs by Dolly Parton\, in the Helen DeVitt Jon
- es Theater. Tickets. Details: https://weekendscout.app/e/lubbock/dolly-par
- ton-smoky-mountain-christmas-carol-2026-11-29/
-URL:https://weekendscout.app/e/lubbock/dolly-parton-smoky-mountain-christmas-carol-2026-11-29/
-END:VEVENT
-BEGIN:VEVENT
-UID:lubbock-lhuca-affordable-art-sale-2026-11-28-sat-0@weekendscout.app
-DTSTAMP:20261203T045642Z
-DTSTART:20261128T150000Z
-DTEND:20261128T210000Z
-SUMMARY:Affordable Art Sale & LDFM Pop-Up Gift Market
+UID:lubbock-first-friday-art-trail-2026-12-04-fri-0@weekendscout.app
+DTSTAMP:20261203T052957Z
+DTSTART:20261205T000000Z
+DTEND:20261205T030000Z
+SUMMARY:First Friday Art Trail
 LOCATION:Louise Hopkins Underwood Center for the Arts (LHUCA)\, 511 Ave K\
  , Lubbock\, TX 79401
-DESCRIPTION:LHUCA’s Small Business Saturday art sale\, with an indoor Lu
- bbock Downtown Farmers Market pop-up of local vendors selling handmade jew
- elry\, soaps\, books and canned goods. Check ticket prices. Details: https
- ://weekendscout.app/e/lubbock/lhuca-affordable-art-sale-2026-11-28/
-URL:https://weekendscout.app/e/lubbock/lhuca-affordable-art-sale-2026-11-28/
+DESCRIPTION:Lubbock's free\, self-guided monthly art walk\, centered on LH
+ UCA with galleries and studios open across downtown. Held rain or shine. F
+ ree. Details: https://weekendscout.app/e/lubbock/first-friday-art-trail-20
+ 26-12-04/
+URL:https://weekendscout.app/e/lubbock/first-friday-art-trail-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
-UID:lubbock-science-spectrum-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T045642Z
-DTSTART:20261127T160000Z
-DTEND:20261127T230000Z
-SUMMARY:Science Spectrum Museum & OMNI Theater
+UID:lubbock-science-spectrum-3d-christmas-2026-12-04-fri-0@weekendscout.app
+DTSTAMP:20261203T052957Z
+DTSTART:20261205T000000Z
+DTEND:20261205T030000Z
+SUMMARY:3D Christmas (kids' evening workshop)
 LOCATION:Science Spectrum\, 2579 S Loop 289\, Suite 250\, Lubbock\, TX 794
  23
-DESCRIPTION:Hands-on science museum with an OMNI dome theater\; open regul
- ar hours the days after Thanksgiving. $8–$10. Details: https://weekendsc
- out.app/e/lubbock/science-spectrum-2026-11/
-URL:https://weekendscout.app/e/lubbock/science-spectrum-2026-11/
+DESCRIPTION:An evening FabLab workshop for ages 6–12: kids build holiday
+  decorations from 3D-printed parts\, laser-cut wood and folded paper\, and
+  take them home. $35. Details: https://weekendscout.app/e/lubbock/science-
+ spectrum-3d-christmas-2026-12-04/
+URL:https://weekendscout.app/e/lubbock/science-spectrum-3d-christmas-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
-UID:lubbock-science-spectrum-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T045642Z
-DTSTART:20261128T160000Z
-DTEND:20261129T000000Z
-SUMMARY:Science Spectrum Museum & OMNI Theater
+UID:lubbock-light-before-christmas-omni-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T052957Z
+DTSTART:20261204T160000Z
+DTEND:20261204T230000Z
+SUMMARY:The Light Before Christmas at the OMNI Theater
 LOCATION:Science Spectrum\, 2579 S Loop 289\, Suite 250\, Lubbock\, TX 794
  23
-DESCRIPTION:Hands-on science museum with an OMNI dome theater\; open regul
- ar hours the days after Thanksgiving. $8–$10. Details: https://weekendsc
- out.app/e/lubbock/science-spectrum-2026-11/
-URL:https://weekendscout.app/e/lubbock/science-spectrum-2026-11/
+DESCRIPTION:A 30-minute holiday dome film inspired by The Night Before Chr
+ istmas\, showing through Jan. 1\; listed showtimes are 11:30 a.m.\, 2:15 a
+ nd 4:45 p.m. (museum opens at 1 p.m. Sunday). $8–$10. Details: https://w
+ eekendscout.app/e/lubbock/light-before-christmas-omni-2026-12/
+URL:https://weekendscout.app/e/lubbock/light-before-christmas-omni-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:lubbock-science-spectrum-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T045642Z
-DTSTART:20261129T190000Z
-DTEND:20261129T230000Z
-SUMMARY:Science Spectrum Museum & OMNI Theater
+UID:lubbock-light-before-christmas-omni-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T052957Z
+DTSTART:20261205T160000Z
+DTEND:20261206T000000Z
+SUMMARY:The Light Before Christmas at the OMNI Theater
 LOCATION:Science Spectrum\, 2579 S Loop 289\, Suite 250\, Lubbock\, TX 794
  23
-DESCRIPTION:Hands-on science museum with an OMNI dome theater\; open regul
- ar hours the days after Thanksgiving. $8–$10. Details: https://weekendsc
- out.app/e/lubbock/science-spectrum-2026-11/
-URL:https://weekendscout.app/e/lubbock/science-spectrum-2026-11/
+DESCRIPTION:A 30-minute holiday dome film inspired by The Night Before Chr
+ istmas\, showing through Jan. 1\; listed showtimes are 11:30 a.m.\, 2:15 a
+ nd 4:45 p.m. (museum opens at 1 p.m. Sunday). $8–$10. Details: https://w
+ eekendscout.app/e/lubbock/light-before-christmas-omni-2026-12/
+URL:https://weekendscout.app/e/lubbock/light-before-christmas-omni-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:lubbock-buddy-holly-center-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T045642Z
-DTSTART:20261128T160000Z
-DTEND:20261128T230000Z
-SUMMARY:Buddy Holly Center
-LOCATION:Buddy Holly Center\, 1801 Crickets Ave\, Lubbock\, TX 79401
-DESCRIPTION:Museum on Lubbock’s native son Buddy Holly\, with art galler
- ies\; closed Thanksgiving and Friday\, reopening Saturday. Check ticket pr
- ices. Details: https://weekendscout.app/e/lubbock/buddy-holly-center-2026-
- 11/
-URL:https://weekendscout.app/e/lubbock/buddy-holly-center-2026-11/
+UID:lubbock-light-before-christmas-omni-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T052957Z
+DTSTART:20261206T190000Z
+DTEND:20261206T230000Z
+SUMMARY:The Light Before Christmas at the OMNI Theater
+LOCATION:Science Spectrum\, 2579 S Loop 289\, Suite 250\, Lubbock\, TX 794
+ 23
+DESCRIPTION:A 30-minute holiday dome film inspired by The Night Before Chr
+ istmas\, showing through Jan. 1\; listed showtimes are 11:30 a.m.\, 2:15 a
+ nd 4:45 p.m. (museum opens at 1 p.m. Sunday). $8–$10. Details: https://w
+ eekendscout.app/e/lubbock/light-before-christmas-omni-2026-12/
+URL:https://weekendscout.app/e/lubbock/light-before-christmas-omni-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:lubbock-buddy-holly-center-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T045642Z
-DTSTART:20261129T190000Z
-DTEND:20261129T230000Z
-SUMMARY:Buddy Holly Center
-LOCATION:Buddy Holly Center\, 1801 Crickets Ave\, Lubbock\, TX 79401
-DESCRIPTION:Museum on Lubbock’s native son Buddy Holly\, with art galler
- ies\; closed Thanksgiving and Friday\, reopening Saturday. Check ticket pr
- ices. Details: https://weekendscout.app/e/lubbock/buddy-holly-center-2026-
- 11/
-URL:https://weekendscout.app/e/lubbock/buddy-holly-center-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:lubbock-museum-of-texas-tech-university-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T045642Z
-DTSTART:20261128T160000Z
-DTEND:20261128T230000Z
+UID:lubbock-museum-of-texas-tech-university-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T052957Z
+DTSTART:20261204T160000Z
+DTEND:20261204T230000Z
 SUMMARY:Museum of Texas Tech University
 LOCATION:Museum of Texas Tech University\, 3301 4th St\, Lubbock\, TX 7941
  5
-DESCRIPTION:Art\, natural history and the Moody planetarium building on ca
- mpus. Free every day\; Sat 10–5\, Sun noon–5 (closed on Texas Tech hol
- idays). Free. Details: https://weekendscout.app/e/lubbock/museum-of-texas-
- tech-university-2026-11/
-URL:https://weekendscout.app/e/lubbock/museum-of-texas-tech-university-2026-11/
+DESCRIPTION:Free art and natural history museum on the Texas Tech campus\,
+  open its regular hours this weekend. Free. Details: https://weekendscout.
+ app/e/lubbock/museum-of-texas-tech-university-2026-12/
+URL:https://weekendscout.app/e/lubbock/museum-of-texas-tech-university-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:lubbock-museum-of-texas-tech-university-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T045642Z
-DTSTART:20261129T180000Z
-DTEND:20261129T230000Z
+UID:lubbock-museum-of-texas-tech-university-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T052957Z
+DTSTART:20261205T160000Z
+DTEND:20261205T230000Z
 SUMMARY:Museum of Texas Tech University
 LOCATION:Museum of Texas Tech University\, 3301 4th St\, Lubbock\, TX 7941
  5
-DESCRIPTION:Art\, natural history and the Moody planetarium building on ca
- mpus. Free every day\; Sat 10–5\, Sun noon–5 (closed on Texas Tech hol
- idays). Free. Details: https://weekendscout.app/e/lubbock/museum-of-texas-
- tech-university-2026-11/
-URL:https://weekendscout.app/e/lubbock/museum-of-texas-tech-university-2026-11/
+DESCRIPTION:Free art and natural history museum on the Texas Tech campus\,
+  open its regular hours this weekend. Free. Details: https://weekendscout.
+ app/e/lubbock/museum-of-texas-tech-university-2026-12/
+URL:https://weekendscout.app/e/lubbock/museum-of-texas-tech-university-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:lubbock-museum-of-texas-tech-university-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T052957Z
+DTSTART:20261206T180000Z
+DTEND:20261206T230000Z
+SUMMARY:Museum of Texas Tech University
+LOCATION:Museum of Texas Tech University\, 3301 4th St\, Lubbock\, TX 7941
+ 5
+DESCRIPTION:Free art and natural history museum on the Texas Tech campus\,
+  open its regular hours this weekend. Free. Details: https://weekendscout.
+ app/e/lubbock/museum-of-texas-tech-university-2026-12/
+URL:https://weekendscout.app/e/lubbock/museum-of-texas-tech-university-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:lubbock-carol-of-lights-2026-12-06-sun-0@weekendscout.app
+DTSTAMP:20261203T052957Z
+DTSTART:20261207T003000Z
+DTEND:20261207T023000Z
+SUMMARY:68th Carol of Lights
+LOCATION:Texas Tech University Science Quadrangle\, Science Quadrangle (we
+ st of Memorial Circle)\, Texas Tech University\, Lubbock\, TX 79409
+DESCRIPTION:Texas Tech's holiday tradition lights up campus buildings\, wi
+ th a carillon concert at 6:30 p.m.\, the ceremony at 7 p.m. and fireworks.
+  No tickets needed. Free. Details: https://weekendscout.app/e/lubbock/caro
+ l-of-lights-2026-12-06/
+URL:https://weekendscout.app/e/lubbock/carol-of-lights-2026-12-06/
 END:VEVENT
 END:VCALENDAR

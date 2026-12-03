@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:milwaukee-admirals-moose-sat-0@weekendscout.app
-DTSTAMP:20261203T045642Z
+DTSTAMP:20261203T052957Z
 DTSTART:20261206T000000Z
 DTEND:20261206T020000Z
 SUMMARY:Admirals vs. Manitoba Moose
@@ -21,7 +21,7 @@ URL:https://weekendscout.app/e/milwaukee/admirals-moose/
 END:VEVENT
 BEGIN:VEVENT
 UID:milwaukee-marquette-wisconsin-sat-0@weekendscout.app
-DTSTAMP:20261203T045642Z
+DTSTAMP:20261203T052957Z
 DTSTART:20261205T190000Z
 DTEND:20261205T210000Z
 SUMMARY:Marquette vs. Wisconsin (men's basketball)
@@ -33,7 +33,7 @@ URL:https://weekendscout.app/e/milwaukee/marquette-wisconsin/
 END:VEVENT
 BEGIN:VEVENT
 UID:milwaukee-milwaukee-ballet-nutcracker-sat-0@weekendscout.app
-DTSTAMP:20261203T045642Z
+DTSTAMP:20261203T052957Z
 DTSTART:20261206T013000Z
 DTEND:20261206T033000Z
 SUMMARY:Milwaukee Ballet: The Nutcracker
@@ -46,7 +46,7 @@ URL:https://weekendscout.app/e/milwaukee/milwaukee-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:milwaukee-milwaukee-ballet-nutcracker-sun-0@weekendscout.app
-DTSTAMP:20261203T045642Z
+DTSTAMP:20261203T052957Z
 DTSTART:20261206T190000Z
 DTEND:20261206T210000Z
 SUMMARY:Milwaukee Ballet: The Nutcracker
@@ -59,7 +59,7 @@ URL:https://weekendscout.app/e/milwaukee/milwaukee-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:milwaukee-first-stage-grinch-fri-0@weekendscout.app
-DTSTAMP:20261203T045642Z
+DTSTAMP:20261203T052957Z
 DTSTART:20261205T010000Z
 DTEND:20261205T030000Z
 SUMMARY:Dr. Seuss's How the Grinch Stole Christmas!
@@ -73,7 +73,7 @@ URL:https://weekendscout.app/e/milwaukee/first-stage-grinch/
 END:VEVENT
 BEGIN:VEVENT
 UID:milwaukee-first-stage-grinch-sat-0@weekendscout.app
-DTSTAMP:20261203T045642Z
+DTSTAMP:20261203T052957Z
 DTSTART:20261205T170000Z
 DTEND:20261205T190000Z
 SUMMARY:Dr. Seuss's How the Grinch Stole Christmas!
@@ -87,7 +87,7 @@ URL:https://weekendscout.app/e/milwaukee/first-stage-grinch/
 END:VEVENT
 BEGIN:VEVENT
 UID:milwaukee-first-stage-grinch-sat-1@weekendscout.app
-DTSTAMP:20261203T045642Z
+DTSTAMP:20261203T052957Z
 DTSTART:20261205T200000Z
 DTEND:20261205T220000Z
 SUMMARY:Dr. Seuss's How the Grinch Stole Christmas!
@@ -101,7 +101,7 @@ URL:https://weekendscout.app/e/milwaukee/first-stage-grinch/
 END:VEVENT
 BEGIN:VEVENT
 UID:milwaukee-first-stage-grinch-sat-2@weekendscout.app
-DTSTAMP:20261203T045642Z
+DTSTAMP:20261203T052957Z
 DTSTART:20261205T230000Z
 DTEND:20261206T010000Z
 SUMMARY:Dr. Seuss's How the Grinch Stole Christmas!
@@ -115,7 +115,7 @@ URL:https://weekendscout.app/e/milwaukee/first-stage-grinch/
 END:VEVENT
 BEGIN:VEVENT
 UID:milwaukee-first-stage-grinch-sun-0@weekendscout.app
-DTSTAMP:20261203T045642Z
+DTSTAMP:20261203T052957Z
 DTSTART:20261206T220000Z
 DTEND:20261207T000000Z
 SUMMARY:Dr. Seuss's How the Grinch Stole Christmas!
@@ -129,7 +129,7 @@ URL:https://weekendscout.app/e/milwaukee/first-stage-grinch/
 END:VEVENT
 BEGIN:VEVENT
 UID:milwaukee-christmas-in-the-ward-fri-0@weekendscout.app
-DTSTAMP:20261203T045642Z
+DTSTAMP:20261203T052957Z
 DTSTART:20261204T230000Z
 DTEND:20261205T020000Z
 SUMMARY:Christmas in the Ward
@@ -142,7 +142,7 @@ URL:https://weekendscout.app/e/milwaukee/christmas-in-the-ward/
 END:VEVENT
 BEGIN:VEVENT
 UID:milwaukee-mannheim-steamroller-christmas-sun-0@weekendscout.app
-DTSTAMP:20261203T045642Z
+DTSTAMP:20261203T052957Z
 DTSTART:20261206T210000Z
 DTEND:20261206T230000Z
 SUMMARY:Mannheim Steamroller Christmas by Chip Davis
@@ -155,7 +155,7 @@ URL:https://weekendscout.app/e/milwaukee/mannheim-steamroller-christmas/
 END:VEVENT
 BEGIN:VEVENT
 UID:milwaukee-zoo-wild-lights-fri-0@weekendscout.app
-DTSTAMP:20261203T045642Z
+DTSTAMP:20261203T052957Z
 DTSTART:20261204T233000Z
 DTEND:20261205T030000Z
 SUMMARY:Wild Lights at the Milwaukee County Zoo
@@ -169,7 +169,7 @@ URL:https://weekendscout.app/e/milwaukee/zoo-wild-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:milwaukee-zoo-wild-lights-sat-0@weekendscout.app
-DTSTAMP:20261203T045642Z
+DTSTAMP:20261203T052957Z
 DTSTART:20261205T233000Z
 DTEND:20261206T030000Z
 SUMMARY:Wild Lights at the Milwaukee County Zoo
@@ -183,7 +183,7 @@ URL:https://weekendscout.app/e/milwaukee/zoo-wild-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:milwaukee-milwaukee-holiday-lights-festival-fri-0@weekendscout.app
-DTSTAMP:20261203T045642Z
+DTSTAMP:20261203T052957Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 TRANSP:TRANSPARENT
@@ -198,7 +198,7 @@ URL:https://weekendscout.app/e/milwaukee/milwaukee-holiday-lights-festival/
 END:VEVENT
 BEGIN:VEVENT
 UID:milwaukee-milwaukee-holiday-lights-festival-sat-0@weekendscout.app
-DTSTAMP:20261203T045642Z
+DTSTAMP:20261203T052957Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 TRANSP:TRANSPARENT
@@ -213,7 +213,7 @@ URL:https://weekendscout.app/e/milwaukee/milwaukee-holiday-lights-festival/
 END:VEVENT
 BEGIN:VEVENT
 UID:milwaukee-milwaukee-holiday-lights-festival-sun-0@weekendscout.app
-DTSTAMP:20261203T045642Z
+DTSTAMP:20261203T052957Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT
@@ -228,7 +228,7 @@ URL:https://weekendscout.app/e/milwaukee/milwaukee-holiday-lights-festival/
 END:VEVENT
 BEGIN:VEVENT
 UID:milwaukee-deer-district-holiday-market-fri-0@weekendscout.app
-DTSTAMP:20261203T045642Z
+DTSTAMP:20261203T052957Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 TRANSP:TRANSPARENT
@@ -243,7 +243,7 @@ URL:https://weekendscout.app/e/milwaukee/deer-district-holiday-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:milwaukee-deer-district-holiday-market-sat-0@weekendscout.app
-DTSTAMP:20261203T045642Z
+DTSTAMP:20261203T052957Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 TRANSP:TRANSPARENT
@@ -258,7 +258,7 @@ URL:https://weekendscout.app/e/milwaukee/deer-district-holiday-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:milwaukee-deer-district-holiday-market-sun-0@weekendscout.app
-DTSTAMP:20261203T045642Z
+DTSTAMP:20261203T052957Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT
