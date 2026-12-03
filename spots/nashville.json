@@ -1,7 +1,7 @@
 {
  "city": "nashville",
- "updated": "2026-11-25",
- "source": "Restaurants and bars from The Infatuation's Top 25 Nashville restaurants (Oct 2026) and Best Bars in Nashville (Sep 2026), plus earlier Resy picks; new coordinates from the U.S. Census Bureau address geocoder (Nominatim unreachable), earlier ones from latlong.net, latitude.to and Mapcarta",
+ "updated": "2026-12-02",
+ "source": "Restaurants and bars from The Infatuation's Top 25 Nashville restaurants (Oct 2026) and Best Bars in Nashville (Sep 2026), plus earlier Resy picks; new coordinates from the U.S. Census Bureau address geocoder (Nominatim unreachable), earlier ones from latlong.net, latitude.to and Mapcarta; Dec 2026: added Perenn at Cheekwood (cafe on the Cheekwood estate, per cheekwood.org/cafe), using the estate's coordinates",
  "spots": [
   {
    "name": "Husk",
@@ -98,6 +98,14 @@
    "area": "The Gulch",
    "lat": 36.15054,
    "lon": -86.77915
+  },
+  {
+   "name": "Perenn at Cheekwood",
+   "kind": "lunch",
+   "cuisine": "Cafe and bakery",
+   "area": "Belle Meade",
+   "lat": 36.08597,
+   "lon": -86.87203
   },
   {
    "name": "Country Music Hall of Fame and Museum",

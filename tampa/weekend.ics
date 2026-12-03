@@ -8,191 +8,138 @@ X-WR-CALDESC:Hand-checked weekend picks in Tampa, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:tampa-lightning-senators-black-friday-fri-0@weekendscout.app
-DTSTAMP:20261203T005334Z
-DTSTART:20261127T200000Z
-DTEND:20261127T220000Z
-SUMMARY:Lightning vs. Senators
-LOCATION:Benchmark International Arena\, 401 Channelside Dr\, Tampa\, FL 3
- 3602
-DESCRIPTION:The Lightning host the Ottawa Senators in a 3 p.m. Black Frida
- y matinee downtown. Tickets. Details: https://weekendscout.app/e/tampa/lig
- htning-senators-black-friday/
-URL:https://weekendscout.app/e/tampa/lightning-senators-black-friday/
-END:VEVENT
-BEGIN:VEVENT
-UID:tampa-disney-worlds-collide-tampa-sat-0@weekendscout.app
-DTSTAMP:20261203T005334Z
-DTSTART:20261129T000000Z
-DTEND:20261129T020000Z
-SUMMARY:Disney's Worlds Collide Concert Tour
-LOCATION:Benchmark International Arena\, 401 Channelside Dr\, Tampa\, FL 3
- 3602
-DESCRIPTION:Disney's arena concert tour built on the music of Descendants\
- , ZOMBIES and Camp Rock. Tickets. Details: https://weekendscout.app/e/tamp
- a/disney-worlds-collide-tampa/
-URL:https://weekendscout.app/e/tampa/disney-worlds-collide-tampa/
-END:VEVENT
-BEGIN:VEVENT
-UID:tampa-for-king-country-drummer-boy-christmas-sun-0@weekendscout.app
-DTSTAMP:20261203T005334Z
-DTSTART:20261130T000000Z
-DTEND:20261130T020000Z
-SUMMARY:for KING + COUNTRY: A Drummer Boy Christmas
-LOCATION:Benchmark International Arena\, 401 Channelside Dr\, Tampa\, FL 3
- 3602
-DESCRIPTION:The Grammy-winning Christian pop duo brings its holiday arena 
- tour to Tampa. Tickets. Details: https://weekendscout.app/e/tampa/for-king
- -country-drummer-boy-christmas/
-URL:https://weekendscout.app/e/tampa/for-king-country-drummer-boy-christmas/
-END:VEVENT
-BEGIN:VEVENT
-UID:tampa-cirque-twas-the-night-before-straz-fri-0@weekendscout.app
-DTSTAMP:20261203T005334Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-TRANSP:TRANSPARENT
-SUMMARY:Cirque du Soleil: 'Twas the Night Before...
-LOCATION:Straz Center\, Morsani Hall\, 1010 N W C MacInnes Pl\, Tampa\, FL
-  33602
-DESCRIPTION:Cirque du Soleil's holiday show\, built around the classic poe
- m\, plays its final weekend at the Straz. Check ticket prices. Details: ht
- tps://weekendscout.app/e/tampa/cirque-twas-the-night-before-straz/
-URL:https://weekendscout.app/e/tampa/cirque-twas-the-night-before-straz/
-END:VEVENT
-BEGIN:VEVENT
-UID:tampa-cirque-twas-the-night-before-straz-sat-0@weekendscout.app
-DTSTAMP:20261203T005334Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-TRANSP:TRANSPARENT
-SUMMARY:Cirque du Soleil: 'Twas the Night Before...
-LOCATION:Straz Center\, Morsani Hall\, 1010 N W C MacInnes Pl\, Tampa\, FL
-  33602
-DESCRIPTION:Cirque du Soleil's holiday show\, built around the classic poe
- m\, plays its final weekend at the Straz. Check ticket prices. Details: ht
- tps://weekendscout.app/e/tampa/cirque-twas-the-night-before-straz/
-URL:https://weekendscout.app/e/tampa/cirque-twas-the-night-before-straz/
-END:VEVENT
-BEGIN:VEVENT
-UID:tampa-cirque-twas-the-night-before-straz-sun-0@weekendscout.app
-DTSTAMP:20261203T005334Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-TRANSP:TRANSPARENT
-SUMMARY:Cirque du Soleil: 'Twas the Night Before...
-LOCATION:Straz Center\, Morsani Hall\, 1010 N W C MacInnes Pl\, Tampa\, FL
-  33602
-DESCRIPTION:Cirque du Soleil's holiday show\, built around the classic poe
- m\, plays its final weekend at the Straz. Check ticket prices. Details: ht
- tps://weekendscout.app/e/tampa/cirque-twas-the-night-before-straz/
-URL:https://weekendscout.app/e/tampa/cirque-twas-the-night-before-straz/
-END:VEVENT
-BEGIN:VEVENT
-UID:tampa-hallmarkish-parody-musical-straz-sat-0@weekendscout.app
-DTSTAMP:20261203T005334Z
-DTSTART:20261128T200000Z
-DTEND:20261128T220000Z
-SUMMARY:The Unauthorized Hallmark(ish) Parody Musical
-LOCATION:Straz Center\, Ferguson Hall\, 1010 N W C MacInnes Pl\, Tampa\, F
- L 33602
-DESCRIPTION:A musical comedy that pokes fun at made-for-TV holiday romance
-  movies. Tickets. Details: https://weekendscout.app/e/tampa/hallmarkish-pa
- rody-musical-straz/
-URL:https://weekendscout.app/e/tampa/hallmarkish-parody-musical-straz/
+UID:tampa-tampa-santa-fest-tree-lighting-2026-sat-0@weekendscout.app
+DTSTAMP:20261203T011303Z
+DTSTART:20261205T180000Z
+DTEND:20261205T200000Z
+SUMMARY:Tampa's Santa Fest & Tree Lighting
+LOCATION:Curtis Hixon Waterfront Park\, 600 N Ashley Dr\, Tampa\, FL 33602
+DESCRIPTION:The city's holiday parade steps off downtown at 1 p.m.\, follo
+ wed by Santa photos\, crafts and bounce houses in the park\, the tree ligh
+ ting at 6:25 p.m. and a free outdoor screening of The Best Christmas Pagea
+ nt Ever. Free. Details: https://weekendscout.app/e/tampa/tampa-santa-fest-
+ tree-lighting-2026/
+URL:https://weekendscout.app/e/tampa/tampa-santa-fest-tree-lighting-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:tampa-winter-village-curtis-hixon-fri-0@weekendscout.app
-DTSTAMP:20261203T005334Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
+DTSTAMP:20261203T011303Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
 TRANSP:TRANSPARENT
 SUMMARY:Winter Village
 LOCATION:Curtis Hixon Waterfront Park\, 600 N Ashley Dr\, Tampa\, FL 33602
-DESCRIPTION:The holiday village on the Riverwalk with an outdoor ice rink\
- , a café\, shops and the River of Lights. Entry is free\; skating session
- s are ticketed. Free entry (skating extra). Details: https://weekendscout.
- app/e/tampa/winter-village-curtis-hixon/
+DESCRIPTION:Downtown's riverfront holiday village with an outdoor ice rink
+  and local vendors\; entry is free and skating needs a paid time slot. Sat
+ urdays bring live music and carolers\, and Sundays have character visits f
+ or young kids. Free entry (skating extra). Details: https://weekendscout.a
+ pp/e/tampa/winter-village-curtis-hixon/
 URL:https://weekendscout.app/e/tampa/winter-village-curtis-hixon/
 END:VEVENT
 BEGIN:VEVENT
 UID:tampa-winter-village-curtis-hixon-sat-0@weekendscout.app
-DTSTAMP:20261203T005334Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
+DTSTAMP:20261203T011303Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
 TRANSP:TRANSPARENT
 SUMMARY:Winter Village
 LOCATION:Curtis Hixon Waterfront Park\, 600 N Ashley Dr\, Tampa\, FL 33602
-DESCRIPTION:The holiday village on the Riverwalk with an outdoor ice rink\
- , a café\, shops and the River of Lights. Entry is free\; skating session
- s are ticketed. Free entry (skating extra). Details: https://weekendscout.
- app/e/tampa/winter-village-curtis-hixon/
+DESCRIPTION:Downtown's riverfront holiday village with an outdoor ice rink
+  and local vendors\; entry is free and skating needs a paid time slot. Sat
+ urdays bring live music and carolers\, and Sundays have character visits f
+ or young kids. Free entry (skating extra). Details: https://weekendscout.a
+ pp/e/tampa/winter-village-curtis-hixon/
 URL:https://weekendscout.app/e/tampa/winter-village-curtis-hixon/
 END:VEVENT
 BEGIN:VEVENT
 UID:tampa-winter-village-curtis-hixon-sun-0@weekendscout.app
-DTSTAMP:20261203T005334Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
+DTSTAMP:20261203T011303Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT
 SUMMARY:Winter Village
 LOCATION:Curtis Hixon Waterfront Park\, 600 N Ashley Dr\, Tampa\, FL 33602
-DESCRIPTION:The holiday village on the Riverwalk with an outdoor ice rink\
- , a café\, shops and the River of Lights. Entry is free\; skating session
- s are ticketed. Free entry (skating extra). Details: https://weekendscout.
- app/e/tampa/winter-village-curtis-hixon/
+DESCRIPTION:Downtown's riverfront holiday village with an outdoor ice rink
+  and local vendors\; entry is free and skating needs a paid time slot. Sat
+ urdays bring live music and carolers\, and Sundays have character visits f
+ or young kids. Free entry (skating extra). Details: https://weekendscout.a
+ pp/e/tampa/winter-village-curtis-hixon/
 URL:https://weekendscout.app/e/tampa/winter-village-curtis-hixon/
 END:VEVENT
 BEGIN:VEVENT
-UID:tampa-tampa-riverwalk-tree-lighting-sun-0@weekendscout.app
-DTSTAMP:20261203T005334Z
-DTSTART:20261129T220000Z
-DTEND:20261130T010000Z
-SUMMARY:Tampa Riverwalk Holiday Tree Lighting
-LOCATION:Tampa Convention Center & Sail Plaza\, 333 S Franklin St\, Tampa\
- , FL 33602
-DESCRIPTION:Mayor Jane Castor arrives by Pirate Water Taxi to light the Ri
- verwalk holiday trees\, with food\, entertainment and holiday activities. 
- Free. Details: https://weekendscout.app/e/tampa/tampa-riverwalk-tree-light
- ing/
-URL:https://weekendscout.app/e/tampa/tampa-riverwalk-tree-lighting/
-END:VEVENT
-BEGIN:VEVENT
-UID:tampa-miracle-on-34th-street-tampa-theatre-sun-0@weekendscout.app
-DTSTAMP:20261203T005334Z
-DTSTART:20261129T200000Z
-DTEND:20261129T220000Z
-SUMMARY:Miracle on 34th Street (1947)
+UID:tampa-max-amini-tampa-theatre-fri-0@weekendscout.app
+DTSTAMP:20261203T011303Z
+DTSTART:20261204T233000Z
+DTEND:20261205T013000Z
+SUMMARY:Max Amini Live in Tampa!
 LOCATION:Tampa Theatre\, 711 N Franklin St\, Tampa\, FL 33602
-DESCRIPTION:The holiday classic on the big screen in Tampa's restored 1926
-  movie palace. Free photos with Santa in the lobby from 2 p.m. $13. Detail
- s: https://weekendscout.app/e/tampa/miracle-on-34th-street-tampa-theatre/
-URL:https://weekendscout.app/e/tampa/miracle-on-34th-street-tampa-theatre/
+DESCRIPTION:Comedian Max Amini headlines two Friday shows on the historic 
+ Tampa Theatre stage. From $38.50. Details: https://weekendscout.app/e/tamp
+ a/max-amini-tampa-theatre/
+URL:https://weekendscout.app/e/tampa/max-amini-tampa-theatre/
 END:VEVENT
 BEGIN:VEVENT
-UID:tampa-tape-b-tapesgiving-baycare-sound-fri-0@weekendscout.app
-DTSTAMP:20261203T005334Z
-DTSTART:20261127T230000Z
-DTEND:20261128T010000Z
-SUMMARY:Tape B presents: Tapesgiving
-LOCATION:The BayCare Sound\, 255 Drew St\, Clearwater\, FL 33755
-DESCRIPTION:DJ and producer Tape B hosts a two-night electronic music part
- y at The BayCare Sound in Clearwater. Two-night passes start at $70. From 
- $35. Details: https://weekendscout.app/e/tampa/tape-b-tapesgiving-baycare-
- sound/
-URL:https://weekendscout.app/e/tampa/tape-b-tapesgiving-baycare-sound/
+UID:tampa-max-amini-tampa-theatre-fri-1@weekendscout.app
+DTSTAMP:20261203T011303Z
+DTSTART:20261205T023000Z
+DTEND:20261205T043000Z
+SUMMARY:Max Amini Live in Tampa!
+LOCATION:Tampa Theatre\, 711 N Franklin St\, Tampa\, FL 33602
+DESCRIPTION:Comedian Max Amini headlines two Friday shows on the historic 
+ Tampa Theatre stage. From $38.50. Details: https://weekendscout.app/e/tamp
+ a/max-amini-tampa-theatre/
+URL:https://weekendscout.app/e/tampa/max-amini-tampa-theatre/
 END:VEVENT
 BEGIN:VEVENT
-UID:tampa-tape-b-tapesgiving-baycare-sound-sat-0@weekendscout.app
-DTSTAMP:20261203T005334Z
-DTSTART:20261128T230000Z
-DTEND:20261129T010000Z
-SUMMARY:Tape B presents: Tapesgiving
-LOCATION:The BayCare Sound\, 255 Drew St\, Clearwater\, FL 33755
-DESCRIPTION:DJ and producer Tape B hosts a two-night electronic music part
- y at The BayCare Sound in Clearwater. Two-night passes start at $70. From 
- $35. Details: https://weekendscout.app/e/tampa/tape-b-tapesgiving-baycare-
- sound/
-URL:https://weekendscout.app/e/tampa/tape-b-tapesgiving-baycare-sound/
+UID:tampa-ira-glass-stories-saturday-night-sat-0@weekendscout.app
+DTSTAMP:20261203T011303Z
+DTSTART:20261206T010000Z
+DTEND:20261206T030000Z
+SUMMARY:Ira Glass: Stories For a Saturday Night
+LOCATION:Tampa Theatre\, 711 N Franklin St\, Tampa\, FL 33602
+DESCRIPTION:This American Life host Ira Glass recreates the radio show on 
+ stage with classic segments\, narration and music\, co-presented with WUSF
+ . From $53.50. Details: https://weekendscout.app/e/tampa/ira-glass-stories
+ -saturday-night/
+URL:https://weekendscout.app/e/tampa/ira-glass-stories-saturday-night/
+END:VEVENT
+BEGIN:VEVENT
+UID:tampa-sing-along-white-christmas-tampa-theatre-sun-0@weekendscout.app
+DTSTAMP:20261203T011303Z
+DTSTART:20261206T200000Z
+DTEND:20261206T220000Z
+SUMMARY:Sing-Along White Christmas (1954)
+LOCATION:Tampa Theatre\, 711 N Franklin St\, Tampa\, FL 33602
+DESCRIPTION:The 1954 Bing Crosby musical with lyrics on screen\, part of T
+ ampa Theatre's Holiday Classics series. Open seating\; doors open an hour 
+ before. $17. Details: https://weekendscout.app/e/tampa/sing-along-white-ch
+ ristmas-tampa-theatre/
+URL:https://weekendscout.app/e/tampa/sing-along-white-christmas-tampa-theatre/
+END:VEVENT
+BEGIN:VEVENT
+UID:tampa-sing-along-white-christmas-tampa-theatre-sun-1@weekendscout.app
+DTSTAMP:20261203T011303Z
+DTSTART:20261207T000000Z
+DTEND:20261207T020000Z
+SUMMARY:Sing-Along White Christmas (1954)
+LOCATION:Tampa Theatre\, 711 N Franklin St\, Tampa\, FL 33602
+DESCRIPTION:The 1954 Bing Crosby musical with lyrics on screen\, part of T
+ ampa Theatre's Holiday Classics series. Open seating\; doors open an hour 
+ before. $17. Details: https://weekendscout.app/e/tampa/sing-along-white-ch
+ ristmas-tampa-theatre/
+URL:https://weekendscout.app/e/tampa/sing-along-white-christmas-tampa-theatre/
+END:VEVENT
+BEGIN:VEVENT
+UID:tampa-zootampa-christmas-in-the-wild-sun-0@weekendscout.app
+DTSTAMP:20261203T011303Z
+DTSTART:20261206T210000Z
+DTEND:20261206T230000Z
+SUMMARY:Christmas in the Wild
+LOCATION:ZooTampa at Lowry Park\, 1101 W Sligh Ave\, Tampa\, FL 33604
+DESCRIPTION:ZooTampa's after-4 p.m. holiday event with more than a million
+  lights and a 30-foot light-show tree\, on select nights. Kids 2 and under
+  are free. From $34.95. Details: https://weekendscout.app/e/tampa/zootampa
+ -christmas-in-the-wild/
+URL:https://weekendscout.app/e/tampa/zootampa-christmas-in-the-wild/
 END:VEVENT
 END:VCALENDAR

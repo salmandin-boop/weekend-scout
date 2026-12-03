@@ -8,222 +8,236 @@ X-WR-CALDESC:Hand-checked weekend picks in Las Vegas, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:las-vegas-golden-knights-canadiens-kids-day-sat-0@weekendscout.app
-DTSTAMP:20261203T005334Z
-DTSTART:20261128T210000Z
-DTEND:20261128T230000Z
-SUMMARY:Golden Knights vs. Canadiens
+UID:las-vegas-wrangler-nfr-2026-opening-weekend-fri-0@weekendscout.app
+DTSTAMP:20261203T011303Z
+DTSTART:20261205T014500Z
+DTEND:20261205T034500Z
+SUMMARY:Wrangler National Finals Rodeo
+LOCATION:Thomas & Mack Center\, 4505 S Maryland Pkwy\, Las Vegas\, NV 8915
+ 4
+DESCRIPTION:Rodeo's season finale runs nightly through Dec. 12\; Friday is
+  the second performance\, Saturday is Golden Night and Sunday is Memorial 
+ Night. The $80 NFR Access Only pass gets you in without a seat\; seated ba
+ lcony tickets start at $130.50. From $80. Details: https://weekendscout.ap
+ p/e/las-vegas/wrangler-nfr-2026-opening-weekend/
+URL:https://weekendscout.app/e/las-vegas/wrangler-nfr-2026-opening-weekend/
+END:VEVENT
+BEGIN:VEVENT
+UID:las-vegas-wrangler-nfr-2026-opening-weekend-sat-0@weekendscout.app
+DTSTAMP:20261203T011303Z
+DTSTART:20261206T014500Z
+DTEND:20261206T034500Z
+SUMMARY:Wrangler National Finals Rodeo
+LOCATION:Thomas & Mack Center\, 4505 S Maryland Pkwy\, Las Vegas\, NV 8915
+ 4
+DESCRIPTION:Rodeo's season finale runs nightly through Dec. 12\; Friday is
+  the second performance\, Saturday is Golden Night and Sunday is Memorial 
+ Night. The $80 NFR Access Only pass gets you in without a seat\; seated ba
+ lcony tickets start at $130.50. From $80. Details: https://weekendscout.ap
+ p/e/las-vegas/wrangler-nfr-2026-opening-weekend/
+URL:https://weekendscout.app/e/las-vegas/wrangler-nfr-2026-opening-weekend/
+END:VEVENT
+BEGIN:VEVENT
+UID:las-vegas-wrangler-nfr-2026-opening-weekend-sun-0@weekendscout.app
+DTSTAMP:20261203T011303Z
+DTSTART:20261207T014500Z
+DTEND:20261207T034500Z
+SUMMARY:Wrangler National Finals Rodeo
+LOCATION:Thomas & Mack Center\, 4505 S Maryland Pkwy\, Las Vegas\, NV 8915
+ 4
+DESCRIPTION:Rodeo's season finale runs nightly through Dec. 12\; Friday is
+  the second performance\, Saturday is Golden Night and Sunday is Memorial 
+ Night. The $80 NFR Access Only pass gets you in without a seat\; seated ba
+ lcony tickets start at $130.50. From $80. Details: https://weekendscout.ap
+ p/e/las-vegas/wrangler-nfr-2026-opening-weekend/
+URL:https://weekendscout.app/e/las-vegas/wrangler-nfr-2026-opening-weekend/
+END:VEVENT
+BEGIN:VEVENT
+UID:las-vegas-cowboy-christmas-lvcc-2026-fri-0@weekendscout.app
+DTSTAMP:20261203T011303Z
+DTSTART:20261204T170000Z
+DTEND:20261205T000000Z
+SUMMARY:Cowboy Christmas
+LOCATION:Las Vegas Convention Center\, 3150 Paradise Rd\, Las Vegas\, NV 8
+ 9109
+DESCRIPTION:The NFR's big western gift show fills two levels of the conven
+ tion center's South Hall with vendors\, plus daily music and talks. Entry 
+ is free. Free. Details: https://weekendscout.app/e/las-vegas/cowboy-christ
+ mas-lvcc-2026/
+URL:https://weekendscout.app/e/las-vegas/cowboy-christmas-lvcc-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:las-vegas-cowboy-christmas-lvcc-2026-sat-0@weekendscout.app
+DTSTAMP:20261203T011303Z
+DTSTART:20261205T170000Z
+DTEND:20261206T000000Z
+SUMMARY:Cowboy Christmas
+LOCATION:Las Vegas Convention Center\, 3150 Paradise Rd\, Las Vegas\, NV 8
+ 9109
+DESCRIPTION:The NFR's big western gift show fills two levels of the conven
+ tion center's South Hall with vendors\, plus daily music and talks. Entry 
+ is free. Free. Details: https://weekendscout.app/e/las-vegas/cowboy-christ
+ mas-lvcc-2026/
+URL:https://weekendscout.app/e/las-vegas/cowboy-christmas-lvcc-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:las-vegas-cowboy-christmas-lvcc-2026-sun-0@weekendscout.app
+DTSTAMP:20261203T011303Z
+DTSTART:20261206T170000Z
+DTEND:20261207T000000Z
+SUMMARY:Cowboy Christmas
+LOCATION:Las Vegas Convention Center\, 3150 Paradise Rd\, Las Vegas\, NV 8
+ 9109
+DESCRIPTION:The NFR's big western gift show fills two levels of the conven
+ tion center's South Hall with vendors\, plus daily music and talks. Entry 
+ is free. Free. Details: https://weekendscout.app/e/las-vegas/cowboy-christ
+ mas-lvcc-2026/
+URL:https://weekendscout.app/e/las-vegas/cowboy-christmas-lvcc-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:las-vegas-golden-knights-jets-2026-12-05-sat-0@weekendscout.app
+DTSTAMP:20261203T011303Z
+DTSTART:20261206T000000Z
+DTEND:20261206T020000Z
+SUMMARY:Golden Knights vs. Winnipeg Jets
 LOCATION:T-Mobile Arena\, 3780 S Las Vegas Blvd\, Las Vegas\, NV 89158
-DESCRIPTION:The Golden Knights host Montreal in a Saturday matinee that th
- e team has billed as Kid's Day. Tickets. Details: https://weekendscout.app
- /e/las-vegas/golden-knights-canadiens-kids-day/
-URL:https://weekendscout.app/e/las-vegas/golden-knights-canadiens-kids-day/
+DESCRIPTION:Vegas hosts Winnipeg in a Saturday 4 p.m. game\, the Golden Kn
+ ights' only home date this weekend. Tickets. Details: https://weekendscout
+ .app/e/las-vegas/golden-knights-jets-2026-12-05/
+URL:https://weekendscout.app/e/las-vegas/golden-knights-jets-2026-12-05/
 END:VEVENT
 BEGIN:VEVENT
-UID:las-vegas-postmodern-jukebox-encore-theater-fri-0@weekendscout.app
-DTSTAMP:20261203T005334Z
-DTSTART:20261128T040000Z
-DTEND:20261128T060000Z
-SUMMARY:Scott Bradlee's Postmodern Jukebox: The Future Is Vintage World To
- ur
-LOCATION:Encore Theater at Wynn Las Vegas\, 3131 S Las Vegas Blvd\, Las Ve
- gas\, NV 89109
-DESCRIPTION:The vintage-style collective reworks modern pop hits as jazz\,
-  swing and doo-wop in its Encore Theater debut. Tickets. Details: https://
- weekendscout.app/e/las-vegas/postmodern-jukebox-encore-theater/
-URL:https://weekendscout.app/e/las-vegas/postmodern-jukebox-encore-theater/
+UID:las-vegas-lv-phil-a-very-vegas-christmas-2026-sat-0@weekendscout.app
+DTSTAMP:20261203T011303Z
+DTSTART:20261206T033000Z
+DTEND:20261206T053000Z
+SUMMARY:Las Vegas Philharmonic: A Very Vegas Christmas
+LOCATION:The Smith Center\, 361 Symphony Park Ave\, Las Vegas\, NV 89106
+DESCRIPTION:Music Director Rei Hotoda leads an all-new holiday program wit
+ h five singers\, a children's choir and Nevada Ballet Theatre dancing the 
+ Nutcracker's Waltz of the Flowers. Expect carols\, sing-alongs and a visit
+  from Santa and the Grinch. Tickets. Details: https://weekendscout.app/e/l
+ as-vegas/lv-phil-a-very-vegas-christmas-2026/
+URL:https://weekendscout.app/e/las-vegas/lv-phil-a-very-vegas-christmas-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:las-vegas-journey-final-frontier-mgm-grand-fri-0@weekendscout.app
-DTSTAMP:20261203T005334Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-TRANSP:TRANSPARENT
-SUMMARY:Journey: Final Frontier Tour
+UID:las-vegas-lv-phil-a-very-vegas-christmas-2026-sun-0@weekendscout.app
+DTSTAMP:20261203T011303Z
+DTSTART:20261206T220000Z
+DTEND:20261207T000000Z
+SUMMARY:Las Vegas Philharmonic: A Very Vegas Christmas
+LOCATION:The Smith Center\, 361 Symphony Park Ave\, Las Vegas\, NV 89106
+DESCRIPTION:Music Director Rei Hotoda leads an all-new holiday program wit
+ h five singers\, a children's choir and Nevada Ballet Theatre dancing the 
+ Nutcracker's Waltz of the Flowers. Expect carols\, sing-alongs and a visit
+  from Santa and the Grinch. Tickets. Details: https://weekendscout.app/e/l
+ as-vegas/lv-phil-a-very-vegas-christmas-2026/
+URL:https://weekendscout.app/e/las-vegas/lv-phil-a-very-vegas-christmas-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:las-vegas-kathleen-madigan-palazzo-theatre-sat-0@weekendscout.app
+DTSTAMP:20261203T011303Z
+DTSTART:20261206T040000Z
+DTEND:20261206T060000Z
+SUMMARY:Kathleen Madigan
+LOCATION:The Palazzo Theatre\, 3325 S Las Vegas Blvd\, Las Vegas\, NV 8910
+ 9
+DESCRIPTION:The veteran stand-up brings her Flying Cats & Marching Armadil
+ los Tour to The Venetian Resort for one Saturday show. From $39.99. Detail
+ s: https://weekendscout.app/e/las-vegas/kathleen-madigan-palazzo-theatre/
+URL:https://weekendscout.app/e/las-vegas/kathleen-madigan-palazzo-theatre/
+END:VEVENT
+BEGIN:VEVENT
+UID:las-vegas-mark-normand-palazzo-theatre-fri-0@weekendscout.app
+DTSTAMP:20261203T011303Z
+DTSTART:20261205T033000Z
+DTEND:20261205T053000Z
+SUMMARY:Mark Normand
+LOCATION:The Palazzo Theatre\, 3325 S Las Vegas Blvd\, Las Vegas\, NV 8910
+ 9
+DESCRIPTION:New York stand-up Mark Normand plays a Friday show at The Vene
+ tian Resort's Palazzo Theatre. Tickets. Details: https://weekendscout.app/
+ e/las-vegas/mark-normand-palazzo-theatre/
+URL:https://weekendscout.app/e/las-vegas/mark-normand-palazzo-theatre/
+END:VEVENT
+BEGIN:VEVENT
+UID:las-vegas-red-clay-strays-mgm-grand-sat-0@weekendscout.app
+DTSTAMP:20261203T011303Z
+DTSTART:20261206T023000Z
+DTEND:20261206T043000Z
+SUMMARY:The Red Clay Strays
 LOCATION:MGM Grand Garden Arena\, 3799 S Las Vegas Blvd\, Las Vegas\, NV 8
  9109
-DESCRIPTION:Journey brings its farewell Final Frontier Tour to the MGM Gra
- nd Garden Arena for one night. Tickets. Details: https://weekendscout.app/
- e/las-vegas/journey-final-frontier-mgm-grand/
-URL:https://weekendscout.app/e/las-vegas/journey-final-frontier-mgm-grand/
+DESCRIPTION:The Alabama rock and country band headlines the arena on the N
+ FR's first Saturday night. Tickets. Details: https://weekendscout.app/e/la
+ s-vegas/red-clay-strays-mgm-grand/
+URL:https://weekendscout.app/e/las-vegas/red-clay-strays-mgm-grand/
 END:VEVENT
 BEGIN:VEVENT
-UID:las-vegas-jonas-brothers-burning-up-tour-sat-0@weekendscout.app
-DTSTAMP:20261203T005334Z
-DTSTART:20261129T033000Z
-DTEND:20261129T053000Z
-SUMMARY:Jonas Brothers: The Burning Up Tour All Over Again
-LOCATION:MGM Grand Garden Arena\, 3799 S Las Vegas Blvd\, Las Vegas\, NV 8
- 9109
-DESCRIPTION:The Jonas Brothers play an arena show on the Strip\, with Magn
- us Ferrell and Deleasa opening. Tickets. Details: https://weekendscout.app
- /e/las-vegas/jonas-brothers-burning-up-tour/
-URL:https://weekendscout.app/e/las-vegas/jonas-brothers-burning-up-tour/
+UID:las-vegas-downtown-summerlin-holiday-parade-fri-0@weekendscout.app
+DTSTAMP:20261203T011303Z
+DTSTART:20261205T020000Z
+DTEND:20261205T040000Z
+SUMMARY:Downtown Summerlin Holiday Parade
+LOCATION:Downtown Summerlin\, 1980 Festival Plaza Dr\, Las Vegas\, NV 8913
+ 5
+DESCRIPTION:The free parade follows a journey to the North Pole with snow 
+ flurries and Santa\, every Friday and Saturday through Dec. 19. Free. Deta
+ ils: https://weekendscout.app/e/las-vegas/downtown-summerlin-holiday-parad
+ e/
+URL:https://weekendscout.app/e/las-vegas/downtown-summerlin-holiday-parade/
+END:VEVENT
+BEGIN:VEVENT
+UID:las-vegas-downtown-summerlin-holiday-parade-sat-0@weekendscout.app
+DTSTAMP:20261203T011303Z
+DTSTART:20261206T020000Z
+DTEND:20261206T040000Z
+SUMMARY:Downtown Summerlin Holiday Parade
+LOCATION:Downtown Summerlin\, 1980 Festival Plaza Dr\, Las Vegas\, NV 8913
+ 5
+DESCRIPTION:The free parade follows a journey to the North Pole with snow 
+ flurries and Santa\, every Friday and Saturday through Dec. 19. Free. Deta
+ ils: https://weekendscout.app/e/las-vegas/downtown-summerlin-holiday-parad
+ e/
+URL:https://weekendscout.app/e/las-vegas/downtown-summerlin-holiday-parade/
 END:VEVENT
 BEGIN:VEVENT
 UID:las-vegas-ethel-m-holiday-cactus-garden-lights-fri-0@weekendscout.app
-DTSTAMP:20261203T005334Z
-DTSTART:20261128T010000Z
-DTEND:20261128T060000Z
+DTSTAMP:20261203T011303Z
+DTSTART:20261205T010000Z
+DTEND:20261205T060000Z
 SUMMARY:Holiday Cactus Garden Lights
 LOCATION:Ethel M Chocolates\, 2 Cactus Garden Dr\, Henderson\, NV 89014
 DESCRIPTION:The 33rd annual light display wraps Ethel M's botanical cactus
-  garden in holiday lights. Kids under 2 and seniors 65+ get in free\; pets
-  are not allowed. $3. Details: https://weekendscout.app/e/las-vegas/ethel-
- m-holiday-cactus-garden-lights/
+  garden in holiday lights\; no reservations needed. Kids under 2 and senio
+ rs 65+ get in free\; pets are not allowed. $3. Details: https://weekendsco
+ ut.app/e/las-vegas/ethel-m-holiday-cactus-garden-lights/
 URL:https://weekendscout.app/e/las-vegas/ethel-m-holiday-cactus-garden-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:las-vegas-ethel-m-holiday-cactus-garden-lights-sat-0@weekendscout.app
-DTSTAMP:20261203T005334Z
-DTSTART:20261129T010000Z
-DTEND:20261129T060000Z
+DTSTAMP:20261203T011303Z
+DTSTART:20261206T010000Z
+DTEND:20261206T060000Z
 SUMMARY:Holiday Cactus Garden Lights
 LOCATION:Ethel M Chocolates\, 2 Cactus Garden Dr\, Henderson\, NV 89014
 DESCRIPTION:The 33rd annual light display wraps Ethel M's botanical cactus
-  garden in holiday lights. Kids under 2 and seniors 65+ get in free\; pets
-  are not allowed. $3. Details: https://weekendscout.app/e/las-vegas/ethel-
- m-holiday-cactus-garden-lights/
+  garden in holiday lights\; no reservations needed. Kids under 2 and senio
+ rs 65+ get in free\; pets are not allowed. $3. Details: https://weekendsco
+ ut.app/e/las-vegas/ethel-m-holiday-cactus-garden-lights/
 URL:https://weekendscout.app/e/las-vegas/ethel-m-holiday-cactus-garden-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:las-vegas-ethel-m-holiday-cactus-garden-lights-sun-0@weekendscout.app
-DTSTAMP:20261203T005334Z
-DTSTART:20261130T010000Z
-DTEND:20261130T060000Z
+DTSTAMP:20261203T011303Z
+DTSTART:20261207T010000Z
+DTEND:20261207T060000Z
 SUMMARY:Holiday Cactus Garden Lights
 LOCATION:Ethel M Chocolates\, 2 Cactus Garden Dr\, Henderson\, NV 89014
 DESCRIPTION:The 33rd annual light display wraps Ethel M's botanical cactus
-  garden in holiday lights. Kids under 2 and seniors 65+ get in free\; pets
-  are not allowed. $3. Details: https://weekendscout.app/e/las-vegas/ethel-
- m-holiday-cactus-garden-lights/
+  garden in holiday lights\; no reservations needed. Kids under 2 and senio
+ rs 65+ get in free\; pets are not allowed. $3. Details: https://weekendsco
+ ut.app/e/las-vegas/ethel-m-holiday-cactus-garden-lights/
 URL:https://weekendscout.app/e/las-vegas/ethel-m-holiday-cactus-garden-lights/
-END:VEVENT
-BEGIN:VEVENT
-UID:las-vegas-downtown-summerlin-holiday-parade-sat-0@weekendscout.app
-DTSTAMP:20261203T005334Z
-DTSTART:20261129T020000Z
-DTEND:20261129T040000Z
-SUMMARY:Downtown Summerlin Holiday Parade
-LOCATION:Downtown Summerlin\, 1980 Festival Plaza Dr\, Las Vegas\, NV 8913
- 5
-DESCRIPTION:Downtown Summerlin's weekend holiday parade rolls through the 
- shopping district on Saturday evening. There is no parade on Black Friday.
-  Free. Details: https://weekendscout.app/e/las-vegas/downtown-summerlin-ho
- liday-parade/
-URL:https://weekendscout.app/e/las-vegas/downtown-summerlin-holiday-parade/
-END:VEVENT
-BEGIN:VEVENT
-UID:las-vegas-luenell-jimmy-kimmels-comedy-club-sun-0@weekendscout.app
-DTSTAMP:20261203T005334Z
-DTSTART:20261130T053000Z
-DTEND:20261130T073000Z
-SUMMARY:Luenell
-LOCATION:Jimmy Kimmel's Comedy Club\, 3545 S Las Vegas Blvd\, Las Vegas\, 
- NV 89109
-DESCRIPTION:Comedian and actress Luenell headlines a late Sunday show at t
- he club on the LINQ Promenade. Tickets. Details: https://weekendscout.app/
- e/las-vegas/luenell-jimmy-kimmels-comedy-club/
-URL:https://weekendscout.app/e/las-vegas/luenell-jimmy-kimmels-comedy-club/
-END:VEVENT
-BEGIN:VEVENT
-UID:las-vegas-unlv-utrgv-thomas-mack-sat-0@weekendscout.app
-DTSTAMP:20261203T005334Z
-DTSTART:20261128T200000Z
-DTEND:20261128T220000Z
-SUMMARY:UNLV Runnin' Rebels vs. UTRGV
-LOCATION:Thomas & Mack Center\, 4505 S Maryland Pkwy\, Las Vegas\, NV 8915
- 4
-DESCRIPTION:UNLV men's basketball hosts UT Rio Grande Valley in a Saturday
-  noon tip-off\, its only home game of the holiday weekend. Tickets. Detail
- s: https://weekendscout.app/e/las-vegas/unlv-utrgv-thomas-mack/
-URL:https://weekendscout.app/e/las-vegas/unlv-utrgv-thomas-mack/
-END:VEVENT
-BEGIN:VEVENT
-UID:las-vegas-elf-the-musical-smith-center-fri-0@weekendscout.app
-DTSTAMP:20261203T005334Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-TRANSP:TRANSPARENT
-SUMMARY:Elf The Musical
-LOCATION:Reynolds Hall at The Smith Center\, 361 Symphony Park Ave\, Las V
- egas\, NV 89106
-DESCRIPTION:The Broadway musical based on the holiday film plays its final
-  weekend at The Smith Center\, with performances through Sunday\, Nov. 29.
-  Tickets. Details: https://weekendscout.app/e/las-vegas/elf-the-musical-sm
- ith-center/
-URL:https://weekendscout.app/e/las-vegas/elf-the-musical-smith-center/
-END:VEVENT
-BEGIN:VEVENT
-UID:las-vegas-elf-the-musical-smith-center-sat-0@weekendscout.app
-DTSTAMP:20261203T005334Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-TRANSP:TRANSPARENT
-SUMMARY:Elf The Musical
-LOCATION:Reynolds Hall at The Smith Center\, 361 Symphony Park Ave\, Las V
- egas\, NV 89106
-DESCRIPTION:The Broadway musical based on the holiday film plays its final
-  weekend at The Smith Center\, with performances through Sunday\, Nov. 29.
-  Tickets. Details: https://weekendscout.app/e/las-vegas/elf-the-musical-sm
- ith-center/
-URL:https://weekendscout.app/e/las-vegas/elf-the-musical-smith-center/
-END:VEVENT
-BEGIN:VEVENT
-UID:las-vegas-elf-the-musical-smith-center-sun-0@weekendscout.app
-DTSTAMP:20261203T005334Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-TRANSP:TRANSPARENT
-SUMMARY:Elf The Musical
-LOCATION:Reynolds Hall at The Smith Center\, 361 Symphony Park Ave\, Las V
- egas\, NV 89106
-DESCRIPTION:The Broadway musical based on the holiday film plays its final
-  weekend at The Smith Center\, with performances through Sunday\, Nov. 29.
-  Tickets. Details: https://weekendscout.app/e/las-vegas/elf-the-musical-sm
- ith-center/
-URL:https://weekendscout.app/e/las-vegas/elf-the-musical-smith-center/
-END:VEVENT
-BEGIN:VEVENT
-UID:las-vegas-fremont-street-free-live-entertainment-fri-0@weekendscout.app
-DTSTAMP:20261203T005334Z
-DTSTART:20261127T220000Z
-DTEND:20261128T000000Z
-SUMMARY:Free Live Entertainment on the 3rd Street Stage
-LOCATION:Fremont Street Experience\, Fremont St & S 3rd St\, Las Vegas\, N
- V 89101
-DESCRIPTION:Fremont Street Experience hosts free live music on its 3rd Str
- eet Stage each day of the holiday weekend\, starting in the early afternoo
- n. Free. Details: https://weekendscout.app/e/las-vegas/fremont-street-free
- -live-entertainment/
-URL:https://weekendscout.app/e/las-vegas/fremont-street-free-live-entertainment/
-END:VEVENT
-BEGIN:VEVENT
-UID:las-vegas-fremont-street-free-live-entertainment-sat-0@weekendscout.app
-DTSTAMP:20261203T005334Z
-DTSTART:20261128T200000Z
-DTEND:20261128T220000Z
-SUMMARY:Free Live Entertainment on the 3rd Street Stage
-LOCATION:Fremont Street Experience\, Fremont St & S 3rd St\, Las Vegas\, N
- V 89101
-DESCRIPTION:Fremont Street Experience hosts free live music on its 3rd Str
- eet Stage each day of the holiday weekend\, starting in the early afternoo
- n. Free. Details: https://weekendscout.app/e/las-vegas/fremont-street-free
- -live-entertainment/
-URL:https://weekendscout.app/e/las-vegas/fremont-street-free-live-entertainment/
-END:VEVENT
-BEGIN:VEVENT
-UID:las-vegas-fremont-street-free-live-entertainment-sun-0@weekendscout.app
-DTSTAMP:20261203T005334Z
-DTSTART:20261129T200000Z
-DTEND:20261129T220000Z
-SUMMARY:Free Live Entertainment on the 3rd Street Stage
-LOCATION:Fremont Street Experience\, Fremont St & S 3rd St\, Las Vegas\, N
- V 89101
-DESCRIPTION:Fremont Street Experience hosts free live music on its 3rd Str
- eet Stage each day of the holiday weekend\, starting in the early afternoo
- n. Free. Details: https://weekendscout.app/e/las-vegas/fremont-street-free
- -live-entertainment/
-URL:https://weekendscout.app/e/las-vegas/fremont-street-free-live-entertainment/
 END:VEVENT
 END:VCALENDAR

@@ -8,234 +8,151 @@ X-WR-CALDESC:Hand-checked weekend picks in Orlando, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:orlando-solar-bears-swamp-rabbits-black-friday-fri-0@weekendscout.app
-DTSTAMP:20261203T005334Z
-DTSTART:20261128T000000Z
-DTEND:20261128T020000Z
-SUMMARY:Orlando Solar Bears vs. Greenville Swamp Rabbits
+UID:orlando-lake-eola-tree-lighting-2026-fri-0@weekendscout.app
+DTSTAMP:20261203T011303Z
+DTSTART:20261204T223000Z
+DTEND:20261205T023000Z
+SUMMARY:2026 Tree Lighting Celebration
+LOCATION:Lake Eola Park\, 195 N Rosalind Ave\, Orlando\, FL 32801
+DESCRIPTION:Downtown Orlando lights its six-story tree at Lake Eola\, with
+  music from 5:30 p.m.\, a main stage show at 7 p.m.\, food trucks\, snowfa
+ ll\, the Merry Market and photos with Santa. Free. Details: https://weeken
+ dscout.app/e/orlando/lake-eola-tree-lighting-2026/
+URL:https://weekendscout.app/e/orlando/lake-eola-tree-lighting-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:orlando-friday-nights-at-the-morse-winter-on-the-avenue-fri-0@weekendscout.app
+DTSTAMP:20261203T011303Z
+DTSTART:20261204T210000Z
+DTEND:20261205T010000Z
+SUMMARY:Friday Nights at the Morse
+LOCATION:Charles Hosmer Morse Museum of American Art\, 445 N Park Ave\, Wi
+ nter Park\, FL 32789
+DESCRIPTION:The Tiffany glass museum is free from 4 p.m. with live music f
+ rom 5 to 8 p.m. It's the same night as Winter on the Avenue\, Winter Park'
+ s free tree lighting\, carolers and Santa visit in nearby Central Park (5
+ –9 p.m.). Free. Details: https://weekendscout.app/e/orlando/friday-night
+ s-at-the-morse-winter-on-the-avenue/
+URL:https://weekendscout.app/e/orlando/friday-nights-at-the-morse-winter-on-the-avenue/
+END:VEVENT
+BEGIN:VEVENT
+UID:orlando-orlando-ballet-nutcracker-2026-fri-0@weekendscout.app
+DTSTAMP:20261203T011303Z
+DTSTART:20261205T000000Z
+DTEND:20261205T020000Z
+SUMMARY:Orlando Ballet: The Nutcracker
+LOCATION:Steinmetz Hall\, Dr. Phillips Center\, 445 S Magnolia Ave\, Orlan
+ do\, FL 32801
+DESCRIPTION:Orlando Ballet opens its holiday Nutcracker with Tchaikovsky's
+  score\, running through Dec. 27. The show runs about two hours with one i
+ ntermission\; children must be at least 2. Tickets. Details: https://weeke
+ ndscout.app/e/orlando/orlando-ballet-nutcracker-2026/
+URL:https://weekendscout.app/e/orlando/orlando-ballet-nutcracker-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:orlando-orlando-ballet-nutcracker-2026-sat-0@weekendscout.app
+DTSTAMP:20261203T011303Z
+DTSTART:20261206T000000Z
+DTEND:20261206T020000Z
+SUMMARY:Orlando Ballet: The Nutcracker
+LOCATION:Steinmetz Hall\, Dr. Phillips Center\, 445 S Magnolia Ave\, Orlan
+ do\, FL 32801
+DESCRIPTION:Orlando Ballet opens its holiday Nutcracker with Tchaikovsky's
+  score\, running through Dec. 27. The show runs about two hours with one i
+ ntermission\; children must be at least 2. Tickets. Details: https://weeke
+ ndscout.app/e/orlando/orlando-ballet-nutcracker-2026/
+URL:https://weekendscout.app/e/orlando/orlando-ballet-nutcracker-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:orlando-orlando-ballet-nutcracker-2026-sun-0@weekendscout.app
+DTSTAMP:20261203T011303Z
+DTSTART:20261206T190000Z
+DTEND:20261206T210000Z
+SUMMARY:Orlando Ballet: The Nutcracker
+LOCATION:Steinmetz Hall\, Dr. Phillips Center\, 445 S Magnolia Ave\, Orlan
+ do\, FL 32801
+DESCRIPTION:Orlando Ballet opens its holiday Nutcracker with Tchaikovsky's
+  score\, running through Dec. 27. The show runs about two hours with one i
+ ntermission\; children must be at least 2. Tickets. Details: https://weeke
+ ndscout.app/e/orlando/orlando-ballet-nutcracker-2026/
+URL:https://weekendscout.app/e/orlando/orlando-ballet-nutcracker-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:orlando-lake-eola-holiday-movie-grinch-sat-0@weekendscout.app
+DTSTAMP:20261203T011303Z
+DTSTART:20261206T000000Z
+DTEND:20261206T020000Z
+SUMMARY:Holiday Movie at Lake Eola: How the Grinch Stole Christmas
+LOCATION:Lake Eola Park\, 512 E Washington St\, Orlando\, FL 32801
+DESCRIPTION:A free outdoor screening on the East Lawn at Lake Eola as part
+  of Downtown for the Holidays. Bring blankets\; Santa visits and the holid
+ ay train run nearby that evening. Free. Details: https://weekendscout.app/
+ e/orlando/lake-eola-holiday-movie-grinch/
+URL:https://weekendscout.app/e/orlando/lake-eola-holiday-movie-grinch/
+END:VEVENT
+BEGIN:VEVENT
+UID:orlando-solar-bears-gladiators-dec-5-sat-0@weekendscout.app
+DTSTAMP:20261203T011303Z
+DTSTART:20261206T000000Z
+DTEND:20261206T020000Z
+SUMMARY:Orlando Solar Bears vs. Atlanta Gladiators
 LOCATION:Kia Center\, 400 W Church St\, Orlando\, FL 32801
-DESCRIPTION:Orlando's ECHL hockey team hosts Greenville on Black Friday ni
- ght downtown. It's Women in Hockey Night. Tickets. Details: https://weeken
- dscout.app/e/orlando/solar-bears-swamp-rabbits-black-friday/
-URL:https://weekendscout.app/e/orlando/solar-bears-swamp-rabbits-black-friday/
+DESCRIPTION:Orlando's ECHL hockey team hosts Atlanta on Saturday night dow
+ ntown. Tickets. Details: https://weekendscout.app/e/orlando/solar-bears-gl
+ adiators-dec-5/
+URL:https://weekendscout.app/e/orlando/solar-bears-gladiators-dec-5/
 END:VEVENT
 BEGIN:VEVENT
-UID:orlando-fusionfest-2026-sat-0@weekendscout.app
-DTSTAMP:20261203T005334Z
-DTSTART:20261128T150000Z
-DTEND:20261129T010000Z
-SUMMARY:FusionFest
-LOCATION:Loch Haven Park\, 777 E Princeton St\, Orlando\, FL 32803
-DESCRIPTION:A free two-day festival celebrating the cultures that make up 
- Central Florida\, with global food\, a main stage of music and dance\, and
-  a family village. Leashed\, well-behaved pets are welcome. Free. Details:
-  https://weekendscout.app/e/orlando/fusionfest-2026/
-URL:https://weekendscout.app/e/orlando/fusionfest-2026/
+UID:orlando-solar-bears-cyclones-dec-6-sun-0@weekendscout.app
+DTSTAMP:20261203T011303Z
+DTSTART:20261206T200000Z
+DTEND:20261206T220000Z
+SUMMARY:Orlando Solar Bears vs. Cincinnati Cyclones
+LOCATION:Kia Center\, 400 W Church St\, Orlando\, FL 32801
+DESCRIPTION:A Sunday afternoon Solar Bears home game against Cincinnati\, 
+ an easy fit for families. Tickets. Details: https://weekendscout.app/e/orl
+ ando/solar-bears-cyclones-dec-6/
+URL:https://weekendscout.app/e/orlando/solar-bears-cyclones-dec-6/
 END:VEVENT
 BEGIN:VEVENT
-UID:orlando-fusionfest-2026-sun-0@weekendscout.app
-DTSTAMP:20261203T005334Z
-DTSTART:20261129T170000Z
-DTEND:20261129T230000Z
-SUMMARY:FusionFest
-LOCATION:Loch Haven Park\, 777 E Princeton St\, Orlando\, FL 32803
-DESCRIPTION:A free two-day festival celebrating the cultures that make up 
- Central Florida\, with global food\, a main stage of music and dance\, and
-  a family village. Leashed\, well-behaved pets are welcome. Free. Details:
-  https://weekendscout.app/e/orlando/fusionfest-2026/
-URL:https://weekendscout.app/e/orlando/fusionfest-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:orlando-morse-thanksgiving-weekend-celebration-fri-0@weekendscout.app
-DTSTAMP:20261203T005334Z
-DTSTART:20261127T143000Z
-DTEND:20261128T010000Z
-SUMMARY:Morse Museum Thanksgiving Weekend Celebration
-LOCATION:Charles Hosmer Morse Museum of American Art\, 445 N Park Ave\, Wi
- nter Park\, FL 32789
-DESCRIPTION:The Tiffany glass museum opens free all weekend\, with live mu
- sic Friday evening from 5 to 8 p.m. Free. Details: https://weekendscout.ap
- p/e/orlando/morse-thanksgiving-weekend-celebration/
-URL:https://weekendscout.app/e/orlando/morse-thanksgiving-weekend-celebration/
-END:VEVENT
-BEGIN:VEVENT
-UID:orlando-morse-thanksgiving-weekend-celebration-sat-0@weekendscout.app
-DTSTAMP:20261203T005334Z
-DTSTART:20261128T143000Z
-DTEND:20261128T210000Z
-SUMMARY:Morse Museum Thanksgiving Weekend Celebration
-LOCATION:Charles Hosmer Morse Museum of American Art\, 445 N Park Ave\, Wi
- nter Park\, FL 32789
-DESCRIPTION:The Tiffany glass museum opens free all weekend\, with live mu
- sic Friday evening from 5 to 8 p.m. Free. Details: https://weekendscout.ap
- p/e/orlando/morse-thanksgiving-weekend-celebration/
-URL:https://weekendscout.app/e/orlando/morse-thanksgiving-weekend-celebration/
-END:VEVENT
-BEGIN:VEVENT
-UID:orlando-morse-thanksgiving-weekend-celebration-sun-0@weekendscout.app
-DTSTAMP:20261203T005334Z
-DTSTART:20261129T180000Z
-DTEND:20261129T210000Z
-SUMMARY:Morse Museum Thanksgiving Weekend Celebration
-LOCATION:Charles Hosmer Morse Museum of American Art\, 445 N Park Ave\, Wi
- nter Park\, FL 32789
-DESCRIPTION:The Tiffany glass museum opens free all weekend\, with live mu
- sic Friday evening from 5 to 8 p.m. Free. Details: https://weekendscout.ap
- p/e/orlando/morse-thanksgiving-weekend-celebration/
-URL:https://weekendscout.app/e/orlando/morse-thanksgiving-weekend-celebration/
-END:VEVENT
-BEGIN:VEVENT
-UID:orlando-orlando-shakes-christmas-carol-fri-0@weekendscout.app
-DTSTAMP:20261203T005334Z
-DTSTART:20261128T003000Z
-DTEND:20261128T023000Z
-SUMMARY:A Christmas Carol
-LOCATION:Orlando Shakespeare Theater\, Lowndes Shakespeare Center\, 812 E 
- Rollins St\, Orlando\, FL 32803
-DESCRIPTION:Orlando Shakes returns to its renovated Loch Haven Park home w
- ith Dickens' holiday ghost story\, running through Dec. 24. Tickets. Detai
- ls: https://weekendscout.app/e/orlando/orlando-shakes-christmas-carol/
-URL:https://weekendscout.app/e/orlando/orlando-shakes-christmas-carol/
-END:VEVENT
-BEGIN:VEVENT
-UID:orlando-orlando-shakes-christmas-carol-sat-0@weekendscout.app
-DTSTAMP:20261203T005334Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
+UID:orlando-dtolive-lake-eola-holidays-sat-0@weekendscout.app
+DTSTAMP:20261203T011303Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
 TRANSP:TRANSPARENT
-SUMMARY:A Christmas Carol
-LOCATION:Orlando Shakespeare Theater\, Lowndes Shakespeare Center\, 812 E 
- Rollins St\, Orlando\, FL 32803
-DESCRIPTION:Orlando Shakes returns to its renovated Loch Haven Park home w
- ith Dickens' holiday ghost story\, running through Dec. 24. Tickets. Detai
- ls: https://weekendscout.app/e/orlando/orlando-shakes-christmas-carol/
-URL:https://weekendscout.app/e/orlando/orlando-shakes-christmas-carol/
+SUMMARY:DTOLive! Holiday Concerts at Lake Eola
+LOCATION:Lake Eola Park\, 195 N Rosalind Ave\, Orlando\, FL 32801
+DESCRIPTION:Free live music at Lake Eola during Downtown for the Holidays:
+  Fritz Jazz and The Jon Horton Band on Saturday\, Sonarte and MacSilver Me
+ rry Irish Pirates on Sunday. Free. Details: https://weekendscout.app/e/orl
+ ando/dtolive-lake-eola-holidays/
+URL:https://weekendscout.app/e/orlando/dtolive-lake-eola-holidays/
 END:VEVENT
 BEGIN:VEVENT
-UID:orlando-orlando-shakes-christmas-carol-sun-0@weekendscout.app
-DTSTAMP:20261203T005334Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
+UID:orlando-dtolive-lake-eola-holidays-sun-0@weekendscout.app
+DTSTAMP:20261203T011303Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT
-SUMMARY:A Christmas Carol
-LOCATION:Orlando Shakespeare Theater\, Lowndes Shakespeare Center\, 812 E 
- Rollins St\, Orlando\, FL 32803
-DESCRIPTION:Orlando Shakes returns to its renovated Loch Haven Park home w
- ith Dickens' holiday ghost story\, running through Dec. 24. Tickets. Detai
- ls: https://weekendscout.app/e/orlando/orlando-shakes-christmas-carol/
-URL:https://weekendscout.app/e/orlando/orlando-shakes-christmas-carol/
+SUMMARY:DTOLive! Holiday Concerts at Lake Eola
+LOCATION:Lake Eola Park\, 195 N Rosalind Ave\, Orlando\, FL 32801
+DESCRIPTION:Free live music at Lake Eola during Downtown for the Holidays:
+  Fritz Jazz and The Jon Horton Band on Saturday\, Sonarte and MacSilver Me
+ rry Irish Pirates on Sunday. Free. Details: https://weekendscout.app/e/orl
+ ando/dtolive-lake-eola-holidays/
+URL:https://weekendscout.app/e/orlando/dtolive-lake-eola-holidays/
 END:VEVENT
 BEGIN:VEVENT
-UID:orlando-orlando-phil-fierce-holiday-sat-0@weekendscout.app
-DTSTAMP:20261203T005334Z
-DTSTART:20261128T193000Z
-DTEND:20261128T213000Z
-SUMMARY:Home for the Holidays: Michael James Scott's A Fierce Holiday
-LOCATION:Steinmetz Hall\, Dr. Phillips Center\, 445 S Magnolia Ave\, Orlan
- do\, FL 32801
-DESCRIPTION:Broadway's Michael James Scott joins the Orlando Philharmonic 
- for a holiday pops program\, with a matinee and an evening show. Tickets. 
- Details: https://weekendscout.app/e/orlando/orlando-phil-fierce-holiday/
-URL:https://weekendscout.app/e/orlando/orlando-phil-fierce-holiday/
-END:VEVENT
-BEGIN:VEVENT
-UID:orlando-orlando-phil-fierce-holiday-sat-1@weekendscout.app
-DTSTAMP:20261203T005334Z
-DTSTART:20261129T003000Z
-DTEND:20261129T023000Z
-SUMMARY:Home for the Holidays: Michael James Scott's A Fierce Holiday
-LOCATION:Steinmetz Hall\, Dr. Phillips Center\, 445 S Magnolia Ave\, Orlan
- do\, FL 32801
-DESCRIPTION:Broadway's Michael James Scott joins the Orlando Philharmonic 
- for a holiday pops program\, with a matinee and an evening show. Tickets. 
- Details: https://weekendscout.app/e/orlando/orlando-phil-fierce-holiday/
-URL:https://weekendscout.app/e/orlando/orlando-phil-fierce-holiday/
-END:VEVENT
-BEGIN:VEVENT
-UID:orlando-dazzling-nights-leu-gardens-fri-0@weekendscout.app
-DTSTAMP:20261203T005334Z
-DTSTART:20261127T223000Z
-DTEND:20261128T040000Z
-SUMMARY:Dazzling Nights at Harry P. Leu Gardens
-LOCATION:Harry P. Leu Gardens\, 1920 N Forest Ave\, Orlando\, FL 32803
-DESCRIPTION:An after-dark walk through the botanical garden lit with holid
- ay light displays. Adults $35–56\, kids $33–53. Details: https://weeke
- ndscout.app/e/orlando/dazzling-nights-leu-gardens/
-URL:https://weekendscout.app/e/orlando/dazzling-nights-leu-gardens/
-END:VEVENT
-BEGIN:VEVENT
-UID:orlando-dazzling-nights-leu-gardens-sat-0@weekendscout.app
-DTSTAMP:20261203T005334Z
-DTSTART:20261128T223000Z
-DTEND:20261129T040000Z
-SUMMARY:Dazzling Nights at Harry P. Leu Gardens
-LOCATION:Harry P. Leu Gardens\, 1920 N Forest Ave\, Orlando\, FL 32803
-DESCRIPTION:An after-dark walk through the botanical garden lit with holid
- ay light displays. Adults $35–56\, kids $33–53. Details: https://weeke
- ndscout.app/e/orlando/dazzling-nights-leu-gardens/
-URL:https://weekendscout.app/e/orlando/dazzling-nights-leu-gardens/
-END:VEVENT
-BEGIN:VEVENT
-UID:orlando-dazzling-nights-leu-gardens-sun-0@weekendscout.app
-DTSTAMP:20261203T005334Z
-DTSTART:20261129T223000Z
-DTEND:20261130T040000Z
-SUMMARY:Dazzling Nights at Harry P. Leu Gardens
-LOCATION:Harry P. Leu Gardens\, 1920 N Forest Ave\, Orlando\, FL 32803
-DESCRIPTION:An after-dark walk through the botanical garden lit with holid
- ay light displays. Adults $35–56\, kids $33–53. Details: https://weeke
- ndscout.app/e/orlando/dazzling-nights-leu-gardens/
-URL:https://weekendscout.app/e/orlando/dazzling-nights-leu-gardens/
-END:VEVENT
-BEGIN:VEVENT
-UID:orlando-frontyard-holiday-festival-fri-0@weekendscout.app
-DTSTAMP:20261203T005334Z
-DTSTART:20261127T220000Z
-DTEND:20261128T030000Z
-SUMMARY:Frontyard Holiday Festival
+UID:orlando-frontyard-sunday-movie-night-elf-sun-0@weekendscout.app
+DTSTAMP:20261203T011303Z
+DTSTART:20261207T004500Z
+DTEND:20261207T024500Z
+SUMMARY:Sunday Movie Night: Elf
 LOCATION:Dr. Phillips Center for the Performing Arts\, 445 S Magnolia Ave\
  , Orlando\, FL 32801
-DESCRIPTION:The Dr. Phillips Center's free holiday festival on its front l
- awn opens Friday and runs through Dec. 31\, with Sunday movie nights. Free
- . Details: https://weekendscout.app/e/orlando/frontyard-holiday-festival/
-URL:https://weekendscout.app/e/orlando/frontyard-holiday-festival/
-END:VEVENT
-BEGIN:VEVENT
-UID:orlando-frontyard-holiday-festival-sat-0@weekendscout.app
-DTSTAMP:20261203T005334Z
-DTSTART:20261128T190000Z
-DTEND:20261129T030000Z
-SUMMARY:Frontyard Holiday Festival
-LOCATION:Dr. Phillips Center for the Performing Arts\, 445 S Magnolia Ave\
- , Orlando\, FL 32801
-DESCRIPTION:The Dr. Phillips Center's free holiday festival on its front l
- awn opens Friday and runs through Dec. 31\, with Sunday movie nights. Free
- . Details: https://weekendscout.app/e/orlando/frontyard-holiday-festival/
-URL:https://weekendscout.app/e/orlando/frontyard-holiday-festival/
-END:VEVENT
-BEGIN:VEVENT
-UID:orlando-frontyard-holiday-festival-sun-0@weekendscout.app
-DTSTAMP:20261203T005334Z
-DTSTART:20261129T190000Z
-DTEND:20261130T030000Z
-SUMMARY:Frontyard Holiday Festival
-LOCATION:Dr. Phillips Center for the Performing Arts\, 445 S Magnolia Ave\
- , Orlando\, FL 32801
-DESCRIPTION:The Dr. Phillips Center's free holiday festival on its front l
- awn opens Friday and runs through Dec. 31\, with Sunday movie nights. Free
- . Details: https://weekendscout.app/e/orlando/frontyard-holiday-festival/
-URL:https://weekendscout.app/e/orlando/frontyard-holiday-festival/
-END:VEVENT
-BEGIN:VEVENT
-UID:orlando-silent-disco-orlando-science-center-sat-0@weekendscout.app
-DTSTAMP:20261203T005334Z
-DTSTART:20261129T000000Z
-DTEND:20261129T033000Z
-SUMMARY:Amazing Silent Discos: Throwback Party
-LOCATION:Orlando Science Center\, 777 E Princeton St\, Orlando\, FL 32803
-DESCRIPTION:Headphones on for a throwback-hits silent disco inside the Orl
- ando Science Center on Saturday night. Tickets. Details: https://weekendsc
- out.app/e/orlando/silent-disco-orlando-science-center/
-URL:https://weekendscout.app/e/orlando/silent-disco-orlando-science-center/
+DESCRIPTION:A free screening of Elf outdoors on Seneff Arts Plaza at the D
+ r. Phillips Center. No tickets needed. Free. Details: https://weekendscout
+ .app/e/orlando/frontyard-sunday-movie-night-elf/
+URL:https://weekendscout.app/e/orlando/frontyard-sunday-movie-night-elf/
 END:VEVENT
 END:VCALENDAR
