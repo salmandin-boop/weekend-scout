@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:traverse-city-otp-charlie-chocolate-factory-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261205T003000Z
 DTEND:20261205T023000Z
 SUMMARY:Roald Dahl's Charlie and the Chocolate Factory
@@ -22,7 +22,7 @@ URL:https://weekendscout.app/e/traverse-city/otp-charlie-chocolate-factory-2026-
 END:VEVENT
 BEGIN:VEVENT
 UID:traverse-city-otp-charlie-chocolate-factory-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261206T003000Z
 DTEND:20261206T023000Z
 SUMMARY:Roald Dahl's Charlie and the Chocolate Factory
@@ -35,7 +35,7 @@ URL:https://weekendscout.app/e/traverse-city/otp-charlie-chocolate-factory-2026-
 END:VEVENT
 BEGIN:VEVENT
 UID:traverse-city-otp-charlie-chocolate-factory-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT
@@ -49,7 +49,7 @@ URL:https://weekendscout.app/e/traverse-city/otp-charlie-chocolate-factory-2026-
 END:VEVENT
 BEGIN:VEVENT
 UID:traverse-city-coh-annual-gala-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261205T233000Z
 DTEND:20261206T023000Z
 SUMMARY:City Opera House Annual Gala
@@ -63,7 +63,7 @@ URL:https://weekendscout.app/e/traverse-city/coh-annual-gala-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:traverse-city-nmc-jazz-swingin-for-the-season-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261206T003000Z
 DTEND:20261206T023000Z
 SUMMARY:NMC Jazz: Swingin' for the Season & Toys for Tots
@@ -76,7 +76,7 @@ URL:https://weekendscout.app/e/traverse-city/nmc-jazz-swingin-for-the-season-202
 END:VEVENT
 BEGIN:VEVENT
 UID:traverse-city-downtown-tc-santas-house-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261204T220000Z
 DTEND:20261205T010000Z
 SUMMARY:Santa's House
@@ -88,7 +88,7 @@ URL:https://weekendscout.app/e/traverse-city/downtown-tc-santas-house-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:traverse-city-downtown-tc-santas-house-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261205T170000Z
 DTEND:20261205T200000Z
 SUMMARY:Santa's House
@@ -100,7 +100,7 @@ URL:https://weekendscout.app/e/traverse-city/downtown-tc-santas-house-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:traverse-city-downtown-tc-santas-house-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261206T170000Z
 DTEND:20261206T200000Z
 SUMMARY:Santa's House
@@ -112,7 +112,7 @@ URL:https://weekendscout.app/e/traverse-city/downtown-tc-santas-house-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:traverse-city-village-tc-authors-book-fair-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261204T200000Z
 DTEND:20261204T230000Z
 SUMMARY:TC Author's Book Fair
@@ -125,7 +125,7 @@ URL:https://weekendscout.app/e/traverse-city/village-tc-authors-book-fair-2026-1
 END:VEVENT
 BEGIN:VEVENT
 UID:traverse-city-village-indoor-farmers-market-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261205T150000Z
 DTEND:20261205T190000Z
 SUMMARY:Indoor Farmers Market
@@ -138,7 +138,7 @@ URL:https://weekendscout.app/e/traverse-city/village-indoor-farmers-market-2026-
 END:VEVENT
 BEGIN:VEVENT
 UID:traverse-city-dennos-museum-center-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261204T160000Z
 DTEND:20261204T210000Z
 SUMMARY:Dennos Museum Center
@@ -150,7 +150,7 @@ URL:https://weekendscout.app/e/traverse-city/dennos-museum-center-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:traverse-city-dennos-museum-center-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261205T160000Z
 DTEND:20261205T210000Z
 SUMMARY:Dennos Museum Center
@@ -162,7 +162,7 @@ URL:https://weekendscout.app/e/traverse-city/dennos-museum-center-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:traverse-city-dennos-museum-center-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261206T160000Z
 DTEND:20261206T210000Z
 SUMMARY:Dennos Museum Center
@@ -174,7 +174,7 @@ URL:https://weekendscout.app/e/traverse-city/dennos-museum-center-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:traverse-city-great-lakes-childrens-museum-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261204T143000Z
 DTEND:20261204T213000Z
 SUMMARY:Great Lakes Children's Museum
@@ -187,7 +187,7 @@ URL:https://weekendscout.app/e/traverse-city/great-lakes-childrens-museum-2026-1
 END:VEVENT
 BEGIN:VEVENT
 UID:traverse-city-great-lakes-childrens-museum-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261205T143000Z
 DTEND:20261205T213000Z
 SUMMARY:Great Lakes Children's Museum
@@ -200,7 +200,7 @@ URL:https://weekendscout.app/e/traverse-city/great-lakes-childrens-museum-2026-1
 END:VEVENT
 BEGIN:VEVENT
 UID:traverse-city-great-lakes-childrens-museum-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261206T170000Z
 DTEND:20261206T213000Z
 SUMMARY:Great Lakes Children's Museum

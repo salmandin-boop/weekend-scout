@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:san-francisco-sf-ballet-nutcracker-fri-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070922Z
 DTSTART:20261205T030000Z
 DTEND:20261205T050000Z
 SUMMARY:San Francisco Ballet: Nutcracker
@@ -22,7 +22,7 @@ URL:https://weekendscout.app/e/san-francisco/sf-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-francisco-sf-ballet-nutcracker-sat-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070922Z
 DTSTART:20261205T220000Z
 DTEND:20261206T000000Z
 SUMMARY:San Francisco Ballet: Nutcracker
@@ -35,7 +35,7 @@ URL:https://weekendscout.app/e/san-francisco/sf-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-francisco-sf-ballet-nutcracker-sat-1@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070922Z
 DTSTART:20261206T030000Z
 DTEND:20261206T050000Z
 SUMMARY:San Francisco Ballet: Nutcracker
@@ -48,7 +48,7 @@ URL:https://weekendscout.app/e/san-francisco/sf-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-francisco-sf-ballet-nutcracker-sun-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070922Z
 DTSTART:20261206T220000Z
 DTEND:20261207T000000Z
 SUMMARY:San Francisco Ballet: Nutcracker
@@ -61,7 +61,7 @@ URL:https://weekendscout.app/e/san-francisco/sf-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-francisco-sf-ballet-nutcracker-sun-1@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070922Z
 DTSTART:20261207T030000Z
 DTEND:20261207T050000Z
 SUMMARY:San Francisco Ballet: Nutcracker
@@ -74,7 +74,7 @@ URL:https://weekendscout.app/e/san-francisco/sf-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-francisco-lets-glow-sf-2026-fri-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070922Z
 DTSTART:20261205T020000Z
 DTEND:20261205T040000Z
 SUMMARY:Let's Glow SF
@@ -87,7 +87,7 @@ URL:https://weekendscout.app/e/san-francisco/lets-glow-sf-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-francisco-lets-glow-sf-2026-sat-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070922Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 TRANSP:TRANSPARENT
@@ -101,7 +101,7 @@ URL:https://weekendscout.app/e/san-francisco/lets-glow-sf-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-francisco-lets-glow-sf-2026-sun-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070922Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT
@@ -115,7 +115,7 @@ URL:https://weekendscout.app/e/san-francisco/lets-glow-sf-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-francisco-great-dickens-christmas-fair-sat-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070922Z
 DTSTART:20261205T180000Z
 DTEND:20261206T020000Z
 SUMMARY:Great Dickens Christmas Fair
@@ -129,7 +129,7 @@ URL:https://weekendscout.app/e/san-francisco/great-dickens-christmas-fair/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-francisco-great-dickens-christmas-fair-sun-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070922Z
 DTSTART:20261206T180000Z
 DTEND:20261207T020000Z
 SUMMARY:Great Dickens Christmas Fair
@@ -143,7 +143,7 @@ URL:https://weekendscout.app/e/san-francisco/great-dickens-christmas-fair/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-francisco-union-square-holiday-ice-rink-fri-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070922Z
 DTSTART:20261204T180000Z
 DTEND:20261205T070000Z
 SUMMARY:Union Square Holiday Ice Rink
@@ -156,7 +156,7 @@ URL:https://weekendscout.app/e/san-francisco/union-square-holiday-ice-rink/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-francisco-union-square-holiday-ice-rink-sat-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070922Z
 DTSTART:20261205T180000Z
 DTEND:20261206T070000Z
 SUMMARY:Union Square Holiday Ice Rink
@@ -169,7 +169,7 @@ URL:https://weekendscout.app/e/san-francisco/union-square-holiday-ice-rink/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-francisco-union-square-holiday-ice-rink-sun-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070922Z
 DTSTART:20261206T180000Z
 DTEND:20261207T070000Z
 SUMMARY:Union Square Holiday Ice Rink
@@ -182,7 +182,7 @@ URL:https://weekendscout.app/e/san-francisco/union-square-holiday-ice-rink/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-francisco-lightscape-sf-botanical-garden-fri-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070922Z
 DTSTART:20261205T010000Z
 DTEND:20261205T030000Z
 SUMMARY:Lightscape
@@ -196,7 +196,7 @@ URL:https://weekendscout.app/e/san-francisco/lightscape-sf-botanical-garden/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-francisco-lightscape-sf-botanical-garden-sat-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070922Z
 DTSTART:20261206T010000Z
 DTEND:20261206T030000Z
 SUMMARY:Lightscape
@@ -210,7 +210,7 @@ URL:https://weekendscout.app/e/san-francisco/lightscape-sf-botanical-garden/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-francisco-lightscape-sf-botanical-garden-sun-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070922Z
 DTSTART:20261207T010000Z
 DTEND:20261207T030000Z
 SUMMARY:Lightscape
@@ -224,7 +224,7 @@ URL:https://weekendscout.app/e/san-francisco/lightscape-sf-botanical-garden/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-francisco-pier-39-holiday-tree-snowfall-fri-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070922Z
 DTSTART:20261205T010000Z
 DTEND:20261205T060000Z
 SUMMARY:PIER 39 Holiday Tree & Snowfall
@@ -237,7 +237,7 @@ URL:https://weekendscout.app/e/san-francisco/pier-39-holiday-tree-snowfall/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-francisco-pier-39-holiday-tree-snowfall-sat-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070922Z
 DTSTART:20261206T010000Z
 DTEND:20261206T060000Z
 SUMMARY:PIER 39 Holiday Tree & Snowfall
@@ -250,7 +250,7 @@ URL:https://weekendscout.app/e/san-francisco/pier-39-holiday-tree-snowfall/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-francisco-pier-39-holiday-tree-snowfall-sun-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070922Z
 DTSTART:20261207T010000Z
 DTEND:20261207T060000Z
 SUMMARY:PIER 39 Holiday Tree & Snowfall
@@ -263,7 +263,7 @@ URL:https://weekendscout.app/e/san-francisco/pier-39-holiday-tree-snowfall/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-francisco-sunset-holiday-mercantile-sat-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070922Z
 DTSTART:20261205T190000Z
 DTEND:20261206T010000Z
 SUMMARY:Sunset Holiday Mercantile
@@ -277,7 +277,7 @@ URL:https://weekendscout.app/e/san-francisco/sunset-holiday-mercantile/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-francisco-sunset-holiday-mercantile-sun-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070922Z
 DTSTART:20261206T190000Z
 DTEND:20261207T010000Z
 SUMMARY:Sunset Holiday Mercantile

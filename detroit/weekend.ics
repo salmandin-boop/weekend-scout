@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:detroit-pistons-vs-celtics-sat-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070922Z
 DTSTART:20261206T003000Z
 DTEND:20261206T023000Z
 SUMMARY:Pistons vs. Boston Celtics
@@ -20,7 +20,7 @@ URL:https://weekendscout.app/e/detroit/pistons-vs-celtics/
 END:VEVENT
 BEGIN:VEVENT
 UID:detroit-michigan-vs-louisville-motor-city-madness-sat-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070922Z
 DTSTART:20261205T170000Z
 DTEND:20261205T190000Z
 SUMMARY:Michigan vs. Louisville (Motor City Madness)
@@ -32,7 +32,7 @@ URL:https://weekendscout.app/e/detroit/michigan-vs-louisville-motor-city-madness
 END:VEVENT
 BEGIN:VEVENT
 UID:detroit-boop-fisher-fri-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070922Z
 DTSTART:20261205T003000Z
 DTEND:20261205T023000Z
 SUMMARY:BOOP! The Musical
@@ -45,7 +45,7 @@ URL:https://weekendscout.app/e/detroit/boop-fisher/
 END:VEVENT
 BEGIN:VEVENT
 UID:detroit-boop-fisher-sat-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070922Z
 DTSTART:20261205T190000Z
 DTEND:20261205T210000Z
 SUMMARY:BOOP! The Musical
@@ -58,7 +58,7 @@ URL:https://weekendscout.app/e/detroit/boop-fisher/
 END:VEVENT
 BEGIN:VEVENT
 UID:detroit-boop-fisher-sun-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070922Z
 DTSTART:20261206T180000Z
 DTEND:20261206T200000Z
 SUMMARY:BOOP! The Musical
@@ -71,7 +71,7 @@ URL:https://weekendscout.app/e/detroit/boop-fisher/
 END:VEVENT
 BEGIN:VEVENT
 UID:detroit-boop-fisher-sun-1@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070922Z
 DTSTART:20261206T233000Z
 DTEND:20261207T013000Z
 SUMMARY:BOOP! The Musical
@@ -84,7 +84,7 @@ URL:https://weekendscout.app/e/detroit/boop-fisher/
 END:VEVENT
 BEGIN:VEVENT
 UID:detroit-suicide-machines-fillmore-fri-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070922Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 TRANSP:TRANSPARENT
@@ -98,7 +98,7 @@ URL:https://weekendscout.app/e/detroit/suicide-machines-fillmore/
 END:VEVENT
 BEGIN:VEVENT
 UID:detroit-underoath-fillmore-sun-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070922Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT
@@ -111,7 +111,7 @@ URL:https://weekendscout.app/e/detroit/underoath-fillmore/
 END:VEVENT
 BEGIN:VEVENT
 UID:detroit-drew-thomas-comedy-castle-fri-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070922Z
 DTSTART:20261205T001500Z
 DTEND:20261205T021500Z
 SUMMARY:Drew Thomas
@@ -124,7 +124,7 @@ URL:https://weekendscout.app/e/detroit/drew-thomas-comedy-castle/
 END:VEVENT
 BEGIN:VEVENT
 UID:detroit-drew-thomas-comedy-castle-fri-1@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070922Z
 DTSTART:20261205T024500Z
 DTEND:20261205T044500Z
 SUMMARY:Drew Thomas
@@ -137,7 +137,7 @@ URL:https://weekendscout.app/e/detroit/drew-thomas-comedy-castle/
 END:VEVENT
 BEGIN:VEVENT
 UID:detroit-drew-thomas-comedy-castle-sat-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070922Z
 DTSTART:20261206T000000Z
 DTEND:20261206T020000Z
 SUMMARY:Drew Thomas
@@ -150,7 +150,7 @@ URL:https://weekendscout.app/e/detroit/drew-thomas-comedy-castle/
 END:VEVENT
 BEGIN:VEVENT
 UID:detroit-drew-thomas-comedy-castle-sat-1@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070922Z
 DTSTART:20261206T023000Z
 DTEND:20261206T043000Z
 SUMMARY:Drew Thomas
@@ -163,7 +163,7 @@ URL:https://weekendscout.app/e/detroit/drew-thomas-comedy-castle/
 END:VEVENT
 BEGIN:VEVENT
 UID:detroit-wild-lights-detroit-zoo-fri-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070922Z
 DTSTART:20261204T220000Z
 DTEND:20261205T033000Z
 SUMMARY:Wild Lights at the Detroit Zoo
@@ -175,7 +175,7 @@ URL:https://weekendscout.app/e/detroit/wild-lights-detroit-zoo/
 END:VEVENT
 BEGIN:VEVENT
 UID:detroit-wild-lights-detroit-zoo-sat-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070922Z
 DTSTART:20261205T220000Z
 DTEND:20261206T033000Z
 SUMMARY:Wild Lights at the Detroit Zoo
@@ -187,7 +187,7 @@ URL:https://weekendscout.app/e/detroit/wild-lights-detroit-zoo/
 END:VEVENT
 BEGIN:VEVENT
 UID:detroit-wild-lights-detroit-zoo-sun-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070922Z
 DTSTART:20261206T220000Z
 DTEND:20261207T020000Z
 SUMMARY:Wild Lights at the Detroit Zoo
@@ -199,7 +199,7 @@ URL:https://weekendscout.app/e/detroit/wild-lights-detroit-zoo/
 END:VEVENT
 BEGIN:VEVENT
 UID:detroit-downtown-detroit-markets-fri-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070922Z
 DTSTART:20261204T160000Z
 DTEND:20261205T030000Z
 SUMMARY:Downtown Detroit Markets
@@ -211,7 +211,7 @@ URL:https://weekendscout.app/e/detroit/downtown-detroit-markets/
 END:VEVENT
 BEGIN:VEVENT
 UID:detroit-downtown-detroit-markets-sat-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070922Z
 DTSTART:20261205T160000Z
 DTEND:20261206T030000Z
 SUMMARY:Downtown Detroit Markets
@@ -223,7 +223,7 @@ URL:https://weekendscout.app/e/detroit/downtown-detroit-markets/
 END:VEVENT
 BEGIN:VEVENT
 UID:detroit-downtown-detroit-markets-sun-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070922Z
 DTSTART:20261206T160000Z
 DTEND:20261207T000000Z
 SUMMARY:Downtown Detroit Markets
@@ -235,7 +235,7 @@ URL:https://weekendscout.app/e/detroit/downtown-detroit-markets/
 END:VEVENT
 BEGIN:VEVENT
 UID:detroit-1001-winter-wonders-fri-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070922Z
 DTSTART:20261204T210000Z
 DTEND:20261205T010000Z
 SUMMARY:1001 Winter Wonders
@@ -247,7 +247,7 @@ URL:https://weekendscout.app/e/detroit/1001-winter-wonders/
 END:VEVENT
 BEGIN:VEVENT
 UID:detroit-1001-winter-wonders-sat-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070922Z
 DTSTART:20261205T170000Z
 DTEND:20261206T010000Z
 SUMMARY:1001 Winter Wonders
@@ -259,7 +259,7 @@ URL:https://weekendscout.app/e/detroit/1001-winter-wonders/
 END:VEVENT
 BEGIN:VEVENT
 UID:detroit-1001-winter-wonders-sun-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070922Z
 DTSTART:20261206T170000Z
 DTEND:20261206T230000Z
 SUMMARY:1001 Winter Wonders
@@ -271,7 +271,7 @@ URL:https://weekendscout.app/e/detroit/1001-winter-wonders/
 END:VEVENT
 BEGIN:VEVENT
 UID:detroit-rink-campus-martius-fri-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070922Z
 DTSTART:20261204T160000Z
 DTEND:20261204T180000Z
 SUMMARY:The Rink at Campus Martius Park
@@ -283,7 +283,7 @@ URL:https://weekendscout.app/e/detroit/rink-campus-martius/
 END:VEVENT
 BEGIN:VEVENT
 UID:detroit-rink-campus-martius-sat-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070922Z
 DTSTART:20261205T160000Z
 DTEND:20261205T180000Z
 SUMMARY:The Rink at Campus Martius Park
@@ -295,7 +295,7 @@ URL:https://weekendscout.app/e/detroit/rink-campus-martius/
 END:VEVENT
 BEGIN:VEVENT
 UID:detroit-rink-campus-martius-sun-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070922Z
 DTSTART:20261206T160000Z
 DTEND:20261207T030000Z
 SUMMARY:The Rink at Campus Martius Park

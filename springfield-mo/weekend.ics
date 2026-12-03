@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:springfield-mo-lion-king-hammons-hall-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261205T013000Z
 DTEND:20261205T033000Z
 SUMMARY:Disney's The Lion King
@@ -23,7 +23,7 @@ URL:https://weekendscout.app/e/springfield-mo/lion-king-hammons-hall-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:springfield-mo-lion-king-hammons-hall-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261205T200000Z
 DTEND:20261205T220000Z
 SUMMARY:Disney's The Lion King
@@ -37,7 +37,7 @@ URL:https://weekendscout.app/e/springfield-mo/lion-king-hammons-hall-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:springfield-mo-lion-king-hammons-hall-2026-12-sat-1@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261206T013000Z
 DTEND:20261206T033000Z
 SUMMARY:Disney's The Lion King
@@ -51,7 +51,7 @@ URL:https://weekendscout.app/e/springfield-mo/lion-king-hammons-hall-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:springfield-mo-lion-king-hammons-hall-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261206T190000Z
 DTEND:20261206T210000Z
 SUMMARY:Disney's The Lion King
@@ -65,7 +65,7 @@ URL:https://weekendscout.app/e/springfield-mo/lion-king-hammons-hall-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:springfield-mo-lion-king-hammons-hall-2026-12-sun-1@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261207T003000Z
 DTEND:20261207T023000Z
 SUMMARY:Disney's The Lion King
@@ -79,7 +79,7 @@ URL:https://weekendscout.app/e/springfield-mo/lion-king-hammons-hall-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:springfield-mo-imagine-2026-gillioz-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261206T013000Z
 DTEND:20261206T033000Z
 SUMMARY:IMAGINE 2026
@@ -92,7 +92,7 @@ URL:https://weekendscout.app/e/springfield-mo/imagine-2026-gillioz-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:springfield-mo-rudolph-the-red-nosed-reindeer-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 TRANSP:TRANSPARENT
@@ -106,7 +106,7 @@ URL:https://weekendscout.app/e/springfield-mo/rudolph-the-red-nosed-reindeer-202
 END:VEVENT
 BEGIN:VEVENT
 UID:springfield-mo-rudolph-the-red-nosed-reindeer-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 TRANSP:TRANSPARENT
@@ -120,7 +120,7 @@ URL:https://weekendscout.app/e/springfield-mo/rudolph-the-red-nosed-reindeer-202
 END:VEVENT
 BEGIN:VEVENT
 UID:springfield-mo-rudolph-the-red-nosed-reindeer-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT
@@ -134,7 +134,7 @@ URL:https://weekendscout.app/e/springfield-mo/rudolph-the-red-nosed-reindeer-202
 END:VEVENT
 BEGIN:VEVENT
 UID:springfield-mo-gardens-aglow-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261204T230000Z
 DTEND:20261205T023000Z
 SUMMARY:Gardens Aglow
@@ -148,7 +148,7 @@ URL:https://weekendscout.app/e/springfield-mo/gardens-aglow-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:springfield-mo-gardens-aglow-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261205T230000Z
 DTEND:20261206T023000Z
 SUMMARY:Gardens Aglow
@@ -162,7 +162,7 @@ URL:https://weekendscout.app/e/springfield-mo/gardens-aglow-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:springfield-mo-gardens-aglow-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261206T230000Z
 DTEND:20261207T023000Z
 SUMMARY:Gardens Aglow
@@ -176,7 +176,7 @@ URL:https://weekendscout.app/e/springfield-mo/gardens-aglow-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:springfield-mo-dickerson-park-zoo-silent-night-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261204T230000Z
 DTEND:20261205T010000Z
 SUMMARY:Silent Night
@@ -189,7 +189,7 @@ URL:https://weekendscout.app/e/springfield-mo/dickerson-park-zoo-silent-night-20
 END:VEVENT
 BEGIN:VEVENT
 UID:springfield-mo-moxie-mornings-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261205T160000Z
 DTEND:20261205T180000Z
 SUMMARY:Moxie Mornings
@@ -201,7 +201,7 @@ URL:https://weekendscout.app/e/springfield-mo/moxie-mornings-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:springfield-mo-wonders-of-wildlife-sea-of-lights-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 TRANSP:TRANSPARENT
@@ -216,7 +216,7 @@ URL:https://weekendscout.app/e/springfield-mo/wonders-of-wildlife-sea-of-lights-
 END:VEVENT
 BEGIN:VEVENT
 UID:springfield-mo-wonders-of-wildlife-sea-of-lights-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 TRANSP:TRANSPARENT
@@ -231,7 +231,7 @@ URL:https://weekendscout.app/e/springfield-mo/wonders-of-wildlife-sea-of-lights-
 END:VEVENT
 BEGIN:VEVENT
 UID:springfield-mo-wonders-of-wildlife-sea-of-lights-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT
@@ -246,7 +246,7 @@ URL:https://weekendscout.app/e/springfield-mo/wonders-of-wildlife-sea-of-lights-
 END:VEVENT
 BEGIN:VEVENT
 UID:springfield-mo-missouri-state-vs-tulsa-mbb-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT

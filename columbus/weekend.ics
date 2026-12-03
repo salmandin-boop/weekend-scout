@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:columbus-cso-holiday-pops-fri-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070922Z
 DTSTART:20261205T010000Z
 DTEND:20261205T033000Z
 SUMMARY:Columbus Symphony Holiday Pops
@@ -23,7 +23,7 @@ URL:https://weekendscout.app/e/columbus/cso-holiday-pops/
 END:VEVENT
 BEGIN:VEVENT
 UID:columbus-cso-holiday-pops-sat-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070922Z
 DTSTART:20261205T200000Z
 DTEND:20261205T223000Z
 SUMMARY:Columbus Symphony Holiday Pops
@@ -37,7 +37,7 @@ URL:https://weekendscout.app/e/columbus/cso-holiday-pops/
 END:VEVENT
 BEGIN:VEVENT
 UID:columbus-cso-holiday-pops-sun-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070922Z
 DTSTART:20261206T200000Z
 DTEND:20261206T220000Z
 SUMMARY:Columbus Symphony Holiday Pops
@@ -51,7 +51,7 @@ URL:https://weekendscout.app/e/columbus/cso-holiday-pops/
 END:VEVENT
 BEGIN:VEVENT
 UID:columbus-wanderlights-wander-nights-fri-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070922Z
 DTSTART:20261204T220000Z
 DTEND:20261205T030000Z
 SUMMARY:Wanderlights & Wander Nights
@@ -66,7 +66,7 @@ URL:https://weekendscout.app/e/columbus/wanderlights-wander-nights/
 END:VEVENT
 BEGIN:VEVENT
 UID:columbus-wanderlights-wander-nights-sat-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070922Z
 DTSTART:20261205T220000Z
 DTEND:20261206T030000Z
 SUMMARY:Wanderlights & Wander Nights
@@ -81,7 +81,7 @@ URL:https://weekendscout.app/e/columbus/wanderlights-wander-nights/
 END:VEVENT
 BEGIN:VEVENT
 UID:columbus-wanderlights-wander-nights-sun-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070922Z
 DTSTART:20261206T220000Z
 DTEND:20261207T030000Z
 SUMMARY:Wanderlights & Wander Nights
@@ -96,7 +96,7 @@ URL:https://weekendscout.app/e/columbus/wanderlights-wander-nights/
 END:VEVENT
 BEGIN:VEVENT
 UID:columbus-columbus-zoo-wildlights-fri-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070922Z
 DTSTART:20261204T220000Z
 DTEND:20261205T030000Z
 SUMMARY:Wildlights
@@ -109,7 +109,7 @@ URL:https://weekendscout.app/e/columbus/columbus-zoo-wildlights/
 END:VEVENT
 BEGIN:VEVENT
 UID:columbus-columbus-zoo-wildlights-sat-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070922Z
 DTSTART:20261205T220000Z
 DTEND:20261206T030000Z
 SUMMARY:Wildlights
@@ -122,7 +122,7 @@ URL:https://weekendscout.app/e/columbus/columbus-zoo-wildlights/
 END:VEVENT
 BEGIN:VEVENT
 UID:columbus-columbus-zoo-wildlights-sun-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070922Z
 DTSTART:20261206T220000Z
 DTEND:20261207T020000Z
 SUMMARY:Wildlights
@@ -135,7 +135,7 @@ URL:https://weekendscout.app/e/columbus/columbus-zoo-wildlights/
 END:VEVENT
 BEGIN:VEVENT
 UID:columbus-conservatory-aglow-fri-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070922Z
 DTSTART:20261204T220000Z
 DTEND:20261205T030000Z
 SUMMARY:Conservatory Aglow
@@ -149,7 +149,7 @@ URL:https://weekendscout.app/e/columbus/conservatory-aglow/
 END:VEVENT
 BEGIN:VEVENT
 UID:columbus-conservatory-aglow-sat-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070922Z
 DTSTART:20261205T220000Z
 DTEND:20261206T030000Z
 SUMMARY:Conservatory Aglow
@@ -163,7 +163,7 @@ URL:https://weekendscout.app/e/columbus/conservatory-aglow/
 END:VEVENT
 BEGIN:VEVENT
 UID:columbus-conservatory-aglow-sun-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070922Z
 DTSTART:20261206T220000Z
 DTEND:20261207T020000Z
 SUMMARY:Conservatory Aglow
@@ -177,7 +177,7 @@ URL:https://weekendscout.app/e/columbus/conservatory-aglow/
 END:VEVENT
 BEGIN:VEVENT
 UID:columbus-christkindlmarkt-dublin-fri-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070922Z
 DTSTART:20261204T170000Z
 DTEND:20261205T020000Z
 SUMMARY:Christkindlmarkt Dublin
@@ -189,7 +189,7 @@ URL:https://weekendscout.app/e/columbus/christkindlmarkt-dublin/
 END:VEVENT
 BEGIN:VEVENT
 UID:columbus-christkindlmarkt-dublin-sat-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070922Z
 DTSTART:20261205T170000Z
 DTEND:20261206T020000Z
 SUMMARY:Christkindlmarkt Dublin
@@ -201,7 +201,7 @@ URL:https://weekendscout.app/e/columbus/christkindlmarkt-dublin/
 END:VEVENT
 BEGIN:VEVENT
 UID:columbus-christkindlmarkt-dublin-sun-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070922Z
 DTSTART:20261206T170000Z
 DTEND:20261207T010000Z
 SUMMARY:Christkindlmarkt Dublin
@@ -213,7 +213,7 @@ URL:https://weekendscout.app/e/columbus/christkindlmarkt-dublin/
 END:VEVENT
 BEGIN:VEVENT
 UID:columbus-german-village-village-lights-sun-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070922Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT
@@ -226,7 +226,7 @@ URL:https://weekendscout.app/e/columbus/german-village-village-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:columbus-john-morgan-funny-bone-fri-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070922Z
 DTSTART:20261205T000000Z
 DTEND:20261205T020000Z
 SUMMARY:John Morgan
@@ -239,7 +239,7 @@ URL:https://weekendscout.app/e/columbus/john-morgan-funny-bone/
 END:VEVENT
 BEGIN:VEVENT
 UID:columbus-john-morgan-funny-bone-sat-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070922Z
 DTSTART:20261205T233000Z
 DTEND:20261206T013000Z
 SUMMARY:John Morgan
@@ -252,7 +252,7 @@ URL:https://weekendscout.app/e/columbus/john-morgan-funny-bone/
 END:VEVENT
 BEGIN:VEVENT
 UID:columbus-john-morgan-funny-bone-sat-1@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070922Z
 DTSTART:20261206T021500Z
 DTEND:20261206T041500Z
 SUMMARY:John Morgan
@@ -265,7 +265,7 @@ URL:https://weekendscout.app/e/columbus/john-morgan-funny-bone/
 END:VEVENT
 BEGIN:VEVENT
 UID:columbus-tina-friml-funny-bone-sun-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070922Z
 DTSTART:20261206T230000Z
 DTEND:20261207T010000Z
 SUMMARY:Tina Friml
@@ -278,7 +278,7 @@ URL:https://weekendscout.app/e/columbus/tina-friml-funny-bone/
 END:VEVENT
 BEGIN:VEVENT
 UID:columbus-ohio-state-mbb-vs-maryland-sun-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070922Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT

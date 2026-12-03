@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:peoria-luthy-lights-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261204T230000Z
 DTEND:20261205T030000Z
 SUMMARY:Luthy Lights
@@ -22,7 +22,7 @@ URL:https://weekendscout.app/e/peoria/luthy-lights-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:peoria-luthy-lights-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261205T230000Z
 DTEND:20261206T030000Z
 SUMMARY:Luthy Lights
@@ -35,7 +35,7 @@ URL:https://weekendscout.app/e/peoria/luthy-lights-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:peoria-luthy-lights-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261206T230000Z
 DTEND:20261207T020000Z
 SUMMARY:Luthy Lights
@@ -48,7 +48,7 @@ URL:https://weekendscout.app/e/peoria/luthy-lights-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:peoria-central-illinois-ballet-nutcracker-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261205T010000Z
 DTEND:20261205T030000Z
 SUMMARY:The Nutcracker
@@ -61,7 +61,7 @@ URL:https://weekendscout.app/e/peoria/central-illinois-ballet-nutcracker-2026-12
 END:VEVENT
 BEGIN:VEVENT
 UID:peoria-central-illinois-ballet-nutcracker-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261205T200000Z
 DTEND:20261205T220000Z
 SUMMARY:The Nutcracker
@@ -74,7 +74,7 @@ URL:https://weekendscout.app/e/peoria/central-illinois-ballet-nutcracker-2026-12
 END:VEVENT
 BEGIN:VEVENT
 UID:peoria-central-illinois-ballet-nutcracker-2026-12-sat-1@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261206T010000Z
 DTEND:20261206T030000Z
 SUMMARY:The Nutcracker
@@ -87,7 +87,7 @@ URL:https://weekendscout.app/e/peoria/central-illinois-ballet-nutcracker-2026-12
 END:VEVENT
 BEGIN:VEVENT
 UID:peoria-central-illinois-ballet-nutcracker-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261206T200000Z
 DTEND:20261206T220000Z
 SUMMARY:The Nutcracker
@@ -100,7 +100,7 @@ URL:https://weekendscout.app/e/peoria/central-illinois-ballet-nutcracker-2026-12
 END:VEVENT
 BEGIN:VEVENT
 UID:peoria-outlander-in-concert-peoria-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261206T013000Z
 DTEND:20261206T033000Z
 SUMMARY:Outlander in Concert
@@ -113,7 +113,7 @@ URL:https://weekendscout.app/e/peoria/outlander-in-concert-peoria-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:peoria-peter-billingsley-christmas-story-peoria-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261207T003000Z
 DTEND:20261207T023000Z
 SUMMARY:An Evening With Peter Billingsley And A Christmas Story
@@ -127,7 +127,7 @@ URL:https://weekendscout.app/e/peoria/peter-billingsley-christmas-story-peoria-2
 END:VEVENT
 BEGIN:VEVENT
 UID:peoria-heath-thornton-juke-box-comedy-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261205T020000Z
 DTEND:20261205T040000Z
 SUMMARY:Heath Thornton and Friends!
@@ -140,7 +140,7 @@ URL:https://weekendscout.app/e/peoria/heath-thornton-juke-box-comedy-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:peoria-heath-thornton-juke-box-comedy-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261206T013000Z
 DTEND:20261206T033000Z
 SUMMARY:Heath Thornton and Friends!
@@ -153,7 +153,7 @@ URL:https://weekendscout.app/e/peoria/heath-thornton-juke-box-comedy-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:peoria-christmas-in-the-village-peoria-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 TRANSP:TRANSPARENT
@@ -168,7 +168,7 @@ URL:https://weekendscout.app/e/peoria/christmas-in-the-village-peoria-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:peoria-christmas-in-the-village-peoria-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 TRANSP:TRANSPARENT
@@ -183,7 +183,7 @@ URL:https://weekendscout.app/e/peoria/christmas-in-the-village-peoria-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:peoria-icc-velvet-voices-treble-choir-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261206T203000Z
 DTEND:20261206T223000Z
 SUMMARY:Velvet Voices Treble Choir Performance

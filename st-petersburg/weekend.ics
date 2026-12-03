@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:st-petersburg-state-champs-2026-12-05-sat-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261205T230000Z
 DTEND:20261206T010000Z
 SUMMARY:State Champs: 10 Years of Around the World and Back
@@ -21,7 +21,7 @@ URL:https://weekendscout.app/e/st-petersburg/state-champs-2026-12-05/
 END:VEVENT
 BEGIN:VEVENT
 UID:st-petersburg-trisha-paytas-2026-12-04-fri-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261205T003000Z
 DTEND:20261205T023000Z
 SUMMARY:Trisha Paytas Live
@@ -33,7 +33,7 @@ URL:https://weekendscout.app/e/st-petersburg/trisha-paytas-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
 UID:st-petersburg-snowfest-2026-12-05-sat-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261205T140000Z
 DTEND:20261205T190000Z
 SUMMARY:Snowfest
@@ -47,7 +47,7 @@ URL:https://weekendscout.app/e/st-petersburg/snowfest-2026-12-05/
 END:VEVENT
 BEGIN:VEVENT
 UID:st-petersburg-christmas-with-the-kranks-movie-2026-12-05-sat-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261205T233000Z
 DTEND:20261206T013000Z
 SUMMARY:Free outdoor movie: Christmas with the Kranks
@@ -60,7 +60,7 @@ URL:https://weekendscout.app/e/st-petersburg/christmas-with-the-kranks-movie-202
 END:VEVENT
 BEGIN:VEVENT
 UID:st-petersburg-saturday-morning-market-2026-12-05-sat-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261205T140000Z
 DTEND:20261205T190000Z
 SUMMARY:St. Pete Saturday Morning Market
@@ -74,7 +74,7 @@ URL:https://weekendscout.app/e/st-petersburg/saturday-morning-market-2026-12-05/
 END:VEVENT
 BEGIN:VEVENT
 UID:st-petersburg-deck-the-halls-holiday-market-2026-12-05-sat-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261205T160000Z
 DTEND:20261205T210000Z
 SUMMARY:Deck The Halls Holiday Market
@@ -88,7 +88,7 @@ URL:https://weekendscout.app/e/st-petersburg/deck-the-halls-holiday-market-2026-
 END:VEVENT
 BEGIN:VEVENT
 UID:st-petersburg-corey-ave-holiday-art-craft-festival-2026-12-05-sat-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261205T150000Z
 DTEND:20261205T220000Z
 SUMMARY:Corey Ave Holiday Art & Craft Festival
@@ -101,7 +101,7 @@ URL:https://weekendscout.app/e/st-petersburg/corey-ave-holiday-art-craft-festiva
 END:VEVENT
 BEGIN:VEVENT
 UID:st-petersburg-corey-ave-holiday-art-craft-festival-2026-12-05-sun-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261206T150000Z
 DTEND:20261206T220000Z
 SUMMARY:Corey Ave Holiday Art & Craft Festival
@@ -114,7 +114,7 @@ URL:https://weekendscout.app/e/st-petersburg/corey-ave-holiday-art-craft-festiva
 END:VEVENT
 BEGIN:VEVENT
 UID:st-petersburg-the-dali-museum-2026-12-04-fri-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261204T150000Z
 DTEND:20261204T230000Z
 SUMMARY:The Dalí Museum
@@ -127,7 +127,7 @@ URL:https://weekendscout.app/e/st-petersburg/the-dali-museum-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
 UID:st-petersburg-the-dali-museum-2026-12-04-sat-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261205T150000Z
 DTEND:20261205T230000Z
 SUMMARY:The Dalí Museum
@@ -140,7 +140,7 @@ URL:https://weekendscout.app/e/st-petersburg/the-dali-museum-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
 UID:st-petersburg-the-dali-museum-2026-12-04-sun-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261206T150000Z
 DTEND:20261206T230000Z
 SUMMARY:The Dalí Museum
@@ -153,7 +153,7 @@ URL:https://weekendscout.app/e/st-petersburg/the-dali-museum-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
 UID:st-petersburg-st-pete-pier-holiday-lights-2026-12-04-fri-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 TRANSP:TRANSPARENT
@@ -167,7 +167,7 @@ URL:https://weekendscout.app/e/st-petersburg/st-pete-pier-holiday-lights-2026-12
 END:VEVENT
 BEGIN:VEVENT
 UID:st-petersburg-st-pete-pier-holiday-lights-2026-12-04-sat-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 TRANSP:TRANSPARENT
@@ -181,7 +181,7 @@ URL:https://weekendscout.app/e/st-petersburg/st-pete-pier-holiday-lights-2026-12
 END:VEVENT
 BEGIN:VEVENT
 UID:st-petersburg-st-pete-pier-holiday-lights-2026-12-04-sun-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT

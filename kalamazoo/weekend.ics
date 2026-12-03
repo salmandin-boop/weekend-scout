@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:kalamazoo-wmu-hockey-miami-fri-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261205T000000Z
 DTEND:20261205T020000Z
 SUMMARY:Western Michigan Broncos vs. Miami RedHawks
@@ -21,7 +21,7 @@ URL:https://weekendscout.app/e/kalamazoo/wmu-hockey-miami-fri-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:kalamazoo-wmu-hockey-miami-teddy-bear-toss-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261205T230000Z
 DTEND:20261206T010000Z
 SUMMARY:Western Michigan Broncos vs. Miami RedHawks: Teddy Bear Toss
@@ -34,7 +34,7 @@ URL:https://weekendscout.app/e/kalamazoo/wmu-hockey-miami-teddy-bear-toss-2026-1
 END:VEVENT
 BEGIN:VEVENT
 UID:kalamazoo-come-from-away-farmers-alley-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261205T003000Z
 DTEND:20261205T023000Z
 SUMMARY:Come From Away
@@ -47,7 +47,7 @@ URL:https://weekendscout.app/e/kalamazoo/come-from-away-farmers-alley-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:kalamazoo-come-from-away-farmers-alley-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261205T190000Z
 DTEND:20261205T210000Z
 SUMMARY:Come From Away
@@ -60,7 +60,7 @@ URL:https://weekendscout.app/e/kalamazoo/come-from-away-farmers-alley-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:kalamazoo-come-from-away-farmers-alley-2026-12-sat-1@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261206T003000Z
 DTEND:20261206T023000Z
 SUMMARY:Come From Away
@@ -73,7 +73,7 @@ URL:https://weekendscout.app/e/kalamazoo/come-from-away-farmers-alley-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:kalamazoo-come-from-away-farmers-alley-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261206T190000Z
 DTEND:20261206T210000Z
 SUMMARY:Come From Away
@@ -86,7 +86,7 @@ URL:https://weekendscout.app/e/kalamazoo/come-from-away-farmers-alley-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:kalamazoo-gilmore-winter-wonderland-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261204T220000Z
 DTEND:20261205T020000Z
 SUMMARY:Winter Wonderland: A Holiday Lights Spectacular
@@ -100,7 +100,7 @@ URL:https://weekendscout.app/e/kalamazoo/gilmore-winter-wonderland-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:kalamazoo-gilmore-winter-wonderland-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261205T220000Z
 DTEND:20261206T020000Z
 SUMMARY:Winter Wonderland: A Holiday Lights Spectacular
@@ -114,7 +114,7 @@ URL:https://weekendscout.app/e/kalamazoo/gilmore-winter-wonderland-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:kalamazoo-gilmore-winter-wonderland-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261206T220000Z
 DTEND:20261207T020000Z
 SUMMARY:Winter Wonderland: A Holiday Lights Spectacular
@@ -128,7 +128,7 @@ URL:https://weekendscout.app/e/kalamazoo/gilmore-winter-wonderland-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:kalamazoo-kia-holiday-art-sale-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261204T210000Z
 DTEND:20261205T010000Z
 SUMMARY:Holiday Art Sale
@@ -142,7 +142,7 @@ URL:https://weekendscout.app/e/kalamazoo/kia-holiday-art-sale-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:kalamazoo-kia-holiday-art-sale-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261205T140000Z
 DTEND:20261205T200000Z
 SUMMARY:Holiday Art Sale
@@ -156,7 +156,7 @@ URL:https://weekendscout.app/e/kalamazoo/kia-holiday-art-sale-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:kalamazoo-wmu-dance-art-hop-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261204T230000Z
 DTEND:20261205T000000Z
 SUMMARY:WMU Dance at Art Hop
@@ -168,7 +168,7 @@ URL:https://weekendscout.app/e/kalamazoo/wmu-dance-art-hop-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:kalamazoo-knc-buy-local-art-gift-fair-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261205T140000Z
 DTEND:20261205T210000Z
 SUMMARY:Buy Local Art & Gift Fair
@@ -181,7 +181,7 @@ URL:https://weekendscout.app/e/kalamazoo/knc-buy-local-art-gift-fair-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:kalamazoo-kalamazoo-winter-farmers-market-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261205T130000Z
 DTEND:20261205T180000Z
 SUMMARY:Kalamazoo Winter Farmers Market

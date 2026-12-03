@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:omaha-zoolightful-2026-12-04-fri-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261205T000000Z
 DTEND:20261205T033000Z
 SUMMARY:Zoolightful
@@ -23,7 +23,7 @@ URL:https://weekendscout.app/e/omaha/zoolightful-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
 UID:omaha-zoolightful-2026-12-04-sat-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261206T000000Z
 DTEND:20261206T033000Z
 SUMMARY:Zoolightful
@@ -37,7 +37,7 @@ URL:https://weekendscout.app/e/omaha/zoolightful-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
 UID:omaha-zoolightful-2026-12-04-sun-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261207T000000Z
 DTEND:20261207T033000Z
 SUMMARY:Zoolightful
@@ -51,7 +51,7 @@ URL:https://weekendscout.app/e/omaha/zoolightful-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
 UID:omaha-christmas-at-union-station-2026-12-04-fri-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261204T180000Z
 DTEND:20261205T030000Z
 SUMMARY:Christmas at Union Station
@@ -64,7 +64,7 @@ URL:https://weekendscout.app/e/omaha/christmas-at-union-station-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
 UID:omaha-christmas-at-union-station-2026-12-04-sat-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261205T160000Z
 DTEND:20261205T220000Z
 SUMMARY:Christmas at Union Station
@@ -77,7 +77,7 @@ URL:https://weekendscout.app/e/omaha/christmas-at-union-station-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
 UID:omaha-christmas-at-union-station-2026-12-04-sun-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261206T170000Z
 DTEND:20261206T220000Z
 SUMMARY:Christmas at Union Station
@@ -90,7 +90,7 @@ URL:https://weekendscout.app/e/omaha/christmas-at-union-station-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
 UID:omaha-creighton-vs-nebraska-2026-12-05-sat-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261205T180000Z
 DTEND:20261205T200000Z
 SUMMARY:Creighton Men's Basketball vs. Nebraska
@@ -102,7 +102,7 @@ URL:https://weekendscout.app/e/omaha/creighton-vs-nebraska-2026-12-05/
 END:VEVENT
 BEGIN:VEVENT
 UID:omaha-josh-blue-funny-bone-2026-12-04-fri-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261205T010000Z
 DTEND:20261205T030000Z
 SUMMARY:Josh Blue
@@ -116,7 +116,7 @@ URL:https://weekendscout.app/e/omaha/josh-blue-funny-bone-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
 UID:omaha-josh-blue-funny-bone-2026-12-04-sat-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261206T031500Z
 DTEND:20261206T051500Z
 SUMMARY:Josh Blue
@@ -130,7 +130,7 @@ URL:https://weekendscout.app/e/omaha/josh-blue-funny-bone-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
 UID:omaha-omaha-lancers-2026-12-04-fri-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261205T010500Z
 DTEND:20261205T030500Z
 SUMMARY:Omaha Lancers Hockey
@@ -142,7 +142,7 @@ URL:https://weekendscout.app/e/omaha/omaha-lancers-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
 UID:omaha-omaha-lancers-2026-12-04-sat-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261206T000500Z
 DTEND:20261206T020500Z
 SUMMARY:Omaha Lancers Hockey
@@ -154,7 +154,7 @@ URL:https://weekendscout.app/e/omaha/omaha-lancers-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
 UID:omaha-american-midwest-ballet-nutcracker-2026-12-04-fri-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070923Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 TRANSP:TRANSPARENT
@@ -168,7 +168,7 @@ URL:https://weekendscout.app/e/omaha/american-midwest-ballet-nutcracker-2026-12-
 END:VEVENT
 BEGIN:VEVENT
 UID:omaha-american-midwest-ballet-nutcracker-2026-12-04-sat-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070923Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 TRANSP:TRANSPARENT
@@ -182,7 +182,7 @@ URL:https://weekendscout.app/e/omaha/american-midwest-ballet-nutcracker-2026-12-
 END:VEVENT
 BEGIN:VEVENT
 UID:omaha-american-midwest-ballet-nutcracker-2026-12-04-sun-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070923Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT
@@ -196,7 +196,7 @@ URL:https://weekendscout.app/e/omaha/american-midwest-ballet-nutcracker-2026-12-
 END:VEVENT
 BEGIN:VEVENT
 UID:omaha-a-christmas-carol-ocp-2026-12-04-fri-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070923Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 TRANSP:TRANSPARENT
@@ -210,7 +210,7 @@ URL:https://weekendscout.app/e/omaha/a-christmas-carol-ocp-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
 UID:omaha-a-christmas-carol-ocp-2026-12-04-sat-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070923Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 TRANSP:TRANSPARENT
@@ -224,7 +224,7 @@ URL:https://weekendscout.app/e/omaha/a-christmas-carol-ocp-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
 UID:omaha-a-christmas-carol-ocp-2026-12-04-sun-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070923Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT
@@ -238,7 +238,7 @@ URL:https://weekendscout.app/e/omaha/a-christmas-carol-ocp-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
 UID:omaha-a-charlie-brown-christmas-ocp-2026-12-04-fri-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070923Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 TRANSP:TRANSPARENT
@@ -252,7 +252,7 @@ URL:https://weekendscout.app/e/omaha/a-charlie-brown-christmas-ocp-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
 UID:omaha-a-charlie-brown-christmas-ocp-2026-12-04-sat-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070923Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 TRANSP:TRANSPARENT
@@ -266,7 +266,7 @@ URL:https://weekendscout.app/e/omaha/a-charlie-brown-christmas-ocp-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
 UID:omaha-a-charlie-brown-christmas-ocp-2026-12-04-sun-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070923Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT
@@ -280,7 +280,7 @@ URL:https://weekendscout.app/e/omaha/a-charlie-brown-christmas-ocp-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
 UID:omaha-joslyn-art-museum-2026-12-04-fri-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261204T160000Z
 DTEND:20261204T220000Z
 SUMMARY:Joslyn Art Museum
@@ -293,7 +293,7 @@ URL:https://weekendscout.app/e/omaha/joslyn-art-museum-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
 UID:omaha-joslyn-art-museum-2026-12-04-sat-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261205T160000Z
 DTEND:20261205T220000Z
 SUMMARY:Joslyn Art Museum
@@ -306,7 +306,7 @@ URL:https://weekendscout.app/e/omaha/joslyn-art-museum-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
 UID:omaha-joslyn-art-museum-2026-12-04-sun-0@weekendscout.app
-DTSTAMP:20261203T064518Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261206T160000Z
 DTEND:20261206T220000Z
 SUMMARY:Joslyn Art Museum

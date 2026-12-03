@@ -8,124 +8,219 @@ X-WR-CALDESC:Hand-checked weekend picks in Davenport, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:davenport-winter-lights-qcbc-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T064519Z
-DTSTART:20261127T230000Z
-DTEND:20261128T030000Z
+UID:davenport-disney-on-ice-magic-in-the-stars-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T070923Z
+DTSTART:20261205T010000Z
+DTEND:20261205T030000Z
+SUMMARY:Disney On Ice presents Magic in the Stars
+LOCATION:Vibrant Arena at The MARK\, 1201 River Dr\, Moline\, IL 61265
+DESCRIPTION:Disney characters skate across the ice in this touring family 
+ show\, with seven performances across the weekend. Magical Pass pre-show a
+ ccess starts an hour before each show. Tickets. Details: https://weekendsc
+ out.app/e/davenport/disney-on-ice-magic-in-the-stars-2026-12/
+URL:https://weekendscout.app/e/davenport/disney-on-ice-magic-in-the-stars-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:davenport-disney-on-ice-magic-in-the-stars-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T070923Z
+DTSTART:20261205T170000Z
+DTEND:20261205T190000Z
+SUMMARY:Disney On Ice presents Magic in the Stars
+LOCATION:Vibrant Arena at The MARK\, 1201 River Dr\, Moline\, IL 61265
+DESCRIPTION:Disney characters skate across the ice in this touring family 
+ show\, with seven performances across the weekend. Magical Pass pre-show a
+ ccess starts an hour before each show. Tickets. Details: https://weekendsc
+ out.app/e/davenport/disney-on-ice-magic-in-the-stars-2026-12/
+URL:https://weekendscout.app/e/davenport/disney-on-ice-magic-in-the-stars-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:davenport-disney-on-ice-magic-in-the-stars-2026-12-sat-1@weekendscout.app
+DTSTAMP:20261203T070923Z
+DTSTART:20261205T210000Z
+DTEND:20261205T230000Z
+SUMMARY:Disney On Ice presents Magic in the Stars
+LOCATION:Vibrant Arena at The MARK\, 1201 River Dr\, Moline\, IL 61265
+DESCRIPTION:Disney characters skate across the ice in this touring family 
+ show\, with seven performances across the weekend. Magical Pass pre-show a
+ ccess starts an hour before each show. Tickets. Details: https://weekendsc
+ out.app/e/davenport/disney-on-ice-magic-in-the-stars-2026-12/
+URL:https://weekendscout.app/e/davenport/disney-on-ice-magic-in-the-stars-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:davenport-disney-on-ice-magic-in-the-stars-2026-12-sat-2@weekendscout.app
+DTSTAMP:20261203T070923Z
+DTSTART:20261206T010000Z
+DTEND:20261206T030000Z
+SUMMARY:Disney On Ice presents Magic in the Stars
+LOCATION:Vibrant Arena at The MARK\, 1201 River Dr\, Moline\, IL 61265
+DESCRIPTION:Disney characters skate across the ice in this touring family 
+ show\, with seven performances across the weekend. Magical Pass pre-show a
+ ccess starts an hour before each show. Tickets. Details: https://weekendsc
+ out.app/e/davenport/disney-on-ice-magic-in-the-stars-2026-12/
+URL:https://weekendscout.app/e/davenport/disney-on-ice-magic-in-the-stars-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:davenport-disney-on-ice-magic-in-the-stars-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T070923Z
+DTSTART:20261206T170000Z
+DTEND:20261206T190000Z
+SUMMARY:Disney On Ice presents Magic in the Stars
+LOCATION:Vibrant Arena at The MARK\, 1201 River Dr\, Moline\, IL 61265
+DESCRIPTION:Disney characters skate across the ice in this touring family 
+ show\, with seven performances across the weekend. Magical Pass pre-show a
+ ccess starts an hour before each show. Tickets. Details: https://weekendsc
+ out.app/e/davenport/disney-on-ice-magic-in-the-stars-2026-12/
+URL:https://weekendscout.app/e/davenport/disney-on-ice-magic-in-the-stars-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:davenport-disney-on-ice-magic-in-the-stars-2026-12-sun-1@weekendscout.app
+DTSTAMP:20261203T070923Z
+DTSTART:20261206T210000Z
+DTEND:20261206T230000Z
+SUMMARY:Disney On Ice presents Magic in the Stars
+LOCATION:Vibrant Arena at The MARK\, 1201 River Dr\, Moline\, IL 61265
+DESCRIPTION:Disney characters skate across the ice in this touring family 
+ show\, with seven performances across the weekend. Magical Pass pre-show a
+ ccess starts an hour before each show. Tickets. Details: https://weekendsc
+ out.app/e/davenport/disney-on-ice-magic-in-the-stars-2026-12/
+URL:https://weekendscout.app/e/davenport/disney-on-ice-magic-in-the-stars-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:davenport-qcso-masterworks-iii-season-of-anticipation-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T070923Z
+DTSTART:20261206T013000Z
+DTEND:20261206T040000Z
+SUMMARY:Masterworks III: Season of Anticipation
+LOCATION:Adler Theatre\, 136 E 3rd St\, Davenport\, IA 52801
+DESCRIPTION:The Quad City Symphony Orchestra plays Vivaldi's Autumn\, Piaz
+ zolla's Primavera\, Stacy Garrop's Penelope Waits and Schubert's Great C M
+ ajor Symphony. Doors open at 6:30 PM\; the program repeats Sunday at 2 PM 
+ at the Bartlett Performing Arts Center in Moline. Tickets. Details: https:
+ //weekendscout.app/e/davenport/qcso-masterworks-iii-season-of-anticipation
+ -2026-12/
+URL:https://weekendscout.app/e/davenport/qcso-masterworks-iii-season-of-anticipation-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:davenport-behemoth-last-picture-house-qcso-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T070923Z
+DTSTART:20261207T010000Z
+DTEND:20261207T030000Z
+SUMMARY:BEHEMOTH! Presented at The Last Picture House
+LOCATION:The Last Picture House\, 325 E 2nd St\, Davenport\, IA 52801
+DESCRIPTION:A special screening of Tony Gilroy's new film BEHEMOTH!\, with
+  Pedro Pascal as a professional cellist. QCSO Maestro Mark Russell Smith o
+ pens with a solo cello piece and an introduction. Tickets. Details: https:
+ //weekendscout.app/e/davenport/behemoth-last-picture-house-qcso-2026-12/
+URL:https://weekendscout.app/e/davenport/behemoth-last-picture-house-qcso-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:davenport-winter-lights-qcbc-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T070923Z
+DTSTART:20261204T230000Z
+DTEND:20261205T030000Z
 SUMMARY:Winter Lights
 LOCATION:Quad City Botanical Center\, 2525 4th Ave\, Rock Island\, IL 6120
  1
-DESCRIPTION:The 10th season of the Botanical Center's holiday light walk t
- hrough its garden grounds. Last entry 8:30 PM\; Sunday night is Lights & L
- eashes\, when leashed dogs are welcome. $12 adults\, $8 ages 2–15. Detai
- ls: https://weekendscout.app/e/davenport/winter-lights-qcbc-2026-11/
-URL:https://weekendscout.app/e/davenport/winter-lights-qcbc-2026-11/
+DESCRIPTION:The Botanical Center's 10th-anniversary holiday light walk thr
+ ough its garden grounds\, open Wednesday to Sunday evenings through Dec 13
+ . Last entry 8:30 PM\; under 2 free. $12 adults\, $8 ages 2–15. Details:
+  https://weekendscout.app/e/davenport/winter-lights-qcbc-2026-12/
+URL:https://weekendscout.app/e/davenport/winter-lights-qcbc-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:davenport-winter-lights-qcbc-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T064519Z
-DTSTART:20261128T230000Z
-DTEND:20261129T030000Z
+UID:davenport-winter-lights-qcbc-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T070923Z
+DTSTART:20261205T230000Z
+DTEND:20261206T030000Z
 SUMMARY:Winter Lights
 LOCATION:Quad City Botanical Center\, 2525 4th Ave\, Rock Island\, IL 6120
  1
-DESCRIPTION:The 10th season of the Botanical Center's holiday light walk t
- hrough its garden grounds. Last entry 8:30 PM\; Sunday night is Lights & L
- eashes\, when leashed dogs are welcome. $12 adults\, $8 ages 2–15. Detai
- ls: https://weekendscout.app/e/davenport/winter-lights-qcbc-2026-11/
-URL:https://weekendscout.app/e/davenport/winter-lights-qcbc-2026-11/
+DESCRIPTION:The Botanical Center's 10th-anniversary holiday light walk thr
+ ough its garden grounds\, open Wednesday to Sunday evenings through Dec 13
+ . Last entry 8:30 PM\; under 2 free. $12 adults\, $8 ages 2–15. Details:
+  https://weekendscout.app/e/davenport/winter-lights-qcbc-2026-12/
+URL:https://weekendscout.app/e/davenport/winter-lights-qcbc-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:davenport-winter-lights-qcbc-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T064519Z
-DTSTART:20261129T230000Z
-DTEND:20261130T030000Z
+UID:davenport-winter-lights-qcbc-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T070923Z
+DTSTART:20261206T230000Z
+DTEND:20261207T030000Z
 SUMMARY:Winter Lights
 LOCATION:Quad City Botanical Center\, 2525 4th Ave\, Rock Island\, IL 6120
  1
-DESCRIPTION:The 10th season of the Botanical Center's holiday light walk t
- hrough its garden grounds. Last entry 8:30 PM\; Sunday night is Lights & L
- eashes\, when leashed dogs are welcome. $12 adults\, $8 ages 2–15. Detai
- ls: https://weekendscout.app/e/davenport/winter-lights-qcbc-2026-11/
-URL:https://weekendscout.app/e/davenport/winter-lights-qcbc-2026-11/
+DESCRIPTION:The Botanical Center's 10th-anniversary holiday light walk thr
+ ough its garden grounds\, open Wednesday to Sunday evenings through Dec 13
+ . Last entry 8:30 PM\; under 2 free. $12 adults\, $8 ages 2–15. Details:
+  https://weekendscout.app/e/davenport/winter-lights-qcbc-2026-12/
+URL:https://weekendscout.app/e/davenport/winter-lights-qcbc-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:davenport-festival-of-trees-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261203T064519Z
-DTSTART:20261127T150000Z
-DTEND:20261128T010000Z
-SUMMARY:Festival of Trees
-LOCATION:RiverCenter\, 136 E 3rd St\, Davenport\, IA 52801
-DESCRIPTION:Quad City Arts' big holiday fundraiser fills the RiverCenter w
- ith designer trees\, festive displays and visits with Santa. Check ticket 
- prices. Details: https://weekendscout.app/e/davenport/festival-of-trees-20
- 26-11/
-URL:https://weekendscout.app/e/davenport/festival-of-trees-2026-11/
+UID:davenport-vander-veer-poinsettia-lights-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261203T070923Z
+DTSTART:20261204T160000Z
+DTEND:20261204T220000Z
+SUMMARY:Poinsettia & Lights Display
+LOCATION:Vander Veer Botanical Park\, W Central Park Ave between Brady & H
+ arrison Sts\, Davenport\, IA 52803
+DESCRIPTION:A free self-guided holiday tour of poinsettias and lights thro
+ ugh the park and Conservatory. Open until 7 PM on Saturday\; kids under 16
+  need an adult. Free. Details: https://weekendscout.app/e/davenport/vander
+ -veer-poinsettia-lights-2026-12/
+URL:https://weekendscout.app/e/davenport/vander-veer-poinsettia-lights-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:davenport-festival-of-trees-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T064519Z
-DTSTART:20261128T150000Z
-DTEND:20261129T010000Z
-SUMMARY:Festival of Trees
-LOCATION:RiverCenter\, 136 E 3rd St\, Davenport\, IA 52801
-DESCRIPTION:Quad City Arts' big holiday fundraiser fills the RiverCenter w
- ith designer trees\, festive displays and visits with Santa. Check ticket 
- prices. Details: https://weekendscout.app/e/davenport/festival-of-trees-20
- 26-11/
-URL:https://weekendscout.app/e/davenport/festival-of-trees-2026-11/
+UID:davenport-vander-veer-poinsettia-lights-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T070923Z
+DTSTART:20261205T160000Z
+DTEND:20261206T010000Z
+SUMMARY:Poinsettia & Lights Display
+LOCATION:Vander Veer Botanical Park\, W Central Park Ave between Brady & H
+ arrison Sts\, Davenport\, IA 52803
+DESCRIPTION:A free self-guided holiday tour of poinsettias and lights thro
+ ugh the park and Conservatory. Open until 7 PM on Saturday\; kids under 16
+  need an adult. Free. Details: https://weekendscout.app/e/davenport/vander
+ -veer-poinsettia-lights-2026-12/
+URL:https://weekendscout.app/e/davenport/vander-veer-poinsettia-lights-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:davenport-downtown-davenport-cookie-crawl-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T064519Z
-DTSTART:20261128T170000Z
-DTEND:20261128T210000Z
-SUMMARY:Deck the Downtowns Cookie Crawl
-LOCATION:Downtown Davenport\, 325 E 2nd St\, Davenport\, IA 52801
-DESCRIPTION:Small Business Saturday stroll: free holiday cookies at 25+ do
- wntown shops\, plus a photo booth\, caricatures\, gift wrapping and live m
- usic. Turn in your challenge card at The Last Picture House for a gift-car
- d drawing. Free. Details: https://weekendscout.app/e/davenport/downtown-da
- venport-cookie-crawl-2026-11/
-URL:https://weekendscout.app/e/davenport/downtown-davenport-cookie-crawl-2026-11/
+UID:davenport-vander-veer-poinsettia-lights-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T070923Z
+DTSTART:20261206T160000Z
+DTEND:20261206T220000Z
+SUMMARY:Poinsettia & Lights Display
+LOCATION:Vander Veer Botanical Park\, W Central Park Ave between Brady & H
+ arrison Sts\, Davenport\, IA 52803
+DESCRIPTION:A free self-guided holiday tour of poinsettias and lights thro
+ ugh the park and Conservatory. Open until 7 PM on Saturday\; kids under 16
+  need an adult. Free. Details: https://weekendscout.app/e/davenport/vander
+ -veer-poinsettia-lights-2026-12/
+URL:https://weekendscout.app/e/davenport/vander-veer-poinsettia-lights-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:davenport-putnam-storytelling-drumming-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T064519Z
-DTSTART:20261128T200000Z
-DTEND:20261128T220000Z
-SUMMARY:Storytelling & Drumming
-LOCATION:Putnam Museum\, 1717 W 12th St\, Davenport\, IA 52804
-DESCRIPTION:Larry Lockwood of the Northern Cheyenne Nation shares Native A
- merican stories and drumming songs at the Putnam. Check ticket prices. Det
- ails: https://weekendscout.app/e/davenport/putnam-storytelling-drumming-20
- 26-11/
-URL:https://weekendscout.app/e/davenport/putnam-storytelling-drumming-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:davenport-freight-house-farmers-market-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261203T064519Z
-DTSTART:20261128T140000Z
-DTEND:20261128T200000Z
+UID:davenport-freight-house-farmers-market-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261203T070923Z
+DTSTART:20261205T140000Z
+DTEND:20261205T200000Z
 SUMMARY:Freight House Farmers Market
 LOCATION:Freight House Farmers Market\, 421 W River Dr\, Davenport\, IA 52
  801
 DESCRIPTION:The year-round indoor market in the riverfront Freight House\,
   with local growers\, bakers and makers. Free entry. Details: https://week
- endscout.app/e/davenport/freight-house-farmers-market-2026-11/
-URL:https://weekendscout.app/e/davenport/freight-house-farmers-market-2026-11/
+ endscout.app/e/davenport/freight-house-farmers-market-2026-12/
+URL:https://weekendscout.app/e/davenport/freight-house-farmers-market-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:davenport-freight-house-farmers-market-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261203T064519Z
-DTSTART:20261129T160000Z
-DTEND:20261129T200000Z
+UID:davenport-freight-house-farmers-market-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261203T070923Z
+DTSTART:20261206T160000Z
+DTEND:20261206T200000Z
 SUMMARY:Freight House Farmers Market
 LOCATION:Freight House Farmers Market\, 421 W River Dr\, Davenport\, IA 52
  801
 DESCRIPTION:The year-round indoor market in the riverfront Freight House\,
   with local growers\, bakers and makers. Free entry. Details: https://week
- endscout.app/e/davenport/freight-house-farmers-market-2026-11/
-URL:https://weekendscout.app/e/davenport/freight-house-farmers-market-2026-11/
+ endscout.app/e/davenport/freight-house-farmers-market-2026-12/
+URL:https://weekendscout.app/e/davenport/freight-house-farmers-market-2026-12/
 END:VEVENT
 END:VCALENDAR

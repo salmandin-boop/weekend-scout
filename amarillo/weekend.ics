@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:amarillo-center-city-electric-light-parade-2026-12-04-fri-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261205T000000Z
 DTEND:20261205T020000Z
 SUMMARY:Center City Electric Light Parade
@@ -23,7 +23,7 @@ URL:https://weekendscout.app/e/amarillo/center-city-electric-light-parade-2026-1
 END:VEVENT
 BEGIN:VEVENT
 UID:amarillo-civic-amarillo-holiday-market-2026-12-04-fri-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261204T190000Z
 DTEND:20261205T040000Z
 SUMMARY:Civic Amarillo Holiday Market
@@ -38,7 +38,7 @@ URL:https://weekendscout.app/e/amarillo/civic-amarillo-holiday-market-2026-12-04
 END:VEVENT
 BEGIN:VEVENT
 UID:amarillo-civic-amarillo-holiday-market-2026-12-04-sat-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261205T190000Z
 DTEND:20261206T040000Z
 SUMMARY:Civic Amarillo Holiday Market
@@ -53,7 +53,7 @@ URL:https://weekendscout.app/e/amarillo/civic-amarillo-holiday-market-2026-12-04
 END:VEVENT
 BEGIN:VEVENT
 UID:amarillo-civic-amarillo-holiday-market-2026-12-04-sun-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261206T190000Z
 DTEND:20261207T020000Z
 SUMMARY:Civic Amarillo Holiday Market
@@ -68,7 +68,7 @@ URL:https://weekendscout.app/e/amarillo/civic-amarillo-holiday-market-2026-12-04
 END:VEVENT
 BEGIN:VEVENT
 UID:amarillo-nutcracker-amarillo-dreamin-2026-12-05-sat-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 TRANSP:TRANSPARENT
@@ -83,7 +83,7 @@ URL:https://weekendscout.app/e/amarillo/nutcracker-amarillo-dreamin-2026-12-05/
 END:VEVENT
 BEGIN:VEVENT
 UID:amarillo-nutcracker-amarillo-dreamin-2026-12-05-sun-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT
@@ -98,7 +98,7 @@ URL:https://weekendscout.app/e/amarillo/nutcracker-amarillo-dreamin-2026-12-05/
 END:VEVENT
 BEGIN:VEVENT
 UID:amarillo-palo-duro-holiday-craft-workshop-2026-12-05-sat-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261205T190000Z
 DTEND:20261205T210000Z
 SUMMARY:Holiday Craft Workshop
@@ -112,7 +112,7 @@ URL:https://weekendscout.app/e/amarillo/palo-duro-holiday-craft-workshop-2026-12
 END:VEVENT
 BEGIN:VEVENT
 UID:amarillo-palo-duro-art-in-the-park-2026-12-05-sat-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART:20261205T190000Z
 DTEND:20261205T210000Z
 SUMMARY:Art in the Park!
@@ -126,7 +126,7 @@ URL:https://weekendscout.app/e/amarillo/palo-duro-art-in-the-park-2026-12-05/
 END:VEVENT
 BEGIN:VEVENT
 UID:amarillo-cadillac-ranch-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 TRANSP:TRANSPARENT
@@ -139,7 +139,7 @@ URL:https://weekendscout.app/e/amarillo/cadillac-ranch-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:amarillo-cadillac-ranch-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 TRANSP:TRANSPARENT
@@ -152,7 +152,7 @@ URL:https://weekendscout.app/e/amarillo/cadillac-ranch-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:amarillo-cadillac-ranch-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261203T064519Z
+DTSTAMP:20261203T070923Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT
