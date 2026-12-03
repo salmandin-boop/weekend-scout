@@ -1,0 +1,61 @@
+{
+ "city": "lexington",
+ "updated": "2026-12-02",
+ "source": "Dinner picks from OpenTable's best date-night restaurants in Lexington list (Dec 2026); evergreen picks from the venues' own sites",
+ "spots": [
+  {
+   "name": "Jeff Ruby's Steakhouse",
+   "kind": "dinner",
+   "cuisine": "Steakhouse",
+   "area": "Downtown",
+   "lat": 38.04571,
+   "lon": -84.498
+  },
+  {
+   "name": "Tony's of Lexington",
+   "kind": "dinner",
+   "cuisine": "Steakhouse & seafood",
+   "area": "Downtown",
+   "lat": 38.04972,
+   "lon": -84.50037
+  },
+  {
+   "name": "Coles 735 Main",
+   "kind": "dinner",
+   "cuisine": "Modern American",
+   "area": "East Main",
+   "lat": 38.03562,
+   "lon": -84.4844
+  },
+  {
+   "name": "Merrick Inn",
+   "kind": "dinner",
+   "cuisine": "Contemporary Southern",
+   "area": "Tates Creek",
+   "lat": 37.99186,
+   "lon": -84.49183
+  },
+  {
+   "name": "Kentucky Horse Park",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Iron Works Pike",
+   "lat": 38.1411,
+   "lon": -84.5133,
+   "price": "Tickets",
+   "blurb": "Working horse farm and equine theme park; winter hours are Friday to Sunday, 10 a.m. to 4 p.m.",
+   "blurbEs": "Granja de caballos en funcionamiento y parque temático ecuestre; en invierno abre de viernes a domingo, de 10 a. m. a 4 p. m."
+  },
+  {
+   "name": "The Arboretum, State Botanical Garden of Kentucky",
+   "kind": "always",
+   "cuisine": "",
+   "area": "UK campus",
+   "lat": 38.01411,
+   "lon": -84.50742,
+   "price": "Free",
+   "blurb": "Free gardens and walking paths, open daily from dawn to dusk",
+   "blurbEs": "Jardines y senderos gratis, abiertos todos los días del amanecer al anochecer"
+  }
+ ]
+}

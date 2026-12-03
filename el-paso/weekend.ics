@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:el-paso-winterfest-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261203T032552Z
+DTSTAMP:20261203T035310Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 TRANSP:TRANSPARENT
@@ -25,7 +25,7 @@ URL:https://weekendscout.app/e/el-paso/winterfest-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:el-paso-winterfest-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261203T032552Z
+DTSTAMP:20261203T035310Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 TRANSP:TRANSPARENT
@@ -41,7 +41,7 @@ URL:https://weekendscout.app/e/el-paso/winterfest-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:el-paso-winterfest-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261203T032552Z
+DTSTAMP:20261203T035310Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT
@@ -57,7 +57,7 @@ URL:https://weekendscout.app/e/el-paso/winterfest-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:el-paso-epso-christmas-on-broadway-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261203T032552Z
+DTSTAMP:20261203T035310Z
 DTSTART:20261205T023000Z
 DTEND:20261205T043000Z
 SUMMARY:EPSO: Christmas on Broadway
@@ -71,7 +71,7 @@ URL:https://weekendscout.app/e/el-paso/epso-christmas-on-broadway-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:el-paso-epso-christmas-on-broadway-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261203T032552Z
+DTSTAMP:20261203T035310Z
 DTSTART:20261206T023000Z
 DTEND:20261206T043000Z
 SUMMARY:EPSO: Christmas on Broadway
@@ -85,7 +85,7 @@ URL:https://weekendscout.app/e/el-paso/epso-christmas-on-broadway-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:el-paso-holiday-movies-plaza-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261203T032552Z
+DTSTAMP:20261203T035310Z
 DTSTART:20261206T220000Z
 DTEND:20261207T000000Z
 SUMMARY:Free Holiday Movies: It's a Wonderful Life & ELF
@@ -98,7 +98,7 @@ URL:https://weekendscout.app/e/el-paso/holiday-movies-plaza-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:el-paso-holiday-movies-plaza-2026-12-sun-1@weekendscout.app
-DTSTAMP:20261203T032552Z
+DTSTAMP:20261203T035310Z
 DTSTART:20261207T010000Z
 DTEND:20261207T030000Z
 SUMMARY:Free Holiday Movies: It's a Wonderful Life & ELF
@@ -111,7 +111,7 @@ URL:https://weekendscout.app/e/el-paso/holiday-movies-plaza-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:el-paso-code3-comedy-show-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261203T032552Z
+DTSTAMP:20261203T035310Z
 DTSTART:20261205T020000Z
 DTEND:20261205T040000Z
 SUMMARY:CODE3 Comedy Show
@@ -123,7 +123,7 @@ URL:https://weekendscout.app/e/el-paso/code3-comedy-show-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:el-paso-wraiths-ghost-tour-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261203T032552Z
+DTSTAMP:20261203T035310Z
 DTSTART:20261205T030000Z
 DTEND:20261205T040000Z
 SUMMARY:Wraiths of the West Texas Wind: El Paso Ghost Tour

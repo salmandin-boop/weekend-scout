@@ -1,0 +1,51 @@
+{
+ "city": "greensboro",
+ "updated": "2026-12-02",
+ "source": "Evergreen picks verified on official sites (Dec 2026); dinner, lunch and drinks spots still to be added",
+ "spots": [
+  {
+   "name": "Greensboro Science Center",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Lawndale",
+   "lat": 36.13,
+   "lon": -79.8338,
+   "price": "Tickets",
+   "blurb": "Science museum, aquarium and zoo, open 9 a.m. to 5 p.m. year-round, with the Winter Wonderlights walk after dark through Jan. 3.",
+   "blurbEs": "Museo de ciencias, acuario y zoológico, abierto de 9 a. m. a 5 p. m. todo el año, con el recorrido de luces Winter Wonderlights por la noche hasta el 3 de enero."
+  },
+  {
+   "name": "Weatherspoon Art Museum",
+   "kind": "always",
+   "cuisine": "",
+   "area": "UNCG",
+   "lat": 36.068,
+   "lon": -79.81,
+   "price": "Free",
+   "blurb": "UNC Greensboro's modern and contemporary art museum, with free admission and parking. Open Tuesday to Saturday.",
+   "blurbEs": "El museo de arte moderno y contemporáneo de UNC Greensboro, con entrada y estacionamiento gratis. Abre de martes a sábado."
+  },
+  {
+   "name": "LeBauer Park",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Downtown",
+   "lat": 36.074,
+   "lon": -79.7884,
+   "price": "Free",
+   "blurb": "Downtown's lively park next to the Tanger Center, home to the Winterfest outdoor ice rink through Jan. 31.",
+   "blurbEs": "El animado parque del centro junto al Tanger Center, donde está la pista de hielo al aire libre Winterfest hasta el 31 de enero."
+  },
+  {
+   "name": "Greensboro Farmers Curb Market",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Fisher Park",
+   "lat": 36.0785,
+   "lon": -79.7788,
+   "price": "Free",
+   "blurb": "Year-round Saturday morning market with local farmers, bakers and makers, 8 a.m. to noon.",
+   "blurbEs": "Mercado de los sábados por la mañana, abierto todo el año, con agricultores, panaderos y artesanos locales, de 8 a. m. al mediodía."
+  }
+ ]
+}

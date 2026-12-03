@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:hyannis-hyannis-sip-shop-sparkle-kickoff-2026-fri-0@weekendscout.app
-DTSTAMP:20261203T032552Z
+DTSTAMP:20261203T035310Z
 DTSTART:20261204T220000Z
 DTEND:20261205T010000Z
 SUMMARY:Sip\, Shop & Sparkle Holiday Kickoff
@@ -24,7 +24,7 @@ URL:https://weekendscout.app/e/hyannis/hyannis-sip-shop-sparkle-kickoff-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:hyannis-love-local-fest-holiday-edition-2026-sat-0@weekendscout.app
-DTSTAMP:20261203T032552Z
+DTSTAMP:20261203T035310Z
 DTSTART:20261205T160000Z
 DTEND:20261205T210000Z
 SUMMARY:Love Local Fest: Holiday Edition
@@ -38,7 +38,7 @@ URL:https://weekendscout.app/e/hyannis/love-local-fest-holiday-edition-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:hyannis-hyannis-holiday-main-street-stroll-2026-sat-0@weekendscout.app
-DTSTAMP:20261203T032552Z
+DTSTAMP:20261203T035310Z
 DTSTART:20261205T160000Z
 DTEND:20261205T200000Z
 SUMMARY:Hyannis Holiday Main Street Stroll
@@ -51,7 +51,7 @@ URL:https://weekendscout.app/e/hyannis/hyannis-holiday-main-street-stroll-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:hyannis-hyannis-harbor-boat-parade-2026-sat-0@weekendscout.app
-DTSTAMP:20261203T032552Z
+DTSTAMP:20261203T035310Z
 DTSTART:20261205T210000Z
 DTEND:20261205T230000Z
 SUMMARY:Hyannis Harbor Boat Parade
@@ -65,7 +65,7 @@ URL:https://weekendscout.app/e/hyannis/hyannis-harbor-boat-parade-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:hyannis-spectacle-of-trees-jfk-hyannis-museum-2026-fri-0@weekendscout.app
-DTSTAMP:20261203T032552Z
+DTSTAMP:20261203T035310Z
 DTSTART:20261204T150000Z
 DTEND:20261204T230000Z
 SUMMARY:Spectacle of Trees
@@ -79,7 +79,7 @@ URL:https://weekendscout.app/e/hyannis/spectacle-of-trees-jfk-hyannis-museum-202
 END:VEVENT
 BEGIN:VEVENT
 UID:hyannis-spectacle-of-trees-jfk-hyannis-museum-2026-sat-0@weekendscout.app
-DTSTAMP:20261203T032552Z
+DTSTAMP:20261203T035310Z
 DTSTART:20261205T150000Z
 DTEND:20261205T230000Z
 SUMMARY:Spectacle of Trees
@@ -93,7 +93,7 @@ URL:https://weekendscout.app/e/hyannis/spectacle-of-trees-jfk-hyannis-museum-202
 END:VEVENT
 BEGIN:VEVENT
 UID:hyannis-spectacle-of-trees-jfk-hyannis-museum-2026-sun-0@weekendscout.app
-DTSTAMP:20261203T032552Z
+DTSTAMP:20261203T035310Z
 DTSTART:20261206T150000Z
 DTEND:20261206T230000Z
 SUMMARY:Spectacle of Trees
@@ -107,7 +107,7 @@ URL:https://weekendscout.app/e/hyannis/spectacle-of-trees-jfk-hyannis-museum-202
 END:VEVENT
 BEGIN:VEVENT
 UID:hyannis-cape-symphony-holiday-on-the-cape-2026-fri-0@weekendscout.app
-DTSTAMP:20261203T032552Z
+DTSTAMP:20261203T035310Z
 DTSTART:20261204T210000Z
 DTEND:20261204T230000Z
 SUMMARY:Cape Symphony: Holiday on the Cape
@@ -120,7 +120,7 @@ URL:https://weekendscout.app/e/hyannis/cape-symphony-holiday-on-the-cape-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:hyannis-cape-symphony-holiday-on-the-cape-2026-fri-1@weekendscout.app
-DTSTAMP:20261203T032552Z
+DTSTAMP:20261203T035310Z
 DTSTART:20261205T010000Z
 DTEND:20261205T030000Z
 SUMMARY:Cape Symphony: Holiday on the Cape
@@ -133,7 +133,7 @@ URL:https://weekendscout.app/e/hyannis/cape-symphony-holiday-on-the-cape-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:hyannis-cape-symphony-holiday-on-the-cape-2026-sat-0@weekendscout.app
-DTSTAMP:20261203T032552Z
+DTSTAMP:20261203T035310Z
 DTSTART:20261205T200000Z
 DTEND:20261205T220000Z
 SUMMARY:Cape Symphony: Holiday on the Cape
@@ -146,7 +146,7 @@ URL:https://weekendscout.app/e/hyannis/cape-symphony-holiday-on-the-cape-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:hyannis-cape-symphony-holiday-on-the-cape-2026-sat-1@weekendscout.app
-DTSTAMP:20261203T032552Z
+DTSTAMP:20261203T035310Z
 DTSTART:20261206T003000Z
 DTEND:20261206T023000Z
 SUMMARY:Cape Symphony: Holiday on the Cape
@@ -159,7 +159,7 @@ URL:https://weekendscout.app/e/hyannis/cape-symphony-holiday-on-the-cape-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:hyannis-cape-symphony-holiday-on-the-cape-2026-sun-0@weekendscout.app
-DTSTAMP:20261203T032552Z
+DTSTAMP:20261203T035310Z
 DTSTART:20261206T180000Z
 DTEND:20261206T200000Z
 SUMMARY:Cape Symphony: Holiday on the Cape
@@ -172,7 +172,7 @@ URL:https://weekendscout.app/e/hyannis/cape-symphony-holiday-on-the-cape-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:hyannis-cape-symphony-holiday-on-the-cape-2026-sun-1@weekendscout.app
-DTSTAMP:20261203T032552Z
+DTSTAMP:20261203T035310Z
 DTSTART:20261206T220000Z
 DTEND:20261207T000000Z
 SUMMARY:Cape Symphony: Holiday on the Cape
@@ -185,7 +185,7 @@ URL:https://weekendscout.app/e/hyannis/cape-symphony-holiday-on-the-cape-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:hyannis-gardens-aglow-heritage-museums-2026-fri-0@weekendscout.app
-DTSTAMP:20261203T032552Z
+DTSTAMP:20261203T035310Z
 DTSTART:20261204T213000Z
 DTEND:20261205T013000Z
 SUMMARY:Gardens Aglow
@@ -200,7 +200,7 @@ URL:https://weekendscout.app/e/hyannis/gardens-aglow-heritage-museums-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:hyannis-gardens-aglow-heritage-museums-2026-sat-0@weekendscout.app
-DTSTAMP:20261203T032552Z
+DTSTAMP:20261203T035310Z
 DTSTART:20261205T213000Z
 DTEND:20261206T013000Z
 SUMMARY:Gardens Aglow
@@ -215,7 +215,7 @@ URL:https://weekendscout.app/e/hyannis/gardens-aglow-heritage-museums-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:hyannis-gardens-aglow-heritage-museums-2026-sun-0@weekendscout.app
-DTSTAMP:20261203T032552Z
+DTSTAMP:20261203T035310Z
 DTSTART:20261206T213000Z
 DTEND:20261207T013000Z
 SUMMARY:Gardens Aglow
@@ -230,7 +230,7 @@ URL:https://weekendscout.app/e/hyannis/gardens-aglow-heritage-museums-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:hyannis-disneys-frozen-cape-cod-theatre-company-2026-fri-0@weekendscout.app
-DTSTAMP:20261203T032552Z
+DTSTAMP:20261203T035310Z
 DTSTART:20261205T000000Z
 DTEND:20261205T020000Z
 SUMMARY:Disney's Frozen
@@ -244,7 +244,7 @@ URL:https://weekendscout.app/e/hyannis/disneys-frozen-cape-cod-theatre-company-2
 END:VEVENT
 BEGIN:VEVENT
 UID:hyannis-disneys-frozen-cape-cod-theatre-company-2026-sat-0@weekendscout.app
-DTSTAMP:20261203T032552Z
+DTSTAMP:20261203T035310Z
 DTSTART:20261205T190000Z
 DTEND:20261205T210000Z
 SUMMARY:Disney's Frozen
@@ -258,7 +258,7 @@ URL:https://weekendscout.app/e/hyannis/disneys-frozen-cape-cod-theatre-company-2
 END:VEVENT
 BEGIN:VEVENT
 UID:hyannis-disneys-frozen-cape-cod-theatre-company-2026-sun-0@weekendscout.app
-DTSTAMP:20261203T032552Z
+DTSTAMP:20261203T035310Z
 DTSTART:20261206T190000Z
 DTEND:20261206T210000Z
 SUMMARY:Disney's Frozen
@@ -272,7 +272,7 @@ URL:https://weekendscout.app/e/hyannis/disneys-frozen-cape-cod-theatre-company-2
 END:VEVENT
 BEGIN:VEVENT
 UID:hyannis-falmouth-holiday-stroll-tree-lighting-2026-sat-0@weekendscout.app
-DTSTAMP:20261203T032552Z
+DTSTAMP:20261203T035310Z
 DTSTART:20261205T210000Z
 DTEND:20261206T010000Z
 SUMMARY:Falmouth Holiday Stroll & Tree Lighting

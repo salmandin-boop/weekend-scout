@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:richmond-dominion-energy-christmas-parade-sat-0@weekendscout.app
-DTSTAMP:20261203T032552Z
+DTSTAMP:20261203T035309Z
 DTSTART:20261205T150000Z
 DTEND:20261205T170000Z
 SUMMARY:Dominion Energy Christmas Parade
@@ -24,7 +24,7 @@ URL:https://weekendscout.app/e/richmond/dominion-energy-christmas-parade/
 END:VEVENT
 BEGIN:VEVENT
 UID:richmond-richmond-ballet-nutcracker-sat-0@weekendscout.app
-DTSTAMP:20261203T032552Z
+DTSTAMP:20261203T035309Z
 DTSTART:20261205T190000Z
 DTEND:20261205T210000Z
 SUMMARY:Richmond Ballet: The Nutcracker
@@ -38,7 +38,7 @@ URL:https://weekendscout.app/e/richmond/richmond-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:richmond-richmond-ballet-nutcracker-sat-1@weekendscout.app
-DTSTAMP:20261203T032552Z
+DTSTAMP:20261203T035309Z
 DTSTART:20261206T000000Z
 DTEND:20261206T020000Z
 SUMMARY:Richmond Ballet: The Nutcracker
@@ -52,7 +52,7 @@ URL:https://weekendscout.app/e/richmond/richmond-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:richmond-richmond-ballet-nutcracker-sun-0@weekendscout.app
-DTSTAMP:20261203T032552Z
+DTSTAMP:20261203T035309Z
 DTSTART:20261206T180000Z
 DTEND:20261206T200000Z
 SUMMARY:Richmond Ballet: The Nutcracker
@@ -66,7 +66,7 @@ URL:https://weekendscout.app/e/richmond/richmond-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:richmond-richmond-ballet-nutcracker-sun-1@weekendscout.app
-DTSTAMP:20261203T032552Z
+DTSTAMP:20261203T035309Z
 DTSTART:20261206T223000Z
 DTEND:20261207T003000Z
 SUMMARY:Richmond Ballet: The Nutcracker
@@ -80,7 +80,7 @@ URL:https://weekendscout.app/e/richmond/richmond-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:richmond-maymont-merry-market-sat-0@weekendscout.app
-DTSTAMP:20261203T032552Z
+DTSTAMP:20261203T035309Z
 DTSTART:20261205T170000Z
 DTEND:20261205T220000Z
 SUMMARY:Merry Market
@@ -94,7 +94,7 @@ URL:https://weekendscout.app/e/richmond/maymont-merry-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:richmond-maymont-merry-market-sun-0@weekendscout.app
-DTSTAMP:20261203T032552Z
+DTSTAMP:20261203T035309Z
 DTSTART:20261206T170000Z
 DTEND:20261206T220000Z
 SUMMARY:Merry Market
@@ -108,7 +108,7 @@ URL:https://weekendscout.app/e/richmond/maymont-merry-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:richmond-vcu-womens-basketball-charlotte-sun-0@weekendscout.app
-DTSTAMP:20261203T032552Z
+DTSTAMP:20261203T035309Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT
@@ -121,7 +121,7 @@ URL:https://weekendscout.app/e/richmond/vcu-womens-basketball-charlotte/
 END:VEVENT
 BEGIN:VEVENT
 UID:richmond-dale-jones-funny-bone-fri-0@weekendscout.app
-DTSTAMP:20261203T032552Z
+DTSTAMP:20261203T035309Z
 DTSTART:20261205T000000Z
 DTEND:20261205T020000Z
 SUMMARY:Dale Jones
@@ -134,7 +134,7 @@ URL:https://weekendscout.app/e/richmond/dale-jones-funny-bone/
 END:VEVENT
 BEGIN:VEVENT
 UID:richmond-dale-jones-funny-bone-fri-1@weekendscout.app
-DTSTAMP:20261203T032552Z
+DTSTAMP:20261203T035309Z
 DTSTART:20261205T024500Z
 DTEND:20261205T044500Z
 SUMMARY:Dale Jones
@@ -147,7 +147,7 @@ URL:https://weekendscout.app/e/richmond/dale-jones-funny-bone/
 END:VEVENT
 BEGIN:VEVENT
 UID:richmond-dale-jones-funny-bone-sat-0@weekendscout.app
-DTSTAMP:20261203T032552Z
+DTSTAMP:20261203T035309Z
 DTSTART:20261205T233000Z
 DTEND:20261206T013000Z
 SUMMARY:Dale Jones
@@ -160,7 +160,7 @@ URL:https://weekendscout.app/e/richmond/dale-jones-funny-bone/
 END:VEVENT
 BEGIN:VEVENT
 UID:richmond-dale-jones-funny-bone-sat-1@weekendscout.app
-DTSTAMP:20261203T032552Z
+DTSTAMP:20261203T035309Z
 DTSTART:20261206T021500Z
 DTEND:20261206T041500Z
 SUMMARY:Dale Jones
@@ -173,7 +173,7 @@ URL:https://weekendscout.app/e/richmond/dale-jones-funny-bone/
 END:VEVENT
 BEGIN:VEVENT
 UID:richmond-va-rep-christmas-carol-fri-0@weekendscout.app
-DTSTAMP:20261203T032552Z
+DTSTAMP:20261203T035309Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 TRANSP:TRANSPARENT
@@ -188,7 +188,7 @@ URL:https://weekendscout.app/e/richmond/va-rep-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:richmond-va-rep-christmas-carol-sat-0@weekendscout.app
-DTSTAMP:20261203T032552Z
+DTSTAMP:20261203T035309Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 TRANSP:TRANSPARENT
@@ -203,7 +203,7 @@ URL:https://weekendscout.app/e/richmond/va-rep-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:richmond-va-rep-christmas-carol-sun-0@weekendscout.app
-DTSTAMP:20261203T032552Z
+DTSTAMP:20261203T035309Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT
@@ -218,7 +218,7 @@ URL:https://weekendscout.app/e/richmond/va-rep-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:richmond-winterworld-carmax-park-fri-0@weekendscout.app
-DTSTAMP:20261203T032552Z
+DTSTAMP:20261203T035309Z
 DTSTART:20261204T230000Z
 DTEND:20261205T010000Z
 SUMMARY:WinterWorld at CarMax Park
@@ -233,7 +233,7 @@ URL:https://weekendscout.app/e/richmond/winterworld-carmax-park/
 END:VEVENT
 BEGIN:VEVENT
 UID:richmond-winterworld-carmax-park-sat-0@weekendscout.app
-DTSTAMP:20261203T032552Z
+DTSTAMP:20261203T035309Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 TRANSP:TRANSPARENT
@@ -249,7 +249,7 @@ URL:https://weekendscout.app/e/richmond/winterworld-carmax-park/
 END:VEVENT
 BEGIN:VEVENT
 UID:richmond-winterworld-carmax-park-sun-0@weekendscout.app
-DTSTAMP:20261203T032552Z
+DTSTAMP:20261203T035309Z
 DTSTART:20261206T230000Z
 DTEND:20261207T010000Z
 SUMMARY:WinterWorld at CarMax Park
@@ -264,7 +264,7 @@ URL:https://weekendscout.app/e/richmond/winterworld-carmax-park/
 END:VEVENT
 BEGIN:VEVENT
 UID:richmond-gardenfest-of-lights-lewis-ginter-fri-0@weekendscout.app
-DTSTAMP:20261203T032552Z
+DTSTAMP:20261203T035309Z
 DTSTART:20261204T210000Z
 DTEND:20261205T030000Z
 SUMMARY:Dominion Energy GardenFest of Lights
@@ -278,7 +278,7 @@ URL:https://weekendscout.app/e/richmond/gardenfest-of-lights-lewis-ginter/
 END:VEVENT
 BEGIN:VEVENT
 UID:richmond-gardenfest-of-lights-lewis-ginter-sat-0@weekendscout.app
-DTSTAMP:20261203T032552Z
+DTSTAMP:20261203T035309Z
 DTSTART:20261205T210000Z
 DTEND:20261206T030000Z
 SUMMARY:Dominion Energy GardenFest of Lights
@@ -292,7 +292,7 @@ URL:https://weekendscout.app/e/richmond/gardenfest-of-lights-lewis-ginter/
 END:VEVENT
 BEGIN:VEVENT
 UID:richmond-gardenfest-of-lights-lewis-ginter-sun-0@weekendscout.app
-DTSTAMP:20261203T032552Z
+DTSTAMP:20261203T035309Z
 DTSTART:20261206T210000Z
 DTEND:20261207T030000Z
 SUMMARY:Dominion Energy GardenFest of Lights
@@ -306,7 +306,7 @@ URL:https://weekendscout.app/e/richmond/gardenfest-of-lights-lewis-ginter/
 END:VEVENT
 BEGIN:VEVENT
 UID:richmond-light-up-the-tracks-ashland-fri-0@weekendscout.app
-DTSTAMP:20261203T032552Z
+DTSTAMP:20261203T035309Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 TRANSP:TRANSPARENT
@@ -320,7 +320,7 @@ URL:https://weekendscout.app/e/richmond/light-up-the-tracks-ashland/
 END:VEVENT
 BEGIN:VEVENT
 UID:richmond-light-up-the-tracks-ashland-sat-0@weekendscout.app
-DTSTAMP:20261203T032552Z
+DTSTAMP:20261203T035309Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 TRANSP:TRANSPARENT
@@ -334,7 +334,7 @@ URL:https://weekendscout.app/e/richmond/light-up-the-tracks-ashland/
 END:VEVENT
 BEGIN:VEVENT
 UID:richmond-light-up-the-tracks-ashland-sun-0@weekendscout.app
-DTSTAMP:20261203T032552Z
+DTSTAMP:20261203T035309Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT
