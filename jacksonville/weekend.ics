@@ -8,51 +8,79 @@ X-WR-CALDESC:Hand-checked weekend picks in Jacksonville, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:jacksonville-jax-holiday-river-fest-light-boat-parade-sat-0@weekendscout.app
-DTSTAMP:20261203T013719Z
-DTSTART:20261128T220000Z
-DTEND:20261129T020000Z
-SUMMARY:Jacksonville Holiday River Fest & Light Boat Parade
-LOCATION:Riverfront Plaza\, 2 W Independent Dr\, Jacksonville\, FL 32202
-DESCRIPTION:The City of Jacksonville's riverfront holiday night: the city 
- Christmas tree lighting at 6:15 p.m.\, the Light Boat Parade on the St. Jo
- hns River at 6:30 p.m.\, and fireworks around 8:30 p.m. Free. Details: htt
- ps://weekendscout.app/e/jacksonville/jax-holiday-river-fest-light-boat-par
- ade/
-URL:https://weekendscout.app/e/jacksonville/jax-holiday-river-fest-light-boat-parade/
+UID:jacksonville-icemen-solar-bears-wizard-night-fri-0@weekendscout.app
+DTSTAMP:20261203T020927Z
+DTSTART:20261205T000000Z
+DTEND:20261205T020000Z
+SUMMARY:Icemen vs. Orlando Solar Bears (Wizard Night)
+LOCATION:VyStar Veterans Memorial Arena\, 300 A Philip Randolph Blvd\, Jac
+ ksonville\, FL 32202
+DESCRIPTION:The Jacksonville Icemen host the Orlando Solar Bears in an ECH
+ L hockey game with a Wizard Night theme. Tickets. Details: https://weekend
+ scout.app/e/jacksonville/icemen-solar-bears-wizard-night/
+URL:https://weekendscout.app/e/jacksonville/icemen-solar-bears-wizard-night/
 END:VEVENT
 BEGIN:VEVENT
-UID:jacksonville-jaguars-titans-salute-to-service-sun-0@weekendscout.app
-DTSTAMP:20261203T013719Z
-DTSTART:20261129T180000Z
-DTEND:20261129T200000Z
-SUMMARY:Jaguars vs. Titans
-LOCATION:EverBank Stadium\, 1 EverBank Stadium Dr\, Jacksonville\, FL 3220
- 2
-DESCRIPTION:The Jaguars host division rival Tennessee in their Salute to S
- ervice game\, honoring active-duty service members and veterans. Tickets. 
- Details: https://weekendscout.app/e/jacksonville/jaguars-titans-salute-to-
- service/
-URL:https://weekendscout.app/e/jacksonville/jaguars-titans-salute-to-service/
+UID:jacksonville-icemen-stingrays-kids-takeover-sat-0@weekendscout.app
+DTSTAMP:20261203T020927Z
+DTSTART:20261206T000000Z
+DTEND:20261206T020000Z
+SUMMARY:Icemen vs. South Carolina Stingrays (Kids Takeover)
+LOCATION:VyStar Veterans Memorial Arena\, 300 A Philip Randolph Blvd\, Jac
+ ksonville\, FL 32202
+DESCRIPTION:The Icemen face the South Carolina Stingrays on Kids Takeover 
+ night\, a hockey game themed for young fans. Tickets. Details: https://wee
+ kendscout.app/e/jacksonville/icemen-stingrays-kids-takeover/
+URL:https://weekendscout.app/e/jacksonville/icemen-stingrays-kids-takeover/
 END:VEVENT
 BEGIN:VEVENT
-UID:jacksonville-hallmarkish-florida-theatre-fri-0@weekendscout.app
-DTSTAMP:20261203T013719Z
-DTSTART:20261128T010000Z
-DTEND:20261128T030000Z
-SUMMARY:Hallmark(ish): The Unofficial Parody Musical
+UID:jacksonville-very-shrimpy-christmas-sat-0@weekendscout.app
+DTSTAMP:20261203T020927Z
+DTSTART:20261205T210000Z
+DTEND:20261206T000000Z
+SUMMARY:A Very Shrimpy Christmas
+LOCATION:VyStar Ballpark\, 301 A Philip Randolph Blvd\, Jacksonville\, FL 
+ 32202
+DESCRIPTION:The Jumbo Shrimp's holiday party at the ballpark\, with free p
+ hotos with Santa\, cookie decorating\, a letters-to-Santa station and a Ch
+ ristmas movie on the video board at 5 p.m. Admission is $1 and parking in 
+ Lot P is free. $1 per person. Details: https://weekendscout.app/e/jacksonv
+ ille/very-shrimpy-christmas/
+URL:https://weekendscout.app/e/jacksonville/very-shrimpy-christmas/
+END:VEVENT
+BEGIN:VEVENT
+UID:jacksonville-cummer-holiday-market-dec-5-sat-0@weekendscout.app
+DTSTAMP:20261203T020927Z
+DTSTART:20261205T150000Z
+DTEND:20261205T210000Z
+SUMMARY:Holiday Market at the Cummer Museum
+LOCATION:Cummer Museum of Art & Gardens\, 829 Riverside Ave\, Jacksonville
+ \, FL 32204
+DESCRIPTION:The winter edition of the Cummer's open-air Front Lawn Market\
+ , with local artisans selling handcrafted holiday gifts. It falls on Free 
+ First Saturday\, so museum admission is free too. Free. Details: https://w
+ eekendscout.app/e/jacksonville/cummer-holiday-market-dec-5/
+URL:https://weekendscout.app/e/jacksonville/cummer-holiday-market-dec-5/
+END:VEVENT
+BEGIN:VEVENT
+UID:jacksonville-dave-koz-christmas-tour-2026-sun-0@weekendscout.app
+DTSTAMP:20261203T020927Z
+DTSTART:20261207T000000Z
+DTEND:20261207T020000Z
+SUMMARY:Dave Koz & Friends Christmas Tour 2026
 LOCATION:Florida Theatre\, 128 E Forsyth St\, Jacksonville\, FL 32202
-DESCRIPTION:A parody musical of holiday TV movies\, following an overworke
- d city executive who goes home to save Christmas. Doors open at 7 p.m. Tic
- kets. Details: https://weekendscout.app/e/jacksonville/hallmarkish-florida
- -theatre/
-URL:https://weekendscout.app/e/jacksonville/hallmarkish-florida-theatre/
+DESCRIPTION:The 29th annual Dave Koz & Friends Christmas Tour\, with saxop
+ honist Dave Koz\, Jonathan Butler and guests Haley Reinhart\, Dylan Chambe
+ rs and Erin Stevenson playing holiday classics and their own songs. Doors 
+ open at 6 p.m. Tickets. Details: https://weekendscout.app/e/jacksonville/d
+ ave-koz-christmas-tour-2026/
+URL:https://weekendscout.app/e/jacksonville/dave-koz-christmas-tour-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:jacksonville-deck-the-chairs-jax-beach-fri-0@weekendscout.app
-DTSTAMP:20261203T013719Z
-DTSTART:20261127T220000Z
-DTEND:20261128T000000Z
+DTSTAMP:20261203T020927Z
+DTSTART:20261204T220000Z
+DTEND:20261205T000000Z
 SUMMARY:Deck the Chairs
 LOCATION:Seawalk Pavilion\, 75 1st St N\, Jacksonville Beach\, FL 32250
 DESCRIPTION:Decorated lifeguard stands and holiday displays at the Jackson
@@ -63,9 +91,9 @@ URL:https://weekendscout.app/e/jacksonville/deck-the-chairs-jax-beach/
 END:VEVENT
 BEGIN:VEVENT
 UID:jacksonville-deck-the-chairs-jax-beach-sat-0@weekendscout.app
-DTSTAMP:20261203T013719Z
-DTSTART:20261128T220000Z
-DTEND:20261129T000000Z
+DTSTAMP:20261203T020927Z
+DTSTART:20261205T220000Z
+DTEND:20261206T000000Z
 SUMMARY:Deck the Chairs
 LOCATION:Seawalk Pavilion\, 75 1st St N\, Jacksonville Beach\, FL 32250
 DESCRIPTION:Decorated lifeguard stands and holiday displays at the Jackson
@@ -76,9 +104,9 @@ URL:https://weekendscout.app/e/jacksonville/deck-the-chairs-jax-beach/
 END:VEVENT
 BEGIN:VEVENT
 UID:jacksonville-deck-the-chairs-jax-beach-sun-0@weekendscout.app
-DTSTAMP:20261203T013719Z
-DTSTART:20261129T220000Z
-DTEND:20261130T000000Z
+DTSTAMP:20261203T020927Z
+DTSTART:20261206T220000Z
+DTEND:20261207T000000Z
 SUMMARY:Deck the Chairs
 LOCATION:Seawalk Pavilion\, 75 1st St N\, Jacksonville Beach\, FL 32250
 DESCRIPTION:Decorated lifeguard stands and holiday displays at the Jackson
@@ -89,37 +117,22 @@ URL:https://weekendscout.app/e/jacksonville/deck-the-chairs-jax-beach/
 END:VEVENT
 BEGIN:VEVENT
 UID:jacksonville-jax-beach-christmas-market-sun-0@weekendscout.app
-DTSTAMP:20261203T013719Z
-DTSTART:20261129T150000Z
-DTEND:20261129T220000Z
+DTSTAMP:20261203T020927Z
+DTSTART:20261206T150000Z
+DTEND:20261206T220000Z
 SUMMARY:Jacksonville Beach Christmas Market
 LOCATION:Jacksonville Beach oceanfront\, 11 1st St N\, Jacksonville Beach\
  , FL 32250
 DESCRIPTION:A Sunday holiday market next to the Deck the Chairs displays\,
-  with free admission. It opens for the season this Sunday and returns each
-  Sunday through Dec 27. Free. Details: https://weekendscout.app/e/jacksonv
- ille/jax-beach-christmas-market/
+  with free admission. It runs each Sunday through Dec 27. Free. Details: h
+ ttps://weekendscout.app/e/jacksonville/jax-beach-christmas-market/
 URL:https://weekendscout.app/e/jacksonville/jax-beach-christmas-market/
 END:VEVENT
 BEGIN:VEVENT
-UID:jacksonville-riverside-arts-market-nov-28-sat-0@weekendscout.app
-DTSTAMP:20261203T013719Z
-DTSTART:20261128T150000Z
-DTEND:20261128T200000Z
-SUMMARY:Riverside Arts Market
-LOCATION:Riverside Arts Market (under the Fuller Warren Bridge)\, 715 Rive
- rside Ave\, Jacksonville\, FL 32204
-DESCRIPTION:Jacksonville's weekly Saturday market under the Fuller Warren 
- Bridge\, with local art\, crafts\, jewelry\, baked goods and produce vendo
- rs. Rain or shine. Check details. Details: https://weekendscout.app/e/jack
- sonville/riverside-arts-market-nov-28/
-URL:https://weekendscout.app/e/jacksonville/riverside-arts-market-nov-28/
-END:VEVENT
-BEGIN:VEVENT
 UID:jacksonville-alhambra-christmas-carole-fri-0@weekendscout.app
-DTSTAMP:20261203T013719Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
+DTSTAMP:20261203T020927Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
 TRANSP:TRANSPARENT
 SUMMARY:Christmas Carole
 LOCATION:Alhambra Theatre & Dining\, 12000 Beach Blvd\, Jacksonville\, FL 
@@ -132,9 +145,9 @@ URL:https://weekendscout.app/e/jacksonville/alhambra-christmas-carole/
 END:VEVENT
 BEGIN:VEVENT
 UID:jacksonville-alhambra-christmas-carole-sat-0@weekendscout.app
-DTSTAMP:20261203T013719Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
+DTSTAMP:20261203T020927Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
 TRANSP:TRANSPARENT
 SUMMARY:Christmas Carole
 LOCATION:Alhambra Theatre & Dining\, 12000 Beach Blvd\, Jacksonville\, FL 
@@ -147,9 +160,9 @@ URL:https://weekendscout.app/e/jacksonville/alhambra-christmas-carole/
 END:VEVENT
 BEGIN:VEVENT
 UID:jacksonville-alhambra-christmas-carole-sun-0@weekendscout.app
-DTSTAMP:20261203T013719Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
+DTSTAMP:20261203T020927Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT
 SUMMARY:Christmas Carole
 LOCATION:Alhambra Theatre & Dining\, 12000 Beach Blvd\, Jacksonville\, FL 
@@ -159,33 +172,5 @@ DESCRIPTION:The Alhambra's holiday dinner-theater production\, with a meal
  or this weekend's performance times. Tickets. Details: https://weekendscou
  t.app/e/jacksonville/alhambra-christmas-carole/
 URL:https://weekendscout.app/e/jacksonville/alhambra-christmas-carole/
-END:VEVENT
-BEGIN:VEVENT
-UID:jacksonville-home-for-the-holidays-florida-theatre-sun-0@weekendscout.app
-DTSTAMP:20261203T013719Z
-DTSTART:20261130T000000Z
-DTEND:20261130T020000Z
-SUMMARY:Home for the Holidays: Sheena Easton\, All-4-One\, Ruben Studdard 
- & Lindsey Webster
-LOCATION:Florida Theatre\, 128 E Forsyth St\, Jacksonville\, FL 32202
-DESCRIPTION:Sheena Easton\, All-4-One\, Ruben Studdard and Lindsey Webster
-  share the Florida Theatre stage for a night of holiday favorites and thei
- r own hits. Doors open at 6 pm. Tickets. Details: https://weekendscout.app
- /e/jacksonville/home-for-the-holidays-florida-theatre/
-URL:https://weekendscout.app/e/jacksonville/home-for-the-holidays-florida-theatre/
-END:VEVENT
-BEGIN:VEVENT
-UID:jacksonville-american-aquarium-ponte-vedra-sun-0@weekendscout.app
-DTSTAMP:20261203T013719Z
-DTSTART:20261130T000000Z
-DTEND:20261130T020000Z
-SUMMARY:American Aquarium with special guest David Wimbish
-LOCATION:Ponte Vedra Concert Hall\, 1050 A1A North\, Ponte Vedra Beach\, F
- L 32082
-DESCRIPTION:Alt-country band American Aquarium plays Ponte Vedra Concert H
- all with special guest David Wimbish. Doors open at 5:30 pm\, with general
-  admission standing and reserved seats. From $40.15. Details: https://week
- endscout.app/e/jacksonville/american-aquarium-ponte-vedra/
-URL:https://weekendscout.app/e/jacksonville/american-aquarium-ponte-vedra/
 END:VEVENT
 END:VCALENDAR

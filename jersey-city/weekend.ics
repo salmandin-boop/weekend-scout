@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:jersey-city-lsc-santas-pajama-party-2026-fri-0@weekendscout.app
-DTSTAMP:20261203T013720Z
+DTSTAMP:20261203T020928Z
 DTSTART:20261204T223000Z
 DTEND:20261205T023000Z
 SUMMARY:Santa's Pajama Party at Winter Fest
@@ -23,7 +23,7 @@ URL:https://weekendscout.app/e/jersey-city/lsc-santas-pajama-party-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:jersey-city-lsc-santas-pajama-party-2026-sat-0@weekendscout.app
-DTSTAMP:20261203T013720Z
+DTSTAMP:20261203T020928Z
 DTSTART:20261205T223000Z
 DTEND:20261206T023000Z
 SUMMARY:Santa's Pajama Party at Winter Fest
@@ -37,7 +37,7 @@ URL:https://weekendscout.app/e/jersey-city/lsc-santas-pajama-party-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:jersey-city-candlelight-michael-jackson-jc-2026-12-04-fri-0@weekendscout.app
-DTSTAMP:20261203T013720Z
+DTSTAMP:20261203T020928Z
 DTSTART:20261204T233000Z
 DTEND:20261205T013000Z
 SUMMARY:Candlelight: Tribute to Michael Jackson
@@ -50,7 +50,7 @@ URL:https://weekendscout.app/e/jersey-city/candlelight-michael-jackson-jc-2026-1
 END:VEVENT
 BEGIN:VEVENT
 UID:jersey-city-jc-fridays-2026-12-04-fri-0@weekendscout.app
-DTSTAMP:20261203T013720Z
+DTSTAMP:20261203T020928Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 TRANSP:TRANSPARENT
@@ -64,7 +64,7 @@ URL:https://weekendscout.app/e/jersey-city/jc-fridays-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
 UID:jersey-city-hdsid-happy-holiday-market-2026-sat-0@weekendscout.app
-DTSTAMP:20261203T013720Z
+DTSTAMP:20261203T020928Z
 DTSTART:20261205T160000Z
 DTEND:20261205T230000Z
 SUMMARY:Happy Holiday Handmade Market
@@ -78,7 +78,7 @@ URL:https://weekendscout.app/e/jersey-city/hdsid-happy-holiday-market-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:jersey-city-hdsid-happy-holiday-market-2026-sun-0@weekendscout.app
-DTSTAMP:20261203T013720Z
+DTSTAMP:20261203T020928Z
 DTSTART:20261206T160000Z
 DTEND:20261206T230000Z
 SUMMARY:Happy Holiday Handmade Market
@@ -92,7 +92,7 @@ URL:https://weekendscout.app/e/jersey-city/hdsid-happy-holiday-market-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:jersey-city-saint-peters-sacred-heart-2026-12-06-sun-0@weekendscout.app
-DTSTAMP:20261203T013720Z
+DTSTAMP:20261203T020928Z
 DTSTART:20261206T190000Z
 DTEND:20261206T210000Z
 SUMMARY:Saint Peter's Peacocks vs. Sacred Heart
@@ -105,7 +105,7 @@ URL:https://weekendscout.app/e/jersey-city/saint-peters-sacred-heart-2026-12-06/
 END:VEVENT
 BEGIN:VEVENT
 UID:jersey-city-liberty-state-park-evergreen-fri-0@weekendscout.app
-DTSTAMP:20261203T013720Z
+DTSTAMP:20261203T020928Z
 DTSTART:20261204T110000Z
 DTEND:20261205T030000Z
 SUMMARY:Liberty State Park waterfront
@@ -118,7 +118,7 @@ URL:https://weekendscout.app/e/jersey-city/liberty-state-park-evergreen/
 END:VEVENT
 BEGIN:VEVENT
 UID:jersey-city-liberty-state-park-evergreen-sat-0@weekendscout.app
-DTSTAMP:20261203T013720Z
+DTSTAMP:20261203T020928Z
 DTSTART:20261205T110000Z
 DTEND:20261206T030000Z
 SUMMARY:Liberty State Park waterfront
@@ -131,7 +131,7 @@ URL:https://weekendscout.app/e/jersey-city/liberty-state-park-evergreen/
 END:VEVENT
 BEGIN:VEVENT
 UID:jersey-city-liberty-state-park-evergreen-sun-0@weekendscout.app
-DTSTAMP:20261203T013720Z
+DTSTAMP:20261203T020928Z
 DTSTART:20261206T110000Z
 DTEND:20261207T030000Z
 SUMMARY:Liberty State Park waterfront

@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:napa-napa-christmas-parade-2026-sat-0@weekendscout.app
-DTSTAMP:20261203T013720Z
+DTSTAMP:20261203T020928Z
 DTSTART:20261206T010000Z
 DTEND:20261206T030000Z
 SUMMARY:Downtown Napa Christmas Parade
@@ -21,7 +21,7 @@ URL:https://weekendscout.app/e/napa/napa-christmas-parade-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:napa-clinton-district-christmas-market-2026-fri-0@weekendscout.app
-DTSTAMP:20261203T013720Z
+DTSTAMP:20261203T020928Z
 DTSTART:20261205T000000Z
 DTEND:20261205T040000Z
 SUMMARY:4th Annual Clinton District Christmas Market
@@ -34,7 +34,7 @@ URL:https://weekendscout.app/e/napa/clinton-district-christmas-market-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:napa-bee-gees-tribute-napa-music-hall-2026-fri-0@weekendscout.app
-DTSTAMP:20261203T013720Z
+DTSTAMP:20261203T020928Z
 DTSTART:20261205T040000Z
 DTEND:20261205T060000Z
 SUMMARY:You Should Be Dancing – A Tribute to the Bee Gees
@@ -47,7 +47,7 @@ URL:https://weekendscout.app/e/napa/bee-gees-tribute-napa-music-hall-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:napa-gary-allan-uptown-napa-2026-sat-0@weekendscout.app
-DTSTAMP:20261203T013720Z
+DTSTAMP:20261203T020928Z
 DTSTART:20261206T040000Z
 DTEND:20261206T060000Z
 SUMMARY:Gary Allan
@@ -59,7 +59,7 @@ URL:https://weekendscout.app/e/napa/gary-allan-uptown-napa-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:napa-pablo-cruise-uptown-napa-2026-sun-0@weekendscout.app
-DTSTAMP:20261203T013720Z
+DTSTAMP:20261203T020928Z
 DTSTART:20261207T040000Z
 DTEND:20261207T060000Z
 SUMMARY:Pablo Cruise
@@ -71,7 +71,7 @@ URL:https://weekendscout.app/e/napa/pablo-cruise-uptown-napa-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:napa-winter-winederland-napa-2026-fri-0@weekendscout.app
-DTSTAMP:20261203T013720Z
+DTSTAMP:20261203T020928Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 TRANSP:TRANSPARENT
@@ -84,7 +84,7 @@ URL:https://weekendscout.app/e/napa/winter-winederland-napa-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:napa-winter-winederland-napa-2026-sat-0@weekendscout.app
-DTSTAMP:20261203T013720Z
+DTSTAMP:20261203T020928Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 TRANSP:TRANSPARENT
@@ -97,7 +97,7 @@ URL:https://weekendscout.app/e/napa/winter-winederland-napa-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:napa-winter-winederland-napa-2026-sun-0@weekendscout.app
-DTSTAMP:20261203T013720Z
+DTSTAMP:20261203T020928Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT
@@ -110,7 +110,7 @@ URL:https://weekendscout.app/e/napa/winter-winederland-napa-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:napa-holidays-in-yountville-2026-fri-0@weekendscout.app
-DTSTAMP:20261203T013720Z
+DTSTAMP:20261203T020928Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 TRANSP:TRANSPARENT
@@ -124,7 +124,7 @@ URL:https://weekendscout.app/e/napa/holidays-in-yountville-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:napa-holidays-in-yountville-2026-sat-0@weekendscout.app
-DTSTAMP:20261203T013720Z
+DTSTAMP:20261203T020928Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 TRANSP:TRANSPARENT
@@ -138,7 +138,7 @@ URL:https://weekendscout.app/e/napa/holidays-in-yountville-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:napa-holidays-in-yountville-2026-sun-0@weekendscout.app
-DTSTAMP:20261203T013720Z
+DTSTAMP:20261203T020928Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT
@@ -152,7 +152,7 @@ URL:https://weekendscout.app/e/napa/holidays-in-yountville-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:napa-oxbow-public-market-napa-fri-0@weekendscout.app
-DTSTAMP:20261203T013720Z
+DTSTAMP:20261203T020928Z
 DTSTART:20261204T153000Z
 DTEND:20261205T050000Z
 SUMMARY:Oxbow Public Market
@@ -164,7 +164,7 @@ URL:https://weekendscout.app/e/napa/oxbow-public-market-napa/
 END:VEVENT
 BEGIN:VEVENT
 UID:napa-oxbow-public-market-napa-sat-0@weekendscout.app
-DTSTAMP:20261203T013720Z
+DTSTAMP:20261203T020928Z
 DTSTART:20261205T153000Z
 DTEND:20261206T050000Z
 SUMMARY:Oxbow Public Market
@@ -176,7 +176,7 @@ URL:https://weekendscout.app/e/napa/oxbow-public-market-napa/
 END:VEVENT
 BEGIN:VEVENT
 UID:napa-oxbow-public-market-napa-sun-0@weekendscout.app
-DTSTAMP:20261203T013720Z
+DTSTAMP:20261203T020928Z
 DTSTART:20261206T153000Z
 DTEND:20261207T050000Z
 SUMMARY:Oxbow Public Market

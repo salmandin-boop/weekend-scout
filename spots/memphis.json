@@ -1,7 +1,7 @@
 {
   "city": "memphis",
-  "updated": "2026-11-24",
-  "source": "Dinner picks from the 2026 MICHELIN Guide American South (Memphis Bib Gourmand and Recommended list via Memphis Travel and tn.gov, Oct–Nov 2026), coordinates from their MICHELIN Guide pages; lunch and drinks picks from Memphis Travel listings and its cocktail guide plus I Love Memphis (Oct 2025), with coordinates from Memphis Travel map links or MICHELIN pages; sights' coordinates from Wikipedia (Peabody from Memphis Travel). Nov 2026.",
+  "updated": "2026-12-02",
+  "source": "Dinner picks from the 2026 MICHELIN Guide American South (Memphis Bib Gourmand and Recommended list via Memphis Travel and tn.gov, Oct–Nov 2026), coordinates from their MICHELIN Guide pages; lunch and drinks picks from Memphis Travel listings and its cocktail guide plus I Love Memphis (Oct 2025), with coordinates from Memphis Travel map links or MICHELIN pages; sights' coordinates from Wikipedia (Peabody from Memphis Travel). Nov 2026. Dec 2, 2026: added Central BBQ Midtown (Memphis Travel listing; reopened per Daily Memphian) and Delta's Kitchen and EP's Bar & Grill at The Guest House at Graceland (Memphis Travel hotel listing and the hotel's own site); coords from Memphis Travel map links.",
   "spots": [
     {
       "name": "National Civil Rights Museum",
@@ -140,6 +140,30 @@
       "area": "South Main",
       "lat": 35.13215,
       "lon": -90.05944
+    },
+    {
+      "name": "Central BBQ Midtown",
+      "kind": "lunch",
+      "cuisine": "Barbecue",
+      "area": "Midtown (Central Ave)",
+      "lat": 35.12569,
+      "lon": -89.98709
+    },
+    {
+      "name": "Delta's Kitchen",
+      "kind": "dinner",
+      "cuisine": "Southern",
+      "area": "Whitehaven (The Guest House at Graceland)",
+      "lat": 35.05,
+      "lon": -90.02347
+    },
+    {
+      "name": "EP's Bar & Grill",
+      "kind": "drinks",
+      "cuisine": "Bar & grill (The Guest House at Graceland)",
+      "area": "Whitehaven",
+      "lat": 35.05,
+      "lon": -90.02347
     }
   ]
 }

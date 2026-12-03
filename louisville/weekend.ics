@@ -8,342 +8,306 @@ X-WR-CALDESC:Hand-checked weekend picks in Louisville, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:louisville-lion-king-kentucky-center-fri-0@weekendscout.app
-DTSTAMP:20261203T013719Z
-DTSTART:20261128T000000Z
-DTEND:20261128T020000Z
-SUMMARY:Disney's The Lion King
-LOCATION:Whitney Hall\, The Kentucky Center\, 501 West Main Street\, Louis
- ville\, KY 40202
-DESCRIPTION:The touring Broadway musical plays its final weekend of the PN
- C Broadway in Louisville run. Recommended for ages 6 and up\; every guest 
- needs a ticket. Tickets. Details: https://weekendscout.app/e/louisville/li
- on-king-kentucky-center/
-URL:https://weekendscout.app/e/louisville/lion-king-kentucky-center/
-END:VEVENT
-BEGIN:VEVENT
-UID:louisville-lion-king-kentucky-center-sat-0@weekendscout.app
-DTSTAMP:20261203T013719Z
-DTSTART:20261128T190000Z
-DTEND:20261128T210000Z
-SUMMARY:Disney's The Lion King
-LOCATION:Whitney Hall\, The Kentucky Center\, 501 West Main Street\, Louis
- ville\, KY 40202
-DESCRIPTION:The touring Broadway musical plays its final weekend of the PN
- C Broadway in Louisville run. Recommended for ages 6 and up\; every guest 
- needs a ticket. Tickets. Details: https://weekendscout.app/e/louisville/li
- on-king-kentucky-center/
-URL:https://weekendscout.app/e/louisville/lion-king-kentucky-center/
-END:VEVENT
-BEGIN:VEVENT
-UID:louisville-lion-king-kentucky-center-sat-1@weekendscout.app
-DTSTAMP:20261203T013719Z
-DTSTART:20261129T003000Z
-DTEND:20261129T023000Z
-SUMMARY:Disney's The Lion King
-LOCATION:Whitney Hall\, The Kentucky Center\, 501 West Main Street\, Louis
- ville\, KY 40202
-DESCRIPTION:The touring Broadway musical plays its final weekend of the PN
- C Broadway in Louisville run. Recommended for ages 6 and up\; every guest 
- needs a ticket. Tickets. Details: https://weekendscout.app/e/louisville/li
- on-king-kentucky-center/
-URL:https://weekendscout.app/e/louisville/lion-king-kentucky-center/
-END:VEVENT
-BEGIN:VEVENT
-UID:louisville-lion-king-kentucky-center-sun-0@weekendscout.app
-DTSTAMP:20261203T013719Z
-DTSTART:20261129T180000Z
-DTEND:20261129T200000Z
-SUMMARY:Disney's The Lion King
-LOCATION:Whitney Hall\, The Kentucky Center\, 501 West Main Street\, Louis
- ville\, KY 40202
-DESCRIPTION:The touring Broadway musical plays its final weekend of the PN
- C Broadway in Louisville run. Recommended for ages 6 and up\; every guest 
- needs a ticket. Tickets. Details: https://weekendscout.app/e/louisville/li
- on-king-kentucky-center/
-URL:https://weekendscout.app/e/louisville/lion-king-kentucky-center/
-END:VEVENT
-BEGIN:VEVENT
-UID:louisville-lion-king-kentucky-center-sun-1@weekendscout.app
-DTSTAMP:20261203T013719Z
-DTSTART:20261129T233000Z
-DTEND:20261130T013000Z
-SUMMARY:Disney's The Lion King
-LOCATION:Whitney Hall\, The Kentucky Center\, 501 West Main Street\, Louis
- ville\, KY 40202
-DESCRIPTION:The touring Broadway musical plays its final weekend of the PN
- C Broadway in Louisville run. Recommended for ages 6 and up\; every guest 
- needs a ticket. Tickets. Details: https://weekendscout.app/e/louisville/li
- on-king-kentucky-center/
-URL:https://weekendscout.app/e/louisville/lion-king-kentucky-center/
-END:VEVENT
-BEGIN:VEVENT
-UID:louisville-jim-james-wowed-out-tour-sat-0@weekendscout.app
-DTSTAMP:20261203T013719Z
-DTSTART:20261129T010000Z
-DTEND:20261129T030000Z
-SUMMARY:Jim James (Solo Acoustic): Wowed Out Tour
-LOCATION:Brown Theatre\, 315 West Broadway\, Louisville\, KY 40202
-DESCRIPTION:Jim James plays a solo acoustic show at the Brown Theatre\, wi
- th Grace Rogers opening. Tickets. Details: https://weekendscout.app/e/loui
- sville/jim-james-wowed-out-tour/
-URL:https://weekendscout.app/e/louisville/jim-james-wowed-out-tour/
-END:VEVENT
-BEGIN:VEVENT
-UID:louisville-actors-theatre-a-christmas-carol-sat-0@weekendscout.app
-DTSTAMP:20261203T013719Z
-DTSTART:20261129T000000Z
-DTEND:20261129T020000Z
+UID:louisville-actors-theatre-a-christmas-carol-fri-0@weekendscout.app
+DTSTAMP:20261203T020927Z
+DTSTART:20261205T000000Z
+DTEND:20261205T020000Z
 SUMMARY:A Christmas Carol
 LOCATION:Actors Theatre of Louisville (Pamela Brown Auditorium)\, 316 West
   Main Street\, Louisville\, KY 40202
-DESCRIPTION:Actors Theatre's annual staging of the Dickens story opens Sat
- urday and runs through Dec 20. Kids 12 and under get 20% off. Tickets. Det
- ails: https://weekendscout.app/e/louisville/actors-theatre-a-christmas-car
- ol/
+DESCRIPTION:Actors Theatre's annual staging of the Dickens story\, recomme
+ nded for ages 6 and up. Sunday's matinee offers audio description and a se
+ nsory preview at 12:30 PM\; kids 12 and under get 20% off. Tickets. Detail
+ s: https://weekendscout.app/e/louisville/actors-theatre-a-christmas-carol/
+URL:https://weekendscout.app/e/louisville/actors-theatre-a-christmas-carol/
+END:VEVENT
+BEGIN:VEVENT
+UID:louisville-actors-theatre-a-christmas-carol-sat-0@weekendscout.app
+DTSTAMP:20261203T020927Z
+DTSTART:20261205T190000Z
+DTEND:20261205T210000Z
+SUMMARY:A Christmas Carol
+LOCATION:Actors Theatre of Louisville (Pamela Brown Auditorium)\, 316 West
+  Main Street\, Louisville\, KY 40202
+DESCRIPTION:Actors Theatre's annual staging of the Dickens story\, recomme
+ nded for ages 6 and up. Sunday's matinee offers audio description and a se
+ nsory preview at 12:30 PM\; kids 12 and under get 20% off. Tickets. Detail
+ s: https://weekendscout.app/e/louisville/actors-theatre-a-christmas-carol/
+URL:https://weekendscout.app/e/louisville/actors-theatre-a-christmas-carol/
+END:VEVENT
+BEGIN:VEVENT
+UID:louisville-actors-theatre-a-christmas-carol-sat-1@weekendscout.app
+DTSTAMP:20261203T020927Z
+DTSTART:20261206T000000Z
+DTEND:20261206T020000Z
+SUMMARY:A Christmas Carol
+LOCATION:Actors Theatre of Louisville (Pamela Brown Auditorium)\, 316 West
+  Main Street\, Louisville\, KY 40202
+DESCRIPTION:Actors Theatre's annual staging of the Dickens story\, recomme
+ nded for ages 6 and up. Sunday's matinee offers audio description and a se
+ nsory preview at 12:30 PM\; kids 12 and under get 20% off. Tickets. Detail
+ s: https://weekendscout.app/e/louisville/actors-theatre-a-christmas-carol/
 URL:https://weekendscout.app/e/louisville/actors-theatre-a-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:louisville-actors-theatre-a-christmas-carol-sun-0@weekendscout.app
-DTSTAMP:20261203T013719Z
-DTSTART:20261129T190000Z
-DTEND:20261129T210000Z
+DTSTAMP:20261203T020927Z
+DTSTART:20261206T190000Z
+DTEND:20261206T210000Z
 SUMMARY:A Christmas Carol
 LOCATION:Actors Theatre of Louisville (Pamela Brown Auditorium)\, 316 West
   Main Street\, Louisville\, KY 40202
-DESCRIPTION:Actors Theatre's annual staging of the Dickens story opens Sat
- urday and runs through Dec 20. Kids 12 and under get 20% off. Tickets. Det
- ails: https://weekendscout.app/e/louisville/actors-theatre-a-christmas-car
- ol/
+DESCRIPTION:Actors Theatre's annual staging of the Dickens story\, recomme
+ nded for ages 6 and up. Sunday's matinee offers audio description and a se
+ nsory preview at 12:30 PM\; kids 12 and under get 20% off. Tickets. Detail
+ s: https://weekendscout.app/e/louisville/actors-theatre-a-christmas-carol/
 URL:https://weekendscout.app/e/louisville/actors-theatre-a-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
-UID:louisville-uofl-womens-basketball-thanksgiving-fri-0@weekendscout.app
-DTSTAMP:20261203T013719Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
+UID:louisville-light-up-louisville-2026-sat-0@weekendscout.app
+DTSTAMP:20261203T020927Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
 TRANSP:TRANSPARENT
-SUMMARY:Louisville Women's Basketball vs. Akron and East Tennessee State
-LOCATION:KFC Yum! Center\, 1 Arena Plaza\, Louisville\, KY 40202
-DESCRIPTION:The Cardinals host Akron on Friday and East Tennessee State on
-  Sunday in non-conference games. Tip times were not posted on the announce
- ment. Tickets. Details: https://weekendscout.app/e/louisville/uofl-womens-
- basketball-thanksgiving/
-URL:https://weekendscout.app/e/louisville/uofl-womens-basketball-thanksgiving/
+SUMMARY:Light Up Louisville
+LOCATION:Jefferson St between 5th and 6th streets\, Jefferson St between 5
+ th and 6th streets\, Louisville\, KY 40202
+DESCRIPTION:Louisville's free downtown holiday kickoff on Jefferson Street
+ \, where the city welcomes Santa Claus. Check the Downtown Partnership's h
+ oliday page for the day's schedule. Free. Details: https://weekendscout.ap
+ p/e/louisville/light-up-louisville-2026/
+URL:https://weekendscout.app/e/louisville/light-up-louisville-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:louisville-uofl-womens-basketball-thanksgiving-sun-0@weekendscout.app
-DTSTAMP:20261203T013719Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-TRANSP:TRANSPARENT
-SUMMARY:Louisville Women's Basketball vs. Akron and East Tennessee State
+UID:louisville-big-jay-oakerson-louisville-comedy-club-fri-0@weekendscout.app
+DTSTAMP:20261203T020927Z
+DTSTART:20261205T000000Z
+DTEND:20261205T020000Z
+SUMMARY:Big Jay Oakerson
+LOCATION:Louisville Comedy Club\, 110 W Main St\, Louisville\, KY 40202
+DESCRIPTION:The New York stand-up and podcast host plays four shows over t
+ wo nights at the Louisville Comedy Club on Whiskey Row. Tickets. Details: 
+ https://weekendscout.app/e/louisville/big-jay-oakerson-louisville-comedy-c
+ lub/
+URL:https://weekendscout.app/e/louisville/big-jay-oakerson-louisville-comedy-club/
+END:VEVENT
+BEGIN:VEVENT
+UID:louisville-big-jay-oakerson-louisville-comedy-club-fri-1@weekendscout.app
+DTSTAMP:20261203T020927Z
+DTSTART:20261205T024500Z
+DTEND:20261205T044500Z
+SUMMARY:Big Jay Oakerson
+LOCATION:Louisville Comedy Club\, 110 W Main St\, Louisville\, KY 40202
+DESCRIPTION:The New York stand-up and podcast host plays four shows over t
+ wo nights at the Louisville Comedy Club on Whiskey Row. Tickets. Details: 
+ https://weekendscout.app/e/louisville/big-jay-oakerson-louisville-comedy-c
+ lub/
+URL:https://weekendscout.app/e/louisville/big-jay-oakerson-louisville-comedy-club/
+END:VEVENT
+BEGIN:VEVENT
+UID:louisville-big-jay-oakerson-louisville-comedy-club-sat-0@weekendscout.app
+DTSTAMP:20261203T020927Z
+DTSTART:20261205T230000Z
+DTEND:20261206T010000Z
+SUMMARY:Big Jay Oakerson
+LOCATION:Louisville Comedy Club\, 110 W Main St\, Louisville\, KY 40202
+DESCRIPTION:The New York stand-up and podcast host plays four shows over t
+ wo nights at the Louisville Comedy Club on Whiskey Row. Tickets. Details: 
+ https://weekendscout.app/e/louisville/big-jay-oakerson-louisville-comedy-c
+ lub/
+URL:https://weekendscout.app/e/louisville/big-jay-oakerson-louisville-comedy-club/
+END:VEVENT
+BEGIN:VEVENT
+UID:louisville-big-jay-oakerson-louisville-comedy-club-sat-1@weekendscout.app
+DTSTAMP:20261203T020927Z
+DTSTART:20261206T014500Z
+DTEND:20261206T034500Z
+SUMMARY:Big Jay Oakerson
+LOCATION:Louisville Comedy Club\, 110 W Main St\, Louisville\, KY 40202
+DESCRIPTION:The New York stand-up and podcast host plays four shows over t
+ wo nights at the Louisville Comedy Club on Whiskey Row. Tickets. Details: 
+ https://weekendscout.app/e/louisville/big-jay-oakerson-louisville-comedy-c
+ lub/
+URL:https://weekendscout.app/e/louisville/big-jay-oakerson-louisville-comedy-club/
+END:VEVENT
+BEGIN:VEVENT
+UID:louisville-hallmarkish-parody-musical-brown-theatre-sat-0@weekendscout.app
+DTSTAMP:20261203T020927Z
+DTSTART:20261206T010000Z
+DTEND:20261206T030000Z
+SUMMARY:The Unauthorized Hallmark(ish) Parody Musical
+LOCATION:Brown Theatre\, 315 West Broadway\, Louisville\, KY 40202
+DESCRIPTION:A one-night musical comedy spoofing made-for-TV holiday romanc
+ e movies\, at the Brown Theatre. Recommended for all ages. Tickets. Detail
+ s: https://weekendscout.app/e/louisville/hallmarkish-parody-musical-brown-
+ theatre/
+URL:https://weekendscout.app/e/louisville/hallmarkish-parody-musical-brown-theatre/
+END:VEVENT
+BEGIN:VEVENT
+UID:louisville-louisville-orchestra-messiah-ogle-fri-0@weekendscout.app
+DTSTAMP:20261203T020927Z
+DTSTART:20261205T003000Z
+DTEND:20261205T023000Z
+SUMMARY:Louisville Orchestra: Handel's Messiah
+LOCATION:Ogle Center at IU Southeast\, 4201 Grant Line Rd\, New Albany\, I
+ N 47150
+DESCRIPTION:The Louisville Orchestra performs Handel's Messiah across the 
+ river at IU Southeast's Ogle Center. A sing-along performance follows Satu
+ rday at 7:30 PM at St. Michael Catholic Church in eastern Louisville. Tick
+ ets. Details: https://weekendscout.app/e/louisville/louisville-orchestra-m
+ essiah-ogle/
+URL:https://weekendscout.app/e/louisville/louisville-orchestra-messiah-ogle/
+END:VEVENT
+BEGIN:VEVENT
+UID:louisville-uofl-womens-basketball-eku-sun-0@weekendscout.app
+DTSTAMP:20261203T020927Z
+DTSTART:20261206T210000Z
+DTEND:20261206T230000Z
+SUMMARY:Louisville Women's Basketball vs. Eastern Kentucky
 LOCATION:KFC Yum! Center\, 1 Arena Plaza\, Louisville\, KY 40202
-DESCRIPTION:The Cardinals host Akron on Friday and East Tennessee State on
-  Sunday in non-conference games. Tip times were not posted on the announce
- ment. Tickets. Details: https://weekendscout.app/e/louisville/uofl-womens-
- basketball-thanksgiving/
-URL:https://weekendscout.app/e/louisville/uofl-womens-basketball-thanksgiving/
+DESCRIPTION:The Cardinals host in-state rival Eastern Kentucky in a Sunday
+  afternoon non-conference game downtown. Tickets. Details: https://weekend
+ scout.app/e/louisville/uofl-womens-basketball-eku/
+URL:https://weekendscout.app/e/louisville/uofl-womens-basketball-eku/
 END:VEVENT
 BEGIN:VEVENT
 UID:louisville-gardens-aglimmer-fri-0@weekendscout.app
-DTSTAMP:20261203T013719Z
-DTSTART:20261127T224500Z
-DTEND:20261128T011500Z
+DTSTAMP:20261203T020927Z
+DTSTART:20261204T224500Z
+DTEND:20261205T011500Z
 SUMMARY:Gardens Aglimmer
 LOCATION:Waterfront Botanical Gardens\, 1435 Frankfort Ave\, Louisville\, 
  KY 40206
 DESCRIPTION:A self-guided evening walk through the botanical gardens lit f
- or the holidays\, opening Friday and running through Dec 30. Kids 2 and un
- der are free\; reservations are required. $17 adults\, $10 kids 3–12. De
- tails: https://weekendscout.app/e/louisville/gardens-aglimmer/
+ or the holidays\, running through Dec 30. Tickets carry a reserved entry t
+ ime\; kids 2 and under are free. $17 adults\, $10 kids 3–12. Details: ht
+ tps://weekendscout.app/e/louisville/gardens-aglimmer/
 URL:https://weekendscout.app/e/louisville/gardens-aglimmer/
 END:VEVENT
 BEGIN:VEVENT
 UID:louisville-gardens-aglimmer-sat-0@weekendscout.app
-DTSTAMP:20261203T013719Z
-DTSTART:20261128T224500Z
-DTEND:20261129T011500Z
+DTSTAMP:20261203T020927Z
+DTSTART:20261205T224500Z
+DTEND:20261206T011500Z
 SUMMARY:Gardens Aglimmer
 LOCATION:Waterfront Botanical Gardens\, 1435 Frankfort Ave\, Louisville\, 
  KY 40206
 DESCRIPTION:A self-guided evening walk through the botanical gardens lit f
- or the holidays\, opening Friday and running through Dec 30. Kids 2 and un
- der are free\; reservations are required. $17 adults\, $10 kids 3–12. De
- tails: https://weekendscout.app/e/louisville/gardens-aglimmer/
+ or the holidays\, running through Dec 30. Tickets carry a reserved entry t
+ ime\; kids 2 and under are free. $17 adults\, $10 kids 3–12. Details: ht
+ tps://weekendscout.app/e/louisville/gardens-aglimmer/
 URL:https://weekendscout.app/e/louisville/gardens-aglimmer/
 END:VEVENT
 BEGIN:VEVENT
 UID:louisville-gardens-aglimmer-sun-0@weekendscout.app
-DTSTAMP:20261203T013719Z
-DTSTART:20261129T224500Z
-DTEND:20261130T011500Z
+DTSTAMP:20261203T020927Z
+DTSTART:20261206T224500Z
+DTEND:20261207T011500Z
 SUMMARY:Gardens Aglimmer
 LOCATION:Waterfront Botanical Gardens\, 1435 Frankfort Ave\, Louisville\, 
  KY 40206
 DESCRIPTION:A self-guided evening walk through the botanical gardens lit f
- or the holidays\, opening Friday and running through Dec 30. Kids 2 and un
- der are free\; reservations are required. $17 adults\, $10 kids 3–12. De
- tails: https://weekendscout.app/e/louisville/gardens-aglimmer/
+ or the holidays\, running through Dec 30. Tickets carry a reserved entry t
+ ime\; kids 2 and under are free. $17 adults\, $10 kids 3–12. Details: ht
+ tps://weekendscout.app/e/louisville/gardens-aglimmer/
 URL:https://weekendscout.app/e/louisville/gardens-aglimmer/
 END:VEVENT
 BEGIN:VEVENT
 UID:louisville-yew-dell-yuletide-fri-0@weekendscout.app
-DTSTAMP:20261203T013719Z
-DTSTART:20261127T220000Z
-DTEND:20261128T000000Z
+DTSTAMP:20261203T020927Z
+DTSTART:20261204T220000Z
+DTEND:20261205T000000Z
 SUMMARY:Yuletide at Yew Dell
 LOCATION:Yew Dell Botanical Gardens\, 6220 Old Lagrange Rd\, Crestwood\, K
  Y 40014
 DESCRIPTION:Holiday light displays and a model train village at Yew Dell B
- otanical Gardens\, in timed evening blocks. This opening weekend's theme i
- s matching pajamas\; kids under 2 are free but need an advance ticket. Tic
- kets. Details: https://weekendscout.app/e/louisville/yew-dell-yuletide/
+ otanical Gardens\, in two timed evening blocks. Kids under 2 are free but 
+ need an advance ticket. Tickets. Details: https://weekendscout.app/e/louis
+ ville/yew-dell-yuletide/
 URL:https://weekendscout.app/e/louisville/yew-dell-yuletide/
 END:VEVENT
 BEGIN:VEVENT
 UID:louisville-yew-dell-yuletide-fri-1@weekendscout.app
-DTSTAMP:20261203T013719Z
-DTSTART:20261127T233000Z
-DTEND:20261128T013000Z
+DTSTAMP:20261203T020927Z
+DTSTART:20261204T233000Z
+DTEND:20261205T013000Z
 SUMMARY:Yuletide at Yew Dell
 LOCATION:Yew Dell Botanical Gardens\, 6220 Old Lagrange Rd\, Crestwood\, K
  Y 40014
 DESCRIPTION:Holiday light displays and a model train village at Yew Dell B
- otanical Gardens\, in timed evening blocks. This opening weekend's theme i
- s matching pajamas\; kids under 2 are free but need an advance ticket. Tic
- kets. Details: https://weekendscout.app/e/louisville/yew-dell-yuletide/
+ otanical Gardens\, in two timed evening blocks. Kids under 2 are free but 
+ need an advance ticket. Tickets. Details: https://weekendscout.app/e/louis
+ ville/yew-dell-yuletide/
 URL:https://weekendscout.app/e/louisville/yew-dell-yuletide/
 END:VEVENT
 BEGIN:VEVENT
 UID:louisville-yew-dell-yuletide-sat-0@weekendscout.app
-DTSTAMP:20261203T013719Z
-DTSTART:20261128T220000Z
-DTEND:20261129T000000Z
+DTSTAMP:20261203T020927Z
+DTSTART:20261205T220000Z
+DTEND:20261206T000000Z
 SUMMARY:Yuletide at Yew Dell
 LOCATION:Yew Dell Botanical Gardens\, 6220 Old Lagrange Rd\, Crestwood\, K
  Y 40014
 DESCRIPTION:Holiday light displays and a model train village at Yew Dell B
- otanical Gardens\, in timed evening blocks. This opening weekend's theme i
- s matching pajamas\; kids under 2 are free but need an advance ticket. Tic
- kets. Details: https://weekendscout.app/e/louisville/yew-dell-yuletide/
+ otanical Gardens\, in two timed evening blocks. Kids under 2 are free but 
+ need an advance ticket. Tickets. Details: https://weekendscout.app/e/louis
+ ville/yew-dell-yuletide/
 URL:https://weekendscout.app/e/louisville/yew-dell-yuletide/
 END:VEVENT
 BEGIN:VEVENT
 UID:louisville-yew-dell-yuletide-sat-1@weekendscout.app
-DTSTAMP:20261203T013719Z
-DTSTART:20261128T233000Z
-DTEND:20261129T013000Z
+DTSTAMP:20261203T020927Z
+DTSTART:20261205T233000Z
+DTEND:20261206T013000Z
 SUMMARY:Yuletide at Yew Dell
 LOCATION:Yew Dell Botanical Gardens\, 6220 Old Lagrange Rd\, Crestwood\, K
  Y 40014
 DESCRIPTION:Holiday light displays and a model train village at Yew Dell B
- otanical Gardens\, in timed evening blocks. This opening weekend's theme i
- s matching pajamas\; kids under 2 are free but need an advance ticket. Tic
- kets. Details: https://weekendscout.app/e/louisville/yew-dell-yuletide/
+ otanical Gardens\, in two timed evening blocks. Kids under 2 are free but 
+ need an advance ticket. Tickets. Details: https://weekendscout.app/e/louis
+ ville/yew-dell-yuletide/
 URL:https://weekendscout.app/e/louisville/yew-dell-yuletide/
 END:VEVENT
 BEGIN:VEVENT
-UID:louisville-paristown-fete-de-noel-fri-0@weekendscout.app
-DTSTAMP:20261203T013719Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-TRANSP:TRANSPARENT
-SUMMARY:Fête de Noël Winter Holiday Festival
-LOCATION:Paristown\, 731 Brent Street\, Louisville\, KY 40204
-DESCRIPTION:Paristown's holiday festival opens Friday with an outdoor ice 
- rink\, a holiday market\, Santa photos and trackless train rides\, running
-  through Jan 3. Entry is free\; skating sessions are ticketed separately. 
- Free (skating extra). Details: https://weekendscout.app/e/louisville/paris
- town-fete-de-noel/
-URL:https://weekendscout.app/e/louisville/paristown-fete-de-noel/
-END:VEVENT
-BEGIN:VEVENT
-UID:louisville-paristown-fete-de-noel-sat-0@weekendscout.app
-DTSTAMP:20261203T013719Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-TRANSP:TRANSPARENT
-SUMMARY:Fête de Noël Winter Holiday Festival
-LOCATION:Paristown\, 731 Brent Street\, Louisville\, KY 40204
-DESCRIPTION:Paristown's holiday festival opens Friday with an outdoor ice 
- rink\, a holiday market\, Santa photos and trackless train rides\, running
-  through Jan 3. Entry is free\; skating sessions are ticketed separately. 
- Free (skating extra). Details: https://weekendscout.app/e/louisville/paris
- town-fete-de-noel/
-URL:https://weekendscout.app/e/louisville/paristown-fete-de-noel/
-END:VEVENT
-BEGIN:VEVENT
-UID:louisville-paristown-fete-de-noel-sun-0@weekendscout.app
-DTSTAMP:20261203T013719Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-TRANSP:TRANSPARENT
-SUMMARY:Fête de Noël Winter Holiday Festival
-LOCATION:Paristown\, 731 Brent Street\, Louisville\, KY 40204
-DESCRIPTION:Paristown's holiday festival opens Friday with an outdoor ice 
- rink\, a holiday market\, Santa photos and trackless train rides\, running
-  through Jan 3. Entry is free\; skating sessions are ticketed separately. 
- Free (skating extra). Details: https://weekendscout.app/e/louisville/paris
- town-fete-de-noel/
-URL:https://weekendscout.app/e/louisville/paristown-fete-de-noel/
-END:VEVENT
-BEGIN:VEVENT
-UID:louisville-light-up-new-albany-sat-0@weekendscout.app
-DTSTAMP:20261203T013719Z
-DTSTART:20261128T220000Z
-DTEND:20261129T000000Z
-SUMMARY:Light Up New Albany
-LOCATION:Bicentennial Park\, Bicentennial Park\, New Albany\, IN 47150
-DESCRIPTION:New Albany's holiday kickoff across the river\, with crafts\, 
- cookies\, hot cocoa\, face painting\, a photo booth and visits with Santa.
-  Check details. Details: https://weekendscout.app/e/louisville/light-up-ne
- w-albany/
-URL:https://weekendscout.app/e/louisville/light-up-new-albany/
-END:VEVENT
-BEGIN:VEVENT
 UID:louisville-frazier-lights-on-main-fri-0@weekendscout.app
-DTSTAMP:20261203T013719Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-TRANSP:TRANSPARENT
+DTSTAMP:20261203T020927Z
+DTSTART:20261204T150000Z
+DTEND:20261204T220000Z
 SUMMARY:Lights on Main
 LOCATION:Frazier Kentucky History Museum\, 829 West Main Street\, Louisvil
  le\, KY 40202
-DESCRIPTION:The museum's seventh annual holiday exhibit fills three floors
-  with trees decorated by local schools\, groups and families. Runs through
-  Jan 3. Included with museum admission. Details: https://weekendscout.app/
- e/louisville/frazier-lights-on-main/
+DESCRIPTION:The museum's holiday exhibit fills its floors with trees decor
+ ated by local schools\, groups and families. Runs through Jan 3. Included 
+ with museum admission. Details: https://weekendscout.app/e/louisville/fraz
+ ier-lights-on-main/
 URL:https://weekendscout.app/e/louisville/frazier-lights-on-main/
 END:VEVENT
 BEGIN:VEVENT
 UID:louisville-frazier-lights-on-main-sat-0@weekendscout.app
-DTSTAMP:20261203T013719Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-TRANSP:TRANSPARENT
+DTSTAMP:20261203T020927Z
+DTSTART:20261205T150000Z
+DTEND:20261205T220000Z
 SUMMARY:Lights on Main
 LOCATION:Frazier Kentucky History Museum\, 829 West Main Street\, Louisvil
  le\, KY 40202
-DESCRIPTION:The museum's seventh annual holiday exhibit fills three floors
-  with trees decorated by local schools\, groups and families. Runs through
-  Jan 3. Included with museum admission. Details: https://weekendscout.app/
- e/louisville/frazier-lights-on-main/
+DESCRIPTION:The museum's holiday exhibit fills its floors with trees decor
+ ated by local schools\, groups and families. Runs through Jan 3. Included 
+ with museum admission. Details: https://weekendscout.app/e/louisville/fraz
+ ier-lights-on-main/
 URL:https://weekendscout.app/e/louisville/frazier-lights-on-main/
 END:VEVENT
 BEGIN:VEVENT
 UID:louisville-frazier-lights-on-main-sun-0@weekendscout.app
-DTSTAMP:20261203T013719Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-TRANSP:TRANSPARENT
+DTSTAMP:20261203T020927Z
+DTSTART:20261206T160000Z
+DTEND:20261206T210000Z
 SUMMARY:Lights on Main
 LOCATION:Frazier Kentucky History Museum\, 829 West Main Street\, Louisvil
  le\, KY 40202
-DESCRIPTION:The museum's seventh annual holiday exhibit fills three floors
-  with trees decorated by local schools\, groups and families. Runs through
-  Jan 3. Included with museum admission. Details: https://weekendscout.app/
- e/louisville/frazier-lights-on-main/
+DESCRIPTION:The museum's holiday exhibit fills its floors with trees decor
+ ated by local schools\, groups and families. Runs through Jan 3. Included 
+ with museum admission. Details: https://weekendscout.app/e/louisville/fraz
+ ier-lights-on-main/
 URL:https://weekendscout.app/e/louisville/frazier-lights-on-main/
 END:VEVENT
 END:VCALENDAR

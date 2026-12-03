@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:st-louis-blues-blackhawks-fri-0@weekendscout.app
-DTSTAMP:20261203T013719Z
+DTSTAMP:20261203T020927Z
 DTSTART:20261205T010000Z
 DTEND:20261205T030000Z
 SUMMARY:Blues vs. Blackhawks
@@ -21,7 +21,7 @@ URL:https://weekendscout.app/e/st-louis/blues-blackhawks/
 END:VEVENT
 BEGIN:VEVENT
 UID:st-louis-blues-predators-sun-0@weekendscout.app
-DTSTAMP:20261203T013719Z
+DTSTAMP:20261203T020927Z
 DTSTART:20261206T220000Z
 DTEND:20261207T000000Z
 SUMMARY:Blues vs. Predators
@@ -33,7 +33,7 @@ URL:https://weekendscout.app/e/st-louis/blues-predators/
 END:VEVENT
 BEGIN:VEVENT
 UID:st-louis-slso-dvoraks-eighth-fri-0@weekendscout.app
-DTSTAMP:20261203T013719Z
+DTSTAMP:20261203T020927Z
 DTSTART:20261204T163000Z
 DTEND:20261204T183000Z
 SUMMARY:SLSO: Dvořák's Eighth
@@ -47,7 +47,7 @@ URL:https://weekendscout.app/e/st-louis/slso-dvoraks-eighth/
 END:VEVENT
 BEGIN:VEVENT
 UID:st-louis-slso-dvoraks-eighth-sat-0@weekendscout.app
-DTSTAMP:20261203T013719Z
+DTSTAMP:20261203T020927Z
 DTSTART:20261206T013000Z
 DTEND:20261206T033000Z
 SUMMARY:SLSO: Dvořák's Eighth
@@ -61,7 +61,7 @@ URL:https://weekendscout.app/e/st-louis/slso-dvoraks-eighth/
 END:VEVENT
 BEGIN:VEVENT
 UID:st-louis-mannheim-steamroller-fox-fri-0@weekendscout.app
-DTSTAMP:20261203T013719Z
+DTSTAMP:20261203T020927Z
 DTSTART:20261205T013000Z
 DTEND:20261205T033000Z
 SUMMARY:Mannheim Steamroller Christmas
@@ -74,7 +74,7 @@ URL:https://weekendscout.app/e/st-louis/mannheim-steamroller-fox/
 END:VEVENT
 BEGIN:VEVENT
 UID:st-louis-slam-festive-friday-fri-0@weekendscout.app
-DTSTAMP:20261203T013719Z
+DTSTAMP:20261203T020927Z
 DTSTART:20261204T220000Z
 DTEND:20261205T020000Z
 SUMMARY:Festive Friday at SLAM
@@ -88,7 +88,7 @@ URL:https://weekendscout.app/e/st-louis/slam-festive-friday/
 END:VEVENT
 BEGIN:VEVENT
 UID:st-louis-paint-and-punchlines-helium-sat-0@weekendscout.app
-DTSTAMP:20261203T013719Z
+DTSTAMP:20261203T020927Z
 DTSTART:20261206T011500Z
 DTEND:20261206T031500Z
 SUMMARY:Paint & Punchlines
@@ -102,7 +102,7 @@ URL:https://weekendscout.app/e/st-louis/paint-and-punchlines-helium/
 END:VEVENT
 BEGIN:VEVENT
 UID:st-louis-winterfest-kiener-plaza-fri-0@weekendscout.app
-DTSTAMP:20261203T013719Z
+DTSTAMP:20261203T020927Z
 DTSTART:20261204T220000Z
 DTEND:20261205T020000Z
 SUMMARY:Winterfest at Kiener Plaza
@@ -116,7 +116,7 @@ URL:https://weekendscout.app/e/st-louis/winterfest-kiener-plaza/
 END:VEVENT
 BEGIN:VEVENT
 UID:st-louis-winterfest-kiener-plaza-sat-0@weekendscout.app
-DTSTAMP:20261203T013719Z
+DTSTAMP:20261203T020927Z
 DTSTART:20261205T180000Z
 DTEND:20261206T020000Z
 SUMMARY:Winterfest at Kiener Plaza
@@ -130,7 +130,7 @@ URL:https://weekendscout.app/e/st-louis/winterfest-kiener-plaza/
 END:VEVENT
 BEGIN:VEVENT
 UID:st-louis-winterfest-kiener-plaza-sun-0@weekendscout.app
-DTSTAMP:20261203T013719Z
+DTSTAMP:20261203T020927Z
 DTSTART:20261206T180000Z
 DTEND:20261207T020000Z
 SUMMARY:Winterfest at Kiener Plaza
@@ -144,7 +144,7 @@ URL:https://weekendscout.app/e/st-louis/winterfest-kiener-plaza/
 END:VEVENT
 BEGIN:VEVENT
 UID:st-louis-garden-glow-mobot-fri-0@weekendscout.app
-DTSTAMP:20261203T013719Z
+DTSTAMP:20261203T020927Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 TRANSP:TRANSPARENT
@@ -159,7 +159,7 @@ URL:https://weekendscout.app/e/st-louis/garden-glow-mobot/
 END:VEVENT
 BEGIN:VEVENT
 UID:st-louis-garden-glow-mobot-sat-0@weekendscout.app
-DTSTAMP:20261203T013719Z
+DTSTAMP:20261203T020927Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 TRANSP:TRANSPARENT
@@ -174,7 +174,7 @@ URL:https://weekendscout.app/e/st-louis/garden-glow-mobot/
 END:VEVENT
 BEGIN:VEVENT
 UID:st-louis-garden-glow-mobot-sun-0@weekendscout.app
-DTSTAMP:20261203T013719Z
+DTSTAMP:20261203T020927Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT
@@ -189,7 +189,7 @@ URL:https://weekendscout.app/e/st-louis/garden-glow-mobot/
 END:VEVENT
 BEGIN:VEVENT
 UID:st-louis-st-charles-christmas-traditions-fri-0@weekendscout.app
-DTSTAMP:20261203T013719Z
+DTSTAMP:20261203T020927Z
 DTSTART:20261205T000000Z
 DTEND:20261205T023000Z
 SUMMARY:Saint Charles Christmas Traditions
@@ -203,7 +203,7 @@ URL:https://weekendscout.app/e/st-louis/st-charles-christmas-traditions/
 END:VEVENT
 BEGIN:VEVENT
 UID:st-louis-st-charles-christmas-traditions-sat-0@weekendscout.app
-DTSTAMP:20261203T013719Z
+DTSTAMP:20261203T020927Z
 DTSTART:20261205T180000Z
 DTEND:20261206T023000Z
 SUMMARY:Saint Charles Christmas Traditions
@@ -217,7 +217,7 @@ URL:https://weekendscout.app/e/st-louis/st-charles-christmas-traditions/
 END:VEVENT
 BEGIN:VEVENT
 UID:st-louis-st-charles-christmas-traditions-sun-0@weekendscout.app
-DTSTAMP:20261203T013719Z
+DTSTAMP:20261203T020927Z
 DTSTART:20261206T180000Z
 DTEND:20261206T230000Z
 SUMMARY:Saint Charles Christmas Traditions
@@ -231,7 +231,7 @@ URL:https://weekendscout.app/e/st-louis/st-charles-christmas-traditions/
 END:VEVENT
 BEGIN:VEVENT
 UID:st-louis-slu-billikens-semo-sun-0@weekendscout.app
-DTSTAMP:20261203T013719Z
+DTSTAMP:20261203T020927Z
 DTSTART:20261206T190000Z
 DTEND:20261206T210000Z
 SUMMARY:Billikens vs. Southeast Missouri

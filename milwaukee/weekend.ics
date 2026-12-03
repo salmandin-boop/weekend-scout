@@ -8,174 +8,156 @@ X-WR-CALDESC:Hand-checked weekend picks in Milwaukee, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:milwaukee-bucks-thunder-sat-0@weekendscout.app
-DTSTAMP:20261203T013719Z
-DTSTART:20261129T010000Z
-DTEND:20261129T030000Z
-SUMMARY:Bucks vs. Thunder
-LOCATION:Fiserv Forum\, 1111 Vel R. Phillips Ave\, Milwaukee\, WI 53203
-DESCRIPTION:The Bucks host the Oklahoma City Thunder on Saturday night\, p
- art of a three-game homestand. Tickets. Details: https://weekendscout.app/
- e/milwaukee/bucks-thunder/
-URL:https://weekendscout.app/e/milwaukee/bucks-thunder/
+UID:milwaukee-admirals-moose-sat-0@weekendscout.app
+DTSTAMP:20261203T020927Z
+DTSTART:20261206T000000Z
+DTEND:20261206T020000Z
+SUMMARY:Admirals vs. Manitoba Moose
+LOCATION:UWM Panther Arena\, 400 W Kilbourn Ave\, Milwaukee\, WI 53203
+DESCRIPTION:Milwaukee's AHL hockey team hosts the Manitoba Moose on Saturd
+ ay evening. The city lists it as Hanukkah with the Admirals night. Tickets
+ . Details: https://weekendscout.app/e/milwaukee/admirals-moose/
+URL:https://weekendscout.app/e/milwaukee/admirals-moose/
 END:VEVENT
 BEGIN:VEVENT
-UID:milwaukee-admirals-icehogs-sat-0@weekendscout.app
-DTSTAMP:20261203T013719Z
-DTSTART:20261129T000000Z
-DTEND:20261129T020000Z
-SUMMARY:Admirals vs. Rockford IceHogs
-LOCATION:UWM Panther Arena\, 400 W Kilbourn Ave\, Milwaukee\, WI 53203
-DESCRIPTION:Milwaukee's AHL hockey team hosts the Rockford IceHogs on Satu
- rday evening. Tickets. Details: https://weekendscout.app/e/milwaukee/admir
- als-icehogs/
-URL:https://weekendscout.app/e/milwaukee/admirals-icehogs/
+UID:milwaukee-marquette-wisconsin-sat-0@weekendscout.app
+DTSTAMP:20261203T020927Z
+DTSTART:20261205T190000Z
+DTEND:20261205T210000Z
+SUMMARY:Marquette vs. Wisconsin (men's basketball)
+LOCATION:Fiserv Forum\, 1111 Vel R. Phillips Ave\, Milwaukee\, WI 53203
+DESCRIPTION:The in-state rivalry comes to Fiserv Forum as Marquette hosts 
+ the Wisconsin Badgers on Saturday afternoon. Tickets. Details: https://wee
+ kendscout.app/e/milwaukee/marquette-wisconsin/
+URL:https://weekendscout.app/e/milwaukee/marquette-wisconsin/
+END:VEVENT
+BEGIN:VEVENT
+UID:milwaukee-milwaukee-ballet-nutcracker-sat-0@weekendscout.app
+DTSTAMP:20261203T020927Z
+DTSTART:20261206T013000Z
+DTEND:20261206T033000Z
+SUMMARY:Milwaukee Ballet: The Nutcracker
+LOCATION:Marcus Performing Arts Center\, 929 N Water St\, Milwaukee\, WI 5
+ 3202
+DESCRIPTION:Opening weekend of Milwaukee Ballet's holiday classic\, with a
+  live orchestra at both performances. Runs through Dec. 26. Tickets. Detai
+ ls: https://weekendscout.app/e/milwaukee/milwaukee-ballet-nutcracker/
+URL:https://weekendscout.app/e/milwaukee/milwaukee-ballet-nutcracker/
+END:VEVENT
+BEGIN:VEVENT
+UID:milwaukee-milwaukee-ballet-nutcracker-sun-0@weekendscout.app
+DTSTAMP:20261203T020927Z
+DTSTART:20261206T190000Z
+DTEND:20261206T210000Z
+SUMMARY:Milwaukee Ballet: The Nutcracker
+LOCATION:Marcus Performing Arts Center\, 929 N Water St\, Milwaukee\, WI 5
+ 3202
+DESCRIPTION:Opening weekend of Milwaukee Ballet's holiday classic\, with a
+  live orchestra at both performances. Runs through Dec. 26. Tickets. Detai
+ ls: https://weekendscout.app/e/milwaukee/milwaukee-ballet-nutcracker/
+URL:https://weekendscout.app/e/milwaukee/milwaukee-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:milwaukee-first-stage-grinch-fri-0@weekendscout.app
-DTSTAMP:20261203T013719Z
-DTSTART:20261127T190000Z
-DTEND:20261127T210000Z
+DTSTAMP:20261203T020927Z
+DTSTART:20261205T010000Z
+DTEND:20261205T030000Z
 SUMMARY:Dr. Seuss's How the Grinch Stole Christmas!
 LOCATION:Todd Wehr Theater\, Marcus Performing Arts Center\, 123 E State S
  t\, Milwaukee\, WI 53202
 DESCRIPTION:First Stage's stage musical of the Dr. Seuss story\, recommend
- ed for ages 5 and up. About 95 minutes with an intermission\; runs through
-  Dec 27. Tickets. Details: https://weekendscout.app/e/milwaukee/first-stag
- e-grinch/
-URL:https://weekendscout.app/e/milwaukee/first-stage-grinch/
-END:VEVENT
-BEGIN:VEVENT
-UID:milwaukee-first-stage-grinch-fri-1@weekendscout.app
-DTSTAMP:20261203T013719Z
-DTSTART:20261127T220000Z
-DTEND:20261128T000000Z
-SUMMARY:Dr. Seuss's How the Grinch Stole Christmas!
-LOCATION:Todd Wehr Theater\, Marcus Performing Arts Center\, 123 E State S
- t\, Milwaukee\, WI 53202
-DESCRIPTION:First Stage's stage musical of the Dr. Seuss story\, recommend
- ed for ages 5 and up. About 95 minutes with an intermission\; runs through
-  Dec 27. Tickets. Details: https://weekendscout.app/e/milwaukee/first-stag
- e-grinch/
+ ed for ages 5 and up. Saturday's 11 a.m. show is sensory friendly\; runs t
+ hrough Dec. 27. Tickets. Details: https://weekendscout.app/e/milwaukee/fir
+ st-stage-grinch/
 URL:https://weekendscout.app/e/milwaukee/first-stage-grinch/
 END:VEVENT
 BEGIN:VEVENT
 UID:milwaukee-first-stage-grinch-sat-0@weekendscout.app
-DTSTAMP:20261203T013719Z
-DTSTART:20261128T170000Z
-DTEND:20261128T190000Z
+DTSTAMP:20261203T020927Z
+DTSTART:20261205T170000Z
+DTEND:20261205T190000Z
 SUMMARY:Dr. Seuss's How the Grinch Stole Christmas!
 LOCATION:Todd Wehr Theater\, Marcus Performing Arts Center\, 123 E State S
  t\, Milwaukee\, WI 53202
 DESCRIPTION:First Stage's stage musical of the Dr. Seuss story\, recommend
- ed for ages 5 and up. About 95 minutes with an intermission\; runs through
-  Dec 27. Tickets. Details: https://weekendscout.app/e/milwaukee/first-stag
- e-grinch/
+ ed for ages 5 and up. Saturday's 11 a.m. show is sensory friendly\; runs t
+ hrough Dec. 27. Tickets. Details: https://weekendscout.app/e/milwaukee/fir
+ st-stage-grinch/
 URL:https://weekendscout.app/e/milwaukee/first-stage-grinch/
 END:VEVENT
 BEGIN:VEVENT
 UID:milwaukee-first-stage-grinch-sat-1@weekendscout.app
-DTSTAMP:20261203T013719Z
-DTSTART:20261128T200000Z
-DTEND:20261128T220000Z
+DTSTAMP:20261203T020927Z
+DTSTART:20261205T200000Z
+DTEND:20261205T220000Z
 SUMMARY:Dr. Seuss's How the Grinch Stole Christmas!
 LOCATION:Todd Wehr Theater\, Marcus Performing Arts Center\, 123 E State S
  t\, Milwaukee\, WI 53202
 DESCRIPTION:First Stage's stage musical of the Dr. Seuss story\, recommend
- ed for ages 5 and up. About 95 minutes with an intermission\; runs through
-  Dec 27. Tickets. Details: https://weekendscout.app/e/milwaukee/first-stag
- e-grinch/
+ ed for ages 5 and up. Saturday's 11 a.m. show is sensory friendly\; runs t
+ hrough Dec. 27. Tickets. Details: https://weekendscout.app/e/milwaukee/fir
+ st-stage-grinch/
 URL:https://weekendscout.app/e/milwaukee/first-stage-grinch/
 END:VEVENT
 BEGIN:VEVENT
 UID:milwaukee-first-stage-grinch-sat-2@weekendscout.app
-DTSTAMP:20261203T013719Z
-DTSTART:20261128T230000Z
-DTEND:20261129T010000Z
+DTSTAMP:20261203T020927Z
+DTSTART:20261205T230000Z
+DTEND:20261206T010000Z
 SUMMARY:Dr. Seuss's How the Grinch Stole Christmas!
 LOCATION:Todd Wehr Theater\, Marcus Performing Arts Center\, 123 E State S
  t\, Milwaukee\, WI 53202
 DESCRIPTION:First Stage's stage musical of the Dr. Seuss story\, recommend
- ed for ages 5 and up. About 95 minutes with an intermission\; runs through
-  Dec 27. Tickets. Details: https://weekendscout.app/e/milwaukee/first-stag
- e-grinch/
+ ed for ages 5 and up. Saturday's 11 a.m. show is sensory friendly\; runs t
+ hrough Dec. 27. Tickets. Details: https://weekendscout.app/e/milwaukee/fir
+ st-stage-grinch/
 URL:https://weekendscout.app/e/milwaukee/first-stage-grinch/
 END:VEVENT
 BEGIN:VEVENT
 UID:milwaukee-first-stage-grinch-sun-0@weekendscout.app
-DTSTAMP:20261203T013719Z
-DTSTART:20261129T190000Z
-DTEND:20261129T210000Z
+DTSTAMP:20261203T020927Z
+DTSTART:20261206T220000Z
+DTEND:20261207T000000Z
 SUMMARY:Dr. Seuss's How the Grinch Stole Christmas!
 LOCATION:Todd Wehr Theater\, Marcus Performing Arts Center\, 123 E State S
  t\, Milwaukee\, WI 53202
 DESCRIPTION:First Stage's stage musical of the Dr. Seuss story\, recommend
- ed for ages 5 and up. About 95 minutes with an intermission\; runs through
-  Dec 27. Tickets. Details: https://weekendscout.app/e/milwaukee/first-stag
- e-grinch/
+ ed for ages 5 and up. Saturday's 11 a.m. show is sensory friendly\; runs t
+ hrough Dec. 27. Tickets. Details: https://weekendscout.app/e/milwaukee/fir
+ st-stage-grinch/
 URL:https://weekendscout.app/e/milwaukee/first-stage-grinch/
 END:VEVENT
 BEGIN:VEVENT
-UID:milwaukee-first-stage-grinch-sun-1@weekendscout.app
-DTSTAMP:20261203T013719Z
-DTSTART:20261129T220000Z
-DTEND:20261130T000000Z
-SUMMARY:Dr. Seuss's How the Grinch Stole Christmas!
-LOCATION:Todd Wehr Theater\, Marcus Performing Arts Center\, 123 E State S
- t\, Milwaukee\, WI 53202
-DESCRIPTION:First Stage's stage musical of the Dr. Seuss story\, recommend
- ed for ages 5 and up. About 95 minutes with an intermission\; runs through
-  Dec 27. Tickets. Details: https://weekendscout.app/e/milwaukee/first-stag
- e-grinch/
-URL:https://weekendscout.app/e/milwaukee/first-stage-grinch/
+UID:milwaukee-christmas-in-the-ward-fri-0@weekendscout.app
+DTSTAMP:20261203T020927Z
+DTSTART:20261204T230000Z
+DTEND:20261205T020000Z
+SUMMARY:Christmas in the Ward
+LOCATION:Catalano Square\, 147 N Broadway\, Milwaukee\, WI 53202
+DESCRIPTION:The Historic Third Ward's tree lighting with Santa at 6 p.m.\,
+  live reindeer\, s'mores\, food trucks and fireworks over the river at 6:4
+ 5 p.m. Free. Details: https://weekendscout.app/e/milwaukee/christmas-in-th
+ e-ward/
+URL:https://weekendscout.app/e/milwaukee/christmas-in-the-ward/
 END:VEVENT
 BEGIN:VEVENT
-UID:milwaukee-mso-grinch-in-concert-fri-0@weekendscout.app
-DTSTAMP:20261203T013719Z
-DTSTART:20261128T013000Z
-DTEND:20261128T033000Z
-SUMMARY:How the Grinch Stole Christmas in Concert
-LOCATION:Bradley Symphony Center\, 212 W Wisconsin Ave\, Milwaukee\, WI 53
+UID:milwaukee-mannheim-steamroller-christmas-sun-0@weekendscout.app
+DTSTAMP:20261203T020927Z
+DTSTART:20261206T210000Z
+DTEND:20261206T230000Z
+SUMMARY:Mannheim Steamroller Christmas by Chip Davis
+LOCATION:Miller High Life Theatre\, 500 W Kilbourn Ave\, Milwaukee\, WI 53
  203
-DESCRIPTION:The Milwaukee Symphony Orchestra plays James Horner's score li
- ve while the Jim Carrey film screens. Food and cocktails are served starti
- ng 90 minutes before each show. Tickets. Details: https://weekendscout.app
- /e/milwaukee/mso-grinch-in-concert/
-URL:https://weekendscout.app/e/milwaukee/mso-grinch-in-concert/
-END:VEVENT
-BEGIN:VEVENT
-UID:milwaukee-mso-grinch-in-concert-sat-0@weekendscout.app
-DTSTAMP:20261203T013719Z
-DTSTART:20261129T013000Z
-DTEND:20261129T033000Z
-SUMMARY:How the Grinch Stole Christmas in Concert
-LOCATION:Bradley Symphony Center\, 212 W Wisconsin Ave\, Milwaukee\, WI 53
- 203
-DESCRIPTION:The Milwaukee Symphony Orchestra plays James Horner's score li
- ve while the Jim Carrey film screens. Food and cocktails are served starti
- ng 90 minutes before each show. Tickets. Details: https://weekendscout.app
- /e/milwaukee/mso-grinch-in-concert/
-URL:https://weekendscout.app/e/milwaukee/mso-grinch-in-concert/
-END:VEVENT
-BEGIN:VEVENT
-UID:milwaukee-mso-grinch-in-concert-sun-0@weekendscout.app
-DTSTAMP:20261203T013719Z
-DTSTART:20261129T203000Z
-DTEND:20261129T223000Z
-SUMMARY:How the Grinch Stole Christmas in Concert
-LOCATION:Bradley Symphony Center\, 212 W Wisconsin Ave\, Milwaukee\, WI 53
- 203
-DESCRIPTION:The Milwaukee Symphony Orchestra plays James Horner's score li
- ve while the Jim Carrey film screens. Food and cocktails are served starti
- ng 90 minutes before each show. Tickets. Details: https://weekendscout.app
- /e/milwaukee/mso-grinch-in-concert/
-URL:https://weekendscout.app/e/milwaukee/mso-grinch-in-concert/
+DESCRIPTION:The long-running holiday concert tour stops in Milwaukee for a
+  Sunday matinee. Doors open at 2 p.m. Tickets. Details: https://weekendsco
+ ut.app/e/milwaukee/mannheim-steamroller-christmas/
+URL:https://weekendscout.app/e/milwaukee/mannheim-steamroller-christmas/
 END:VEVENT
 BEGIN:VEVENT
 UID:milwaukee-zoo-wild-lights-fri-0@weekendscout.app
-DTSTAMP:20261203T013719Z
-DTSTART:20261127T233000Z
-DTEND:20261128T030000Z
+DTSTAMP:20261203T020927Z
+DTSTART:20261204T233000Z
+DTEND:20261205T030000Z
 SUMMARY:Wild Lights at the Milwaukee County Zoo
 LOCATION:Milwaukee County Zoo\, 10001 W Bluemound Rd\, Milwaukee\, WI 5322
  6
@@ -187,9 +169,9 @@ URL:https://weekendscout.app/e/milwaukee/zoo-wild-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:milwaukee-zoo-wild-lights-sat-0@weekendscout.app
-DTSTAMP:20261203T013719Z
-DTSTART:20261128T233000Z
-DTEND:20261129T030000Z
+DTSTAMP:20261203T020927Z
+DTSTART:20261205T233000Z
+DTEND:20261206T030000Z
 SUMMARY:Wild Lights at the Milwaukee County Zoo
 LOCATION:Milwaukee County Zoo\, 10001 W Bluemound Rd\, Milwaukee\, WI 5322
  6
@@ -201,9 +183,9 @@ URL:https://weekendscout.app/e/milwaukee/zoo-wild-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:milwaukee-milwaukee-holiday-lights-festival-fri-0@weekendscout.app
-DTSTAMP:20261203T013719Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
+DTSTAMP:20261203T020927Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
 TRANSP:TRANSPARENT
 SUMMARY:Milwaukee Holiday Lights Festival
 LOCATION:Pere Marquette Park and downtown parks\, 900 N Plankinton Ave\, M
@@ -216,9 +198,9 @@ URL:https://weekendscout.app/e/milwaukee/milwaukee-holiday-lights-festival/
 END:VEVENT
 BEGIN:VEVENT
 UID:milwaukee-milwaukee-holiday-lights-festival-sat-0@weekendscout.app
-DTSTAMP:20261203T013719Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
+DTSTAMP:20261203T020927Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
 TRANSP:TRANSPARENT
 SUMMARY:Milwaukee Holiday Lights Festival
 LOCATION:Pere Marquette Park and downtown parks\, 900 N Plankinton Ave\, M
@@ -231,9 +213,9 @@ URL:https://weekendscout.app/e/milwaukee/milwaukee-holiday-lights-festival/
 END:VEVENT
 BEGIN:VEVENT
 UID:milwaukee-milwaukee-holiday-lights-festival-sun-0@weekendscout.app
-DTSTAMP:20261203T013719Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
+DTSTAMP:20261203T020927Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT
 SUMMARY:Milwaukee Holiday Lights Festival
 LOCATION:Pere Marquette Park and downtown parks\, 900 N Plankinton Ave\, M
@@ -246,9 +228,9 @@ URL:https://weekendscout.app/e/milwaukee/milwaukee-holiday-lights-festival/
 END:VEVENT
 BEGIN:VEVENT
 UID:milwaukee-deer-district-holiday-market-fri-0@weekendscout.app
-DTSTAMP:20261203T013719Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
+DTSTAMP:20261203T020927Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
 TRANSP:TRANSPARENT
 SUMMARY:Deer District Holiday Market
 LOCATION:The Plaza at Fiserv Forum\, 1111 Vel R. Phillips Ave\, Milwaukee\
@@ -261,9 +243,9 @@ URL:https://weekendscout.app/e/milwaukee/deer-district-holiday-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:milwaukee-deer-district-holiday-market-sat-0@weekendscout.app
-DTSTAMP:20261203T013719Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
+DTSTAMP:20261203T020927Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
 TRANSP:TRANSPARENT
 SUMMARY:Deer District Holiday Market
 LOCATION:The Plaza at Fiserv Forum\, 1111 Vel R. Phillips Ave\, Milwaukee\
@@ -276,9 +258,9 @@ URL:https://weekendscout.app/e/milwaukee/deer-district-holiday-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:milwaukee-deer-district-holiday-market-sun-0@weekendscout.app
-DTSTAMP:20261203T013719Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
+DTSTAMP:20261203T020927Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT
 SUMMARY:Deer District Holiday Market
 LOCATION:The Plaza at Fiserv Forum\, 1111 Vel R. Phillips Ave\, Milwaukee\
@@ -288,20 +270,5 @@ DESCRIPTION:A free outdoor holiday market with local vendors\, photo spots
  k daily hours before you go. Free. Details: https://weekendscout.app/e/mil
  waukee/deer-district-holiday-market/
 URL:https://weekendscout.app/e/milwaukee/deer-district-holiday-market/
-END:VEVENT
-BEGIN:VEVENT
-UID:milwaukee-celebration-of-tom-petty-turner-hall-sat-0@weekendscout.app
-DTSTAMP:20261203T013719Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-TRANSP:TRANSPARENT
-SUMMARY:A Celebration of Tom Petty featuring The Driveway Thriftdwellers
-LOCATION:Turner Hall Ballroom\, 1040 Vel R. Phillips Ave\, Milwaukee\, WI 
- 53203
-DESCRIPTION:Local band The Driveway Thriftdwellers lead a Tom Petty tribut
- e night with guests Joseph Huber\, Brett Newski\, Laura Bomber and Derek P
- ritzl. Tickets. Details: https://weekendscout.app/e/milwaukee/celebration-
- of-tom-petty-turner-hall/
-URL:https://weekendscout.app/e/milwaukee/celebration-of-tom-petty-turner-hall/
 END:VEVENT
 END:VCALENDAR

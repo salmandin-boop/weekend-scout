@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:anaheim-ducks-kraken-2026-12-04-fri-0@weekendscout.app
-DTSTAMP:20261203T013720Z
+DTSTAMP:20261203T020928Z
 DTSTART:20261205T030000Z
 DTEND:20261205T050000Z
 SUMMARY:Anaheim Ducks vs. Seattle Kraken
@@ -21,7 +21,7 @@ URL:https://weekendscout.app/e/anaheim/ducks-kraken-2026-12-04/
 END:VEVENT
 BEGIN:VEVENT
 UID:anaheim-ucla-gonzaga-west-coast-hoops-showdown-2026-sat-0@weekendscout.app
-DTSTAMP:20261203T013720Z
+DTSTAMP:20261203T020928Z
 DTSTART:20261206T043000Z
 DTEND:20261206T063000Z
 SUMMARY:UCLA vs. Gonzaga: Acura West Coast Hoops Showdown
@@ -34,7 +34,7 @@ URL:https://weekendscout.app/e/anaheim/ucla-gonzaga-west-coast-hoops-showdown-20
 END:VEVENT
 BEGIN:VEVENT
 UID:anaheim-ducks-jets-2026-12-06-sun-0@weekendscout.app
-DTSTAMP:20261203T013720Z
+DTSTAMP:20261203T020928Z
 DTSTART:20261207T010000Z
 DTEND:20261207T030000Z
 SUMMARY:Anaheim Ducks vs. Winnipeg Jets
@@ -46,7 +46,7 @@ URL:https://weekendscout.app/e/anaheim/ducks-jets-2026-12-06/
 END:VEVENT
 BEGIN:VEVENT
 UID:anaheim-anaheim-tree-lighting-holiday-village-2026-sun-0@weekendscout.app
-DTSTAMP:20261203T013720Z
+DTSTAMP:20261203T020928Z
 DTSTART:20261206T210000Z
 DTEND:20261207T023000Z
 SUMMARY:Nutcracker Holiday Village & Tree Lighting
@@ -59,7 +59,7 @@ URL:https://weekendscout.app/e/anaheim/anaheim-tree-lighting-holiday-village-202
 END:VEVENT
 BEGIN:VEVENT
 UID:anaheim-grinch-movie-farmers-park-2026-sun-0@weekendscout.app
-DTSTAMP:20261203T013720Z
+DTSTAMP:20261203T020928Z
 DTSTART:20261207T020000Z
 DTEND:20261207T034000Z
 SUMMARY:The Grinch Movie in the Park
@@ -73,7 +73,7 @@ URL:https://weekendscout.app/e/anaheim/grinch-movie-farmers-park-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:anaheim-buddy-lee-band-packing-house-2026-sat-0@weekendscout.app
-DTSTAMP:20261203T013720Z
+DTSTAMP:20261203T020928Z
 DTSTART:20261206T030000Z
 DTEND:20261206T050000Z
 SUMMARY:Holiday Music: Buddy Lee Band
@@ -85,7 +85,7 @@ URL:https://weekendscout.app/e/anaheim/buddy-lee-band-packing-house-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:anaheim-postmodern-jukebox-grove-2026-sun-0@weekendscout.app
-DTSTAMP:20261203T013720Z
+DTSTAMP:20261203T020928Z
 DTSTART:20261207T040000Z
 DTEND:20261207T060000Z
 SUMMARY:Scott Bradlee's Postmodern Jukebox
@@ -98,7 +98,7 @@ URL:https://weekendscout.app/e/anaheim/postmodern-jukebox-grove-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:anaheim-pacific-symphony-joyce-yang-grieg-2026-fri-0@weekendscout.app
-DTSTAMP:20261203T013720Z
+DTSTAMP:20261203T020928Z
 DTSTART:20261205T040000Z
 DTEND:20261205T060000Z
 SUMMARY:Joyce Yang Plays Grieg
@@ -112,7 +112,7 @@ URL:https://weekendscout.app/e/anaheim/pacific-symphony-joyce-yang-grieg-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:anaheim-pacific-symphony-joyce-yang-grieg-2026-sat-0@weekendscout.app
-DTSTAMP:20261203T013720Z
+DTSTAMP:20261203T020928Z
 DTSTART:20261206T040000Z
 DTEND:20261206T060000Z
 SUMMARY:Joyce Yang Plays Grieg
@@ -126,7 +126,7 @@ URL:https://weekendscout.app/e/anaheim/pacific-symphony-joyce-yang-grieg-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:anaheim-nutcracker-for-kids-pacific-symphony-2026-sat-0@weekendscout.app
-DTSTAMP:20261203T013720Z
+DTSTAMP:20261203T020928Z
 DTSTART:20261205T180000Z
 DTEND:20261205T200000Z
 SUMMARY:The Nutcracker for Kids
@@ -139,7 +139,7 @@ URL:https://weekendscout.app/e/anaheim/nutcracker-for-kids-pacific-symphony-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:anaheim-nutcracker-for-kids-pacific-symphony-2026-sat-1@weekendscout.app
-DTSTAMP:20261203T013720Z
+DTSTAMP:20261203T020928Z
 DTSTART:20261205T193000Z
 DTEND:20261205T213000Z
 SUMMARY:The Nutcracker for Kids
@@ -152,7 +152,7 @@ URL:https://weekendscout.app/e/anaheim/nutcracker-for-kids-pacific-symphony-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:anaheim-holidays-disneyland-resort-2026-fri-0@weekendscout.app
-DTSTAMP:20261203T013720Z
+DTSTAMP:20261203T020928Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 TRANSP:TRANSPARENT
@@ -167,7 +167,7 @@ URL:https://weekendscout.app/e/anaheim/holidays-disneyland-resort-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:anaheim-holidays-disneyland-resort-2026-sat-0@weekendscout.app
-DTSTAMP:20261203T013720Z
+DTSTAMP:20261203T020928Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 TRANSP:TRANSPARENT
@@ -182,7 +182,7 @@ URL:https://weekendscout.app/e/anaheim/holidays-disneyland-resort-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:anaheim-holidays-disneyland-resort-2026-sun-0@weekendscout.app
-DTSTAMP:20261203T013720Z
+DTSTAMP:20261203T020928Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT
