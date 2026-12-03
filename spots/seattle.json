@@ -1,177 +1,177 @@
 {
- "city": "seattle",
- "updated": "2026-11-25",
- "source": "Dinner picks from The Infatuation's Seattle romantic-restaurants guide (updated Sep 2026) plus Le Pichet from Pike Place Market's vendor directory; drinks from The Infatuation's best-bars guide (Mar 2026) and Zig Zag Café's Visit Seattle listing and official site; lunch from Seattle Center and Pike Place Market pages; coordinates from Wikipedia and official Seattle Center/Pike Place Market pages (Nov 2026); Nov 25 additions: Kamonegi and RockCreek from The Infatuation's Fremont guide (Sep 2026), The Ballard Cut and Duke's Seafood Green Lake from OpenTable lists, Din Tai Fung from its official Bellevue page; coordinates from OpenTable, Wikipedia (Kamonegi) and dtf.com",
- "spots": [
-  {
-   "name": "Pike Place Market",
-   "kind": "always",
-   "cuisine": "",
-   "area": "Downtown",
-   "lat": 47.60909,
-   "lon": -122.34217,
-   "price": "Free",
-   "blurb": "Seattle's historic public market, with fish throwers, produce stalls and waterfront views",
-   "blurbEs": "El histórico mercado público de Seattle, con lanzadores de pescado, puestos de frutas y vistas a la bahía"
-  },
-  {
-   "name": "Seattle Center",
-   "kind": "always",
-   "cuisine": "",
-   "area": "Lower Queen Anne",
-   "lat": 47.62195,
-   "lon": -122.35174,
-   "price": "Free",
-   "blurb": "The 1962 World's Fair grounds, home to the Space Needle and the International Fountain",
-   "blurbEs": "El recinto de la Feria Mundial de 1962, hogar de la Space Needle y la International Fountain"
-  },
-  {
-   "name": "Armory Food & Event Hall",
-   "kind": "lunch",
-   "cuisine": "Food hall",
-   "area": "Seattle Center",
-   "lat": 47.62155,
-   "lon": -122.35094
-  },
-  {
-   "name": "The Pink Door",
-   "kind": "dinner",
-   "cuisine": "Italian",
-   "area": "Pike Place Market",
-   "lat": 47.61036,
-   "lon": -122.34256
-  },
-  {
-   "name": "Sushi Kashiba",
-   "kind": "dinner",
-   "cuisine": "Sushi",
-   "area": "Pike Place Market",
-   "lat": 47.6099,
-   "lon": -122.3416
-  },
-  {
-   "name": "Le Pichet",
-   "kind": "dinner",
-   "cuisine": "French bistro",
-   "area": "Pike Place Market",
-   "lat": 47.6108,
-   "lon": -122.3426
-  },
-  {
-   "name": "Spinasse",
-   "kind": "dinner",
-   "cuisine": "Italian",
-   "area": "Capitol Hill",
-   "lat": 47.61508,
-   "lon": -122.31447
-  },
-  {
-   "name": "Pike Place Chowder",
-   "kind": "lunch",
-   "cuisine": "Seafood chowder",
-   "area": "Pike Place Market",
-   "lat": 47.6094,
-   "lon": -122.3412
-  },
-  {
-   "name": "Zig Zag Café",
-   "kind": "drinks",
-   "cuisine": "Cocktail bar",
-   "area": "Pike Place Market",
-   "lat": 47.6083,
-   "lon": -122.34157
-  },
-  {
-   "name": "Canon",
-   "kind": "drinks",
-   "cuisine": "Cocktail bar",
-   "area": "Capitol Hill",
-   "lat": 47.6113,
-   "lon": -122.3166
-  },
-  {
-   "name": "Olympic Sculpture Park",
-   "kind": "always",
-   "cuisine": "",
-   "area": "Belltown",
-   "lat": 47.61639,
-   "lon": -122.35528,
-   "price": "Free",
-   "blurb": "Seattle Art Museum's waterfront sculpture park with Olympic Mountains views",
-   "blurbEs": "El parque de esculturas frente al agua del Seattle Art Museum, con vistas a las montañas Olympic"
-  },
-  {
-   "name": "Seattle Art Museum",
-   "kind": "always",
-   "cuisine": "",
-   "area": "Downtown",
-   "lat": 47.6072,
-   "lon": -122.3381,
-   "price": "Tickets",
-   "blurb": "Downtown art museum steps from Pike Place Market",
-   "blurbEs": "Museo de arte del centro, a pasos de Pike Place Market"
-  },
-  {
-   "name": "Seattle Aquarium",
-   "kind": "always",
-   "cuisine": "",
-   "area": "Waterfront",
-   "lat": 47.6075,
-   "lon": -122.34306,
-   "price": "Tickets",
-   "blurb": "Puget Sound sea life on Piers 59 and 60 of the downtown waterfront",
-   "blurbEs": "Vida marina del Puget Sound en los muelles 59 y 60 del frente costero del centro"
-  },
-  {
-   "name": "Woodland Park Zoo",
-   "kind": "always",
-   "cuisine": "",
-   "area": "Phinney Ridge",
-   "lat": 47.66834,
-   "lon": -122.34984,
-   "price": "Tickets",
-   "blurb": "Seattle's zoo in Woodland Park, with WildLanterns after dark this season",
-   "blurbEs": "El zoológico de Seattle en Woodland Park, con WildLanterns de noche esta temporada"
-  },
-  {
-   "name": "Kamonegi",
-   "kind": "dinner",
-   "cuisine": "Japanese soba",
-   "area": "Fremont",
-   "lat": 47.65408,
-   "lon": -122.34436
-  },
-  {
-   "name": "RockCreek Seafood & Spirits",
-   "kind": "dinner",
-   "cuisine": "Seafood",
-   "area": "Fremont",
-   "lat": 47.65949,
-   "lon": -122.34969
-  },
-  {
-   "name": "The Ballard Cut",
-   "kind": "drinks",
-   "cuisine": "Whiskey & cocktail bar",
-   "area": "Ballard",
-   "lat": 47.66852,
-   "lon": -122.38587
-  },
-  {
-   "name": "Duke's Seafood Green Lake",
-   "kind": "lunch",
-   "cuisine": "Seafood & chowder",
-   "area": "Green Lake",
-   "lat": 47.68609,
-   "lon": -122.3382
-  },
-  {
-   "name": "Din Tai Fung",
-   "kind": "lunch",
-   "cuisine": "Taiwanese dumplings",
-   "area": "Lincoln Square, Bellevue",
-   "lat": 47.61719,
-   "lon": -122.20059
-  }
- ]
+  "city": "seattle",
+  "updated": "2026-12-02",
+  "source": "Dinner picks from The Infatuation's Seattle romantic-restaurants guide (updated Sep 2026) plus Le Pichet from Pike Place Market's vendor directory; drinks from The Infatuation's best-bars guide (Mar 2026) and Zig Zag Café's Visit Seattle listing and official site; lunch from Seattle Center and Pike Place Market pages; coordinates from Wikipedia and official Seattle Center/Pike Place Market pages (Nov 2026); Nov 25 additions: Kamonegi and RockCreek from The Infatuation's Fremont guide (Sep 2026), The Ballard Cut and Duke's Seafood Green Lake from OpenTable lists, Din Tai Fung from its official Bellevue page; coordinates from OpenTable, Wikipedia (Kamonegi) and dtf.com; Dec 2 check: every date-night and kids event already has 2 dinner + 1 drinks / 1 lunch spot within 2 miles, so no additions or removals this week",
+  "spots": [
+    {
+      "name": "Pike Place Market",
+      "kind": "always",
+      "cuisine": "",
+      "area": "Downtown",
+      "lat": 47.60909,
+      "lon": -122.34217,
+      "price": "Free",
+      "blurb": "Seattle's historic public market, with fish throwers, produce stalls and waterfront views",
+      "blurbEs": "El histórico mercado público de Seattle, con lanzadores de pescado, puestos de frutas y vistas a la bahía"
+    },
+    {
+      "name": "Seattle Center",
+      "kind": "always",
+      "cuisine": "",
+      "area": "Lower Queen Anne",
+      "lat": 47.62195,
+      "lon": -122.35174,
+      "price": "Free",
+      "blurb": "The 1962 World's Fair grounds, home to the Space Needle and the International Fountain",
+      "blurbEs": "El recinto de la Feria Mundial de 1962, hogar de la Space Needle y la International Fountain"
+    },
+    {
+      "name": "Armory Food & Event Hall",
+      "kind": "lunch",
+      "cuisine": "Food hall",
+      "area": "Seattle Center",
+      "lat": 47.62155,
+      "lon": -122.35094
+    },
+    {
+      "name": "The Pink Door",
+      "kind": "dinner",
+      "cuisine": "Italian",
+      "area": "Pike Place Market",
+      "lat": 47.61036,
+      "lon": -122.34256
+    },
+    {
+      "name": "Sushi Kashiba",
+      "kind": "dinner",
+      "cuisine": "Sushi",
+      "area": "Pike Place Market",
+      "lat": 47.6099,
+      "lon": -122.3416
+    },
+    {
+      "name": "Le Pichet",
+      "kind": "dinner",
+      "cuisine": "French bistro",
+      "area": "Pike Place Market",
+      "lat": 47.6108,
+      "lon": -122.3426
+    },
+    {
+      "name": "Spinasse",
+      "kind": "dinner",
+      "cuisine": "Italian",
+      "area": "Capitol Hill",
+      "lat": 47.61508,
+      "lon": -122.31447
+    },
+    {
+      "name": "Pike Place Chowder",
+      "kind": "lunch",
+      "cuisine": "Seafood chowder",
+      "area": "Pike Place Market",
+      "lat": 47.6094,
+      "lon": -122.3412
+    },
+    {
+      "name": "Zig Zag Café",
+      "kind": "drinks",
+      "cuisine": "Cocktail bar",
+      "area": "Pike Place Market",
+      "lat": 47.6083,
+      "lon": -122.34157
+    },
+    {
+      "name": "Canon",
+      "kind": "drinks",
+      "cuisine": "Cocktail bar",
+      "area": "Capitol Hill",
+      "lat": 47.6113,
+      "lon": -122.3166
+    },
+    {
+      "name": "Olympic Sculpture Park",
+      "kind": "always",
+      "cuisine": "",
+      "area": "Belltown",
+      "lat": 47.61639,
+      "lon": -122.35528,
+      "price": "Free",
+      "blurb": "Seattle Art Museum's waterfront sculpture park with Olympic Mountains views",
+      "blurbEs": "El parque de esculturas frente al agua del Seattle Art Museum, con vistas a las montañas Olympic"
+    },
+    {
+      "name": "Seattle Art Museum",
+      "kind": "always",
+      "cuisine": "",
+      "area": "Downtown",
+      "lat": 47.6072,
+      "lon": -122.3381,
+      "price": "Tickets",
+      "blurb": "Downtown art museum steps from Pike Place Market",
+      "blurbEs": "Museo de arte del centro, a pasos de Pike Place Market"
+    },
+    {
+      "name": "Seattle Aquarium",
+      "kind": "always",
+      "cuisine": "",
+      "area": "Waterfront",
+      "lat": 47.6075,
+      "lon": -122.34306,
+      "price": "Tickets",
+      "blurb": "Puget Sound sea life on Piers 59 and 60 of the downtown waterfront",
+      "blurbEs": "Vida marina del Puget Sound en los muelles 59 y 60 del frente costero del centro"
+    },
+    {
+      "name": "Woodland Park Zoo",
+      "kind": "always",
+      "cuisine": "",
+      "area": "Phinney Ridge",
+      "lat": 47.66834,
+      "lon": -122.34984,
+      "price": "Tickets",
+      "blurb": "Seattle's zoo in Woodland Park, with WildLanterns after dark this season",
+      "blurbEs": "El zoológico de Seattle en Woodland Park, con WildLanterns de noche esta temporada"
+    },
+    {
+      "name": "Kamonegi",
+      "kind": "dinner",
+      "cuisine": "Japanese soba",
+      "area": "Fremont",
+      "lat": 47.65408,
+      "lon": -122.34436
+    },
+    {
+      "name": "RockCreek Seafood & Spirits",
+      "kind": "dinner",
+      "cuisine": "Seafood",
+      "area": "Fremont",
+      "lat": 47.65949,
+      "lon": -122.34969
+    },
+    {
+      "name": "The Ballard Cut",
+      "kind": "drinks",
+      "cuisine": "Whiskey & cocktail bar",
+      "area": "Ballard",
+      "lat": 47.66852,
+      "lon": -122.38587
+    },
+    {
+      "name": "Duke's Seafood Green Lake",
+      "kind": "lunch",
+      "cuisine": "Seafood & chowder",
+      "area": "Green Lake",
+      "lat": 47.68609,
+      "lon": -122.3382
+    },
+    {
+      "name": "Din Tai Fung",
+      "kind": "lunch",
+      "cuisine": "Taiwanese dumplings",
+      "area": "Lincoln Square, Bellevue",
+      "lat": 47.61719,
+      "lon": -122.20059
+    }
+  ]
 }
