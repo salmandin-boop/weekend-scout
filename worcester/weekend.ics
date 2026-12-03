@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:worcester-boston-pops-holiday-tour-worcester-2026-fri-0@weekendscout.app
-DTSTAMP:20261203T071917Z
+DTSTAMP:20261203T073421Z
 DTSTART:20261205T010000Z
 DTEND:20261205T030000Z
 SUMMARY:The 2026 Boston Pops Holiday Tour
@@ -23,7 +23,7 @@ URL:https://weekendscout.app/e/worcester/boston-pops-holiday-tour-worcester-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:worcester-railers-mariners-2026-12-05-sat-0@weekendscout.app
-DTSTAMP:20261203T071917Z
+DTSTAMP:20261203T073421Z
 DTSTART:20261205T230500Z
 DTEND:20261206T010500Z
 SUMMARY:Worcester Railers vs. Maine Mariners
@@ -35,7 +35,7 @@ URL:https://weekendscout.app/e/worcester/railers-mariners-2026-12-05/
 END:VEVENT
 BEGIN:VEVENT
 UID:worcester-railers-royals-2026-12-06-sun-0@weekendscout.app
-DTSTAMP:20261203T071917Z
+DTSTAMP:20261203T073421Z
 DTSTART:20261206T200500Z
 DTEND:20261206T220500Z
 SUMMARY:Worcester Railers vs. Reading Royals

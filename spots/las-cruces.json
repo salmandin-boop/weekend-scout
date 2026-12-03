@@ -1,0 +1,56 @@
+{
+ "city": "las-cruces",
+ "updated": "2026-12-03",
+ "source": "Restaurants from OpenTable (open, taking bookings; coords from OpenTable place metadata); evergreen picks from visitlascruces.com, lascruces.gov and blm.gov (Dec 2026); Railroad Museum coords from HMdb marker at the depot; Mesilla Plaza and Dripping Springs coords reused from tools/venues.json",
+ "spots": [
+  {
+   "name": "Double Eagle de Mesilla",
+   "kind": "dinner",
+   "cuisine": "Steakhouse / Southwestern",
+   "area": "Mesilla Plaza",
+   "lat": 32.2745994,
+   "lon": -106.795024
+  },
+  {
+   "name": "Salud! de Mesilla",
+   "kind": "dinner",
+   "cuisine": "Tapas / small plates",
+   "area": "Mesilla",
+   "lat": 32.2805537,
+   "lon": -106.7962359
+  },
+  {
+   "name": "Mesilla Plaza",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Mesilla",
+   "lat": 32.274,
+   "lon": -106.796,
+   "price": "Free",
+   "blurb": "Historic plaza ringed by adobe shops and restaurants, with a farmers and crafts market on Fridays and Sundays.",
+   "blurbEs": "Plaza histórica rodeada de tiendas y restaurantes de adobe, con mercado de productores y artesanías los viernes y domingos."
+  },
+  {
+   "name": "Las Cruces Railroad Museum",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Downtown",
+   "lat": 32.30931,
+   "lon": -106.7874,
+   "price": "Free",
+   "blurb": "Free railroad history museum in the old Santa Fe depot; open Fri 10–4:30 and Sat 9–4:30.",
+   "blurbEs": "Museo gratuito de historia ferroviaria en la antigua estación de Santa Fe; abre viernes de 10 a 4:30 y sábados de 9 a 4:30."
+  },
+  {
+   "name": "Dripping Springs Natural Area",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Organ Mountains",
+   "lat": 32.3291,
+   "lon": -106.5904,
+   "price": "$5 per vehicle",
+   "blurb": "Easy desert and woodland trails in the Organ Mountains with a visitor center; open 7 a.m. to sunset.",
+   "blurbEs": "Senderos fáciles de desierto y bosque en las Organ Mountains, con centro de visitantes; abre de 7 a.m. hasta el atardecer."
+  }
+ ]
+}

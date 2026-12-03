@@ -1,0 +1,51 @@
+{
+ "city": "tacoma",
+ "updated": "2026-12-03",
+ "source": "Evergreen picks verified on official sites (Metro Parks Tacoma, Museum of Glass) during the Dec 3, 2026 weekly update; restaurant picks still to add",
+ "spots": [
+  {
+   "name": "Point Defiance Zoo & Aquarium",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Point Defiance",
+   "lat": 47.305,
+   "lon": -122.517,
+   "price": "Tickets",
+   "blurb": "Zoo and aquarium in Point Defiance Park; Zoolights runs nightly in winter",
+   "blurbEs": "Zoológico y acuario en Point Defiance Park; Zoolights se enciende cada noche en invierno"
+  },
+  {
+   "name": "Fort Nisqually Living History Museum",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Point Defiance",
+   "lat": 47.3035,
+   "lon": -122.5326,
+   "price": "Tickets",
+   "blurb": "Reconstructed 1850s trading post with costumed interpreters, open Wednesday to Sunday",
+   "blurbEs": "Puesto comercial reconstruido de la década de 1850 con intérpretes de época, abierto de miércoles a domingo"
+  },
+  {
+   "name": "Museum of Glass",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Thea Foss Waterway",
+   "lat": 47.246,
+   "lon": -122.434,
+   "price": "Tickets",
+   "blurb": "Glass art museum with a live Hot Shop, open Wednesday to Sunday; free 5–8 p.m. on third Thursdays",
+   "blurbEs": "Museo de arte en vidrio con un Hot Shop en vivo, abierto de miércoles a domingo; gratis de 5 a 8 p. m. los terceros jueves"
+  },
+  {
+   "name": "Chihuly Bridge of Glass",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Downtown",
+   "lat": 47.246,
+   "lon": -122.434,
+   "price": "Free",
+   "blurb": "Pedestrian bridge lined with Dale Chihuly glass, linking downtown to the Museum of Glass",
+   "blurbEs": "Puente peatonal con obras de vidrio de Dale Chihuly que une el centro con el Museum of Glass"
+  }
+ ]
+}
