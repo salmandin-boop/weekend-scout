@@ -8,267 +8,325 @@ X-WR-CALDESC:Hand-checked weekend picks in Milwaukee, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:milwaukee-admirals-moose-sat-0@weekendscout.app
-DTSTAMP:20261207T091040Z
-DTSTART:20261206T000000Z
-DTEND:20261206T020000Z
-SUMMARY:Admirals vs. Manitoba Moose
+UID:milwaukee-admirals-icehogs-fri-0@weekendscout.app
+DTSTAMP:20261207T094427Z
+DTSTART:20261212T010000Z
+DTEND:20261212T030000Z
+SUMMARY:Admirals vs. Rockford IceHogs
 LOCATION:UWM Panther Arena\, 400 W Kilbourn Ave\, Milwaukee\, WI 53203
-DESCRIPTION:Milwaukee's AHL hockey team hosts the Manitoba Moose on Saturd
- ay evening. The city lists it as Hanukkah with the Admirals night. Tickets
- . Details: https://weekendscout.app/e/milwaukee/admirals-moose/
-URL:https://weekendscout.app/e/milwaukee/admirals-moose/
+DESCRIPTION:Milwaukee's AHL hockey team hosts the Rockford IceHogs in a Fr
+ iday night game downtown. Tickets. Details: https://weekendscout.app/e/mil
+ waukee/admirals-icehogs/
+URL:https://weekendscout.app/e/milwaukee/admirals-icehogs/
 END:VEVENT
 BEGIN:VEVENT
-UID:milwaukee-marquette-wisconsin-sat-0@weekendscout.app
-DTSTAMP:20261207T091040Z
-DTSTART:20261205T190000Z
-DTEND:20261205T210000Z
-SUMMARY:Marquette vs. Wisconsin (men's basketball)
+UID:milwaukee-marquette-mississippi-state-sat-0@weekendscout.app
+DTSTAMP:20261207T094427Z
+DTSTART:20261212T233000Z
+DTEND:20261213T013000Z
+SUMMARY:Marquette vs. Mississippi State (men's basketball)
 LOCATION:Fiserv Forum\, 1111 Vel R. Phillips Ave\, Milwaukee\, WI 53203
-DESCRIPTION:The in-state rivalry comes to Fiserv Forum as Marquette hosts 
- the Wisconsin Badgers on Saturday afternoon. Tickets. Details: https://wee
- kendscout.app/e/milwaukee/marquette-wisconsin/
-URL:https://weekendscout.app/e/milwaukee/marquette-wisconsin/
+DESCRIPTION:Marquette's Golden Eagles host the Mississippi State Bulldogs 
+ in a nonconference game at Fiserv Forum. Tickets. Details: https://weekend
+ scout.app/e/milwaukee/marquette-mississippi-state/
+URL:https://weekendscout.app/e/milwaukee/marquette-mississippi-state/
 END:VEVENT
 BEGIN:VEVENT
-UID:milwaukee-milwaukee-ballet-nutcracker-sat-0@weekendscout.app
-DTSTAMP:20261207T091040Z
-DTSTART:20261206T013000Z
-DTEND:20261206T033000Z
+UID:milwaukee-milwaukee-ballet-nutcracker-fri-0@weekendscout.app
+DTSTAMP:20261207T094427Z
+DTSTART:20261212T013000Z
+DTEND:20261212T033000Z
 SUMMARY:Milwaukee Ballet: The Nutcracker
 LOCATION:Marcus Performing Arts Center\, 929 N Water St\, Milwaukee\, WI 5
  3202
-DESCRIPTION:Opening weekend of Milwaukee Ballet's holiday classic\, with a
-  live orchestra at both performances. Runs through Dec. 26. Tickets. Detai
- ls: https://weekendscout.app/e/milwaukee/milwaukee-ballet-nutcracker/
+DESCRIPTION:Milwaukee Ballet's holiday classic in its second weekend\; the
+  Saturday and Sunday shows have a live orchestra. Runs through Dec. 26. Ti
+ ckets. Details: https://weekendscout.app/e/milwaukee/milwaukee-ballet-nutc
+ racker/
+URL:https://weekendscout.app/e/milwaukee/milwaukee-ballet-nutcracker/
+END:VEVENT
+BEGIN:VEVENT
+UID:milwaukee-milwaukee-ballet-nutcracker-sat-0@weekendscout.app
+DTSTAMP:20261207T094427Z
+DTSTART:20261212T200000Z
+DTEND:20261212T220000Z
+SUMMARY:Milwaukee Ballet: The Nutcracker
+LOCATION:Marcus Performing Arts Center\, 929 N Water St\, Milwaukee\, WI 5
+ 3202
+DESCRIPTION:Milwaukee Ballet's holiday classic in its second weekend\; the
+  Saturday and Sunday shows have a live orchestra. Runs through Dec. 26. Ti
+ ckets. Details: https://weekendscout.app/e/milwaukee/milwaukee-ballet-nutc
+ racker/
+URL:https://weekendscout.app/e/milwaukee/milwaukee-ballet-nutcracker/
+END:VEVENT
+BEGIN:VEVENT
+UID:milwaukee-milwaukee-ballet-nutcracker-sat-1@weekendscout.app
+DTSTAMP:20261207T094427Z
+DTSTART:20261213T013000Z
+DTEND:20261213T033000Z
+SUMMARY:Milwaukee Ballet: The Nutcracker
+LOCATION:Marcus Performing Arts Center\, 929 N Water St\, Milwaukee\, WI 5
+ 3202
+DESCRIPTION:Milwaukee Ballet's holiday classic in its second weekend\; the
+  Saturday and Sunday shows have a live orchestra. Runs through Dec. 26. Ti
+ ckets. Details: https://weekendscout.app/e/milwaukee/milwaukee-ballet-nutc
+ racker/
 URL:https://weekendscout.app/e/milwaukee/milwaukee-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:milwaukee-milwaukee-ballet-nutcracker-sun-0@weekendscout.app
-DTSTAMP:20261207T091040Z
-DTSTART:20261206T190000Z
-DTEND:20261206T210000Z
+DTSTAMP:20261207T094427Z
+DTSTART:20261213T190000Z
+DTEND:20261213T210000Z
 SUMMARY:Milwaukee Ballet: The Nutcracker
 LOCATION:Marcus Performing Arts Center\, 929 N Water St\, Milwaukee\, WI 5
  3202
-DESCRIPTION:Opening weekend of Milwaukee Ballet's holiday classic\, with a
-  live orchestra at both performances. Runs through Dec. 26. Tickets. Detai
- ls: https://weekendscout.app/e/milwaukee/milwaukee-ballet-nutcracker/
+DESCRIPTION:Milwaukee Ballet's holiday classic in its second weekend\; the
+  Saturday and Sunday shows have a live orchestra. Runs through Dec. 26. Ti
+ ckets. Details: https://weekendscout.app/e/milwaukee/milwaukee-ballet-nutc
+ racker/
 URL:https://weekendscout.app/e/milwaukee/milwaukee-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:milwaukee-first-stage-grinch-fri-0@weekendscout.app
-DTSTAMP:20261207T091040Z
-DTSTART:20261205T010000Z
-DTEND:20261205T030000Z
+DTSTAMP:20261207T094427Z
+DTSTART:20261212T010000Z
+DTEND:20261212T030000Z
 SUMMARY:Dr. Seuss's How the Grinch Stole Christmas!
 LOCATION:Todd Wehr Theater\, Marcus Performing Arts Center\, 123 E State S
  t\, Milwaukee\, WI 53202
-DESCRIPTION:First Stage's stage musical of the Dr. Seuss story\, recommend
- ed for ages 5 and up. Saturday's 11 a.m. show is sensory friendly\; runs t
- hrough Dec. 27. Tickets. Details: https://weekendscout.app/e/milwaukee/fir
- st-stage-grinch/
+DESCRIPTION:First Stage's musical of the Dr. Seuss story\, recommended for
+  ages 5 and up. Sunday's 1 p.m. show is a Grandparent Brunch performance. 
+ Tickets. Details: https://weekendscout.app/e/milwaukee/first-stage-grinch/
 URL:https://weekendscout.app/e/milwaukee/first-stage-grinch/
 END:VEVENT
 BEGIN:VEVENT
 UID:milwaukee-first-stage-grinch-sat-0@weekendscout.app
-DTSTAMP:20261207T091040Z
-DTSTART:20261205T170000Z
-DTEND:20261205T190000Z
+DTSTAMP:20261207T094427Z
+DTSTART:20261212T170000Z
+DTEND:20261212T190000Z
 SUMMARY:Dr. Seuss's How the Grinch Stole Christmas!
 LOCATION:Todd Wehr Theater\, Marcus Performing Arts Center\, 123 E State S
  t\, Milwaukee\, WI 53202
-DESCRIPTION:First Stage's stage musical of the Dr. Seuss story\, recommend
- ed for ages 5 and up. Saturday's 11 a.m. show is sensory friendly\; runs t
- hrough Dec. 27. Tickets. Details: https://weekendscout.app/e/milwaukee/fir
- st-stage-grinch/
+DESCRIPTION:First Stage's musical of the Dr. Seuss story\, recommended for
+  ages 5 and up. Sunday's 1 p.m. show is a Grandparent Brunch performance. 
+ Tickets. Details: https://weekendscout.app/e/milwaukee/first-stage-grinch/
 URL:https://weekendscout.app/e/milwaukee/first-stage-grinch/
 END:VEVENT
 BEGIN:VEVENT
 UID:milwaukee-first-stage-grinch-sat-1@weekendscout.app
-DTSTAMP:20261207T091040Z
-DTSTART:20261205T200000Z
-DTEND:20261205T220000Z
+DTSTAMP:20261207T094427Z
+DTSTART:20261212T230000Z
+DTEND:20261213T010000Z
 SUMMARY:Dr. Seuss's How the Grinch Stole Christmas!
 LOCATION:Todd Wehr Theater\, Marcus Performing Arts Center\, 123 E State S
  t\, Milwaukee\, WI 53202
-DESCRIPTION:First Stage's stage musical of the Dr. Seuss story\, recommend
- ed for ages 5 and up. Saturday's 11 a.m. show is sensory friendly\; runs t
- hrough Dec. 27. Tickets. Details: https://weekendscout.app/e/milwaukee/fir
- st-stage-grinch/
-URL:https://weekendscout.app/e/milwaukee/first-stage-grinch/
-END:VEVENT
-BEGIN:VEVENT
-UID:milwaukee-first-stage-grinch-sat-2@weekendscout.app
-DTSTAMP:20261207T091040Z
-DTSTART:20261205T230000Z
-DTEND:20261206T010000Z
-SUMMARY:Dr. Seuss's How the Grinch Stole Christmas!
-LOCATION:Todd Wehr Theater\, Marcus Performing Arts Center\, 123 E State S
- t\, Milwaukee\, WI 53202
-DESCRIPTION:First Stage's stage musical of the Dr. Seuss story\, recommend
- ed for ages 5 and up. Saturday's 11 a.m. show is sensory friendly\; runs t
- hrough Dec. 27. Tickets. Details: https://weekendscout.app/e/milwaukee/fir
- st-stage-grinch/
+DESCRIPTION:First Stage's musical of the Dr. Seuss story\, recommended for
+  ages 5 and up. Sunday's 1 p.m. show is a Grandparent Brunch performance. 
+ Tickets. Details: https://weekendscout.app/e/milwaukee/first-stage-grinch/
 URL:https://weekendscout.app/e/milwaukee/first-stage-grinch/
 END:VEVENT
 BEGIN:VEVENT
 UID:milwaukee-first-stage-grinch-sun-0@weekendscout.app
-DTSTAMP:20261207T091040Z
-DTSTART:20261206T220000Z
-DTEND:20261207T000000Z
+DTSTAMP:20261207T094427Z
+DTSTART:20261213T190000Z
+DTEND:20261213T210000Z
 SUMMARY:Dr. Seuss's How the Grinch Stole Christmas!
 LOCATION:Todd Wehr Theater\, Marcus Performing Arts Center\, 123 E State S
  t\, Milwaukee\, WI 53202
-DESCRIPTION:First Stage's stage musical of the Dr. Seuss story\, recommend
- ed for ages 5 and up. Saturday's 11 a.m. show is sensory friendly\; runs t
- hrough Dec. 27. Tickets. Details: https://weekendscout.app/e/milwaukee/fir
- st-stage-grinch/
+DESCRIPTION:First Stage's musical of the Dr. Seuss story\, recommended for
+  ages 5 and up. Sunday's 1 p.m. show is a Grandparent Brunch performance. 
+ Tickets. Details: https://weekendscout.app/e/milwaukee/first-stage-grinch/
 URL:https://weekendscout.app/e/milwaukee/first-stage-grinch/
 END:VEVENT
 BEGIN:VEVENT
-UID:milwaukee-christmas-in-the-ward-fri-0@weekendscout.app
-DTSTAMP:20261207T091040Z
-DTSTART:20261204T230000Z
-DTEND:20261205T020000Z
-SUMMARY:Christmas in the Ward
-LOCATION:Catalano Square\, 147 N Broadway\, Milwaukee\, WI 53202
-DESCRIPTION:The Historic Third Ward's tree lighting with Santa at 6 p.m.\,
-  live reindeer\, s'mores\, food trucks and fireworks over the river at 6:4
- 5 p.m. Free. Details: https://weekendscout.app/e/milwaukee/christmas-in-th
- e-ward/
-URL:https://weekendscout.app/e/milwaukee/christmas-in-the-ward/
+UID:milwaukee-first-stage-grinch-sun-1@weekendscout.app
+DTSTAMP:20261207T094427Z
+DTSTART:20261213T220000Z
+DTEND:20261214T000000Z
+SUMMARY:Dr. Seuss's How the Grinch Stole Christmas!
+LOCATION:Todd Wehr Theater\, Marcus Performing Arts Center\, 123 E State S
+ t\, Milwaukee\, WI 53202
+DESCRIPTION:First Stage's musical of the Dr. Seuss story\, recommended for
+  ages 5 and up. Sunday's 1 p.m. show is a Grandparent Brunch performance. 
+ Tickets. Details: https://weekendscout.app/e/milwaukee/first-stage-grinch/
+URL:https://weekendscout.app/e/milwaukee/first-stage-grinch/
 END:VEVENT
 BEGIN:VEVENT
-UID:milwaukee-mannheim-steamroller-christmas-sun-0@weekendscout.app
-DTSTAMP:20261207T091040Z
-DTSTART:20261206T210000Z
-DTEND:20261206T230000Z
-SUMMARY:Mannheim Steamroller Christmas by Chip Davis
+UID:milwaukee-cirque-dreams-holidaze-fri-0@weekendscout.app
+DTSTAMP:20261207T094427Z
+DTSTART:20261212T010000Z
+DTEND:20261212T030000Z
+SUMMARY:Cirque Dreams Holidaze
 LOCATION:Miller High Life Theatre\, 500 W Kilbourn Ave\, Milwaukee\, WI 53
  203
-DESCRIPTION:The long-running holiday concert tour stops in Milwaukee for a
-  Sunday matinee. Doors open at 2 p.m. Tickets. Details: https://weekendsco
- ut.app/e/milwaukee/mannheim-steamroller-christmas/
-URL:https://weekendscout.app/e/milwaukee/mannheim-steamroller-christmas/
+DESCRIPTION:The touring holiday circus show of acrobats\, aerialists and c
+ ostumed characters plays four shows over the weekend. Tickets. Details: ht
+ tps://weekendscout.app/e/milwaukee/cirque-dreams-holidaze/
+URL:https://weekendscout.app/e/milwaukee/cirque-dreams-holidaze/
 END:VEVENT
 BEGIN:VEVENT
-UID:milwaukee-zoo-wild-lights-fri-0@weekendscout.app
-DTSTAMP:20261207T091040Z
-DTSTART:20261204T233000Z
-DTEND:20261205T030000Z
-SUMMARY:Wild Lights at the Milwaukee County Zoo
-LOCATION:Milwaukee County Zoo\, 10001 W Bluemound Rd\, Milwaukee\, WI 5322
- 6
-DESCRIPTION:An evening walk through holiday light displays at the zoo. Las
- t admission is 8:15 p.m.\; children 2 and under are free. $18 adults\, $16
-  kids (online). Details: https://weekendscout.app/e/milwaukee/zoo-wild-lig
- hts/
-URL:https://weekendscout.app/e/milwaukee/zoo-wild-lights/
+UID:milwaukee-cirque-dreams-holidaze-sat-0@weekendscout.app
+DTSTAMP:20261207T094427Z
+DTSTART:20261212T200000Z
+DTEND:20261212T220000Z
+SUMMARY:Cirque Dreams Holidaze
+LOCATION:Miller High Life Theatre\, 500 W Kilbourn Ave\, Milwaukee\, WI 53
+ 203
+DESCRIPTION:The touring holiday circus show of acrobats\, aerialists and c
+ ostumed characters plays four shows over the weekend. Tickets. Details: ht
+ tps://weekendscout.app/e/milwaukee/cirque-dreams-holidaze/
+URL:https://weekendscout.app/e/milwaukee/cirque-dreams-holidaze/
 END:VEVENT
 BEGIN:VEVENT
-UID:milwaukee-zoo-wild-lights-sat-0@weekendscout.app
-DTSTAMP:20261207T091040Z
-DTSTART:20261205T233000Z
-DTEND:20261206T030000Z
-SUMMARY:Wild Lights at the Milwaukee County Zoo
-LOCATION:Milwaukee County Zoo\, 10001 W Bluemound Rd\, Milwaukee\, WI 5322
- 6
-DESCRIPTION:An evening walk through holiday light displays at the zoo. Las
- t admission is 8:15 p.m.\; children 2 and under are free. $18 adults\, $16
-  kids (online). Details: https://weekendscout.app/e/milwaukee/zoo-wild-lig
- hts/
-URL:https://weekendscout.app/e/milwaukee/zoo-wild-lights/
+UID:milwaukee-cirque-dreams-holidaze-sat-1@weekendscout.app
+DTSTAMP:20261207T094427Z
+DTSTART:20261213T010000Z
+DTEND:20261213T030000Z
+SUMMARY:Cirque Dreams Holidaze
+LOCATION:Miller High Life Theatre\, 500 W Kilbourn Ave\, Milwaukee\, WI 53
+ 203
+DESCRIPTION:The touring holiday circus show of acrobats\, aerialists and c
+ ostumed characters plays four shows over the weekend. Tickets. Details: ht
+ tps://weekendscout.app/e/milwaukee/cirque-dreams-holidaze/
+URL:https://weekendscout.app/e/milwaukee/cirque-dreams-holidaze/
+END:VEVENT
+BEGIN:VEVENT
+UID:milwaukee-cirque-dreams-holidaze-sun-0@weekendscout.app
+DTSTAMP:20261207T094427Z
+DTSTART:20261213T200000Z
+DTEND:20261213T220000Z
+SUMMARY:Cirque Dreams Holidaze
+LOCATION:Miller High Life Theatre\, 500 W Kilbourn Ave\, Milwaukee\, WI 53
+ 203
+DESCRIPTION:The touring holiday circus show of acrobats\, aerialists and c
+ ostumed characters plays four shows over the weekend. Tickets. Details: ht
+ tps://weekendscout.app/e/milwaukee/cirque-dreams-holidaze/
+URL:https://weekendscout.app/e/milwaukee/cirque-dreams-holidaze/
+END:VEVENT
+BEGIN:VEVENT
+UID:milwaukee-ben-rector-christmas-2026-sat-0@weekendscout.app
+DTSTAMP:20261207T094427Z
+DTSTART:20261212T213000Z
+DTEND:20261212T233000Z
+SUMMARY:Ben Rector Christmas Tour
+LOCATION:The Riverside Theater\, 116 W Wisconsin Ave\, Milwaukee\, WI 5320
+ 3
+DESCRIPTION:Singer-songwriter Ben Rector's holiday tour plays two Saturday
+  shows at the Riverside. Doors open an hour before each show. Tickets. Det
+ ails: https://weekendscout.app/e/milwaukee/ben-rector-christmas-2026/
+URL:https://weekendscout.app/e/milwaukee/ben-rector-christmas-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:milwaukee-ben-rector-christmas-2026-sat-1@weekendscout.app
+DTSTAMP:20261207T094427Z
+DTSTART:20261213T013000Z
+DTEND:20261213T033000Z
+SUMMARY:Ben Rector Christmas Tour
+LOCATION:The Riverside Theater\, 116 W Wisconsin Ave\, Milwaukee\, WI 5320
+ 3
+DESCRIPTION:Singer-songwriter Ben Rector's holiday tour plays two Saturday
+  shows at the Riverside. Doors open an hour before each show. Tickets. Det
+ ails: https://weekendscout.app/e/milwaukee/ben-rector-christmas-2026/
+URL:https://weekendscout.app/e/milwaukee/ben-rector-christmas-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:milwaukee-milwaukee-rep-christmas-carol-fri-0@weekendscout.app
+DTSTAMP:20261207T094427Z
+DTSTART:20261212T010000Z
+DTEND:20261212T030000Z
+SUMMARY:A Christmas Carol (Milwaukee Rep)
+LOCATION:The Pabst Theater\, 144 E Wells St\, Milwaukee\, WI 53202
+DESCRIPTION:Milwaukee Rep's annual staging of the Dickens story at the his
+ toric Pabst Theater\, recommended for ages 6 and up. Runs through Dec. 24 
+ (about 2 hours 10 minutes). Tickets. Details: https://weekendscout.app/e/m
+ ilwaukee/milwaukee-rep-christmas-carol/
+URL:https://weekendscout.app/e/milwaukee/milwaukee-rep-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:milwaukee-milwaukee-holiday-lights-festival-fri-0@weekendscout.app
-DTSTAMP:20261207T091040Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
+DTSTAMP:20261207T094427Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
 TRANSP:TRANSPARENT
 SUMMARY:Milwaukee Holiday Lights Festival
 LOCATION:Pere Marquette Park and downtown parks\, 900 N Plankinton Ave\, M
  ilwaukee\, WI 53203
 DESCRIPTION:Themed light displays fill Pere Marquette Park\, Cathedral Squ
- are\, Zeidler Union Square and Red Arrow Park\, with chandeliers over 18 b
- locks of Wisconsin Avenue. Runs through Jan. 1. Free. Details: https://wee
- kendscout.app/e/milwaukee/milwaukee-holiday-lights-festival/
+ are\, Zeidler Union Square and Red Arrow Park through Jan. 1. The narrated
+  Jingle Bus tour ($8) runs Fri–Sun\, 5 to 8:20 p.m. Free. Details: https
+ ://weekendscout.app/e/milwaukee/milwaukee-holiday-lights-festival/
 URL:https://weekendscout.app/e/milwaukee/milwaukee-holiday-lights-festival/
 END:VEVENT
 BEGIN:VEVENT
 UID:milwaukee-milwaukee-holiday-lights-festival-sat-0@weekendscout.app
-DTSTAMP:20261207T091040Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
+DTSTAMP:20261207T094427Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
 SUMMARY:Milwaukee Holiday Lights Festival
 LOCATION:Pere Marquette Park and downtown parks\, 900 N Plankinton Ave\, M
  ilwaukee\, WI 53203
 DESCRIPTION:Themed light displays fill Pere Marquette Park\, Cathedral Squ
- are\, Zeidler Union Square and Red Arrow Park\, with chandeliers over 18 b
- locks of Wisconsin Avenue. Runs through Jan. 1. Free. Details: https://wee
- kendscout.app/e/milwaukee/milwaukee-holiday-lights-festival/
+ are\, Zeidler Union Square and Red Arrow Park through Jan. 1. The narrated
+  Jingle Bus tour ($8) runs Fri–Sun\, 5 to 8:20 p.m. Free. Details: https
+ ://weekendscout.app/e/milwaukee/milwaukee-holiday-lights-festival/
 URL:https://weekendscout.app/e/milwaukee/milwaukee-holiday-lights-festival/
 END:VEVENT
 BEGIN:VEVENT
 UID:milwaukee-milwaukee-holiday-lights-festival-sun-0@weekendscout.app
-DTSTAMP:20261207T091040Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
+DTSTAMP:20261207T094427Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT
 SUMMARY:Milwaukee Holiday Lights Festival
 LOCATION:Pere Marquette Park and downtown parks\, 900 N Plankinton Ave\, M
  ilwaukee\, WI 53203
 DESCRIPTION:Themed light displays fill Pere Marquette Park\, Cathedral Squ
- are\, Zeidler Union Square and Red Arrow Park\, with chandeliers over 18 b
- locks of Wisconsin Avenue. Runs through Jan. 1. Free. Details: https://wee
- kendscout.app/e/milwaukee/milwaukee-holiday-lights-festival/
+ are\, Zeidler Union Square and Red Arrow Park through Jan. 1. The narrated
+  Jingle Bus tour ($8) runs Fri–Sun\, 5 to 8:20 p.m. Free. Details: https
+ ://weekendscout.app/e/milwaukee/milwaukee-holiday-lights-festival/
 URL:https://weekendscout.app/e/milwaukee/milwaukee-holiday-lights-festival/
 END:VEVENT
 BEGIN:VEVENT
-UID:milwaukee-deer-district-holiday-market-fri-0@weekendscout.app
-DTSTAMP:20261207T091040Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-TRANSP:TRANSPARENT
-SUMMARY:Deer District Holiday Market
-LOCATION:The Plaza at Fiserv Forum\, 1111 Vel R. Phillips Ave\, Milwaukee\
- , WI 53203
-DESCRIPTION:A free outdoor holiday market with local vendors\, photo spots
-  and Santa's Mailbox on the Fiserv Forum plaza. Runs through Dec. 6\; chec
- k daily hours before you go. Free. Details: https://weekendscout.app/e/mil
- waukee/deer-district-holiday-market/
-URL:https://weekendscout.app/e/milwaukee/deer-district-holiday-market/
+UID:milwaukee-cocoa-with-the-clauses-sat-0@weekendscout.app
+DTSTAMP:20261207T094427Z
+DTSTART:20261212T170000Z
+DTEND:20261212T200000Z
+SUMMARY:Cocoa with the Clauses
+LOCATION:Cathedral Square Park\, Cathedral Square Park\, E Wells St & N Ja
+ ckson St\, Milwaukee\, WI 53202
+DESCRIPTION:Free photos with Santa and Mrs. Claus\, cookies and hot cocoa 
+ in Cathedral Square Park\, part of the Holiday Lights Festival. Free. Deta
+ ils: https://weekendscout.app/e/milwaukee/cocoa-with-the-clauses/
+URL:https://weekendscout.app/e/milwaukee/cocoa-with-the-clauses/
 END:VEVENT
 BEGIN:VEVENT
-UID:milwaukee-deer-district-holiday-market-sat-0@weekendscout.app
-DTSTAMP:20261207T091040Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-TRANSP:TRANSPARENT
-SUMMARY:Deer District Holiday Market
-LOCATION:The Plaza at Fiserv Forum\, 1111 Vel R. Phillips Ave\, Milwaukee\
- , WI 53203
-DESCRIPTION:A free outdoor holiday market with local vendors\, photo spots
-  and Santa's Mailbox on the Fiserv Forum plaza. Runs through Dec. 6\; chec
- k daily hours before you go. Free. Details: https://weekendscout.app/e/mil
- waukee/deer-district-holiday-market/
-URL:https://weekendscout.app/e/milwaukee/deer-district-holiday-market/
+UID:milwaukee-zoo-wild-lights-fri-0@weekendscout.app
+DTSTAMP:20261207T094427Z
+DTSTART:20261211T233000Z
+DTEND:20261212T030000Z
+SUMMARY:Wild Lights at the Milwaukee County Zoo
+LOCATION:Milwaukee County Zoo\, 10001 W Bluemound Rd\, Milwaukee\, WI 5322
+ 6
+DESCRIPTION:An evening walk through holiday light displays at the zoo\, wi
+ th Santa visiting Friday and Saturday. Last admission is 8:15 p.m.\; kids 
+ 2 and under are free. $18 adults\, $16 kids (online). Details: https://wee
+ kendscout.app/e/milwaukee/zoo-wild-lights/
+URL:https://weekendscout.app/e/milwaukee/zoo-wild-lights/
 END:VEVENT
 BEGIN:VEVENT
-UID:milwaukee-deer-district-holiday-market-sun-0@weekendscout.app
-DTSTAMP:20261207T091040Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-TRANSP:TRANSPARENT
-SUMMARY:Deer District Holiday Market
-LOCATION:The Plaza at Fiserv Forum\, 1111 Vel R. Phillips Ave\, Milwaukee\
- , WI 53203
-DESCRIPTION:A free outdoor holiday market with local vendors\, photo spots
-  and Santa's Mailbox on the Fiserv Forum plaza. Runs through Dec. 6\; chec
- k daily hours before you go. Free. Details: https://weekendscout.app/e/mil
- waukee/deer-district-holiday-market/
-URL:https://weekendscout.app/e/milwaukee/deer-district-holiday-market/
+UID:milwaukee-zoo-wild-lights-sat-0@weekendscout.app
+DTSTAMP:20261207T094427Z
+DTSTART:20261212T233000Z
+DTEND:20261213T030000Z
+SUMMARY:Wild Lights at the Milwaukee County Zoo
+LOCATION:Milwaukee County Zoo\, 10001 W Bluemound Rd\, Milwaukee\, WI 5322
+ 6
+DESCRIPTION:An evening walk through holiday light displays at the zoo\, wi
+ th Santa visiting Friday and Saturday. Last admission is 8:15 p.m.\; kids 
+ 2 and under are free. $18 adults\, $16 kids (online). Details: https://wee
+ kendscout.app/e/milwaukee/zoo-wild-lights/
+URL:https://weekendscout.app/e/milwaukee/zoo-wild-lights/
 END:VEVENT
 END:VCALENDAR

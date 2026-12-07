@@ -8,105 +8,244 @@ X-WR-CALDESC:Hand-checked weekend picks in Raleigh, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:raleigh-hurricanes-maple-leafs-dec5-sat-0@weekendscout.app
-DTSTAMP:20261207T091040Z
-DTSTART:20261206T000000Z
-DTEND:20261206T020000Z
-SUMMARY:Hurricanes vs. Maple Leafs
+UID:raleigh-hurricanes-bruins-dec13-sun-0@weekendscout.app
+DTSTAMP:20261207T094427Z
+DTSTART:20261213T180000Z
+DTEND:20261213T200000Z
+SUMMARY:Hurricanes vs. Boston Bruins
 LOCATION:Lenovo Center\, 1400 Edwards Mill Rd\, Raleigh\, NC 27607
-DESCRIPTION:The Carolina Hurricanes host the Toronto Maple Leafs on Saturd
- ay night. Tickets. Details: https://weekendscout.app/e/raleigh/hurricanes-
- maple-leafs-dec5/
-URL:https://weekendscout.app/e/raleigh/hurricanes-maple-leafs-dec5/
+DESCRIPTION:The Carolina Hurricanes host the Boston Bruins in a Sunday mat
+ inee. Tickets. Details: https://weekendscout.app/e/raleigh/hurricanes-brui
+ ns-dec13/
+URL:https://weekendscout.app/e/raleigh/hurricanes-bruins-dec13/
 END:VEVENT
 BEGIN:VEVENT
-UID:raleigh-nc-symphony-handels-messiah-2026-fri-0@weekendscout.app
-DTSTAMP:20261207T091040Z
-DTSTART:20261205T003000Z
-DTEND:20261205T023000Z
-SUMMARY:NC Symphony: Handel's Messiah
+UID:raleigh-carolina-ballet-nutcracker-2026-fri-0@weekendscout.app
+DTSTAMP:20261207T094427Z
+DTSTART:20261212T000000Z
+DTEND:20261212T020000Z
+SUMMARY:Carolina Ballet: The Nutcracker
+LOCATION:Raleigh Memorial Auditorium\, 2 East South Street\, Raleigh\, NC 
+ 27601
+DESCRIPTION:Carolina Ballet's holiday Nutcracker returns to Raleigh Memori
+ al Auditorium\, with six performances this weekend. Doors open 60 minutes 
+ before each show. Tickets. Details: https://weekendscout.app/e/raleigh/car
+ olina-ballet-nutcracker-2026/
+URL:https://weekendscout.app/e/raleigh/carolina-ballet-nutcracker-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:raleigh-carolina-ballet-nutcracker-2026-sat-0@weekendscout.app
+DTSTAMP:20261207T094427Z
+DTSTART:20261212T190000Z
+DTEND:20261212T210000Z
+SUMMARY:Carolina Ballet: The Nutcracker
+LOCATION:Raleigh Memorial Auditorium\, 2 East South Street\, Raleigh\, NC 
+ 27601
+DESCRIPTION:Carolina Ballet's holiday Nutcracker returns to Raleigh Memori
+ al Auditorium\, with six performances this weekend. Doors open 60 minutes 
+ before each show. Tickets. Details: https://weekendscout.app/e/raleigh/car
+ olina-ballet-nutcracker-2026/
+URL:https://weekendscout.app/e/raleigh/carolina-ballet-nutcracker-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:raleigh-carolina-ballet-nutcracker-2026-sat-1@weekendscout.app
+DTSTAMP:20261207T094427Z
+DTSTART:20261213T000000Z
+DTEND:20261213T020000Z
+SUMMARY:Carolina Ballet: The Nutcracker
+LOCATION:Raleigh Memorial Auditorium\, 2 East South Street\, Raleigh\, NC 
+ 27601
+DESCRIPTION:Carolina Ballet's holiday Nutcracker returns to Raleigh Memori
+ al Auditorium\, with six performances this weekend. Doors open 60 minutes 
+ before each show. Tickets. Details: https://weekendscout.app/e/raleigh/car
+ olina-ballet-nutcracker-2026/
+URL:https://weekendscout.app/e/raleigh/carolina-ballet-nutcracker-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:raleigh-carolina-ballet-nutcracker-2026-sun-0@weekendscout.app
+DTSTAMP:20261207T094427Z
+DTSTART:20261213T180000Z
+DTEND:20261213T200000Z
+SUMMARY:Carolina Ballet: The Nutcracker
+LOCATION:Raleigh Memorial Auditorium\, 2 East South Street\, Raleigh\, NC 
+ 27601
+DESCRIPTION:Carolina Ballet's holiday Nutcracker returns to Raleigh Memori
+ al Auditorium\, with six performances this weekend. Doors open 60 minutes 
+ before each show. Tickets. Details: https://weekendscout.app/e/raleigh/car
+ olina-ballet-nutcracker-2026/
+URL:https://weekendscout.app/e/raleigh/carolina-ballet-nutcracker-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:raleigh-carolina-ballet-nutcracker-2026-sun-1@weekendscout.app
+DTSTAMP:20261207T094427Z
+DTSTART:20261213T220000Z
+DTEND:20261214T000000Z
+SUMMARY:Carolina Ballet: The Nutcracker
+LOCATION:Raleigh Memorial Auditorium\, 2 East South Street\, Raleigh\, NC 
+ 27601
+DESCRIPTION:Carolina Ballet's holiday Nutcracker returns to Raleigh Memori
+ al Auditorium\, with six performances this weekend. Doors open 60 minutes 
+ before each show. Tickets. Details: https://weekendscout.app/e/raleigh/car
+ olina-ballet-nutcracker-2026/
+URL:https://weekendscout.app/e/raleigh/carolina-ballet-nutcracker-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:raleigh-nc-symphony-holiday-pops-2026-fri-0@weekendscout.app
+DTSTAMP:20261207T094427Z
+DTSTART:20261212T003000Z
+DTEND:20261212T023000Z
+SUMMARY:NC Symphony: Holiday Pops
 LOCATION:Meymandi Concert Hall (Martin Marietta Center)\, 2 East South Str
  eet\, Raleigh\, NC 27601
-DESCRIPTION:The North Carolina Symphony and North Carolina Master Chorale 
- perform Handel's Messiah\, "Hallelujah" Chorus included\, with four guest 
- soloists. Doors open 90 minutes before each show. Tickets. Details: https:
- //weekendscout.app/e/raleigh/nc-symphony-handels-messiah-2026/
-URL:https://weekendscout.app/e/raleigh/nc-symphony-handels-messiah-2026/
+DESCRIPTION:The North Carolina Symphony\, led by David Glover\, plays fest
+ ive hits and holiday classics\, with an early chance to meet Santa. Friday
+  is Ugly Sweater Night with a contest\; children 2 and under are not permi
+ tted. Tickets. Details: https://weekendscout.app/e/raleigh/nc-symphony-hol
+ iday-pops-2026/
+URL:https://weekendscout.app/e/raleigh/nc-symphony-holiday-pops-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:raleigh-nc-symphony-handels-messiah-2026-sat-0@weekendscout.app
-DTSTAMP:20261207T091040Z
-DTSTART:20261205T200000Z
-DTEND:20261205T220000Z
-SUMMARY:NC Symphony: Handel's Messiah
+UID:raleigh-nc-symphony-holiday-pops-2026-sat-0@weekendscout.app
+DTSTAMP:20261207T094427Z
+DTSTART:20261212T200000Z
+DTEND:20261212T220000Z
+SUMMARY:NC Symphony: Holiday Pops
 LOCATION:Meymandi Concert Hall (Martin Marietta Center)\, 2 East South Str
  eet\, Raleigh\, NC 27601
-DESCRIPTION:The North Carolina Symphony and North Carolina Master Chorale 
- perform Handel's Messiah\, "Hallelujah" Chorus included\, with four guest 
- soloists. Doors open 90 minutes before each show. Tickets. Details: https:
- //weekendscout.app/e/raleigh/nc-symphony-handels-messiah-2026/
-URL:https://weekendscout.app/e/raleigh/nc-symphony-handels-messiah-2026/
+DESCRIPTION:The North Carolina Symphony\, led by David Glover\, plays fest
+ ive hits and holiday classics\, with an early chance to meet Santa. Friday
+  is Ugly Sweater Night with a contest\; children 2 and under are not permi
+ tted. Tickets. Details: https://weekendscout.app/e/raleigh/nc-symphony-hol
+ iday-pops-2026/
+URL:https://weekendscout.app/e/raleigh/nc-symphony-holiday-pops-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:raleigh-leanne-morgan-lenovo-dec6-sun-0@weekendscout.app
-DTSTAMP:20261207T091040Z
-DTSTART:20261207T000000Z
-DTEND:20261207T020000Z
-SUMMARY:Leanne Morgan: The Time of Our Lives Tour
-LOCATION:Lenovo Center\, 1400 Edwards Mill Rd\, Raleigh\, NC 27607
-DESCRIPTION:Southern stand-up Leanne Morgan\, star of the Netflix special 
- I'm Every Woman and the sitcom Leanne\, brings her arena tour to Raleigh. 
- Doors open at 6 p.m. Tickets. Details: https://weekendscout.app/e/raleigh/
- leanne-morgan-lenovo-dec6/
-URL:https://weekendscout.app/e/raleigh/leanne-morgan-lenovo-dec6/
+UID:raleigh-nc-symphony-holiday-pops-2026-sat-1@weekendscout.app
+DTSTAMP:20261207T094427Z
+DTSTART:20261213T003000Z
+DTEND:20261213T023000Z
+SUMMARY:NC Symphony: Holiday Pops
+LOCATION:Meymandi Concert Hall (Martin Marietta Center)\, 2 East South Str
+ eet\, Raleigh\, NC 27601
+DESCRIPTION:The North Carolina Symphony\, led by David Glover\, plays fest
+ ive hits and holiday classics\, with an early chance to meet Santa. Friday
+  is Ugly Sweater Night with a contest\; children 2 and under are not permi
+ tted. Tickets. Details: https://weekendscout.app/e/raleigh/nc-symphony-hol
+ iday-pops-2026/
+URL:https://weekendscout.app/e/raleigh/nc-symphony-holiday-pops-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:raleigh-rlt-cinderella-2026-fri-0@weekendscout.app
+DTSTAMP:20261207T094427Z
+DTSTART:20261212T003000Z
+DTEND:20261212T023000Z
+SUMMARY:Cinderella
+LOCATION:Raleigh Little Theatre\, 301 Pogue Street\, Raleigh\, NC 27607
+DESCRIPTION:Raleigh Little Theatre's beloved holiday panto\, a 90-minute s
+ how with no intermission for kids of all ages\, runs through Dec. 20. Sund
+ ay's 3 p.m. show has audio description. $35–$42. Details: https://weeken
+ dscout.app/e/raleigh/rlt-cinderella-2026/
+URL:https://weekendscout.app/e/raleigh/rlt-cinderella-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:raleigh-rlt-cinderella-2026-sat-0@weekendscout.app
+DTSTAMP:20261207T094427Z
+DTSTART:20261212T190000Z
+DTEND:20261212T210000Z
+SUMMARY:Cinderella
+LOCATION:Raleigh Little Theatre\, 301 Pogue Street\, Raleigh\, NC 27607
+DESCRIPTION:Raleigh Little Theatre's beloved holiday panto\, a 90-minute s
+ how with no intermission for kids of all ages\, runs through Dec. 20. Sund
+ ay's 3 p.m. show has audio description. $35–$42. Details: https://weeken
+ dscout.app/e/raleigh/rlt-cinderella-2026/
+URL:https://weekendscout.app/e/raleigh/rlt-cinderella-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:raleigh-rlt-cinderella-2026-sat-1@weekendscout.app
+DTSTAMP:20261207T094427Z
+DTSTART:20261212T223000Z
+DTEND:20261213T003000Z
+SUMMARY:Cinderella
+LOCATION:Raleigh Little Theatre\, 301 Pogue Street\, Raleigh\, NC 27607
+DESCRIPTION:Raleigh Little Theatre's beloved holiday panto\, a 90-minute s
+ how with no intermission for kids of all ages\, runs through Dec. 20. Sund
+ ay's 3 p.m. show has audio description. $35–$42. Details: https://weeken
+ dscout.app/e/raleigh/rlt-cinderella-2026/
+URL:https://weekendscout.app/e/raleigh/rlt-cinderella-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:raleigh-rlt-cinderella-2026-sun-0@weekendscout.app
+DTSTAMP:20261207T094427Z
+DTSTART:20261213T163000Z
+DTEND:20261213T183000Z
+SUMMARY:Cinderella
+LOCATION:Raleigh Little Theatre\, 301 Pogue Street\, Raleigh\, NC 27607
+DESCRIPTION:Raleigh Little Theatre's beloved holiday panto\, a 90-minute s
+ how with no intermission for kids of all ages\, runs through Dec. 20. Sund
+ ay's 3 p.m. show has audio description. $35–$42. Details: https://weeken
+ dscout.app/e/raleigh/rlt-cinderella-2026/
+URL:https://weekendscout.app/e/raleigh/rlt-cinderella-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:raleigh-rlt-cinderella-2026-sun-1@weekendscout.app
+DTSTAMP:20261207T094427Z
+DTSTART:20261213T200000Z
+DTEND:20261213T220000Z
+SUMMARY:Cinderella
+LOCATION:Raleigh Little Theatre\, 301 Pogue Street\, Raleigh\, NC 27607
+DESCRIPTION:Raleigh Little Theatre's beloved holiday panto\, a 90-minute s
+ how with no intermission for kids of all ages\, runs through Dec. 20. Sund
+ ay's 3 p.m. show has audio description. $35–$42. Details: https://weeken
+ dscout.app/e/raleigh/rlt-cinderella-2026/
+URL:https://weekendscout.app/e/raleigh/rlt-cinderella-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:raleigh-nc-chinese-lantern-festival-2026-fri-0@weekendscout.app
-DTSTAMP:20261207T091040Z
-DTSTART:20261204T230000Z
-DTEND:20261205T030000Z
+DTSTAMP:20261207T094427Z
+DTSTART:20261211T230000Z
+DTEND:20261212T030000Z
 SUMMARY:North Carolina Chinese Lantern Festival
 LOCATION:Koka Booth Amphitheatre\, 8003 Regency Parkway\, Cary\, NC 27518
 DESCRIPTION:The 11th annual lantern festival fills the amphitheatre ground
  s with illuminated displays and stage performances. Runs nightly through J
- an. 10\; last entry 9 p.m.\, and kids 2 and under are free. Tickets (kids 
- 2 and under free). Details: https://weekendscout.app/e/raleigh/nc-chinese-
- lantern-festival-2026/
+ an. 10\; arrive by 9 p.m.\, and kids 2 and under are free. Check ticket pr
+ ices (kids 2 and under free). Details: https://weekendscout.app/e/raleigh/
+ nc-chinese-lantern-festival-2026/
 URL:https://weekendscout.app/e/raleigh/nc-chinese-lantern-festival-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:raleigh-nc-chinese-lantern-festival-2026-sat-0@weekendscout.app
-DTSTAMP:20261207T091040Z
-DTSTART:20261205T230000Z
-DTEND:20261206T030000Z
+DTSTAMP:20261207T094427Z
+DTSTART:20261212T230000Z
+DTEND:20261213T030000Z
 SUMMARY:North Carolina Chinese Lantern Festival
 LOCATION:Koka Booth Amphitheatre\, 8003 Regency Parkway\, Cary\, NC 27518
 DESCRIPTION:The 11th annual lantern festival fills the amphitheatre ground
  s with illuminated displays and stage performances. Runs nightly through J
- an. 10\; last entry 9 p.m.\, and kids 2 and under are free. Tickets (kids 
- 2 and under free). Details: https://weekendscout.app/e/raleigh/nc-chinese-
- lantern-festival-2026/
+ an. 10\; arrive by 9 p.m.\, and kids 2 and under are free. Check ticket pr
+ ices (kids 2 and under free). Details: https://weekendscout.app/e/raleigh/
+ nc-chinese-lantern-festival-2026/
 URL:https://weekendscout.app/e/raleigh/nc-chinese-lantern-festival-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:raleigh-nc-chinese-lantern-festival-2026-sun-0@weekendscout.app
-DTSTAMP:20261207T091040Z
-DTSTART:20261206T230000Z
-DTEND:20261207T030000Z
+DTSTAMP:20261207T094427Z
+DTSTART:20261213T230000Z
+DTEND:20261214T030000Z
 SUMMARY:North Carolina Chinese Lantern Festival
 LOCATION:Koka Booth Amphitheatre\, 8003 Regency Parkway\, Cary\, NC 27518
 DESCRIPTION:The 11th annual lantern festival fills the amphitheatre ground
  s with illuminated displays and stage performances. Runs nightly through J
- an. 10\; last entry 9 p.m.\, and kids 2 and under are free. Tickets (kids 
- 2 and under free). Details: https://weekendscout.app/e/raleigh/nc-chinese-
- lantern-festival-2026/
+ an. 10\; arrive by 9 p.m.\, and kids 2 and under are free. Check ticket pr
+ ices (kids 2 and under free). Details: https://weekendscout.app/e/raleigh/
+ nc-chinese-lantern-festival-2026/
 URL:https://weekendscout.app/e/raleigh/nc-chinese-lantern-festival-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:raleigh-festibull-of-lights-2026-fri-0@weekendscout.app
-DTSTAMP:20261207T091040Z
-DTSTART:20261204T223000Z
-DTEND:20261205T020000Z
+DTSTAMP:20261207T094427Z
+DTSTART:20261211T223000Z
+DTEND:20261212T020000Z
 SUMMARY:FestiBull of Lights
 LOCATION:Durham Bulls Athletic Park\, 409 Blackwell St\, Durham\, NC 27701
 DESCRIPTION:A walk-through holiday light show synced to music at the Durha
@@ -117,9 +256,9 @@ URL:https://weekendscout.app/e/raleigh/festibull-of-lights-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:raleigh-festibull-of-lights-2026-sat-0@weekendscout.app
-DTSTAMP:20261207T091040Z
-DTSTART:20261205T223000Z
-DTEND:20261206T020000Z
+DTSTAMP:20261207T094427Z
+DTSTART:20261212T223000Z
+DTEND:20261213T020000Z
 SUMMARY:FestiBull of Lights
 LOCATION:Durham Bulls Athletic Park\, 409 Blackwell St\, Durham\, NC 27701
 DESCRIPTION:A walk-through holiday light show synced to music at the Durha
@@ -130,9 +269,9 @@ URL:https://weekendscout.app/e/raleigh/festibull-of-lights-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:raleigh-festibull-of-lights-2026-sun-0@weekendscout.app
-DTSTAMP:20261207T091040Z
-DTSTART:20261206T223000Z
-DTEND:20261207T020000Z
+DTSTAMP:20261207T094427Z
+DTSTART:20261213T223000Z
+DTEND:20261214T020000Z
 SUMMARY:FestiBull of Lights
 LOCATION:Durham Bulls Athletic Park\, 409 Blackwell St\, Durham\, NC 27701
 DESCRIPTION:A walk-through holiday light show synced to music at the Durha
@@ -142,17 +281,107 @@ DESCRIPTION:A walk-through holiday light show synced to music at the Durha
 URL:https://weekendscout.app/e/raleigh/festibull-of-lights-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:raleigh-sip-n-shop-holiday-market-2026-fri-0@weekendscout.app
-DTSTAMP:20261207T091040Z
-DTSTART:20261204T220000Z
-DTEND:20261205T020000Z
-SUMMARY:Sip N' Shop Holiday Market
+UID:raleigh-moore-square-winterfaire-2026-fri-0@weekendscout.app
+DTSTAMP:20261207T094427Z
+DTSTART:20261211T220000Z
+DTEND:20261212T020000Z
+SUMMARY:Moore Square Winterfaire
+LOCATION:Moore Square\, 201 S. Blount Street\, Raleigh\, NC 27601
+DESCRIPTION:A free three-day holiday market with local makers\, food truck
+ s\, a beer garden\, live music\, crafts\, lawn games and Santa. Saturday a
+ dds a caroling competition\, a s'mores station and an evening main-stage s
+ how. Free. Details: https://weekendscout.app/e/raleigh/moore-square-winter
+ faire-2026/
+URL:https://weekendscout.app/e/raleigh/moore-square-winterfaire-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:raleigh-moore-square-winterfaire-2026-sat-0@weekendscout.app
+DTSTAMP:20261207T094427Z
+DTSTART:20261212T160000Z
+DTEND:20261213T020000Z
+SUMMARY:Moore Square Winterfaire
+LOCATION:Moore Square\, 201 S. Blount Street\, Raleigh\, NC 27601
+DESCRIPTION:A free three-day holiday market with local makers\, food truck
+ s\, a beer garden\, live music\, crafts\, lawn games and Santa. Saturday a
+ dds a caroling competition\, a s'mores station and an evening main-stage s
+ how. Free. Details: https://weekendscout.app/e/raleigh/moore-square-winter
+ faire-2026/
+URL:https://weekendscout.app/e/raleigh/moore-square-winterfaire-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:raleigh-moore-square-winterfaire-2026-sun-0@weekendscout.app
+DTSTAMP:20261207T094427Z
+DTSTART:20261213T150000Z
+DTEND:20261213T220000Z
+SUMMARY:Moore Square Winterfaire
+LOCATION:Moore Square\, 201 S. Blount Street\, Raleigh\, NC 27601
+DESCRIPTION:A free three-day holiday market with local makers\, food truck
+ s\, a beer garden\, live music\, crafts\, lawn games and Santa. Saturday a
+ dds a caroling competition\, a s'mores station and an evening main-stage s
+ how. Free. Details: https://weekendscout.app/e/raleigh/moore-square-winter
+ faire-2026/
+URL:https://weekendscout.app/e/raleigh/moore-square-winterfaire-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:raleigh-tacarra-williams-goodnights-fri-0@weekendscout.app
+DTSTAMP:20261207T094427Z
+DTSTART:20261212T000000Z
+DTEND:20261212T020000Z
+SUMMARY:Tacarra Williams
+LOCATION:Goodnights Comedy Club\, 401 Woodburn Rd\, Raleigh\, NC 27605
+DESCRIPTION:Stand-up Tacarra Williams headlines four shows. 18+ venue with
+  a two-item food or drink minimum in the showroom. Tickets. Details: https
+ ://weekendscout.app/e/raleigh/tacarra-williams-goodnights/
+URL:https://weekendscout.app/e/raleigh/tacarra-williams-goodnights/
+END:VEVENT
+BEGIN:VEVENT
+UID:raleigh-tacarra-williams-goodnights-fri-1@weekendscout.app
+DTSTAMP:20261207T094427Z
+DTSTART:20261212T021500Z
+DTEND:20261212T041500Z
+SUMMARY:Tacarra Williams
+LOCATION:Goodnights Comedy Club\, 401 Woodburn Rd\, Raleigh\, NC 27605
+DESCRIPTION:Stand-up Tacarra Williams headlines four shows. 18+ venue with
+  a two-item food or drink minimum in the showroom. Tickets. Details: https
+ ://weekendscout.app/e/raleigh/tacarra-williams-goodnights/
+URL:https://weekendscout.app/e/raleigh/tacarra-williams-goodnights/
+END:VEVENT
+BEGIN:VEVENT
+UID:raleigh-tacarra-williams-goodnights-sat-0@weekendscout.app
+DTSTAMP:20261207T094427Z
+DTSTART:20261213T000000Z
+DTEND:20261213T020000Z
+SUMMARY:Tacarra Williams
+LOCATION:Goodnights Comedy Club\, 401 Woodburn Rd\, Raleigh\, NC 27605
+DESCRIPTION:Stand-up Tacarra Williams headlines four shows. 18+ venue with
+  a two-item food or drink minimum in the showroom. Tickets. Details: https
+ ://weekendscout.app/e/raleigh/tacarra-williams-goodnights/
+URL:https://weekendscout.app/e/raleigh/tacarra-williams-goodnights/
+END:VEVENT
+BEGIN:VEVENT
+UID:raleigh-tacarra-williams-goodnights-sat-1@weekendscout.app
+DTSTAMP:20261207T094427Z
+DTSTART:20261213T023000Z
+DTEND:20261213T043000Z
+SUMMARY:Tacarra Williams
+LOCATION:Goodnights Comedy Club\, 401 Woodburn Rd\, Raleigh\, NC 27605
+DESCRIPTION:Stand-up Tacarra Williams headlines four shows. 18+ venue with
+  a two-item food or drink minimum in the showroom. Tickets. Details: https
+ ://weekendscout.app/e/raleigh/tacarra-williams-goodnights/
+URL:https://weekendscout.app/e/raleigh/tacarra-williams-goodnights/
+END:VEVENT
+BEGIN:VEVENT
+UID:raleigh-la-chocolatada-de-luisito-2026-sun-0@weekendscout.app
+DTSTAMP:20261207T094427Z
+DTSTART:20261213T180000Z
+DTEND:20261213T200000Z
+SUMMARY:La Chocolatada de Luisito
 LOCATION:City of Raleigh Museum\, 220 Fayetteville Street\, Raleigh\, NC 2
  7601
-DESCRIPTION:An indoor\, heated holiday market of local artists and makers\
- , with a free card-making bar\, holiday mocktails and cocktails\, and free
-  holiday portraits. Free. Details: https://weekendscout.app/e/raleigh/sip-
- n-shop-holiday-market-2026/
-URL:https://weekendscout.app/e/raleigh/sip-n-shop-holiday-market-2026/
+DESCRIPTION:The 10th annual celebration gives away free books\, including 
+ many bilingual English/Spanish titles\, and lets families meet the feature
+ d children's authors. Free. Details: https://weekendscout.app/e/raleigh/la
+ -chocolatada-de-luisito-2026/
+URL:https://weekendscout.app/e/raleigh/la-chocolatada-de-luisito-2026/
 END:VEVENT
 END:VCALENDAR

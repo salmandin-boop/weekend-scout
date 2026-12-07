@@ -8,184 +8,137 @@ X-WR-CALDESC:Hand-checked weekend picks in Memphis, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:memphis-the-great-gatsby-orpheum-fri-0@weekendscout.app
-DTSTAMP:20261207T091040Z
-DTSTART:20261205T013000Z
-DTEND:20261205T033000Z
-SUMMARY:The Great Gatsby
+UID:memphis-tigers-grand-canyon-fedexforum-fri-0@weekendscout.app
+DTSTAMP:20261207T094427Z
+DTSTART:20261212T010000Z
+DTEND:20261212T030000Z
+SUMMARY:Memphis Tigers vs. Grand Canyon (men's basketball)
+LOCATION:FedExForum\, 191 Beale St\, Memphis\, TN 38103
+DESCRIPTION:The Memphis Tigers men host Grand Canyon in a Friday-night non
+ -conference game at FedExForum. Tickets. Details: https://weekendscout.app
+ /e/memphis/tigers-grand-canyon-fedexforum/
+URL:https://weekendscout.app/e/memphis/tigers-grand-canyon-fedexforum/
+END:VEVENT
+BEGIN:VEVENT
+UID:memphis-grizzlies-bucks-fedexforum-sat-0@weekendscout.app
+DTSTAMP:20261207T094427Z
+DTSTART:20261212T220000Z
+DTEND:20261213T000000Z
+SUMMARY:Grizzlies vs. Milwaukee Bucks
+LOCATION:FedExForum\, 191 Beale St\, Memphis\, TN 38103
+DESCRIPTION:The Grizzlies host the Bucks on a Big Memphis Night\, with a G
+ rizzlies knit hat giveaway. Tickets. Details: https://weekendscout.app/e/m
+ emphis/grizzlies-bucks-fedexforum/
+URL:https://weekendscout.app/e/memphis/grizzlies-bucks-fedexforum/
+END:VEVENT
+BEGIN:VEVENT
+UID:memphis-ballet-memphis-nutcracker-sat-0@weekendscout.app
+DTSTAMP:20261207T094427Z
+DTSTART:20261212T200000Z
+DTEND:20261212T220000Z
+SUMMARY:Ballet Memphis: The Nutcracker
 LOCATION:Orpheum Theatre\, 203 S Main St\, Memphis\, TN 38103
-DESCRIPTION:The Broadway musical version of The Great Gatsby plays its fin
- al weekend at the Orpheum. Recommended for ages 10 and up\; runs about 2 h
- ours 30 minutes with intermission. From $46.95. Details: https://weekendsc
- out.app/e/memphis/the-great-gatsby-orpheum/
-URL:https://weekendscout.app/e/memphis/the-great-gatsby-orpheum/
+DESCRIPTION:Ballet Memphis opens its holiday Nutcracker at the Orpheum\, r
+ unning through Dec 20. The show runs about two hours. Tickets. Details: ht
+ tps://weekendscout.app/e/memphis/ballet-memphis-nutcracker/
+URL:https://weekendscout.app/e/memphis/ballet-memphis-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
-UID:memphis-the-great-gatsby-orpheum-sat-0@weekendscout.app
-DTSTAMP:20261207T091040Z
-DTSTART:20261205T200000Z
-DTEND:20261205T220000Z
-SUMMARY:The Great Gatsby
+UID:memphis-ballet-memphis-nutcracker-sat-1@weekendscout.app
+DTSTAMP:20261207T094427Z
+DTSTART:20261213T013000Z
+DTEND:20261213T033000Z
+SUMMARY:Ballet Memphis: The Nutcracker
 LOCATION:Orpheum Theatre\, 203 S Main St\, Memphis\, TN 38103
-DESCRIPTION:The Broadway musical version of The Great Gatsby plays its fin
- al weekend at the Orpheum. Recommended for ages 10 and up\; runs about 2 h
- ours 30 minutes with intermission. From $46.95. Details: https://weekendsc
- out.app/e/memphis/the-great-gatsby-orpheum/
-URL:https://weekendscout.app/e/memphis/the-great-gatsby-orpheum/
+DESCRIPTION:Ballet Memphis opens its holiday Nutcracker at the Orpheum\, r
+ unning through Dec 20. The show runs about two hours. Tickets. Details: ht
+ tps://weekendscout.app/e/memphis/ballet-memphis-nutcracker/
+URL:https://weekendscout.app/e/memphis/ballet-memphis-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
-UID:memphis-the-great-gatsby-orpheum-sat-1@weekendscout.app
-DTSTAMP:20261207T091040Z
-DTSTART:20261206T013000Z
-DTEND:20261206T033000Z
-SUMMARY:The Great Gatsby
+UID:memphis-ballet-memphis-nutcracker-sun-0@weekendscout.app
+DTSTAMP:20261207T094427Z
+DTSTART:20261213T200000Z
+DTEND:20261213T220000Z
+SUMMARY:Ballet Memphis: The Nutcracker
 LOCATION:Orpheum Theatre\, 203 S Main St\, Memphis\, TN 38103
-DESCRIPTION:The Broadway musical version of The Great Gatsby plays its fin
- al weekend at the Orpheum. Recommended for ages 10 and up\; runs about 2 h
- ours 30 minutes with intermission. From $46.95. Details: https://weekendsc
- out.app/e/memphis/the-great-gatsby-orpheum/
-URL:https://weekendscout.app/e/memphis/the-great-gatsby-orpheum/
+DESCRIPTION:Ballet Memphis opens its holiday Nutcracker at the Orpheum\, r
+ unning through Dec 20. The show runs about two hours. Tickets. Details: ht
+ tps://weekendscout.app/e/memphis/ballet-memphis-nutcracker/
+URL:https://weekendscout.app/e/memphis/ballet-memphis-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
-UID:memphis-the-great-gatsby-orpheum-sun-0@weekendscout.app
-DTSTAMP:20261207T091040Z
-DTSTART:20261206T190000Z
-DTEND:20261206T210000Z
-SUMMARY:The Great Gatsby
+UID:memphis-ballet-memphis-nutcracker-sun-1@weekendscout.app
+DTSTAMP:20261207T094427Z
+DTSTART:20261214T013000Z
+DTEND:20261214T033000Z
+SUMMARY:Ballet Memphis: The Nutcracker
 LOCATION:Orpheum Theatre\, 203 S Main St\, Memphis\, TN 38103
-DESCRIPTION:The Broadway musical version of The Great Gatsby plays its fin
- al weekend at the Orpheum. Recommended for ages 10 and up\; runs about 2 h
- ours 30 minutes with intermission. From $46.95. Details: https://weekendsc
- out.app/e/memphis/the-great-gatsby-orpheum/
-URL:https://weekendscout.app/e/memphis/the-great-gatsby-orpheum/
+DESCRIPTION:Ballet Memphis opens its holiday Nutcracker at the Orpheum\, r
+ unning through Dec 20. The show runs about two hours. Tickets. Details: ht
+ tps://weekendscout.app/e/memphis/ballet-memphis-nutcracker/
+URL:https://weekendscout.app/e/memphis/ballet-memphis-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
-UID:memphis-the-great-gatsby-orpheum-sun-1@weekendscout.app
-DTSTAMP:20261207T091040Z
-DTSTART:20261207T003000Z
-DTEND:20261207T023000Z
-SUMMARY:The Great Gatsby
-LOCATION:Orpheum Theatre\, 203 S Main St\, Memphis\, TN 38103
-DESCRIPTION:The Broadway musical version of The Great Gatsby plays its fin
- al weekend at the Orpheum. Recommended for ages 10 and up\; runs about 2 h
- ours 30 minutes with intermission. From $46.95. Details: https://weekendsc
- out.app/e/memphis/the-great-gatsby-orpheum/
-URL:https://weekendscout.app/e/memphis/the-great-gatsby-orpheum/
-END:VEVENT
-BEGIN:VEVENT
-UID:memphis-magic-of-memphis-symphony-sat-0@weekendscout.app
-DTSTAMP:20261207T091040Z
-DTSTART:20261206T013000Z
-DTEND:20261206T033000Z
-SUMMARY:Magic of Memphis
-LOCATION:Cannon Center for the Performing Arts\, 255 N Main St\, Memphis\,
-  TN 38103
-DESCRIPTION:The Memphis Symphony Orchestra's holiday show with the Memphis
-  Symphony Chorus\, local choirs\, Dancing Santas and surprise guests\, con
- ducted by Robert Moody and Kyle Dickson. Tickets. Details: https://weekend
- scout.app/e/memphis/magic-of-memphis-symphony/
-URL:https://weekendscout.app/e/memphis/magic-of-memphis-symphony/
-END:VEVENT
-BEGIN:VEVENT
-UID:memphis-magic-of-memphis-symphony-sun-0@weekendscout.app
-DTSTAMP:20261207T091040Z
-DTSTART:20261206T203000Z
-DTEND:20261206T223000Z
-SUMMARY:Magic of Memphis
-LOCATION:Cannon Center for the Performing Arts\, 255 N Main St\, Memphis\,
-  TN 38103
-DESCRIPTION:The Memphis Symphony Orchestra's holiday show with the Memphis
-  Symphony Chorus\, local choirs\, Dancing Santas and surprise guests\, con
- ducted by Robert Moody and Kyle Dickson. Tickets. Details: https://weekend
- scout.app/e/memphis/magic-of-memphis-symphony/
-URL:https://weekendscout.app/e/memphis/magic-of-memphis-symphony/
-END:VEVENT
-BEGIN:VEVENT
-UID:memphis-jay-leno-graceland-soundstage-sat-0@weekendscout.app
-DTSTAMP:20261207T091040Z
-DTSTART:20261206T020000Z
-DTEND:20261206T040000Z
-SUMMARY:Jay Leno
-LOCATION:Graceland Soundstage\, 3717 Elvis Presley Blvd\, Memphis\, TN 381
- 16
-DESCRIPTION:Former Tonight Show host Jay Leno brings his stand-up to the G
- raceland Soundstage for one night as part of Graceland Live. Tickets. Deta
- ils: https://weekendscout.app/e/memphis/jay-leno-graceland-soundstage/
-URL:https://weekendscout.app/e/memphis/jay-leno-graceland-soundstage/
-END:VEVENT
-BEGIN:VEVENT
-UID:memphis-holiday-dinner-music-cruise-fri-0@weekendscout.app
-DTSTAMP:20261207T091040Z
-DTSTART:20261205T000000Z
-DTEND:20261205T023000Z
-SUMMARY:Holiday Dinner & Music Cruise
-LOCATION:Memphis Riverboats\, 45 S Riverside Dr\, Memphis\, TN 38103
-DESCRIPTION:A two-hour holiday dinner cruise on the Mississippi with live 
- blues and jazz. Boarding at 6 p.m.\, departure 6:30 p.m.\, back at 8:30 p.
- m. $85.37. Details: https://weekendscout.app/e/memphis/holiday-dinner-musi
- c-cruise/
-URL:https://weekendscout.app/e/memphis/holiday-dinner-music-cruise/
-END:VEVENT
-BEGIN:VEVENT
-UID:memphis-holiday-dinner-music-cruise-sat-0@weekendscout.app
-DTSTAMP:20261207T091040Z
-DTSTART:20261206T000000Z
-DTEND:20261206T023000Z
-SUMMARY:Holiday Dinner & Music Cruise
-LOCATION:Memphis Riverboats\, 45 S Riverside Dr\, Memphis\, TN 38103
-DESCRIPTION:A two-hour holiday dinner cruise on the Mississippi with live 
- blues and jazz. Boarding at 6 p.m.\, departure 6:30 p.m.\, back at 8:30 p.
- m. $85.37. Details: https://weekendscout.app/e/memphis/holiday-dinner-musi
- c-cruise/
-URL:https://weekendscout.app/e/memphis/holiday-dinner-music-cruise/
+UID:memphis-memphis-holiday-parade-beale-sat-0@weekendscout.app
+DTSTAMP:20261207T094427Z
+DTSTART:20261212T170000Z
+DTEND:20261212T200000Z
+SUMMARY:Memphis Holiday Parade
+LOCATION:Beale Street\, Beale St\, Memphis\, TN 38103
+DESCRIPTION:The annual holiday parade rolls down Beale Street on Saturday 
+ morning\; pick a viewing spot along the street and stay for lunch at a Bea
+ le Street restaurant. Free to watch. Details: https://weekendscout.app/e/m
+ emphis/memphis-holiday-parade-beale/
+URL:https://weekendscout.app/e/memphis/memphis-holiday-parade-beale/
 END:VEVENT
 BEGIN:VEVENT
 UID:memphis-holiday-wonders-at-the-garden-fri-0@weekendscout.app
-DTSTAMP:20261207T091040Z
-DTSTART:20261204T230000Z
-DTEND:20261205T023000Z
+DTSTAMP:20261207T094427Z
+DTSTART:20261211T230000Z
+DTEND:20261212T023000Z
 SUMMARY:Holiday Wonders at the Garden
 LOCATION:Memphis Botanic Garden\, 750 Cherry Rd\, Memphis\, TN 38117
-DESCRIPTION:The garden's holiday light walk is open all three nights\; Fri
- day is Cozy Campfires night (s'mores kits for sale) and Sunday is Santa Su
- nday. Last entry is 7:30 p.m. $17 advance\, $20 same day (members $15)\; u
- nder 2 free. Details: https://weekendscout.app/e/memphis/holiday-wonders-a
- t-the-garden/
+DESCRIPTION:The garden's holiday light walk is open all three nights. Frid
+ ay is Jingle Jammies pajama night with storytime at 6 and 7 p.m.\, and Sun
+ day is Santa Sunday\; last entry 7:30 p.m. $17 advance\, $20 same day (mem
+ bers $15)\; under 2 free. Details: https://weekendscout.app/e/memphis/holi
+ day-wonders-at-the-garden/
 URL:https://weekendscout.app/e/memphis/holiday-wonders-at-the-garden/
 END:VEVENT
 BEGIN:VEVENT
 UID:memphis-holiday-wonders-at-the-garden-sat-0@weekendscout.app
-DTSTAMP:20261207T091040Z
-DTSTART:20261205T230000Z
-DTEND:20261206T023000Z
+DTSTAMP:20261207T094427Z
+DTSTART:20261212T230000Z
+DTEND:20261213T023000Z
 SUMMARY:Holiday Wonders at the Garden
 LOCATION:Memphis Botanic Garden\, 750 Cherry Rd\, Memphis\, TN 38117
-DESCRIPTION:The garden's holiday light walk is open all three nights\; Fri
- day is Cozy Campfires night (s'mores kits for sale) and Sunday is Santa Su
- nday. Last entry is 7:30 p.m. $17 advance\, $20 same day (members $15)\; u
- nder 2 free. Details: https://weekendscout.app/e/memphis/holiday-wonders-a
- t-the-garden/
+DESCRIPTION:The garden's holiday light walk is open all three nights. Frid
+ ay is Jingle Jammies pajama night with storytime at 6 and 7 p.m.\, and Sun
+ day is Santa Sunday\; last entry 7:30 p.m. $17 advance\, $20 same day (mem
+ bers $15)\; under 2 free. Details: https://weekendscout.app/e/memphis/holi
+ day-wonders-at-the-garden/
 URL:https://weekendscout.app/e/memphis/holiday-wonders-at-the-garden/
 END:VEVENT
 BEGIN:VEVENT
 UID:memphis-holiday-wonders-at-the-garden-sun-0@weekendscout.app
-DTSTAMP:20261207T091040Z
-DTSTART:20261206T230000Z
-DTEND:20261207T023000Z
+DTSTAMP:20261207T094427Z
+DTSTART:20261213T230000Z
+DTEND:20261214T023000Z
 SUMMARY:Holiday Wonders at the Garden
 LOCATION:Memphis Botanic Garden\, 750 Cherry Rd\, Memphis\, TN 38117
-DESCRIPTION:The garden's holiday light walk is open all three nights\; Fri
- day is Cozy Campfires night (s'mores kits for sale) and Sunday is Santa Su
- nday. Last entry is 7:30 p.m. $17 advance\, $20 same day (members $15)\; u
- nder 2 free. Details: https://weekendscout.app/e/memphis/holiday-wonders-a
- t-the-garden/
+DESCRIPTION:The garden's holiday light walk is open all three nights. Frid
+ ay is Jingle Jammies pajama night with storytime at 6 and 7 p.m.\, and Sun
+ day is Santa Sunday\; last entry 7:30 p.m. $17 advance\, $20 same day (mem
+ bers $15)\; under 2 free. Details: https://weekendscout.app/e/memphis/holi
+ day-wonders-at-the-garden/
 URL:https://weekendscout.app/e/memphis/holiday-wonders-at-the-garden/
 END:VEVENT
 BEGIN:VEVENT
 UID:memphis-enchanted-forest-festival-of-trees-fri-0@weekendscout.app
-DTSTAMP:20261207T091040Z
-DTSTART:20261204T163000Z
-DTEND:20261205T023000Z
+DTSTAMP:20261207T094427Z
+DTSTART:20261211T163000Z
+DTEND:20261212T023000Z
 SUMMARY:The Enchanted Forest Festival of Trees
 LOCATION:Museum of Science & History – Pink Palace\, 3050 Central Ave\, 
  Memphis\, TN 38111
@@ -197,9 +150,9 @@ URL:https://weekendscout.app/e/memphis/enchanted-forest-festival-of-trees/
 END:VEVENT
 BEGIN:VEVENT
 UID:memphis-enchanted-forest-festival-of-trees-sat-0@weekendscout.app
-DTSTAMP:20261207T091040Z
-DTSTART:20261205T163000Z
-DTEND:20261205T230000Z
+DTSTAMP:20261207T094427Z
+DTSTART:20261212T163000Z
+DTEND:20261212T230000Z
 SUMMARY:The Enchanted Forest Festival of Trees
 LOCATION:Museum of Science & History – Pink Palace\, 3050 Central Ave\, 
  Memphis\, TN 38111
@@ -211,9 +164,9 @@ URL:https://weekendscout.app/e/memphis/enchanted-forest-festival-of-trees/
 END:VEVENT
 BEGIN:VEVENT
 UID:memphis-enchanted-forest-festival-of-trees-sun-0@weekendscout.app
-DTSTAMP:20261207T091040Z
-DTSTART:20261206T163000Z
-DTEND:20261206T230000Z
+DTSTAMP:20261207T094427Z
+DTSTART:20261213T163000Z
+DTEND:20261213T230000Z
 SUMMARY:The Enchanted Forest Festival of Trees
 LOCATION:Museum of Science & History – Pink Palace\, 3050 Central Ave\, 
  Memphis\, TN 38111
@@ -224,10 +177,73 @@ DESCRIPTION:A walk-through holiday display of decorated trees benefiting L
 URL:https://weekendscout.app/e/memphis/enchanted-forest-festival-of-trees/
 END:VEVENT
 BEGIN:VEVENT
+UID:memphis-theatre-memphis-christmas-carol-fri-0@weekendscout.app
+DTSTAMP:20261207T094427Z
+DTSTART:20261212T010000Z
+DTEND:20261212T030000Z
+SUMMARY:A Christmas Carol
+LOCATION:Theatre Memphis\, 630 Perkins Ext\, Memphis\, TN 38117
+DESCRIPTION:Theatre Memphis stages its annual A Christmas Carol on the Loh
+ rey Theatre stage through Dec 23. Tickets. Details: https://weekendscout.a
+ pp/e/memphis/theatre-memphis-christmas-carol/
+URL:https://weekendscout.app/e/memphis/theatre-memphis-christmas-carol/
+END:VEVENT
+BEGIN:VEVENT
+UID:memphis-theatre-memphis-christmas-carol-sat-0@weekendscout.app
+DTSTAMP:20261207T094427Z
+DTSTART:20261212T210000Z
+DTEND:20261212T230000Z
+SUMMARY:A Christmas Carol
+LOCATION:Theatre Memphis\, 630 Perkins Ext\, Memphis\, TN 38117
+DESCRIPTION:Theatre Memphis stages its annual A Christmas Carol on the Loh
+ rey Theatre stage through Dec 23. Tickets. Details: https://weekendscout.a
+ pp/e/memphis/theatre-memphis-christmas-carol/
+URL:https://weekendscout.app/e/memphis/theatre-memphis-christmas-carol/
+END:VEVENT
+BEGIN:VEVENT
+UID:memphis-peabody-afternoon-tea-fri-0@weekendscout.app
+DTSTAMP:20261207T094427Z
+DTSTART:20261211T180000Z
+DTEND:20261211T213000Z
+SUMMARY:Afternoon Tea at Chez Philippe
+LOCATION:The Peabody Memphis\, 149 Union Ave\, Memphis\, TN 38103
+DESCRIPTION:Afternoon tea in The Peabody's Chez Philippe\, with a three-co
+ urse Chez Philippe Tea or a Duckie Tea for kids 12 and under\; reservation
+ s recommended and valet parking included. Check prices. Details: https://w
+ eekendscout.app/e/memphis/peabody-afternoon-tea/
+URL:https://weekendscout.app/e/memphis/peabody-afternoon-tea/
+END:VEVENT
+BEGIN:VEVENT
+UID:memphis-peabody-afternoon-tea-sat-0@weekendscout.app
+DTSTAMP:20261207T094427Z
+DTSTART:20261212T180000Z
+DTEND:20261212T213000Z
+SUMMARY:Afternoon Tea at Chez Philippe
+LOCATION:The Peabody Memphis\, 149 Union Ave\, Memphis\, TN 38103
+DESCRIPTION:Afternoon tea in The Peabody's Chez Philippe\, with a three-co
+ urse Chez Philippe Tea or a Duckie Tea for kids 12 and under\; reservation
+ s recommended and valet parking included. Check prices. Details: https://w
+ eekendscout.app/e/memphis/peabody-afternoon-tea/
+URL:https://weekendscout.app/e/memphis/peabody-afternoon-tea/
+END:VEVENT
+BEGIN:VEVENT
+UID:memphis-peabody-afternoon-tea-sun-0@weekendscout.app
+DTSTAMP:20261207T094427Z
+DTSTART:20261213T180000Z
+DTEND:20261213T213000Z
+SUMMARY:Afternoon Tea at Chez Philippe
+LOCATION:The Peabody Memphis\, 149 Union Ave\, Memphis\, TN 38103
+DESCRIPTION:Afternoon tea in The Peabody's Chez Philippe\, with a three-co
+ urse Chez Philippe Tea or a Duckie Tea for kids 12 and under\; reservation
+ s recommended and valet parking included. Check prices. Details: https://w
+ eekendscout.app/e/memphis/peabody-afternoon-tea/
+URL:https://weekendscout.app/e/memphis/peabody-afternoon-tea/
+END:VEVENT
+BEGIN:VEVENT
 UID:memphis-dixon-investment-in-pleasure-fri-0@weekendscout.app
-DTSTAMP:20261207T091040Z
-DTSTART:20261204T160000Z
-DTEND:20261204T230000Z
+DTSTAMP:20261207T094427Z
+DTSTART:20261211T160000Z
+DTEND:20261211T230000Z
 SUMMARY:An Investment in Pleasure: Fifty Years of the Dixon Gallery and Ga
  rdens Collection
 LOCATION:Dixon Gallery and Gardens\, 4339 Park Ave\, Memphis\, TN 38117
@@ -239,9 +255,9 @@ URL:https://weekendscout.app/e/memphis/dixon-investment-in-pleasure/
 END:VEVENT
 BEGIN:VEVENT
 UID:memphis-dixon-investment-in-pleasure-sat-0@weekendscout.app
-DTSTAMP:20261207T091040Z
-DTSTART:20261205T160000Z
-DTEND:20261205T230000Z
+DTSTAMP:20261207T094427Z
+DTSTART:20261212T160000Z
+DTEND:20261212T230000Z
 SUMMARY:An Investment in Pleasure: Fifty Years of the Dixon Gallery and Ga
  rdens Collection
 LOCATION:Dixon Gallery and Gardens\, 4339 Park Ave\, Memphis\, TN 38117
@@ -253,9 +269,9 @@ URL:https://weekendscout.app/e/memphis/dixon-investment-in-pleasure/
 END:VEVENT
 BEGIN:VEVENT
 UID:memphis-dixon-investment-in-pleasure-sun-0@weekendscout.app
-DTSTAMP:20261207T091040Z
-DTSTART:20261206T190000Z
-DTEND:20261206T230000Z
+DTSTAMP:20261207T094427Z
+DTSTART:20261213T190000Z
+DTEND:20261213T230000Z
 SUMMARY:An Investment in Pleasure: Fifty Years of the Dixon Gallery and Ga
  rdens Collection
 LOCATION:Dixon Gallery and Gardens\, 4339 Park Ave\, Memphis\, TN 38117
@@ -267,9 +283,9 @@ URL:https://weekendscout.app/e/memphis/dixon-investment-in-pleasure/
 END:VEVENT
 BEGIN:VEVENT
 UID:memphis-main-street-holiday-lights-fri-0@weekendscout.app
-DTSTAMP:20261207T091040Z
-DTSTART:20261204T220000Z
-DTEND:20261205T055900Z
+DTSTAMP:20261207T094427Z
+DTSTART:20261211T220000Z
+DTEND:20261212T055900Z
 SUMMARY:Main Street Holiday Lights
 LOCATION:Main Street (South Main District)\, S Main St between G.E. Patter
  son Ave and Butler Ave\, Memphis\, TN 38103
@@ -281,9 +297,9 @@ URL:https://weekendscout.app/e/memphis/main-street-holiday-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:memphis-main-street-holiday-lights-sat-0@weekendscout.app
-DTSTAMP:20261207T091040Z
-DTSTART:20261205T220000Z
-DTEND:20261206T055900Z
+DTSTAMP:20261207T094427Z
+DTSTART:20261212T220000Z
+DTEND:20261213T055900Z
 SUMMARY:Main Street Holiday Lights
 LOCATION:Main Street (South Main District)\, S Main St between G.E. Patter
  son Ave and Butler Ave\, Memphis\, TN 38103
@@ -295,9 +311,9 @@ URL:https://weekendscout.app/e/memphis/main-street-holiday-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:memphis-main-street-holiday-lights-sun-0@weekendscout.app
-DTSTAMP:20261207T091040Z
-DTSTART:20261206T220000Z
-DTEND:20261207T055900Z
+DTSTAMP:20261207T094427Z
+DTSTART:20261213T220000Z
+DTEND:20261214T055900Z
 SUMMARY:Main Street Holiday Lights
 LOCATION:Main Street (South Main District)\, S Main St between G.E. Patter
  son Ave and Butler Ave\, Memphis\, TN 38103
@@ -306,65 +322,5 @@ DESCRIPTION:South Main Street is lit up for the holidays every night from
   in the district. Free. Details: https://weekendscout.app/e/memphis/main-s
  treet-holiday-lights/
 URL:https://weekendscout.app/e/memphis/main-street-holiday-lights/
-END:VEVENT
-BEGIN:VEVENT
-UID:memphis-santas-wonderland-bass-pro-pyramid-fri-0@weekendscout.app
-DTSTAMP:20261207T091040Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-TRANSP:TRANSPARENT
-SUMMARY:Santa's Wonderland
-LOCATION:Bass Pro Shops at the Pyramid\, 1 Bass Pro Dr\, Memphis\, TN 3810
- 5
-DESCRIPTION:Free photos and a shareable video with Santa inside the Pyrami
- d\, plus crafts and a Christmas village\, through Christmas Eve. Reserve a
-  free time slot online\; they fill up fast. Free. Details: https://weekend
- scout.app/e/memphis/santas-wonderland-bass-pro-pyramid/
-URL:https://weekendscout.app/e/memphis/santas-wonderland-bass-pro-pyramid/
-END:VEVENT
-BEGIN:VEVENT
-UID:memphis-santas-wonderland-bass-pro-pyramid-sat-0@weekendscout.app
-DTSTAMP:20261207T091040Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-TRANSP:TRANSPARENT
-SUMMARY:Santa's Wonderland
-LOCATION:Bass Pro Shops at the Pyramid\, 1 Bass Pro Dr\, Memphis\, TN 3810
- 5
-DESCRIPTION:Free photos and a shareable video with Santa inside the Pyrami
- d\, plus crafts and a Christmas village\, through Christmas Eve. Reserve a
-  free time slot online\; they fill up fast. Free. Details: https://weekend
- scout.app/e/memphis/santas-wonderland-bass-pro-pyramid/
-URL:https://weekendscout.app/e/memphis/santas-wonderland-bass-pro-pyramid/
-END:VEVENT
-BEGIN:VEVENT
-UID:memphis-santas-wonderland-bass-pro-pyramid-sun-0@weekendscout.app
-DTSTAMP:20261207T091040Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-TRANSP:TRANSPARENT
-SUMMARY:Santa's Wonderland
-LOCATION:Bass Pro Shops at the Pyramid\, 1 Bass Pro Dr\, Memphis\, TN 3810
- 5
-DESCRIPTION:Free photos and a shareable video with Santa inside the Pyrami
- d\, plus crafts and a Christmas village\, through Christmas Eve. Reserve a
-  free time slot online\; they fill up fast. Free. Details: https://weekend
- scout.app/e/memphis/santas-wonderland-bass-pro-pyramid/
-URL:https://weekendscout.app/e/memphis/santas-wonderland-bass-pro-pyramid/
-END:VEVENT
-BEGIN:VEVENT
-UID:memphis-deck-the-diamond-autozone-park-sat-0@weekendscout.app
-DTSTAMP:20261207T091040Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-TRANSP:TRANSPARENT
-SUMMARY:Deck the Diamond
-LOCATION:AutoZone Park\, 200 Union Ave\, Memphis\, TN 38103
-DESCRIPTION:The Memphis Redbirds turn AutoZone Park into a holiday light w
- alk with ice skating\, Santa visits and fireworks every Saturday at 8 p.m.
-  Enter at the Main Gate at Union Ave. and B.B. King Blvd. $14.75 general a
- dmission\; $34.50 with ice skating. Details: https://weekendscout.app/e/me
- mphis/deck-the-diamond-autozone-park/
-URL:https://weekendscout.app/e/memphis/deck-the-diamond-autozone-park/
 END:VEVENT
 END:VCALENDAR
