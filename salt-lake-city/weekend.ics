@@ -8,139 +8,248 @@ X-WR-CALDESC:Hand-checked weekend picks in Salt Lake City, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:salt-lake-city-jazz-vs-bucks-sun-0@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261206T220000Z
-DTEND:20261207T000000Z
-SUMMARY:Utah Jazz vs. Milwaukee Bucks
+UID:salt-lake-city-jazz-vs-nuggets-sat-0@weekendscout.app
+DTSTAMP:20261207T091040Z
+DTSTART:20261213T023000Z
+DTEND:20261213T043000Z
+SUMMARY:Utah Jazz vs. Denver Nuggets
 LOCATION:Delta Center\, 301 W South Temple\, Salt Lake City\, UT 84101
-DESCRIPTION:The Jazz host Milwaukee in a Sunday afternoon game downtown\, 
- an easy one to bring the kids to. Tickets. Details: https://weekendscout.a
- pp/e/salt-lake-city/jazz-vs-bucks/
-URL:https://weekendscout.app/e/salt-lake-city/jazz-vs-bucks/
+DESCRIPTION:The Jazz host division rival Denver in a Saturday night game d
+ owntown. Tickets. Details: https://weekendscout.app/e/salt-lake-city/jazz-
+ vs-nuggets/
+URL:https://weekendscout.app/e/salt-lake-city/jazz-vs-nuggets/
 END:VEVENT
 BEGIN:VEVENT
-UID:salt-lake-city-utah-symphony-reformation-fri-0@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261205T023000Z
-DTEND:20261205T043000Z
-SUMMARY:Utah Symphony: Mendelssohn's "Reformation" Symphony
+UID:salt-lake-city-utah-symphony-the-holiday-in-concert-sat-0@weekendscout.app
+DTSTAMP:20261207T091040Z
+DTSTART:20261213T020000Z
+DTEND:20261213T040000Z
+SUMMARY:Utah Symphony: The Holiday in Concert
 LOCATION:Abravanel Hall\, 123 W South Temple\, Salt Lake City\, UT 84101
-DESCRIPTION:Joana Carneiro conducts Mendelssohn's "Reformation" Symphony\,
-  with Stella Chen as soloist in Prokofiev's Violin Concerto No. 2. Check t
- icket prices. Details: https://weekendscout.app/e/salt-lake-city/utah-symp
- hony-reformation/
-URL:https://weekendscout.app/e/salt-lake-city/utah-symphony-reformation/
+DESCRIPTION:The 2006 rom-com The Holiday plays on the big screen while the
+  Utah Symphony performs Hans Zimmer's score live\, with pre-show wine serv
+ ice in the lobby. Ages 5 and up. Check ticket prices. Details: https://wee
+ kendscout.app/e/salt-lake-city/utah-symphony-the-holiday-in-concert/
+URL:https://weekendscout.app/e/salt-lake-city/utah-symphony-the-holiday-in-concert/
 END:VEVENT
 BEGIN:VEVENT
-UID:salt-lake-city-utah-symphony-reformation-sat-0@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261206T023000Z
-DTEND:20261206T043000Z
-SUMMARY:Utah Symphony: Mendelssohn's "Reformation" Symphony
-LOCATION:Abravanel Hall\, 123 W South Temple\, Salt Lake City\, UT 84101
-DESCRIPTION:Joana Carneiro conducts Mendelssohn's "Reformation" Symphony\,
-  with Stella Chen as soloist in Prokofiev's Violin Concerto No. 2. Check t
- icket prices. Details: https://weekendscout.app/e/salt-lake-city/utah-symp
- hony-reformation/
-URL:https://weekendscout.app/e/salt-lake-city/utah-symphony-reformation/
+UID:salt-lake-city-ballet-west-nutcracker-fri-0@weekendscout.app
+DTSTAMP:20261207T091040Z
+DTSTART:20261212T020000Z
+DTEND:20261212T040000Z
+SUMMARY:Ballet West: The Nutcracker
+LOCATION:Janet Quinney Lawson Capitol Theatre\, 50 W 200 S\, Salt Lake Cit
+ y\, UT 84101
+DESCRIPTION:Ballet West's Nutcracker\, the oldest full-length American pro
+ duction of the holiday ballet\, plays five shows this weekend at the downt
+ own Capitol Theatre. From $30. Details: https://weekendscout.app/e/salt-la
+ ke-city/ballet-west-nutcracker/
+URL:https://weekendscout.app/e/salt-lake-city/ballet-west-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
-UID:salt-lake-city-pete-lee-wiseguys-fri-0@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261205T013000Z
-DTEND:20261205T033000Z
-SUMMARY:Pete Lee
+UID:salt-lake-city-ballet-west-nutcracker-sat-0@weekendscout.app
+DTSTAMP:20261207T091040Z
+DTSTART:20261212T210000Z
+DTEND:20261212T230000Z
+SUMMARY:Ballet West: The Nutcracker
+LOCATION:Janet Quinney Lawson Capitol Theatre\, 50 W 200 S\, Salt Lake Cit
+ y\, UT 84101
+DESCRIPTION:Ballet West's Nutcracker\, the oldest full-length American pro
+ duction of the holiday ballet\, plays five shows this weekend at the downt
+ own Capitol Theatre. From $30. Details: https://weekendscout.app/e/salt-la
+ ke-city/ballet-west-nutcracker/
+URL:https://weekendscout.app/e/salt-lake-city/ballet-west-nutcracker/
+END:VEVENT
+BEGIN:VEVENT
+UID:salt-lake-city-ballet-west-nutcracker-sat-1@weekendscout.app
+DTSTAMP:20261207T091040Z
+DTSTART:20261213T020000Z
+DTEND:20261213T040000Z
+SUMMARY:Ballet West: The Nutcracker
+LOCATION:Janet Quinney Lawson Capitol Theatre\, 50 W 200 S\, Salt Lake Cit
+ y\, UT 84101
+DESCRIPTION:Ballet West's Nutcracker\, the oldest full-length American pro
+ duction of the holiday ballet\, plays five shows this weekend at the downt
+ own Capitol Theatre. From $30. Details: https://weekendscout.app/e/salt-la
+ ke-city/ballet-west-nutcracker/
+URL:https://weekendscout.app/e/salt-lake-city/ballet-west-nutcracker/
+END:VEVENT
+BEGIN:VEVENT
+UID:salt-lake-city-ballet-west-nutcracker-sun-0@weekendscout.app
+DTSTAMP:20261207T091040Z
+DTSTART:20261213T190000Z
+DTEND:20261213T210000Z
+SUMMARY:Ballet West: The Nutcracker
+LOCATION:Janet Quinney Lawson Capitol Theatre\, 50 W 200 S\, Salt Lake Cit
+ y\, UT 84101
+DESCRIPTION:Ballet West's Nutcracker\, the oldest full-length American pro
+ duction of the holiday ballet\, plays five shows this weekend at the downt
+ own Capitol Theatre. From $30. Details: https://weekendscout.app/e/salt-la
+ ke-city/ballet-west-nutcracker/
+URL:https://weekendscout.app/e/salt-lake-city/ballet-west-nutcracker/
+END:VEVENT
+BEGIN:VEVENT
+UID:salt-lake-city-ballet-west-nutcracker-sun-1@weekendscout.app
+DTSTAMP:20261207T091040Z
+DTSTART:20261214T000000Z
+DTEND:20261214T020000Z
+SUMMARY:Ballet West: The Nutcracker
+LOCATION:Janet Quinney Lawson Capitol Theatre\, 50 W 200 S\, Salt Lake Cit
+ y\, UT 84101
+DESCRIPTION:Ballet West's Nutcracker\, the oldest full-length American pro
+ duction of the holiday ballet\, plays five shows this weekend at the downt
+ own Capitol Theatre. From $30. Details: https://weekendscout.app/e/salt-la
+ ke-city/ballet-west-nutcracker/
+URL:https://weekendscout.app/e/salt-lake-city/ballet-west-nutcracker/
+END:VEVENT
+BEGIN:VEVENT
+UID:salt-lake-city-beauty-and-the-beast-eccles-fri-0@weekendscout.app
+DTSTAMP:20261207T091040Z
+DTSTART:20261212T023000Z
+DTEND:20261212T043000Z
+SUMMARY:Disney's Beauty and the Beast
+LOCATION:Eccles Theater\, 131 S Main St\, Salt Lake City\, UT 84111
+DESCRIPTION:The touring Broadway musical plays the Eccles Theater through 
+ Dec. 19\; recommended for ages 6 and up. Check the ticket page for the ful
+ l list of showtimes. Tickets. Details: https://weekendscout.app/e/salt-lak
+ e-city/beauty-and-the-beast-eccles/
+URL:https://weekendscout.app/e/salt-lake-city/beauty-and-the-beast-eccles/
+END:VEVENT
+BEGIN:VEVENT
+UID:salt-lake-city-beauty-and-the-beast-eccles-sat-0@weekendscout.app
+DTSTAMP:20261207T091040Z
+DTSTART:20261212T200000Z
+DTEND:20261212T220000Z
+SUMMARY:Disney's Beauty and the Beast
+LOCATION:Eccles Theater\, 131 S Main St\, Salt Lake City\, UT 84111
+DESCRIPTION:The touring Broadway musical plays the Eccles Theater through 
+ Dec. 19\; recommended for ages 6 and up. Check the ticket page for the ful
+ l list of showtimes. Tickets. Details: https://weekendscout.app/e/salt-lak
+ e-city/beauty-and-the-beast-eccles/
+URL:https://weekendscout.app/e/salt-lake-city/beauty-and-the-beast-eccles/
+END:VEVENT
+BEGIN:VEVENT
+UID:salt-lake-city-tj-miller-wiseguys-fri-0@weekendscout.app
+DTSTAMP:20261207T091040Z
+DTSTART:20261212T010000Z
+DTEND:20261212T030000Z
+SUMMARY:T.J. Miller
 LOCATION:The Showroom at Wiseguys (The Gateway)\, 190 S 400 W\, Salt Lake 
  City\, UT 84101
-DESCRIPTION:Stand-up comedian Pete Lee plays two shows a night Friday and 
- Saturday at Wiseguys in The Gateway. Tickets. Details: https://weekendscou
- t.app/e/salt-lake-city/pete-lee-wiseguys/
-URL:https://weekendscout.app/e/salt-lake-city/pete-lee-wiseguys/
+DESCRIPTION:Comedian and actor T.J. Miller plays two shows a night Friday 
+ and Saturday at Wiseguys in The Gateway. Tickets. Details: https://weekend
+ scout.app/e/salt-lake-city/tj-miller-wiseguys/
+URL:https://weekendscout.app/e/salt-lake-city/tj-miller-wiseguys/
 END:VEVENT
 BEGIN:VEVENT
-UID:salt-lake-city-pete-lee-wiseguys-fri-1@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261205T040000Z
-DTEND:20261205T060000Z
-SUMMARY:Pete Lee
+UID:salt-lake-city-tj-miller-wiseguys-fri-1@weekendscout.app
+DTSTAMP:20261207T091040Z
+DTSTART:20261212T033000Z
+DTEND:20261212T053000Z
+SUMMARY:T.J. Miller
 LOCATION:The Showroom at Wiseguys (The Gateway)\, 190 S 400 W\, Salt Lake 
  City\, UT 84101
-DESCRIPTION:Stand-up comedian Pete Lee plays two shows a night Friday and 
- Saturday at Wiseguys in The Gateway. Tickets. Details: https://weekendscou
- t.app/e/salt-lake-city/pete-lee-wiseguys/
-URL:https://weekendscout.app/e/salt-lake-city/pete-lee-wiseguys/
+DESCRIPTION:Comedian and actor T.J. Miller plays two shows a night Friday 
+ and Saturday at Wiseguys in The Gateway. Tickets. Details: https://weekend
+ scout.app/e/salt-lake-city/tj-miller-wiseguys/
+URL:https://weekendscout.app/e/salt-lake-city/tj-miller-wiseguys/
 END:VEVENT
 BEGIN:VEVENT
-UID:salt-lake-city-pete-lee-wiseguys-sat-0@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261206T013000Z
-DTEND:20261206T033000Z
-SUMMARY:Pete Lee
+UID:salt-lake-city-tj-miller-wiseguys-sat-0@weekendscout.app
+DTSTAMP:20261207T091040Z
+DTSTART:20261213T010000Z
+DTEND:20261213T030000Z
+SUMMARY:T.J. Miller
 LOCATION:The Showroom at Wiseguys (The Gateway)\, 190 S 400 W\, Salt Lake 
  City\, UT 84101
-DESCRIPTION:Stand-up comedian Pete Lee plays two shows a night Friday and 
- Saturday at Wiseguys in The Gateway. Tickets. Details: https://weekendscou
- t.app/e/salt-lake-city/pete-lee-wiseguys/
-URL:https://weekendscout.app/e/salt-lake-city/pete-lee-wiseguys/
+DESCRIPTION:Comedian and actor T.J. Miller plays two shows a night Friday 
+ and Saturday at Wiseguys in The Gateway. Tickets. Details: https://weekend
+ scout.app/e/salt-lake-city/tj-miller-wiseguys/
+URL:https://weekendscout.app/e/salt-lake-city/tj-miller-wiseguys/
 END:VEVENT
 BEGIN:VEVENT
-UID:salt-lake-city-pete-lee-wiseguys-sat-1@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261206T040000Z
-DTEND:20261206T060000Z
-SUMMARY:Pete Lee
+UID:salt-lake-city-tj-miller-wiseguys-sat-1@weekendscout.app
+DTSTAMP:20261207T091040Z
+DTSTART:20261213T033000Z
+DTEND:20261213T053000Z
+SUMMARY:T.J. Miller
 LOCATION:The Showroom at Wiseguys (The Gateway)\, 190 S 400 W\, Salt Lake 
  City\, UT 84101
-DESCRIPTION:Stand-up comedian Pete Lee plays two shows a night Friday and 
- Saturday at Wiseguys in The Gateway. Tickets. Details: https://weekendscou
- t.app/e/salt-lake-city/pete-lee-wiseguys/
-URL:https://weekendscout.app/e/salt-lake-city/pete-lee-wiseguys/
+DESCRIPTION:Comedian and actor T.J. Miller plays two shows a night Friday 
+ and Saturday at Wiseguys in The Gateway. Tickets. Details: https://weekend
+ scout.app/e/salt-lake-city/tj-miller-wiseguys/
+URL:https://weekendscout.app/e/salt-lake-city/tj-miller-wiseguys/
+END:VEVENT
+BEGIN:VEVENT
+UID:salt-lake-city-maria-bamford-wiseguys-sun-0@weekendscout.app
+DTSTAMP:20261207T091040Z
+DTSTART:20261214T000000Z
+DTEND:20261214T020000Z
+SUMMARY:Maria Bamford
+LOCATION:The Showroom at Wiseguys (The Gateway)\, 190 S 400 W\, Salt Lake 
+ City\, UT 84101
+DESCRIPTION:Stand-up Maria Bamford brings two Sunday evening shows to Wise
+ guys in The Gateway. Tickets. Details: https://weekendscout.app/e/salt-lak
+ e-city/maria-bamford-wiseguys/
+URL:https://weekendscout.app/e/salt-lake-city/maria-bamford-wiseguys/
+END:VEVENT
+BEGIN:VEVENT
+UID:salt-lake-city-maria-bamford-wiseguys-sun-1@weekendscout.app
+DTSTAMP:20261207T091040Z
+DTSTART:20261214T023000Z
+DTEND:20261214T043000Z
+SUMMARY:Maria Bamford
+LOCATION:The Showroom at Wiseguys (The Gateway)\, 190 S 400 W\, Salt Lake 
+ City\, UT 84101
+DESCRIPTION:Stand-up Maria Bamford brings two Sunday evening shows to Wise
+ guys in The Gateway. Tickets. Details: https://weekendscout.app/e/salt-lak
+ e-city/maria-bamford-wiseguys/
+URL:https://weekendscout.app/e/salt-lake-city/maria-bamford-wiseguys/
 END:VEVENT
 BEGIN:VEVENT
 UID:salt-lake-city-temple-square-christmas-lights-fri-0@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261204T233000Z
-DTEND:20261205T050000Z
+DTSTAMP:20261207T091040Z
+DTSTART:20261211T233000Z
+DTEND:20261212T050000Z
 SUMMARY:Christmas Lights at Temple Square
 LOCATION:Temple Square\, 50 W North Temple\, Salt Lake City\, UT 84150
 DESCRIPTION:The downtown holiday lights are on nightly through Jan. 1\, wi
- th free Christmas performances around Temple Square most days. Free. Detai
- ls: https://weekendscout.app/e/salt-lake-city/temple-square-christmas-ligh
- ts/
+ th free Christmas performances by school and community groups at the Taber
+ nacle and nearby venues through Dec. 23. Free. Details: https://weekendsco
+ ut.app/e/salt-lake-city/temple-square-christmas-lights/
 URL:https://weekendscout.app/e/salt-lake-city/temple-square-christmas-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:salt-lake-city-temple-square-christmas-lights-sat-0@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261205T233000Z
-DTEND:20261206T050000Z
+DTSTAMP:20261207T091040Z
+DTSTART:20261212T233000Z
+DTEND:20261213T050000Z
 SUMMARY:Christmas Lights at Temple Square
 LOCATION:Temple Square\, 50 W North Temple\, Salt Lake City\, UT 84150
 DESCRIPTION:The downtown holiday lights are on nightly through Jan. 1\, wi
- th free Christmas performances around Temple Square most days. Free. Detai
- ls: https://weekendscout.app/e/salt-lake-city/temple-square-christmas-ligh
- ts/
+ th free Christmas performances by school and community groups at the Taber
+ nacle and nearby venues through Dec. 23. Free. Details: https://weekendsco
+ ut.app/e/salt-lake-city/temple-square-christmas-lights/
 URL:https://weekendscout.app/e/salt-lake-city/temple-square-christmas-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:salt-lake-city-temple-square-christmas-lights-sun-0@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261206T233000Z
-DTEND:20261207T050000Z
+DTSTAMP:20261207T091040Z
+DTSTART:20261213T233000Z
+DTEND:20261214T050000Z
 SUMMARY:Christmas Lights at Temple Square
 LOCATION:Temple Square\, 50 W North Temple\, Salt Lake City\, UT 84150
 DESCRIPTION:The downtown holiday lights are on nightly through Jan. 1\, wi
- th free Christmas performances around Temple Square most days. Free. Detai
- ls: https://weekendscout.app/e/salt-lake-city/temple-square-christmas-ligh
- ts/
+ th free Christmas performances by school and community groups at the Taber
+ nacle and nearby venues through Dec. 23. Free. Details: https://weekendsco
+ ut.app/e/salt-lake-city/temple-square-christmas-lights/
 URL:https://weekendscout.app/e/salt-lake-city/temple-square-christmas-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:salt-lake-city-hogle-zoolights-fri-0@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261205T003000Z
-DTEND:20261205T040000Z
+DTSTAMP:20261207T091040Z
+DTSTART:20261212T003000Z
+DTEND:20261212T040000Z
 SUMMARY:Hogle Holidays: A ZooLights Experience
 LOCATION:Utah's Hogle Zoo\, 2600 Sunnyside Ave S\, Salt Lake City\, UT 841
  08
@@ -152,9 +261,9 @@ URL:https://weekendscout.app/e/salt-lake-city/hogle-zoolights/
 END:VEVENT
 BEGIN:VEVENT
 UID:salt-lake-city-hogle-zoolights-sat-0@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261206T003000Z
-DTEND:20261206T040000Z
+DTSTAMP:20261207T091040Z
+DTSTART:20261213T003000Z
+DTEND:20261213T040000Z
 SUMMARY:Hogle Holidays: A ZooLights Experience
 LOCATION:Utah's Hogle Zoo\, 2600 Sunnyside Ave S\, Salt Lake City\, UT 841
  08
@@ -166,9 +275,9 @@ URL:https://weekendscout.app/e/salt-lake-city/hogle-zoolights/
 END:VEVENT
 BEGIN:VEVENT
 UID:salt-lake-city-hogle-zoolights-sun-0@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261207T003000Z
-DTEND:20261207T040000Z
+DTSTAMP:20261207T091040Z
+DTSTART:20261214T003000Z
+DTEND:20261214T040000Z
 SUMMARY:Hogle Holidays: A ZooLights Experience
 LOCATION:Utah's Hogle Zoo\, 2600 Sunnyside Ave S\, Salt Lake City\, UT 841
  08
@@ -179,84 +288,83 @@ DESCRIPTION:The zoo stays open after dark with light displays along the pa
 URL:https://weekendscout.app/e/salt-lake-city/hogle-zoolights/
 END:VEVENT
 BEGIN:VEVENT
-UID:salt-lake-city-christkindlmarkt-slc-fri-0@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261204T180000Z
-DTEND:20261205T030000Z
-SUMMARY:Christkindlmarkt SLC
-LOCATION:This Is The Place Heritage Park\, 2601 E Sunnyside Ave\, Salt Lak
- e City\, UT
-DESCRIPTION:Salt Lake's German-style Christmas market fills the heritage p
- ark with vendor stalls\, holiday food and drinks. Last days are Friday and
-  Saturday. Free. Details: https://weekendscout.app/e/salt-lake-city/christ
- kindlmarkt-slc/
-URL:https://weekendscout.app/e/salt-lake-city/christkindlmarkt-slc/
-END:VEVENT
-BEGIN:VEVENT
-UID:salt-lake-city-christkindlmarkt-slc-sat-0@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261205T180000Z
-DTEND:20261206T030000Z
-SUMMARY:Christkindlmarkt SLC
-LOCATION:This Is The Place Heritage Park\, 2601 E Sunnyside Ave\, Salt Lak
- e City\, UT
-DESCRIPTION:Salt Lake's German-style Christmas market fills the heritage p
- ark with vendor stalls\, holiday food and drinks. Last days are Friday and
-  Saturday. Free. Details: https://weekendscout.app/e/salt-lake-city/christ
- kindlmarkt-slc/
-URL:https://weekendscout.app/e/salt-lake-city/christkindlmarkt-slc/
-END:VEVENT
-BEGIN:VEVENT
 UID:salt-lake-city-tracy-aviary-lightwalk-fri-0@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261205T003000Z
-DTEND:20261205T040000Z
+DTSTAMP:20261207T091040Z
+DTSTART:20261212T003000Z
+DTEND:20261212T040000Z
 SUMMARY:Lightwalk at Tracy Aviary
 LOCATION:Tracy Aviary\, 589 E 1300 S\, Salt Lake City\, UT
 DESCRIPTION:Lit paths wind through the aviary's wooded grounds in Liberty 
- Park\, with Santa photos nightly from 6 to 8 p.m. Kids under 2 are free. $
- 13.95–$17.95. Details: https://weekendscout.app/e/salt-lake-city/tracy-a
- viary-lightwalk/
+ Park\, with Santa at the life-size gingerbread house nightly from 6 to 8 p
+ .m. Tickets. Details: https://weekendscout.app/e/salt-lake-city/tracy-avia
+ ry-lightwalk/
 URL:https://weekendscout.app/e/salt-lake-city/tracy-aviary-lightwalk/
 END:VEVENT
 BEGIN:VEVENT
 UID:salt-lake-city-tracy-aviary-lightwalk-sat-0@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261206T003000Z
-DTEND:20261206T040000Z
+DTSTAMP:20261207T091040Z
+DTSTART:20261213T003000Z
+DTEND:20261213T040000Z
 SUMMARY:Lightwalk at Tracy Aviary
 LOCATION:Tracy Aviary\, 589 E 1300 S\, Salt Lake City\, UT
 DESCRIPTION:Lit paths wind through the aviary's wooded grounds in Liberty 
- Park\, with Santa photos nightly from 6 to 8 p.m. Kids under 2 are free. $
- 13.95–$17.95. Details: https://weekendscout.app/e/salt-lake-city/tracy-a
- viary-lightwalk/
+ Park\, with Santa at the life-size gingerbread house nightly from 6 to 8 p
+ .m. Tickets. Details: https://weekendscout.app/e/salt-lake-city/tracy-avia
+ ry-lightwalk/
 URL:https://weekendscout.app/e/salt-lake-city/tracy-aviary-lightwalk/
 END:VEVENT
 BEGIN:VEVENT
 UID:salt-lake-city-tracy-aviary-lightwalk-sun-0@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261207T003000Z
-DTEND:20261207T040000Z
+DTSTAMP:20261207T091040Z
+DTSTART:20261214T003000Z
+DTEND:20261214T040000Z
 SUMMARY:Lightwalk at Tracy Aviary
 LOCATION:Tracy Aviary\, 589 E 1300 S\, Salt Lake City\, UT
 DESCRIPTION:Lit paths wind through the aviary's wooded grounds in Liberty 
- Park\, with Santa photos nightly from 6 to 8 p.m. Kids under 2 are free. $
- 13.95–$17.95. Details: https://weekendscout.app/e/salt-lake-city/tracy-a
- viary-lightwalk/
+ Park\, with Santa at the life-size gingerbread house nightly from 6 to 8 p
+ .m. Tickets. Details: https://weekendscout.app/e/salt-lake-city/tracy-avia
+ ry-lightwalk/
 URL:https://weekendscout.app/e/salt-lake-city/tracy-aviary-lightwalk/
 END:VEVENT
 BEGIN:VEVENT
 UID:salt-lake-city-slac-pigeon-holiday-sat-0@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261205T190000Z
-DTEND:20261205T210000Z
+DTSTAMP:20261207T091040Z
+DTSTART:20261212T190000Z
+DTEND:20261212T210000Z
 SUMMARY:The Pigeon Gets a Big Time Holiday Extravaganza!
 LOCATION:Salt Lake Acting Company\, 168 W 500 N\, Salt Lake City\, UT 8410
  3
 DESCRIPTION:A one-hour holiday musical for young kids based on Mo Willems'
-  Pigeon books\, opening this weekend in the Marmalade neighborhood. $17–
- $27. Details: https://weekendscout.app/e/salt-lake-city/slac-pigeon-holida
- y/
+  Pigeon books\, at Salt Lake Acting Company in the Marmalade neighborhood.
+  $17–$27. Details: https://weekendscout.app/e/salt-lake-city/slac-pigeon
+ -holiday/
 URL:https://weekendscout.app/e/salt-lake-city/slac-pigeon-holiday/
+END:VEVENT
+BEGIN:VEVENT
+UID:salt-lake-city-red-rocks-preview-fri-0@weekendscout.app
+DTSTAMP:20261207T091040Z
+DTSTART:20261212T020000Z
+DTEND:20261212T040000Z
+SUMMARY:Utah Gymnastics: Red Rocks Preview
+LOCATION:Jon M. Huntsman Center\, 1825 E South Campus Dr\, Salt Lake City\
+ , UT 84112
+DESCRIPTION:Fans get a first look at the new Red Rocks gymnastics roster a
+ head of the 2027 season at the University of Utah's Huntsman Center. Check
+  ticket prices. Details: https://weekendscout.app/e/salt-lake-city/red-roc
+ ks-preview/
+URL:https://weekendscout.app/e/salt-lake-city/red-rocks-preview/
+END:VEVENT
+BEGIN:VEVENT
+UID:salt-lake-city-utah-mbb-vs-abilene-christian-sun-0@weekendscout.app
+DTSTAMP:20261207T091040Z
+DTSTART:20261213T200000Z
+DTEND:20261213T220000Z
+SUMMARY:Utah Men's Basketball vs. Abilene Christian
+LOCATION:Jon M. Huntsman Center\, 1825 E South Campus Dr\, Salt Lake City\
+ , UT 84112
+DESCRIPTION:The Runnin' Utes host Abilene Christian in a Sunday afternoon 
+ game on campus. Check ticket prices. Details: https://weekendscout.app/e/s
+ alt-lake-city/utah-mbb-vs-abilene-christian/
+URL:https://weekendscout.app/e/salt-lake-city/utah-mbb-vs-abilene-christian/
 END:VEVENT
 END:VCALENDAR

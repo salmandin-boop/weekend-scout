@@ -1,6 +1,6 @@
 {
  "city": "new-orleans",
- "updated": "2026-12-02",
+ "updated": "2026-12-07",
  "source": "Restaurant and bar picks from The Infatuation's French Quarter guide (updated Nov 2026) and Resy's 2026 New Orleans Hit Lists; coordinates and landmark details from Wikipedia, plus noma.org for the sculpture garden (Nov 2026)",
  "spots": [
   {
@@ -118,6 +118,17 @@
    "price": "Free",
    "blurb": "A 1,300-acre park with centuries-old live oaks, lagoons, the New Orleans Museum of Art and the free Besthoff Sculpture Garden.",
    "blurbEs": "Un parque de 1,300 acres con robles centenarios, lagunas, el New Orleans Museum of Art y el Besthoff Sculpture Garden, de entrada gratuita."
+  },
+  {
+   "name": "Preservation Hall",
+   "kind": "always",
+   "cuisine": "",
+   "area": "French Quarter",
+   "lat": 29.95832,
+   "lon": -90.0654,
+   "price": "Tickets",
+   "blurb": "The French Quarter's small, historic hall for traditional New Orleans jazz, with short sets most evenings and weekend afternoons.",
+   "blurbEs": "El pequeño e histórico salón del French Quarter dedicado al jazz tradicional de Nueva Orleans, con sesiones cortas casi todas las noches y las tardes de fin de semana."
   }
  ]
 }

@@ -9,347 +9,430 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:new-orleans-celebration-in-the-oaks-fri-0@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261204T230000Z
-DTEND:20261205T040000Z
+DTSTAMP:20261207T091040Z
+DTSTART:20261211T230000Z
+DTEND:20261212T040000Z
 SUMMARY:Celebration in the Oaks
 LOCATION:New Orleans City Park\, 7 Victory Ave\, New Orleans\, LA 70124
 DESCRIPTION:City Park's holiday light show\, with a walking tour through t
  he old oaks and a separate drive-through route. Children 2 and under walk 
- in free\; last entry is 30 minutes before closing. Tickets. Details: https
- ://weekendscout.app/e/new-orleans/celebration-in-the-oaks/
+ in free\; last entry is 30 minutes before closing. Walking tour $35\; cars
+  $40. Details: https://weekendscout.app/e/new-orleans/celebration-in-the-o
+ aks/
 URL:https://weekendscout.app/e/new-orleans/celebration-in-the-oaks/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-celebration-in-the-oaks-sat-0@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261205T230000Z
-DTEND:20261206T040000Z
+DTSTAMP:20261207T091040Z
+DTSTART:20261212T230000Z
+DTEND:20261213T040000Z
 SUMMARY:Celebration in the Oaks
 LOCATION:New Orleans City Park\, 7 Victory Ave\, New Orleans\, LA 70124
 DESCRIPTION:City Park's holiday light show\, with a walking tour through t
  he old oaks and a separate drive-through route. Children 2 and under walk 
- in free\; last entry is 30 minutes before closing. Tickets. Details: https
- ://weekendscout.app/e/new-orleans/celebration-in-the-oaks/
+ in free\; last entry is 30 minutes before closing. Walking tour $35\; cars
+  $40. Details: https://weekendscout.app/e/new-orleans/celebration-in-the-o
+ aks/
 URL:https://weekendscout.app/e/new-orleans/celebration-in-the-oaks/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-celebration-in-the-oaks-sun-0@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261206T230000Z
-DTEND:20261207T030000Z
+DTSTAMP:20261207T091040Z
+DTSTART:20261213T230000Z
+DTEND:20261214T030000Z
 SUMMARY:Celebration in the Oaks
 LOCATION:New Orleans City Park\, 7 Victory Ave\, New Orleans\, LA 70124
 DESCRIPTION:City Park's holiday light show\, with a walking tour through t
  he old oaks and a separate drive-through route. Children 2 and under walk 
- in free\; last entry is 30 minutes before closing. Tickets. Details: https
- ://weekendscout.app/e/new-orleans/celebration-in-the-oaks/
+ in free\; last entry is 30 minutes before closing. Walking tour $35\; cars
+  $40. Details: https://weekendscout.app/e/new-orleans/celebration-in-the-o
+ aks/
 URL:https://weekendscout.app/e/new-orleans/celebration-in-the-oaks/
 END:VEVENT
 BEGIN:VEVENT
-UID:new-orleans-manning-childrens-holiday-parade-sat-0@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261205T170000Z
-DTEND:20261205T190000Z
-SUMMARY:Manning Family Children's Holiday Parade
-LOCATION:French Market to Warehouse District\, French Market to Warehouse 
- District\, New Orleans\, LA
-DESCRIPTION:The free holiday parade for Manning Family Children's rolls Sa
- turday morning from the French Market through downtown to the Warehouse Di
- strict\, with floats\, bands and Santa. Free. Details: https://weekendscou
- t.app/e/new-orleans/manning-childrens-holiday-parade/
-URL:https://weekendscout.app/e/new-orleans/manning-childrens-holiday-parade/
+UID:new-orleans-holiday-art-market-city-park-sat-0@weekendscout.app
+DTSTAMP:20261207T091040Z
+DTSTART:20261212T160000Z
+DTEND:20261212T220000Z
+SUMMARY:Arts Council New Orleans Holiday Art Market
+LOCATION:New Orleans City Park\, 7 Victory Ave\, New Orleans\, LA 70124
+DESCRIPTION:Local artists sell their work at City Park's Popp Bandstand\, 
+ a good stop for handmade holiday gifts. Saturday and Sunday from 10 a.m. t
+ o 4 p.m. Free. Details: https://weekendscout.app/e/new-orleans/holiday-art
+ -market-city-park/
+URL:https://weekendscout.app/e/new-orleans/holiday-art-market-city-park/
 END:VEVENT
 BEGIN:VEVENT
-UID:new-orleans-lauren-daigle-behold-christmas-sat-0@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261206T013000Z
-DTEND:20261206T033000Z
-SUMMARY:Lauren Daigle: Behold Christmas Tour
-LOCATION:Saenger Theatre\, 1111 Canal St\, New Orleans\, LA 70112
-DESCRIPTION:Louisiana's own Lauren Daigle brings her Christmas show home t
- o the Saenger\, with the Preservation Hall Jazz Band as guests. Doors open
-  at 6 p.m. Tickets. Details: https://weekendscout.app/e/new-orleans/lauren
- -daigle-behold-christmas/
-URL:https://weekendscout.app/e/new-orleans/lauren-daigle-behold-christmas/
+UID:new-orleans-holiday-art-market-city-park-sun-0@weekendscout.app
+DTSTAMP:20261207T091040Z
+DTSTART:20261213T160000Z
+DTEND:20261213T220000Z
+SUMMARY:Arts Council New Orleans Holiday Art Market
+LOCATION:New Orleans City Park\, 7 Victory Ave\, New Orleans\, LA 70124
+DESCRIPTION:Local artists sell their work at City Park's Popp Bandstand\, 
+ a good stop for handmade holiday gifts. Saturday and Sunday from 10 a.m. t
+ o 4 p.m. Free. Details: https://weekendscout.app/e/new-orleans/holiday-art
+ -market-city-park/
+URL:https://weekendscout.app/e/new-orleans/holiday-art-market-city-park/
 END:VEVENT
 BEGIN:VEVENT
-UID:new-orleans-saints-vs-packers-sun-0@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261206T180000Z
-DTEND:20261206T200000Z
-SUMMARY:New Orleans Saints vs. Green Bay Packers
-LOCATION:Caesars Superdome\, 1500 Sugar Bowl Dr\, New Orleans\, LA 70112
-DESCRIPTION:The Saints host the Packers in a Week 13 home game at noon. Do
- ors open at 10 a.m.\, and the Superdome is cashless for concessions\, merc
- handise and parking. Tickets. Details: https://weekendscout.app/e/new-orle
- ans/saints-vs-packers/
-URL:https://weekendscout.app/e/new-orleans/saints-vs-packers/
+UID:new-orleans-nutcracker-new-orleans-school-of-ballet-sat-0@weekendscout.app
+DTSTAMP:20261207T091040Z
+DTSTART:20261212T200000Z
+DTEND:20261212T220000Z
+SUMMARY:The Nutcracker in New Orleans
+LOCATION:Ursuline Academy\, 2635 State St\, New Orleans\, LA 70118
+DESCRIPTION:The New Orleans School of Ballet stages its Nutcracker with a 
+ cast of young local dancers. Two matinees only\, Saturday and Sunday at 2 
+ p.m. Tickets. Details: https://weekendscout.app/e/new-orleans/nutcracker-n
+ ew-orleans-school-of-ballet/
+URL:https://weekendscout.app/e/new-orleans/nutcracker-new-orleans-school-of-ballet/
+END:VEVENT
+BEGIN:VEVENT
+UID:new-orleans-nutcracker-new-orleans-school-of-ballet-sun-0@weekendscout.app
+DTSTAMP:20261207T091040Z
+DTSTART:20261213T200000Z
+DTEND:20261213T220000Z
+SUMMARY:The Nutcracker in New Orleans
+LOCATION:Ursuline Academy\, 2635 State St\, New Orleans\, LA 70118
+DESCRIPTION:The New Orleans School of Ballet stages its Nutcracker with a 
+ cast of young local dancers. Two matinees only\, Saturday and Sunday at 2 
+ p.m. Tickets. Details: https://weekendscout.app/e/new-orleans/nutcracker-n
+ ew-orleans-school-of-ballet/
+URL:https://weekendscout.app/e/new-orleans/nutcracker-new-orleans-school-of-ballet/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-preservation-hall-concerts-fri-0@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261204T230000Z
-DTEND:20261205T010000Z
+DTSTAMP:20261207T091040Z
+DTSTART:20261211T230000Z
+DTEND:20261212T010000Z
 SUMMARY:Preservation Hall Concerts
 LOCATION:Preservation Hall\, 726 St Peter St\, New Orleans\, LA 70116
 DESCRIPTION:Short traditional jazz sets in the intimate French Quarter hal
- l: the All-Stars with Andrew Baham on Friday and Shannon Powell on Saturda
- y\, the Legacy Band with Gregg Stafford Sunday night\, plus weekend aftern
- oon sets by Wendell Brunious and Leroy Jones. Tickets. Details: https://we
- ekendscout.app/e/new-orleans/preservation-hall-concerts/
+ l: the All-Stars with Mark Braud on Friday and Shannon Powell on Saturday\
+ , and the Legacy Band with Gregg Stafford on Sunday. Tickets. Details: htt
+ ps://weekendscout.app/e/new-orleans/preservation-hall-concerts/
 URL:https://weekendscout.app/e/new-orleans/preservation-hall-concerts/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-preservation-hall-concerts-fri-1@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261205T001500Z
-DTEND:20261205T021500Z
+DTSTAMP:20261207T091040Z
+DTSTART:20261212T001500Z
+DTEND:20261212T021500Z
 SUMMARY:Preservation Hall Concerts
 LOCATION:Preservation Hall\, 726 St Peter St\, New Orleans\, LA 70116
 DESCRIPTION:Short traditional jazz sets in the intimate French Quarter hal
- l: the All-Stars with Andrew Baham on Friday and Shannon Powell on Saturda
- y\, the Legacy Band with Gregg Stafford Sunday night\, plus weekend aftern
- oon sets by Wendell Brunious and Leroy Jones. Tickets. Details: https://we
- ekendscout.app/e/new-orleans/preservation-hall-concerts/
+ l: the All-Stars with Mark Braud on Friday and Shannon Powell on Saturday\
+ , and the Legacy Band with Gregg Stafford on Sunday. Tickets. Details: htt
+ ps://weekendscout.app/e/new-orleans/preservation-hall-concerts/
 URL:https://weekendscout.app/e/new-orleans/preservation-hall-concerts/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-preservation-hall-concerts-fri-2@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261205T013000Z
-DTEND:20261205T033000Z
+DTSTAMP:20261207T091040Z
+DTSTART:20261212T013000Z
+DTEND:20261212T033000Z
 SUMMARY:Preservation Hall Concerts
 LOCATION:Preservation Hall\, 726 St Peter St\, New Orleans\, LA 70116
 DESCRIPTION:Short traditional jazz sets in the intimate French Quarter hal
- l: the All-Stars with Andrew Baham on Friday and Shannon Powell on Saturda
- y\, the Legacy Band with Gregg Stafford Sunday night\, plus weekend aftern
- oon sets by Wendell Brunious and Leroy Jones. Tickets. Details: https://we
- ekendscout.app/e/new-orleans/preservation-hall-concerts/
+ l: the All-Stars with Mark Braud on Friday and Shannon Powell on Saturday\
+ , and the Legacy Band with Gregg Stafford on Sunday. Tickets. Details: htt
+ ps://weekendscout.app/e/new-orleans/preservation-hall-concerts/
 URL:https://weekendscout.app/e/new-orleans/preservation-hall-concerts/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-preservation-hall-concerts-fri-3@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261205T024500Z
-DTEND:20261205T044500Z
+DTSTAMP:20261207T091040Z
+DTSTART:20261212T024500Z
+DTEND:20261212T044500Z
 SUMMARY:Preservation Hall Concerts
 LOCATION:Preservation Hall\, 726 St Peter St\, New Orleans\, LA 70116
 DESCRIPTION:Short traditional jazz sets in the intimate French Quarter hal
- l: the All-Stars with Andrew Baham on Friday and Shannon Powell on Saturda
- y\, the Legacy Band with Gregg Stafford Sunday night\, plus weekend aftern
- oon sets by Wendell Brunious and Leroy Jones. Tickets. Details: https://we
- ekendscout.app/e/new-orleans/preservation-hall-concerts/
+ l: the All-Stars with Mark Braud on Friday and Shannon Powell on Saturday\
+ , and the Legacy Band with Gregg Stafford on Sunday. Tickets. Details: htt
+ ps://weekendscout.app/e/new-orleans/preservation-hall-concerts/
 URL:https://weekendscout.app/e/new-orleans/preservation-hall-concerts/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-preservation-hall-concerts-sat-0@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261205T203000Z
-DTEND:20261205T223000Z
+DTSTAMP:20261207T091040Z
+DTSTART:20261212T230000Z
+DTEND:20261213T010000Z
 SUMMARY:Preservation Hall Concerts
 LOCATION:Preservation Hall\, 726 St Peter St\, New Orleans\, LA 70116
 DESCRIPTION:Short traditional jazz sets in the intimate French Quarter hal
- l: the All-Stars with Andrew Baham on Friday and Shannon Powell on Saturda
- y\, the Legacy Band with Gregg Stafford Sunday night\, plus weekend aftern
- oon sets by Wendell Brunious and Leroy Jones. Tickets. Details: https://we
- ekendscout.app/e/new-orleans/preservation-hall-concerts/
+ l: the All-Stars with Mark Braud on Friday and Shannon Powell on Saturday\
+ , and the Legacy Band with Gregg Stafford on Sunday. Tickets. Details: htt
+ ps://weekendscout.app/e/new-orleans/preservation-hall-concerts/
 URL:https://weekendscout.app/e/new-orleans/preservation-hall-concerts/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-preservation-hall-concerts-sat-1@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261205T214500Z
-DTEND:20261205T234500Z
+DTSTAMP:20261207T091040Z
+DTSTART:20261213T001500Z
+DTEND:20261213T021500Z
 SUMMARY:Preservation Hall Concerts
 LOCATION:Preservation Hall\, 726 St Peter St\, New Orleans\, LA 70116
 DESCRIPTION:Short traditional jazz sets in the intimate French Quarter hal
- l: the All-Stars with Andrew Baham on Friday and Shannon Powell on Saturda
- y\, the Legacy Band with Gregg Stafford Sunday night\, plus weekend aftern
- oon sets by Wendell Brunious and Leroy Jones. Tickets. Details: https://we
- ekendscout.app/e/new-orleans/preservation-hall-concerts/
+ l: the All-Stars with Mark Braud on Friday and Shannon Powell on Saturday\
+ , and the Legacy Band with Gregg Stafford on Sunday. Tickets. Details: htt
+ ps://weekendscout.app/e/new-orleans/preservation-hall-concerts/
 URL:https://weekendscout.app/e/new-orleans/preservation-hall-concerts/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-preservation-hall-concerts-sat-2@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261205T230000Z
-DTEND:20261206T010000Z
+DTSTAMP:20261207T091040Z
+DTSTART:20261213T013000Z
+DTEND:20261213T033000Z
 SUMMARY:Preservation Hall Concerts
 LOCATION:Preservation Hall\, 726 St Peter St\, New Orleans\, LA 70116
 DESCRIPTION:Short traditional jazz sets in the intimate French Quarter hal
- l: the All-Stars with Andrew Baham on Friday and Shannon Powell on Saturda
- y\, the Legacy Band with Gregg Stafford Sunday night\, plus weekend aftern
- oon sets by Wendell Brunious and Leroy Jones. Tickets. Details: https://we
- ekendscout.app/e/new-orleans/preservation-hall-concerts/
+ l: the All-Stars with Mark Braud on Friday and Shannon Powell on Saturday\
+ , and the Legacy Band with Gregg Stafford on Sunday. Tickets. Details: htt
+ ps://weekendscout.app/e/new-orleans/preservation-hall-concerts/
 URL:https://weekendscout.app/e/new-orleans/preservation-hall-concerts/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-preservation-hall-concerts-sat-3@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261206T001500Z
-DTEND:20261206T021500Z
+DTSTAMP:20261207T091040Z
+DTSTART:20261213T024500Z
+DTEND:20261213T044500Z
 SUMMARY:Preservation Hall Concerts
 LOCATION:Preservation Hall\, 726 St Peter St\, New Orleans\, LA 70116
 DESCRIPTION:Short traditional jazz sets in the intimate French Quarter hal
- l: the All-Stars with Andrew Baham on Friday and Shannon Powell on Saturda
- y\, the Legacy Band with Gregg Stafford Sunday night\, plus weekend aftern
- oon sets by Wendell Brunious and Leroy Jones. Tickets. Details: https://we
- ekendscout.app/e/new-orleans/preservation-hall-concerts/
-URL:https://weekendscout.app/e/new-orleans/preservation-hall-concerts/
-END:VEVENT
-BEGIN:VEVENT
-UID:new-orleans-preservation-hall-concerts-sat-4@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261206T013000Z
-DTEND:20261206T033000Z
-SUMMARY:Preservation Hall Concerts
-LOCATION:Preservation Hall\, 726 St Peter St\, New Orleans\, LA 70116
-DESCRIPTION:Short traditional jazz sets in the intimate French Quarter hal
- l: the All-Stars with Andrew Baham on Friday and Shannon Powell on Saturda
- y\, the Legacy Band with Gregg Stafford Sunday night\, plus weekend aftern
- oon sets by Wendell Brunious and Leroy Jones. Tickets. Details: https://we
- ekendscout.app/e/new-orleans/preservation-hall-concerts/
-URL:https://weekendscout.app/e/new-orleans/preservation-hall-concerts/
-END:VEVENT
-BEGIN:VEVENT
-UID:new-orleans-preservation-hall-concerts-sat-5@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261206T024500Z
-DTEND:20261206T044500Z
-SUMMARY:Preservation Hall Concerts
-LOCATION:Preservation Hall\, 726 St Peter St\, New Orleans\, LA 70116
-DESCRIPTION:Short traditional jazz sets in the intimate French Quarter hal
- l: the All-Stars with Andrew Baham on Friday and Shannon Powell on Saturda
- y\, the Legacy Band with Gregg Stafford Sunday night\, plus weekend aftern
- oon sets by Wendell Brunious and Leroy Jones. Tickets. Details: https://we
- ekendscout.app/e/new-orleans/preservation-hall-concerts/
+ l: the All-Stars with Mark Braud on Friday and Shannon Powell on Saturday\
+ , and the Legacy Band with Gregg Stafford on Sunday. Tickets. Details: htt
+ ps://weekendscout.app/e/new-orleans/preservation-hall-concerts/
 URL:https://weekendscout.app/e/new-orleans/preservation-hall-concerts/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-preservation-hall-concerts-sun-0@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261206T203000Z
-DTEND:20261206T223000Z
+DTSTAMP:20261207T091040Z
+DTSTART:20261213T230000Z
+DTEND:20261214T010000Z
 SUMMARY:Preservation Hall Concerts
 LOCATION:Preservation Hall\, 726 St Peter St\, New Orleans\, LA 70116
 DESCRIPTION:Short traditional jazz sets in the intimate French Quarter hal
- l: the All-Stars with Andrew Baham on Friday and Shannon Powell on Saturda
- y\, the Legacy Band with Gregg Stafford Sunday night\, plus weekend aftern
- oon sets by Wendell Brunious and Leroy Jones. Tickets. Details: https://we
- ekendscout.app/e/new-orleans/preservation-hall-concerts/
+ l: the All-Stars with Mark Braud on Friday and Shannon Powell on Saturday\
+ , and the Legacy Band with Gregg Stafford on Sunday. Tickets. Details: htt
+ ps://weekendscout.app/e/new-orleans/preservation-hall-concerts/
 URL:https://weekendscout.app/e/new-orleans/preservation-hall-concerts/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-preservation-hall-concerts-sun-1@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261206T214500Z
-DTEND:20261206T234500Z
+DTSTAMP:20261207T091040Z
+DTSTART:20261214T001500Z
+DTEND:20261214T021500Z
 SUMMARY:Preservation Hall Concerts
 LOCATION:Preservation Hall\, 726 St Peter St\, New Orleans\, LA 70116
 DESCRIPTION:Short traditional jazz sets in the intimate French Quarter hal
- l: the All-Stars with Andrew Baham on Friday and Shannon Powell on Saturda
- y\, the Legacy Band with Gregg Stafford Sunday night\, plus weekend aftern
- oon sets by Wendell Brunious and Leroy Jones. Tickets. Details: https://we
- ekendscout.app/e/new-orleans/preservation-hall-concerts/
+ l: the All-Stars with Mark Braud on Friday and Shannon Powell on Saturday\
+ , and the Legacy Band with Gregg Stafford on Sunday. Tickets. Details: htt
+ ps://weekendscout.app/e/new-orleans/preservation-hall-concerts/
 URL:https://weekendscout.app/e/new-orleans/preservation-hall-concerts/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-preservation-hall-concerts-sun-2@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261206T230000Z
-DTEND:20261207T010000Z
+DTSTAMP:20261207T091040Z
+DTSTART:20261214T013000Z
+DTEND:20261214T033000Z
 SUMMARY:Preservation Hall Concerts
 LOCATION:Preservation Hall\, 726 St Peter St\, New Orleans\, LA 70116
 DESCRIPTION:Short traditional jazz sets in the intimate French Quarter hal
- l: the All-Stars with Andrew Baham on Friday and Shannon Powell on Saturda
- y\, the Legacy Band with Gregg Stafford Sunday night\, plus weekend aftern
- oon sets by Wendell Brunious and Leroy Jones. Tickets. Details: https://we
- ekendscout.app/e/new-orleans/preservation-hall-concerts/
+ l: the All-Stars with Mark Braud on Friday and Shannon Powell on Saturday\
+ , and the Legacy Band with Gregg Stafford on Sunday. Tickets. Details: htt
+ ps://weekendscout.app/e/new-orleans/preservation-hall-concerts/
 URL:https://weekendscout.app/e/new-orleans/preservation-hall-concerts/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-preservation-hall-concerts-sun-3@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261207T001500Z
-DTEND:20261207T021500Z
+DTSTAMP:20261207T091040Z
+DTSTART:20261214T024500Z
+DTEND:20261214T044500Z
 SUMMARY:Preservation Hall Concerts
 LOCATION:Preservation Hall\, 726 St Peter St\, New Orleans\, LA 70116
 DESCRIPTION:Short traditional jazz sets in the intimate French Quarter hal
- l: the All-Stars with Andrew Baham on Friday and Shannon Powell on Saturda
- y\, the Legacy Band with Gregg Stafford Sunday night\, plus weekend aftern
- oon sets by Wendell Brunious and Leroy Jones. Tickets. Details: https://we
- ekendscout.app/e/new-orleans/preservation-hall-concerts/
+ l: the All-Stars with Mark Braud on Friday and Shannon Powell on Saturday\
+ , and the Legacy Band with Gregg Stafford on Sunday. Tickets. Details: htt
+ ps://weekendscout.app/e/new-orleans/preservation-hall-concerts/
 URL:https://weekendscout.app/e/new-orleans/preservation-hall-concerts/
 END:VEVENT
 BEGIN:VEVENT
-UID:new-orleans-preservation-hall-concerts-sun-4@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261207T013000Z
-DTEND:20261207T033000Z
-SUMMARY:Preservation Hall Concerts
+UID:new-orleans-preservation-hall-creole-christmas-sat-0@weekendscout.app
+DTSTAMP:20261207T091040Z
+DTSTART:20261212T203000Z
+DTEND:20261212T223000Z
+SUMMARY:Creole Christmas: Leroy Jones and The Preservation Jazz Masters
 LOCATION:Preservation Hall\, 726 St Peter St\, New Orleans\, LA 70116
-DESCRIPTION:Short traditional jazz sets in the intimate French Quarter hal
- l: the All-Stars with Andrew Baham on Friday and Shannon Powell on Saturda
- y\, the Legacy Band with Gregg Stafford Sunday night\, plus weekend aftern
- oon sets by Wendell Brunious and Leroy Jones. Tickets. Details: https://we
- ekendscout.app/e/new-orleans/preservation-hall-concerts/
-URL:https://weekendscout.app/e/new-orleans/preservation-hall-concerts/
+DESCRIPTION:Trumpeter Leroy Jones leads holiday-season afternoon sets at P
+ reservation Hall\, with two shows each on Saturday and Sunday. Tickets. De
+ tails: https://weekendscout.app/e/new-orleans/preservation-hall-creole-chr
+ istmas/
+URL:https://weekendscout.app/e/new-orleans/preservation-hall-creole-christmas/
 END:VEVENT
 BEGIN:VEVENT
-UID:new-orleans-preservation-hall-concerts-sun-5@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261207T024500Z
-DTEND:20261207T044500Z
-SUMMARY:Preservation Hall Concerts
+UID:new-orleans-preservation-hall-creole-christmas-sat-1@weekendscout.app
+DTSTAMP:20261207T091040Z
+DTSTART:20261212T214500Z
+DTEND:20261212T234500Z
+SUMMARY:Creole Christmas: Leroy Jones and The Preservation Jazz Masters
 LOCATION:Preservation Hall\, 726 St Peter St\, New Orleans\, LA 70116
-DESCRIPTION:Short traditional jazz sets in the intimate French Quarter hal
- l: the All-Stars with Andrew Baham on Friday and Shannon Powell on Saturda
- y\, the Legacy Band with Gregg Stafford Sunday night\, plus weekend aftern
- oon sets by Wendell Brunious and Leroy Jones. Tickets. Details: https://we
- ekendscout.app/e/new-orleans/preservation-hall-concerts/
-URL:https://weekendscout.app/e/new-orleans/preservation-hall-concerts/
+DESCRIPTION:Trumpeter Leroy Jones leads holiday-season afternoon sets at P
+ reservation Hall\, with two shows each on Saturday and Sunday. Tickets. De
+ tails: https://weekendscout.app/e/new-orleans/preservation-hall-creole-chr
+ istmas/
+URL:https://weekendscout.app/e/new-orleans/preservation-hall-creole-christmas/
+END:VEVENT
+BEGIN:VEVENT
+UID:new-orleans-preservation-hall-creole-christmas-sun-0@weekendscout.app
+DTSTAMP:20261207T091040Z
+DTSTART:20261213T203000Z
+DTEND:20261213T223000Z
+SUMMARY:Creole Christmas: Leroy Jones and The Preservation Jazz Masters
+LOCATION:Preservation Hall\, 726 St Peter St\, New Orleans\, LA 70116
+DESCRIPTION:Trumpeter Leroy Jones leads holiday-season afternoon sets at P
+ reservation Hall\, with two shows each on Saturday and Sunday. Tickets. De
+ tails: https://weekendscout.app/e/new-orleans/preservation-hall-creole-chr
+ istmas/
+URL:https://weekendscout.app/e/new-orleans/preservation-hall-creole-christmas/
+END:VEVENT
+BEGIN:VEVENT
+UID:new-orleans-preservation-hall-creole-christmas-sun-1@weekendscout.app
+DTSTAMP:20261207T091040Z
+DTSTART:20261213T214500Z
+DTEND:20261213T234500Z
+SUMMARY:Creole Christmas: Leroy Jones and The Preservation Jazz Masters
+LOCATION:Preservation Hall\, 726 St Peter St\, New Orleans\, LA 70116
+DESCRIPTION:Trumpeter Leroy Jones leads holiday-season afternoon sets at P
+ reservation Hall\, with two shows each on Saturday and Sunday. Tickets. De
+ tails: https://weekendscout.app/e/new-orleans/preservation-hall-creole-chr
+ istmas/
+URL:https://weekendscout.app/e/new-orleans/preservation-hall-creole-christmas/
+END:VEVENT
+BEGIN:VEVENT
+UID:new-orleans-buena-vista-social-club-saenger-fri-0@weekendscout.app
+DTSTAMP:20261207T091040Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+TRANSP:TRANSPARENT
+SUMMARY:Buena Vista Social Club
+LOCATION:Saenger Theatre\, 1111 Canal St\, New Orleans\, LA 70112
+DESCRIPTION:The Broadway musical about the Cuban musicians behind the famo
+ us album closes its Saenger run on Sunday. It runs 2 hours 10 minutes with
+  an intermission and is recommended for ages 4 and up. Tickets. Details: h
+ ttps://weekendscout.app/e/new-orleans/buena-vista-social-club-saenger/
+URL:https://weekendscout.app/e/new-orleans/buena-vista-social-club-saenger/
+END:VEVENT
+BEGIN:VEVENT
+UID:new-orleans-buena-vista-social-club-saenger-sat-0@weekendscout.app
+DTSTAMP:20261207T091040Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+TRANSP:TRANSPARENT
+SUMMARY:Buena Vista Social Club
+LOCATION:Saenger Theatre\, 1111 Canal St\, New Orleans\, LA 70112
+DESCRIPTION:The Broadway musical about the Cuban musicians behind the famo
+ us album closes its Saenger run on Sunday. It runs 2 hours 10 minutes with
+  an intermission and is recommended for ages 4 and up. Tickets. Details: h
+ ttps://weekendscout.app/e/new-orleans/buena-vista-social-club-saenger/
+URL:https://weekendscout.app/e/new-orleans/buena-vista-social-club-saenger/
+END:VEVENT
+BEGIN:VEVENT
+UID:new-orleans-buena-vista-social-club-saenger-sun-0@weekendscout.app
+DTSTAMP:20261207T091040Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+TRANSP:TRANSPARENT
+SUMMARY:Buena Vista Social Club
+LOCATION:Saenger Theatre\, 1111 Canal St\, New Orleans\, LA 70112
+DESCRIPTION:The Broadway musical about the Cuban musicians behind the famo
+ us album closes its Saenger run on Sunday. It runs 2 hours 10 minutes with
+  an intermission and is recommended for ages 4 and up. Tickets. Details: h
+ ttps://weekendscout.app/e/new-orleans/buena-vista-social-club-saenger/
+URL:https://weekendscout.app/e/new-orleans/buena-vista-social-club-saenger/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-second-line-in-the-sky-fri-0@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
+DTSTAMP:20261207T091040Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
 TRANSP:TRANSPARENT
 SUMMARY:Second Line in the Sky
 LOCATION:Bourbon Street\, Bourbon St\, New Orleans\, LA
-DESCRIPTION:A holiday light display strung over three blocks of Bourbon St
- reet in the French Quarter\, up through Jan. 3. Free to walk under any eve
- ning. Free. Details: https://weekendscout.app/e/new-orleans/second-line-in
- -the-sky/
+DESCRIPTION:A holiday light display inspired by second line traditions\, s
+ trung over three blocks of Bourbon Street through Jan. 3. Free to walk und
+ er any evening. Free. Details: https://weekendscout.app/e/new-orleans/seco
+ nd-line-in-the-sky/
 URL:https://weekendscout.app/e/new-orleans/second-line-in-the-sky/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-second-line-in-the-sky-sat-0@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
+DTSTAMP:20261207T091040Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
 SUMMARY:Second Line in the Sky
 LOCATION:Bourbon Street\, Bourbon St\, New Orleans\, LA
-DESCRIPTION:A holiday light display strung over three blocks of Bourbon St
- reet in the French Quarter\, up through Jan. 3. Free to walk under any eve
- ning. Free. Details: https://weekendscout.app/e/new-orleans/second-line-in
- -the-sky/
+DESCRIPTION:A holiday light display inspired by second line traditions\, s
+ trung over three blocks of Bourbon Street through Jan. 3. Free to walk und
+ er any evening. Free. Details: https://weekendscout.app/e/new-orleans/seco
+ nd-line-in-the-sky/
 URL:https://weekendscout.app/e/new-orleans/second-line-in-the-sky/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-second-line-in-the-sky-sun-0@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
+DTSTAMP:20261207T091040Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT
 SUMMARY:Second Line in the Sky
 LOCATION:Bourbon Street\, Bourbon St\, New Orleans\, LA
-DESCRIPTION:A holiday light display strung over three blocks of Bourbon St
- reet in the French Quarter\, up through Jan. 3. Free to walk under any eve
- ning. Free. Details: https://weekendscout.app/e/new-orleans/second-line-in
- -the-sky/
+DESCRIPTION:A holiday light display inspired by second line traditions\, s
+ trung over three blocks of Bourbon Street through Jan. 3. Free to walk und
+ er any evening. Free. Details: https://weekendscout.app/e/new-orleans/seco
+ nd-line-in-the-sky/
 URL:https://weekendscout.app/e/new-orleans/second-line-in-the-sky/
+END:VEVENT
+BEGIN:VEVENT
+UID:new-orleans-reveillon-dinners-fri-0@weekendscout.app
+DTSTAMP:20261207T091040Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+TRANSP:TRANSPARENT
+SUMMARY:Réveillon Dinners
+LOCATION:Restaurants citywide\, Citywide\, New Orleans\, LA
+DESCRIPTION:Throughout December\, restaurants around the city serve Révei
+ llon menus\, a New Orleans holiday tradition of multi-course Creole feasts
+ . Book ahead with the restaurant. Check prices. Details: https://weekendsc
+ out.app/e/new-orleans/reveillon-dinners/
+URL:https://weekendscout.app/e/new-orleans/reveillon-dinners/
+END:VEVENT
+BEGIN:VEVENT
+UID:new-orleans-reveillon-dinners-sat-0@weekendscout.app
+DTSTAMP:20261207T091040Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+TRANSP:TRANSPARENT
+SUMMARY:Réveillon Dinners
+LOCATION:Restaurants citywide\, Citywide\, New Orleans\, LA
+DESCRIPTION:Throughout December\, restaurants around the city serve Révei
+ llon menus\, a New Orleans holiday tradition of multi-course Creole feasts
+ . Book ahead with the restaurant. Check prices. Details: https://weekendsc
+ out.app/e/new-orleans/reveillon-dinners/
+URL:https://weekendscout.app/e/new-orleans/reveillon-dinners/
+END:VEVENT
+BEGIN:VEVENT
+UID:new-orleans-reveillon-dinners-sun-0@weekendscout.app
+DTSTAMP:20261207T091040Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+TRANSP:TRANSPARENT
+SUMMARY:Réveillon Dinners
+LOCATION:Restaurants citywide\, Citywide\, New Orleans\, LA
+DESCRIPTION:Throughout December\, restaurants around the city serve Révei
+ llon menus\, a New Orleans holiday tradition of multi-course Creole feasts
+ . Book ahead with the restaurant. Check prices. Details: https://weekendsc
+ out.app/e/new-orleans/reveillon-dinners/
+URL:https://weekendscout.app/e/new-orleans/reveillon-dinners/
 END:VEVENT
 END:VCALENDAR

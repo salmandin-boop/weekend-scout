@@ -1,6 +1,6 @@
 {
  "city": "cincinnati",
- "updated": "2026-12-02",
+ "updated": "2026-12-07",
  "source": "Restaurants and bars chosen from OpenTable listings (ratings, open status and coordinates from each OpenTable page, including its Restaurants near Aronoff Center list); attractions and venue coordinates from Wikipedia, with Smale Riverfront Park from aroundus.com and Findlay Market hours from findlaymarket.org (Nov 2026)",
  "spots": [
   {
@@ -118,6 +118,17 @@
    "price": "Free general admission",
    "blurb": "A large encyclopedic art museum in Eden Park with free general admission.",
    "blurbEs": "Un gran museo de arte enciclopédico en Eden Park con entrada general gratuita."
+  },
+  {
+   "name": "Cincinnati Zoo & Botanical Garden",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Avondale",
+   "lat": 39.145,
+   "lon": -84.5075,
+   "price": "Paid admission",
+   "blurb": "One of the country's oldest zoos, opened in 1875, with gardens, animal habitats and seasonal events like the winter Festival of Lights.",
+   "blurbEs": "Uno de los zoológicos más antiguos del país, abierto en 1875, con jardines, hábitats de animales y eventos de temporada como el Festival of Lights de invierno."
   }
  ]
 }

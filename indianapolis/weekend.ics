@@ -9,301 +9,359 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:indianapolis-iso-yuletide-celebration-fri-0@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261205T003000Z
-DTEND:20261205T023000Z
+DTSTAMP:20261207T091040Z
+DTSTART:20261211T190000Z
+DTEND:20261211T210000Z
 SUMMARY:AES Indiana Yuletide Celebration
 LOCATION:Hilbert Circle Theatre\, 45 Monument Circle\, Indianapolis\, IN 4
  6204
-DESCRIPTION:The Indianapolis Symphony Orchestra's annual holiday show open
- s its 2026 run on Monument Circle\, hosted by Curtis Bannister. Tickets. D
- etails: https://weekendscout.app/e/indianapolis/iso-yuletide-celebration/
+DESCRIPTION:The Indianapolis Symphony Orchestra's annual holiday show on M
+ onument Circle\, with two performances every day this weekend. Sunday's 2 
+ p.m. show can be paired with a separately ticketed Brunch with Santa. Tick
+ ets. Details: https://weekendscout.app/e/indianapolis/iso-yuletide-celebra
+ tion/
+URL:https://weekendscout.app/e/indianapolis/iso-yuletide-celebration/
+END:VEVENT
+BEGIN:VEVENT
+UID:indianapolis-iso-yuletide-celebration-fri-1@weekendscout.app
+DTSTAMP:20261207T091040Z
+DTSTART:20261212T003000Z
+DTEND:20261212T023000Z
+SUMMARY:AES Indiana Yuletide Celebration
+LOCATION:Hilbert Circle Theatre\, 45 Monument Circle\, Indianapolis\, IN 4
+ 6204
+DESCRIPTION:The Indianapolis Symphony Orchestra's annual holiday show on M
+ onument Circle\, with two performances every day this weekend. Sunday's 2 
+ p.m. show can be paired with a separately ticketed Brunch with Santa. Tick
+ ets. Details: https://weekendscout.app/e/indianapolis/iso-yuletide-celebra
+ tion/
 URL:https://weekendscout.app/e/indianapolis/iso-yuletide-celebration/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-iso-yuletide-celebration-sat-0@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261205T190000Z
-DTEND:20261205T210000Z
+DTSTAMP:20261207T091040Z
+DTSTART:20261212T190000Z
+DTEND:20261212T210000Z
 SUMMARY:AES Indiana Yuletide Celebration
 LOCATION:Hilbert Circle Theatre\, 45 Monument Circle\, Indianapolis\, IN 4
  6204
-DESCRIPTION:The Indianapolis Symphony Orchestra's annual holiday show open
- s its 2026 run on Monument Circle\, hosted by Curtis Bannister. Tickets. D
- etails: https://weekendscout.app/e/indianapolis/iso-yuletide-celebration/
+DESCRIPTION:The Indianapolis Symphony Orchestra's annual holiday show on M
+ onument Circle\, with two performances every day this weekend. Sunday's 2 
+ p.m. show can be paired with a separately ticketed Brunch with Santa. Tick
+ ets. Details: https://weekendscout.app/e/indianapolis/iso-yuletide-celebra
+ tion/
 URL:https://weekendscout.app/e/indianapolis/iso-yuletide-celebration/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-iso-yuletide-celebration-sat-1@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261206T000000Z
-DTEND:20261206T020000Z
+DTSTAMP:20261207T091040Z
+DTSTART:20261213T000000Z
+DTEND:20261213T020000Z
 SUMMARY:AES Indiana Yuletide Celebration
 LOCATION:Hilbert Circle Theatre\, 45 Monument Circle\, Indianapolis\, IN 4
  6204
-DESCRIPTION:The Indianapolis Symphony Orchestra's annual holiday show open
- s its 2026 run on Monument Circle\, hosted by Curtis Bannister. Tickets. D
- etails: https://weekendscout.app/e/indianapolis/iso-yuletide-celebration/
+DESCRIPTION:The Indianapolis Symphony Orchestra's annual holiday show on M
+ onument Circle\, with two performances every day this weekend. Sunday's 2 
+ p.m. show can be paired with a separately ticketed Brunch with Santa. Tick
+ ets. Details: https://weekendscout.app/e/indianapolis/iso-yuletide-celebra
+ tion/
 URL:https://weekendscout.app/e/indianapolis/iso-yuletide-celebration/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-iso-yuletide-celebration-sun-0@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261206T190000Z
-DTEND:20261206T210000Z
+DTSTAMP:20261207T091040Z
+DTSTART:20261213T190000Z
+DTEND:20261213T210000Z
 SUMMARY:AES Indiana Yuletide Celebration
 LOCATION:Hilbert Circle Theatre\, 45 Monument Circle\, Indianapolis\, IN 4
  6204
-DESCRIPTION:The Indianapolis Symphony Orchestra's annual holiday show open
- s its 2026 run on Monument Circle\, hosted by Curtis Bannister. Tickets. D
- etails: https://weekendscout.app/e/indianapolis/iso-yuletide-celebration/
+DESCRIPTION:The Indianapolis Symphony Orchestra's annual holiday show on M
+ onument Circle\, with two performances every day this weekend. Sunday's 2 
+ p.m. show can be paired with a separately ticketed Brunch with Santa. Tick
+ ets. Details: https://weekendscout.app/e/indianapolis/iso-yuletide-celebra
+ tion/
 URL:https://weekendscout.app/e/indianapolis/iso-yuletide-celebration/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-iso-yuletide-celebration-sun-1@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261206T233000Z
-DTEND:20261207T013000Z
+DTSTAMP:20261207T091040Z
+DTSTART:20261213T233000Z
+DTEND:20261214T013000Z
 SUMMARY:AES Indiana Yuletide Celebration
 LOCATION:Hilbert Circle Theatre\, 45 Monument Circle\, Indianapolis\, IN 4
  6204
-DESCRIPTION:The Indianapolis Symphony Orchestra's annual holiday show open
- s its 2026 run on Monument Circle\, hosted by Curtis Bannister. Tickets. D
- etails: https://weekendscout.app/e/indianapolis/iso-yuletide-celebration/
+DESCRIPTION:The Indianapolis Symphony Orchestra's annual holiday show on M
+ onument Circle\, with two performances every day this weekend. Sunday's 2 
+ p.m. show can be paired with a separately ticketed Brunch with Santa. Tick
+ ets. Details: https://weekendscout.app/e/indianapolis/iso-yuletide-celebra
+ tion/
 URL:https://weekendscout.app/e/indianapolis/iso-yuletide-celebration/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-irt-christmas-carol-fri-0@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261205T000000Z
-DTEND:20261205T020000Z
+DTSTAMP:20261207T091040Z
+DTSTART:20261212T000000Z
+DTEND:20261212T020000Z
 SUMMARY:Charles Dickens' A Christmas Carol
 LOCATION:Indiana Repertory Theatre\, 140 W Washington St\, Indianapolis\, 
  IN 46204
 DESCRIPTION:The IRT's annual holiday staging of the Dickens story\, recomm
- ended for 3rd grade and up. Sunday's 2 p.m. show has ASL interpretation an
- d audio description\, and assisted listening devices are free at every per
- formance. From $27. Details: https://weekendscout.app/e/indianapolis/irt-c
- hristmas-carol/
+ ended for 3rd grade and up. Assisted listening devices are free at every p
+ erformance. From $27. Details: https://weekendscout.app/e/indianapolis/irt
+ -christmas-carol/
 URL:https://weekendscout.app/e/indianapolis/irt-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-irt-christmas-carol-sat-0@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261205T190000Z
-DTEND:20261205T210000Z
+DTSTAMP:20261207T091040Z
+DTSTART:20261212T190000Z
+DTEND:20261212T210000Z
 SUMMARY:Charles Dickens' A Christmas Carol
 LOCATION:Indiana Repertory Theatre\, 140 W Washington St\, Indianapolis\, 
  IN 46204
 DESCRIPTION:The IRT's annual holiday staging of the Dickens story\, recomm
- ended for 3rd grade and up. Sunday's 2 p.m. show has ASL interpretation an
- d audio description\, and assisted listening devices are free at every per
- formance. From $27. Details: https://weekendscout.app/e/indianapolis/irt-c
- hristmas-carol/
+ ended for 3rd grade and up. Assisted listening devices are free at every p
+ erformance. From $27. Details: https://weekendscout.app/e/indianapolis/irt
+ -christmas-carol/
+URL:https://weekendscout.app/e/indianapolis/irt-christmas-carol/
+END:VEVENT
+BEGIN:VEVENT
+UID:indianapolis-irt-christmas-carol-sat-1@weekendscout.app
+DTSTAMP:20261207T091040Z
+DTSTART:20261213T000000Z
+DTEND:20261213T020000Z
+SUMMARY:Charles Dickens' A Christmas Carol
+LOCATION:Indiana Repertory Theatre\, 140 W Washington St\, Indianapolis\, 
+ IN 46204
+DESCRIPTION:The IRT's annual holiday staging of the Dickens story\, recomm
+ ended for 3rd grade and up. Assisted listening devices are free at every p
+ erformance. From $27. Details: https://weekendscout.app/e/indianapolis/irt
+ -christmas-carol/
 URL:https://weekendscout.app/e/indianapolis/irt-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-irt-christmas-carol-sun-0@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261206T190000Z
-DTEND:20261206T210000Z
+DTSTAMP:20261207T091040Z
+DTSTART:20261213T190000Z
+DTEND:20261213T210000Z
 SUMMARY:Charles Dickens' A Christmas Carol
 LOCATION:Indiana Repertory Theatre\, 140 W Washington St\, Indianapolis\, 
  IN 46204
 DESCRIPTION:The IRT's annual holiday staging of the Dickens story\, recomm
- ended for 3rd grade and up. Sunday's 2 p.m. show has ASL interpretation an
- d audio description\, and assisted listening devices are free at every per
- formance. From $27. Details: https://weekendscout.app/e/indianapolis/irt-c
- hristmas-carol/
+ ended for 3rd grade and up. Assisted listening devices are free at every p
+ erformance. From $27. Details: https://weekendscout.app/e/indianapolis/irt
+ -christmas-carol/
 URL:https://weekendscout.app/e/indianapolis/irt-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
-UID:indianapolis-irt-christmas-carol-sun-1@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261206T230000Z
-DTEND:20261207T010000Z
-SUMMARY:Charles Dickens' A Christmas Carol
-LOCATION:Indiana Repertory Theatre\, 140 W Washington St\, Indianapolis\, 
- IN 46204
-DESCRIPTION:The IRT's annual holiday staging of the Dickens story\, recomm
- ended for 3rd grade and up. Sunday's 2 p.m. show has ASL interpretation an
- d audio description\, and assisted listening devices are free at every per
- formance. From $27. Details: https://weekendscout.app/e/indianapolis/irt-c
- hristmas-carol/
-URL:https://weekendscout.app/e/indianapolis/irt-christmas-carol/
-END:VEVENT
-BEGIN:VEVENT
-UID:indianapolis-dustin-nickerson-helium-fri-0@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261205T000000Z
-DTEND:20261205T020000Z
-SUMMARY:Dustin Nickerson
+UID:indianapolis-ari-matti-helium-fri-0@weekendscout.app
+DTSTAMP:20261207T091040Z
+DTSTART:20261212T000000Z
+DTEND:20261212T020000Z
+SUMMARY:Ari Matti
 LOCATION:Helium Comedy Club\, 10 W Georgia St\, Indianapolis\, IN 46225
-DESCRIPTION:Stand-up comedian Dustin Nickerson headlines Helium's main sho
- wroom downtown. Tickets. Details: https://weekendscout.app/e/indianapolis/
- dustin-nickerson-helium/
-URL:https://weekendscout.app/e/indianapolis/dustin-nickerson-helium/
+DESCRIPTION:Estonian-born\, Austin-based stand-up Ari Matti\, a Kill Tony 
+ regular\, headlines a special-event run at Helium downtown. Tickets. Detai
+ ls: https://weekendscout.app/e/indianapolis/ari-matti-helium/
+URL:https://weekendscout.app/e/indianapolis/ari-matti-helium/
 END:VEVENT
 BEGIN:VEVENT
-UID:indianapolis-dustin-nickerson-helium-sat-0@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261205T230000Z
-DTEND:20261206T010000Z
-SUMMARY:Dustin Nickerson
+UID:indianapolis-ari-matti-helium-fri-1@weekendscout.app
+DTSTAMP:20261207T091040Z
+DTSTART:20261212T021500Z
+DTEND:20261212T041500Z
+SUMMARY:Ari Matti
 LOCATION:Helium Comedy Club\, 10 W Georgia St\, Indianapolis\, IN 46225
-DESCRIPTION:Stand-up comedian Dustin Nickerson headlines Helium's main sho
- wroom downtown. Tickets. Details: https://weekendscout.app/e/indianapolis/
- dustin-nickerson-helium/
-URL:https://weekendscout.app/e/indianapolis/dustin-nickerson-helium/
+DESCRIPTION:Estonian-born\, Austin-based stand-up Ari Matti\, a Kill Tony 
+ regular\, headlines a special-event run at Helium downtown. Tickets. Detai
+ ls: https://weekendscout.app/e/indianapolis/ari-matti-helium/
+URL:https://weekendscout.app/e/indianapolis/ari-matti-helium/
 END:VEVENT
 BEGIN:VEVENT
-UID:indianapolis-big-ten-championship-2026-sat-0@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261206T010000Z
-DTEND:20261206T030000Z
-SUMMARY:Big Ten Football Championship Game
-LOCATION:Lucas Oil Stadium\, 500 S Capitol Ave\, Indianapolis\, IN 46225
-DESCRIPTION:The Big Ten's top two teams meet for the conference title in w
- hat is billed as the final Big Ten Championship Game\, with an 8 p.m. kick
- off. Tickets. Details: https://weekendscout.app/e/indianapolis/big-ten-cha
- mpionship-2026/
-URL:https://weekendscout.app/e/indianapolis/big-ten-championship-2026/
+UID:indianapolis-ari-matti-helium-sat-0@weekendscout.app
+DTSTAMP:20261207T091040Z
+DTSTART:20261213T000000Z
+DTEND:20261213T020000Z
+SUMMARY:Ari Matti
+LOCATION:Helium Comedy Club\, 10 W Georgia St\, Indianapolis\, IN 46225
+DESCRIPTION:Estonian-born\, Austin-based stand-up Ari Matti\, a Kill Tony 
+ regular\, headlines a special-event run at Helium downtown. Tickets. Detai
+ ls: https://weekendscout.app/e/indianapolis/ari-matti-helium/
+URL:https://weekendscout.app/e/indianapolis/ari-matti-helium/
 END:VEVENT
 BEGIN:VEVENT
-UID:indianapolis-big-ten-fan-fest-2026-fri-0@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261204T210000Z
-DTEND:20261205T020000Z
-SUMMARY:Big Ten Fan Fest
-LOCATION:Indiana Convention Center\, 100 S Capitol Ave\, Indianapolis\, IN
-  46225
-DESCRIPTION:A free championship-weekend fan festival inside the Indiana Co
- nvention Center. Pre-registration is encouraged for faster entry. Free. De
- tails: https://weekendscout.app/e/indianapolis/big-ten-fan-fest-2026/
-URL:https://weekendscout.app/e/indianapolis/big-ten-fan-fest-2026/
+UID:indianapolis-ari-matti-helium-sat-1@weekendscout.app
+DTSTAMP:20261207T091040Z
+DTSTART:20261213T023000Z
+DTEND:20261213T043000Z
+SUMMARY:Ari Matti
+LOCATION:Helium Comedy Club\, 10 W Georgia St\, Indianapolis\, IN 46225
+DESCRIPTION:Estonian-born\, Austin-based stand-up Ari Matti\, a Kill Tony 
+ regular\, headlines a special-event run at Helium downtown. Tickets. Detai
+ ls: https://weekendscout.app/e/indianapolis/ari-matti-helium/
+URL:https://weekendscout.app/e/indianapolis/ari-matti-helium/
 END:VEVENT
 BEGIN:VEVENT
-UID:indianapolis-big-ten-fan-fest-2026-sat-0@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261205T160000Z
-DTEND:20261206T010000Z
-SUMMARY:Big Ten Fan Fest
-LOCATION:Indiana Convention Center\, 100 S Capitol Ave\, Indianapolis\, IN
-  46225
-DESCRIPTION:A free championship-weekend fan festival inside the Indiana Co
- nvention Center. Pre-registration is encouraged for faster entry. Free. De
- tails: https://weekendscout.app/e/indianapolis/big-ten-fan-fest-2026/
-URL:https://weekendscout.app/e/indianapolis/big-ten-fan-fest-2026/
+UID:indianapolis-ari-matti-helium-sun-0@weekendscout.app
+DTSTAMP:20261207T091040Z
+DTSTART:20261214T000000Z
+DTEND:20261214T020000Z
+SUMMARY:Ari Matti
+LOCATION:Helium Comedy Club\, 10 W Georgia St\, Indianapolis\, IN 46225
+DESCRIPTION:Estonian-born\, Austin-based stand-up Ari Matti\, a Kill Tony 
+ regular\, headlines a special-event run at Helium downtown. Tickets. Detai
+ ls: https://weekendscout.app/e/indianapolis/ari-matti-helium/
+URL:https://weekendscout.app/e/indianapolis/ari-matti-helium/
+END:VEVENT
+BEGIN:VEVENT
+UID:indianapolis-hyryder-the-vogue-fri-0@weekendscout.app
+DTSTAMP:20261207T091040Z
+DTSTART:20261212T010000Z
+DTEND:20261212T030000Z
+SUMMARY:Hyryder: Grateful Dead Tribute
+LOCATION:The Vogue\, 6259 N College Ave\, Indianapolis\, IN 46220
+DESCRIPTION:Grateful Dead tribute band Hyryder brings long\, improvised ja
+ ms to the Broad Ripple club. Doors at 7 p.m.\; general admission. Tickets.
+  Details: https://weekendscout.app/e/indianapolis/hyryder-the-vogue/
+URL:https://weekendscout.app/e/indianapolis/hyryder-the-vogue/
+END:VEVENT
+BEGIN:VEVENT
+UID:indianapolis-pacers-vs-pistons-sun-0@weekendscout.app
+DTSTAMP:20261207T091040Z
+DTSTART:20261213T220000Z
+DTEND:20261214T000000Z
+SUMMARY:Pacers vs. Detroit Pistons
+LOCATION:Gainbridge Fieldhouse\, 125 S Pennsylvania St\, Indianapolis\, IN
+  46204
+DESCRIPTION:The Pacers host Central Division rival Detroit downtown in a S
+ unday 5 p.m. game. Tickets. Details: https://weekendscout.app/e/indianapol
+ is/pacers-vs-pistons/
+URL:https://weekendscout.app/e/indianapolis/pacers-vs-pistons/
+END:VEVENT
+BEGIN:VEVENT
+UID:indianapolis-indy-fuel-vs-bison-sat-0@weekendscout.app
+DTSTAMP:20261207T091040Z
+DTSTART:20261213T000000Z
+DTEND:20261213T020000Z
+SUMMARY:Indy Fuel vs. Bloomington Bison (Elf Night)
+LOCATION:Fishers Event Center\, 11000 Stockdale St\, Fishers\, IN 46037
+DESCRIPTION:ECHL hockey: the Fuel host in-state rival Bloomington on Elf N
+ ight\, with a 7 p.m. puck drop. Tickets. Details: https://weekendscout.app
+ /e/indianapolis/indy-fuel-vs-bison/
+URL:https://weekendscout.app/e/indianapolis/indy-fuel-vs-bison/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-christmas-at-the-zoo-fri-0@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261204T220000Z
-DTEND:20261205T000000Z
+DTSTAMP:20261207T091040Z
+DTSTART:20261211T220000Z
+DTEND:20261212T000000Z
 SUMMARY:Christmas at the Zoo
 LOCATION:Indianapolis Zoo\, 1200 W Washington St\, Indianapolis\, IN 46222
 DESCRIPTION:The zoo lights up for the holidays each evening from 5 p.m.\, 
- with festivities included in regular admission. The line for Santa's Magic
-  Cottage closes an hour before the zoo does. Included with zoo admission. 
- Details: https://weekendscout.app/e/indianapolis/christmas-at-the-zoo/
+ with festivities included in regular admission. Free sensory bags are avai
+ lable at Visitor Services. Included with zoo admission. Details: https://w
+ eekendscout.app/e/indianapolis/christmas-at-the-zoo/
 URL:https://weekendscout.app/e/indianapolis/christmas-at-the-zoo/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-christmas-at-the-zoo-sat-0@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261205T220000Z
-DTEND:20261206T000000Z
+DTSTAMP:20261207T091040Z
+DTSTART:20261212T220000Z
+DTEND:20261213T000000Z
 SUMMARY:Christmas at the Zoo
 LOCATION:Indianapolis Zoo\, 1200 W Washington St\, Indianapolis\, IN 46222
 DESCRIPTION:The zoo lights up for the holidays each evening from 5 p.m.\, 
- with festivities included in regular admission. The line for Santa's Magic
-  Cottage closes an hour before the zoo does. Included with zoo admission. 
- Details: https://weekendscout.app/e/indianapolis/christmas-at-the-zoo/
+ with festivities included in regular admission. Free sensory bags are avai
+ lable at Visitor Services. Included with zoo admission. Details: https://w
+ eekendscout.app/e/indianapolis/christmas-at-the-zoo/
 URL:https://weekendscout.app/e/indianapolis/christmas-at-the-zoo/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-christmas-at-the-zoo-sun-0@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261206T220000Z
-DTEND:20261207T000000Z
+DTSTAMP:20261207T091040Z
+DTSTART:20261213T220000Z
+DTEND:20261214T000000Z
 SUMMARY:Christmas at the Zoo
 LOCATION:Indianapolis Zoo\, 1200 W Washington St\, Indianapolis\, IN 46222
 DESCRIPTION:The zoo lights up for the holidays each evening from 5 p.m.\, 
- with festivities included in regular admission. The line for Santa's Magic
-  Cottage closes an hour before the zoo does. Included with zoo admission. 
- Details: https://weekendscout.app/e/indianapolis/christmas-at-the-zoo/
+ with festivities included in regular admission. Free sensory bags are avai
+ lable at Visitor Services. Included with zoo admission. Details: https://w
+ eekendscout.app/e/indianapolis/christmas-at-the-zoo/
 URL:https://weekendscout.app/e/indianapolis/christmas-at-the-zoo/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-jingle-rails-eiteljorg-fri-0@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261204T150000Z
-DTEND:20261204T220000Z
+DTSTAMP:20261207T091040Z
+DTSTART:20261211T150000Z
+DTEND:20261211T220000Z
 SUMMARY:Jingle Rails: The Great Western Adventure
 LOCATION:Eiteljorg Museum\, 500 W Washington St\, Indianapolis\, IN 46204
 DESCRIPTION:The Eiteljorg's holiday model trains wind through miniature In
- dianapolis and Western landmarks built from twigs\, bark and other natural
-  materials. Open until 7 p.m. on Saturday. Included with museum admission.
-  Details: https://weekendscout.app/e/indianapolis/jingle-rails-eiteljorg/
+ dianapolis and Western landmarks built from natural materials. Extended we
+ ekend hours until 7 p.m.\, plus a Winter Market with local artists on Satu
+ rday. Included with museum admission. Details: https://weekendscout.app/e/
+ indianapolis/jingle-rails-eiteljorg/
 URL:https://weekendscout.app/e/indianapolis/jingle-rails-eiteljorg/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-jingle-rails-eiteljorg-sat-0@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261205T150000Z
-DTEND:20261206T000000Z
+DTSTAMP:20261207T091040Z
+DTSTART:20261212T150000Z
+DTEND:20261213T000000Z
 SUMMARY:Jingle Rails: The Great Western Adventure
 LOCATION:Eiteljorg Museum\, 500 W Washington St\, Indianapolis\, IN 46204
 DESCRIPTION:The Eiteljorg's holiday model trains wind through miniature In
- dianapolis and Western landmarks built from twigs\, bark and other natural
-  materials. Open until 7 p.m. on Saturday. Included with museum admission.
-  Details: https://weekendscout.app/e/indianapolis/jingle-rails-eiteljorg/
+ dianapolis and Western landmarks built from natural materials. Extended we
+ ekend hours until 7 p.m.\, plus a Winter Market with local artists on Satu
+ rday. Included with museum admission. Details: https://weekendscout.app/e/
+ indianapolis/jingle-rails-eiteljorg/
 URL:https://weekendscout.app/e/indianapolis/jingle-rails-eiteljorg/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-jingle-rails-eiteljorg-sun-0@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261206T170000Z
-DTEND:20261206T190000Z
+DTSTAMP:20261207T091040Z
+DTSTART:20261213T170000Z
+DTEND:20261214T000000Z
 SUMMARY:Jingle Rails: The Great Western Adventure
 LOCATION:Eiteljorg Museum\, 500 W Washington St\, Indianapolis\, IN 46204
 DESCRIPTION:The Eiteljorg's holiday model trains wind through miniature In
- dianapolis and Western landmarks built from twigs\, bark and other natural
-  materials. Open until 7 p.m. on Saturday. Included with museum admission.
-  Details: https://weekendscout.app/e/indianapolis/jingle-rails-eiteljorg/
+ dianapolis and Western landmarks built from natural materials. Extended we
+ ekend hours until 7 p.m.\, plus a Winter Market with local artists on Satu
+ rday. Included with museum admission. Details: https://weekendscout.app/e/
+ indianapolis/jingle-rails-eiteljorg/
 URL:https://weekendscout.app/e/indianapolis/jingle-rails-eiteljorg/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-winterlights-newfields-fri-0@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261204T220000Z
-DTEND:20261205T000000Z
+DTSTAMP:20261207T091040Z
+DTSTART:20261211T220000Z
+DTEND:20261212T000000Z
 SUMMARY:Winterlights
 LOCATION:Newfields\, 4000 N Michigan Rd\, Indianapolis\, IN 46208
 DESCRIPTION:Newfields' walk-through holiday light show in its gardens\, wi
- th timed tickets from 5 p.m. Kids 5 and under are free\; prices vary by da
- te and time. From $25. Details: https://weekendscout.app/e/indianapolis/wi
- nterlights-newfields/
+ th timed evening tickets. Kids 5 and under are free\; prices vary by date 
+ and time. From $25. Details: https://weekendscout.app/e/indianapolis/winte
+ rlights-newfields/
 URL:https://weekendscout.app/e/indianapolis/winterlights-newfields/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-winterlights-newfields-sat-0@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261205T220000Z
-DTEND:20261206T000000Z
+DTSTAMP:20261207T091040Z
+DTSTART:20261212T220000Z
+DTEND:20261213T000000Z
 SUMMARY:Winterlights
 LOCATION:Newfields\, 4000 N Michigan Rd\, Indianapolis\, IN 46208
 DESCRIPTION:Newfields' walk-through holiday light show in its gardens\, wi
- th timed tickets from 5 p.m. Kids 5 and under are free\; prices vary by da
- te and time. From $25. Details: https://weekendscout.app/e/indianapolis/wi
- nterlights-newfields/
+ th timed evening tickets. Kids 5 and under are free\; prices vary by date 
+ and time. From $25. Details: https://weekendscout.app/e/indianapolis/winte
+ rlights-newfields/
 URL:https://weekendscout.app/e/indianapolis/winterlights-newfields/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-carmel-christkindlmarkt-fri-0@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261204T170000Z
-DTEND:20261205T020000Z
+DTSTAMP:20261207T091040Z
+DTSTART:20261211T170000Z
+DTEND:20261212T020000Z
 SUMMARY:Carmel Christkindlmarkt
 LOCATION:Carter Green\, 1 Carter Green\, Carmel\, IN 46032
 DESCRIPTION:A German-style outdoor holiday market in Carmel with food\, dr
@@ -314,9 +372,9 @@ URL:https://weekendscout.app/e/indianapolis/carmel-christkindlmarkt/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-carmel-christkindlmarkt-sat-0@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261205T170000Z
-DTEND:20261206T020000Z
+DTSTAMP:20261207T091040Z
+DTSTART:20261212T170000Z
+DTEND:20261213T020000Z
 SUMMARY:Carmel Christkindlmarkt
 LOCATION:Carter Green\, 1 Carter Green\, Carmel\, IN 46032
 DESCRIPTION:A German-style outdoor holiday market in Carmel with food\, dr
@@ -327,9 +385,9 @@ URL:https://weekendscout.app/e/indianapolis/carmel-christkindlmarkt/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-carmel-christkindlmarkt-sun-0@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261206T170000Z
-DTEND:20261207T010000Z
+DTSTAMP:20261207T091040Z
+DTSTART:20261213T170000Z
+DTEND:20261214T010000Z
 SUMMARY:Carmel Christkindlmarkt
 LOCATION:Carter Green\, 1 Carter Green\, Carmel\, IN 46032
 DESCRIPTION:A German-style outdoor holiday market in Carmel with food\, dr
@@ -339,15 +397,45 @@ DESCRIPTION:A German-style outdoor holiday market in Carmel with food\, dr
 URL:https://weekendscout.app/e/indianapolis/carmel-christkindlmarkt/
 END:VEVENT
 BEGIN:VEVENT
-UID:indianapolis-indy-fuel-vs-walleye-sun-0@weekendscout.app
-DTSTAMP:20261207T085844Z
-DTSTART:20261206T210000Z
-DTEND:20261206T230000Z
-SUMMARY:Indy Fuel vs. Toledo Walleye
-LOCATION:Fishers Event Center\, 11000 Stockdale St\, Fishers\, IN 46037
-DESCRIPTION:ECHL hockey: the Fuel host Toledo on Where's Waldo Family Fun 
- Day\, with a 4 p.m. puck drop. Tickets. Details: https://weekendscout.app/
- e/indianapolis/indy-fuel-vs-walleye/
-URL:https://weekendscout.app/e/indianapolis/indy-fuel-vs-walleye/
+UID:indianapolis-circle-of-lights-fri-0@weekendscout.app
+DTSTAMP:20261207T091040Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+TRANSP:TRANSPARENT
+SUMMARY:SPARK Holidays on the Circle (Circle of Lights)
+LOCATION:Monument Circle\, 1 Monument Circle\, Indianapolis\, IN 46204
+DESCRIPTION:The Soldiers' and Sailors' Monument is strung with lights as d
+ owntown's holiday centerpiece\; stroll the circle any evening. Easy to pai
+ r with Yuletide or the IRT. Free. Details: https://weekendscout.app/e/indi
+ anapolis/circle-of-lights/
+URL:https://weekendscout.app/e/indianapolis/circle-of-lights/
+END:VEVENT
+BEGIN:VEVENT
+UID:indianapolis-circle-of-lights-sat-0@weekendscout.app
+DTSTAMP:20261207T091040Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+TRANSP:TRANSPARENT
+SUMMARY:SPARK Holidays on the Circle (Circle of Lights)
+LOCATION:Monument Circle\, 1 Monument Circle\, Indianapolis\, IN 46204
+DESCRIPTION:The Soldiers' and Sailors' Monument is strung with lights as d
+ owntown's holiday centerpiece\; stroll the circle any evening. Easy to pai
+ r with Yuletide or the IRT. Free. Details: https://weekendscout.app/e/indi
+ anapolis/circle-of-lights/
+URL:https://weekendscout.app/e/indianapolis/circle-of-lights/
+END:VEVENT
+BEGIN:VEVENT
+UID:indianapolis-circle-of-lights-sun-0@weekendscout.app
+DTSTAMP:20261207T091040Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+TRANSP:TRANSPARENT
+SUMMARY:SPARK Holidays on the Circle (Circle of Lights)
+LOCATION:Monument Circle\, 1 Monument Circle\, Indianapolis\, IN 46204
+DESCRIPTION:The Soldiers' and Sailors' Monument is strung with lights as d
+ owntown's holiday centerpiece\; stroll the circle any evening. Easy to pai
+ r with Yuletide or the IRT. Free. Details: https://weekendscout.app/e/indi
+ anapolis/circle-of-lights/
+URL:https://weekendscout.app/e/indianapolis/circle-of-lights/
 END:VEVENT
 END:VCALENDAR

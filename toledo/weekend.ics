@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:toledo-trans-siberian-orchestra-toledo-2026-12-04-fri-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261204T200000Z
 DTEND:20261204T220000Z
 SUMMARY:Trans-Siberian Orchestra: The Ghosts of Christmas Eve
@@ -22,7 +22,7 @@ URL:https://weekendscout.app/e/toledo/trans-siberian-orchestra-toledo-2026-12-04
 END:VEVENT
 BEGIN:VEVENT
 UID:toledo-trans-siberian-orchestra-toledo-2026-12-04-fri-1@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261205T003000Z
 DTEND:20261205T023000Z
 SUMMARY:Trans-Siberian Orchestra: The Ghosts of Christmas Eve
@@ -35,7 +35,7 @@ URL:https://weekendscout.app/e/toledo/trans-siberian-orchestra-toledo-2026-12-04
 END:VEVENT
 BEGIN:VEVENT
 UID:toledo-toledo-walleye-komets-2026-12-05-sat-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261206T001500Z
 DTEND:20261206T021500Z
 SUMMARY:Toledo Walleye vs. Fort Wayne Komets (Teddy Bear Toss)
@@ -48,7 +48,7 @@ URL:https://weekendscout.app/e/toledo/toledo-walleye-komets-2026-12-05/
 END:VEVENT
 BEGIN:VEVENT
 UID:toledo-toledo-rockets-kent-state-2026-12-05-sat-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 TRANSP:TRANSPARENT
@@ -61,7 +61,7 @@ URL:https://weekendscout.app/e/toledo/toledo-rockets-kent-state-2026-12-05/
 END:VEVENT
 BEGIN:VEVENT
 UID:toledo-lights-before-christmas-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261204T200000Z
 DTEND:20261205T020000Z
 SUMMARY:Lights Before Christmas
@@ -75,7 +75,7 @@ URL:https://weekendscout.app/e/toledo/lights-before-christmas-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:toledo-lights-before-christmas-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261205T200000Z
 DTEND:20261206T020000Z
 SUMMARY:Lights Before Christmas
@@ -89,7 +89,7 @@ URL:https://weekendscout.app/e/toledo/lights-before-christmas-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:toledo-lights-before-christmas-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261206T200000Z
 DTEND:20261207T020000Z
 SUMMARY:Lights Before Christmas
@@ -103,7 +103,7 @@ URL:https://weekendscout.app/e/toledo/lights-before-christmas-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:toledo-holidays-at-the-manor-house-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261205T150000Z
 DTEND:20261206T010000Z
 SUMMARY:Holidays at the Manor House
@@ -117,7 +117,7 @@ URL:https://weekendscout.app/e/toledo/holidays-at-the-manor-house-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:toledo-holidays-at-the-manor-house-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261206T150000Z
 DTEND:20261207T010000Z
 SUMMARY:Holidays at the Manor House
@@ -131,7 +131,7 @@ URL:https://weekendscout.app/e/toledo/holidays-at-the-manor-house-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:toledo-toledo-museum-of-art-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261204T160000Z
 DTEND:20261205T010000Z
 SUMMARY:Toledo Museum of Art
@@ -144,7 +144,7 @@ URL:https://weekendscout.app/e/toledo/toledo-museum-of-art-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:toledo-toledo-museum-of-art-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261205T160000Z
 DTEND:20261206T010000Z
 SUMMARY:Toledo Museum of Art
@@ -157,7 +157,7 @@ URL:https://weekendscout.app/e/toledo/toledo-museum-of-art-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:toledo-toledo-museum-of-art-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261206T160000Z
 DTEND:20261206T220000Z
 SUMMARY:Toledo Museum of Art

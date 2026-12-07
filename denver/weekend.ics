@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:denver-colorado-ballet-nutcracker-fri-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261212T023000Z
 DTEND:20261212T043000Z
 SUMMARY:Colorado Ballet: The Nutcracker
@@ -22,7 +22,7 @@ URL:https://weekendscout.app/e/denver/colorado-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:denver-colorado-ballet-nutcracker-sat-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261212T200000Z
 DTEND:20261212T220000Z
 SUMMARY:Colorado Ballet: The Nutcracker
@@ -35,7 +35,7 @@ URL:https://weekendscout.app/e/denver/colorado-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:denver-colorado-ballet-nutcracker-sat-1@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261213T013000Z
 DTEND:20261213T033000Z
 SUMMARY:Colorado Ballet: The Nutcracker
@@ -48,7 +48,7 @@ URL:https://weekendscout.app/e/denver/colorado-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:denver-colorado-ballet-nutcracker-sun-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261213T200000Z
 DTEND:20261213T220000Z
 SUMMARY:Colorado Ballet: The Nutcracker
@@ -61,7 +61,7 @@ URL:https://weekendscout.app/e/denver/colorado-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:denver-colorado-ballet-nutcracker-sun-1@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261214T013000Z
 DTEND:20261214T033000Z
 SUMMARY:Colorado Ballet: The Nutcracker
@@ -74,7 +74,7 @@ URL:https://weekendscout.app/e/denver/colorado-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:denver-colorado-symphony-a-colorado-christmas-fri-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261212T023000Z
 DTEND:20261212T043000Z
 SUMMARY:Colorado Symphony: A Colorado Christmas
@@ -87,7 +87,7 @@ URL:https://weekendscout.app/e/denver/colorado-symphony-a-colorado-christmas/
 END:VEVENT
 BEGIN:VEVENT
 UID:denver-colorado-symphony-a-colorado-christmas-sat-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261212T213000Z
 DTEND:20261212T233000Z
 SUMMARY:Colorado Symphony: A Colorado Christmas
@@ -100,7 +100,7 @@ URL:https://weekendscout.app/e/denver/colorado-symphony-a-colorado-christmas/
 END:VEVENT
 BEGIN:VEVENT
 UID:denver-colorado-symphony-a-colorado-christmas-sat-1@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261213T010000Z
 DTEND:20261213T030000Z
 SUMMARY:Colorado Symphony: A Colorado Christmas
@@ -113,7 +113,7 @@ URL:https://weekendscout.app/e/denver/colorado-symphony-a-colorado-christmas/
 END:VEVENT
 BEGIN:VEVENT
 UID:denver-colorado-symphony-a-colorado-christmas-sun-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261213T200000Z
 DTEND:20261213T220000Z
 SUMMARY:Colorado Symphony: A Colorado Christmas
@@ -126,7 +126,7 @@ URL:https://weekendscout.app/e/denver/colorado-symphony-a-colorado-christmas/
 END:VEVENT
 BEGIN:VEVENT
 UID:denver-dcpa-a-christmas-carol-fri-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 TRANSP:TRANSPARENT
@@ -140,7 +140,7 @@ URL:https://weekendscout.app/e/denver/dcpa-a-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:denver-dcpa-a-christmas-carol-sat-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
@@ -154,7 +154,7 @@ URL:https://weekendscout.app/e/denver/dcpa-a-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:denver-dcpa-a-christmas-carol-sun-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT
@@ -168,7 +168,7 @@ URL:https://weekendscout.app/e/denver/dcpa-a-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:denver-avalanche-vs-capitals-sat-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
@@ -181,7 +181,7 @@ URL:https://weekendscout.app/e/denver/avalanche-vs-capitals/
 END:VEVENT
 BEGIN:VEVENT
 UID:denver-amber-autry-comedy-works-fri-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 TRANSP:TRANSPARENT
@@ -194,7 +194,7 @@ URL:https://weekendscout.app/e/denver/amber-autry-comedy-works/
 END:VEVENT
 BEGIN:VEVENT
 UID:denver-amber-autry-comedy-works-sat-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
@@ -207,7 +207,7 @@ URL:https://weekendscout.app/e/denver/amber-autry-comedy-works/
 END:VEVENT
 BEGIN:VEVENT
 UID:denver-denver-zoo-lights-fri-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261211T233000Z
 DTEND:20261212T050000Z
 SUMMARY:Zoo Lights
@@ -219,7 +219,7 @@ URL:https://weekendscout.app/e/denver/denver-zoo-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:denver-denver-zoo-lights-sat-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261212T233000Z
 DTEND:20261213T050000Z
 SUMMARY:Zoo Lights
@@ -231,7 +231,7 @@ URL:https://weekendscout.app/e/denver/denver-zoo-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:denver-denver-zoo-lights-sun-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261213T233000Z
 DTEND:20261214T040000Z
 SUMMARY:Zoo Lights
@@ -243,7 +243,7 @@ URL:https://weekendscout.app/e/denver/denver-zoo-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:denver-blossoms-of-light-fri-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261211T233000Z
 DTEND:20261212T040000Z
 SUMMARY:Blossoms of Light
@@ -255,7 +255,7 @@ URL:https://weekendscout.app/e/denver/blossoms-of-light/
 END:VEVENT
 BEGIN:VEVENT
 UID:denver-blossoms-of-light-sat-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261212T233000Z
 DTEND:20261213T040000Z
 SUMMARY:Blossoms of Light
@@ -267,7 +267,7 @@ URL:https://weekendscout.app/e/denver/blossoms-of-light/
 END:VEVENT
 BEGIN:VEVENT
 UID:denver-blossoms-of-light-sun-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261213T233000Z
 DTEND:20261214T040000Z
 SUMMARY:Blossoms of Light
@@ -279,7 +279,7 @@ URL:https://weekendscout.app/e/denver/blossoms-of-light/
 END:VEVENT
 BEGIN:VEVENT
 UID:denver-denver-christkindlmarket-fri-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261211T180000Z
 DTEND:20261212T040000Z
 SUMMARY:Denver Christkindlmarket
@@ -292,7 +292,7 @@ URL:https://weekendscout.app/e/denver/denver-christkindlmarket/
 END:VEVENT
 BEGIN:VEVENT
 UID:denver-denver-christkindlmarket-sat-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261212T180000Z
 DTEND:20261213T040000Z
 SUMMARY:Denver Christkindlmarket
@@ -305,7 +305,7 @@ URL:https://weekendscout.app/e/denver/denver-christkindlmarket/
 END:VEVENT
 BEGIN:VEVENT
 UID:denver-denver-christkindlmarket-sun-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261213T180000Z
 DTEND:20261214T040000Z
 SUMMARY:Denver Christkindlmarket
@@ -318,7 +318,7 @@ URL:https://weekendscout.app/e/denver/denver-christkindlmarket/
 END:VEVENT
 BEGIN:VEVENT
 UID:denver-mile-high-tree-drone-show-fri-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261212T000000Z
 DTEND:20261212T050000Z
 SUMMARY:Mile High Tree & Drone Show
@@ -331,7 +331,7 @@ URL:https://weekendscout.app/e/denver/mile-high-tree-drone-show/
 END:VEVENT
 BEGIN:VEVENT
 UID:denver-mile-high-tree-drone-show-sat-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261213T000000Z
 DTEND:20261213T050000Z
 SUMMARY:Mile High Tree & Drone Show
@@ -344,7 +344,7 @@ URL:https://weekendscout.app/e/denver/mile-high-tree-drone-show/
 END:VEVENT
 BEGIN:VEVENT
 UID:denver-mile-high-tree-drone-show-sun-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261214T000000Z
 DTEND:20261214T050000Z
 SUMMARY:Mile High Tree & Drone Show

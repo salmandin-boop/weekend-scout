@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:grand-rapids-grand-rapids-christkindl-markt-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261204T160000Z
 DTEND:20261205T020000Z
 SUMMARY:Grand Rapids Christkindl Markt
@@ -23,7 +23,7 @@ URL:https://weekendscout.app/e/grand-rapids/grand-rapids-christkindl-markt-2026-
 END:VEVENT
 BEGIN:VEVENT
 UID:grand-rapids-grand-rapids-christkindl-markt-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261205T150000Z
 DTEND:20261206T020000Z
 SUMMARY:Grand Rapids Christkindl Markt
@@ -37,7 +37,7 @@ URL:https://weekendscout.app/e/grand-rapids/grand-rapids-christkindl-markt-2026-
 END:VEVENT
 BEGIN:VEVENT
 UID:grand-rapids-grand-rapids-christkindl-markt-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261206T150000Z
 DTEND:20261207T010000Z
 SUMMARY:Grand Rapids Christkindl Markt
@@ -51,7 +51,7 @@ URL:https://weekendscout.app/e/grand-rapids/grand-rapids-christkindl-markt-2026-
 END:VEVENT
 BEGIN:VEVENT
 UID:grand-rapids-annie-grct-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261205T003000Z
 DTEND:20261205T023000Z
 SUMMARY:Annie
@@ -65,7 +65,7 @@ URL:https://weekendscout.app/e/grand-rapids/annie-grct-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:grand-rapids-annie-grct-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261205T190000Z
 DTEND:20261205T210000Z
 SUMMARY:Annie
@@ -79,7 +79,7 @@ URL:https://weekendscout.app/e/grand-rapids/annie-grct-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:grand-rapids-annie-grct-2026-12-sat-1@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261206T003000Z
 DTEND:20261206T023000Z
 SUMMARY:Annie
@@ -93,7 +93,7 @@ URL:https://weekendscout.app/e/grand-rapids/annie-grct-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:grand-rapids-annie-grct-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261206T190000Z
 DTEND:20261206T210000Z
 SUMMARY:Annie
@@ -107,7 +107,7 @@ URL:https://weekendscout.app/e/grand-rapids/annie-grct-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:grand-rapids-wwe-smackdown-grand-rapids-2026-12-04-fri-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 TRANSP:TRANSPARENT
@@ -120,7 +120,7 @@ URL:https://weekendscout.app/e/grand-rapids/wwe-smackdown-grand-rapids-2026-12-0
 END:VEVENT
 BEGIN:VEVENT
 UID:grand-rapids-brian-simpson-dr-grins-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261205T001500Z
 DTEND:20261205T021500Z
 SUMMARY:Brian Simpson
@@ -134,7 +134,7 @@ URL:https://weekendscout.app/e/grand-rapids/brian-simpson-dr-grins-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:grand-rapids-brian-simpson-dr-grins-2026-12-fri-1@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261205T024500Z
 DTEND:20261205T044500Z
 SUMMARY:Brian Simpson
@@ -148,7 +148,7 @@ URL:https://weekendscout.app/e/grand-rapids/brian-simpson-dr-grins-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:grand-rapids-brian-simpson-dr-grins-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261206T001500Z
 DTEND:20261206T021500Z
 SUMMARY:Brian Simpson
@@ -162,7 +162,7 @@ URL:https://weekendscout.app/e/grand-rapids/brian-simpson-dr-grins-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:grand-rapids-brian-simpson-dr-grins-2026-12-sat-1@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261206T024500Z
 DTEND:20261206T044500Z
 SUMMARY:Brian Simpson
@@ -176,7 +176,7 @@ URL:https://weekendscout.app/e/grand-rapids/brian-simpson-dr-grins-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:grand-rapids-trans-siberian-orchestra-grand-rapids-2026-sun-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261206T200000Z
 DTEND:20261206T220000Z
 SUMMARY:Trans-Siberian Orchestra: The Ghosts of Christmas Eve
@@ -188,7 +188,7 @@ URL:https://weekendscout.app/e/grand-rapids/trans-siberian-orchestra-grand-rapid
 END:VEVENT
 BEGIN:VEVENT
 UID:grand-rapids-trans-siberian-orchestra-grand-rapids-2026-sun-1@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261207T003000Z
 DTEND:20261207T023000Z
 SUMMARY:Trans-Siberian Orchestra: The Ghosts of Christmas Eve
@@ -200,7 +200,7 @@ URL:https://weekendscout.app/e/grand-rapids/trans-siberian-orchestra-grand-rapid
 END:VEVENT
 BEGIN:VEVENT
 UID:grand-rapids-lord-huron-glc-live-2026-12-06-sun-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261207T010000Z
 DTEND:20261207T040000Z
 SUMMARY:Lord Huron: 23 Nights at the Broken Bottle
@@ -213,7 +213,7 @@ URL:https://weekendscout.app/e/grand-rapids/lord-huron-glc-live-2026-12-06/
 END:VEVENT
 BEGIN:VEVENT
 UID:grand-rapids-meijer-gardens-christmas-holiday-traditions-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261204T140000Z
 DTEND:20261204T220000Z
 SUMMARY:Christmas & Holiday Traditions
@@ -227,7 +227,7 @@ URL:https://weekendscout.app/e/grand-rapids/meijer-gardens-christmas-holiday-tra
 END:VEVENT
 BEGIN:VEVENT
 UID:grand-rapids-meijer-gardens-christmas-holiday-traditions-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261205T140000Z
 DTEND:20261205T220000Z
 SUMMARY:Christmas & Holiday Traditions
@@ -241,7 +241,7 @@ URL:https://weekendscout.app/e/grand-rapids/meijer-gardens-christmas-holiday-tra
 END:VEVENT
 BEGIN:VEVENT
 UID:grand-rapids-meijer-gardens-christmas-holiday-traditions-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261206T160000Z
 DTEND:20261206T220000Z
 SUMMARY:Christmas & Holiday Traditions
@@ -255,7 +255,7 @@ URL:https://weekendscout.app/e/grand-rapids/meijer-gardens-christmas-holiday-tra
 END:VEVENT
 BEGIN:VEVENT
 UID:grand-rapids-rosa-parks-circle-ice-rink-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261204T150000Z
 DTEND:20261205T023000Z
 SUMMARY:Rosa Parks Circle Ice Rink: Opening Weekend
@@ -269,7 +269,7 @@ URL:https://weekendscout.app/e/grand-rapids/rosa-parks-circle-ice-rink-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:grand-rapids-rosa-parks-circle-ice-rink-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261205T150000Z
 DTEND:20261206T023000Z
 SUMMARY:Rosa Parks Circle Ice Rink: Opening Weekend
@@ -283,7 +283,7 @@ URL:https://weekendscout.app/e/grand-rapids/rosa-parks-circle-ice-rink-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:grand-rapids-rosa-parks-circle-ice-rink-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261206T160000Z
 DTEND:20261207T013000Z
 SUMMARY:Rosa Parks Circle Ice Rink: Opening Weekend

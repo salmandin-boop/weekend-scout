@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:oklahoma-city-okc-phil-a-very-merry-pops-fri-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261205T013000Z
 DTEND:20261205T033000Z
 SUMMARY:OKC Philharmonic: A Very Merry Pops
@@ -23,7 +23,7 @@ URL:https://weekendscout.app/e/oklahoma-city/okc-phil-a-very-merry-pops/
 END:VEVENT
 BEGIN:VEVENT
 UID:oklahoma-city-okc-phil-a-very-merry-pops-sat-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261206T013000Z
 DTEND:20261206T033000Z
 SUMMARY:OKC Philharmonic: A Very Merry Pops
@@ -37,7 +37,7 @@ URL:https://weekendscout.app/e/oklahoma-city/okc-phil-a-very-merry-pops/
 END:VEVENT
 BEGIN:VEVENT
 UID:oklahoma-city-thunder-vs-lakers-sun-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261207T000000Z
 DTEND:20261207T020000Z
 SUMMARY:Thunder vs. Los Angeles Lakers
@@ -49,7 +49,7 @@ URL:https://weekendscout.app/e/oklahoma-city/thunder-vs-lakers/
 END:VEVENT
 BEGIN:VEVENT
 UID:oklahoma-city-lyric-a-christmas-carol-fri-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 TRANSP:TRANSPARENT
@@ -63,7 +63,7 @@ URL:https://weekendscout.app/e/oklahoma-city/lyric-a-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:oklahoma-city-lyric-a-christmas-carol-sat-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261206T013000Z
 DTEND:20261206T033000Z
 SUMMARY:Lyric's A Christmas Carol
@@ -76,7 +76,7 @@ URL:https://weekendscout.app/e/oklahoma-city/lyric-a-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:oklahoma-city-lyric-a-christmas-carol-sun-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT
@@ -90,7 +90,7 @@ URL:https://weekendscout.app/e/oklahoma-city/lyric-a-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:oklahoma-city-leslie-jones-bricktown-comedy-fri-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261205T010000Z
 DTEND:20261205T030000Z
 SUMMARY:Leslie Jones
@@ -104,7 +104,7 @@ URL:https://weekendscout.app/e/oklahoma-city/leslie-jones-bricktown-comedy/
 END:VEVENT
 BEGIN:VEVENT
 UID:oklahoma-city-leslie-jones-bricktown-comedy-fri-1@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261205T034500Z
 DTEND:20261205T054500Z
 SUMMARY:Leslie Jones
@@ -118,7 +118,7 @@ URL:https://weekendscout.app/e/oklahoma-city/leslie-jones-bricktown-comedy/
 END:VEVENT
 BEGIN:VEVENT
 UID:oklahoma-city-leslie-jones-bricktown-comedy-sat-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261206T010000Z
 DTEND:20261206T030000Z
 SUMMARY:Leslie Jones
@@ -132,7 +132,7 @@ URL:https://weekendscout.app/e/oklahoma-city/leslie-jones-bricktown-comedy/
 END:VEVENT
 BEGIN:VEVENT
 UID:oklahoma-city-leslie-jones-bricktown-comedy-sat-1@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261206T034500Z
 DTEND:20261206T054500Z
 SUMMARY:Leslie Jones
@@ -146,7 +146,7 @@ URL:https://weekendscout.app/e/oklahoma-city/leslie-jones-bricktown-comedy/
 END:VEVENT
 BEGIN:VEVENT
 UID:oklahoma-city-devon-ice-rink-fri-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261204T210000Z
 DTEND:20261205T050000Z
 SUMMARY:Devon Ice Rink at Myriad Gardens
@@ -160,7 +160,7 @@ URL:https://weekendscout.app/e/oklahoma-city/devon-ice-rink/
 END:VEVENT
 BEGIN:VEVENT
 UID:oklahoma-city-devon-ice-rink-sat-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261205T170000Z
 DTEND:20261206T050000Z
 SUMMARY:Devon Ice Rink at Myriad Gardens
@@ -174,7 +174,7 @@ URL:https://weekendscout.app/e/oklahoma-city/devon-ice-rink/
 END:VEVENT
 BEGIN:VEVENT
 UID:oklahoma-city-devon-ice-rink-sun-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261206T170000Z
 DTEND:20261207T010000Z
 SUMMARY:Devon Ice Rink at Myriad Gardens
@@ -188,7 +188,7 @@ URL:https://weekendscout.app/e/oklahoma-city/devon-ice-rink/
 END:VEVENT
 BEGIN:VEVENT
 UID:oklahoma-city-okc-zoo-safari-lights-fri-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261204T233000Z
 DTEND:20261205T050000Z
 SUMMARY:Safari Lights at the OKC Zoo
@@ -202,7 +202,7 @@ URL:https://weekendscout.app/e/oklahoma-city/okc-zoo-safari-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:oklahoma-city-okc-zoo-safari-lights-sat-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261205T233000Z
 DTEND:20261206T050000Z
 SUMMARY:Safari Lights at the OKC Zoo
@@ -216,7 +216,7 @@ URL:https://weekendscout.app/e/oklahoma-city/okc-zoo-safari-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:oklahoma-city-okc-zoo-safari-lights-sun-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261206T233000Z
 DTEND:20261207T050000Z
 SUMMARY:Safari Lights at the OKC Zoo
@@ -230,7 +230,7 @@ URL:https://weekendscout.app/e/oklahoma-city/okc-zoo-safari-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:oklahoma-city-scissortail-sparkle-holiday-walk-fri-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261204T233000Z
 DTEND:20261205T033000Z
 SUMMARY:SPARKLE Holiday Walk
@@ -244,7 +244,7 @@ URL:https://weekendscout.app/e/oklahoma-city/scissortail-sparkle-holiday-walk/
 END:VEVENT
 BEGIN:VEVENT
 UID:oklahoma-city-scissortail-sparkle-holiday-walk-sat-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261205T233000Z
 DTEND:20261206T033000Z
 SUMMARY:SPARKLE Holiday Walk
@@ -258,7 +258,7 @@ URL:https://weekendscout.app/e/oklahoma-city/scissortail-sparkle-holiday-walk/
 END:VEVENT
 BEGIN:VEVENT
 UID:oklahoma-city-scissortail-sparkle-holiday-walk-sun-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261206T233000Z
 DTEND:20261207T033000Z
 SUMMARY:SPARKLE Holiday Walk
@@ -272,7 +272,7 @@ URL:https://weekendscout.app/e/oklahoma-city/scissortail-sparkle-holiday-walk/
 END:VEVENT
 BEGIN:VEVENT
 UID:oklahoma-city-edmond-luminance-fri-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261204T230000Z
 DTEND:20261205T040000Z
 SUMMARY:Luminance: An Enchanted Stroll
@@ -284,7 +284,7 @@ URL:https://weekendscout.app/e/oklahoma-city/edmond-luminance/
 END:VEVENT
 BEGIN:VEVENT
 UID:oklahoma-city-edmond-luminance-sat-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261205T230000Z
 DTEND:20261206T040000Z
 SUMMARY:Luminance: An Enchanted Stroll
@@ -296,7 +296,7 @@ URL:https://weekendscout.app/e/oklahoma-city/edmond-luminance/
 END:VEVENT
 BEGIN:VEVENT
 UID:oklahoma-city-edmond-luminance-sun-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261206T230000Z
 DTEND:20261207T040000Z
 SUMMARY:Luminance: An Enchanted Stroll
@@ -308,7 +308,7 @@ URL:https://weekendscout.app/e/oklahoma-city/edmond-luminance/
 END:VEVENT
 BEGIN:VEVENT
 UID:oklahoma-city-moore-christmas-spectacular-fri-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261205T003000Z
 DTEND:20261205T023000Z
 SUMMARY:Christmas Spectacular & Tree Lighting
@@ -321,7 +321,7 @@ URL:https://weekendscout.app/e/oklahoma-city/moore-christmas-spectacular/
 END:VEVENT
 BEGIN:VEVENT
 UID:oklahoma-city-stockyards-cowboy-christmas-parade-sat-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261205T160000Z
 DTEND:20261205T180000Z
 SUMMARY:Cowboy Christmas Parade
@@ -334,7 +334,7 @@ URL:https://weekendscout.app/e/oklahoma-city/stockyards-cowboy-christmas-parade/
 END:VEVENT
 BEGIN:VEVENT
 UID:oklahoma-city-wheeler-wonderland-pop-up-shops-sat-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261205T180000Z
 DTEND:20261205T230000Z
 SUMMARY:Wheeler Wonderland Pop-Up Shops
@@ -348,7 +348,7 @@ URL:https://weekendscout.app/e/oklahoma-city/wheeler-wonderland-pop-up-shops/
 END:VEVENT
 BEGIN:VEVENT
 UID:oklahoma-city-wheeler-wonderland-pop-up-shops-sun-0@weekendscout.app
-DTSTAMP:20261207T085844Z
+DTSTAMP:20261207T091040Z
 DTSTART:20261206T180000Z
 DTEND:20261206T230000Z
 SUMMARY:Wheeler Wonderland Pop-Up Shops
