@@ -1,0 +1,126 @@
+{
+ "city": "durham",
+ "updated": "2026-12-07",
+ "source": "Restaurants from Discover Durham's Oct 2026 restaurant guide and OpenTable Diners' Choice (Dec 2026); coordinates from Downtown Durham Inc. / Discover Durham directory listings and the repo venue cache",
+ "spots": [
+  {
+   "name": "Mateo Bar de Tapas",
+   "kind": "dinner",
+   "cuisine": "Spanish tapas",
+   "area": "Downtown",
+   "lat": 35.9967347,
+   "lon": -78.9046448
+  },
+  {
+   "name": "Mothers & Sons Trattoria",
+   "kind": "dinner",
+   "cuisine": "Italian",
+   "area": "Downtown",
+   "lat": 35.9967347,
+   "lon": -78.9046448
+  },
+  {
+   "name": "Viceroy",
+   "kind": "dinner",
+   "cuisine": "Modern Indian",
+   "area": "Downtown",
+   "lat": 35.9965583,
+   "lon": -78.9037224
+  },
+  {
+   "name": "M Sushi",
+   "kind": "dinner",
+   "cuisine": "Sushi",
+   "area": "Downtown",
+   "lat": 35.9980485,
+   "lon": -78.9012512
+  },
+  {
+   "name": "Pizzeria Toro",
+   "kind": "lunch",
+   "cuisine": "Wood-fired pizza",
+   "area": "Downtown",
+   "lat": 35.997118,
+   "lon": -78.903601
+  },
+  {
+   "name": "Durham Food Hall",
+   "kind": "lunch",
+   "cuisine": "Food hall",
+   "area": "Downtown",
+   "lat": 36.0013354,
+   "lon": -78.9012547
+  },
+  {
+   "name": "Kingfisher",
+   "kind": "drinks",
+   "cuisine": "Cocktail bar",
+   "area": "Downtown",
+   "lat": 35.9970432,
+   "lon": -78.9008011
+  },
+  {
+   "name": "Bar Virgile",
+   "kind": "drinks",
+   "cuisine": "Cocktail bar",
+   "area": "Downtown",
+   "lat": 35.9949188,
+   "lon": -78.9008255
+  },
+  {
+   "name": "Museum of Life and Science",
+   "kind": "always",
+   "cuisine": "",
+   "area": "North Durham",
+   "lat": 36.0294,
+   "lon": -78.8993,
+   "price": "Tickets",
+   "blurb": "Durham's hands-on science museum, with indoor exhibits, a butterfly house and outdoor nature trails.",
+   "blurbEs": "El museo interactivo de ciencias de Durham, con exhibiciones bajo techo, una casa de mariposas y senderos naturales al aire libre."
+  },
+  {
+   "name": "Sarah P. Duke Gardens",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Duke Campus",
+   "lat": 36.002,
+   "lon": -78.932,
+   "price": "Free",
+   "blurb": "Fifty-five acres of gardens on Duke's campus, free and open 8 a.m. to sunset every day. Parking is $2 an hour.",
+   "blurbEs": "Veintidós hectáreas de jardines en el campus de Duke, gratis y abiertos de 8 a. m. hasta el atardecer todos los días. El estacionamiento cuesta $2 por hora."
+  },
+  {
+   "name": "Duke Chapel",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Duke Campus",
+   "lat": 36.0019,
+   "lon": -78.94,
+   "price": "Free",
+   "blurb": "The towering Gothic Revival chapel at the heart of Duke's West Campus.",
+   "blurbEs": "La imponente capilla de estilo neogótico en el corazón del West Campus de Duke."
+  },
+  {
+   "name": "American Tobacco Campus",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Downtown",
+   "lat": 35.9946036,
+   "lon": -78.903407,
+   "price": "Free",
+   "blurb": "Restored tobacco warehouses next to DPAC and the Bulls' ballpark, with restaurants, a river walk and a lawn.",
+   "blurbEs": "Antiguos almacenes de tabaco restaurados junto a DPAC y el estadio de los Bulls, con restaurantes, un paseo junto al agua y un jardín."
+  },
+  {
+   "name": "Durham Central Park",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Downtown",
+   "lat": 36.0007,
+   "lon": -78.9019,
+   "price": "Free",
+   "blurb": "Downtown park and pavilion that hosts the Saturday farmers' market and seasonal craft markets.",
+   "blurbEs": "Parque y pabellón del centro donde se celebran el mercado de agricultores de los sábados y mercados de artesanía de temporada."
+  }
+ ]
+}

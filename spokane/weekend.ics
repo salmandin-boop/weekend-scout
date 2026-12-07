@@ -8,186 +8,176 @@ X-WR-CALDESC:Hand-checked weekend picks in Spokane, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:spokane-nutcracker-state-street-ballet-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261207T101054Z
-DTSTART:20261205T033000Z
-DTEND:20261205T053000Z
-SUMMARY:The Nutcracker with State Street Ballet
+UID:spokane-cinderella-spokane-civic-theatre-2026-12-11-fri-0@weekendscout.app
+DTSTAMP:20261207T101320Z
+DTSTART:20261212T033000Z
+DTEND:20261212T053000Z
+SUMMARY:Rodgers + Hammerstein's Cinderella
+LOCATION:Spokane Civic Theatre\, 1020 N Howard St\, Spokane\, WA 99201
+DESCRIPTION:Spokane Civic Theatre's holiday musical continues through Dece
+ mber 20\, and Saturday's matinee is ASL interpreted. Rated PG\; the theatr
+ e asks that guests be 5 or older. $20–$40 + $6.50 fee. Details: https://
+ weekendscout.app/e/spokane/cinderella-spokane-civic-theatre-2026-12-11/
+URL:https://weekendscout.app/e/spokane/cinderella-spokane-civic-theatre-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:spokane-cinderella-spokane-civic-theatre-2026-12-11-sat-0@weekendscout.app
+DTSTAMP:20261207T101320Z
+DTSTART:20261212T220000Z
+DTEND:20261213T000000Z
+SUMMARY:Rodgers + Hammerstein's Cinderella
+LOCATION:Spokane Civic Theatre\, 1020 N Howard St\, Spokane\, WA 99201
+DESCRIPTION:Spokane Civic Theatre's holiday musical continues through Dece
+ mber 20\, and Saturday's matinee is ASL interpreted. Rated PG\; the theatr
+ e asks that guests be 5 or older. $20–$40 + $6.50 fee. Details: https://
+ weekendscout.app/e/spokane/cinderella-spokane-civic-theatre-2026-12-11/
+URL:https://weekendscout.app/e/spokane/cinderella-spokane-civic-theatre-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:spokane-cinderella-spokane-civic-theatre-2026-12-11-sun-0@weekendscout.app
+DTSTAMP:20261207T101320Z
+DTSTART:20261213T220000Z
+DTEND:20261214T000000Z
+SUMMARY:Rodgers + Hammerstein's Cinderella
+LOCATION:Spokane Civic Theatre\, 1020 N Howard St\, Spokane\, WA 99201
+DESCRIPTION:Spokane Civic Theatre's holiday musical continues through Dece
+ mber 20\, and Saturday's matinee is ASL interpreted. Rated PG\; the theatr
+ e asks that guests be 5 or older. $20–$40 + $6.50 fee. Details: https://
+ weekendscout.app/e/spokane/cinderella-spokane-civic-theatre-2026-12-11/
+URL:https://weekendscout.app/e/spokane/cinderella-spokane-civic-theatre-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:spokane-holiday-pops-jazzy-winter-wonderland-2026-12-12-sat-0@weekendscout.app
+DTSTAMP:20261207T101320Z
+DTSTART:20261213T033000Z
+DTEND:20261213T053000Z
+SUMMARY:Spokane Symphony Holiday Pops: Jazzy Winter Wonderland
 LOCATION:Martin Woldson Theater at the Fox\, 1001 W Sprague Ave\, Spokane\
  , WA 99201
-DESCRIPTION:State Street Ballet and more than 90 local dancers perform The
-  Nutcracker\, with Tchaikovsky's score played live by the Spokane Symphony
-  under James Lowe. Tickets. Details: https://weekendscout.app/e/spokane/nu
- tcracker-state-street-ballet-2026-12/
-URL:https://weekendscout.app/e/spokane/nutcracker-state-street-ballet-2026-12/
+DESCRIPTION:The full orchestra\, vocalist Sarah Jones and the Spokane Symp
+ hony Chorale give holiday classics a jazzy twist\, with a visit from Santa
+  and a sing-along. $25–$131. Details: https://weekendscout.app/e/spokane
+ /holiday-pops-jazzy-winter-wonderland-2026-12-12/
+URL:https://weekendscout.app/e/spokane/holiday-pops-jazzy-winter-wonderland-2026-12-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:spokane-nutcracker-state-street-ballet-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261207T101054Z
-DTSTART:20261205T230000Z
-DTEND:20261206T010000Z
-SUMMARY:The Nutcracker with State Street Ballet
+UID:spokane-holiday-pops-jazzy-winter-wonderland-2026-12-12-sun-0@weekendscout.app
+DTSTAMP:20261207T101320Z
+DTSTART:20261213T230000Z
+DTEND:20261214T010000Z
+SUMMARY:Spokane Symphony Holiday Pops: Jazzy Winter Wonderland
 LOCATION:Martin Woldson Theater at the Fox\, 1001 W Sprague Ave\, Spokane\
  , WA 99201
-DESCRIPTION:State Street Ballet and more than 90 local dancers perform The
-  Nutcracker\, with Tchaikovsky's score played live by the Spokane Symphony
-  under James Lowe. Tickets. Details: https://weekendscout.app/e/spokane/nu
- tcracker-state-street-ballet-2026-12/
-URL:https://weekendscout.app/e/spokane/nutcracker-state-street-ballet-2026-12/
+DESCRIPTION:The full orchestra\, vocalist Sarah Jones and the Spokane Symp
+ hony Chorale give holiday classics a jazzy twist\, with a visit from Santa
+  and a sing-along. $25–$131. Details: https://weekendscout.app/e/spokane
+ /holiday-pops-jazzy-winter-wonderland-2026-12-12/
+URL:https://weekendscout.app/e/spokane/holiday-pops-jazzy-winter-wonderland-2026-12-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:spokane-nutcracker-state-street-ballet-2026-12-sat-1@weekendscout.app
-DTSTAMP:20261207T101054Z
-DTSTART:20261206T033000Z
-DTEND:20261206T053000Z
-SUMMARY:The Nutcracker with State Street Ballet
-LOCATION:Martin Woldson Theater at the Fox\, 1001 W Sprague Ave\, Spokane\
- , WA 99201
-DESCRIPTION:State Street Ballet and more than 90 local dancers perform The
-  Nutcracker\, with Tchaikovsky's score played live by the Spokane Symphony
-  under James Lowe. Tickets. Details: https://weekendscout.app/e/spokane/nu
- tcracker-state-street-ballet-2026-12/
-URL:https://weekendscout.app/e/spokane/nutcracker-state-street-ballet-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:spokane-nutcracker-state-street-ballet-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261207T101054Z
-DTSTART:20261206T230000Z
-DTEND:20261207T010000Z
-SUMMARY:The Nutcracker with State Street Ballet
-LOCATION:Martin Woldson Theater at the Fox\, 1001 W Sprague Ave\, Spokane\
- , WA 99201
-DESCRIPTION:State Street Ballet and more than 90 local dancers perform The
-  Nutcracker\, with Tchaikovsky's score played live by the Spokane Symphony
-  under James Lowe. Tickets. Details: https://weekendscout.app/e/spokane/nu
- tcracker-state-street-ballet-2026-12/
-URL:https://weekendscout.app/e/spokane/nutcracker-state-street-ballet-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:spokane-spokane-chiefs-vs-vancouver-giants-2026-12-04-fri-0@weekendscout.app
-DTSTAMP:20261207T101054Z
-DTSTART:20261205T030500Z
-DTEND:20261205T050500Z
-SUMMARY:Spokane Chiefs vs. Vancouver Giants
-LOCATION:Numerica Veterans Arena\, 720 W Mallon Ave\, Spokane\, WA 99201
-DESCRIPTION:WHL hockey at the Arena\, with a Seattle Kraken trip giveaway.
-  The Fred Meyer Family Pack gets four tickets plus a $25 concessions credi
- t for $80. Tickets. Details: https://weekendscout.app/e/spokane/spokane-ch
- iefs-vs-vancouver-giants-2026-12-04/
-URL:https://weekendscout.app/e/spokane/spokane-chiefs-vs-vancouver-giants-2026-12-04/
-END:VEVENT
-BEGIN:VEVENT
-UID:spokane-spokane-chiefs-teddy-bear-toss-2026-12-05-sat-0@weekendscout.app
-DTSTAMP:20261207T101054Z
-DTSTART:20261206T020500Z
-DTEND:20261206T040500Z
-SUMMARY:Spokane Chiefs vs. Wenatchee Wild: Teddy Bear Toss
-LOCATION:Numerica Veterans Arena\, 720 W Mallon Ave\, Spokane\, WA 99201
-DESCRIPTION:Bring a stuffed animal to throw onto the ice after the Chiefs'
-  first goal\; the bears go to The Christmas Bureau. The team wears special
-  Teddy Bear Toss jerseys. Tickets. Details: https://weekendscout.app/e/spo
- kane/spokane-chiefs-teddy-bear-toss-2026-12-05/
-URL:https://weekendscout.app/e/spokane/spokane-chiefs-teddy-bear-toss-2026-12-05/
-END:VEVENT
-BEGIN:VEVENT
-UID:spokane-holiday-drone-show-riverfront-2026-12-04-fri-0@weekendscout.app
-DTSTAMP:20261207T101054Z
-DTSTART:20261205T020000Z
-DTEND:20261205T040000Z
-SUMMARY:T-Mobile Joy of Connection Holiday Drone Show
-LOCATION:Riverfront Park\, 507 N Howard St\, Spokane\, WA 99201
-DESCRIPTION:A free holiday drone show over Riverfront Park\, with free hot
-  drinks. Free. Details: https://weekendscout.app/e/spokane/holiday-drone-s
- how-riverfront-2026-12-04/
-URL:https://weekendscout.app/e/spokane/holiday-drone-show-riverfront-2026-12-04/
-END:VEVENT
-BEGIN:VEVENT
-UID:spokane-horse-carriage-rides-riverfront-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261207T101054Z
-DTSTART:20261205T200000Z
-DTEND:20261206T010000Z
-SUMMARY:Wheatland Bank Free Horse & Carriage Rides
-LOCATION:Riverfront Park\, 507 N Howard St\, Spokane\, WA 99201
-DESCRIPTION:Free horse-drawn carriage rides through Riverfront Park on Sat
- urday and Sunday afternoons. Free. Details: https://weekendscout.app/e/spo
- kane/horse-carriage-rides-riverfront-2026-12/
-URL:https://weekendscout.app/e/spokane/horse-carriage-rides-riverfront-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:spokane-horse-carriage-rides-riverfront-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261207T101054Z
-DTSTART:20261206T200000Z
-DTEND:20261207T010000Z
-SUMMARY:Wheatland Bank Free Horse & Carriage Rides
-LOCATION:Riverfront Park\, 507 N Howard St\, Spokane\, WA 99201
-DESCRIPTION:Free horse-drawn carriage rides through Riverfront Park on Sat
- urday and Sunday afternoons. Free. Details: https://weekendscout.app/e/spo
- kane/horse-carriage-rides-riverfront-2026-12/
-URL:https://weekendscout.app/e/spokane/horse-carriage-rides-riverfront-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:spokane-nutcracker-symphony-of-lights-2026-12-05-sat-0@weekendscout.app
-DTSTAMP:20261207T101054Z
-DTSTART:20261206T030000Z
-DTEND:20261206T050000Z
-SUMMARY:The Nutcracker: Symphony of Lights
+UID:spokane-bing-crosby-holiday-fest-2026-12-12-sat-0@weekendscout.app
+DTSTAMP:20261207T101320Z
+DTSTART:20261212T200000Z
+DTEND:20261212T220000Z
+SUMMARY:Bing Crosby Holiday Fest
 LOCATION:The Bing Crosby Theater\, 901 W Sprague Ave\, Spokane\, WA 99201
-DESCRIPTION:A reimagined Nutcracker with illuminated costumes\, from the L
- and of Snow to the Kingdom of Sweets\, for audiences of all ages. Tickets.
-  Details: https://weekendscout.app/e/spokane/nutcracker-symphony-of-lights
- -2026-12-05/
-URL:https://weekendscout.app/e/spokane/nutcracker-symphony-of-lights-2026-12-05/
+DESCRIPTION:The Bing Crosby Advocates' all-day tribute in Bing's hometown:
+  White Christmas at noon and 6 p.m.\, the 1930 film King of Jazz at 2:30\,
+  and the North Central High School Jazz Band at 5. Tickets. Details: https
+ ://weekendscout.app/e/spokane/bing-crosby-holiday-fest-2026-12-12/
+URL:https://weekendscout.app/e/spokane/bing-crosby-holiday-fest-2026-12-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:spokane-cinderella-spokane-civic-theatre-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261207T101054Z
-DTSTART:20261205T033000Z
-DTEND:20261205T053000Z
-SUMMARY:Rodgers + Hammerstein's Cinderella
-LOCATION:Spokane Civic Theatre\, 1020 N Howard St\, Spokane\, WA 99201
-DESCRIPTION:Spokane Civic Theatre's holiday musical runs through December 
- 20. Rated PG\; the theatre asks that guests be 5 or older. $20–$40 + $6.
- 50 fee. Details: https://weekendscout.app/e/spokane/cinderella-spokane-civ
- ic-theatre-2026-12/
-URL:https://weekendscout.app/e/spokane/cinderella-spokane-civic-theatre-2026-12/
+UID:spokane-moontricks-knitting-factory-2026-12-11-fri-0@weekendscout.app
+DTSTAMP:20261207T101320Z
+DTSTART:20261212T040000Z
+DTEND:20261212T060000Z
+SUMMARY:Moontricks
+LOCATION:Knitting Factory\, 919 W Sprague Ave\, Spokane\, WA 99201
+DESCRIPTION:Moontricks brings its dance and electronic live show to the do
+ wntown concert house for an 8 p.m. set. Tickets. Details: https://weekends
+ cout.app/e/spokane/moontricks-knitting-factory-2026-12-11/
+URL:https://weekendscout.app/e/spokane/moontricks-knitting-factory-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
-UID:spokane-cinderella-spokane-civic-theatre-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261207T101054Z
-DTSTART:20261205T220000Z
-DTEND:20261206T000000Z
-SUMMARY:Rodgers + Hammerstein's Cinderella
-LOCATION:Spokane Civic Theatre\, 1020 N Howard St\, Spokane\, WA 99201
-DESCRIPTION:Spokane Civic Theatre's holiday musical runs through December 
- 20. Rated PG\; the theatre asks that guests be 5 or older. $20–$40 + $6.
- 50 fee. Details: https://weekendscout.app/e/spokane/cinderella-spokane-civ
- ic-theatre-2026-12/
-URL:https://weekendscout.app/e/spokane/cinderella-spokane-civic-theatre-2026-12/
+UID:spokane-kendall-yards-christmas-market-2026-12-11-fri-0@weekendscout.app
+DTSTAMP:20261207T101320Z
+DTSTART:20261211T200000Z
+DTEND:20261212T000000Z
+SUMMARY:Kendall Yards Winter Festival Christmas Market
+LOCATION:Kendall Yards\, 1335 W Summit Pkwy\, Spokane\, WA 99201
+DESCRIPTION:Local vendors fill a heated tent from noon to 4 p.m.\, with li
+ ve music\, carolers\, Santa\, kids' activities and two of Santa's reindeer
+ . The festival adds fireworks on Saturday evening. Free. Details: https://
+ weekendscout.app/e/spokane/kendall-yards-christmas-market-2026-12-11/
+URL:https://weekendscout.app/e/spokane/kendall-yards-christmas-market-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
-UID:spokane-cinderella-spokane-civic-theatre-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261207T101054Z
-DTSTART:20261206T220000Z
-DTEND:20261207T000000Z
-SUMMARY:Rodgers + Hammerstein's Cinderella
-LOCATION:Spokane Civic Theatre\, 1020 N Howard St\, Spokane\, WA 99201
-DESCRIPTION:Spokane Civic Theatre's holiday musical runs through December 
- 20. Rated PG\; the theatre asks that guests be 5 or older. $20–$40 + $6.
- 50 fee. Details: https://weekendscout.app/e/spokane/cinderella-spokane-civ
- ic-theatre-2026-12/
-URL:https://weekendscout.app/e/spokane/cinderella-spokane-civic-theatre-2026-12/
+UID:spokane-kendall-yards-christmas-market-2026-12-11-sat-0@weekendscout.app
+DTSTAMP:20261207T101320Z
+DTSTART:20261212T200000Z
+DTEND:20261213T000000Z
+SUMMARY:Kendall Yards Winter Festival Christmas Market
+LOCATION:Kendall Yards\, 1335 W Summit Pkwy\, Spokane\, WA 99201
+DESCRIPTION:Local vendors fill a heated tent from noon to 4 p.m.\, with li
+ ve music\, carolers\, Santa\, kids' activities and two of Santa's reindeer
+ . The festival adds fireworks on Saturday evening. Free. Details: https://
+ weekendscout.app/e/spokane/kendall-yards-christmas-market-2026-12-11/
+URL:https://weekendscout.app/e/spokane/kendall-yards-christmas-market-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
-UID:spokane-first-friday-downtown-spokane-2026-12-04-fri-0@weekendscout.app
-DTSTAMP:20261207T101054Z
-DTSTART:20261205T010000Z
-DTEND:20261205T040000Z
-SUMMARY:First Friday
-LOCATION:Downtown Spokane\, Downtown Spokane\, Spokane\, WA 99201
-DESCRIPTION:Downtown galleries\, shops and restaurants host artists\, musi
- cians and opening receptions\, mostly 5 to 8 p.m. Many stops are free. Fre
- e. Details: https://weekendscout.app/e/spokane/first-friday-downtown-spoka
- ne-2026-12-04/
-URL:https://weekendscout.app/e/spokane/first-friday-downtown-spokane-2026-12-04/
+UID:spokane-kendall-yards-christmas-market-2026-12-11-sun-0@weekendscout.app
+DTSTAMP:20261207T101320Z
+DTSTART:20261213T200000Z
+DTEND:20261214T000000Z
+SUMMARY:Kendall Yards Winter Festival Christmas Market
+LOCATION:Kendall Yards\, 1335 W Summit Pkwy\, Spokane\, WA 99201
+DESCRIPTION:Local vendors fill a heated tent from noon to 4 p.m.\, with li
+ ve music\, carolers\, Santa\, kids' activities and two of Santa's reindeer
+ . The festival adds fireworks on Saturday evening. Free. Details: https://
+ weekendscout.app/e/spokane/kendall-yards-christmas-market-2026-12-11/
+URL:https://weekendscout.app/e/spokane/kendall-yards-christmas-market-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:spokane-numerica-skate-ribbon-2026-12-11-fri-0@weekendscout.app
+DTSTAMP:20261207T101320Z
+DTSTART:20261211T190000Z
+DTEND:20261212T040000Z
+SUMMARY:Ice Skating at the Numerica Skate Ribbon
+LOCATION:Riverfront Park\, 507 N Howard St\, Spokane\, WA 99201
+DESCRIPTION:Skate the winding outdoor ice ribbon in Riverfront Park from 1
+ 1 a.m. to 8 p.m. Kids 2 and under skate free\, rentals are $7.95\, and hel
+ mets are free\; hours can change with the weather. $10.95 adults\, $7.95 a
+ ges 3–12. Details: https://weekendscout.app/e/spokane/numerica-skate-rib
+ bon-2026-12-11/
+URL:https://weekendscout.app/e/spokane/numerica-skate-ribbon-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:spokane-numerica-skate-ribbon-2026-12-11-sat-0@weekendscout.app
+DTSTAMP:20261207T101320Z
+DTSTART:20261212T190000Z
+DTEND:20261213T040000Z
+SUMMARY:Ice Skating at the Numerica Skate Ribbon
+LOCATION:Riverfront Park\, 507 N Howard St\, Spokane\, WA 99201
+DESCRIPTION:Skate the winding outdoor ice ribbon in Riverfront Park from 1
+ 1 a.m. to 8 p.m. Kids 2 and under skate free\, rentals are $7.95\, and hel
+ mets are free\; hours can change with the weather. $10.95 adults\, $7.95 a
+ ges 3–12. Details: https://weekendscout.app/e/spokane/numerica-skate-rib
+ bon-2026-12-11/
+URL:https://weekendscout.app/e/spokane/numerica-skate-ribbon-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:spokane-numerica-skate-ribbon-2026-12-11-sun-0@weekendscout.app
+DTSTAMP:20261207T101320Z
+DTSTART:20261213T190000Z
+DTEND:20261214T040000Z
+SUMMARY:Ice Skating at the Numerica Skate Ribbon
+LOCATION:Riverfront Park\, 507 N Howard St\, Spokane\, WA 99201
+DESCRIPTION:Skate the winding outdoor ice ribbon in Riverfront Park from 1
+ 1 a.m. to 8 p.m. Kids 2 and under skate free\, rentals are $7.95\, and hel
+ mets are free\; hours can change with the weather. $10.95 adults\, $7.95 a
+ ges 3–12. Details: https://weekendscout.app/e/spokane/numerica-skate-rib
+ bon-2026-12-11/
+URL:https://weekendscout.app/e/spokane/numerica-skate-ribbon-2026-12-11/
 END:VEVENT
 END:VCALENDAR

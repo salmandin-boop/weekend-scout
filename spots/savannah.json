@@ -1,0 +1,48 @@
+{
+ "city": "savannah",
+ "updated": "2026-12-07",
+ "source": "Partial: web search budget ran out; Alligator Soul from OpenTable's Savannah date-night list (coords via Wanderlog), Telfair Academy hours from Explore Georgia (coords from Wikipedia), Forsyth Park and Plant Riverside coords reused from the repo",
+ "spots": [
+  {
+   "name": "Alligator Soul",
+   "kind": "dinner",
+   "cuisine": "Creole-Southern",
+   "area": "Historic District",
+   "lat": 32.078992,
+   "lon": -81.094207
+  },
+  {
+   "name": "Telfair Academy",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Historic District",
+   "lat": 32.07889,
+   "lon": -81.09528,
+   "price": "Tickets",
+   "blurb": "Telfair Museums' 1819 mansion-turned-art museum on Telfair Square, open daily (Tue–Sat 10 a.m.–5 p.m., Sun–Mon noon–5 p.m.); kids under 12 free.",
+   "blurbEs": "La mansión de 1819 de Telfair Museums, convertida en museo de arte en Telfair Square, abre a diario (mar–sáb 10 a. m.–5 p. m., dom–lun 12–5 p. m.); menores de 12 gratis."
+  },
+  {
+   "name": "Forsyth Park",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Historic District",
+   "lat": 32.067,
+   "lon": -81.096,
+   "price": "Free",
+   "blurb": "Savannah's 30-acre park with its famous fountain, oak-lined paths and playgrounds, free and open daily.",
+   "blurbEs": "El parque de 30 acres de Savannah con su famosa fuente, senderos bordeados de robles y áreas de juego, gratis y abierto todos los días."
+  },
+  {
+   "name": "Plant Riverside District",
+   "kind": "always",
+   "cuisine": "",
+   "area": "River Street",
+   "lat": 32.0835,
+   "lon": -81.0954,
+   "price": "Free",
+   "blurb": "Riverfront entertainment district on River Street with shops, restaurants and free live music; its Christmas Market runs daily 11 a.m.–9 p.m. through Jan. 3.",
+   "blurbEs": "Distrito de entretenimiento junto al río en River Street con tiendas, restaurantes y música en vivo gratis; su Christmas Market abre a diario de 11 a. m. a 9 p. m. hasta el 3 de enero."
+  }
+ ]
+}

@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:cincinnati-cirque-twas-the-night-before-fri-0@weekendscout.app
-DTSTAMP:20261207T101054Z
+DTSTAMP:20261207T101319Z
 DTSTART:20261212T003000Z
 DTEND:20261212T023000Z
 SUMMARY:Cirque du Soleil: 'Twas the Night Before...
@@ -23,7 +23,7 @@ URL:https://weekendscout.app/e/cincinnati/cirque-twas-the-night-before/
 END:VEVENT
 BEGIN:VEVENT
 UID:cincinnati-cirque-twas-the-night-before-sat-0@weekendscout.app
-DTSTAMP:20261207T101054Z
+DTSTAMP:20261207T101319Z
 DTSTART:20261212T180000Z
 DTEND:20261212T200000Z
 SUMMARY:Cirque du Soleil: 'Twas the Night Before...
@@ -37,7 +37,7 @@ URL:https://weekendscout.app/e/cincinnati/cirque-twas-the-night-before/
 END:VEVENT
 BEGIN:VEVENT
 UID:cincinnati-cirque-twas-the-night-before-sat-1@weekendscout.app
-DTSTAMP:20261207T101054Z
+DTSTAMP:20261207T101319Z
 DTSTART:20261212T210000Z
 DTEND:20261212T230000Z
 SUMMARY:Cirque du Soleil: 'Twas the Night Before...
@@ -51,7 +51,7 @@ URL:https://weekendscout.app/e/cincinnati/cirque-twas-the-night-before/
 END:VEVENT
 BEGIN:VEVENT
 UID:cincinnati-cirque-twas-the-night-before-sat-2@weekendscout.app
-DTSTAMP:20261207T101054Z
+DTSTAMP:20261207T101319Z
 DTSTART:20261213T003000Z
 DTEND:20261213T023000Z
 SUMMARY:Cirque du Soleil: 'Twas the Night Before...
@@ -65,7 +65,7 @@ URL:https://weekendscout.app/e/cincinnati/cirque-twas-the-night-before/
 END:VEVENT
 BEGIN:VEVENT
 UID:cincinnati-cirque-twas-the-night-before-sun-0@weekendscout.app
-DTSTAMP:20261207T101054Z
+DTSTAMP:20261207T101319Z
 DTSTART:20261213T170000Z
 DTEND:20261213T190000Z
 SUMMARY:Cirque du Soleil: 'Twas the Night Before...
@@ -79,7 +79,7 @@ URL:https://weekendscout.app/e/cincinnati/cirque-twas-the-night-before/
 END:VEVENT
 BEGIN:VEVENT
 UID:cincinnati-cirque-twas-the-night-before-sun-1@weekendscout.app
-DTSTAMP:20261207T101054Z
+DTSTAMP:20261207T101319Z
 DTSTART:20261213T200000Z
 DTEND:20261213T220000Z
 SUMMARY:Cirque du Soleil: 'Twas the Night Before...
@@ -93,7 +93,7 @@ URL:https://weekendscout.app/e/cincinnati/cirque-twas-the-night-before/
 END:VEVENT
 BEGIN:VEVENT
 UID:cincinnati-cirque-twas-the-night-before-sun-2@weekendscout.app
-DTSTAMP:20261207T101054Z
+DTSTAMP:20261207T101319Z
 DTSTART:20261213T230000Z
 DTEND:20261214T010000Z
 SUMMARY:Cirque du Soleil: 'Twas the Night Before...
@@ -107,7 +107,7 @@ URL:https://weekendscout.app/e/cincinnati/cirque-twas-the-night-before/
 END:VEVENT
 BEGIN:VEVENT
 UID:cincinnati-cincinnati-pops-holiday-pops-2026-fri-0@weekendscout.app
-DTSTAMP:20261207T101054Z
+DTSTAMP:20261207T101319Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 TRANSP:TRANSPARENT
@@ -121,7 +121,7 @@ URL:https://weekendscout.app/e/cincinnati/cincinnati-pops-holiday-pops-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:cincinnati-cincinnati-pops-holiday-pops-2026-sat-0@weekendscout.app
-DTSTAMP:20261207T101054Z
+DTSTAMP:20261207T101319Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
@@ -135,7 +135,7 @@ URL:https://weekendscout.app/e/cincinnati/cincinnati-pops-holiday-pops-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:cincinnati-cincinnati-pops-holiday-pops-2026-sun-0@weekendscout.app
-DTSTAMP:20261207T101054Z
+DTSTAMP:20261207T101319Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT
@@ -149,7 +149,7 @@ URL:https://weekendscout.app/e/cincinnati/cincinnati-pops-holiday-pops-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:cincinnati-pnc-festival-of-lights-fri-0@weekendscout.app
-DTSTAMP:20261207T101054Z
+DTSTAMP:20261207T101319Z
 DTSTART:20261211T210000Z
 DTEND:20261212T030000Z
 SUMMARY:PNC Festival of Lights
@@ -164,7 +164,7 @@ URL:https://weekendscout.app/e/cincinnati/pnc-festival-of-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:cincinnati-pnc-festival-of-lights-sat-0@weekendscout.app
-DTSTAMP:20261207T101054Z
+DTSTAMP:20261207T101319Z
 DTSTART:20261212T210000Z
 DTEND:20261213T030000Z
 SUMMARY:PNC Festival of Lights
@@ -179,7 +179,7 @@ URL:https://weekendscout.app/e/cincinnati/pnc-festival-of-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:cincinnati-pnc-festival-of-lights-sun-0@weekendscout.app
-DTSTAMP:20261207T101054Z
+DTSTAMP:20261207T101319Z
 DTSTART:20261213T210000Z
 DTEND:20261214T020000Z
 SUMMARY:PNC Festival of Lights
@@ -194,7 +194,7 @@ URL:https://weekendscout.app/e/cincinnati/pnc-festival-of-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:cincinnati-cincinnati-christkindlmarkt-fri-0@weekendscout.app
-DTSTAMP:20261207T101054Z
+DTSTAMP:20261207T101319Z
 DTSTART:20261211T220000Z
 DTEND:20261212T020000Z
 SUMMARY:Cincinnati Christkindlmarkt
@@ -208,7 +208,7 @@ URL:https://weekendscout.app/e/cincinnati/cincinnati-christkindlmarkt/
 END:VEVENT
 BEGIN:VEVENT
 UID:cincinnati-cincinnati-christkindlmarkt-sat-0@weekendscout.app
-DTSTAMP:20261207T101054Z
+DTSTAMP:20261207T101319Z
 DTSTART:20261212T200000Z
 DTEND:20261213T020000Z
 SUMMARY:Cincinnati Christkindlmarkt
@@ -222,7 +222,7 @@ URL:https://weekendscout.app/e/cincinnati/cincinnati-christkindlmarkt/
 END:VEVENT
 BEGIN:VEVENT
 UID:cincinnati-cincinnati-christkindlmarkt-sun-0@weekendscout.app
-DTSTAMP:20261207T101054Z
+DTSTAMP:20261207T101319Z
 DTSTART:20261213T170000Z
 DTEND:20261213T210000Z
 SUMMARY:Cincinnati Christkindlmarkt
@@ -236,7 +236,7 @@ URL:https://weekendscout.app/e/cincinnati/cincinnati-christkindlmarkt/
 END:VEVENT
 BEGIN:VEVENT
 UID:cincinnati-cyclones-vs-indy-fuel-dec-11-fri-0@weekendscout.app
-DTSTAMP:20261207T101054Z
+DTSTAMP:20261207T101319Z
 DTSTART:20261212T000500Z
 DTEND:20261212T020500Z
 SUMMARY:Cincinnati Cyclones vs. Indy Fuel
@@ -248,7 +248,7 @@ URL:https://weekendscout.app/e/cincinnati/cyclones-vs-indy-fuel-dec-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:cincinnati-cyclones-elf-matinee-sat-0@weekendscout.app
-DTSTAMP:20261207T101054Z
+DTSTAMP:20261207T101319Z
 DTSTART:20261212T210500Z
 DTEND:20261212T230500Z
 SUMMARY:Cincinnati Cyclones vs. Kalamazoo Wings (Elf Matinee)
@@ -261,7 +261,7 @@ URL:https://weekendscout.app/e/cincinnati/cyclones-elf-matinee/
 END:VEVENT
 BEGIN:VEVENT
 UID:cincinnati-bengals-vs-chiefs-2026-sun-0@weekendscout.app
-DTSTAMP:20261207T101054Z
+DTSTAMP:20261207T101319Z
 DTSTART:20261213T212500Z
 DTEND:20261213T232500Z
 SUMMARY:Cincinnati Bengals vs. Kansas City Chiefs
@@ -274,7 +274,7 @@ URL:https://weekendscout.app/e/cincinnati/bengals-vs-chiefs-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:cincinnati-uc-health-ice-rink-elm-street-plaza-fri-0@weekendscout.app
-DTSTAMP:20261207T101054Z
+DTSTAMP:20261207T101319Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 TRANSP:TRANSPARENT
@@ -288,7 +288,7 @@ URL:https://weekendscout.app/e/cincinnati/uc-health-ice-rink-elm-street-plaza/
 END:VEVENT
 BEGIN:VEVENT
 UID:cincinnati-uc-health-ice-rink-elm-street-plaza-sat-0@weekendscout.app
-DTSTAMP:20261207T101054Z
+DTSTAMP:20261207T101319Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
@@ -302,7 +302,7 @@ URL:https://weekendscout.app/e/cincinnati/uc-health-ice-rink-elm-street-plaza/
 END:VEVENT
 BEGIN:VEVENT
 UID:cincinnati-uc-health-ice-rink-elm-street-plaza-sun-0@weekendscout.app
-DTSTAMP:20261207T101054Z
+DTSTAMP:20261207T101319Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT

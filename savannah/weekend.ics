@@ -8,104 +8,204 @@ X-WR-CALDESC:Hand-checked weekend picks in Savannah, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:savannah-lil-wayne-enmarket-arena-2026-12-05-sat-0@weekendscout.app
-DTSTAMP:20261207T101054Z
-DTSTART:20261206T000000Z
-DTEND:20261206T020000Z
-SUMMARY:Lil Wayne: 20 Years of Carter Classics
+UID:savannah-savannah-lighted-christmas-parade-2026-12-12-sat-0@weekendscout.app
+DTSTAMP:20261207T101320Z
+DTSTART:20261212T223000Z
+DTEND:20261213T003000Z
+SUMMARY:Savannah Lighted Christmas Parade
+LOCATION:Downtown Savannah\, W River St\, Savannah\, GA 31401
+DESCRIPTION:Lighted trolleys\, cars\, dance teams and Santa on his sleigh 
+ roll from Plant Riverside District at 5:30 p.m. Saturday\, along Bay\, Lin
+ coln\, Broughton and Jefferson streets to the East Boat Ramp. Free. Detail
+ s: https://weekendscout.app/e/savannah/savannah-lighted-christmas-parade-2
+ 026-12-12/
+URL:https://weekendscout.app/e/savannah/savannah-lighted-christmas-parade-2026-12-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:savannah-ghost-pirates-vs-icemen-2026-12-13-sun-0@weekendscout.app
+DTSTAMP:20261207T101320Z
+DTSTART:20261213T200000Z
+DTEND:20261213T220000Z
+SUMMARY:Savannah Ghost Pirates vs. Jacksonville Icemen
 LOCATION:Enmarket Arena\, 620 Stiles Ave\, Savannah\, GA
-DESCRIPTION:Lil Wayne's anniversary tour celebrating Tha Carter albums pla
- ys Enmarket Arena on Saturday night. Tickets. Details: https://weekendscou
- t.app/e/savannah/lil-wayne-enmarket-arena-2026-12-05/
-URL:https://weekendscout.app/e/savannah/lil-wayne-enmarket-arena-2026-12-05/
+DESCRIPTION:Sunday-afternoon ECHL hockey at Enmarket Arena\, with a Pirate
+ s Night theme and the team's weekly Publix Family Funday. Check ticket pri
+ ces. Details: https://weekendscout.app/e/savannah/ghost-pirates-vs-icemen-
+ 2026-12-13/
+URL:https://weekendscout.app/e/savannah/ghost-pirates-vs-icemen-2026-12-13/
 END:VEVENT
 BEGIN:VEVENT
-UID:savannah-ghost-pirates-vs-swamp-rabbits-2026-12-06-sun-0@weekendscout.app
-DTSTAMP:20261207T101054Z
-DTSTART:20261206T200000Z
-DTEND:20261206T220000Z
-SUMMARY:Savannah Ghost Pirates vs. Greenville Swamp Rabbits
-LOCATION:Enmarket Arena\, 620 Stiles Ave\, Savannah\, GA
-DESCRIPTION:Sunday afternoon ECHL hockey at Enmarket Arena\, billed as a P
- ublix Family Funday. The game was moved from Saturday night. Check ticket 
- prices. Details: https://weekendscout.app/e/savannah/ghost-pirates-vs-swam
- p-rabbits-2026-12-06/
-URL:https://weekendscout.app/e/savannah/ghost-pirates-vs-swamp-rabbits-2026-12-06/
+UID:savannah-1950-holiday-radio-show-tybee-2026-12-11-fri-0@weekendscout.app
+DTSTAMP:20261207T101320Z
+DTSTART:20261212T003000Z
+DTEND:20261212T023000Z
+SUMMARY:The 1950 Holiday Radio Show
+LOCATION:Tybee Post Theater\, 10 Van Horne Ave\, Tybee Island\, GA 31328
+DESCRIPTION:A live holiday radio-show revival with the sounds of 1950 at t
+ he historic Tybee Post Theater: Friday at 7:30 p.m.\, plus 2 p.m. matinees
+  Saturday and Sunday. Tickets. Details: https://weekendscout.app/e/savanna
+ h/1950-holiday-radio-show-tybee-2026-12-11/
+URL:https://weekendscout.app/e/savannah/1950-holiday-radio-show-tybee-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
-UID:savannah-savannah-christmas-market-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261207T101054Z
-DTSTART:20261204T160000Z
-DTEND:20261205T020000Z
+UID:savannah-1950-holiday-radio-show-tybee-2026-12-11-sat-0@weekendscout.app
+DTSTAMP:20261207T101320Z
+DTSTART:20261212T190000Z
+DTEND:20261212T210000Z
+SUMMARY:The 1950 Holiday Radio Show
+LOCATION:Tybee Post Theater\, 10 Van Horne Ave\, Tybee Island\, GA 31328
+DESCRIPTION:A live holiday radio-show revival with the sounds of 1950 at t
+ he historic Tybee Post Theater: Friday at 7:30 p.m.\, plus 2 p.m. matinees
+  Saturday and Sunday. Tickets. Details: https://weekendscout.app/e/savanna
+ h/1950-holiday-radio-show-tybee-2026-12-11/
+URL:https://weekendscout.app/e/savannah/1950-holiday-radio-show-tybee-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:savannah-1950-holiday-radio-show-tybee-2026-12-11-sun-0@weekendscout.app
+DTSTAMP:20261207T101320Z
+DTSTART:20261213T190000Z
+DTEND:20261213T210000Z
+SUMMARY:The 1950 Holiday Radio Show
+LOCATION:Tybee Post Theater\, 10 Van Horne Ave\, Tybee Island\, GA 31328
+DESCRIPTION:A live holiday radio-show revival with the sounds of 1950 at t
+ he historic Tybee Post Theater: Friday at 7:30 p.m.\, plus 2 p.m. matinees
+  Saturday and Sunday. Tickets. Details: https://weekendscout.app/e/savanna
+ h/1950-holiday-radio-show-tybee-2026-12-11/
+URL:https://weekendscout.app/e/savannah/1950-holiday-radio-show-tybee-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:savannah-scad-holiday-spectacular-2026-12-11-fri-0@weekendscout.app
+DTSTAMP:20261207T101320Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+TRANSP:TRANSPARENT
+SUMMARY:SCAD Holiday Spectacular
+LOCATION:Lucas Theatre for the Arts\, 32 Abercorn St\, Savannah\, GA 31401
+DESCRIPTION:SCAD's annual holiday song-and-dance show plays the Lucas Thea
+ tre this weekend. It has sold out weeks ahead in recent years\, so check a
+ vailability first. Tickets. Details: https://weekendscout.app/e/savannah/s
+ cad-holiday-spectacular-2026-12-11/
+URL:https://weekendscout.app/e/savannah/scad-holiday-spectacular-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:savannah-scad-holiday-spectacular-2026-12-11-sat-0@weekendscout.app
+DTSTAMP:20261207T101320Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+TRANSP:TRANSPARENT
+SUMMARY:SCAD Holiday Spectacular
+LOCATION:Lucas Theatre for the Arts\, 32 Abercorn St\, Savannah\, GA 31401
+DESCRIPTION:SCAD's annual holiday song-and-dance show plays the Lucas Thea
+ tre this weekend. It has sold out weeks ahead in recent years\, so check a
+ vailability first. Tickets. Details: https://weekendscout.app/e/savannah/s
+ cad-holiday-spectacular-2026-12-11/
+URL:https://weekendscout.app/e/savannah/scad-holiday-spectacular-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:savannah-scad-holiday-spectacular-2026-12-11-sun-0@weekendscout.app
+DTSTAMP:20261207T101320Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+TRANSP:TRANSPARENT
+SUMMARY:SCAD Holiday Spectacular
+LOCATION:Lucas Theatre for the Arts\, 32 Abercorn St\, Savannah\, GA 31401
+DESCRIPTION:SCAD's annual holiday song-and-dance show plays the Lucas Thea
+ tre this weekend. It has sold out weeks ahead in recent years\, so check a
+ vailability first. Tickets. Details: https://weekendscout.app/e/savannah/s
+ cad-holiday-spectacular-2026-12-11/
+URL:https://weekendscout.app/e/savannah/scad-holiday-spectacular-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:savannah-christmas-tradition-savannah-theatre-2026-12-11-fri-0@weekendscout.app
+DTSTAMP:20261207T101320Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+TRANSP:TRANSPARENT
+SUMMARY:Christmas Tradition
+LOCATION:Savannah Theatre\, 222 Bull St\, Savannah\, GA 31401
+DESCRIPTION:The Savannah Theatre's high-energy\, two-hour holiday music re
+ vue on Chippewa Square\, running through December 26. Tickets. Details: ht
+ tps://weekendscout.app/e/savannah/christmas-tradition-savannah-theatre-202
+ 6-12-11/
+URL:https://weekendscout.app/e/savannah/christmas-tradition-savannah-theatre-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:savannah-christmas-tradition-savannah-theatre-2026-12-11-sat-0@weekendscout.app
+DTSTAMP:20261207T101320Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+TRANSP:TRANSPARENT
+SUMMARY:Christmas Tradition
+LOCATION:Savannah Theatre\, 222 Bull St\, Savannah\, GA 31401
+DESCRIPTION:The Savannah Theatre's high-energy\, two-hour holiday music re
+ vue on Chippewa Square\, running through December 26. Tickets. Details: ht
+ tps://weekendscout.app/e/savannah/christmas-tradition-savannah-theatre-202
+ 6-12-11/
+URL:https://weekendscout.app/e/savannah/christmas-tradition-savannah-theatre-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:savannah-christmas-tradition-savannah-theatre-2026-12-11-sun-0@weekendscout.app
+DTSTAMP:20261207T101320Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+TRANSP:TRANSPARENT
+SUMMARY:Christmas Tradition
+LOCATION:Savannah Theatre\, 222 Bull St\, Savannah\, GA 31401
+DESCRIPTION:The Savannah Theatre's high-energy\, two-hour holiday music re
+ vue on Chippewa Square\, running through December 26. Tickets. Details: ht
+ tps://weekendscout.app/e/savannah/christmas-tradition-savannah-theatre-202
+ 6-12-11/
+URL:https://weekendscout.app/e/savannah/christmas-tradition-savannah-theatre-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:savannah-savannah-christmas-market-2026-12-11-fri-0@weekendscout.app
+DTSTAMP:20261207T101320Z
+DTSTART:20261211T160000Z
+DTEND:20261212T020000Z
 SUMMARY:Savannah Christmas Market
 LOCATION:Plant Riverside District\, 400 W River St\, Savannah\, GA 31401
 DESCRIPTION:A free European-style holiday market on the riverfront at Plan
  t Riverside District\, open daily 11 a.m. to 9 p.m. through January 3. Fre
  e. Details: https://weekendscout.app/e/savannah/savannah-christmas-market-
- 2026-12/
-URL:https://weekendscout.app/e/savannah/savannah-christmas-market-2026-12/
+ 2026-12-11/
+URL:https://weekendscout.app/e/savannah/savannah-christmas-market-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
-UID:savannah-savannah-christmas-market-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261207T101054Z
-DTSTART:20261205T160000Z
-DTEND:20261206T020000Z
+UID:savannah-savannah-christmas-market-2026-12-11-sat-0@weekendscout.app
+DTSTAMP:20261207T101320Z
+DTSTART:20261212T160000Z
+DTEND:20261213T020000Z
 SUMMARY:Savannah Christmas Market
 LOCATION:Plant Riverside District\, 400 W River St\, Savannah\, GA 31401
 DESCRIPTION:A free European-style holiday market on the riverfront at Plan
  t Riverside District\, open daily 11 a.m. to 9 p.m. through January 3. Fre
  e. Details: https://weekendscout.app/e/savannah/savannah-christmas-market-
- 2026-12/
-URL:https://weekendscout.app/e/savannah/savannah-christmas-market-2026-12/
+ 2026-12-11/
+URL:https://weekendscout.app/e/savannah/savannah-christmas-market-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
-UID:savannah-savannah-christmas-market-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261207T101054Z
-DTSTART:20261206T160000Z
-DTEND:20261207T020000Z
+UID:savannah-savannah-christmas-market-2026-12-11-sun-0@weekendscout.app
+DTSTAMP:20261207T101320Z
+DTSTART:20261213T160000Z
+DTEND:20261214T020000Z
 SUMMARY:Savannah Christmas Market
 LOCATION:Plant Riverside District\, 400 W River St\, Savannah\, GA 31401
 DESCRIPTION:A free European-style holiday market on the riverfront at Plan
  t Riverside District\, open daily 11 a.m. to 9 p.m. through January 3. Fre
  e. Details: https://weekendscout.app/e/savannah/savannah-christmas-market-
- 2026-12/
-URL:https://weekendscout.app/e/savannah/savannah-christmas-market-2026-12/
+ 2026-12-11/
+URL:https://weekendscout.app/e/savannah/savannah-christmas-market-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
-UID:savannah-forsyth-farmers-market-2026-12-05-sat-0@weekendscout.app
-DTSTAMP:20261207T101054Z
-DTSTART:20261205T140000Z
-DTEND:20261205T180000Z
+UID:savannah-forsyth-farmers-market-2026-12-12-sat-0@weekendscout.app
+DTSTAMP:20261207T101320Z
+DTSTART:20261212T140000Z
+DTEND:20261212T180000Z
 SUMMARY:Forsyth Farmers' Market
 LOCATION:Forsyth Park\, Gaston St & Whitaker St\, Savannah\, GA 31401
 DESCRIPTION:Local farmers and food vendors set up in Forsyth Park every Sa
  turday morning from 9 a.m. to 1 p.m. Free. Details: https://weekendscout.a
- pp/e/savannah/forsyth-farmers-market-2026-12-05/
-URL:https://weekendscout.app/e/savannah/forsyth-farmers-market-2026-12-05/
-END:VEVENT
-BEGIN:VEVENT
-UID:savannah-savannah-philharmonic-holiday-pops-2026-12-06-sun-0@weekendscout.app
-DTSTAMP:20261207T101054Z
-DTSTART:20261206T200000Z
-DTEND:20261206T220000Z
-SUMMARY:Holiday Pops! — Savannah Philharmonic
-LOCATION:Lucas Theatre for the Arts\, 32 Abercorn St\, Savannah\, GA 31401
-DESCRIPTION:The Savannah Philharmonic's holiday concert at the Lucas Theat
- re. Saturday night is sold out\, but tickets remain for the Sunday 3 p.m. 
- matinee. Tickets. Details: https://weekendscout.app/e/savannah/savannah-ph
- ilharmonic-holiday-pops-2026-12-06/
-URL:https://weekendscout.app/e/savannah/savannah-philharmonic-holiday-pops-2026-12-06/
-END:VEVENT
-BEGIN:VEVENT
-UID:savannah-big-awesome-improv-comedy-2026-12-05-sat-0@weekendscout.app
-DTSTAMP:20261207T101054Z
-DTSTART:20261206T013000Z
-DTEND:20261206T030000Z
-SUMMARY:Big Awesome Improv Comedy
-LOCATION:Front Porch Improv\, 210 W Victory Dr\, Savannah\, GA 31405
-DESCRIPTION:Savannah's weekly Saturday-night improv show\, about 90 minute
- s. The price includes fees\, with $19.20 student tickets. $22.35. Details:
-  https://weekendscout.app/e/savannah/big-awesome-improv-comedy-2026-12-05/
-URL:https://weekendscout.app/e/savannah/big-awesome-improv-comedy-2026-12-05/
+ pp/e/savannah/forsyth-farmers-market-2026-12-12/
+URL:https://weekendscout.app/e/savannah/forsyth-farmers-market-2026-12-12/
 END:VEVENT
 END:VCALENDAR

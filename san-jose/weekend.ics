@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:san-jose-christmas-in-the-park-fri-0@weekendscout.app
-DTSTAMP:20261207T101054Z
+DTSTAMP:20261207T101319Z
 DTSTART:20261211T200000Z
 DTEND:20261212T060000Z
 SUMMARY:Christmas in the Park
@@ -22,7 +22,7 @@ URL:https://weekendscout.app/e/san-jose/christmas-in-the-park/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-jose-christmas-in-the-park-sat-0@weekendscout.app
-DTSTAMP:20261207T101054Z
+DTSTAMP:20261207T101319Z
 DTSTART:20261212T200000Z
 DTEND:20261213T060000Z
 SUMMARY:Christmas in the Park
@@ -35,7 +35,7 @@ URL:https://weekendscout.app/e/san-jose/christmas-in-the-park/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-jose-christmas-in-the-park-sun-0@weekendscout.app
-DTSTAMP:20261207T101054Z
+DTSTAMP:20261207T101319Z
 DTSTART:20261213T200000Z
 DTEND:20261214T060000Z
 SUMMARY:Christmas in the Park
@@ -48,7 +48,7 @@ URL:https://weekendscout.app/e/san-jose/christmas-in-the-park/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-jose-san-jose-holiday-lights-fri-0@weekendscout.app
-DTSTAMP:20261207T101054Z
+DTSTAMP:20261207T101319Z
 DTSTART:20261212T003000Z
 DTEND:20261212T063000Z
 SUMMARY:San Jose Holiday Lights
@@ -60,7 +60,7 @@ URL:https://weekendscout.app/e/san-jose/san-jose-holiday-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-jose-san-jose-holiday-lights-sat-0@weekendscout.app
-DTSTAMP:20261207T101054Z
+DTSTAMP:20261207T101319Z
 DTSTART:20261213T003000Z
 DTEND:20261213T063000Z
 SUMMARY:San Jose Holiday Lights
@@ -72,7 +72,7 @@ URL:https://weekendscout.app/e/san-jose/san-jose-holiday-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-jose-san-jose-holiday-lights-sun-0@weekendscout.app
-DTSTAMP:20261207T101054Z
+DTSTAMP:20261207T101319Z
 DTSTART:20261214T003000Z
 DTEND:20261214T063000Z
 SUMMARY:San Jose Holiday Lights
@@ -84,7 +84,7 @@ URL:https://weekendscout.app/e/san-jose/san-jose-holiday-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-jose-winter-wonder-market-2026-sat-0@weekendscout.app
-DTSTAMP:20261207T101054Z
+DTSTAMP:20261207T101319Z
 DTSTART:20261212T190000Z
 DTEND:20261213T020000Z
 SUMMARY:Winter Wonder Market
@@ -97,7 +97,7 @@ URL:https://weekendscout.app/e/san-jose/winter-wonder-market-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-jose-winter-wonder-market-2026-sun-0@weekendscout.app
-DTSTAMP:20261207T101054Z
+DTSTAMP:20261207T101319Z
 DTSTART:20261213T190000Z
 DTEND:20261214T020000Z
 SUMMARY:Winter Wonder Market
@@ -110,7 +110,7 @@ URL:https://weekendscout.app/e/san-jose/winter-wonder-market-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-jose-symphony-san-jose-holiday-spectacular-sat-0@weekendscout.app
-DTSTAMP:20261207T101054Z
+DTSTAMP:20261207T101319Z
 DTSTART:20261212T223000Z
 DTEND:20261213T003000Z
 SUMMARY:Holiday Spectacular (Symphony San Jose)
@@ -122,7 +122,7 @@ URL:https://weekendscout.app/e/san-jose/symphony-san-jose-holiday-spectacular/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-jose-symphony-san-jose-holiday-spectacular-sat-1@weekendscout.app
-DTSTAMP:20261207T101054Z
+DTSTAMP:20261207T101319Z
 DTSTART:20261213T033000Z
 DTEND:20261213T053000Z
 SUMMARY:Holiday Spectacular (Symphony San Jose)
@@ -134,7 +134,7 @@ URL:https://weekendscout.app/e/san-jose/symphony-san-jose-holiday-spectacular/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-jose-symphony-san-jose-holiday-spectacular-sun-0@weekendscout.app
-DTSTAMP:20261207T101054Z
+DTSTAMP:20261207T101319Z
 DTSTART:20261213T223000Z
 DTEND:20261214T003000Z
 SUMMARY:Holiday Spectacular (Symphony San Jose)
@@ -146,7 +146,7 @@ URL:https://weekendscout.app/e/san-jose/symphony-san-jose-holiday-spectacular/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-jose-glenn-miller-orchestra-christmas-mood-fri-0@weekendscout.app
-DTSTAMP:20261207T101054Z
+DTSTAMP:20261207T101319Z
 DTSTART:20261212T030000Z
 DTEND:20261212T050000Z
 SUMMARY:In the Christmas Mood with the Glenn Miller Orchestra
@@ -158,7 +158,7 @@ URL:https://weekendscout.app/e/san-jose/glenn-miller-orchestra-christmas-mood/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-jose-original-san-jose-nutcracker-sat-0@weekendscout.app
-DTSTAMP:20261207T101054Z
+DTSTAMP:20261207T101319Z
 DTSTART:20261212T220000Z
 DTEND:20261213T000000Z
 SUMMARY:The Original San Jose Nutcracker
@@ -171,7 +171,7 @@ URL:https://weekendscout.app/e/san-jose/original-san-jose-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-jose-original-san-jose-nutcracker-sat-1@weekendscout.app
-DTSTAMP:20261207T101054Z
+DTSTAMP:20261207T101319Z
 DTSTART:20261213T033000Z
 DTEND:20261213T053000Z
 SUMMARY:The Original San Jose Nutcracker
@@ -184,7 +184,7 @@ URL:https://weekendscout.app/e/san-jose/original-san-jose-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-jose-original-san-jose-nutcracker-sun-0@weekendscout.app
-DTSTAMP:20261207T101054Z
+DTSTAMP:20261207T101319Z
 DTSTART:20261213T210000Z
 DTEND:20261213T230000Z
 SUMMARY:The Original San Jose Nutcracker
@@ -197,7 +197,7 @@ URL:https://weekendscout.app/e/san-jose/original-san-jose-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-jose-original-san-jose-nutcracker-sun-1@weekendscout.app
-DTSTAMP:20261207T101054Z
+DTSTAMP:20261207T101319Z
 DTSTART:20261214T020000Z
 DTEND:20261214T040000Z
 SUMMARY:The Original San Jose Nutcracker
@@ -210,7 +210,7 @@ URL:https://weekendscout.app/e/san-jose/original-san-jose-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-jose-sharks-vs-kings-fri-0@weekendscout.app
-DTSTAMP:20261207T101054Z
+DTSTAMP:20261207T101319Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 TRANSP:TRANSPARENT
@@ -223,7 +223,7 @@ URL:https://weekendscout.app/e/san-jose/sharks-vs-kings/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-jose-49ers-vs-rams-sun-0@weekendscout.app
-DTSTAMP:20261207T101054Z
+DTSTAMP:20261207T101319Z
 DTSTART:20261213T212500Z
 DTEND:20261213T232500Z
 SUMMARY:49ers vs. Los Angeles Rams
@@ -236,7 +236,7 @@ URL:https://weekendscout.app/e/san-jose/49ers-vs-rams/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-jose-zoltan-kaszas-san-jose-improv-fri-0@weekendscout.app
-DTSTAMP:20261207T101054Z
+DTSTAMP:20261207T101319Z
 DTSTART:20261212T031500Z
 DTEND:20261212T051500Z
 SUMMARY:Zoltan Kaszas: Worldwide(ish) Tour
@@ -248,7 +248,7 @@ URL:https://weekendscout.app/e/san-jose/zoltan-kaszas-san-jose-improv/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-jose-zoltan-kaszas-san-jose-improv-fri-1@weekendscout.app
-DTSTAMP:20261207T101054Z
+DTSTAMP:20261207T101319Z
 DTSTART:20261212T053000Z
 DTEND:20261212T073000Z
 SUMMARY:Zoltan Kaszas: Worldwide(ish) Tour
@@ -260,7 +260,7 @@ URL:https://weekendscout.app/e/san-jose/zoltan-kaszas-san-jose-improv/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-jose-zoltan-kaszas-san-jose-improv-sat-0@weekendscout.app
-DTSTAMP:20261207T101054Z
+DTSTAMP:20261207T101319Z
 DTSTART:20261213T030000Z
 DTEND:20261213T050000Z
 SUMMARY:Zoltan Kaszas: Worldwide(ish) Tour
@@ -272,7 +272,7 @@ URL:https://weekendscout.app/e/san-jose/zoltan-kaszas-san-jose-improv/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-jose-zoltan-kaszas-san-jose-improv-sat-1@weekendscout.app
-DTSTAMP:20261207T101054Z
+DTSTAMP:20261207T101319Z
 DTSTART:20261213T053000Z
 DTEND:20261213T073000Z
 SUMMARY:Zoltan Kaszas: Worldwide(ish) Tour
@@ -284,7 +284,7 @@ URL:https://weekendscout.app/e/san-jose/zoltan-kaszas-san-jose-improv/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-jose-sj-metropolitan-band-tis-the-season-sun-0@weekendscout.app
-DTSTAMP:20261207T101054Z
+DTSTAMP:20261207T101319Z
 DTSTART:20261213T230000Z
 DTEND:20261214T010000Z
 SUMMARY:San Jose Metropolitan Band presents 'Tis the Season

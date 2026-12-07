@@ -1,0 +1,126 @@
+{
+ "city": "portland-me",
+ "updated": "2026-12-07",
+ "source": "Restaurants and bars from OpenTable listings (Portland, ME, reviews through Nov 2026), Duckfat's site, Visit Portland and maine.com; attractions from official venue sites",
+ "spots": [
+  {
+   "name": "Fore Street",
+   "kind": "dinner",
+   "cuisine": "Wood-fired New American",
+   "area": "Old Port",
+   "lat": 43.6580134,
+   "lon": -70.2509103
+  },
+  {
+   "name": "Street and Co.",
+   "kind": "dinner",
+   "cuisine": "Seafood & Mediterranean",
+   "area": "Old Port",
+   "lat": 43.6558854,
+   "lon": -70.2540423
+  },
+  {
+   "name": "Scales",
+   "kind": "dinner",
+   "cuisine": "Seafood",
+   "area": "Commercial Street waterfront",
+   "lat": 43.6567888,
+   "lon": -70.2496764
+  },
+  {
+   "name": "Solo Italiano",
+   "kind": "dinner",
+   "cuisine": "Italian",
+   "area": "Commercial Street waterfront",
+   "lat": 43.656472,
+   "lon": -70.2510029
+  },
+  {
+   "name": "Duckfat",
+   "kind": "lunch",
+   "cuisine": "Belgian fries & panini",
+   "area": "Old Port",
+   "lat": 43.6602327,
+   "lon": -70.2503604
+  },
+  {
+   "name": "Gilbert's Chowder House",
+   "kind": "lunch",
+   "cuisine": "Chowder & seafood (kids' menu)",
+   "area": "Commercial Street waterfront",
+   "lat": 43.6568441,
+   "lon": -70.2505061
+  },
+  {
+   "name": "Hunt & Alpine",
+   "kind": "drinks",
+   "cuisine": "Cocktail bar",
+   "area": "Old Port",
+   "lat": 43.65803,
+   "lon": -70.25447
+  },
+  {
+   "name": "Ironside Whiskey Bar",
+   "kind": "drinks",
+   "cuisine": "Whiskey & cocktail bar",
+   "area": "Old Port",
+   "lat": 43.657057,
+   "lon": -70.2527453
+  },
+  {
+   "name": "Portland Museum of Art",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Congress Square",
+   "lat": 43.65389,
+   "lon": -70.26259,
+   "price": "Tickets",
+   "blurb": "Maine's largest art museum; free for 21 and under, and free to all Fridays 4–8 p.m.",
+   "blurbEs": "El museo de arte más grande de Maine; gratis para menores de 22 años y para todos los viernes de 4 a 8 p. m."
+  },
+  {
+   "name": "Victoria Mansion",
+   "kind": "always",
+   "cuisine": "",
+   "area": "West End",
+   "lat": 43.6515,
+   "lon": -70.2607,
+   "price": "Tickets",
+   "blurb": "Lavish 1860 Italianate mansion, decorated for the holidays through Jan. 3",
+   "blurbEs": "Lujosa mansión italianizante de 1860, decorada para las fiestas hasta el 3 de enero"
+  },
+  {
+   "name": "Children's Museum & Theatre of Maine",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Thompson's Point",
+   "lat": 43.6508,
+   "lon": -70.2908,
+   "price": "Tickets",
+   "blurb": "Three floors of hands-on play plus a children's theatre; closed Tuesdays",
+   "blurbEs": "Tres pisos de juego interactivo y un teatro infantil; cerrado los martes"
+  },
+  {
+   "name": "Fort Williams Park & Portland Head Light",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Cape Elizabeth",
+   "lat": 43.6229836,
+   "lon": -70.2082956,
+   "price": "Free",
+   "blurb": "Maine's oldest lighthouse and oceanfront trails, open sunrise to sunset year-round; paid parking",
+   "blurbEs": "El faro más antiguo de Maine y senderos frente al mar, abierto del amanecer al atardecer todo el año; estacionamiento pagado"
+  },
+  {
+   "name": "Eastern Promenade",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Munjoy Hill",
+   "lat": 43.666,
+   "lon": -70.242,
+   "price": "Free",
+   "blurb": "Hilltop park with harbor and Casco Bay island views and a waterfront trail",
+   "blurbEs": "Parque en la colina con vistas al puerto y a las islas de Casco Bay, y un sendero junto al agua"
+  }
+ ]
+}
