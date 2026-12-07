@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:indianapolis-iso-yuletide-celebration-fri-0@weekendscout.app
-DTSTAMP:20261207T094512Z
+DTSTAMP:20261207T101054Z
 DTSTART:20261211T190000Z
 DTEND:20261211T210000Z
 SUMMARY:AES Indiana Yuletide Celebration
@@ -24,7 +24,7 @@ URL:https://weekendscout.app/e/indianapolis/iso-yuletide-celebration/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-iso-yuletide-celebration-fri-1@weekendscout.app
-DTSTAMP:20261207T094512Z
+DTSTAMP:20261207T101054Z
 DTSTART:20261212T003000Z
 DTEND:20261212T023000Z
 SUMMARY:AES Indiana Yuletide Celebration
@@ -39,7 +39,7 @@ URL:https://weekendscout.app/e/indianapolis/iso-yuletide-celebration/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-iso-yuletide-celebration-sat-0@weekendscout.app
-DTSTAMP:20261207T094512Z
+DTSTAMP:20261207T101054Z
 DTSTART:20261212T190000Z
 DTEND:20261212T210000Z
 SUMMARY:AES Indiana Yuletide Celebration
@@ -54,7 +54,7 @@ URL:https://weekendscout.app/e/indianapolis/iso-yuletide-celebration/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-iso-yuletide-celebration-sat-1@weekendscout.app
-DTSTAMP:20261207T094512Z
+DTSTAMP:20261207T101054Z
 DTSTART:20261213T000000Z
 DTEND:20261213T020000Z
 SUMMARY:AES Indiana Yuletide Celebration
@@ -69,7 +69,7 @@ URL:https://weekendscout.app/e/indianapolis/iso-yuletide-celebration/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-iso-yuletide-celebration-sun-0@weekendscout.app
-DTSTAMP:20261207T094512Z
+DTSTAMP:20261207T101054Z
 DTSTART:20261213T190000Z
 DTEND:20261213T210000Z
 SUMMARY:AES Indiana Yuletide Celebration
@@ -84,7 +84,7 @@ URL:https://weekendscout.app/e/indianapolis/iso-yuletide-celebration/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-iso-yuletide-celebration-sun-1@weekendscout.app
-DTSTAMP:20261207T094512Z
+DTSTAMP:20261207T101054Z
 DTSTART:20261213T233000Z
 DTEND:20261214T013000Z
 SUMMARY:AES Indiana Yuletide Celebration
@@ -99,7 +99,7 @@ URL:https://weekendscout.app/e/indianapolis/iso-yuletide-celebration/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-irt-christmas-carol-fri-0@weekendscout.app
-DTSTAMP:20261207T094512Z
+DTSTAMP:20261207T101054Z
 DTSTART:20261212T000000Z
 DTEND:20261212T020000Z
 SUMMARY:Charles Dickens' A Christmas Carol
@@ -113,7 +113,7 @@ URL:https://weekendscout.app/e/indianapolis/irt-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-irt-christmas-carol-sat-0@weekendscout.app
-DTSTAMP:20261207T094512Z
+DTSTAMP:20261207T101054Z
 DTSTART:20261212T190000Z
 DTEND:20261212T210000Z
 SUMMARY:Charles Dickens' A Christmas Carol
@@ -127,7 +127,7 @@ URL:https://weekendscout.app/e/indianapolis/irt-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-irt-christmas-carol-sat-1@weekendscout.app
-DTSTAMP:20261207T094512Z
+DTSTAMP:20261207T101054Z
 DTSTART:20261213T000000Z
 DTEND:20261213T020000Z
 SUMMARY:Charles Dickens' A Christmas Carol
@@ -141,7 +141,7 @@ URL:https://weekendscout.app/e/indianapolis/irt-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-irt-christmas-carol-sun-0@weekendscout.app
-DTSTAMP:20261207T094512Z
+DTSTAMP:20261207T101054Z
 DTSTART:20261213T190000Z
 DTEND:20261213T210000Z
 SUMMARY:Charles Dickens' A Christmas Carol
@@ -155,7 +155,7 @@ URL:https://weekendscout.app/e/indianapolis/irt-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-ari-matti-helium-fri-0@weekendscout.app
-DTSTAMP:20261207T094512Z
+DTSTAMP:20261207T101054Z
 DTSTART:20261212T000000Z
 DTEND:20261212T020000Z
 SUMMARY:Ari Matti
@@ -167,7 +167,7 @@ URL:https://weekendscout.app/e/indianapolis/ari-matti-helium/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-ari-matti-helium-fri-1@weekendscout.app
-DTSTAMP:20261207T094512Z
+DTSTAMP:20261207T101054Z
 DTSTART:20261212T021500Z
 DTEND:20261212T041500Z
 SUMMARY:Ari Matti
@@ -179,7 +179,7 @@ URL:https://weekendscout.app/e/indianapolis/ari-matti-helium/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-ari-matti-helium-sat-0@weekendscout.app
-DTSTAMP:20261207T094512Z
+DTSTAMP:20261207T101054Z
 DTSTART:20261213T000000Z
 DTEND:20261213T020000Z
 SUMMARY:Ari Matti
@@ -191,7 +191,7 @@ URL:https://weekendscout.app/e/indianapolis/ari-matti-helium/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-ari-matti-helium-sat-1@weekendscout.app
-DTSTAMP:20261207T094512Z
+DTSTAMP:20261207T101054Z
 DTSTART:20261213T023000Z
 DTEND:20261213T043000Z
 SUMMARY:Ari Matti
@@ -203,7 +203,7 @@ URL:https://weekendscout.app/e/indianapolis/ari-matti-helium/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-ari-matti-helium-sun-0@weekendscout.app
-DTSTAMP:20261207T094512Z
+DTSTAMP:20261207T101054Z
 DTSTART:20261214T000000Z
 DTEND:20261214T020000Z
 SUMMARY:Ari Matti
@@ -215,7 +215,7 @@ URL:https://weekendscout.app/e/indianapolis/ari-matti-helium/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-hyryder-the-vogue-fri-0@weekendscout.app
-DTSTAMP:20261207T094512Z
+DTSTAMP:20261207T101054Z
 DTSTART:20261212T010000Z
 DTEND:20261212T030000Z
 SUMMARY:Hyryder: Grateful Dead Tribute
@@ -227,7 +227,7 @@ URL:https://weekendscout.app/e/indianapolis/hyryder-the-vogue/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-pacers-vs-pistons-sun-0@weekendscout.app
-DTSTAMP:20261207T094512Z
+DTSTAMP:20261207T101054Z
 DTSTART:20261213T220000Z
 DTEND:20261214T000000Z
 SUMMARY:Pacers vs. Detroit Pistons
@@ -240,7 +240,7 @@ URL:https://weekendscout.app/e/indianapolis/pacers-vs-pistons/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-indy-fuel-vs-bison-sat-0@weekendscout.app
-DTSTAMP:20261207T094512Z
+DTSTAMP:20261207T101054Z
 DTSTART:20261213T000000Z
 DTEND:20261213T020000Z
 SUMMARY:Indy Fuel vs. Bloomington Bison (Elf Night)
@@ -252,7 +252,7 @@ URL:https://weekendscout.app/e/indianapolis/indy-fuel-vs-bison/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-christmas-at-the-zoo-fri-0@weekendscout.app
-DTSTAMP:20261207T094512Z
+DTSTAMP:20261207T101054Z
 DTSTART:20261211T220000Z
 DTEND:20261212T000000Z
 SUMMARY:Christmas at the Zoo
@@ -265,7 +265,7 @@ URL:https://weekendscout.app/e/indianapolis/christmas-at-the-zoo/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-christmas-at-the-zoo-sat-0@weekendscout.app
-DTSTAMP:20261207T094512Z
+DTSTAMP:20261207T101054Z
 DTSTART:20261212T220000Z
 DTEND:20261213T000000Z
 SUMMARY:Christmas at the Zoo
@@ -278,7 +278,7 @@ URL:https://weekendscout.app/e/indianapolis/christmas-at-the-zoo/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-christmas-at-the-zoo-sun-0@weekendscout.app
-DTSTAMP:20261207T094512Z
+DTSTAMP:20261207T101054Z
 DTSTART:20261213T220000Z
 DTEND:20261214T000000Z
 SUMMARY:Christmas at the Zoo
@@ -291,7 +291,7 @@ URL:https://weekendscout.app/e/indianapolis/christmas-at-the-zoo/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-jingle-rails-eiteljorg-fri-0@weekendscout.app
-DTSTAMP:20261207T094512Z
+DTSTAMP:20261207T101054Z
 DTSTART:20261211T150000Z
 DTEND:20261211T220000Z
 SUMMARY:Jingle Rails: The Great Western Adventure
@@ -305,7 +305,7 @@ URL:https://weekendscout.app/e/indianapolis/jingle-rails-eiteljorg/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-jingle-rails-eiteljorg-sat-0@weekendscout.app
-DTSTAMP:20261207T094512Z
+DTSTAMP:20261207T101054Z
 DTSTART:20261212T150000Z
 DTEND:20261213T000000Z
 SUMMARY:Jingle Rails: The Great Western Adventure
@@ -319,7 +319,7 @@ URL:https://weekendscout.app/e/indianapolis/jingle-rails-eiteljorg/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-jingle-rails-eiteljorg-sun-0@weekendscout.app
-DTSTAMP:20261207T094512Z
+DTSTAMP:20261207T101054Z
 DTSTART:20261213T170000Z
 DTEND:20261214T000000Z
 SUMMARY:Jingle Rails: The Great Western Adventure
@@ -333,7 +333,7 @@ URL:https://weekendscout.app/e/indianapolis/jingle-rails-eiteljorg/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-winterlights-newfields-fri-0@weekendscout.app
-DTSTAMP:20261207T094512Z
+DTSTAMP:20261207T101054Z
 DTSTART:20261211T220000Z
 DTEND:20261212T000000Z
 SUMMARY:Winterlights
@@ -346,7 +346,7 @@ URL:https://weekendscout.app/e/indianapolis/winterlights-newfields/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-winterlights-newfields-sat-0@weekendscout.app
-DTSTAMP:20261207T094512Z
+DTSTAMP:20261207T101054Z
 DTSTART:20261212T220000Z
 DTEND:20261213T000000Z
 SUMMARY:Winterlights
@@ -359,7 +359,7 @@ URL:https://weekendscout.app/e/indianapolis/winterlights-newfields/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-carmel-christkindlmarkt-fri-0@weekendscout.app
-DTSTAMP:20261207T094512Z
+DTSTAMP:20261207T101054Z
 DTSTART:20261211T170000Z
 DTEND:20261212T020000Z
 SUMMARY:Carmel Christkindlmarkt
@@ -372,7 +372,7 @@ URL:https://weekendscout.app/e/indianapolis/carmel-christkindlmarkt/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-carmel-christkindlmarkt-sat-0@weekendscout.app
-DTSTAMP:20261207T094512Z
+DTSTAMP:20261207T101054Z
 DTSTART:20261212T170000Z
 DTEND:20261213T020000Z
 SUMMARY:Carmel Christkindlmarkt
@@ -385,7 +385,7 @@ URL:https://weekendscout.app/e/indianapolis/carmel-christkindlmarkt/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-carmel-christkindlmarkt-sun-0@weekendscout.app
-DTSTAMP:20261207T094512Z
+DTSTAMP:20261207T101054Z
 DTSTART:20261213T170000Z
 DTEND:20261214T010000Z
 SUMMARY:Carmel Christkindlmarkt
@@ -398,7 +398,7 @@ URL:https://weekendscout.app/e/indianapolis/carmel-christkindlmarkt/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-circle-of-lights-fri-0@weekendscout.app
-DTSTAMP:20261207T094512Z
+DTSTAMP:20261207T101054Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 TRANSP:TRANSPARENT
@@ -412,7 +412,7 @@ URL:https://weekendscout.app/e/indianapolis/circle-of-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-circle-of-lights-sat-0@weekendscout.app
-DTSTAMP:20261207T094512Z
+DTSTAMP:20261207T101054Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
@@ -426,7 +426,7 @@ URL:https://weekendscout.app/e/indianapolis/circle-of-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:indianapolis-circle-of-lights-sun-0@weekendscout.app
-DTSTAMP:20261207T094512Z
+DTSTAMP:20261207T101054Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT

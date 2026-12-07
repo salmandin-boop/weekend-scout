@@ -8,88 +8,204 @@ X-WR-CALDESC:Hand-checked weekend picks in Little Rock, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:little-rock-little-rock-holiday-parade-2026-sat-0@weekendscout.app
-DTSTAMP:20261207T094513Z
-DTSTART:20261205T210000Z
-DTEND:20261205T230000Z
-SUMMARY:Little Rock Holiday Parade
-LOCATION:Downtown Little Rock\, Broadway & W Markham St\, Little Rock\, AR
-  72201
-DESCRIPTION:Floats compete along Markham Street from Broadway to I-30\; fe
- stivities start at 2 p.m.\, the parade steps off at 3\, and the evening en
- ds with fireworks at the State Capitol. Free. Details: https://weekendscou
- t.app/e/little-rock/little-rock-holiday-parade-2026/
-URL:https://weekendscout.app/e/little-rock/little-rock-holiday-parade-2026/
+UID:little-rock-nutcracker-spectacular-ballet-arkansas-2026-fri-0@weekendscout.app
+DTSTAMP:20261207T101054Z
+DTSTART:20261212T013000Z
+DTEND:20261212T033000Z
+SUMMARY:Ballet Arkansas: The Nutcracker Spectacular
+LOCATION:Robinson Center\, 426 W Markham St\, Little Rock\, AR 72201
+DESCRIPTION:Ballet Arkansas's holiday Nutcracker with the Arkansas Symphon
+ y Orchestra: four performances this weekend\, Friday evening through a Sun
+ day matinee. Tickets. Details: https://weekendscout.app/e/little-rock/nutc
+ racker-spectacular-ballet-arkansas-2026/
+URL:https://weekendscout.app/e/little-rock/nutcracker-spectacular-ballet-arkansas-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:little-rock-arkansas-state-capitol-lighting-2026-sat-0@weekendscout.app
-DTSTAMP:20261207T094513Z
-DTSTART:20261205T233000Z
-DTEND:20261206T013000Z
-SUMMARY:Arkansas State Capitol Lighting Ceremony
-LOCATION:Arkansas State Capitol\, 500 Woodlane Ave\, Little Rock\, AR 7220
- 1
-DESCRIPTION:The 88th annual lighting of the Capitol\, followed by firework
- s\; afterward\, step inside for the holiday decorations and Santa's worksh
- op. Free. Details: https://weekendscout.app/e/little-rock/arkansas-state-c
- apitol-lighting-2026/
-URL:https://weekendscout.app/e/little-rock/arkansas-state-capitol-lighting-2026/
+UID:little-rock-nutcracker-spectacular-ballet-arkansas-2026-sat-0@weekendscout.app
+DTSTAMP:20261207T101054Z
+DTSTART:20261212T203000Z
+DTEND:20261212T223000Z
+SUMMARY:Ballet Arkansas: The Nutcracker Spectacular
+LOCATION:Robinson Center\, 426 W Markham St\, Little Rock\, AR 72201
+DESCRIPTION:Ballet Arkansas's holiday Nutcracker with the Arkansas Symphon
+ y Orchestra: four performances this weekend\, Friday evening through a Sun
+ day matinee. Tickets. Details: https://weekendscout.app/e/little-rock/nutc
+ racker-spectacular-ballet-arkansas-2026/
+URL:https://weekendscout.app/e/little-rock/nutcracker-spectacular-ballet-arkansas-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:little-rock-bingoflix-die-hard-2026-12-04-fri-0@weekendscout.app
-DTSTAMP:20261207T094513Z
-DTSTART:20261205T010000Z
-DTEND:20261205T030000Z
-SUMMARY:BingoFlix: Die Hard
-LOCATION:CALS Ron Robinson Theater\, 100 River Market Ave\, Little Rock\, 
- AR 72201
-DESCRIPTION:Bingo and a screening of the 1988 holiday action classic Die H
- ard (rated R) at the library system's River Market theater. Check ticket p
- rices. Details: https://weekendscout.app/e/little-rock/bingoflix-die-hard-
- 2026-12-04/
-URL:https://weekendscout.app/e/little-rock/bingoflix-die-hard-2026-12-04/
+UID:little-rock-nutcracker-spectacular-ballet-arkansas-2026-sat-1@weekendscout.app
+DTSTAMP:20261207T101054Z
+DTSTART:20261213T013000Z
+DTEND:20261213T033000Z
+SUMMARY:Ballet Arkansas: The Nutcracker Spectacular
+LOCATION:Robinson Center\, 426 W Markham St\, Little Rock\, AR 72201
+DESCRIPTION:Ballet Arkansas's holiday Nutcracker with the Arkansas Symphon
+ y Orchestra: four performances this weekend\, Friday evening through a Sun
+ day matinee. Tickets. Details: https://weekendscout.app/e/little-rock/nutc
+ racker-spectacular-ballet-arkansas-2026/
+URL:https://weekendscout.app/e/little-rock/nutcracker-spectacular-ballet-arkansas-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:little-rock-arkansas-craft-guild-christmas-showcase-2026-fri-0@weekendscout.app
-DTSTAMP:20261207T094513Z
-DTSTART:20261204T160000Z
-DTEND:20261205T000000Z
-SUMMARY:Arkansas Craft Guild Christmas Showcase
-LOCATION:Arkansas State Fairgrounds\, 2600 Howard St\, Little Rock\, AR 72
- 206
-DESCRIPTION:The guild's 48th annual holiday show of juried\, handmade Arka
- nsas crafts opens Friday at the State Fairgrounds. Check details. Details:
-  https://weekendscout.app/e/little-rock/arkansas-craft-guild-christmas-sho
- wcase-2026/
-URL:https://weekendscout.app/e/little-rock/arkansas-craft-guild-christmas-showcase-2026/
+UID:little-rock-nutcracker-spectacular-ballet-arkansas-2026-sun-0@weekendscout.app
+DTSTAMP:20261207T101054Z
+DTSTART:20261213T203000Z
+DTEND:20261213T223000Z
+SUMMARY:Ballet Arkansas: The Nutcracker Spectacular
+LOCATION:Robinson Center\, 426 W Markham St\, Little Rock\, AR 72201
+DESCRIPTION:Ballet Arkansas's holiday Nutcracker with the Arkansas Symphon
+ y Orchestra: four performances this weekend\, Friday evening through a Sun
+ day matinee. Tickets. Details: https://weekendscout.app/e/little-rock/nutc
+ racker-spectacular-ballet-arkansas-2026/
+URL:https://weekendscout.app/e/little-rock/nutcracker-spectacular-ballet-arkansas-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:little-rock-soma-after-dark-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261207T094513Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-TRANSP:TRANSPARENT
-SUMMARY:SoMa After Dark
-LOCATION:South Main (SoMa)\, S Main St\, Little Rock\, AR 72206
-DESCRIPTION:First-Friday night on South Main with local shops and makers\,
-  food and drink specials\, live music\, public art and activities for all 
- ages. Check details. Details: https://weekendscout.app/e/little-rock/soma-
- after-dark-2026-12/
-URL:https://weekendscout.app/e/little-rock/soma-after-dark-2026-12/
+UID:little-rock-pentatonix-simmons-bank-arena-2026-12-12-sat-0@weekendscout.app
+DTSTAMP:20261207T101054Z
+DTSTART:20261213T010000Z
+DTEND:20261213T030000Z
+SUMMARY:Pentatonix: Christmas in the City Tour
+LOCATION:Simmons Bank Arena\, 1 Simmons Bank Arena Dr\, North Little Rock\
+ , AR 72114
+DESCRIPTION:The a cappella group brings its Christmas tour across the rive
+ r to North Little Rock\; doors open at 5:30 p.m. Tickets. Details: https:/
+ /weekendscout.app/e/little-rock/pentatonix-simmons-bank-arena-2026-12-12/
+URL:https://weekendscout.app/e/little-rock/pentatonix-simmons-bank-arena-2026-12-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:little-rock-106th-army-band-holiday-concert-2026-sat-0@weekendscout.app
-DTSTAMP:20261207T094513Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-TRANSP:TRANSPARENT
-SUMMARY:106th Army Band Holiday Concert
+UID:little-rock-glowild-little-rock-zoo-2026-12-11-fri-0@weekendscout.app
+DTSTAMP:20261207T101054Z
+DTSTART:20261211T230000Z
+DTEND:20261212T030000Z
+SUMMARY:GloWild at the Little Rock Zoo
+LOCATION:Little Rock Zoo\, 1 Zoo Dr\, Little Rock\, AR 72205
+DESCRIPTION:The zoo's after-dark walk through glowing lantern displays run
+ s 5 to 9 p.m. each night this weekend (last entry 8:30)\; kids 2 and under
+  are free. Tickets. Details: https://weekendscout.app/e/little-rock/glowil
+ d-little-rock-zoo-2026-12-11/
+URL:https://weekendscout.app/e/little-rock/glowild-little-rock-zoo-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:little-rock-glowild-little-rock-zoo-2026-12-11-sat-0@weekendscout.app
+DTSTAMP:20261207T101054Z
+DTSTART:20261212T230000Z
+DTEND:20261213T030000Z
+SUMMARY:GloWild at the Little Rock Zoo
+LOCATION:Little Rock Zoo\, 1 Zoo Dr\, Little Rock\, AR 72205
+DESCRIPTION:The zoo's after-dark walk through glowing lantern displays run
+ s 5 to 9 p.m. each night this weekend (last entry 8:30)\; kids 2 and under
+  are free. Tickets. Details: https://weekendscout.app/e/little-rock/glowil
+ d-little-rock-zoo-2026-12-11/
+URL:https://weekendscout.app/e/little-rock/glowild-little-rock-zoo-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:little-rock-glowild-little-rock-zoo-2026-12-11-sun-0@weekendscout.app
+DTSTAMP:20261207T101054Z
+DTSTART:20261213T230000Z
+DTEND:20261214T030000Z
+SUMMARY:GloWild at the Little Rock Zoo
+LOCATION:Little Rock Zoo\, 1 Zoo Dr\, Little Rock\, AR 72205
+DESCRIPTION:The zoo's after-dark walk through glowing lantern displays run
+ s 5 to 9 p.m. each night this weekend (last entry 8:30)\; kids 2 and under
+  are free. Tickets. Details: https://weekendscout.app/e/little-rock/glowil
+ d-little-rock-zoo-2026-12-11/
+URL:https://weekendscout.app/e/little-rock/glowild-little-rock-zoo-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:little-rock-nog-off-historic-arkansas-museum-2026-fri-0@weekendscout.app
+DTSTAMP:20261207T101054Z
+DTSTART:20261211T230000Z
+DTEND:20261212T020000Z
+SUMMARY:22nd Ever Nog-Off
+LOCATION:Historic Arkansas Museum\, 200 E 3rd St\, Little Rock\, AR 72201
+DESCRIPTION:The museum's friendly eggnog competition\, held every second F
+ riday in December: sample the entries and help pick a winner. Free. Detail
+ s: https://weekendscout.app/e/little-rock/nog-off-historic-arkansas-museum
+ -2026/
+URL:https://weekendscout.app/e/little-rock/nog-off-historic-arkansas-museum-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:little-rock-arkansas-museum-of-fine-arts-free-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261207T101054Z
+DTSTART:20261211T160000Z
+DTEND:20261212T020000Z
+SUMMARY:Arkansas Museum of Fine Arts (free admission)
+LOCATION:Arkansas Museum of Fine Arts\, 501 E 9th St\, Little Rock\, AR 72
+ 202
+DESCRIPTION:Free museum in MacArthur Park\; current shows include The Age 
+ of Anxiety: German Expressionism in Art and Film. Open late Friday until 8
+  p.m. Free. Details: https://weekendscout.app/e/little-rock/arkansas-museu
+ m-of-fine-arts-free-2026-12/
+URL:https://weekendscout.app/e/little-rock/arkansas-museum-of-fine-arts-free-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:little-rock-arkansas-museum-of-fine-arts-free-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261207T101054Z
+DTSTART:20261212T160000Z
+DTEND:20261212T230000Z
+SUMMARY:Arkansas Museum of Fine Arts (free admission)
+LOCATION:Arkansas Museum of Fine Arts\, 501 E 9th St\, Little Rock\, AR 72
+ 202
+DESCRIPTION:Free museum in MacArthur Park\; current shows include The Age 
+ of Anxiety: German Expressionism in Art and Film. Open late Friday until 8
+  p.m. Free. Details: https://weekendscout.app/e/little-rock/arkansas-museu
+ m-of-fine-arts-free-2026-12/
+URL:https://weekendscout.app/e/little-rock/arkansas-museum-of-fine-arts-free-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:little-rock-arkansas-museum-of-fine-arts-free-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261207T101054Z
+DTSTART:20261213T180000Z
+DTEND:20261213T230000Z
+SUMMARY:Arkansas Museum of Fine Arts (free admission)
+LOCATION:Arkansas Museum of Fine Arts\, 501 E 9th St\, Little Rock\, AR 72
+ 202
+DESCRIPTION:Free museum in MacArthur Park\; current shows include The Age 
+ of Anxiety: German Expressionism in Art and Film. Open late Friday until 8
+  p.m. Free. Details: https://weekendscout.app/e/little-rock/arkansas-museu
+ m-of-fine-arts-free-2026-12/
+URL:https://weekendscout.app/e/little-rock/arkansas-museum-of-fine-arts-free-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:little-rock-macarthur-museum-free-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261207T101054Z
+DTSTART:20261211T160000Z
+DTEND:20261211T230000Z
+SUMMARY:MacArthur Museum of Arkansas Military History
 LOCATION:MacArthur Museum of Arkansas Military History\, 503 E 9th St\, Li
  ttle Rock\, AR 72202
-DESCRIPTION:The Arkansas National Guard's 106th Army Band plays a holiday 
- concert at the military history museum in MacArthur Park. Check details. D
- etails: https://weekendscout.app/e/little-rock/106th-army-band-holiday-con
- cert-2026/
-URL:https://weekendscout.app/e/little-rock/106th-army-band-holiday-concert-2026/
+DESCRIPTION:Free military history museum in the 1840s Tower Building in Ma
+ cArthur Park\, birthplace of Gen. Douglas MacArthur\; donations welcome. F
+ ree. Details: https://weekendscout.app/e/little-rock/macarthur-museum-free
+ -2026-12/
+URL:https://weekendscout.app/e/little-rock/macarthur-museum-free-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:little-rock-macarthur-museum-free-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261207T101054Z
+DTSTART:20261212T160000Z
+DTEND:20261212T230000Z
+SUMMARY:MacArthur Museum of Arkansas Military History
+LOCATION:MacArthur Museum of Arkansas Military History\, 503 E 9th St\, Li
+ ttle Rock\, AR 72202
+DESCRIPTION:Free military history museum in the 1840s Tower Building in Ma
+ cArthur Park\, birthplace of Gen. Douglas MacArthur\; donations welcome. F
+ ree. Details: https://weekendscout.app/e/little-rock/macarthur-museum-free
+ -2026-12/
+URL:https://weekendscout.app/e/little-rock/macarthur-museum-free-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:little-rock-macarthur-museum-free-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261207T101054Z
+DTSTART:20261213T190000Z
+DTEND:20261213T230000Z
+SUMMARY:MacArthur Museum of Arkansas Military History
+LOCATION:MacArthur Museum of Arkansas Military History\, 503 E 9th St\, Li
+ ttle Rock\, AR 72202
+DESCRIPTION:Free military history museum in the 1840s Tower Building in Ma
+ cArthur Park\, birthplace of Gen. Douglas MacArthur\; donations welcome. F
+ ree. Details: https://weekendscout.app/e/little-rock/macarthur-museum-free
+ -2026-12/
+URL:https://weekendscout.app/e/little-rock/macarthur-museum-free-2026-12/
 END:VEVENT
 END:VCALENDAR

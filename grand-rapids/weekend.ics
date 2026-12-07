@@ -9,9 +9,9 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:grand-rapids-grand-rapids-christkindl-markt-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261207T094513Z
-DTSTART:20261204T160000Z
-DTEND:20261205T020000Z
+DTSTAMP:20261207T101054Z
+DTSTART:20261211T160000Z
+DTEND:20261212T020000Z
 SUMMARY:Grand Rapids Christkindl Markt
 LOCATION:Downtown Market Grand Rapids\, 435 Ionia Ave SW\, Grand Rapids\, 
  MI 49503
@@ -23,9 +23,9 @@ URL:https://weekendscout.app/e/grand-rapids/grand-rapids-christkindl-markt-2026-
 END:VEVENT
 BEGIN:VEVENT
 UID:grand-rapids-grand-rapids-christkindl-markt-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261207T094513Z
-DTSTART:20261205T150000Z
-DTEND:20261206T020000Z
+DTSTAMP:20261207T101054Z
+DTSTART:20261212T150000Z
+DTEND:20261213T020000Z
 SUMMARY:Grand Rapids Christkindl Markt
 LOCATION:Downtown Market Grand Rapids\, 435 Ionia Ave SW\, Grand Rapids\, 
  MI 49503
@@ -37,9 +37,9 @@ URL:https://weekendscout.app/e/grand-rapids/grand-rapids-christkindl-markt-2026-
 END:VEVENT
 BEGIN:VEVENT
 UID:grand-rapids-grand-rapids-christkindl-markt-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261207T094513Z
-DTSTART:20261206T150000Z
-DTEND:20261207T010000Z
+DTSTAMP:20261207T101054Z
+DTSTART:20261213T150000Z
+DTEND:20261214T010000Z
 SUMMARY:Grand Rapids Christkindl Markt
 LOCATION:Downtown Market Grand Rapids\, 435 Ionia Ave SW\, Grand Rapids\, 
  MI 49503
@@ -50,172 +50,180 @@ DESCRIPTION:A German-style Christmas market at the Downtown Market with ho
 URL:https://weekendscout.app/e/grand-rapids/grand-rapids-christkindl-markt-2026-12/
 END:VEVENT
 BEGIN:VEVENT
+UID:grand-rapids-grand-rapids-ballet-nutcracker-2026-12-11-fri-0@weekendscout.app
+DTSTAMP:20261207T101054Z
+DTSTART:20261212T003000Z
+DTEND:20261212T023000Z
+SUMMARY:Grand Rapids Ballet: The Nutcracker
+LOCATION:DeVos Performance Hall\, 303 Monroe Ave NW\, Grand Rapids\, MI 49
+ 503
+DESCRIPTION:Grand Rapids Ballet's holiday classic opens its two-weekend ru
+ n\, with evening shows Friday and Saturday and matinees Saturday and Sunda
+ y. About two hours with one intermission. Tickets. Details: https://weeken
+ dscout.app/e/grand-rapids/grand-rapids-ballet-nutcracker-2026-12-11/
+URL:https://weekendscout.app/e/grand-rapids/grand-rapids-ballet-nutcracker-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:grand-rapids-grand-rapids-ballet-nutcracker-2026-12-11-sat-0@weekendscout.app
+DTSTAMP:20261207T101054Z
+DTSTART:20261212T190000Z
+DTEND:20261212T210000Z
+SUMMARY:Grand Rapids Ballet: The Nutcracker
+LOCATION:DeVos Performance Hall\, 303 Monroe Ave NW\, Grand Rapids\, MI 49
+ 503
+DESCRIPTION:Grand Rapids Ballet's holiday classic opens its two-weekend ru
+ n\, with evening shows Friday and Saturday and matinees Saturday and Sunda
+ y. About two hours with one intermission. Tickets. Details: https://weeken
+ dscout.app/e/grand-rapids/grand-rapids-ballet-nutcracker-2026-12-11/
+URL:https://weekendscout.app/e/grand-rapids/grand-rapids-ballet-nutcracker-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:grand-rapids-grand-rapids-ballet-nutcracker-2026-12-11-sat-1@weekendscout.app
+DTSTAMP:20261207T101054Z
+DTSTART:20261213T003000Z
+DTEND:20261213T023000Z
+SUMMARY:Grand Rapids Ballet: The Nutcracker
+LOCATION:DeVos Performance Hall\, 303 Monroe Ave NW\, Grand Rapids\, MI 49
+ 503
+DESCRIPTION:Grand Rapids Ballet's holiday classic opens its two-weekend ru
+ n\, with evening shows Friday and Saturday and matinees Saturday and Sunda
+ y. About two hours with one intermission. Tickets. Details: https://weeken
+ dscout.app/e/grand-rapids/grand-rapids-ballet-nutcracker-2026-12-11/
+URL:https://weekendscout.app/e/grand-rapids/grand-rapids-ballet-nutcracker-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:grand-rapids-grand-rapids-ballet-nutcracker-2026-12-11-sun-0@weekendscout.app
+DTSTAMP:20261207T101054Z
+DTSTART:20261213T190000Z
+DTEND:20261213T210000Z
+SUMMARY:Grand Rapids Ballet: The Nutcracker
+LOCATION:DeVos Performance Hall\, 303 Monroe Ave NW\, Grand Rapids\, MI 49
+ 503
+DESCRIPTION:Grand Rapids Ballet's holiday classic opens its two-weekend ru
+ n\, with evening shows Friday and Saturday and matinees Saturday and Sunda
+ y. About two hours with one intermission. Tickets. Details: https://weeken
+ dscout.app/e/grand-rapids/grand-rapids-ballet-nutcracker-2026-12-11/
+URL:https://weekendscout.app/e/grand-rapids/grand-rapids-ballet-nutcracker-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
 UID:grand-rapids-annie-grct-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261207T094513Z
-DTSTART:20261205T003000Z
-DTEND:20261205T023000Z
+DTSTAMP:20261207T101054Z
+DTSTART:20261212T003000Z
+DTEND:20261212T023000Z
 SUMMARY:Annie
 LOCATION:Grand Rapids Civic Theatre\, 30 N Division Ave\, Grand Rapids\, M
  I 49503
 DESCRIPTION:Grand Rapids Civic Theatre's holiday production of the family 
  musical\, with evening shows Friday and Saturday and matinees Saturday and
-  Sunday. Tickets. Details: https://weekendscout.app/e/grand-rapids/annie-g
- rct-2026-12/
+  Sunday\; it runs through Dec 20. Tickets. Details: https://weekendscout.a
+ pp/e/grand-rapids/annie-grct-2026-12/
 URL:https://weekendscout.app/e/grand-rapids/annie-grct-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:grand-rapids-annie-grct-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261207T094513Z
-DTSTART:20261205T190000Z
-DTEND:20261205T210000Z
+DTSTAMP:20261207T101054Z
+DTSTART:20261212T190000Z
+DTEND:20261212T210000Z
 SUMMARY:Annie
 LOCATION:Grand Rapids Civic Theatre\, 30 N Division Ave\, Grand Rapids\, M
  I 49503
 DESCRIPTION:Grand Rapids Civic Theatre's holiday production of the family 
  musical\, with evening shows Friday and Saturday and matinees Saturday and
-  Sunday. Tickets. Details: https://weekendscout.app/e/grand-rapids/annie-g
- rct-2026-12/
+  Sunday\; it runs through Dec 20. Tickets. Details: https://weekendscout.a
+ pp/e/grand-rapids/annie-grct-2026-12/
 URL:https://weekendscout.app/e/grand-rapids/annie-grct-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:grand-rapids-annie-grct-2026-12-sat-1@weekendscout.app
-DTSTAMP:20261207T094513Z
-DTSTART:20261206T003000Z
-DTEND:20261206T023000Z
+DTSTAMP:20261207T101054Z
+DTSTART:20261213T003000Z
+DTEND:20261213T023000Z
 SUMMARY:Annie
 LOCATION:Grand Rapids Civic Theatre\, 30 N Division Ave\, Grand Rapids\, M
  I 49503
 DESCRIPTION:Grand Rapids Civic Theatre's holiday production of the family 
  musical\, with evening shows Friday and Saturday and matinees Saturday and
-  Sunday. Tickets. Details: https://weekendscout.app/e/grand-rapids/annie-g
- rct-2026-12/
+  Sunday\; it runs through Dec 20. Tickets. Details: https://weekendscout.a
+ pp/e/grand-rapids/annie-grct-2026-12/
 URL:https://weekendscout.app/e/grand-rapids/annie-grct-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:grand-rapids-annie-grct-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261207T094513Z
-DTSTART:20261206T190000Z
-DTEND:20261206T210000Z
+DTSTAMP:20261207T101054Z
+DTSTART:20261213T190000Z
+DTEND:20261213T210000Z
 SUMMARY:Annie
 LOCATION:Grand Rapids Civic Theatre\, 30 N Division Ave\, Grand Rapids\, M
  I 49503
 DESCRIPTION:Grand Rapids Civic Theatre's holiday production of the family 
  musical\, with evening shows Friday and Saturday and matinees Saturday and
-  Sunday. Tickets. Details: https://weekendscout.app/e/grand-rapids/annie-g
- rct-2026-12/
+  Sunday\; it runs through Dec 20. Tickets. Details: https://weekendscout.a
+ pp/e/grand-rapids/annie-grct-2026-12/
 URL:https://weekendscout.app/e/grand-rapids/annie-grct-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:grand-rapids-wwe-smackdown-grand-rapids-2026-12-04-fri-0@weekendscout.app
-DTSTAMP:20261207T094513Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
+UID:grand-rapids-thile-odonovan-wassail-scmc-2026-12-11-fri-0@weekendscout.app
+DTSTAMP:20261207T101054Z
+DTSTART:20261212T003000Z
+DTEND:20261212T020000Z
+SUMMARY:Aoife O'Donovan & Chris Thile: Wassail! An Evening of Carols and M
+ erriment
+LOCATION:St. Cecilia Music Center\, 24 Ransom Ave NE\, Grand Rapids\, MI 4
+ 9503
+DESCRIPTION:The Grammy-winning mandolinist and the folk singer bring their
+  holiday program of carols and seasonal songs to St. Cecilia's intimate ha
+ ll. Tickets. Details: https://weekendscout.app/e/grand-rapids/thile-odonov
+ an-wassail-scmc-2026-12-11/
+URL:https://weekendscout.app/e/grand-rapids/thile-odonovan-wassail-scmc-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:grand-rapids-michael-kosta-glc-live-2026-12-11-fri-0@weekendscout.app
+DTSTAMP:20261207T101054Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
 TRANSP:TRANSPARENT
-SUMMARY:WWE SmackDown
-LOCATION:Van Andel Arena\, 130 Fulton St W\, Grand Rapids\, MI 49503
-DESCRIPTION:Friday Night SmackDown comes to Van Andel Arena for a live TV 
- show. Check ticket prices. Details: https://weekendscout.app/e/grand-rapid
- s/wwe-smackdown-grand-rapids-2026-12-04/
-URL:https://weekendscout.app/e/grand-rapids/wwe-smackdown-grand-rapids-2026-12-04/
-END:VEVENT
-BEGIN:VEVENT
-UID:grand-rapids-brian-simpson-dr-grins-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261207T094513Z
-DTSTART:20261205T001500Z
-DTEND:20261205T021500Z
-SUMMARY:Brian Simpson
-LOCATION:Dr. Grins Comedy Club at The B.O.B.\, 20 Monroe Ave NW\, Grand Ra
- pids\, MI 49503
-DESCRIPTION:Stand-up from the comedian\, with two shows Friday and Saturda
- y. The 7:15 p.m. shows are 18+\; the 9:45 p.m. shows are 21+. $27.95. Deta
- ils: https://weekendscout.app/e/grand-rapids/brian-simpson-dr-grins-2026-1
- 2/
-URL:https://weekendscout.app/e/grand-rapids/brian-simpson-dr-grins-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:grand-rapids-brian-simpson-dr-grins-2026-12-fri-1@weekendscout.app
-DTSTAMP:20261207T094513Z
-DTSTART:20261205T024500Z
-DTEND:20261205T044500Z
-SUMMARY:Brian Simpson
-LOCATION:Dr. Grins Comedy Club at The B.O.B.\, 20 Monroe Ave NW\, Grand Ra
- pids\, MI 49503
-DESCRIPTION:Stand-up from the comedian\, with two shows Friday and Saturda
- y. The 7:15 p.m. shows are 18+\; the 9:45 p.m. shows are 21+. $27.95. Deta
- ils: https://weekendscout.app/e/grand-rapids/brian-simpson-dr-grins-2026-1
- 2/
-URL:https://weekendscout.app/e/grand-rapids/brian-simpson-dr-grins-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:grand-rapids-brian-simpson-dr-grins-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261207T094513Z
-DTSTART:20261206T001500Z
-DTEND:20261206T021500Z
-SUMMARY:Brian Simpson
-LOCATION:Dr. Grins Comedy Club at The B.O.B.\, 20 Monroe Ave NW\, Grand Ra
- pids\, MI 49503
-DESCRIPTION:Stand-up from the comedian\, with two shows Friday and Saturda
- y. The 7:15 p.m. shows are 18+\; the 9:45 p.m. shows are 21+. $27.95. Deta
- ils: https://weekendscout.app/e/grand-rapids/brian-simpson-dr-grins-2026-1
- 2/
-URL:https://weekendscout.app/e/grand-rapids/brian-simpson-dr-grins-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:grand-rapids-brian-simpson-dr-grins-2026-12-sat-1@weekendscout.app
-DTSTAMP:20261207T094513Z
-DTSTART:20261206T024500Z
-DTEND:20261206T044500Z
-SUMMARY:Brian Simpson
-LOCATION:Dr. Grins Comedy Club at The B.O.B.\, 20 Monroe Ave NW\, Grand Ra
- pids\, MI 49503
-DESCRIPTION:Stand-up from the comedian\, with two shows Friday and Saturda
- y. The 7:15 p.m. shows are 18+\; the 9:45 p.m. shows are 21+. $27.95. Deta
- ils: https://weekendscout.app/e/grand-rapids/brian-simpson-dr-grins-2026-1
- 2/
-URL:https://weekendscout.app/e/grand-rapids/brian-simpson-dr-grins-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:grand-rapids-trans-siberian-orchestra-grand-rapids-2026-sun-0@weekendscout.app
-DTSTAMP:20261207T094513Z
-DTSTART:20261206T200000Z
-DTEND:20261206T220000Z
-SUMMARY:Trans-Siberian Orchestra: The Ghosts of Christmas Eve
-LOCATION:Van Andel Arena\, 130 Fulton St W\, Grand Rapids\, MI 49503
-DESCRIPTION:The rock orchestra's holiday tour plays two arena shows on Sun
- day. Check ticket prices. Details: https://weekendscout.app/e/grand-rapids
- /trans-siberian-orchestra-grand-rapids-2026/
-URL:https://weekendscout.app/e/grand-rapids/trans-siberian-orchestra-grand-rapids-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:grand-rapids-trans-siberian-orchestra-grand-rapids-2026-sun-1@weekendscout.app
-DTSTAMP:20261207T094513Z
-DTSTART:20261207T003000Z
-DTEND:20261207T023000Z
-SUMMARY:Trans-Siberian Orchestra: The Ghosts of Christmas Eve
-LOCATION:Van Andel Arena\, 130 Fulton St W\, Grand Rapids\, MI 49503
-DESCRIPTION:The rock orchestra's holiday tour plays two arena shows on Sun
- day. Check ticket prices. Details: https://weekendscout.app/e/grand-rapids
- /trans-siberian-orchestra-grand-rapids-2026/
-URL:https://weekendscout.app/e/grand-rapids/trans-siberian-orchestra-grand-rapids-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:grand-rapids-lord-huron-glc-live-2026-12-06-sun-0@weekendscout.app
-DTSTAMP:20261207T094513Z
-DTSTART:20261207T010000Z
-DTEND:20261207T040000Z
-SUMMARY:Lord Huron: 23 Nights at the Broken Bottle
+SUMMARY:Michael Kosta: Big Dad Energy
 LOCATION:GLC Live at 20 Monroe\, 11 Ottawa Ave NW\, Grand Rapids\, MI 4950
  3
-DESCRIPTION:The Michigan-rooted indie folk band brings its traveling resid
- ency tour home to Grand Rapids. Tickets. Details: https://weekendscout.app
- /e/grand-rapids/lord-huron-glc-live-2026-12-06/
-URL:https://weekendscout.app/e/grand-rapids/lord-huron-glc-live-2026-12-06/
+DESCRIPTION:Stand-up from the comedian and longtime Daily Show corresponde
+ nt on his Big Dad Energy tour. Tickets. Details: https://weekendscout.app/
+ e/grand-rapids/michael-kosta-glc-live-2026-12-11/
+URL:https://weekendscout.app/e/grand-rapids/michael-kosta-glc-live-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:grand-rapids-for-king-country-drummer-boy-christmas-2026-12-13-sun-0@weekendscout.app
+DTSTAMP:20261207T101054Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+TRANSP:TRANSPARENT
+SUMMARY:for KING + COUNTRY: A Drummer Boy Christmas
+LOCATION:Van Andel Arena\, 130 Fulton St W\, Grand Rapids\, MI 49503
+DESCRIPTION:The Grammy-winning Christian pop duo of brothers Joel and Luke
+  Smallbone brings its big holiday arena show to Grand Rapids. Check ticket
+  prices. Details: https://weekendscout.app/e/grand-rapids/for-king-country
+ -drummer-boy-christmas-2026-12-13/
+URL:https://weekendscout.app/e/grand-rapids/for-king-country-drummer-boy-christmas-2026-12-13/
+END:VEVENT
+BEGIN:VEVENT
+UID:grand-rapids-john-cusack-glc-live-2026-12-13-sun-0@weekendscout.app
+DTSTAMP:20261207T101054Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+TRANSP:TRANSPARENT
+SUMMARY:An Evening with John Cusack
+LOCATION:GLC Live at 20 Monroe\, 11 Ottawa Ave NW\, Grand Rapids\, MI 4950
+ 3
+DESCRIPTION:The actor appears live for a conversation built around his car
+ eer\, paired with a screening of the 1989 classic Say Anything\; this is a
+  rescheduled date. Tickets. Details: https://weekendscout.app/e/grand-rapi
+ ds/john-cusack-glc-live-2026-12-13/
+URL:https://weekendscout.app/e/grand-rapids/john-cusack-glc-live-2026-12-13/
 END:VEVENT
 BEGIN:VEVENT
 UID:grand-rapids-meijer-gardens-christmas-holiday-traditions-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261207T094513Z
-DTSTART:20261204T140000Z
-DTEND:20261204T220000Z
+DTSTAMP:20261207T101054Z
+DTSTART:20261211T140000Z
+DTEND:20261211T220000Z
 SUMMARY:Christmas & Holiday Traditions
 LOCATION:Frederik Meijer Gardens & Sculpture Park\, 1000 E Beltline Ave NE
  \, Grand Rapids\, MI 49525
@@ -227,9 +235,9 @@ URL:https://weekendscout.app/e/grand-rapids/meijer-gardens-christmas-holiday-tra
 END:VEVENT
 BEGIN:VEVENT
 UID:grand-rapids-meijer-gardens-christmas-holiday-traditions-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261207T094513Z
-DTSTART:20261205T140000Z
-DTEND:20261205T220000Z
+DTSTAMP:20261207T101054Z
+DTSTART:20261212T140000Z
+DTEND:20261212T220000Z
 SUMMARY:Christmas & Holiday Traditions
 LOCATION:Frederik Meijer Gardens & Sculpture Park\, 1000 E Beltline Ave NE
  \, Grand Rapids\, MI 49525
@@ -241,9 +249,9 @@ URL:https://weekendscout.app/e/grand-rapids/meijer-gardens-christmas-holiday-tra
 END:VEVENT
 BEGIN:VEVENT
 UID:grand-rapids-meijer-gardens-christmas-holiday-traditions-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261207T094513Z
-DTSTART:20261206T160000Z
-DTEND:20261206T220000Z
+DTSTAMP:20261207T101054Z
+DTSTART:20261213T160000Z
+DTEND:20261213T220000Z
 SUMMARY:Christmas & Holiday Traditions
 LOCATION:Frederik Meijer Gardens & Sculpture Park\, 1000 E Beltline Ave NE
  \, Grand Rapids\, MI 49525
@@ -255,44 +263,44 @@ URL:https://weekendscout.app/e/grand-rapids/meijer-gardens-christmas-holiday-tra
 END:VEVENT
 BEGIN:VEVENT
 UID:grand-rapids-rosa-parks-circle-ice-rink-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261207T094513Z
-DTSTART:20261204T150000Z
-DTEND:20261205T023000Z
-SUMMARY:Rosa Parks Circle Ice Rink: Opening Weekend
+DTSTAMP:20261207T101054Z
+DTSTART:20261211T150000Z
+DTEND:20261212T023000Z
+SUMMARY:Rosa Parks Circle Ice Rink
 LOCATION:Rosa Parks Circle\, 135 Monroe Center St NW\, Grand Rapids\, MI 4
  9503
-DESCRIPTION:The city's downtown outdoor rink opens for the season Friday\,
-  weather permitting\, with 90-minute skate sessions\; skate rental is incl
- uded. $6 adults\, $3 youth (skates included). Details: https://weekendscou
- t.app/e/grand-rapids/rosa-parks-circle-ice-rink-2026-12/
+DESCRIPTION:The city's downtown outdoor rink\, open daily in season (weath
+ er permitting) with 90-minute skate sessions\; skate rental is included. $
+ 6 adults\, $3 youth (skates included). Details: https://weekendscout.app/e
+ /grand-rapids/rosa-parks-circle-ice-rink-2026-12/
 URL:https://weekendscout.app/e/grand-rapids/rosa-parks-circle-ice-rink-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:grand-rapids-rosa-parks-circle-ice-rink-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261207T094513Z
-DTSTART:20261205T150000Z
-DTEND:20261206T023000Z
-SUMMARY:Rosa Parks Circle Ice Rink: Opening Weekend
+DTSTAMP:20261207T101054Z
+DTSTART:20261212T150000Z
+DTEND:20261213T023000Z
+SUMMARY:Rosa Parks Circle Ice Rink
 LOCATION:Rosa Parks Circle\, 135 Monroe Center St NW\, Grand Rapids\, MI 4
  9503
-DESCRIPTION:The city's downtown outdoor rink opens for the season Friday\,
-  weather permitting\, with 90-minute skate sessions\; skate rental is incl
- uded. $6 adults\, $3 youth (skates included). Details: https://weekendscou
- t.app/e/grand-rapids/rosa-parks-circle-ice-rink-2026-12/
+DESCRIPTION:The city's downtown outdoor rink\, open daily in season (weath
+ er permitting) with 90-minute skate sessions\; skate rental is included. $
+ 6 adults\, $3 youth (skates included). Details: https://weekendscout.app/e
+ /grand-rapids/rosa-parks-circle-ice-rink-2026-12/
 URL:https://weekendscout.app/e/grand-rapids/rosa-parks-circle-ice-rink-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:grand-rapids-rosa-parks-circle-ice-rink-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261207T094513Z
-DTSTART:20261206T160000Z
-DTEND:20261207T013000Z
-SUMMARY:Rosa Parks Circle Ice Rink: Opening Weekend
+DTSTAMP:20261207T101054Z
+DTSTART:20261213T160000Z
+DTEND:20261214T013000Z
+SUMMARY:Rosa Parks Circle Ice Rink
 LOCATION:Rosa Parks Circle\, 135 Monroe Center St NW\, Grand Rapids\, MI 4
  9503
-DESCRIPTION:The city's downtown outdoor rink opens for the season Friday\,
-  weather permitting\, with 90-minute skate sessions\; skate rental is incl
- uded. $6 adults\, $3 youth (skates included). Details: https://weekendscou
- t.app/e/grand-rapids/rosa-parks-circle-ice-rink-2026-12/
+DESCRIPTION:The city's downtown outdoor rink\, open daily in season (weath
+ er permitting) with 90-minute skate sessions\; skate rental is included. $
+ 6 adults\, $3 youth (skates included). Details: https://weekendscout.app/e
+ /grand-rapids/rosa-parks-circle-ice-rink-2026-12/
 URL:https://weekendscout.app/e/grand-rapids/rosa-parks-circle-ice-rink-2026-12/
 END:VEVENT
 END:VCALENDAR

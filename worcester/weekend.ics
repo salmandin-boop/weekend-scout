@@ -8,41 +8,188 @@ X-WR-CALDESC:Hand-checked weekend picks in Worcester, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:worcester-boston-pops-holiday-tour-worcester-2026-fri-0@weekendscout.app
-DTSTAMP:20261207T094513Z
-DTSTART:20261205T010000Z
-DTEND:20261205T030000Z
-SUMMARY:The 2026 Boston Pops Holiday Tour
-LOCATION:The Hanover Theatre\, 2 Southbridge St\, Worcester\, MA 01608
-DESCRIPTION:Keith Lockhart leads the Boston Pops Esplanade Orchestra and t
- he Metropolitan Chorale in holiday favorites and new arrangements\, with S
- anta in the finale. About two hours with an intermission. $99–$179. Deta
- ils: https://weekendscout.app/e/worcester/boston-pops-holiday-tour-worcest
- er-2026/
-URL:https://weekendscout.app/e/worcester/boston-pops-holiday-tour-worcester-2026/
+UID:worcester-conservatory-holiday-showcase-2026-fri-0@weekendscout.app
+DTSTAMP:20261207T101054Z
+DTSTART:20261212T000000Z
+DTEND:20261212T020000Z
+SUMMARY:Conservatory Holiday Showcase
+LOCATION:BrickBox (JMAC)\, 2 Southbridge St\, Worcester\, MA 01608
+DESCRIPTION:Students from The Hanover Theatre & Conservatory perform a hol
+ iday showcase in the BrickBox studio theater. Tickets. Details: https://we
+ ekendscout.app/e/worcester/conservatory-holiday-showcase-2026/
+URL:https://weekendscout.app/e/worcester/conservatory-holiday-showcase-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:worcester-railers-mariners-2026-12-05-sat-0@weekendscout.app
-DTSTAMP:20261207T094513Z
-DTSTART:20261205T230500Z
-DTEND:20261206T010500Z
-SUMMARY:Worcester Railers vs. Maine Mariners
+UID:worcester-railers-gargoyles-2026-12-12-sat-0@weekendscout.app
+DTSTAMP:20261207T101054Z
+DTSTART:20261212T230500Z
+DTEND:20261213T010500Z
+SUMMARY:Worcester Railers vs. Greensboro Gargoyles: Teddy Bear Toss
 LOCATION:DCU Center\, 50 Foster St\, Worcester\, MA 01608
-DESCRIPTION:Hometown Heroes Night for Saturday ECHL hockey downtown. Check
-  ticket prices. Details: https://weekendscout.app/e/worcester/railers-mari
- ners-2026-12-05/
-URL:https://weekendscout.app/e/worcester/railers-mariners-2026-12-05/
+DESCRIPTION:Saturday night ECHL hockey downtown. Bring a new teddy bear to
+  throw on the ice after the Railers' first goal. Check ticket prices. Deta
+ ils: https://weekendscout.app/e/worcester/railers-gargoyles-2026-12-12/
+URL:https://weekendscout.app/e/worcester/railers-gargoyles-2026-12-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:worcester-railers-royals-2026-12-06-sun-0@weekendscout.app
-DTSTAMP:20261207T094513Z
-DTSTART:20261206T200500Z
-DTEND:20261206T220500Z
-SUMMARY:Worcester Railers vs. Reading Royals
+UID:worcester-railers-gargoyles-2026-12-13-sun-0@weekendscout.app
+DTSTAMP:20261207T101054Z
+DTSTART:20261213T200500Z
+DTEND:20261213T220500Z
+SUMMARY:Worcester Railers vs. Greensboro Gargoyles: Decades Day
 LOCATION:DCU Center\, 50 Foster St\, Worcester\, MA 01608
-DESCRIPTION:Superhero Day at the rink: a Sunday afternoon game that's an e
- asy pick for families. Check ticket prices. Details: https://weekendscout.
- app/e/worcester/railers-royals-2026-12-06/
-URL:https://weekendscout.app/e/worcester/railers-royals-2026-12-06/
+DESCRIPTION:Sunday afternoon hockey with a Decades Day theme\, an easy fam
+ ily outing. Check ticket prices. Details: https://weekendscout.app/e/worce
+ ster/railers-gargoyles-2026-12-13/
+URL:https://weekendscout.app/e/worcester/railers-gargoyles-2026-12-13/
+END:VEVENT
+BEGIN:VEVENT
+UID:worcester-dance-prism-nutcracker-2026-sun-0@weekendscout.app
+DTSTAMP:20261207T101054Z
+DTSTART:20261213T180000Z
+DTEND:20261213T200000Z
+SUMMARY:Dance Prism Ballet's The Nutcracker
+LOCATION:Mechanics Hall\, 321 Main St\, Worcester\, MA 01608
+DESCRIPTION:Dance Prism's Nutcracker with the growing Christmas tree and t
+ he battle of mice and toy soldiers. Families can take photos with Clara an
+ d the Sugar Plum Fairy after each show. $40–$53. Details: https://weeken
+ dscout.app/e/worcester/dance-prism-nutcracker-2026/
+URL:https://weekendscout.app/e/worcester/dance-prism-nutcracker-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:worcester-dance-prism-nutcracker-2026-sun-1@weekendscout.app
+DTSTAMP:20261207T101054Z
+DTSTART:20261213T220000Z
+DTEND:20261214T000000Z
+SUMMARY:Dance Prism Ballet's The Nutcracker
+LOCATION:Mechanics Hall\, 321 Main St\, Worcester\, MA 01608
+DESCRIPTION:Dance Prism's Nutcracker with the growing Christmas tree and t
+ he battle of mice and toy soldiers. Families can take photos with Clara an
+ d the Sugar Plum Fairy after each show. $40–$53. Details: https://weeken
+ dscout.app/e/worcester/dance-prism-nutcracker-2026/
+URL:https://weekendscout.app/e/worcester/dance-prism-nutcracker-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:worcester-winter-in-wooville-2026-wk1-fri-0@weekendscout.app
+DTSTAMP:20261207T101054Z
+DTSTART:20261211T210000Z
+DTEND:20261212T010000Z
+SUMMARY:Winter in Wooville
+LOCATION:Polar Park\, 100 Madison St\, Worcester\, MA 01608
+DESCRIPTION:Polar Park turns into a holiday village: visit Santa in the Wo
+ oSox Clubhouse\, decorate cookies\, play holiday mini golf and see the lig
+ hts. Second weekend is Dec 18–20. $12 adults\, $10 ages 3–17\, under 3
+  free. Details: https://weekendscout.app/e/worcester/winter-in-wooville-20
+ 26-wk1/
+URL:https://weekendscout.app/e/worcester/winter-in-wooville-2026-wk1/
+END:VEVENT
+BEGIN:VEVENT
+UID:worcester-winter-in-wooville-2026-wk1-sat-0@weekendscout.app
+DTSTAMP:20261207T101054Z
+DTSTART:20261212T210000Z
+DTEND:20261213T010000Z
+SUMMARY:Winter in Wooville
+LOCATION:Polar Park\, 100 Madison St\, Worcester\, MA 01608
+DESCRIPTION:Polar Park turns into a holiday village: visit Santa in the Wo
+ oSox Clubhouse\, decorate cookies\, play holiday mini golf and see the lig
+ hts. Second weekend is Dec 18–20. $12 adults\, $10 ages 3–17\, under 3
+  free. Details: https://weekendscout.app/e/worcester/winter-in-wooville-20
+ 26-wk1/
+URL:https://weekendscout.app/e/worcester/winter-in-wooville-2026-wk1/
+END:VEVENT
+BEGIN:VEVENT
+UID:worcester-winter-in-wooville-2026-wk1-sun-0@weekendscout.app
+DTSTAMP:20261207T101054Z
+DTSTART:20261213T210000Z
+DTEND:20261214T010000Z
+SUMMARY:Winter in Wooville
+LOCATION:Polar Park\, 100 Madison St\, Worcester\, MA 01608
+DESCRIPTION:Polar Park turns into a holiday village: visit Santa in the Wo
+ oSox Clubhouse\, decorate cookies\, play holiday mini golf and see the lig
+ hts. Second weekend is Dec 18–20. $12 adults\, $10 ages 3–17\, under 3
+  free. Details: https://weekendscout.app/e/worcester/winter-in-wooville-20
+ 26-wk1/
+URL:https://weekendscout.app/e/worcester/winter-in-wooville-2026-wk1/
+END:VEVENT
+BEGIN:VEVENT
+UID:worcester-night-lights-nebg-2026-fri-0@weekendscout.app
+DTSTAMP:20261207T101054Z
+DTSTART:20261211T210000Z
+DTEND:20261212T030000Z
+SUMMARY:Night Lights: Fantastical Forest
+LOCATION:New England Botanic Garden at Tower Hill\, 11 French Dr\, Boylsto
+ n\, MA 01505
+DESCRIPTION:Half a million lights along winding garden paths in nearby Boy
+ lston. Book tickets online\; peak nights cost a few dollars more. $26–$2
+ 9 adults\, $16–$19 kids 4–12. Details: https://weekendscout.app/e/worc
+ ester/night-lights-nebg-2026/
+URL:https://weekendscout.app/e/worcester/night-lights-nebg-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:worcester-night-lights-nebg-2026-sat-0@weekendscout.app
+DTSTAMP:20261207T101054Z
+DTSTART:20261212T210000Z
+DTEND:20261213T030000Z
+SUMMARY:Night Lights: Fantastical Forest
+LOCATION:New England Botanic Garden at Tower Hill\, 11 French Dr\, Boylsto
+ n\, MA 01505
+DESCRIPTION:Half a million lights along winding garden paths in nearby Boy
+ lston. Book tickets online\; peak nights cost a few dollars more. $26–$2
+ 9 adults\, $16–$19 kids 4–12. Details: https://weekendscout.app/e/worc
+ ester/night-lights-nebg-2026/
+URL:https://weekendscout.app/e/worcester/night-lights-nebg-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:worcester-night-lights-nebg-2026-sun-0@weekendscout.app
+DTSTAMP:20261207T101054Z
+DTSTART:20261213T210000Z
+DTEND:20261214T030000Z
+SUMMARY:Night Lights: Fantastical Forest
+LOCATION:New England Botanic Garden at Tower Hill\, 11 French Dr\, Boylsto
+ n\, MA 01505
+DESCRIPTION:Half a million lights along winding garden paths in nearby Boy
+ lston. Book tickets online\; peak nights cost a few dollars more. $26–$2
+ 9 adults\, $16–$19 kids 4–12. Details: https://weekendscout.app/e/worc
+ ester/night-lights-nebg-2026/
+URL:https://weekendscout.app/e/worcester/night-lights-nebg-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:worcester-worcester-common-oval-skating-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261207T101054Z
+DTSTART:20261211T220000Z
+DTEND:20261212T020000Z
+SUMMARY:Public skating on the Worcester Common Oval
+LOCATION:Worcester Common Oval\, 455 Main St\, Worcester\, MA 01608
+DESCRIPTION:Outdoor skating behind City Hall. Open as weather allows\; the
+  weather hotline is 508-929-0777. $6 (5 and under free)\; rentals $6. Deta
+ ils: https://weekendscout.app/e/worcester/worcester-common-oval-skating-20
+ 26-12/
+URL:https://weekendscout.app/e/worcester/worcester-common-oval-skating-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:worcester-worcester-common-oval-skating-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261207T101054Z
+DTSTART:20261212T180000Z
+DTEND:20261212T230000Z
+SUMMARY:Public skating on the Worcester Common Oval
+LOCATION:Worcester Common Oval\, 455 Main St\, Worcester\, MA 01608
+DESCRIPTION:Outdoor skating behind City Hall. Open as weather allows\; the
+  weather hotline is 508-929-0777. $6 (5 and under free)\; rentals $6. Deta
+ ils: https://weekendscout.app/e/worcester/worcester-common-oval-skating-20
+ 26-12/
+URL:https://weekendscout.app/e/worcester/worcester-common-oval-skating-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:worcester-worcester-common-oval-skating-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261207T101054Z
+DTSTART:20261213T180000Z
+DTEND:20261213T230000Z
+SUMMARY:Public skating on the Worcester Common Oval
+LOCATION:Worcester Common Oval\, 455 Main St\, Worcester\, MA 01608
+DESCRIPTION:Outdoor skating behind City Hall. Open as weather allows\; the
+  weather hotline is 508-929-0777. $6 (5 and under free)\; rentals $6. Deta
+ ils: https://weekendscout.app/e/worcester/worcester-common-oval-skating-20
+ 26-12/
+URL:https://weekendscout.app/e/worcester/worcester-common-oval-skating-2026-12/
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,59 @@
+{
+ "city": "madison",
+ "updated": "2026-12-07",
+ "source": "L'Etoile from Visit Madison's romantic-restaurants guide and City Cast Madison (Mar 2026); evergreen picks from official sites and Wikipedia. Partial list: add lunch and drinks spots on a later run.",
+ "spots": [
+  {
+   "name": "L'Etoile",
+   "kind": "dinner",
+   "cuisine": "Farm-to-table",
+   "area": "Capitol Square",
+   "lat": 43.07522,
+   "lon": -89.38232
+  },
+  {
+   "name": "Henry Vilas Zoo",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Vilas Park",
+   "lat": 43.05944,
+   "lon": -89.41028,
+   "price": "Free",
+   "blurb": "Free zoo open daily, with indoor exhibits and a Children's Zoo",
+   "blurbEs": "Zoológico gratuito abierto todos los días, con exhibiciones interiores y un Children's Zoo"
+  },
+  {
+   "name": "Olbrich Botanical Gardens",
+   "kind": "always",
+   "cuisine": "",
+   "area": "East Side",
+   "lat": 43.09276,
+   "lon": -89.335,
+   "price": "Free outdoor gardens",
+   "blurb": "Lakeside gardens with a Thai pavilion and a tropical conservatory",
+   "blurbEs": "Jardines junto al lago con un pabellón tailandés y un invernadero tropical"
+  },
+  {
+   "name": "Monona Terrace",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Downtown",
+   "lat": 43.07167,
+   "lon": -89.38056,
+   "price": "Free",
+   "blurb": "Frank Lloyd Wright-designed center with a rooftop over Lake Monona",
+   "blurbEs": "Centro diseñado por Frank Lloyd Wright con una terraza sobre el lago Monona"
+  },
+  {
+   "name": "Chazen Museum of Art",
+   "kind": "always",
+   "cuisine": "",
+   "area": "UW campus",
+   "lat": 43.074,
+   "lon": -89.4,
+   "price": "Free",
+   "blurb": "UW–Madison's art museum, free and open to the public",
+   "blurbEs": "El museo de arte de UW–Madison, gratis y abierto al público"
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "city": "little-rock",
+ "updated": "2026-12-07",
+ "source": "Evergreen picks from official museum/zoo/city pages (Dec 2026); dinner, lunch and drinks spots still to add once coordinates can be verified",
+ "spots": [
+  {
+   "name": "Arkansas Museum of Fine Arts",
+   "kind": "always",
+   "cuisine": "",
+   "area": "MacArthur Park",
+   "lat": 34.741,
+   "lon": -92.265,
+   "price": "Free",
+   "blurb": "The state's art museum, free, with a wooded park setting and a late Friday until 8 p.m.",
+   "blurbEs": "El museo de arte del estado, gratuito, en un entorno de parque arbolado y con horario extendido los viernes hasta las 8 p.m."
+  },
+  {
+   "name": "William J. Clinton Presidential Center",
+   "kind": "always",
+   "cuisine": "",
+   "area": "River Market",
+   "lat": 34.7474,
+   "lon": -92.2591,
+   "price": "Tickets",
+   "blurb": "Presidential library and museum on the Arkansas River, with a replica Oval Office",
+   "blurbEs": "Biblioteca y museo presidencial a orillas del río Arkansas, con una réplica del Despacho Oval"
+  },
+  {
+   "name": "Historic Arkansas Museum",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Downtown",
+   "lat": 34.7464,
+   "lon": -92.2689,
+   "price": "Check admission",
+   "blurb": "Restored 1820s–1850s homes and Arkansas-made art and crafts in the heart of downtown",
+   "blurbEs": "Casas restauradas de 1820 a 1850 y arte y artesanía hechos en Arkansas, en pleno centro"
+  },
+  {
+   "name": "MacArthur Museum of Arkansas Military History",
+   "kind": "always",
+   "cuisine": "",
+   "area": "MacArthur Park",
+   "lat": 34.741,
+   "lon": -92.265,
+   "price": "Free",
+   "blurb": "Free military history museum in the Tower Building where Douglas MacArthur was born",
+   "blurbEs": "Museo gratuito de historia militar en el Tower Building, donde nació Douglas MacArthur"
+  },
+  {
+   "name": "Little Rock Zoo",
+   "kind": "always",
+   "cuisine": "",
+   "area": "War Memorial Park",
+   "lat": 34.7464,
+   "lon": -92.3321,
+   "price": "Tickets",
+   "blurb": "Arkansas's largest zoo, with GloWild lantern nights through Jan 3",
+   "blurbEs": "El zoológico más grande de Arkansas, con las noches de faroles GloWild hasta el 3 de enero"
+  },
+  {
+   "name": "Big Dam Bridge",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Rebsamen Park",
+   "lat": 34.7914,
+   "lon": -92.3578,
+   "price": "Free",
+   "blurb": "Long pedestrian and bike bridge over the Arkansas River on the River Trail loop",
+   "blurbEs": "Largo puente peatonal y ciclista sobre el río Arkansas, en el circuito del River Trail"
+  }
+ ]
+}

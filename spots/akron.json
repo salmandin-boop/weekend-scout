@@ -1,0 +1,37 @@
+{
+ "city": "akron",
+ "updated": "2026-12-07",
+ "source": "Partial list from Wanderlog/Google listing (Circle of 5ths) and the Akron Zoo and NPS sites (Dec 2026); dinner and lunch picks still to add",
+ "spots": [
+  {
+   "name": "Circle of 5ths",
+   "kind": "drinks",
+   "cuisine": "Cocktails & small plates",
+   "area": "Downtown",
+   "lat": 41.085157,
+   "lon": -81.516177
+  },
+  {
+   "name": "Akron Zoo",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Akron",
+   "lat": 41.076172,
+   "lon": -81.541191,
+   "price": "Tickets",
+   "blurb": "Year-round zoo just west of downtown; Wild Lights runs on December evenings",
+   "blurbEs": "Zoológico abierto todo el año al oeste del centro; Wild Lights se celebra en las noches de diciembre"
+  },
+  {
+   "name": "Cuyahoga Valley National Park",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Peninsula",
+   "lat": 41.263,
+   "lon": -81.559,
+   "price": "Free",
+   "blurb": "National park north of Akron with trails, waterfalls and the Towpath Trail, open every day",
+   "blurbEs": "Parque nacional al norte de Akron con senderos, cascadas y el Towpath Trail, abierto todos los días"
+  }
+ ]
+}

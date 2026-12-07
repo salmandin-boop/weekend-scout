@@ -1,0 +1,107 @@
+{
+ "city": "worcester",
+ "updated": "2026-12-07",
+ "source": "Dinner and drinks from OpenTable's Worcester date-night and special-occasion lists (Dec 2026); evergreen picks from venue sites",
+ "spots": [
+  {
+   "name": "The Mercantile",
+   "kind": "dinner",
+   "cuisine": "American",
+   "area": "Downtown",
+   "lat": 42.2632821,
+   "lon": -71.7982734
+  },
+  {
+   "name": "Chashu Ramen + Izakaya",
+   "kind": "dinner",
+   "cuisine": "Japanese izakaya & ramen",
+   "area": "Franklin St",
+   "lat": 42.2615614,
+   "lon": -71.8017928
+  },
+  {
+   "name": "Alma Gaucha Steakhouse",
+   "kind": "dinner",
+   "cuisine": "Brazilian steakhouse",
+   "area": "Main St",
+   "lat": 42.2615886,
+   "lon": -71.8035321
+  },
+  {
+   "name": "Nuovo Restaurant",
+   "kind": "dinner",
+   "cuisine": "Italian",
+   "area": "Shrewsbury Street",
+   "lat": 42.2636568,
+   "lon": -71.790442
+  },
+  {
+   "name": "Cocktail Garden & Kitchen",
+   "kind": "drinks",
+   "cuisine": "Cocktails & tapas",
+   "area": "Franklin St",
+   "lat": 42.261272,
+   "lon": -71.802281
+  },
+  {
+   "name": "110 Grill - Worcester",
+   "kind": "lunch",
+   "cuisine": "American, kid friendly",
+   "area": "Front St",
+   "lat": 42.2619794,
+   "lon": -71.7990111
+  },
+  {
+   "name": "Worcester Public Market",
+   "kind": "lunch",
+   "cuisine": "Food hall, family friendly",
+   "area": "Canal District",
+   "lat": 42.258,
+   "lon": -71.798
+  },
+  {
+   "name": "Worcester Art Museum",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Salisbury St",
+   "lat": 42.2731,
+   "lon": -71.80419,
+   "price": "$22 adults; 17 and under free",
+   "blurb": "Major art museum near downtown, open 10–4 on weekends and free for anyone 17 and under",
+   "blurbEs": "Gran museo de arte cerca del centro, abierto de 10 a 4 los fines de semana y gratis para menores de 18 años"
+  },
+  {
+   "name": "Worcester Common Oval",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Downtown",
+   "lat": 42.2626,
+   "lon": -71.8023,
+   "price": "$6 skating; rentals $6",
+   "blurb": "Outdoor public skating rink behind City Hall, Dec 4, 2026 to Feb 21, 2027",
+   "blurbEs": "Pista de patinaje pública al aire libre detrás del City Hall, del 4 de diciembre de 2026 al 21 de febrero de 2027"
+  },
+  {
+   "name": "Mechanics Hall",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Main St",
+   "lat": 42.26555,
+   "lon": -71.80074,
+   "price": "Tickets",
+   "blurb": "Historic Main Street concert hall hosting holiday concerts, ballet and comedy",
+   "blurbEs": "Histórica sala de conciertos de Main Street con conciertos navideños, ballet y comedia"
+  },
+  {
+   "name": "The Hanover Theatre",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Downtown",
+   "lat": 42.261,
+   "lon": -71.803,
+   "price": "Tickets",
+   "blurb": "Downtown theatre for touring Broadway shows, concerts and A Christmas Carol each December",
+   "blurbEs": "Teatro del centro con giras de Broadway, conciertos y A Christmas Carol cada diciembre"
+  }
+ ]
+}

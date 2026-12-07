@@ -1,0 +1,110 @@
+{
+ "city": "colorado-springs",
+ "updated": "2026-12-07",
+ "source": "Dinner and drinks from OpenTable date-night and romance lists and Springsmag's 2026 best-restaurants list (Dec 2026); evergreen picks from Visit COS and venue pages",
+ "spots": [
+  {
+   "name": "Four by Brother Luck",
+   "kind": "dinner",
+   "cuisine": "Southwestern, Four Corners",
+   "area": "Downtown",
+   "lat": 38.8390093,
+   "lon": -104.8228898
+  },
+  {
+   "name": "Famous Steakhouse",
+   "kind": "dinner",
+   "cuisine": "Steakhouse",
+   "area": "Downtown",
+   "lat": 38.835121,
+   "lon": -104.8228085
+  },
+  {
+   "name": "Evergreen Restaurant",
+   "kind": "dinner",
+   "cuisine": "European",
+   "area": "North Tejon",
+   "lat": 38.8462949,
+   "lon": -104.823136
+  },
+  {
+   "name": "The Blue Star",
+   "kind": "dinner",
+   "cuisine": "American",
+   "area": "South Tejon",
+   "lat": 38.810056,
+   "lon": -104.8256171
+  },
+  {
+   "name": "The Rabbit Hole",
+   "kind": "drinks",
+   "cuisine": "Cocktails & New American",
+   "area": "Downtown",
+   "lat": 38.8354621,
+   "lon": -104.8229839
+  },
+  {
+   "name": "RYZE Skyline Lounge",
+   "kind": "drinks",
+   "cuisine": "Rooftop cocktails & American",
+   "area": "Downtown",
+   "lat": 38.8364254,
+   "lon": -104.8249573
+  },
+  {
+   "name": "Cheyenne Mountain Zoo",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Cheyenne Mountain",
+   "lat": 38.77,
+   "lon": -104.855,
+   "price": "Tickets",
+   "blurb": "Mountainside zoo famous for its giraffe herd; Electric Safari lights it up in December",
+   "blurbEs": "Zoológico en la montaña famoso por sus jirafas; en diciembre se ilumina con Electric Safari"
+  },
+  {
+   "name": "Colorado Springs Pioneers Museum",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Downtown",
+   "lat": 38.83,
+   "lon": -104.82222,
+   "price": "Free",
+   "blurb": "Free regional history museum in the 1903 county courthouse; closed Mondays",
+   "blurbEs": "Museo gratis de historia regional en el juzgado del condado de 1903; cierra los lunes"
+  },
+  {
+   "name": "Fine Arts Center at Colorado College",
+   "kind": "always",
+   "cuisine": "",
+   "area": "North End",
+   "lat": 38.84578,
+   "lon": -104.82617,
+   "price": "Tickets",
+   "blurb": "Art museum and theater company with Southwest and Native American collections",
+   "blurbEs": "Museo de arte y compañía de teatro con colecciones del suroeste y de arte nativo americano"
+  },
+  {
+   "name": "Acacia Park",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Downtown",
+   "lat": 38.8374927,
+   "lon": -104.8221969,
+   "price": "Free",
+   "blurb": "Downtown's central square, with an outdoor skating rink in winter",
+   "blurbEs": "La plaza central del centro, con pista de patinaje al aire libre en invierno"
+  },
+  {
+   "name": "Old Colorado City",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Old Colorado City",
+   "lat": 38.847,
+   "lon": -104.869,
+   "price": "Free",
+   "blurb": "Historic westside district of shops, galleries and restaurants along Colorado Avenue",
+   "blurbEs": "Barrio histórico del oeste con tiendas, galerías y restaurantes a lo largo de Colorado Avenue"
+  }
+ ]
+}

@@ -8,289 +8,188 @@ X-WR-CALDESC:Hand-checked weekend picks in Boise, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:boise-pac-12-championship-boise-state-sdsu-2026-fri-0@weekendscout.app
-DTSTAMP:20261207T094512Z
-DTSTART:20261205T010000Z
-DTEND:20261205T030000Z
-SUMMARY:Pac-12 Football Championship: Boise State vs. San Diego State
-LOCATION:Albertsons Stadium\, 1400 Bronco Ln\, Boise\, ID 83725
-DESCRIPTION:Boise State hosts San Diego State for the Pac-12 title on the 
- blue turf\, a rematch of the Aztecs' late 22-20 win. Friday night kickoff 
- on CBS. Tickets. Details: https://weekendscout.app/e/boise/pac-12-champion
- ship-boise-state-sdsu-2026/
-URL:https://weekendscout.app/e/boise/pac-12-championship-boise-state-sdsu-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:boise-steelheads-rapid-city-rush-2026-12-04-fri-0@weekendscout.app
-DTSTAMP:20261207T094512Z
-DTSTART:20261205T021000Z
-DTEND:20261205T041000Z
-SUMMARY:Idaho Steelheads vs. Rapid City Rush
+UID:boise-steelheads-tulsa-oilers-2026-12-11-fri-0@weekendscout.app
+DTSTAMP:20261207T101054Z
+DTSTART:20261212T021000Z
+DTEND:20261212T041000Z
+SUMMARY:Idaho Steelheads vs. Tulsa Oilers
 LOCATION:Idaho Central Arena\, 233 S Capitol Blvd\, Boise\, ID 83702
-DESCRIPTION:Three ECHL hockey games downtown in three days\; Saturday is t
- he 29th annual Teddy Bear Toss. Tickets. Details: https://weekendscout.app
- /e/boise/steelheads-rapid-city-rush-2026-12-04/
-URL:https://weekendscout.app/e/boise/steelheads-rapid-city-rush-2026-12-04/
+DESCRIPTION:ECHL hockey downtown on Friday and Saturday nights\; Saturday'
+ s game has a Higgins & Rutledge giveaway. Tickets. Details: https://weeken
+ dscout.app/e/boise/steelheads-tulsa-oilers-2026-12-11/
+URL:https://weekendscout.app/e/boise/steelheads-tulsa-oilers-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
-UID:boise-steelheads-rapid-city-rush-2026-12-04-sat-0@weekendscout.app
-DTSTAMP:20261207T094512Z
-DTSTART:20261206T021000Z
-DTEND:20261206T041000Z
-SUMMARY:Idaho Steelheads vs. Rapid City Rush
+UID:boise-steelheads-tulsa-oilers-2026-12-11-sat-0@weekendscout.app
+DTSTAMP:20261207T101054Z
+DTSTART:20261213T021000Z
+DTEND:20261213T041000Z
+SUMMARY:Idaho Steelheads vs. Tulsa Oilers
 LOCATION:Idaho Central Arena\, 233 S Capitol Blvd\, Boise\, ID 83702
-DESCRIPTION:Three ECHL hockey games downtown in three days\; Saturday is t
- he 29th annual Teddy Bear Toss. Tickets. Details: https://weekendscout.app
- /e/boise/steelheads-rapid-city-rush-2026-12-04/
-URL:https://weekendscout.app/e/boise/steelheads-rapid-city-rush-2026-12-04/
+DESCRIPTION:ECHL hockey downtown on Friday and Saturday nights\; Saturday'
+ s game has a Higgins & Rutledge giveaway. Tickets. Details: https://weeken
+ dscout.app/e/boise/steelheads-tulsa-oilers-2026-12-11/
+URL:https://weekendscout.app/e/boise/steelheads-tulsa-oilers-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
-UID:boise-steelheads-rapid-city-rush-2026-12-04-sun-0@weekendscout.app
-DTSTAMP:20261207T094512Z
-DTSTART:20261206T231000Z
-DTEND:20261207T011000Z
-SUMMARY:Idaho Steelheads vs. Rapid City Rush
-LOCATION:Idaho Central Arena\, 233 S Capitol Blvd\, Boise\, ID 83702
-DESCRIPTION:Three ECHL hockey games downtown in three days\; Saturday is t
- he 29th annual Teddy Bear Toss. Tickets. Details: https://weekendscout.app
- /e/boise/steelheads-rapid-city-rush-2026-12-04/
-URL:https://weekendscout.app/e/boise/steelheads-rapid-city-rush-2026-12-04/
-END:VEVENT
-BEGIN:VEVENT
-UID:boise-disney-on-ice-jump-in-boise-2026-sat-0@weekendscout.app
-DTSTAMP:20261207T094512Z
-DTSTART:20261205T173000Z
-DTEND:20261205T193000Z
-SUMMARY:Disney On Ice: Jump In!
-LOCATION:ExtraMile Arena\, 1910 University Dr\, Boise\, ID 83725
-DESCRIPTION:Disney characters skate through favorite stories\, with five s
- hows over Saturday and Sunday. Tickets. Details: https://weekendscout.app/
- e/boise/disney-on-ice-jump-in-boise-2026/
-URL:https://weekendscout.app/e/boise/disney-on-ice-jump-in-boise-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:boise-disney-on-ice-jump-in-boise-2026-sat-1@weekendscout.app
-DTSTAMP:20261207T094512Z
-DTSTART:20261205T213000Z
-DTEND:20261205T233000Z
-SUMMARY:Disney On Ice: Jump In!
-LOCATION:ExtraMile Arena\, 1910 University Dr\, Boise\, ID 83725
-DESCRIPTION:Disney characters skate through favorite stories\, with five s
- hows over Saturday and Sunday. Tickets. Details: https://weekendscout.app/
- e/boise/disney-on-ice-jump-in-boise-2026/
-URL:https://weekendscout.app/e/boise/disney-on-ice-jump-in-boise-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:boise-disney-on-ice-jump-in-boise-2026-sat-2@weekendscout.app
-DTSTAMP:20261207T094512Z
-DTSTART:20261206T013000Z
-DTEND:20261206T033000Z
-SUMMARY:Disney On Ice: Jump In!
-LOCATION:ExtraMile Arena\, 1910 University Dr\, Boise\, ID 83725
-DESCRIPTION:Disney characters skate through favorite stories\, with five s
- hows over Saturday and Sunday. Tickets. Details: https://weekendscout.app/
- e/boise/disney-on-ice-jump-in-boise-2026/
-URL:https://weekendscout.app/e/boise/disney-on-ice-jump-in-boise-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:boise-disney-on-ice-jump-in-boise-2026-sun-0@weekendscout.app
-DTSTAMP:20261207T094512Z
-DTSTART:20261206T173000Z
-DTEND:20261206T193000Z
-SUMMARY:Disney On Ice: Jump In!
-LOCATION:ExtraMile Arena\, 1910 University Dr\, Boise\, ID 83725
-DESCRIPTION:Disney characters skate through favorite stories\, with five s
- hows over Saturday and Sunday. Tickets. Details: https://weekendscout.app/
- e/boise/disney-on-ice-jump-in-boise-2026/
-URL:https://weekendscout.app/e/boise/disney-on-ice-jump-in-boise-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:boise-disney-on-ice-jump-in-boise-2026-sun-1@weekendscout.app
-DTSTAMP:20261207T094512Z
-DTSTART:20261206T213000Z
-DTEND:20261206T233000Z
-SUMMARY:Disney On Ice: Jump In!
-LOCATION:ExtraMile Arena\, 1910 University Dr\, Boise\, ID 83725
-DESCRIPTION:Disney characters skate through favorite stories\, with five s
- hows over Saturday and Sunday. Tickets. Details: https://weekendscout.app/
- e/boise/disney-on-ice-jump-in-boise-2026/
-URL:https://weekendscout.app/e/boise/disney-on-ice-jump-in-boise-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:boise-beauty-and-the-beast-morrison-2026-fri-0@weekendscout.app
-DTSTAMP:20261207T094512Z
-DTSTART:20261205T020000Z
-DTEND:20261205T040000Z
-SUMMARY:Beauty and the Beast
-LOCATION:Morrison Center for the Performing Arts\, 2201 W Friendship Ln\, 
- Boise\, ID 83725
-DESCRIPTION:The new North American tour of Disney's musical plays five sho
- ws this weekend as part of Broadway in Boise. Saturday's 1 p.m. show has A
- SL interpretation and audio description. Tickets. Details: https://weekend
- scout.app/e/boise/beauty-and-the-beast-morrison-2026/
-URL:https://weekendscout.app/e/boise/beauty-and-the-beast-morrison-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:boise-beauty-and-the-beast-morrison-2026-sat-0@weekendscout.app
-DTSTAMP:20261207T094512Z
-DTSTART:20261205T200000Z
-DTEND:20261205T220000Z
-SUMMARY:Beauty and the Beast
-LOCATION:Morrison Center for the Performing Arts\, 2201 W Friendship Ln\, 
- Boise\, ID 83725
-DESCRIPTION:The new North American tour of Disney's musical plays five sho
- ws this weekend as part of Broadway in Boise. Saturday's 1 p.m. show has A
- SL interpretation and audio description. Tickets. Details: https://weekend
- scout.app/e/boise/beauty-and-the-beast-morrison-2026/
-URL:https://weekendscout.app/e/boise/beauty-and-the-beast-morrison-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:boise-beauty-and-the-beast-morrison-2026-sat-1@weekendscout.app
-DTSTAMP:20261207T094512Z
-DTSTART:20261206T020000Z
-DTEND:20261206T040000Z
-SUMMARY:Beauty and the Beast
-LOCATION:Morrison Center for the Performing Arts\, 2201 W Friendship Ln\, 
- Boise\, ID 83725
-DESCRIPTION:The new North American tour of Disney's musical plays five sho
- ws this weekend as part of Broadway in Boise. Saturday's 1 p.m. show has A
- SL interpretation and audio description. Tickets. Details: https://weekend
- scout.app/e/boise/beauty-and-the-beast-morrison-2026/
-URL:https://weekendscout.app/e/boise/beauty-and-the-beast-morrison-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:boise-beauty-and-the-beast-morrison-2026-sun-0@weekendscout.app
-DTSTAMP:20261207T094512Z
-DTSTART:20261206T200000Z
-DTEND:20261206T220000Z
-SUMMARY:Beauty and the Beast
-LOCATION:Morrison Center for the Performing Arts\, 2201 W Friendship Ln\, 
- Boise\, ID 83725
-DESCRIPTION:The new North American tour of Disney's musical plays five sho
- ws this weekend as part of Broadway in Boise. Saturday's 1 p.m. show has A
- SL interpretation and audio description. Tickets. Details: https://weekend
- scout.app/e/boise/beauty-and-the-beast-morrison-2026/
-URL:https://weekendscout.app/e/boise/beauty-and-the-beast-morrison-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:boise-beauty-and-the-beast-morrison-2026-sun-1@weekendscout.app
-DTSTAMP:20261207T094512Z
-DTSTART:20261207T013000Z
-DTEND:20261207T033000Z
-SUMMARY:Beauty and the Beast
-LOCATION:Morrison Center for the Performing Arts\, 2201 W Friendship Ln\, 
- Boise\, ID 83725
-DESCRIPTION:The new North American tour of Disney's musical plays five sho
- ws this weekend as part of Broadway in Boise. Saturday's 1 p.m. show has A
- SL interpretation and audio description. Tickets. Details: https://weekend
- scout.app/e/boise/beauty-and-the-beast-morrison-2026/
-URL:https://weekendscout.app/e/boise/beauty-and-the-beast-morrison-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:boise-a-little-princess-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261207T094512Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-TRANSP:TRANSPARENT
-SUMMARY:A Little Princess
-LOCATION:Boise Little Theater\, 100 E Fort St\, Boise\, ID 83702
-DESCRIPTION:The community theater's holiday-season production of the class
- ic story\, running through Dec 19. Tickets. Details: https://weekendscout.
- app/e/boise/a-little-princess-2026-12/
-URL:https://weekendscout.app/e/boise/a-little-princess-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:boise-a-little-princess-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261207T094512Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-TRANSP:TRANSPARENT
-SUMMARY:A Little Princess
-LOCATION:Boise Little Theater\, 100 E Fort St\, Boise\, ID 83702
-DESCRIPTION:The community theater's holiday-season production of the class
- ic story\, running through Dec 19. Tickets. Details: https://weekendscout.
- app/e/boise/a-little-princess-2026-12/
-URL:https://weekendscout.app/e/boise/a-little-princess-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:boise-a-little-princess-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261207T094512Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-TRANSP:TRANSPARENT
-SUMMARY:A Little Princess
-LOCATION:Boise Little Theater\, 100 E Fort St\, Boise\, ID 83702
-DESCRIPTION:The community theater's holiday-season production of the class
- ic story\, running through Dec 19. Tickets. Details: https://weekendscout.
- app/e/boise/a-little-princess-2026-12/
-URL:https://weekendscout.app/e/boise/a-little-princess-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:boise-winter-garden-aglow-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261207T094512Z
-DTSTART:20261205T010000Z
-DTEND:20261205T040000Z
+UID:boise-winter-garden-aglow-2026-12-11-fri-0@weekendscout.app
+DTSTAMP:20261207T101054Z
+DTSTART:20261212T010000Z
+DTEND:20261212T040000Z
 SUMMARY:Winter Garden aGlow
 LOCATION:Idaho Botanical Garden\, 2355 Old Penitentiary Rd\, Boise\, ID 83
  712
 DESCRIPTION:The botanical garden's holiday light show\, with the Yuletide 
- Bar on Friday and Saturday and Santa on Sunday\, a discount night. No dogs
- . $20 adults\, $16 youth\; under 3 free. Details: https://weekendscout.app
- /e/boise/winter-garden-aglow-2026-12/
-URL:https://weekendscout.app/e/boise/winter-garden-aglow-2026-12/
+ Bar (21+) on Friday and Saturday and Santa on Sunday\, a discount night. T
+ imed entry\; no pets. $20 adults\, $16 youth\; Sun discount $16/$11\; unde
+ r 3 free. Details: https://weekendscout.app/e/boise/winter-garden-aglow-20
+ 26-12-11/
+URL:https://weekendscout.app/e/boise/winter-garden-aglow-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
-UID:boise-winter-garden-aglow-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261207T094512Z
-DTSTART:20261206T010000Z
-DTEND:20261206T040000Z
+UID:boise-winter-garden-aglow-2026-12-11-sat-0@weekendscout.app
+DTSTAMP:20261207T101054Z
+DTSTART:20261213T010000Z
+DTEND:20261213T040000Z
 SUMMARY:Winter Garden aGlow
 LOCATION:Idaho Botanical Garden\, 2355 Old Penitentiary Rd\, Boise\, ID 83
  712
 DESCRIPTION:The botanical garden's holiday light show\, with the Yuletide 
- Bar on Friday and Saturday and Santa on Sunday\, a discount night. No dogs
- . $20 adults\, $16 youth\; under 3 free. Details: https://weekendscout.app
- /e/boise/winter-garden-aglow-2026-12/
-URL:https://weekendscout.app/e/boise/winter-garden-aglow-2026-12/
+ Bar (21+) on Friday and Saturday and Santa on Sunday\, a discount night. T
+ imed entry\; no pets. $20 adults\, $16 youth\; Sun discount $16/$11\; unde
+ r 3 free. Details: https://weekendscout.app/e/boise/winter-garden-aglow-20
+ 26-12-11/
+URL:https://weekendscout.app/e/boise/winter-garden-aglow-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
-UID:boise-winter-garden-aglow-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261207T094512Z
-DTSTART:20261207T000000Z
-DTEND:20261207T030000Z
+UID:boise-winter-garden-aglow-2026-12-11-sun-0@weekendscout.app
+DTSTAMP:20261207T101054Z
+DTSTART:20261214T000000Z
+DTEND:20261214T030000Z
 SUMMARY:Winter Garden aGlow
 LOCATION:Idaho Botanical Garden\, 2355 Old Penitentiary Rd\, Boise\, ID 83
  712
 DESCRIPTION:The botanical garden's holiday light show\, with the Yuletide 
- Bar on Friday and Saturday and Santa on Sunday\, a discount night. No dogs
- . $20 adults\, $16 youth\; under 3 free. Details: https://weekendscout.app
- /e/boise/winter-garden-aglow-2026-12/
-URL:https://weekendscout.app/e/boise/winter-garden-aglow-2026-12/
+ Bar (21+) on Friday and Saturday and Santa on Sunday\, a discount night. T
+ imed entry\; no pets. $20 adults\, $16 youth\; Sun discount $16/$11\; unde
+ r 3 free. Details: https://weekendscout.app/e/boise/winter-garden-aglow-20
+ 26-12-11/
+URL:https://weekendscout.app/e/boise/winter-garden-aglow-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
-UID:boise-capital-city-public-market-2026-12-05-sat-0@weekendscout.app
-DTSTAMP:20261207T094512Z
-DTSTART:20261205T163000Z
-DTEND:20261205T203000Z
+UID:boise-holidays-on-the-grove-2026-12-11-fri-0@weekendscout.app
+DTSTAMP:20261207T101054Z
+DTSTART:20261211T230000Z
+DTEND:20261212T030000Z
+SUMMARY:Holidays on the Grove
+LOCATION:Grove Plaza\, 827 W Main St\, Boise\, ID 83702
+DESCRIPTION:Evening holiday programming with vendors on downtown's Grove P
+ laza: the Capital Quad Choir on Friday\, and singer Kendra Kae at 4 p.m. p
+ lus Santa Paws from 5 to 7 p.m. on Saturday. Weather permitting. Free to a
+ ttend. Details: https://weekendscout.app/e/boise/holidays-on-the-grove-202
+ 6-12-11/
+URL:https://weekendscout.app/e/boise/holidays-on-the-grove-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:boise-holidays-on-the-grove-2026-12-11-sat-0@weekendscout.app
+DTSTAMP:20261207T101054Z
+DTSTART:20261212T230000Z
+DTEND:20261213T030000Z
+SUMMARY:Holidays on the Grove
+LOCATION:Grove Plaza\, 827 W Main St\, Boise\, ID 83702
+DESCRIPTION:Evening holiday programming with vendors on downtown's Grove P
+ laza: the Capital Quad Choir on Friday\, and singer Kendra Kae at 4 p.m. p
+ lus Santa Paws from 5 to 7 p.m. on Saturday. Weather permitting. Free to a
+ ttend. Details: https://weekendscout.app/e/boise/holidays-on-the-grove-202
+ 6-12-11/
+URL:https://weekendscout.app/e/boise/holidays-on-the-grove-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:boise-capital-city-public-market-2026-12-12-sat-0@weekendscout.app
+DTSTAMP:20261207T101054Z
+DTSTART:20261212T163000Z
+DTEND:20261212T203000Z
 SUMMARY:Capital City Public Market
 LOCATION:Grove Plaza\, 827 W Main St\, Boise\, ID 83702
-DESCRIPTION:Downtown's Saturday market with about 30 vendors selling local
-  food\, drinks and handmade goods\, plus live music\; it runs every Saturd
- ay through Dec 19. Free. Details: https://weekendscout.app/e/boise/capital
- -city-public-market-2026-12-05/
-URL:https://weekendscout.app/e/boise/capital-city-public-market-2026-12-05/
+DESCRIPTION:Downtown's Saturday market with local food\, makers\, nonprofi
+ ts and live music\; it runs every Saturday through Dec 19. Free. Details: 
+ https://weekendscout.app/e/boise/capital-city-public-market-2026-12-12/
+URL:https://weekendscout.app/e/boise/capital-city-public-market-2026-12-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:boise-meridian-winter-lights-parade-2026-fri-0@weekendscout.app
-DTSTAMP:20261207T094512Z
-DTSTART:20261205T003000Z
-DTEND:20261205T023000Z
-SUMMARY:Meridian Winter Lights Parade & Tree Lighting
-LOCATION:Downtown Meridian\, 804 N Main St\, Meridian\, ID 83642
-DESCRIPTION:Pre-parade entertainment and free hot cocoa start at 5:30 p.m.
- \, then the lighted parade rolls through downtown Meridian at 7 p.m. Free.
-  Details: https://weekendscout.app/e/boise/meridian-winter-lights-parade-2
- 026/
-URL:https://weekendscout.app/e/boise/meridian-winter-lights-parade-2026/
+UID:boise-a-little-princess-2026-12-11-fri-0@weekendscout.app
+DTSTAMP:20261207T101054Z
+DTSTART:20261212T023000Z
+DTEND:20261212T043000Z
+SUMMARY:A Little Princess
+LOCATION:Boise Little Theater\, 100 E Fort St\, Boise\, ID 83702
+DESCRIPTION:The community theater's holiday-season production of the class
+ ic story\, running through Dec 19. Tickets. Details: https://weekendscout.
+ app/e/boise/a-little-princess-2026-12-11/
+URL:https://weekendscout.app/e/boise/a-little-princess-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:boise-a-little-princess-2026-12-11-sat-0@weekendscout.app
+DTSTAMP:20261207T101054Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+TRANSP:TRANSPARENT
+SUMMARY:A Little Princess
+LOCATION:Boise Little Theater\, 100 E Fort St\, Boise\, ID 83702
+DESCRIPTION:The community theater's holiday-season production of the class
+ ic story\, running through Dec 19. Tickets. Details: https://weekendscout.
+ app/e/boise/a-little-princess-2026-12-11/
+URL:https://weekendscout.app/e/boise/a-little-princess-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:boise-a-little-princess-2026-12-11-sun-0@weekendscout.app
+DTSTAMP:20261207T101054Z
+DTSTART:20261213T210000Z
+DTEND:20261213T230000Z
+SUMMARY:A Little Princess
+LOCATION:Boise Little Theater\, 100 E Fort St\, Boise\, ID 83702
+DESCRIPTION:The community theater's holiday-season production of the class
+ ic story\, running through Dec 19. Tickets. Details: https://weekendscout.
+ app/e/boise/a-little-princess-2026-12-11/
+URL:https://weekendscout.app/e/boise/a-little-princess-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:boise-boise-state-mbb-tamucc-2026-12-12-sat-0@weekendscout.app
+DTSTAMP:20261207T101054Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+TRANSP:TRANSPARENT
+SUMMARY:Boise State Men's Basketball vs. Texas A&M-Corpus Christi
+LOCATION:ExtraMile Arena\, 1910 University Dr\, Boise\, ID 83725
+DESCRIPTION:The Broncos host the Islanders in a nonconference game on camp
+ us. Tickets. Details: https://weekendscout.app/e/boise/boise-state-mbb-tam
+ ucc-2026-12-12/
+URL:https://weekendscout.app/e/boise/boise-state-mbb-tamucc-2026-12-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:boise-millennial-choirs-fall-on-your-knees-2026-fri-0@weekendscout.app
+DTSTAMP:20261207T101054Z
+DTSTART:20261212T000000Z
+DTEND:20261212T020000Z
+SUMMARY:Millennial Choirs & Orchestras: Fall on Your Knees
+LOCATION:Morrison Center for the Performing Arts\, 2201 W Friendship Ln\, 
+ Boise\, ID 83725
+DESCRIPTION:A youth choir and orchestra's Christmas concert\, with two per
+ formances on Friday. Tickets. Details: https://weekendscout.app/e/boise/mi
+ llennial-choirs-fall-on-your-knees-2026/
+URL:https://weekendscout.app/e/boise/millennial-choirs-fall-on-your-knees-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:boise-millennial-choirs-fall-on-your-knees-2026-fri-1@weekendscout.app
+DTSTAMP:20261207T101054Z
+DTSTART:20261212T030000Z
+DTEND:20261212T050000Z
+SUMMARY:Millennial Choirs & Orchestras: Fall on Your Knees
+LOCATION:Morrison Center for the Performing Arts\, 2201 W Friendship Ln\, 
+ Boise\, ID 83725
+DESCRIPTION:A youth choir and orchestra's Christmas concert\, with two per
+ formances on Friday. Tickets. Details: https://weekendscout.app/e/boise/mi
+ llennial-choirs-fall-on-your-knees-2026/
+URL:https://weekendscout.app/e/boise/millennial-choirs-fall-on-your-knees-2026/
 END:VEVENT
 END:VCALENDAR
