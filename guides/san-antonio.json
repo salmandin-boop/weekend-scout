@@ -1,7 +1,7 @@
 {
  "city": "san-antonio",
- "updated": "2026-11-30",
- "source": "Visit San Antonio 2026–27 holiday lights guide",
+ "updated": "2026-12-07",
+ "source": "Visit San Antonio 2026–27 holiday lights guide; New Year's Eve: organizers' official pages (Dec 2026)",
  "guides": [
   {
    "slug": "christmas-lights",
@@ -92,6 +92,66 @@
      "blurb": "Light displays, rides and holiday shows, with New Year's Eve fireworks.",
      "blurbEs": "Luces, juegos y espectáculos navideños, con fuegos artificiales en Año Nuevo.",
      "kids": true,
+     "lat": 29.5998,
+     "lon": -98.6089
+    }
+   ]
+  },
+  {
+   "slug": "new-years-eve",
+   "title": "New Year's Eve",
+   "icon": "🎆",
+   "until": "2027-01-01",
+   "updated": "2026-12-07",
+   "intro": "Where to ring in 2027 in and around San Antonio: fireworks, countdowns, family noon-year parties and ticketed celebrations on Dec 31, each checked on the organizer's page.",
+   "items": [
+    {
+     "name": "Celebrate SA: NYE Party and Countdown",
+     "dates": "Thu Dec 31, 6 PM–midnight",
+     "venue": "Hemisfair",
+     "area": "Downtown",
+     "addr": "434 S Alamo St, San Antonio, TX 78205",
+     "price": "check",
+     "priceLabel": "See site",
+     "start": "2026-12-31T18:00",
+     "end": "2027-01-01T00:00",
+     "url": "https://saparks.org/events/celebrate-sa-nye-party-and-countdown-4/",
+     "blurb": "San Antonio's official New Year's Eve party and countdown, run by the San Antonio Parks Foundation at Hemisfair.",
+     "blurbEs": "La fiesta oficial de Año Nuevo de San Antonio, con cuenta regresiva, organizada por la San Antonio Parks Foundation en Hemisfair.",
+     "kids": false,
+     "lat": 29.417,
+     "lon": -98.4835
+    },
+    {
+     "name": "Celebrate SA: NYE Kids Countdown",
+     "dates": "Thu Dec 31, 6–8 PM",
+     "venue": "Yanaguana Garden at Hemisfair",
+     "area": "Downtown",
+     "addr": "434 S Alamo St, San Antonio, TX 78205",
+     "price": "check",
+     "priceLabel": "See site",
+     "start": "2026-12-31T18:00",
+     "end": "2026-12-31T20:00",
+     "url": "https://saparks.org/events/celebrate-sa-kids-countdown/",
+     "blurb": "A family evening with story time, New Year crafts, music and games, ending in an early countdown at 8 PM.",
+     "blurbEs": "Una tarde familiar con cuentos, manualidades de Año Nuevo, música y juegos, que termina con una cuenta regresiva anticipada a las 8 p. m.",
+     "kids": true,
+     "lat": 29.417,
+     "lon": -98.4835
+    },
+    {
+     "name": "New Year's 360 Fireworks Celebration",
+     "dates": "Thu Dec 31",
+     "venue": "Six Flags Fiesta Texas",
+     "area": "Northwest San Antonio",
+     "addr": "17000 W I-10, San Antonio, TX 78257",
+     "price": "check",
+     "priceLabel": "Park entry",
+     "start": "2026-12-31",
+     "url": "https://www.sixflags.com/fiestatexas/events/new-years-fireworks-celebration",
+     "blurb": "Six Flags Fiesta Texas bills this as South Texas's largest fireworks display, launched from the park's quarry walls.",
+     "blurbEs": "Six Flags Fiesta Texas lo presenta como el mayor espectáculo de fuegos artificiales del sur de Texas, lanzados desde las paredes de la cantera del parque.",
+     "kids": false,
      "lat": 29.5998,
      "lon": -98.6089
     }

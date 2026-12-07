@@ -1,7 +1,7 @@
 {
  "city": "los-angeles",
- "updated": "2026-11-30",
- "source": "resident.com and HOLA! USA Nov 2026 guides; organizers' sites",
+ "updated": "2026-12-07",
+ "source": "resident.com and HOLA! USA Nov 2026 guides; organizers' sites; New Year's Eve: organizers' official pages (Dec 2026)",
  "guides": [
   {
    "slug": "christmas-lights",
@@ -136,6 +136,66 @@
      "kids": true,
      "lat": 34.1027,
      "lon": -118.3405
+    }
+   ]
+  },
+  {
+   "slug": "new-years-eve",
+   "title": "New Year's Eve",
+   "icon": "🎆",
+   "until": "2027-01-01",
+   "updated": "2026-12-07",
+   "intro": "Where to ring in 2027 in and around Los Angeles: fireworks, countdowns, family noon-year parties and ticketed celebrations on Dec 31, each checked on the organizer's page.",
+   "items": [
+    {
+     "name": "N.Y.E.L.A. at Gloria Molina Grand Park",
+     "dates": "Thu Dec 31, 8 PM–1 AM",
+     "venue": "Gloria Molina Grand Park",
+     "area": "Downtown LA (Civic Center)",
+     "addr": "200 N Grand Ave, Los Angeles, CA 90012",
+     "price": "free",
+     "priceLabel": "Free (RSVP)",
+     "start": "2026-12-31T20:00",
+     "end": "2027-01-01T01:00",
+     "url": "https://grandparkla.org/nyela",
+     "blurb": "LA's free countdown to 2027 has two music stages and a food court, and the midnight countdown is projected onto City Hall. It is open to all ages, happens rain or shine, and asks for a free RSVP.",
+     "blurbEs": "La celebración gratuita de Año Nuevo de Los Ángeles para recibir el 2027, con dos escenarios de música, zona de comida y una cuenta regresiva a medianoche proyectada sobre el Ayuntamiento. Para todas las edades, llueva o truene; se pide confirmar asistencia gratis.",
+     "kids": true,
+     "lat": 34.0567,
+     "lon": -118.2472
+    },
+    {
+     "name": "Noon Year's Eve at Discovery Cube LA",
+     "dates": "Thu Dec 31, 9 AM–6 PM",
+     "venue": "Discovery Cube Los Angeles",
+     "area": "Sylmar",
+     "addr": "11800 Foothill Blvd, Sylmar, CA 91342",
+     "price": "paid",
+     "priceLabel": "Tickets",
+     "start": "2026-12-31T09:00",
+     "end": "2026-12-31T18:00",
+     "url": "https://www.discoverycube.org/los-angeles/events/noon-years-eve/",
+     "blurb": "A family New Year's party at the science museum with balloon drops at noon and 3 PM, apple cider and ginger ale toasts, and a live DJ dance area. Tickets are sold separately for this event.",
+     "blurbEs": "Una fiesta familiar de Año Nuevo en el museo de ciencias, con caída de globos al mediodía y a las 3 PM, brindis con sidra de manzana y ginger ale, y pista de baile con DJ en vivo. Requiere boleto especial para el evento.",
+     "kids": true,
+     "lat": 34.2729,
+     "lon": -118.3954
+    },
+    {
+     "name": "Glitz & Glamour Masquerade on the Queen Mary",
+     "dates": "Thu Dec 31, evening; fireworks at midnight",
+     "venue": "The Queen Mary",
+     "area": "Long Beach",
+     "addr": "1126 Queens Highway, Long Beach, CA 90802",
+     "price": "paid",
+     "priceLabel": "From $175",
+     "start": "2026-12-31",
+     "url": "https://www.queenmary.com/new-years-eve-celebrations.htm",
+     "blurb": "A formal masquerade party aboard the historic ship, ending with a 15-minute midnight fireworks show over Long Beach Harbor. General admission is $175 in advance or $195 on the day; VIP is $295.",
+     "blurbEs": "Una fiesta de máscaras de gala a bordo del histórico barco, con un espectáculo de fuegos artificiales de 15 minutos a medianoche sobre el puerto de Long Beach. La entrada general cuesta $175 por adelantado o $195 el mismo día; la VIP, $295.",
+     "kids": false,
+     "lat": 33.7531,
+     "lon": -118.1897
     }
    ]
   }

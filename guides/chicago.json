@@ -1,7 +1,7 @@
 {
  "city": "chicago",
- "updated": "2026-11-24",
- "source": "Choose Chicago 2026 holiday lights guide; NBC Chicago (Nov 15, 2026)",
+ "updated": "2026-12-07",
+ "source": "Choose Chicago 2026 holiday lights guide; NBC Chicago (Nov 15, 2026); New Year's Eve: organizers' official pages (Dec 2026)",
  "guides": [
   {
    "slug": "christmas-lights",
@@ -165,6 +165,98 @@
      "kids": true,
      "lat": 41.7644,
      "lon": -88.3089
+    }
+   ]
+  },
+  {
+   "slug": "new-years-eve",
+   "title": "New Year's Eve",
+   "icon": "🎆",
+   "until": "2027-01-01",
+   "updated": "2026-12-07",
+   "intro": "Where to ring in 2027 in and around Chicago: fireworks, countdowns, family noon-year parties and ticketed celebrations on Dec 31, each checked on the organizer's page.",
+   "items": [
+    {
+     "name": "New Year's Eve Fireworks at Navy Pier",
+     "dates": "Thu Dec 31, 11:59 PM",
+     "venue": "Navy Pier",
+     "area": "Streeterville",
+     "addr": "600 E Grand Ave, Chicago, IL 60611",
+     "price": "free",
+     "priceLabel": "Free",
+     "start": "2026-12-31T23:59",
+     "url": "https://navypier.org/location/navy-pier/",
+     "blurb": "A free midnight fireworks show over the lake, plus a drone show. The pier is open to everyone that night, with DJs and outdoor screens showing the televised celebration.",
+     "blurbEs": "Un espectáculo gratis de fuegos artificiales a medianoche sobre el lago, además de un show de drones. El muelle está abierto a todos esa noche, con DJs y pantallas al aire libre que transmiten la celebración televisada.",
+     "kids": false,
+     "lat": 41.8924,
+     "lon": -87.6106
+    },
+    {
+     "name": "Chicago Riverwalk Midnight Fireworks",
+     "dates": "Thu Dec 31, midnight",
+     "venue": "Chicago Riverwalk (Franklin St to Columbus Dr)",
+     "area": "Downtown / The Loop",
+     "addr": "Chicago Riverwalk, Franklin St to Columbus Dr, Chicago, IL",
+     "price": "free",
+     "priceLabel": "Free",
+     "start": "2026-12-31T23:59",
+     "url": "https://www.choosechicago.com/nye2027",
+     "blurb": "Midnight fireworks along the Chicago River from Franklin Street to Columbus Drive, with an Art on theMART projection. Free and open to everyone, no tickets needed.",
+     "blurbEs": "Fuegos artificiales a medianoche a lo largo del río Chicago, de Franklin Street a Columbus Drive, con una proyección de Art on theMART. Gratis y abierto a todos, sin boletos.",
+     "kids": false,
+     "lat": 41.8885,
+     "lon": -87.6355
+    },
+    {
+     "name": "New Year's Eve Bubble Bash",
+     "dates": "Thu Dec 31, 9 AM–1 PM",
+     "venue": "DuPage Children's Museum",
+     "area": "Naperville",
+     "addr": "301 N Washington St, Naperville, IL 60540",
+     "price": "paid",
+     "priceLabel": "$40 ($30 members)",
+     "start": "2026-12-31T09:00",
+     "end": "2026-12-31T13:00",
+     "url": "https://dupagechildrens.org/family-fun/bubble-bash/",
+     "blurb": "A family New Year's Eve party with live music at 10:00 and 10:45 and a noon countdown with confetti and bubbles. Kids under 1 are free but still need a ticket.",
+     "blurbEs": "Una fiesta familiar de Fin de Año con música en vivo a las 10:00 y a las 10:45 y una cuenta regresiva al mediodía con confeti y burbujas. Los menores de 1 año entran gratis, pero necesitan boleto.",
+     "kids": true,
+     "lat": 41.7787,
+     "lon": -88.1486
+    },
+    {
+     "name": "New Year's Eve Bash at Kohl Children's Museum",
+     "dates": "Thu Dec 31, 8:30–11 AM & 12:30–3 PM",
+     "venue": "Kohl Children's Museum",
+     "area": "Glenview",
+     "addr": "2100 Patriot Blvd, Glenview, IL 60026",
+     "price": "paid",
+     "priceLabel": "$36 ($26 members)",
+     "start": "2026-12-31T08:30",
+     "end": "2026-12-31T15:00",
+     "url": "https://www.kohlchildrensmuseum.org/?p=2041",
+     "blurb": "Young kids ring in 2027 before bedtime with a bubble show, crafts, music and a confetti drop at the end of each session. Adults and children both need tickets; babies under 12 months are free.",
+     "blurbEs": "Los más pequeños reciben el 2027 antes de dormir con show de burbujas, manualidades, música y lluvia de confeti al final de cada sesión. Adultos y niños necesitan boleto; los bebés menores de 12 meses entran gratis.",
+     "kids": true,
+     "lat": 42.0936,
+     "lon": -87.826
+    },
+    {
+     "name": "New Year's Eve Fireworks Cruise",
+     "dates": "Thu Dec 31, 90-minute cruise through midnight",
+     "venue": "Wendella Boats, Michigan Avenue dock",
+     "area": "Magnificent Mile",
+     "addr": "400 N Michigan Ave, Chicago, IL 60611",
+     "price": "paid",
+     "priceLabel": "$50",
+     "start": "2026-12-31",
+     "url": "https://wendellaboats.com/products/new-year-s-eve-fireworks-cruise",
+     "blurb": "A 90-minute family-friendly cruise that stops at a prime viewing spot just before midnight for the fireworks. Tickets are $50 for adults and kids; drinks are extra at the onboard bar.",
+     "blurbEs": "Un paseo en barco de 90 minutos, apto para familias, que se detiene en un buen punto justo antes de medianoche para ver los fuegos artificiales. Los boletos cuestan $50 para adultos y niños; las bebidas se pagan aparte en el bar a bordo.",
+     "kids": true,
+     "lat": 41.8894,
+     "lon": -87.6248
     }
    ]
   }

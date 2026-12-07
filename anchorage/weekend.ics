@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:anchorage-celtic-woman-2026-12-11-fri-0@weekendscout.app
-DTSTAMP:20261207T110759Z
+DTSTAMP:20261207T201502Z
 DTSTART:20261212T043000Z
 DTEND:20261212T063000Z
 SUMMARY:Celtic Woman: Silver Bells Christmas Tour
@@ -22,7 +22,7 @@ URL:https://weekendscout.app/e/anchorage/celtic-woman-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:anchorage-celtic-woman-2026-12-11-sat-0@weekendscout.app
-DTSTAMP:20261207T110759Z
+DTSTAMP:20261207T201502Z
 DTSTART:20261212T230000Z
 DTEND:20261213T010000Z
 SUMMARY:Celtic Woman: Silver Bells Christmas Tour
@@ -35,7 +35,7 @@ URL:https://weekendscout.app/e/anchorage/celtic-woman-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:anchorage-celtic-woman-2026-12-11-sat-1@weekendscout.app
-DTSTAMP:20261207T110759Z
+DTSTAMP:20261207T201502Z
 DTSTART:20261213T043000Z
 DTEND:20261213T063000Z
 SUMMARY:Celtic Woman: Silver Bells Christmas Tour
@@ -48,7 +48,7 @@ URL:https://weekendscout.app/e/anchorage/celtic-woman-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:anchorage-an-alaskan-holiday-adt-2026-12-11-fri-0@weekendscout.app
-DTSTAMP:20261207T110759Z
+DTSTAMP:20261207T201502Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 TRANSP:TRANSPARENT
@@ -63,7 +63,7 @@ URL:https://weekendscout.app/e/anchorage/an-alaskan-holiday-adt-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:anchorage-an-alaskan-holiday-adt-2026-12-11-sat-0@weekendscout.app
-DTSTAMP:20261207T110759Z
+DTSTAMP:20261207T201502Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
@@ -78,7 +78,7 @@ URL:https://weekendscout.app/e/anchorage/an-alaskan-holiday-adt-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:anchorage-alaska-zoo-lights-2026-12-11-fri-0@weekendscout.app
-DTSTAMP:20261207T110759Z
+DTSTAMP:20261207T201502Z
 DTSTART:20261212T020000Z
 DTEND:20261212T050000Z
 SUMMARY:Zoo Lights
@@ -91,7 +91,7 @@ URL:https://weekendscout.app/e/anchorage/alaska-zoo-lights-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:anchorage-alaska-zoo-lights-2026-12-11-sat-0@weekendscout.app
-DTSTAMP:20261207T110759Z
+DTSTAMP:20261207T201502Z
 DTSTART:20261213T020000Z
 DTEND:20261213T050000Z
 SUMMARY:Zoo Lights
@@ -104,7 +104,7 @@ URL:https://weekendscout.app/e/anchorage/alaska-zoo-lights-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:anchorage-alaska-zoo-lights-2026-12-11-sun-0@weekendscout.app
-DTSTAMP:20261207T110759Z
+DTSTAMP:20261207T201502Z
 DTSTART:20261214T020000Z
 DTEND:20261214T050000Z
 SUMMARY:Zoo Lights
@@ -117,7 +117,7 @@ URL:https://weekendscout.app/e/anchorage/alaska-zoo-lights-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:anchorage-brighter-winter-nights-2026-12-11-fri-0@weekendscout.app
-DTSTAMP:20261207T110759Z
+DTSTAMP:20261207T201502Z
 DTSTART:20261212T020000Z
 DTEND:20261212T050000Z
 SUMMARY:Brighter Winter Nights
@@ -131,7 +131,7 @@ URL:https://weekendscout.app/e/anchorage/brighter-winter-nights-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:anchorage-brighter-winter-nights-2026-12-11-sat-0@weekendscout.app
-DTSTAMP:20261207T110759Z
+DTSTAMP:20261207T201502Z
 DTSTART:20261213T020000Z
 DTEND:20261213T050000Z
 SUMMARY:Brighter Winter Nights
@@ -145,7 +145,7 @@ URL:https://weekendscout.app/e/anchorage/brighter-winter-nights-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:anchorage-brighter-winter-nights-2026-12-11-sun-0@weekendscout.app
-DTSTAMP:20261207T110759Z
+DTSTAMP:20261207T201502Z
 DTSTART:20261214T020000Z
 DTEND:20261214T050000Z
 SUMMARY:Brighter Winter Nights
@@ -159,7 +159,7 @@ URL:https://weekendscout.app/e/anchorage/brighter-winter-nights-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:anchorage-uaa-hockey-liu-2026-12-11-fri-0@weekendscout.app
-DTSTAMP:20261207T110759Z
+DTSTAMP:20261207T201502Z
 DTSTART:20261212T040000Z
 DTEND:20261212T060000Z
 SUMMARY:UAA Seawolves Hockey vs. LIU
@@ -171,7 +171,7 @@ URL:https://weekendscout.app/e/anchorage/uaa-hockey-liu-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:anchorage-uaa-hockey-liu-2026-12-11-sat-0@weekendscout.app
-DTSTAMP:20261207T110759Z
+DTSTAMP:20261207T201502Z
 DTSTART:20261213T030000Z
 DTEND:20261213T050000Z
 SUMMARY:UAA Seawolves Hockey vs. LIU
@@ -183,7 +183,7 @@ URL:https://weekendscout.app/e/anchorage/uaa-hockey-liu-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:anchorage-anchorage-film-festival-closing-2026-12-11-fri-0@weekendscout.app
-DTSTAMP:20261207T110759Z
+DTSTAMP:20261207T201502Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 TRANSP:TRANSPARENT
@@ -199,7 +199,7 @@ URL:https://weekendscout.app/e/anchorage/anchorage-film-festival-closing-2026-12
 END:VEVENT
 BEGIN:VEVENT
 UID:anchorage-anchorage-film-festival-closing-2026-12-11-sat-0@weekendscout.app
-DTSTAMP:20261207T110759Z
+DTSTAMP:20261207T201502Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
@@ -215,7 +215,7 @@ URL:https://weekendscout.app/e/anchorage/anchorage-film-festival-closing-2026-12
 END:VEVENT
 BEGIN:VEVENT
 UID:anchorage-anchorage-film-festival-closing-2026-12-11-sun-0@weekendscout.app
-DTSTAMP:20261207T110759Z
+DTSTAMP:20261207T201502Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT
@@ -231,7 +231,7 @@ URL:https://weekendscout.app/e/anchorage/anchorage-film-festival-closing-2026-12
 END:VEVENT
 BEGIN:VEVENT
 UID:anchorage-midtown-mall-holiday-market-2026-12-12-sat-0@weekendscout.app
-DTSTAMP:20261207T110759Z
+DTSTAMP:20261207T201502Z
 DTSTART:20261212T190000Z
 DTEND:20261213T020000Z
 SUMMARY:Holiday Vendor Market at Midtown Mall
@@ -244,7 +244,7 @@ URL:https://weekendscout.app/e/anchorage/midtown-mall-holiday-market-2026-12-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:anchorage-midtown-mall-holiday-market-2026-12-12-sun-0@weekendscout.app
-DTSTAMP:20261207T110759Z
+DTSTAMP:20261207T201502Z
 DTSTART:20261213T210000Z
 DTEND:20261214T020000Z
 SUMMARY:Holiday Vendor Market at Midtown Mall
@@ -257,7 +257,7 @@ URL:https://weekendscout.app/e/anchorage/midtown-mall-holiday-market-2026-12-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:anchorage-tony-knowles-coastal-trail-2026-12-11-fri-0@weekendscout.app
-DTSTAMP:20261207T110759Z
+DTSTAMP:20261207T201502Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 TRANSP:TRANSPARENT
@@ -271,7 +271,7 @@ URL:https://weekendscout.app/e/anchorage/tony-knowles-coastal-trail-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:anchorage-tony-knowles-coastal-trail-2026-12-11-sat-0@weekendscout.app
-DTSTAMP:20261207T110759Z
+DTSTAMP:20261207T201502Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
@@ -285,7 +285,7 @@ URL:https://weekendscout.app/e/anchorage/tony-knowles-coastal-trail-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:anchorage-tony-knowles-coastal-trail-2026-12-11-sun-0@weekendscout.app
-DTSTAMP:20261207T110759Z
+DTSTAMP:20261207T201502Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT

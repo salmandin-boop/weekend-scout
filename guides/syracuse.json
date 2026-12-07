@@ -1,7 +1,7 @@
 {
  "city": "syracuse",
- "updated": "2026-11-23",
- "source": "Visit Syracuse holiday guide and organizers' sites (Nov 2026)",
+ "updated": "2026-12-07",
+ "source": "Visit Syracuse holiday guide and organizers' sites (Nov 2026); New Year's Eve: organizers' official pages (Dec 2026)",
  "guides": [
   {
    "slug": "christmas-lights",
@@ -84,7 +84,7 @@
    "title": "Holiday markets",
    "icon": "🛍️",
    "until": "2026-12-24",
-   "updated": "2026-11-23",
+   "updated": "2026-12-07",
    "intro": "Where to shop local for the holidays around Syracuse: village Christmas fairs, farm markets and festival trees.",
    "items": [
     {
@@ -137,22 +137,50 @@
      "kids": true,
      "lat": 43.1461,
      "lon": -76.3013
+    }
+   ]
+  },
+  {
+   "slug": "new-years-eve",
+   "title": "New Year's Eve",
+   "icon": "🎆",
+   "until": "2027-01-01",
+   "updated": "2026-12-07",
+   "intro": "Where to ring in 2027 in and around Syracuse: fireworks, countdowns, family noon-year parties and ticketed celebrations on Dec 31, each checked on the organizer's page.",
+   "items": [
+    {
+     "name": "Noon Year's Eve at Rosamond Gifford Zoo",
+     "dates": "Thu Dec 31, 10 AM–noon",
+     "venue": "Rosamond Gifford Zoo",
+     "area": "Burnet Park",
+     "addr": "1 Conservation Place, Syracuse, NY 13204",
+     "price": "paid",
+     "priceLabel": "Zoo admission",
+     "start": "2026-12-31T10:00",
+     "end": "2026-12-31T12:00",
+     "url": "https://rosamondgiffordzoo.org/events-2/upcoming-events/noon-years-eve/",
+     "blurb": "A family dance party with noisemakers and a ginger ale toast, ending with a ball drop at noon. Included with zoo admission and free for members; the first 1,000 guests get party hats and horns.",
+     "blurbEs": "Una fiesta de baile en familia con matracas y un brindis con ginger ale, que termina con la bajada de la bola al mediodía. Incluida con la entrada y gratis para miembros; los primeros 1,000 visitantes reciben gorritos y cornetas.",
+     "kids": true,
+     "lat": 43.0426,
+     "lon": -76.1809
     },
     {
-     "name": "Ted & Amy's 93Q Christmas Spectacular",
-     "dates": "Sat Dec 5, 10 AM – 1 PM",
-     "venue": "The Canyon at Destiny USA",
-     "area": "Destiny USA",
-     "addr": "1 Destiny USA Dr, Syracuse, NY 13204",
-     "price": "free",
-     "priceLabel": "Free",
-     "start": "2026-12-05",
-     "url": "https://www.93q.com/events/578387/",
-     "blurb": "Free holiday morning at the mall with arts and crafts and ornament making for kids.",
-     "blurbEs": "Mañana navideña gratis en el centro comercial con manualidades y adornos para niños.",
+     "name": "Bank of Utica New Year's Eve Celebration",
+     "dates": "Thu Dec 31, 7:30 PM–12:15 AM",
+     "venue": "Genesee Street outside Bank of Utica",
+     "area": "Downtown Utica",
+     "addr": "222 Genesee Street, Utica, NY 13502",
+     "price": "check",
+     "priceLabel": "Street event",
+     "start": "2026-12-31T19:30",
+     "end": "2027-01-01T00:15",
+     "url": "https://www.bankofutica.com/about/community/events/",
+     "blurb": "A family street party in downtown Utica with LED games, a photo booth and stilt walkers, then a midnight countdown on the Bank of Utica tower and fireworks.",
+     "blurbEs": "Una fiesta familiar en la calle en el centro de Utica, con juegos LED, cabina de fotos y zanqueros, y a medianoche una cuenta regresiva en la torre del Bank of Utica y fuegos artificiales.",
      "kids": true,
-     "lat": 43.06702,
-     "lon": -76.17067
+     "lat": 43.0996,
+     "lon": -75.2418
     }
    ]
   }

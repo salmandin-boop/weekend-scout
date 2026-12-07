@@ -1,7 +1,7 @@
 {
  "city": "houston",
- "updated": "2026-11-24",
- "source": "Visit Houston 2026 holiday lights guide",
+ "updated": "2026-12-07",
+ "source": "Visit Houston 2026 holiday lights guide; New Year's Eve: organizers' official pages (Dec 2026)",
  "guides": [
   {
    "slug": "christmas-lights",
@@ -127,6 +127,83 @@
      "kids": true,
      "lat": 29.6226,
      "lon": -95.647
+    }
+   ]
+  },
+  {
+   "slug": "new-years-eve",
+   "title": "New Year's Eve",
+   "icon": "🎆",
+   "until": "2027-01-01",
+   "updated": "2026-12-07",
+   "intro": "Where to ring in 2027 in and around Houston: fireworks, countdowns, family noon-year parties and ticketed celebrations on Dec 31, each checked on the organizer's page.",
+   "items": [
+    {
+     "name": "Rockin' New Year's Noon",
+     "dates": "Thu Dec 31, 9 AM–5 PM; ball drop at noon",
+     "venue": "Children's Museum Houston",
+     "area": "Museum District",
+     "addr": "1500 Binz St, Houston, TX 77004",
+     "price": "check",
+     "priceLabel": "Museum admission",
+     "start": "2026-12-31T09:00",
+     "end": "2026-12-31T17:00",
+     "url": "https://www.cmhouston.org/events/new-years-noon",
+     "blurb": "An all-day New Year's party for kids, with a ball drop in the Allen Family Courtyard from 11:45 AM to noon and activities across the museum.",
+     "blurbEs": "Una fiesta de Año Nuevo para niños que dura todo el día, con bajada de bola en el Allen Family Courtyard de 11:45 a. m. al mediodía y actividades en todo el museo.",
+     "kids": true,
+     "lat": 29.723,
+     "lon": -95.3852
+    },
+    {
+     "name": "NYE Celebration at Kemah Boardwalk",
+     "dates": "Thu Dec 31, 1–9:30 PM; fireworks 9:30 PM",
+     "venue": "Kemah Boardwalk",
+     "area": "Kemah",
+     "addr": "215 Kipp Ave, Kemah, TX 77565",
+     "price": "free",
+     "priceLabel": "Free",
+     "start": "2026-12-31T13:00",
+     "end": "2026-12-31T21:30",
+     "url": "https://www.kemahboardwalk.com/nye-celebration",
+     "blurb": "Free live music and entertainment on the boardwalk, ending with fireworks at 9:30 PM. A fireworks dinner cruise is ticketed separately.",
+     "blurbEs": "Música en vivo y entretenimiento gratis en el malecón, con fuegos artificiales a las 9:30 p. m. El crucero con cena y fuegos artificiales requiere boleto aparte.",
+     "kids": false,
+     "lat": 29.5473,
+     "lon": -95.0202
+    },
+    {
+     "name": "New Year's Eve at Redemption Square",
+     "dates": "Thu Dec 31, 7 PM–midnight",
+     "venue": "Redemption Square, Generation Park",
+     "area": "Generation Park, NE Houston",
+     "addr": "Assay St, Houston, TX 77044",
+     "price": "check",
+     "priceLabel": "See listing",
+     "start": "2026-12-31T19:00",
+     "end": "2027-01-01T00:00",
+     "url": "https://www.eventbrite.com/e/new-years-eve-at-redemption-square-tickets-2004456249601",
+     "blurb": "Generation Park's outdoor New Year's Eve with live music, entertainment and fireworks. The organizer invites the whole family.",
+     "blurbEs": "La celebración de Año Nuevo al aire libre de Generation Park, con música en vivo, entretenimiento y fuegos artificiales. Los organizadores invitan a toda la familia.",
+     "kids": true,
+     "lat": 29.92,
+     "lon": -95.2036
+    },
+    {
+     "name": "Sugar Land Holiday Lights: New Year's Eve Fireworks",
+     "dates": "Thu Dec 31, open late; fireworks at midnight",
+     "venue": "Constellation Field",
+     "area": "Sugar Land",
+     "addr": "1 Stadium Dr, Sugar Land, TX 77498",
+     "price": "paid",
+     "priceLabel": "Tickets",
+     "start": "2026-12-31",
+     "url": "https://www.mlb.com/milb/sugar-land/news/tickets-for-13th-annual-slhl-on-sale-now",
+     "blurb": "The holiday lights at the ballpark stay open late on New Year's Eve with a special fireworks show at midnight. A separate New Year's Eve Ball package adds dinner, an open bar, a DJ and a champagne toast.",
+     "blurbEs": "Las luces navideñas del estadio abren hasta tarde en Nochevieja, con un espectáculo especial de fuegos artificiales a medianoche. Un paquete aparte, el New Year's Eve Ball, incluye cena, barra libre, DJ y brindis con champán.",
+     "kids": false,
+     "lat": 29.6228,
+     "lon": -95.6472
     }
    ]
   }

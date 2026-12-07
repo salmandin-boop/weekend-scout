@@ -1,7 +1,7 @@
 {
  "city": "phoenix",
- "updated": "2026-11-24",
- "source": "Find Little Outings Phoenix 2026–27 guide; Phoenix Zoo",
+ "updated": "2026-12-07",
+ "source": "Find Little Outings Phoenix 2026–27 guide; Phoenix Zoo; New Year's Eve: organizers' official pages (Dec 2026)",
  "guides": [
   {
    "slug": "christmas-lights",
@@ -112,6 +112,82 @@
      "kids": true,
      "lat": 33.5368,
      "lon": -111.9233
+    }
+   ]
+  },
+  {
+   "slug": "new-years-eve",
+   "title": "New Year's Eve",
+   "icon": "🎆",
+   "until": "2027-01-01",
+   "updated": "2026-12-07",
+   "intro": "Where to ring in 2027 in and around Phoenix: fireworks, countdowns, family noon-year parties and ticketed celebrations on Dec 31, each checked on the organizer's page.",
+   "items": [
+    {
+     "name": "Noon Year's Eve at the Phoenix Zoo",
+     "dates": "Thu Dec 31, 9 AM–noon",
+     "venue": "Phoenix Zoo",
+     "area": "Papago Park",
+     "addr": "455 N Galvin Pkwy, Phoenix, AZ 85008",
+     "price": "check",
+     "priceLabel": "Check price",
+     "start": "2026-12-31T09:00",
+     "end": "2026-12-31T12:00",
+     "url": "https://www.phoenixzoo.org/events/noon-years-eve/",
+     "blurb": "The zoo rings in the new year early with a morning celebration that ends at noon.",
+     "blurbEs": "El zoológico recibe el Año Nuevo por adelantado con una celebración matutina que termina al mediodía.",
+     "kids": true,
+     "lat": 33.4497,
+     "lon": -111.9516
+    },
+    {
+     "name": "Noon Year's Eve Railroad Spike Drop",
+     "dates": "Thu Dec 31, 11 AM–1 PM",
+     "venue": "McCormick-Stillman Railroad Park",
+     "area": "Scottsdale",
+     "addr": "7301 E Indian Bend Rd, Scottsdale, AZ 85250",
+     "price": "check",
+     "priceLabel": "Check price",
+     "start": "2026-12-31T11:00",
+     "end": "2026-12-31T13:00",
+     "url": "https://www.therailroadpark.com/?p=5005",
+     "blurb": "A midday celebration with noisemakers, party hats and a sparkling cider toast, with a Railroad Spike Drop at noon to welcome 2027.",
+     "blurbEs": "Una celebración al mediodía con matracas, gorros de fiesta y un brindis con sidra espumosa; a las 12 se deja caer un clavo de ferrocarril para recibir el 2027.",
+     "kids": true,
+     "lat": 33.5368,
+     "lon": -111.9233
+    },
+    {
+     "name": "New Year's Eve Celebration with Arturo Sandoval",
+     "dates": "Thu Dec 31, 7:30 PM",
+     "venue": "Symphony Hall",
+     "area": "Downtown Phoenix",
+     "addr": "75 N 2nd St, Phoenix, AZ 85004",
+     "price": "paid",
+     "priceLabel": "Tickets",
+     "start": "2026-12-31T19:30",
+     "url": "https://www.phoenixsymphony.org/shows/new-years-eve-celebration/",
+     "blurb": "The Phoenix Symphony, led by Stuart Chafetz, rings in 2027 with jazz trumpeter Arturo Sandoval and his band. Every guest gets a champagne toast on arrival.",
+     "blurbEs": "La Sinfónica de Phoenix, dirigida por Stuart Chafetz, recibe el 2027 con el trompetista de jazz Arturo Sandoval y su banda. Cada asistente recibe un brindis de champán al llegar.",
+     "kids": false,
+     "lat": 33.4489,
+     "lon": -112.0705
+    },
+    {
+     "name": "Hooray for Hollywood: A New Year's Eve Celebration",
+     "dates": "Thu Dec 31, 8 PM",
+     "venue": "Chandler Center for the Arts",
+     "area": "Downtown Chandler",
+     "addr": "250 N Arizona Ave, Chandler, AZ 85225",
+     "price": "paid",
+     "priceLabel": "$34–$54",
+     "start": "2026-12-31T20:00",
+     "url": "https://www.chandleraz.gov/events/hooray-hollywood-new-years-eve-celebration",
+     "blurb": "A Hollywood-themed New Year's Eve show at the Chandler Center for the Arts.",
+     "blurbEs": "Un espectáculo de Nochevieja con temática de Hollywood en el Chandler Center for the Arts.",
+     "kids": false,
+     "lat": 33.3088,
+     "lon": -111.8438
     }
    ]
   }

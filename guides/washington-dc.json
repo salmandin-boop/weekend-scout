@@ -1,14 +1,14 @@
 {
  "city": "washington-dc",
- "updated": "2026-11-24",
- "source": "Washingtonian (Nov 19, 2026)",
+ "updated": "2026-12-07",
+ "source": "Washingtonian (Nov 19, 2026); New Year's Eve: organizers' official pages (Dec 2026)",
  "guides": [
   {
    "slug": "christmas-lights",
    "title": "Christmas lights",
    "icon": "🎄",
    "until": "2027-01-03",
-   "updated": "2026-11-24",
+   "updated": "2026-12-07",
    "intro": "The best holiday light displays in and around Washington this season, with 2026 dates checked against the organizers and local guides.",
    "items": [
     {
@@ -63,22 +63,6 @@
      "lon": -77.0075
     },
     {
-     "name": "Wharf Holiday Boat Parade",
-     "dates": "Sat Dec 5",
-     "venue": "The Wharf",
-     "area": "Southwest Waterfront",
-     "addr": "45 Sutton Sq SW, Washington, DC 20024",
-     "price": "free",
-     "priceLabel": "Free",
-     "start": "2026-12-05",
-     "url": "https://www.wharfdc.com/boatparade/",
-     "blurb": "More than 60 lit-up boats parade past the Wharf, followed by fireworks.",
-     "blurbEs": "Más de 60 barcos iluminados desfilan por el Wharf, seguidos de fuegos artificiales.",
-     "kids": true,
-     "lat": 38.8791,
-     "lon": -77.0241
-    },
-    {
      "name": "Spectacular Factory at ARTECHOUSE",
      "dates": "Dec 4 – Jan 3",
      "venue": "ARTECHOUSE",
@@ -111,6 +95,83 @@
      "kids": true,
      "lat": 38.9381,
      "lon": -77.2819
+    }
+   ]
+  },
+  {
+   "slug": "new-years-eve",
+   "title": "New Year's Eve",
+   "icon": "🎆",
+   "until": "2027-01-01",
+   "updated": "2026-12-07",
+   "intro": "Where to ring in 2027 in and around Washington: fireworks, countdowns, family noon-year parties and ticketed celebrations on Dec 31, each checked on the organizer's page.",
+   "items": [
+    {
+     "name": "New Year's Eve Fireworks at Alexandria Waterfront",
+     "dates": "Thu Dec 31, 8 PM & midnight",
+     "venue": "Alexandria Waterfront Park",
+     "area": "Old Town Alexandria, VA",
+     "addr": "1 Prince St, Alexandria, VA 22314",
+     "price": "check",
+     "priceLabel": "See site",
+     "start": "2026-12-31T20:00",
+     "end": "2027-01-01T00:00",
+     "url": "https://visitalexandria.com/events/new-years-eve-fireworks-presented-by-the-city-of-alexandria/",
+     "blurb": "The City of Alexandria puts on two fireworks shows over the Potomac at Waterfront Park, at 8 PM and at midnight.",
+     "blurbEs": "La ciudad de Alexandria ofrece dos espectáculos de fuegos artificiales sobre el río Potomac en Waterfront Park, a las 8 PM y a medianoche.",
+     "kids": false,
+     "lat": 38.8034,
+     "lon": -77.0394
+    },
+    {
+     "name": "Noon Year's Eve at the Fairfax Museum",
+     "dates": "Thu Dec 31, 11 AM–noon",
+     "venue": "Fairfax Museum and Visitor Center",
+     "area": "City of Fairfax, VA",
+     "addr": "10209 Main St, Fairfax, VA 22030",
+     "price": "free",
+     "priceLabel": "Free (registration)",
+     "start": "2026-12-31T11:00",
+     "end": "2026-12-31T12:00",
+     "url": "https://www.fairfaxva.gov/Events-directory/Historic-Resources/Q4-OctNovDec-HH/Noon-Years-Eve-at-the-Museum",
+     "blurb": "A free family countdown to noon at the Fairfax Museum. Registration is required and opens Dec 10.",
+     "blurbEs": "Una cuenta regresiva gratis para toda la familia hasta el mediodía en el Fairfax Museum. Hay que inscribirse; la inscripción abre el 10 de diciembre.",
+     "kids": true,
+     "lat": 38.8444,
+     "lon": -77.3011
+    },
+    {
+     "name": "Noontime New Year at Port Discovery",
+     "dates": "Thu Dec 31, 10 AM–3 PM",
+     "venue": "Port Discovery Children's Museum",
+     "area": "Inner Harbor, Baltimore",
+     "addr": "35 Market Place, Baltimore, MD 21202",
+     "price": "paid",
+     "priceLabel": "$25.95 (members free)",
+     "start": "2026-12-31T10:00",
+     "end": "2026-12-31T15:00",
+     "url": "https://www.portdiscovery.org/cls/newyears/",
+     "blurb": "Baltimore's children's museum holds a Noontime New Year with a confetti countdown at noon, included with general admission ($25.95, ages 1 and up).",
+     "blurbEs": "El museo infantil de Baltimore celebra el Año Nuevo al mediodía con una cuenta regresiva y confeti, incluida con la entrada general ($25.95, desde 1 año).",
+     "kids": true,
+     "lat": 39.289,
+     "lon": -76.6063
+    },
+    {
+     "name": "New Year's Eve with DJ Trixie Mattel",
+     "dates": "Thu Dec 31, doors 9 PM, show 10 PM",
+     "venue": "The Anthem",
+     "area": "The Wharf",
+     "addr": "901 Wharf St SW, Washington, DC 20024",
+     "price": "paid",
+     "priceLabel": "Tickets",
+     "start": "2026-12-31T21:00",
+     "url": "https://impconcerts.com/?p=435639",
+     "blurb": "Drag star Trixie Mattel DJs a New Year's Eve dance party at The Anthem on The Wharf.",
+     "blurbEs": "La estrella drag Trixie Mattel pone la música en una fiesta de baile de Año Nuevo en The Anthem, en The Wharf.",
+     "kids": false,
+     "lat": 38.8801,
+     "lon": -77.0261
     }
    ]
   }

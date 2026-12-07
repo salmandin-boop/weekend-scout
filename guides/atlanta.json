@@ -1,7 +1,7 @@
 {
  "city": "atlanta",
- "updated": "2026-11-24",
- "source": "FOX 5 Atlanta 2026 holiday guide",
+ "updated": "2026-12-07",
+ "source": "FOX 5 Atlanta 2026 holiday guide; New Year's Eve: organizers' official pages (Dec 2026)",
  "guides": [
   {
    "slug": "christmas-lights",
@@ -98,7 +98,7 @@
    "title": "Holiday markets",
    "icon": "🛍️",
    "until": "2026-12-24",
-   "updated": "2026-11-24",
+   "updated": "2026-12-07",
    "intro": "Where to shop local for the holidays in Atlanta: Christmas markets, makers fairs and holiday villages running this season.",
    "items": [
     {
@@ -117,39 +117,84 @@
      "kids": true,
      "lat": 33.9549,
      "lon": -83.9885
-    },
+    }
+   ]
+  },
+  {
+   "slug": "new-years-eve",
+   "title": "New Year's Eve",
+   "icon": "🎆",
+   "until": "2027-01-01",
+   "updated": "2026-12-07",
+   "intro": "Where to ring in 2027 in and around Atlanta: fireworks, countdowns, family noon-year parties and ticketed celebrations on Dec 31, each checked on the organizer's page.",
+   "items": [
     {
-     "name": "Holiday Spirit at Oakland Cemetery",
-     "dates": "Dec 4–5",
-     "venue": "Historic Oakland Cemetery",
-     "area": "Grant Park",
-     "addr": "248 Oakland Ave SE, Atlanta, GA 30312",
-     "price": "check",
-     "priceLabel": "Check details",
-     "start": "2026-12-04",
-     "end": "2026-12-05",
-     "blurb": "A Victorian-style holiday market with live music and photos with Santa.",
-     "blurbEs": "Un mercado navideño de estilo victoriano con música en vivo y fotos con Santa.",
-     "kids": true,
-     "lat": 33.7475,
-     "lon": -84.3709
-    },
-    {
-     "name": "Brookhaven Holiday Bazaar",
-     "dates": "Sat Dec 5, 9 AM–noon; Sun Dec 6, 11 AM–2 PM",
-     "venue": "Brookhaven City Centre",
-     "area": "Brookhaven",
-     "addr": "Brookhaven City Centre, Brookhaven, GA 30319",
+     "name": "New Year's Eve Bash at The Battery Atlanta",
+     "dates": "Thu Dec 31, 6 PM–midnight",
+     "venue": "The Battery Atlanta",
+     "area": "Cumberland / Cobb County",
+     "addr": "800 Battery Avenue SE, Atlanta, GA 30339",
      "price": "free",
      "priceLabel": "Free",
-     "start": "2026-12-05",
-     "end": "2026-12-06",
-     "url": "https://brookhavenfarmersmarket.com/holiday-bazaar",
-     "blurb": "20+ local vendors selling artisan goods and gifts.",
-     "blurbEs": "Más de 20 vendedores locales con productos artesanales y regalos.",
+     "start": "2026-12-31T18:00",
+     "end": "2027-01-01T00:00",
+     "url": "https://batteryatl.com/event/new-years-eve-bash-at-the-battery-atlanta-presented-by-xfinity-2/",
+     "blurb": "An early session (6–8 PM) with a kids' show and an 8 PM kids' countdown, then live music and a midnight countdown with pyrotechnics, confetti and aerial fireworks.",
+     "blurbEs": "Una sesión temprana (6–8 PM) con show infantil y cuenta regresiva para niños a las 8 PM, y luego música en vivo y cuenta regresiva a medianoche con pirotecnia, confeti y fuegos artificiales.",
      "kids": true,
-     "lat": 33.8591,
-     "lon": -84.3401
+     "lat": 33.8904,
+     "lon": -84.4698
+    },
+    {
+     "name": "Kids Early New Year's Eve Celebration",
+     "dates": "Thu Dec 31, noon–9 PM; countdown 9 PM",
+     "venue": "Stone Mountain Park (Crossroads)",
+     "area": "Stone Mountain",
+     "addr": "1000 Robert E. Lee Blvd, Stone Mountain, GA 30083",
+     "price": "paid",
+     "priceLabel": "Christmas ticket",
+     "start": "2026-12-31T12:00",
+     "end": "2026-12-31T21:00",
+     "url": "https://www.stonemountainpark.com/activities/events/kids-early-new-years-eve-celebration",
+     "blurb": "A drone and light show at 8 PM, then a 9 PM countdown with music, snowfall and fireworks (no midnight countdown). Included with a Stone Mountain Christmas ticket.",
+     "blurbEs": "Un espectáculo de drones y luces a las 8 PM y luego una cuenta regresiva a las 9 PM con música, nieve y fuegos artificiales (no hay cuenta regresiva a medianoche). Incluido con el boleto de Navidad de Stone Mountain.",
+     "kids": true,
+     "lat": 33.8114,
+     "lon": -84.1628
+    },
+    {
+     "name": "Zoo Year's Eve",
+     "dates": "Thu Dec 31, 11 AM–4 PM",
+     "venue": "Zoo Atlanta",
+     "area": "Grant Park",
+     "addr": "800 Cherokee Avenue SE, Atlanta, GA 30315",
+     "price": "paid",
+     "priceLabel": "General admission",
+     "start": "2026-12-31T11:00",
+     "end": "2026-12-31T16:00",
+     "url": "https://zooatlanta.org/event/zoo-years-eve/",
+     "blurb": "A daytime kids' party with countdowns every hour from noon to 4 PM, a DJ, bounce houses, crafts and bubbles. Included with admission; free for members and kids under 3.",
+     "blurbEs": "Una fiesta de día para niños con cuentas regresivas cada hora de mediodía a 4 PM, DJ, inflables, manualidades y burbujas. Incluida con la entrada; gratis para miembros y menores de 3 años.",
+     "kids": true,
+     "lat": 33.7339,
+     "lon": -84.372
+    },
+    {
+     "name": "New Year's Bubble Bash",
+     "dates": "Thu Dec 31, sessions 9:30 AM, 12:30 PM, 3:30 PM",
+     "venue": "Children's Museum of Atlanta",
+     "area": "Centennial Olympic Park",
+     "addr": "275 Centennial Olympic Park Dr NW, Atlanta, GA 30313",
+     "price": "paid",
+     "priceLabel": "$25 ($10 members)",
+     "start": "2026-12-31T09:30",
+     "end": "2026-12-31T17:30",
+     "url": "https://childrensmuseumatlanta.org/bubblebash/",
+     "blurb": "Three 2-hour play sessions, each ending in a bubble countdown at 11 AM, 2 PM or 5 PM. Needs a separate event ticket.",
+     "blurbEs": "Tres sesiones de juego de 2 horas; cada una termina con una cuenta regresiva de burbujas a las 11 AM, 2 PM o 5 PM. Requiere un boleto aparte para el evento.",
+     "kids": true,
+     "lat": 33.7625,
+     "lon": -84.3917
     }
    ]
   }

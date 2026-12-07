@@ -1,7 +1,7 @@
 {
  "city": "philadelphia",
- "updated": "2026-11-24",
- "source": "Visit Philadelphia (updated Nov 20, 2026); PhillyVoice 2026",
+ "updated": "2026-12-07",
+ "source": "Visit Philadelphia (updated Nov 20, 2026); PhillyVoice 2026; New Year's Eve: organizers' official pages (Dec 2026)",
  "guides": [
   {
    "slug": "christmas-lights",
@@ -172,6 +172,81 @@
      "kids": true,
      "lat": 40.3479,
      "lon": -75.0324
+    }
+   ]
+  },
+  {
+   "slug": "new-years-eve",
+   "title": "New Year's Eve",
+   "icon": "🎆",
+   "until": "2027-01-01",
+   "updated": "2026-12-07",
+   "intro": "Where to ring in 2027 in and around Philadelphia: fireworks, countdowns, family noon-year parties and ticketed celebrations on Dec 31, each checked on the organizer's page.",
+   "items": [
+    {
+     "name": "New Year's Eve Parties on Ice with Fireworks",
+     "dates": "Thu Dec 31, 5–8 PM or 10 PM–1 AM",
+     "venue": "Independence Blue Cross RiverRink Winterfest",
+     "area": "Penn's Landing",
+     "addr": "101 S Columbus Blvd, Philadelphia, PA 19106",
+     "price": "paid",
+     "priceLabel": "$47–$57",
+     "start": "2026-12-31T17:00",
+     "end": "2027-01-01T01:00",
+     "url": "https://www.delawareriverwaterfront.com/what-to-do/new-year-s-eve-parties-on-ice-2026",
+     "blurb": "Two ticketed rink parties with views of the waterfront's 6 PM and midnight fireworks over the Delaware River. Skater tickets are $57 and spectator tickets $47 through Dec 15; kids 2 and under are free and the bar is 21+.",
+     "blurbEs": "Dos fiestas con boleto en la pista de patinaje, con vista a los fuegos artificiales de las 6 PM y de medianoche sobre el río Delaware. Hasta el 15 de diciembre, la entrada para patinar cuesta $57 y la de espectador $47; los niños de 2 años o menos entran gratis y el bar es solo para mayores de 21.",
+     "kids": true,
+     "lat": 39.9479,
+     "lon": -75.1411
+    },
+    {
+     "name": "Countdown to 2027 at Please Touch Museum",
+     "dates": "Thu Dec 31, 9 AM or 1 PM sessions",
+     "venue": "Please Touch Museum (Memorial Hall)",
+     "area": "Fairmount Park",
+     "addr": "4231 Avenue of the Republic, Philadelphia, PA 19131",
+     "price": "paid",
+     "priceLabel": "Tickets required",
+     "start": "2026-12-31T09:00",
+     "url": "https://ptm.ticketapp.org/portal/product/163",
+     "blurb": "A kids' countdown with a DJ dance party, hands-on activities and a ball drop with confetti. Register ahead (no walk-ins); gated-lot parking is $20.",
+     "blurbEs": "Una cuenta regresiva para niños con fiesta de baile con DJ, actividades prácticas y caída de bola con confeti. Hay que inscribirse antes (no se aceptan visitas sin reserva); el estacionamiento cuesta $20.",
+     "kids": true,
+     "lat": 39.9791,
+     "lon": -75.2094
+    },
+    {
+     "name": "New Year's Eve Fireworks at Sesame Place",
+     "dates": "Thu Dec 31, 6 PM",
+     "venue": "Sesame Place Philadelphia",
+     "area": "Langhorne, PA",
+     "addr": "100 Sesame Rd, Langhorne, PA 19047",
+     "price": "paid",
+     "priceLabel": "Park admission",
+     "start": "2026-12-31T18:00",
+     "url": "https://sesameplace.com/philadelphia/events/new-years-fireworks/",
+     "blurb": "A one-night family fireworks show at 6 PM hosted by the park's characters, with paid park admission. Optional treat packages with reserved viewing cost $25–$35.",
+     "blurbEs": "Un espectáculo familiar de fuegos artificiales de una sola noche a las 6 PM con los personajes del parque, con entrada pagada. Hay paquetes opcionales de postres con zona reservada por $25–$35.",
+     "kids": true,
+     "lat": 40.185,
+     "lon": -74.8719
+    },
+    {
+     "name": "The Philadelphia Orchestra New Year's Eve Celebration",
+     "dates": "Thu Dec 31, 7 PM",
+     "venue": "Marian Anderson Hall, Kimmel Center",
+     "area": "Avenue of the Arts",
+     "addr": "300 S Broad St, Philadelphia, PA 19102",
+     "price": "paid",
+     "priceLabel": "Tickets",
+     "start": "2026-12-31T19:00",
+     "url": "https://philorch.ensembleartsphilly.org/tickets-and-events/2026-27-season/new-years-eve-celebration",
+     "blurb": "Marin Alsop conducts a festive program with accordionist Radu Rățoi, including Strauss and Tchaikovsky's \"Waltz of the Flowers.\" Arrive before 6:30 PM for a free glass of champagne.",
+     "blurbEs": "Marin Alsop dirige un programa festivo con el acordeonista Radu Rățoi, con obras de Strauss y el \"Vals de las flores\" de Chaikovski. Llega antes de las 6:30 PM para recibir una copa de champán gratis.",
+     "kids": false,
+     "lat": 39.9467,
+     "lon": -75.1656
     }
    ]
   }

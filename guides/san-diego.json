@@ -1,14 +1,14 @@
 {
  "city": "san-diego",
- "updated": "2026-11-24",
- "source": "Visit San Diego (Oct 22, 2026)",
+ "updated": "2026-12-07",
+ "source": "Visit San Diego (Oct 22, 2026); New Year's Eve: organizers' official pages (Dec 2026)",
  "guides": [
   {
    "slug": "christmas-lights",
    "title": "Christmas lights",
    "icon": "🎄",
    "until": "2027-01-03",
-   "updated": "2026-11-24",
+   "updated": "2026-12-07",
    "intro": "The best holiday light displays in and around San Diego this season, with 2026 dates checked against the organizers and local guides.",
    "items": [
     {
@@ -61,22 +61,6 @@
      "kids": true,
      "lat": 32.9705,
      "lon": -117.263
-    },
-    {
-     "name": "Little Italy Tree Lighting & Christmas Village",
-     "dates": "Sat Dec 5",
-     "venue": "Little Italy",
-     "area": "Little Italy",
-     "addr": "Piazza della Famiglia, India St & W Date St, San Diego, CA 92101",
-     "price": "free",
-     "priceLabel": "Free",
-     "start": "2026-12-05",
-     "url": "https://www.sandiego.org/events-festivals/little-italy-tree-lighting-and-christmas-village/59de7b66c10411f1a7f2",
-     "blurb": "Street-wide twinkle lights, giant nutcrackers and a tree lighting in the piazza.",
-     "blurbEs": "Luces en toda la calle, cascanueces gigantes y el encendido del árbol en la plaza.",
-     "kids": true,
-     "lat": 32.723,
-     "lon": -117.1679
     }
    ]
   },
@@ -85,41 +69,9 @@
    "title": "Holiday markets",
    "icon": "🛍️",
    "until": "2026-12-12",
-   "updated": "2026-11-24",
+   "updated": "2026-12-07",
    "intro": "Where to shop local for the holidays in San Diego: Christmas markets, makers fairs and holiday villages running this season.",
    "items": [
-    {
-     "name": "Little Italy Christmas Village",
-     "dates": "Sat Dec 5",
-     "venue": "Little Italy",
-     "area": "Little Italy",
-     "addr": "India St & W Date St, San Diego, CA 92101",
-     "price": "free",
-     "priceLabel": "Free",
-     "start": "2026-12-05",
-     "url": "https://www.sandiego.org/events-festivals/little-italy-tree-lighting-and-christmas-village/59de7b66c10411f1a7f2",
-     "blurb": "A one-day Christmas village along the neighborhood's main street.",
-     "blurbEs": "Un pueblo navideño de un día en la calle principal del barrio.",
-     "kids": true,
-     "lat": 32.723,
-     "lon": -117.1679
-    },
-    {
-     "name": "SoNo Fest & Chili Cook-Off",
-     "dates": "Sun Dec 6",
-     "venue": "South Park",
-     "area": "South Park",
-     "addr": "30th St & Juniper St, San Diego, CA 92104",
-     "price": "free",
-     "priceLabel": "Free to browse",
-     "start": "2026-12-06",
-     "url": "https://www.sandiego.org/events-festivals/sono-fest-and-chili-cook-off/bcce8b58cb4b11f1a7f2",
-     "blurb": "Holiday shopping on the neighborhood's streets, with craft beer, wine, music and chili.",
-     "blurbEs": "Compras navideñas en las calles del barrio, con cerveza artesanal, vino, música y chili.",
-     "kids": true,
-     "lat": 32.7299,
-     "lon": -117.1297
-    },
     {
      "name": "Holiday in the Village",
      "dates": "Sat Dec 12",
@@ -152,6 +104,83 @@
      "kids": true,
      "lat": 32.9697,
      "lon": -117.0364
+    }
+   ]
+  },
+  {
+   "slug": "new-years-eve",
+   "title": "New Year's Eve",
+   "icon": "🎆",
+   "until": "2027-01-01",
+   "updated": "2026-12-07",
+   "intro": "Where to ring in 2027 in and around San Diego: fireworks, countdowns, family noon-year parties and ticketed celebrations on Dec 31, each checked on the organizer's page.",
+   "items": [
+    {
+     "name": "New Year's Eve at SeaWorld San Diego",
+     "dates": "Thu Dec 31, DJ party from 5 PM; fireworks 9 PM",
+     "venue": "SeaWorld San Diego",
+     "area": "Mission Bay",
+     "addr": "500 SeaWorld Drive, San Diego, CA 92109",
+     "price": "paid",
+     "priceLabel": "Park admission",
+     "start": "2026-12-31T17:00",
+     "url": "https://seaworld.com/san-diego/events/new-years-eve",
+     "blurb": "A DJ party on the Skytower Lawn from 5 PM until park close and fireworks at 9 PM. A separately ticketed Family Bash costs $74.99 per adult and $39.99 per child, on top of park admission.",
+     "blurbEs": "Una fiesta con DJ en el Skytower Lawn desde las 5 PM hasta el cierre del parque y fuegos artificiales a las 9 PM. Aparte se vende el Family Bash, a $74.99 por adulto y $39.99 por niño, además de la entrada al parque.",
+     "kids": true,
+     "lat": 32.7658,
+     "lon": -117.2272
+    },
+    {
+     "name": "Kids' New Year's Eve at LEGOLAND California",
+     "dates": "Thu Dec 31, 10 AM–7 PM",
+     "venue": "LEGOLAND California Resort",
+     "area": "Carlsbad",
+     "addr": "One LEGOLAND Drive, Carlsbad, CA 92008",
+     "price": "paid",
+     "priceLabel": "Park admission",
+     "start": "2026-12-31T10:00",
+     "end": "2026-12-31T19:00",
+     "url": "https://www.legoland.com/california/things-to-do/seasonal-event-scroll-auto-pull-items/kids-new-year-s-eve-2026/",
+     "blurb": "An early New Year's countdown for kids with early fireworks, live music, rides and activities, included with park tickets and select annual passes.",
+     "blurbEs": "Una cuenta regresiva de Año Nuevo temprano para niños, con fuegos artificiales temprano, música en vivo, atracciones y actividades, incluida con la entrada al parque y algunos pases anuales.",
+     "kids": true,
+     "lat": 33.1262,
+     "lon": -117.3106
+    },
+    {
+     "name": "Cocktails & Countdowns New Year's Eve Cruise",
+     "dates": "Thu Dec 31, 10:15 PM–1:15 AM",
+     "venue": "Flagship Cruises & Events (Spirit of San Diego)",
+     "area": "Embarcadero",
+     "addr": "990 North Harbor Drive, San Diego, CA 92101",
+     "price": "paid",
+     "priceLabel": "$126.67",
+     "start": "2026-12-31T22:15",
+     "end": "2027-01-01T01:15",
+     "url": "https://www.flagshipsd.com/cruises/new-years-eve-cruises-san-diego-bay",
+     "blurb": "A party cruise on San Diego Bay with an open bar, hors d'oeuvres and dancing. Boarding starts at 9:30 PM; 21 and over only.",
+     "blurbEs": "Un crucero de fiesta por la bahía de San Diego con barra libre, bocadillos y baile. El abordaje empieza a las 9:30 PM; solo mayores de 21 años.",
+     "kids": false,
+     "lat": 32.7153,
+     "lon": -117.1736
+    },
+    {
+     "name": "Moonlight & Midnight New Year's Eve Cruise",
+     "dates": "Thu Dec 31, 9:30 PM–12:30 AM",
+     "venue": "Flagship Cruises & Events (California Princess)",
+     "area": "Embarcadero",
+     "addr": "990 North Harbor Drive, San Diego, CA 92101",
+     "price": "paid",
+     "priceLabel": "$163.77",
+     "start": "2026-12-31T21:30",
+     "end": "2027-01-01T00:30",
+     "url": "https://www.flagshipsd.com/cruises/new-years-eve-cruises-san-diego-bay",
+     "blurb": "A New Year's Eve cruise on the bay aboard the California Princess with an open bar, hors d'oeuvres and dancing. Boarding starts at 9 PM; 21 and over only.",
+     "blurbEs": "Un crucero de Año Nuevo por la bahía a bordo del California Princess, con barra libre, bocadillos y baile. El abordaje empieza a las 9 PM; solo mayores de 21 años.",
+     "kids": false,
+     "lat": 32.7153,
+     "lon": -117.1736
     }
    ]
   }
