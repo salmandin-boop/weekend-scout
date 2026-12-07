@@ -8,212 +8,293 @@ X-WR-CALDESC:Hand-checked weekend picks in Anchorage, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:anchorage-ugly-sweater-holiday-show-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261207T101320Z
-DTSTART:20261205T043000Z
-DTEND:20261205T063000Z
-SUMMARY:The Ugly Sweater Holiday Show feat. Alphonso Horne & The Gotham Ki
- ngs
+UID:anchorage-celtic-woman-2026-12-11-fri-0@weekendscout.app
+DTSTAMP:20261207T102950Z
+DTSTART:20261212T043000Z
+DTEND:20261212T063000Z
+SUMMARY:Celtic Woman: Silver Bells Christmas Tour
+LOCATION:Atwood Concert Hall\, 621 W 6th Ave\, Anchorage\, AK 99501
+DESCRIPTION:Celtic Woman pairs Christmas classics and Celtic favorites wit
+ h a full symphony orchestra for the Anchorage Concert Association. Recomme
+ nded for ages 6 and up\; box office tickets start at $52. From $52. Detail
+ s: https://weekendscout.app/e/anchorage/celtic-woman-2026-12-11/
+URL:https://weekendscout.app/e/anchorage/celtic-woman-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:anchorage-celtic-woman-2026-12-11-sat-0@weekendscout.app
+DTSTAMP:20261207T102950Z
+DTSTART:20261212T230000Z
+DTEND:20261213T010000Z
+SUMMARY:Celtic Woman: Silver Bells Christmas Tour
+LOCATION:Atwood Concert Hall\, 621 W 6th Ave\, Anchorage\, AK 99501
+DESCRIPTION:Celtic Woman pairs Christmas classics and Celtic favorites wit
+ h a full symphony orchestra for the Anchorage Concert Association. Recomme
+ nded for ages 6 and up\; box office tickets start at $52. From $52. Detail
+ s: https://weekendscout.app/e/anchorage/celtic-woman-2026-12-11/
+URL:https://weekendscout.app/e/anchorage/celtic-woman-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:anchorage-celtic-woman-2026-12-11-sat-1@weekendscout.app
+DTSTAMP:20261207T102950Z
+DTSTART:20261213T043000Z
+DTEND:20261213T063000Z
+SUMMARY:Celtic Woman: Silver Bells Christmas Tour
+LOCATION:Atwood Concert Hall\, 621 W 6th Ave\, Anchorage\, AK 99501
+DESCRIPTION:Celtic Woman pairs Christmas classics and Celtic favorites wit
+ h a full symphony orchestra for the Anchorage Concert Association. Recomme
+ nded for ages 6 and up\; box office tickets start at $52. From $52. Detail
+ s: https://weekendscout.app/e/anchorage/celtic-woman-2026-12-11/
+URL:https://weekendscout.app/e/anchorage/celtic-woman-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:anchorage-an-alaskan-holiday-adt-2026-12-11-fri-0@weekendscout.app
+DTSTAMP:20261207T102950Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+TRANSP:TRANSPARENT
+SUMMARY:An Alaskan Holiday featuring The Land of The Sweets
 LOCATION:Discovery Theatre\, 621 W 6th Ave\, Anchorage\, AK 99501
-DESCRIPTION:Trumpeter Alphonso Horne and The Gotham Kings play a jazzy hol
- iday show for the Anchorage Concert Association\; ugly sweaters encouraged
- . Box office tickets start at $53. From $53. Details: https://weekendscout
- .app/e/anchorage/ugly-sweater-holiday-show-2026-12/
-URL:https://weekendscout.app/e/anchorage/ugly-sweater-holiday-show-2026-12/
+DESCRIPTION:Alaska Dance Theatre's family holiday show opens with festive 
+ dances by dancers of all ages\, then a short Nutcracker-inspired act set i
+ n the Land of the Sweets. Saturday includes a matinee\; see CenterTix for 
+ showtimes. From $38. Details: https://weekendscout.app/e/anchorage/an-alas
+ kan-holiday-adt-2026-12-11/
+URL:https://weekendscout.app/e/anchorage/an-alaskan-holiday-adt-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
-UID:anchorage-ugly-sweater-holiday-show-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261207T101320Z
-DTSTART:20261206T043000Z
-DTEND:20261206T063000Z
-SUMMARY:The Ugly Sweater Holiday Show feat. Alphonso Horne & The Gotham Ki
- ngs
+UID:anchorage-an-alaskan-holiday-adt-2026-12-11-sat-0@weekendscout.app
+DTSTAMP:20261207T102950Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+TRANSP:TRANSPARENT
+SUMMARY:An Alaskan Holiday featuring The Land of The Sweets
 LOCATION:Discovery Theatre\, 621 W 6th Ave\, Anchorage\, AK 99501
-DESCRIPTION:Trumpeter Alphonso Horne and The Gotham Kings play a jazzy hol
- iday show for the Anchorage Concert Association\; ugly sweaters encouraged
- . Box office tickets start at $53. From $53. Details: https://weekendscout
- .app/e/anchorage/ugly-sweater-holiday-show-2026-12/
-URL:https://weekendscout.app/e/anchorage/ugly-sweater-holiday-show-2026-12/
+DESCRIPTION:Alaska Dance Theatre's family holiday show opens with festive 
+ dances by dancers of all ages\, then a short Nutcracker-inspired act set i
+ n the Land of the Sweets. Saturday includes a matinee\; see CenterTix for 
+ showtimes. From $38. Details: https://weekendscout.app/e/anchorage/an-alas
+ kan-holiday-adt-2026-12-11/
+URL:https://weekendscout.app/e/anchorage/an-alaskan-holiday-adt-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
-UID:anchorage-alaska-zoo-lights-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261207T101320Z
-DTSTART:20261205T020000Z
-DTEND:20261205T050000Z
+UID:anchorage-alaska-zoo-lights-2026-12-11-fri-0@weekendscout.app
+DTSTAMP:20261207T102950Z
+DTSTART:20261212T020000Z
+DTEND:20261212T050000Z
 SUMMARY:Zoo Lights
 LOCATION:Alaska Zoo\, 4731 O'Malley Rd\, Anchorage\, AK 99507
-DESCRIPTION:The Alaska Zoo's winter light display is open 5 to 8 p.m. all 
- three nights. Adults are $25\, ages 15 and under $15\, and ages 2 and unde
- r are free. $15–$25. Details: https://weekendscout.app/e/anchorage/alask
- a-zoo-lights-2026-12/
-URL:https://weekendscout.app/e/anchorage/alaska-zoo-lights-2026-12/
+DESCRIPTION:The Alaska Zoo's winter light display is open 5 to 8 p.m. Frid
+ ay through Sunday. Adults are $25\, ages 15 and under $15\, and ages 2 and
+  under are free. $15–$25. Details: https://weekendscout.app/e/anchorage/
+ alaska-zoo-lights-2026-12-11/
+URL:https://weekendscout.app/e/anchorage/alaska-zoo-lights-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
-UID:anchorage-alaska-zoo-lights-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261207T101320Z
-DTSTART:20261206T020000Z
-DTEND:20261206T050000Z
+UID:anchorage-alaska-zoo-lights-2026-12-11-sat-0@weekendscout.app
+DTSTAMP:20261207T102950Z
+DTSTART:20261213T020000Z
+DTEND:20261213T050000Z
 SUMMARY:Zoo Lights
 LOCATION:Alaska Zoo\, 4731 O'Malley Rd\, Anchorage\, AK 99507
-DESCRIPTION:The Alaska Zoo's winter light display is open 5 to 8 p.m. all 
- three nights. Adults are $25\, ages 15 and under $15\, and ages 2 and unde
- r are free. $15–$25. Details: https://weekendscout.app/e/anchorage/alask
- a-zoo-lights-2026-12/
-URL:https://weekendscout.app/e/anchorage/alaska-zoo-lights-2026-12/
+DESCRIPTION:The Alaska Zoo's winter light display is open 5 to 8 p.m. Frid
+ ay through Sunday. Adults are $25\, ages 15 and under $15\, and ages 2 and
+  under are free. $15–$25. Details: https://weekendscout.app/e/anchorage/
+ alaska-zoo-lights-2026-12-11/
+URL:https://weekendscout.app/e/anchorage/alaska-zoo-lights-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
-UID:anchorage-alaska-zoo-lights-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261207T101320Z
-DTSTART:20261207T020000Z
-DTEND:20261207T050000Z
+UID:anchorage-alaska-zoo-lights-2026-12-11-sun-0@weekendscout.app
+DTSTAMP:20261207T102950Z
+DTSTART:20261214T020000Z
+DTEND:20261214T050000Z
 SUMMARY:Zoo Lights
 LOCATION:Alaska Zoo\, 4731 O'Malley Rd\, Anchorage\, AK 99507
-DESCRIPTION:The Alaska Zoo's winter light display is open 5 to 8 p.m. all 
- three nights. Adults are $25\, ages 15 and under $15\, and ages 2 and unde
- r are free. $15–$25. Details: https://weekendscout.app/e/anchorage/alask
- a-zoo-lights-2026-12/
-URL:https://weekendscout.app/e/anchorage/alaska-zoo-lights-2026-12/
+DESCRIPTION:The Alaska Zoo's winter light display is open 5 to 8 p.m. Frid
+ ay through Sunday. Adults are $25\, ages 15 and under $15\, and ages 2 and
+  under are free. $15–$25. Details: https://weekendscout.app/e/anchorage/
+ alaska-zoo-lights-2026-12-11/
+URL:https://weekendscout.app/e/anchorage/alaska-zoo-lights-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
-UID:anchorage-brighter-winter-nights-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261207T101320Z
-DTSTART:20261205T020000Z
-DTEND:20261205T050000Z
+UID:anchorage-brighter-winter-nights-2026-12-11-fri-0@weekendscout.app
+DTSTAMP:20261207T102950Z
+DTSTART:20261212T020000Z
+DTEND:20261212T050000Z
 SUMMARY:Brighter Winter Nights
 LOCATION:Alaska Botanical Garden\, 4601 Campbell Airstrip Rd\, Anchorage\,
   AK 99507
-DESCRIPTION:The botanical garden's holiday light walk opened December 3 an
- d runs Thursday to Sunday evenings through mid-December. Tickets must be b
- ought in advance\; kids 6 and under are free but must be registered. $12\;
-  6 and under free. Details: https://weekendscout.app/e/anchorage/brighter-
- winter-nights-2026-12/
-URL:https://weekendscout.app/e/anchorage/brighter-winter-nights-2026-12/
+DESCRIPTION:The botanical garden's holiday light walk is open Thursday to 
+ Sunday\, 5 to 8 p.m.\, until nightly peak season starts Dec. 18. Tickets a
+ re $12 and must be reserved online in advance. $12. Details: https://weeke
+ ndscout.app/e/anchorage/brighter-winter-nights-2026-12-11/
+URL:https://weekendscout.app/e/anchorage/brighter-winter-nights-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
-UID:anchorage-brighter-winter-nights-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261207T101320Z
-DTSTART:20261206T020000Z
-DTEND:20261206T050000Z
+UID:anchorage-brighter-winter-nights-2026-12-11-sat-0@weekendscout.app
+DTSTAMP:20261207T102950Z
+DTSTART:20261213T020000Z
+DTEND:20261213T050000Z
 SUMMARY:Brighter Winter Nights
 LOCATION:Alaska Botanical Garden\, 4601 Campbell Airstrip Rd\, Anchorage\,
   AK 99507
-DESCRIPTION:The botanical garden's holiday light walk opened December 3 an
- d runs Thursday to Sunday evenings through mid-December. Tickets must be b
- ought in advance\; kids 6 and under are free but must be registered. $12\;
-  6 and under free. Details: https://weekendscout.app/e/anchorage/brighter-
- winter-nights-2026-12/
-URL:https://weekendscout.app/e/anchorage/brighter-winter-nights-2026-12/
+DESCRIPTION:The botanical garden's holiday light walk is open Thursday to 
+ Sunday\, 5 to 8 p.m.\, until nightly peak season starts Dec. 18. Tickets a
+ re $12 and must be reserved online in advance. $12. Details: https://weeke
+ ndscout.app/e/anchorage/brighter-winter-nights-2026-12-11/
+URL:https://weekendscout.app/e/anchorage/brighter-winter-nights-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
-UID:anchorage-brighter-winter-nights-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261207T101320Z
-DTSTART:20261207T020000Z
-DTEND:20261207T050000Z
+UID:anchorage-brighter-winter-nights-2026-12-11-sun-0@weekendscout.app
+DTSTAMP:20261207T102950Z
+DTSTART:20261214T020000Z
+DTEND:20261214T050000Z
 SUMMARY:Brighter Winter Nights
 LOCATION:Alaska Botanical Garden\, 4601 Campbell Airstrip Rd\, Anchorage\,
   AK 99507
-DESCRIPTION:The botanical garden's holiday light walk opened December 3 an
- d runs Thursday to Sunday evenings through mid-December. Tickets must be b
- ought in advance\; kids 6 and under are free but must be registered. $12\;
-  6 and under free. Details: https://weekendscout.app/e/anchorage/brighter-
- winter-nights-2026-12/
-URL:https://weekendscout.app/e/anchorage/brighter-winter-nights-2026-12/
+DESCRIPTION:The botanical garden's holiday light walk is open Thursday to 
+ Sunday\, 5 to 8 p.m.\, until nightly peak season starts Dec. 18. Tickets a
+ re $12 and must be reserved online in advance. $12. Details: https://weeke
+ ndscout.app/e/anchorage/brighter-winter-nights-2026-12-11/
+URL:https://weekendscout.app/e/anchorage/brighter-winter-nights-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
-UID:anchorage-first-friday-anchorage-museum-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261207T101320Z
-DTSTART:20261205T030000Z
-DTEND:20261205T060000Z
-SUMMARY:First Friday at the Anchorage Museum
-LOCATION:Anchorage Museum\, 625 C St\, Anchorage\, AK 99501
-DESCRIPTION:Free admission to four floors of galleries from 6 to 9 p.m.\, 
- plus an author talk at 7 p.m. and short planetarium shows through the even
- ing. Free. Details: https://weekendscout.app/e/anchorage/first-friday-anch
- orage-museum-2026-12/
-URL:https://weekendscout.app/e/anchorage/first-friday-anchorage-museum-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:anchorage-tubachristmas-anchorage-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261207T101320Z
-DTSTART:20261206T210000Z
-DTEND:20261206T230000Z
-SUMMARY:TubaChristmas
-LOCATION:Alaska Center for the Performing Arts\, 621 W 6th Ave\, Anchorage
- \, AK 99501
-DESCRIPTION:A free concert of Christmas carols played by a crowd of tubas 
- and euphoniums\, about two hours long. No tickets needed\, but seating is 
- limited. Free. Details: https://weekendscout.app/e/anchorage/tubachristmas
- -anchorage-2026-12/
-URL:https://weekendscout.app/e/anchorage/tubachristmas-anchorage-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:anchorage-uaa-hockey-uaf-governors-cup-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261207T101320Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-TRANSP:TRANSPARENT
-SUMMARY:UAA Seawolves Hockey vs. Alaska Fairbanks (Governor's Cup)
+UID:anchorage-uaa-hockey-liu-2026-12-11-fri-0@weekendscout.app
+DTSTAMP:20261207T102950Z
+DTSTART:20261212T040000Z
+DTEND:20261212T060000Z
+SUMMARY:UAA Seawolves Hockey vs. LIU
 LOCATION:Sullivan Arena\, 1600 Gambell St\, Anchorage\, AK 99501
-DESCRIPTION:The in-state rivalry comes to Anchorage for two games of the A
- laska Airlines Governor's Cup. Check the Seawolves site for puck-drop time
- s. Check ticket prices. Details: https://weekendscout.app/e/anchorage/uaa-
- hockey-uaf-governors-cup-2026-12/
-URL:https://weekendscout.app/e/anchorage/uaa-hockey-uaf-governors-cup-2026-12/
+DESCRIPTION:The Seawolves host the LIU Sharks for a two-game series\, with
+  a 7 p.m. puck drop Friday and 6 p.m. Saturday. Check ticket prices. Detai
+ ls: https://weekendscout.app/e/anchorage/uaa-hockey-liu-2026-12-11/
+URL:https://weekendscout.app/e/anchorage/uaa-hockey-liu-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
-UID:anchorage-uaa-hockey-uaf-governors-cup-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261207T101320Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-TRANSP:TRANSPARENT
-SUMMARY:UAA Seawolves Hockey vs. Alaska Fairbanks (Governor's Cup)
+UID:anchorage-uaa-hockey-liu-2026-12-11-sat-0@weekendscout.app
+DTSTAMP:20261207T102950Z
+DTSTART:20261213T030000Z
+DTEND:20261213T050000Z
+SUMMARY:UAA Seawolves Hockey vs. LIU
 LOCATION:Sullivan Arena\, 1600 Gambell St\, Anchorage\, AK 99501
-DESCRIPTION:The in-state rivalry comes to Anchorage for two games of the A
- laska Airlines Governor's Cup. Check the Seawolves site for puck-drop time
- s. Check ticket prices. Details: https://weekendscout.app/e/anchorage/uaa-
- hockey-uaf-governors-cup-2026-12/
-URL:https://weekendscout.app/e/anchorage/uaa-hockey-uaf-governors-cup-2026-12/
+DESCRIPTION:The Seawolves host the LIU Sharks for a two-game series\, with
+  a 7 p.m. puck drop Friday and 6 p.m. Saturday. Check ticket prices. Detai
+ ls: https://weekendscout.app/e/anchorage/uaa-hockey-liu-2026-12-11/
+URL:https://weekendscout.app/e/anchorage/uaa-hockey-liu-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
-UID:anchorage-tony-knowles-coastal-trail-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261207T101320Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
+UID:anchorage-anchorage-film-festival-closing-2026-12-11-fri-0@weekendscout.app
+DTSTAMP:20261207T102950Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+TRANSP:TRANSPARENT
+SUMMARY:Anchorage International Film Festival: Closing Weekend
+LOCATION:Anchorage International Film Festival\, Downtown Anchorage\, AK
+DESCRIPTION:The festival's final weekend brings two dozen events Friday\, 
+ three films Saturday and a full Sunday\, closing with the Made in Alaska A
+ udience Awards at 9 p.m. Sunday at the Anchorage Museum. Friday also has a
+ n Alaska Creatives meet-up and happy hour\, 5 to 7 p.m. at Sub Zero Bistro
+ . Check ticket prices. Details: https://weekendscout.app/e/anchorage/ancho
+ rage-film-festival-closing-2026-12-11/
+URL:https://weekendscout.app/e/anchorage/anchorage-film-festival-closing-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:anchorage-anchorage-film-festival-closing-2026-12-11-sat-0@weekendscout.app
+DTSTAMP:20261207T102950Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+TRANSP:TRANSPARENT
+SUMMARY:Anchorage International Film Festival: Closing Weekend
+LOCATION:Anchorage International Film Festival\, Downtown Anchorage\, AK
+DESCRIPTION:The festival's final weekend brings two dozen events Friday\, 
+ three films Saturday and a full Sunday\, closing with the Made in Alaska A
+ udience Awards at 9 p.m. Sunday at the Anchorage Museum. Friday also has a
+ n Alaska Creatives meet-up and happy hour\, 5 to 7 p.m. at Sub Zero Bistro
+ . Check ticket prices. Details: https://weekendscout.app/e/anchorage/ancho
+ rage-film-festival-closing-2026-12-11/
+URL:https://weekendscout.app/e/anchorage/anchorage-film-festival-closing-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:anchorage-anchorage-film-festival-closing-2026-12-11-sun-0@weekendscout.app
+DTSTAMP:20261207T102950Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+TRANSP:TRANSPARENT
+SUMMARY:Anchorage International Film Festival: Closing Weekend
+LOCATION:Anchorage International Film Festival\, Downtown Anchorage\, AK
+DESCRIPTION:The festival's final weekend brings two dozen events Friday\, 
+ three films Saturday and a full Sunday\, closing with the Made in Alaska A
+ udience Awards at 9 p.m. Sunday at the Anchorage Museum. Friday also has a
+ n Alaska Creatives meet-up and happy hour\, 5 to 7 p.m. at Sub Zero Bistro
+ . Check ticket prices. Details: https://weekendscout.app/e/anchorage/ancho
+ rage-film-festival-closing-2026-12-11/
+URL:https://weekendscout.app/e/anchorage/anchorage-film-festival-closing-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:anchorage-midtown-mall-holiday-market-2026-12-12-sat-0@weekendscout.app
+DTSTAMP:20261207T102950Z
+DTSTART:20261212T190000Z
+DTEND:20261213T020000Z
+SUMMARY:Holiday Vendor Market at Midtown Mall
+LOCATION:Midtown Mall\, 600 E Northern Lights Blvd\, Anchorage\, AK 99503
+DESCRIPTION:The mall's holiday market is in its third weekend with new ven
+ dors\, open 10 a.m. to 5 p.m. Saturday and noon to 5 p.m. Sunday. Free to 
+ browse. Details: https://weekendscout.app/e/anchorage/midtown-mall-holiday
+ -market-2026-12-12/
+URL:https://weekendscout.app/e/anchorage/midtown-mall-holiday-market-2026-12-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:anchorage-midtown-mall-holiday-market-2026-12-12-sun-0@weekendscout.app
+DTSTAMP:20261207T102950Z
+DTSTART:20261213T210000Z
+DTEND:20261214T020000Z
+SUMMARY:Holiday Vendor Market at Midtown Mall
+LOCATION:Midtown Mall\, 600 E Northern Lights Blvd\, Anchorage\, AK 99503
+DESCRIPTION:The mall's holiday market is in its third weekend with new ven
+ dors\, open 10 a.m. to 5 p.m. Saturday and noon to 5 p.m. Sunday. Free to 
+ browse. Details: https://weekendscout.app/e/anchorage/midtown-mall-holiday
+ -market-2026-12-12/
+URL:https://weekendscout.app/e/anchorage/midtown-mall-holiday-market-2026-12-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:anchorage-tony-knowles-coastal-trail-2026-12-11-fri-0@weekendscout.app
+DTSTAMP:20261207T102950Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
 TRANSP:TRANSPARENT
 SUMMARY:Tony Knowles Coastal Trail
 LOCATION:Tony Knowles Coastal Trail\, Elderberry Park\, W 5th Ave\, Anchor
  age\, AK 99501
 DESCRIPTION:The 11-mile shoreline trail from downtown\, with views of Cook
   Inlet and Denali on clear days. Free. Details: https://weekendscout.app/e
- /anchorage/tony-knowles-coastal-trail-2026-12/
-URL:https://weekendscout.app/e/anchorage/tony-knowles-coastal-trail-2026-12/
+ /anchorage/tony-knowles-coastal-trail-2026-12-11/
+URL:https://weekendscout.app/e/anchorage/tony-knowles-coastal-trail-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
-UID:anchorage-tony-knowles-coastal-trail-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261207T101320Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
+UID:anchorage-tony-knowles-coastal-trail-2026-12-11-sat-0@weekendscout.app
+DTSTAMP:20261207T102950Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
 SUMMARY:Tony Knowles Coastal Trail
 LOCATION:Tony Knowles Coastal Trail\, Elderberry Park\, W 5th Ave\, Anchor
  age\, AK 99501
 DESCRIPTION:The 11-mile shoreline trail from downtown\, with views of Cook
   Inlet and Denali on clear days. Free. Details: https://weekendscout.app/e
- /anchorage/tony-knowles-coastal-trail-2026-12/
-URL:https://weekendscout.app/e/anchorage/tony-knowles-coastal-trail-2026-12/
+ /anchorage/tony-knowles-coastal-trail-2026-12-11/
+URL:https://weekendscout.app/e/anchorage/tony-knowles-coastal-trail-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
-UID:anchorage-tony-knowles-coastal-trail-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261207T101320Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
+UID:anchorage-tony-knowles-coastal-trail-2026-12-11-sun-0@weekendscout.app
+DTSTAMP:20261207T102950Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT
 SUMMARY:Tony Knowles Coastal Trail
 LOCATION:Tony Knowles Coastal Trail\, Elderberry Park\, W 5th Ave\, Anchor
  age\, AK 99501
 DESCRIPTION:The 11-mile shoreline trail from downtown\, with views of Cook
   Inlet and Denali on clear days. Free. Details: https://weekendscout.app/e
- /anchorage/tony-knowles-coastal-trail-2026-12/
-URL:https://weekendscout.app/e/anchorage/tony-knowles-coastal-trail-2026-12/
+ /anchorage/tony-knowles-coastal-trail-2026-12-11/
+URL:https://weekendscout.app/e/anchorage/tony-knowles-coastal-trail-2026-12-11/
 END:VEVENT
 END:VCALENDAR

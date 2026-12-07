@@ -1,0 +1,80 @@
+{
+  "city": "corpus-christi",
+  "updated": "2026-12-07",
+  "source": "Visit Corpus Christi date-night and craft-cocktail guides (Nov 30, 2026), The Bend Magazine kid-friendly restaurants guide (Apr 2026), USS Lexington and Art Museum of South Texas visitor info; coordinates from Wanderlog, Marinas.com, Trek.zone, Waymarking and the USS Lexington directions page",
+  "spots": [
+    {
+      "name": "The Mariner",
+      "kind": "dinner",
+      "cuisine": "Tapas & wine",
+      "area": "Bayfront (Harrison's Landing)",
+      "lat": 27.797033,
+      "lon": -97.388982
+    },
+    {
+      "name": "Yardarm Restaurant",
+      "kind": "dinner",
+      "cuisine": "Seafood",
+      "area": "Ocean Drive",
+      "lat": 27.737225,
+      "lon": -97.36489
+    },
+    {
+      "name": "Gallery 41 Water's Edge Grill",
+      "kind": "dinner",
+      "cuisine": "American",
+      "area": "Bayfront (Art Center of Corpus Christi)",
+      "lat": 27.7922,
+      "lon": -97.3925
+    },
+    {
+      "name": "Brewster Street Icehouse",
+      "kind": "lunch",
+      "cuisine": "American",
+      "area": "Downtown",
+      "lat": 27.807477,
+      "lon": -97.398402
+    },
+    {
+      "name": "Hester's Cafe",
+      "kind": "lunch",
+      "cuisine": "Cafe",
+      "area": "Six Points",
+      "lat": 27.772934,
+      "lon": -97.400644
+    },
+    {
+      "name": "USS Lexington Museum",
+      "kind": "always",
+      "cuisine": "",
+      "area": "North Beach",
+      "lat": 27.815073,
+      "lon": -97.388703,
+      "price": "$25 adults, $15 kids 4–12",
+      "blurb": "A World War II aircraft carrier turned museum, with flight deck, planes and hangar exhibits",
+      "blurbEs": "Un portaaviones de la Segunda Guerra Mundial convertido en museo, con cubierta de vuelo, aviones y exhibiciones en el hangar"
+    },
+    {
+      "name": "Texas State Aquarium",
+      "kind": "always",
+      "cuisine": "",
+      "area": "North Beach",
+      "lat": 27.81472,
+      "lon": -97.39192,
+      "price": "Tickets",
+      "blurb": "Gulf of Mexico sea life, dolphins and a wildlife rescue center next to the USS Lexington",
+      "blurbEs": "Vida marina del Golfo de México, delfines y un centro de rescate de fauna junto al USS Lexington"
+    },
+    {
+      "name": "Art Museum of South Texas",
+      "kind": "always",
+      "cuisine": "",
+      "area": "Bayfront",
+      "lat": 27.8104,
+      "lon": -97.3934,
+      "price": "Check admission",
+      "blurb": "Texas and regional art in a bayfront building, with the holiday Christmas Tree Forest in December",
+      "blurbEs": "Arte de Texas y de la región en un edificio frente a la bahía, con el Christmas Tree Forest navideño en diciembre"
+    }
+  ]
+}

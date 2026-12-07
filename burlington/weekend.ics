@@ -8,185 +8,142 @@ X-WR-CALDESC:Hand-checked weekend picks in Burlington, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:burlington-church-street-holidays-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261207T101320Z
-DTSTART:20261204T220000Z
-DTEND:20261205T000000Z
-SUMMARY:Holiday Weekend on Church Street
+UID:burlington-not-so-silent-night-2026-12-11-fri-0@weekendscout.app
+DTSTAMP:20261207T102950Z
+DTSTART:20261211T220000Z
+DTEND:20261212T010000Z
+SUMMARY:Festive Friday: Not So Silent Night
 LOCATION:Church Street Marketplace\, Church St\, Burlington\, VT 05401
-DESCRIPTION:Friday's Sweet Stroll (5–7 p.m.) has treats at participating
-  shops\, which stay open until 8 p.m.\; pick up a card at the info tent ou
- tside Homeport. Saturday's Snowflake Hunt runs 11 a.m.–3 p.m. for kids 1
- –12\, and Sunday brings the free Kids Train on the Top Block and Santa a
- t Homeport\, 10 a.m.–2 p.m. Free. Details: https://weekendscout.app/e/bu
- rlington/church-street-holidays-2026-12/
-URL:https://weekendscout.app/e/burlington/church-street-holidays-2026-12/
+DESCRIPTION:Local choirs and a cappella groups sing on the Top Block and C
+ ity Hall Block from 5 to 8 p.m.\, and many downtown shops stay open until 
+ 8. Free. Details: https://weekendscout.app/e/burlington/not-so-silent-nigh
+ t-2026-12-11/
+URL:https://weekendscout.app/e/burlington/not-so-silent-night-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
-UID:burlington-church-street-holidays-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261207T101320Z
-DTSTART:20261205T160000Z
-DTEND:20261205T200000Z
-SUMMARY:Holiday Weekend on Church Street
+UID:burlington-btv-winter-market-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261207T102950Z
+DTSTART:20261211T210000Z
+DTEND:20261212T010000Z
+SUMMARY:BTV Winter Market
+LOCATION:Contois Auditorium\, Burlington City Hall\, 149 Church St\, Burli
+ ngton\, VT 05401
+DESCRIPTION:Burlington City Arts and Love Burlington's holiday market of l
+ ocal makers\, artists and food vendors at City Hall\, Friday 4–8 p.m. an
+ d Saturday 11 a.m.–5 p.m. Check. Details: https://weekendscout.app/e/bur
+ lington/btv-winter-market-2026-12/
+URL:https://weekendscout.app/e/burlington/btv-winter-market-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:burlington-btv-winter-market-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261207T102950Z
+DTSTART:20261212T160000Z
+DTEND:20261212T220000Z
+SUMMARY:BTV Winter Market
+LOCATION:Contois Auditorium\, Burlington City Hall\, 149 Church St\, Burli
+ ngton\, VT 05401
+DESCRIPTION:Burlington City Arts and Love Burlington's holiday market of l
+ ocal makers\, artists and food vendors at City Hall\, Friday 4–8 p.m. an
+ d Saturday 11 a.m.–5 p.m. Check. Details: https://weekendscout.app/e/bur
+ lington/btv-winter-market-2026-12/
+URL:https://weekendscout.app/e/burlington/btv-winter-market-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:burlington-church-street-santa-2026-12-13-sun-0@weekendscout.app
+DTSTAMP:20261207T102950Z
+DTSTART:20261213T150000Z
+DTEND:20261213T190000Z
+SUMMARY:Santa Visits & Kids Train on Church Street
 LOCATION:Church Street Marketplace\, Church St\, Burlington\, VT 05401
-DESCRIPTION:Friday's Sweet Stroll (5–7 p.m.) has treats at participating
-  shops\, which stay open until 8 p.m.\; pick up a card at the info tent ou
- tside Homeport. Saturday's Snowflake Hunt runs 11 a.m.–3 p.m. for kids 1
- –12\, and Sunday brings the free Kids Train on the Top Block and Santa a
- t Homeport\, 10 a.m.–2 p.m. Free. Details: https://weekendscout.app/e/bu
- rlington/church-street-holidays-2026-12/
-URL:https://weekendscout.app/e/burlington/church-street-holidays-2026-12/
+DESCRIPTION:Santa visits at Homeport and the free Kids Train on the Top Bl
+ ock\, 10 a.m.–2 p.m. Sunday. It's also the last day to drop letters in t
+ he North Pole Express mailboxes. Free. Details: https://weekendscout.app/e
+ /burlington/church-street-santa-2026-12-13/
+URL:https://weekendscout.app/e/burlington/church-street-santa-2026-12-13/
 END:VEVENT
 BEGIN:VEVENT
-UID:burlington-church-street-holidays-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261207T101320Z
-DTSTART:20261206T150000Z
-DTEND:20261206T190000Z
-SUMMARY:Holiday Weekend on Church Street
-LOCATION:Church Street Marketplace\, Church St\, Burlington\, VT 05401
-DESCRIPTION:Friday's Sweet Stroll (5–7 p.m.) has treats at participating
-  shops\, which stay open until 8 p.m.\; pick up a card at the info tent ou
- tside Homeport. Saturday's Snowflake Hunt runs 11 a.m.–3 p.m. for kids 1
- –12\, and Sunday brings the free Kids Train on the Top Block and Santa a
- t Homeport\, 10 a.m.–2 p.m. Free. Details: https://weekendscout.app/e/bu
- rlington/church-street-holidays-2026-12/
-URL:https://weekendscout.app/e/burlington/church-street-holidays-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:burlington-krampusnacht-2026-12-05-sat-0@weekendscout.app
-DTSTAMP:20261207T101320Z
-DTSTART:20261206T000000Z
-DTEND:20261206T020000Z
-SUMMARY:10th Annual Krampusnacht
-LOCATION:Church Street Marketplace\, Church St\, Burlington\, VT 05401
-DESCRIPTION:Krampus\, the horned companion of St. Nicholas\, takes over Ch
- urch Street for the 10th year. It starts at 7 p.m. on the City Hall Block.
-  Check ticket prices. Details: https://weekendscout.app/e/burlington/kramp
- usnacht-2026-12-05/
-URL:https://weekendscout.app/e/burlington/krampusnacht-2026-12-05/
-END:VEVENT
-BEGIN:VEVENT
-UID:burlington-vso-holiday-pops-2026-12-06-sun-0@weekendscout.app
-DTSTAMP:20261207T101320Z
-DTSTART:20261206T200000Z
-DTEND:20261206T220000Z
-SUMMARY:Holiday Pops
-LOCATION:The Flynn\, 153 Main St\, Burlington\, VT 05401
-DESCRIPTION:The Vermont Symphony Orchestra and the 80-voice VSO Chorus\, l
- ed by Andrew Crust\, play Leroy Anderson\, Handel\, Duke Ellington and car
- ols\, with sing-alongs. The Flynn calls it a family-friendly holiday tradi
- tion. $12–$67. Details: https://weekendscout.app/e/burlington/vso-holida
- y-pops-2026-12-06/
-URL:https://weekendscout.app/e/burlington/vso-holiday-pops-2026-12-06/
-END:VEVENT
-BEGIN:VEVENT
-UID:burlington-ariel-elias-vermont-comedy-club-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261207T101320Z
-DTSTART:20261204T233000Z
-DTEND:20261205T013000Z
-SUMMARY:Ariel Elias
+UID:burlington-matt-braunger-vermont-comedy-club-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261207T102950Z
+DTSTART:20261211T233000Z
+DTEND:20261212T013000Z
+SUMMARY:Matt Braunger
 LOCATION:Vermont Comedy Club\, 101 Main St\, Burlington\, VT 05401
-DESCRIPTION:The Kentucky-raised\, New York-based comic seen on Jimmy Kimme
- l Live! brings personal stories and wry observations\, with two shows Frid
- ay and Saturday. The club recommends it for 18 and up. $25. Details: https
- ://weekendscout.app/e/burlington/ariel-elias-vermont-comedy-club-2026-12/
-URL:https://weekendscout.app/e/burlington/ariel-elias-vermont-comedy-club-2026-12/
+DESCRIPTION:The former MADtv regular\, seen in Upload and Agent Carter\, h
+ eadlines two shows Friday and Saturday. All ages\, though the club recomme
+ nds 18 and up. $25. Details: https://weekendscout.app/e/burlington/matt-br
+ aunger-vermont-comedy-club-2026-12/
+URL:https://weekendscout.app/e/burlington/matt-braunger-vermont-comedy-club-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:burlington-ariel-elias-vermont-comedy-club-2026-12-fri-1@weekendscout.app
-DTSTAMP:20261207T101320Z
-DTSTART:20261205T013000Z
-DTEND:20261205T033000Z
-SUMMARY:Ariel Elias
+UID:burlington-matt-braunger-vermont-comedy-club-2026-12-fri-1@weekendscout.app
+DTSTAMP:20261207T102950Z
+DTSTART:20261212T013000Z
+DTEND:20261212T033000Z
+SUMMARY:Matt Braunger
 LOCATION:Vermont Comedy Club\, 101 Main St\, Burlington\, VT 05401
-DESCRIPTION:The Kentucky-raised\, New York-based comic seen on Jimmy Kimme
- l Live! brings personal stories and wry observations\, with two shows Frid
- ay and Saturday. The club recommends it for 18 and up. $25. Details: https
- ://weekendscout.app/e/burlington/ariel-elias-vermont-comedy-club-2026-12/
-URL:https://weekendscout.app/e/burlington/ariel-elias-vermont-comedy-club-2026-12/
+DESCRIPTION:The former MADtv regular\, seen in Upload and Agent Carter\, h
+ eadlines two shows Friday and Saturday. All ages\, though the club recomme
+ nds 18 and up. $25. Details: https://weekendscout.app/e/burlington/matt-br
+ aunger-vermont-comedy-club-2026-12/
+URL:https://weekendscout.app/e/burlington/matt-braunger-vermont-comedy-club-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:burlington-ariel-elias-vermont-comedy-club-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261207T101320Z
-DTSTART:20261205T233000Z
-DTEND:20261206T013000Z
-SUMMARY:Ariel Elias
+UID:burlington-matt-braunger-vermont-comedy-club-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261207T102950Z
+DTSTART:20261212T233000Z
+DTEND:20261213T013000Z
+SUMMARY:Matt Braunger
 LOCATION:Vermont Comedy Club\, 101 Main St\, Burlington\, VT 05401
-DESCRIPTION:The Kentucky-raised\, New York-based comic seen on Jimmy Kimme
- l Live! brings personal stories and wry observations\, with two shows Frid
- ay and Saturday. The club recommends it for 18 and up. $25. Details: https
- ://weekendscout.app/e/burlington/ariel-elias-vermont-comedy-club-2026-12/
-URL:https://weekendscout.app/e/burlington/ariel-elias-vermont-comedy-club-2026-12/
+DESCRIPTION:The former MADtv regular\, seen in Upload and Agent Carter\, h
+ eadlines two shows Friday and Saturday. All ages\, though the club recomme
+ nds 18 and up. $25. Details: https://weekendscout.app/e/burlington/matt-br
+ aunger-vermont-comedy-club-2026-12/
+URL:https://weekendscout.app/e/burlington/matt-braunger-vermont-comedy-club-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:burlington-ariel-elias-vermont-comedy-club-2026-12-sat-1@weekendscout.app
-DTSTAMP:20261207T101320Z
-DTSTART:20261206T013000Z
-DTEND:20261206T033000Z
-SUMMARY:Ariel Elias
+UID:burlington-matt-braunger-vermont-comedy-club-2026-12-sat-1@weekendscout.app
+DTSTAMP:20261207T102950Z
+DTSTART:20261213T013000Z
+DTEND:20261213T033000Z
+SUMMARY:Matt Braunger
 LOCATION:Vermont Comedy Club\, 101 Main St\, Burlington\, VT 05401
-DESCRIPTION:The Kentucky-raised\, New York-based comic seen on Jimmy Kimme
- l Live! brings personal stories and wry observations\, with two shows Frid
- ay and Saturday. The club recommends it for 18 and up. $25. Details: https
- ://weekendscout.app/e/burlington/ariel-elias-vermont-comedy-club-2026-12/
-URL:https://weekendscout.app/e/burlington/ariel-elias-vermont-comedy-club-2026-12/
+DESCRIPTION:The former MADtv regular\, seen in Upload and Agent Carter\, h
+ eadlines two shows Friday and Saturday. All ages\, though the club recomme
+ nds 18 and up. $25. Details: https://weekendscout.app/e/burlington/matt-br
+ aunger-vermont-comedy-club-2026-12/
+URL:https://weekendscout.app/e/burlington/matt-braunger-vermont-comedy-club-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:burlington-karina-rykman-2026-12-05-sat-0@weekendscout.app
-DTSTAMP:20261207T101320Z
-DTSTART:20261206T010000Z
-DTEND:20261206T030000Z
-SUMMARY:Karina Rykman
+UID:burlington-the-walrus-2026-12-12-sat-0@weekendscout.app
+DTSTAMP:20261207T102950Z
+DTSTART:20261212T223000Z
+DTEND:20261213T003000Z
+SUMMARY:The Walrus: Beatles tribute
 LOCATION:Higher Ground\, 1214 Williston Rd\, South Burlington\, VT 05403
-DESCRIPTION:The New York bassist and bandleader mixes jam rock and psyched
- elic indie pop\; her debut album was co-produced by Trey Anastasio. Rigome
- trics opens\; doors at 7:30 p.m.\, all ages. $25–$30. Details: https://w
- eekendscout.app/e/burlington/karina-rykman-2026-12-05/
-URL:https://weekendscout.app/e/burlington/karina-rykman-2026-12-05/
+DESCRIPTION:A Beatles tribute band\, playing since 2002\, that covers the 
+ Fab Four and their solo work as a loud rock show with no wigs or accents. 
+ All ages\, in the Ballroom. Tickets. Details: https://weekendscout.app/e/b
+ urlington/the-walrus-2026-12-12/
+URL:https://weekendscout.app/e/burlington/the-walrus-2026-12-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:burlington-lespecial-2026-12-04-fri-0@weekendscout.app
-DTSTAMP:20261207T101320Z
-DTSTART:20261205T003000Z
-DTEND:20261205T023000Z
-SUMMARY:lespecial
+UID:burlington-dead-sessions-2026-12-11-fri-0@weekendscout.app
+DTSTAMP:20261207T102950Z
+DTSTART:20261211T233000Z
+DTEND:20261212T013000Z
+SUMMARY:Dead Sessions: End of Semester Shakedown
 LOCATION:Higher Ground\, 1214 Williston Rd\, South Burlington\, VT 05403
-DESCRIPTION:The genre-bending jam trio plays Higher Ground with Strange Ma
- chines and Canopy. Doors at 7 p.m. $25–$30. Details: https://weekendscou
- t.app/e/burlington/lespecial-2026-12-04/
-URL:https://weekendscout.app/e/burlington/lespecial-2026-12-04/
-END:VEVENT
-BEGIN:VEVENT
-UID:burlington-uvm-providence-2026-12-05-sat-0@weekendscout.app
-DTSTAMP:20261207T101320Z
-DTSTART:20261205T220000Z
-DTEND:20261206T000000Z
-SUMMARY:Vermont Catamounts vs. Providence
-LOCATION:Gutterson Fieldhouse\, 97 Spear St\, Burlington\, VT 05405
-DESCRIPTION:UVM men's hockey hosts Providence in a Hockey East first-place
-  showdown at 5 p.m. Saturday\, followed by a Skate with the Cats session. 
- Check ticket prices. Details: https://weekendscout.app/e/burlington/uvm-pr
- ovidence-2026-12-05/
-URL:https://weekendscout.app/e/burlington/uvm-providence-2026-12-05/
-END:VEVENT
-BEGIN:VEVENT
-UID:burlington-spectacular-spectacular-2026-12-06-sun-0@weekendscout.app
-DTSTAMP:20261207T101320Z
-DTSTART:20261206T170000Z
-DTEND:20261206T190000Z
-SUMMARY:Spectacular Spectacular: Kids VT Talent Show
-LOCATION:Higher Ground\, 1214 Williston Rd\, South Burlington\, VT 05403
-DESCRIPTION:Kids VT's 2026 talent show\, where young performers chosen by 
- a panel of judges take the stage live. All ages\; doors at 11:30 a.m. $7
- –$10. Details: https://weekendscout.app/e/burlington/spectacular-spectac
- ular-2026-12-06/
-URL:https://weekendscout.app/e/burlington/spectacular-spectacular-2026-12-06/
+DESCRIPTION:A Vermont band of lifelong Deadheads stretches out on Grateful
+  Dead songs\; its rotating lineup has included members of the Trey Anastas
+ io Band and Grace Potter's Nocturnals. All ages. Tickets. Details: https:/
+ /weekendscout.app/e/burlington/dead-sessions-2026-12-11/
+URL:https://weekendscout.app/e/burlington/dead-sessions-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:burlington-shelburne-winter-lights-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261207T101320Z
-DTSTART:20261204T213000Z
-DTEND:20261205T010000Z
+DTSTAMP:20261207T102950Z
+DTSTART:20261211T213000Z
+DTEND:20261212T010000Z
 SUMMARY:Winter Lights at Shelburne Museum
 LOCATION:Shelburne Museum\, 6000 Shelburne Rd\, Shelburne\, VT 05482
 DESCRIPTION:A half-mile walk through light installations across the museum
@@ -197,9 +154,9 @@ URL:https://weekendscout.app/e/burlington/shelburne-winter-lights-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:burlington-shelburne-winter-lights-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261207T101320Z
-DTSTART:20261205T213000Z
-DTEND:20261206T010000Z
+DTSTAMP:20261207T102950Z
+DTSTART:20261212T213000Z
+DTEND:20261213T010000Z
 SUMMARY:Winter Lights at Shelburne Museum
 LOCATION:Shelburne Museum\, 6000 Shelburne Rd\, Shelburne\, VT 05482
 DESCRIPTION:A half-mile walk through light installations across the museum
@@ -210,9 +167,9 @@ URL:https://weekendscout.app/e/burlington/shelburne-winter-lights-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:burlington-shelburne-winter-lights-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261207T101320Z
-DTSTART:20261206T213000Z
-DTEND:20261207T010000Z
+DTSTAMP:20261207T102950Z
+DTSTART:20261213T213000Z
+DTEND:20261214T010000Z
 SUMMARY:Winter Lights at Shelburne Museum
 LOCATION:Shelburne Museum\, 6000 Shelburne Rd\, Shelburne\, VT 05482
 DESCRIPTION:A half-mile walk through light installations across the museum

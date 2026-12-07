@@ -1,0 +1,77 @@
+{
+  "city": "scranton",
+  "updated": "2026-12-07",
+  "source": "OpenTable listings and date-night feature, visitnepa.org date-night guide, discovernepa.com listings, Wanderlog and latlong.net (coordinates) (Dec 2026)",
+  "spots": [
+    {
+      "name": "Sambuca Grille",
+      "kind": "dinner",
+      "cuisine": "Italian",
+      "area": "Downtown",
+      "lat": 41.4101969,
+      "lon": -75.6651772
+    },
+    {
+      "name": "Bukatini at POSH",
+      "kind": "dinner",
+      "cuisine": "Contemporary Italian",
+      "area": "Downtown",
+      "lat": 41.4102956,
+      "lon": -75.660601
+    },
+    {
+      "name": "The 16th Ward",
+      "kind": "dinner",
+      "cuisine": "American",
+      "area": "Downtown",
+      "lat": 41.4108111,
+      "lon": -75.6645102
+    },
+    {
+      "name": "Bar Pazzo",
+      "kind": "dinner",
+      "cuisine": "Italian, wood-fired pizza",
+      "area": "Downtown",
+      "lat": 41.407751,
+      "lon": -75.664099
+    },
+    {
+      "name": "Coney Island Lunch",
+      "kind": "lunch",
+      "cuisine": "Texas wieners and burgers",
+      "area": "Downtown",
+      "lat": 41.4065681,
+      "lon": -75.6642102
+    },
+    {
+      "name": "Alter BAR Scranton",
+      "kind": "drinks",
+      "cuisine": "Cocktails and small plates",
+      "area": "Downtown",
+      "lat": 41.407243,
+      "lon": -75.6642776
+    },
+    {
+      "name": "Nay Aug Park",
+      "kind": "always",
+      "cuisine": "",
+      "area": "Hill Section",
+      "lat": 41.40139,
+      "lon": -75.64278,
+      "price": "Free",
+      "blurb": "Scranton's big city park, home to a free holiday light drive in winter",
+      "blurbEs": "El gran parque de Scranton, con un recorrido gratuito de luces navideñas en auto en invierno"
+    },
+    {
+      "name": "Lackawanna County Courthouse Square",
+      "kind": "always",
+      "cuisine": "",
+      "area": "Downtown",
+      "lat": 41.40806,
+      "lon": -75.66278,
+      "price": "Free",
+      "blurb": "The open square around the historic county courthouse in the middle of downtown",
+      "blurbEs": "La plaza abierta alrededor del histórico juzgado del condado, en pleno centro"
+    }
+  ]
+}

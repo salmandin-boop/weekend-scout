@@ -8,183 +8,169 @@ X-WR-CALDESC:Hand-checked weekend picks in Pensacola, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:pensacola-chris-tomlin-christmas-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261207T101320Z
-DTSTART:20261205T010000Z
-DTEND:20261205T030000Z
-SUMMARY:Christmas with Chris Tomlin: Good News of Great Joy Tour
-LOCATION:Saenger Theatre\, 118 S Palafox Pl\, Pensacola\, FL 32502
-DESCRIPTION:The worship singer's Christmas tour stops at the Saenger on Fr
- iday night. Doors open at 6 p.m.\; all seats are reserved. Tickets. Detail
- s: https://weekendscout.app/e/pensacola/chris-tomlin-christmas-2026-12/
-URL:https://weekendscout.app/e/pensacola/chris-tomlin-christmas-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:pensacola-kenny-g-miracles-holiday-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261207T101320Z
-DTSTART:20261206T013000Z
-DTEND:20261206T033000Z
-SUMMARY:Kenny G – The Miracles Holiday and Hits Tour
-LOCATION:Saenger Theatre\, 118 S Palafox Pl\, Pensacola\, FL 32502
-DESCRIPTION:The smooth-jazz saxophonist plays holiday favorites and his hi
- ts on Saturday night. Doors open at 6:30 p.m.\; all seats are reserved. Ti
- ckets. Details: https://weekendscout.app/e/pensacola/kenny-g-miracles-holi
- day-2026-12/
-URL:https://weekendscout.app/e/pensacola/kenny-g-miracles-holiday-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:pensacola-ice-flyers-vs-birmingham-bulls-2026-12-05-sat-0@weekendscout.app
-DTSTAMP:20261207T101320Z
-DTSTART:20261206T010500Z
-DTEND:20261206T030500Z
-SUMMARY:Pensacola Ice Flyers vs. Birmingham Bulls
+UID:pensacola-jeff-dunham-2026-12-11-fri-0@weekendscout.app
+DTSTAMP:20261207T102950Z
+DTSTART:20261212T010000Z
+DTEND:20261212T030000Z
+SUMMARY:Jeff Dunham – Inappropriate Contact
 LOCATION:Pensacola Bay Center\, 201 E Gregory St\, Pensacola\, FL 32502
-DESCRIPTION:SPHL hockey on Saturday night\, the home half of a back-to-bac
- k with Birmingham. Check ticket prices. Details: https://weekendscout.app/
- e/pensacola/ice-flyers-vs-birmingham-bulls-2026-12-05/
-URL:https://weekendscout.app/e/pensacola/ice-flyers-vs-birmingham-bulls-2026-12-05/
+DESCRIPTION:The ventriloquist comedian brings his puppet crew and his Inap
+ propriate Contact tour to the Bay Center on Friday night. Tickets. Details
+ : https://weekendscout.app/e/pensacola/jeff-dunham-2026-12-11/
+URL:https://weekendscout.app/e/pensacola/jeff-dunham-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
-UID:pensacola-palafox-market-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261207T101320Z
-DTSTART:20261205T150000Z
-DTEND:20261205T200000Z
+UID:pensacola-christmas-on-the-coast-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261207T102950Z
+DTSTART:20261212T013000Z
+DTEND:20261212T033000Z
+SUMMARY:Pensacola Children's Chorus: Christmas on the Coast
+LOCATION:Saenger Theatre\, 118 S Palafox Pl\, Pensacola\, FL 32502
+DESCRIPTION:The Pensacola Children's Chorus's big holiday stage show of ca
+ rols and theatrical scenes\, a long-running local tradition for all ages. 
+ Friday evening plus Saturday and Sunday matinees. Tickets. Details: https:
+ //weekendscout.app/e/pensacola/christmas-on-the-coast-2026-12/
+URL:https://weekendscout.app/e/pensacola/christmas-on-the-coast-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:pensacola-christmas-on-the-coast-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261207T102950Z
+DTSTART:20261212T203000Z
+DTEND:20261212T223000Z
+SUMMARY:Pensacola Children's Chorus: Christmas on the Coast
+LOCATION:Saenger Theatre\, 118 S Palafox Pl\, Pensacola\, FL 32502
+DESCRIPTION:The Pensacola Children's Chorus's big holiday stage show of ca
+ rols and theatrical scenes\, a long-running local tradition for all ages. 
+ Friday evening plus Saturday and Sunday matinees. Tickets. Details: https:
+ //weekendscout.app/e/pensacola/christmas-on-the-coast-2026-12/
+URL:https://weekendscout.app/e/pensacola/christmas-on-the-coast-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:pensacola-christmas-on-the-coast-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261207T102950Z
+DTSTART:20261213T203000Z
+DTEND:20261213T223000Z
+SUMMARY:Pensacola Children's Chorus: Christmas on the Coast
+LOCATION:Saenger Theatre\, 118 S Palafox Pl\, Pensacola\, FL 32502
+DESCRIPTION:The Pensacola Children's Chorus's big holiday stage show of ca
+ rols and theatrical scenes\, a long-running local tradition for all ages. 
+ Friday evening plus Saturday and Sunday matinees. Tickets. Details: https:
+ //weekendscout.app/e/pensacola/christmas-on-the-coast-2026-12/
+URL:https://weekendscout.app/e/pensacola/christmas-on-the-coast-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:pensacola-pensacola-christmas-parade-2026-12-12-sat-0@weekendscout.app
+DTSTAMP:20261207T102950Z
+DTSTART:20261212T233000Z
+DTEND:20261213T013000Z
+SUMMARY:Pensacola Christmas Parade
+LOCATION:Downtown Pensacola\, Palafox St\, Pensacola\, FL 32502
+DESCRIPTION:The big downtown Christmas parade rolls along historic Palafox
+  Street at 5:30 p.m. Saturday. Organizers suggest arriving by 4:45 p.m. fo
+ r a good spot. Free. Details: https://weekendscout.app/e/pensacola/pensaco
+ la-christmas-parade-2026-12-12/
+URL:https://weekendscout.app/e/pensacola/pensacola-christmas-parade-2026-12-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:pensacola-winterfest-polar-express-tour-2026-12-11-fri-0@weekendscout.app
+DTSTAMP:20261207T102950Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+TRANSP:TRANSPARENT
+SUMMARY:Winterfest: Polar Express Tour
+LOCATION:Pensacola Winterfest\, 223 S Palafox Pl\, Pensacola\, FL 32502
+DESCRIPTION:An open-air tram tour through downtown with Winterfest's costu
+ med characters\; this weekend it runs Friday only. Dress for the weather\;
+  the tram is wheelchair accessible. $15 kids\, $22 adults. Details: https:
+ //weekendscout.app/e/pensacola/winterfest-polar-express-tour-2026-12-11/
+URL:https://weekendscout.app/e/pensacola/winterfest-polar-express-tour-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:pensacola-palafox-market-2026-12-12-sat-0@weekendscout.app
+DTSTAMP:20261207T102950Z
+DTSTART:20261212T150000Z
+DTEND:20261212T200000Z
 SUMMARY:Palafox Market
 LOCATION:Martin Luther King Jr. Plaza\, Palafox St & Garden St\, Pensacola
  \, FL 32502
-DESCRIPTION:The Saturday open-air market downtown\, rain or shine\, at MLK
-  Plaza and Plaza Ferdinand. Winterfest runs free trolleys between the two 
- sites. Free to browse. Details: https://weekendscout.app/e/pensacola/palaf
- ox-market-2026-12/
-URL:https://weekendscout.app/e/pensacola/palafox-market-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:pensacola-winterfest-polar-express-tour-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261207T101320Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-TRANSP:TRANSPARENT
-SUMMARY:Winterfest: Polar Express Tour
-LOCATION:Pensacola Winterfest\, 223 S Palafox Pl\, Pensacola\, FL 32502
-DESCRIPTION:A 25-minute open-air tram ride through downtown with a hot coc
- oa preshow\; Friday tickets are $14 kids and $20 adults\, Saturday $15 and
-  $22. Lap kids 2 and under ride free. $14–$22. Details: https://weekends
- cout.app/e/pensacola/winterfest-polar-express-tour-2026-12/
-URL:https://weekendscout.app/e/pensacola/winterfest-polar-express-tour-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:pensacola-winterfest-polar-express-tour-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261207T101320Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-TRANSP:TRANSPARENT
-SUMMARY:Winterfest: Polar Express Tour
-LOCATION:Pensacola Winterfest\, 223 S Palafox Pl\, Pensacola\, FL 32502
-DESCRIPTION:A 25-minute open-air tram ride through downtown with a hot coc
- oa preshow\; Friday tickets are $14 kids and $20 adults\, Saturday $15 and
-  $22. Lap kids 2 and under ride free. $14–$22. Details: https://weekends
- cout.app/e/pensacola/winterfest-polar-express-tour-2026-12/
-URL:https://weekendscout.app/e/pensacola/winterfest-polar-express-tour-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:pensacola-el-mesias-sacred-heart-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261207T101320Z
-DTSTART:20261205T013000Z
-DTEND:20261205T033000Z
-SUMMARY:El Mesías (Handel's Messiah in Spanish)
-LOCATION:Cathedral of the Sacred Heart\, 1212 E Moreno St\, Pensacola\, FL
-  32503
-DESCRIPTION:Handel's Messiah performed in a Spanish-language presentation\
- , with an evening show Friday and a midday show Saturday. Tickets. Details
- : https://weekendscout.app/e/pensacola/el-mesias-sacred-heart-2026-12/
-URL:https://weekendscout.app/e/pensacola/el-mesias-sacred-heart-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:pensacola-el-mesias-sacred-heart-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261207T101320Z
-DTSTART:20261205T180000Z
-DTEND:20261205T200000Z
-SUMMARY:El Mesías (Handel's Messiah in Spanish)
-LOCATION:Cathedral of the Sacred Heart\, 1212 E Moreno St\, Pensacola\, FL
-  32503
-DESCRIPTION:Handel's Messiah performed in a Spanish-language presentation\
- , with an evening show Friday and a midday show Saturday. Tickets. Details
- : https://weekendscout.app/e/pensacola/el-mesias-sacred-heart-2026-12/
-URL:https://weekendscout.app/e/pensacola/el-mesias-sacred-heart-2026-12/
+DESCRIPTION:The Saturday open-air market downtown with produce\, food and 
+ local makers\, rain or shine\, 9 a.m.–2 p.m. Free to browse. Details: ht
+ tps://weekendscout.app/e/pensacola/palafox-market-2026-12-12/
+URL:https://weekendscout.app/e/pensacola/palafox-market-2026-12-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:pensacola-historic-pensacola-village-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261207T101320Z
-DTSTART:20261204T160000Z
-DTEND:20261204T220000Z
+DTSTAMP:20261207T102950Z
+DTSTART:20261211T160000Z
+DTEND:20261211T220000Z
 SUMMARY:Historic Pensacola museums
 LOCATION:Historic Pensacola Village\, 120 Church St\, Pensacola\, FL 32502
 DESCRIPTION:Museums and historic homes in the old Spanish quarter\, open 1
- 0 a.m.–4 p.m. Friday and Saturday\; select museums open noon–4 p.m. Su
- nday. Kids under 3 free. $7–$12. Details: https://weekendscout.app/e/pen
- sacola/historic-pensacola-village-2026-12/
+ 0 a.m.–4 p.m. Friday and Saturday\; the history\, children's and art mus
+ eums open noon–4 p.m. Sunday. Kids under 3 free. $7–$12. Details: http
+ s://weekendscout.app/e/pensacola/historic-pensacola-village-2026-12/
 URL:https://weekendscout.app/e/pensacola/historic-pensacola-village-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:pensacola-historic-pensacola-village-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261207T101320Z
-DTSTART:20261205T160000Z
-DTEND:20261205T220000Z
+DTSTAMP:20261207T102950Z
+DTSTART:20261212T160000Z
+DTEND:20261212T220000Z
 SUMMARY:Historic Pensacola museums
 LOCATION:Historic Pensacola Village\, 120 Church St\, Pensacola\, FL 32502
 DESCRIPTION:Museums and historic homes in the old Spanish quarter\, open 1
- 0 a.m.–4 p.m. Friday and Saturday\; select museums open noon–4 p.m. Su
- nday. Kids under 3 free. $7–$12. Details: https://weekendscout.app/e/pen
- sacola/historic-pensacola-village-2026-12/
+ 0 a.m.–4 p.m. Friday and Saturday\; the history\, children's and art mus
+ eums open noon–4 p.m. Sunday. Kids under 3 free. $7–$12. Details: http
+ s://weekendscout.app/e/pensacola/historic-pensacola-village-2026-12/
 URL:https://weekendscout.app/e/pensacola/historic-pensacola-village-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:pensacola-historic-pensacola-village-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261207T101320Z
-DTSTART:20261206T180000Z
-DTEND:20261206T220000Z
+DTSTAMP:20261207T102950Z
+DTSTART:20261213T180000Z
+DTEND:20261213T220000Z
 SUMMARY:Historic Pensacola museums
 LOCATION:Historic Pensacola Village\, 120 Church St\, Pensacola\, FL 32502
 DESCRIPTION:Museums and historic homes in the old Spanish quarter\, open 1
- 0 a.m.–4 p.m. Friday and Saturday\; select museums open noon–4 p.m. Su
- nday. Kids under 3 free. $7–$12. Details: https://weekendscout.app/e/pen
- sacola/historic-pensacola-village-2026-12/
+ 0 a.m.–4 p.m. Friday and Saturday\; the history\, children's and art mus
+ eums open noon–4 p.m. Sunday. Kids under 3 free. $7–$12. Details: http
+ s://weekendscout.app/e/pensacola/historic-pensacola-village-2026-12/
 URL:https://weekendscout.app/e/pensacola/historic-pensacola-village-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:pensacola-gulf-breeze-zoo-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261207T101320Z
-DTSTART:20261204T150000Z
-DTEND:20261204T220000Z
+DTSTAMP:20261207T102950Z
+DTSTART:20261211T150000Z
+DTEND:20261211T220000Z
 SUMMARY:Gulf Breeze Zoo
 LOCATION:Gulf Breeze Zoo\, 5701 Gulf Breeze Pkwy\, Gulf Breeze\, FL 32563
-DESCRIPTION:A 50-acre zoo with animal feedings\; open 9 a.m.–4 p.m. all 
- weekend\, last entry at 3 p.m. Kids under 2 get in free. $22.95–$29.95. 
- Details: https://weekendscout.app/e/pensacola/gulf-breeze-zoo-2026-12/
+DESCRIPTION:A 50-acre zoo open 9 a.m.–4 p.m. daily through December\, la
+ st entry 3 p.m. Kids under 2 get in free. $22.95–$29.95. Details: https:
+ //weekendscout.app/e/pensacola/gulf-breeze-zoo-2026-12/
 URL:https://weekendscout.app/e/pensacola/gulf-breeze-zoo-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:pensacola-gulf-breeze-zoo-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261207T101320Z
-DTSTART:20261205T150000Z
-DTEND:20261205T220000Z
+DTSTAMP:20261207T102950Z
+DTSTART:20261212T150000Z
+DTEND:20261212T220000Z
 SUMMARY:Gulf Breeze Zoo
 LOCATION:Gulf Breeze Zoo\, 5701 Gulf Breeze Pkwy\, Gulf Breeze\, FL 32563
-DESCRIPTION:A 50-acre zoo with animal feedings\; open 9 a.m.–4 p.m. all 
- weekend\, last entry at 3 p.m. Kids under 2 get in free. $22.95–$29.95. 
- Details: https://weekendscout.app/e/pensacola/gulf-breeze-zoo-2026-12/
+DESCRIPTION:A 50-acre zoo open 9 a.m.–4 p.m. daily through December\, la
+ st entry 3 p.m. Kids under 2 get in free. $22.95–$29.95. Details: https:
+ //weekendscout.app/e/pensacola/gulf-breeze-zoo-2026-12/
 URL:https://weekendscout.app/e/pensacola/gulf-breeze-zoo-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:pensacola-gulf-breeze-zoo-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261207T101320Z
-DTSTART:20261206T150000Z
-DTEND:20261206T220000Z
+DTSTAMP:20261207T102950Z
+DTSTART:20261213T150000Z
+DTEND:20261213T220000Z
 SUMMARY:Gulf Breeze Zoo
 LOCATION:Gulf Breeze Zoo\, 5701 Gulf Breeze Pkwy\, Gulf Breeze\, FL 32563
-DESCRIPTION:A 50-acre zoo with animal feedings\; open 9 a.m.–4 p.m. all 
- weekend\, last entry at 3 p.m. Kids under 2 get in free. $22.95–$29.95. 
- Details: https://weekendscout.app/e/pensacola/gulf-breeze-zoo-2026-12/
+DESCRIPTION:A 50-acre zoo open 9 a.m.–4 p.m. daily through December\, la
+ st entry 3 p.m. Kids under 2 get in free. $22.95–$29.95. Details: https:
+ //weekendscout.app/e/pensacola/gulf-breeze-zoo-2026-12/
 URL:https://weekendscout.app/e/pensacola/gulf-breeze-zoo-2026-12/
 END:VEVENT
 END:VCALENDAR

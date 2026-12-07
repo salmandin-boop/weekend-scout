@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:memphis-tigers-grand-canyon-fedexforum-fri-0@weekendscout.app
-DTSTAMP:20261207T101319Z
+DTSTAMP:20261207T102949Z
 DTSTART:20261212T010000Z
 DTEND:20261212T030000Z
 SUMMARY:Memphis Tigers vs. Grand Canyon (men's basketball)
@@ -21,7 +21,7 @@ URL:https://weekendscout.app/e/memphis/tigers-grand-canyon-fedexforum/
 END:VEVENT
 BEGIN:VEVENT
 UID:memphis-grizzlies-bucks-fedexforum-sat-0@weekendscout.app
-DTSTAMP:20261207T101319Z
+DTSTAMP:20261207T102949Z
 DTSTART:20261212T220000Z
 DTEND:20261213T000000Z
 SUMMARY:Grizzlies vs. Milwaukee Bucks
@@ -33,7 +33,7 @@ URL:https://weekendscout.app/e/memphis/grizzlies-bucks-fedexforum/
 END:VEVENT
 BEGIN:VEVENT
 UID:memphis-ballet-memphis-nutcracker-sat-0@weekendscout.app
-DTSTAMP:20261207T101319Z
+DTSTAMP:20261207T102949Z
 DTSTART:20261212T200000Z
 DTEND:20261212T220000Z
 SUMMARY:Ballet Memphis: The Nutcracker
@@ -45,7 +45,7 @@ URL:https://weekendscout.app/e/memphis/ballet-memphis-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:memphis-ballet-memphis-nutcracker-sat-1@weekendscout.app
-DTSTAMP:20261207T101319Z
+DTSTAMP:20261207T102949Z
 DTSTART:20261213T013000Z
 DTEND:20261213T033000Z
 SUMMARY:Ballet Memphis: The Nutcracker
@@ -57,7 +57,7 @@ URL:https://weekendscout.app/e/memphis/ballet-memphis-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:memphis-ballet-memphis-nutcracker-sun-0@weekendscout.app
-DTSTAMP:20261207T101319Z
+DTSTAMP:20261207T102949Z
 DTSTART:20261213T200000Z
 DTEND:20261213T220000Z
 SUMMARY:Ballet Memphis: The Nutcracker
@@ -69,7 +69,7 @@ URL:https://weekendscout.app/e/memphis/ballet-memphis-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:memphis-ballet-memphis-nutcracker-sun-1@weekendscout.app
-DTSTAMP:20261207T101319Z
+DTSTAMP:20261207T102949Z
 DTSTART:20261214T013000Z
 DTEND:20261214T033000Z
 SUMMARY:Ballet Memphis: The Nutcracker
@@ -81,7 +81,7 @@ URL:https://weekendscout.app/e/memphis/ballet-memphis-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:memphis-memphis-holiday-parade-beale-sat-0@weekendscout.app
-DTSTAMP:20261207T101319Z
+DTSTAMP:20261207T102949Z
 DTSTART:20261212T170000Z
 DTEND:20261212T200000Z
 SUMMARY:Memphis Holiday Parade
@@ -94,7 +94,7 @@ URL:https://weekendscout.app/e/memphis/memphis-holiday-parade-beale/
 END:VEVENT
 BEGIN:VEVENT
 UID:memphis-holiday-wonders-at-the-garden-fri-0@weekendscout.app
-DTSTAMP:20261207T101319Z
+DTSTAMP:20261207T102949Z
 DTSTART:20261211T230000Z
 DTEND:20261212T023000Z
 SUMMARY:Holiday Wonders at the Garden
@@ -108,7 +108,7 @@ URL:https://weekendscout.app/e/memphis/holiday-wonders-at-the-garden/
 END:VEVENT
 BEGIN:VEVENT
 UID:memphis-holiday-wonders-at-the-garden-sat-0@weekendscout.app
-DTSTAMP:20261207T101319Z
+DTSTAMP:20261207T102949Z
 DTSTART:20261212T230000Z
 DTEND:20261213T023000Z
 SUMMARY:Holiday Wonders at the Garden
@@ -122,7 +122,7 @@ URL:https://weekendscout.app/e/memphis/holiday-wonders-at-the-garden/
 END:VEVENT
 BEGIN:VEVENT
 UID:memphis-holiday-wonders-at-the-garden-sun-0@weekendscout.app
-DTSTAMP:20261207T101319Z
+DTSTAMP:20261207T102949Z
 DTSTART:20261213T230000Z
 DTEND:20261214T023000Z
 SUMMARY:Holiday Wonders at the Garden
@@ -136,7 +136,7 @@ URL:https://weekendscout.app/e/memphis/holiday-wonders-at-the-garden/
 END:VEVENT
 BEGIN:VEVENT
 UID:memphis-enchanted-forest-festival-of-trees-fri-0@weekendscout.app
-DTSTAMP:20261207T101319Z
+DTSTAMP:20261207T102949Z
 DTSTART:20261211T163000Z
 DTEND:20261212T023000Z
 SUMMARY:The Enchanted Forest Festival of Trees
@@ -150,7 +150,7 @@ URL:https://weekendscout.app/e/memphis/enchanted-forest-festival-of-trees/
 END:VEVENT
 BEGIN:VEVENT
 UID:memphis-enchanted-forest-festival-of-trees-sat-0@weekendscout.app
-DTSTAMP:20261207T101319Z
+DTSTAMP:20261207T102949Z
 DTSTART:20261212T163000Z
 DTEND:20261212T230000Z
 SUMMARY:The Enchanted Forest Festival of Trees
@@ -164,7 +164,7 @@ URL:https://weekendscout.app/e/memphis/enchanted-forest-festival-of-trees/
 END:VEVENT
 BEGIN:VEVENT
 UID:memphis-enchanted-forest-festival-of-trees-sun-0@weekendscout.app
-DTSTAMP:20261207T101319Z
+DTSTAMP:20261207T102949Z
 DTSTART:20261213T163000Z
 DTEND:20261213T230000Z
 SUMMARY:The Enchanted Forest Festival of Trees
@@ -178,7 +178,7 @@ URL:https://weekendscout.app/e/memphis/enchanted-forest-festival-of-trees/
 END:VEVENT
 BEGIN:VEVENT
 UID:memphis-theatre-memphis-christmas-carol-fri-0@weekendscout.app
-DTSTAMP:20261207T101319Z
+DTSTAMP:20261207T102949Z
 DTSTART:20261212T010000Z
 DTEND:20261212T030000Z
 SUMMARY:A Christmas Carol
@@ -190,7 +190,7 @@ URL:https://weekendscout.app/e/memphis/theatre-memphis-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:memphis-theatre-memphis-christmas-carol-sat-0@weekendscout.app
-DTSTAMP:20261207T101319Z
+DTSTAMP:20261207T102949Z
 DTSTART:20261212T210000Z
 DTEND:20261212T230000Z
 SUMMARY:A Christmas Carol
@@ -202,7 +202,7 @@ URL:https://weekendscout.app/e/memphis/theatre-memphis-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:memphis-peabody-afternoon-tea-fri-0@weekendscout.app
-DTSTAMP:20261207T101319Z
+DTSTAMP:20261207T102949Z
 DTSTART:20261211T180000Z
 DTEND:20261211T213000Z
 SUMMARY:Afternoon Tea at Chez Philippe
@@ -215,7 +215,7 @@ URL:https://weekendscout.app/e/memphis/peabody-afternoon-tea/
 END:VEVENT
 BEGIN:VEVENT
 UID:memphis-peabody-afternoon-tea-sat-0@weekendscout.app
-DTSTAMP:20261207T101319Z
+DTSTAMP:20261207T102949Z
 DTSTART:20261212T180000Z
 DTEND:20261212T213000Z
 SUMMARY:Afternoon Tea at Chez Philippe
@@ -228,7 +228,7 @@ URL:https://weekendscout.app/e/memphis/peabody-afternoon-tea/
 END:VEVENT
 BEGIN:VEVENT
 UID:memphis-peabody-afternoon-tea-sun-0@weekendscout.app
-DTSTAMP:20261207T101319Z
+DTSTAMP:20261207T102949Z
 DTSTART:20261213T180000Z
 DTEND:20261213T213000Z
 SUMMARY:Afternoon Tea at Chez Philippe
@@ -241,7 +241,7 @@ URL:https://weekendscout.app/e/memphis/peabody-afternoon-tea/
 END:VEVENT
 BEGIN:VEVENT
 UID:memphis-dixon-investment-in-pleasure-fri-0@weekendscout.app
-DTSTAMP:20261207T101319Z
+DTSTAMP:20261207T102949Z
 DTSTART:20261211T160000Z
 DTEND:20261211T230000Z
 SUMMARY:An Investment in Pleasure: Fifty Years of the Dixon Gallery and Ga
@@ -255,7 +255,7 @@ URL:https://weekendscout.app/e/memphis/dixon-investment-in-pleasure/
 END:VEVENT
 BEGIN:VEVENT
 UID:memphis-dixon-investment-in-pleasure-sat-0@weekendscout.app
-DTSTAMP:20261207T101319Z
+DTSTAMP:20261207T102949Z
 DTSTART:20261212T160000Z
 DTEND:20261212T230000Z
 SUMMARY:An Investment in Pleasure: Fifty Years of the Dixon Gallery and Ga
@@ -269,7 +269,7 @@ URL:https://weekendscout.app/e/memphis/dixon-investment-in-pleasure/
 END:VEVENT
 BEGIN:VEVENT
 UID:memphis-dixon-investment-in-pleasure-sun-0@weekendscout.app
-DTSTAMP:20261207T101319Z
+DTSTAMP:20261207T102949Z
 DTSTART:20261213T190000Z
 DTEND:20261213T230000Z
 SUMMARY:An Investment in Pleasure: Fifty Years of the Dixon Gallery and Ga
@@ -283,7 +283,7 @@ URL:https://weekendscout.app/e/memphis/dixon-investment-in-pleasure/
 END:VEVENT
 BEGIN:VEVENT
 UID:memphis-main-street-holiday-lights-fri-0@weekendscout.app
-DTSTAMP:20261207T101319Z
+DTSTAMP:20261207T102949Z
 DTSTART:20261211T220000Z
 DTEND:20261212T055900Z
 SUMMARY:Main Street Holiday Lights
@@ -297,7 +297,7 @@ URL:https://weekendscout.app/e/memphis/main-street-holiday-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:memphis-main-street-holiday-lights-sat-0@weekendscout.app
-DTSTAMP:20261207T101319Z
+DTSTAMP:20261207T102949Z
 DTSTART:20261212T220000Z
 DTEND:20261213T055900Z
 SUMMARY:Main Street Holiday Lights
@@ -311,7 +311,7 @@ URL:https://weekendscout.app/e/memphis/main-street-holiday-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:memphis-main-street-holiday-lights-sun-0@weekendscout.app
-DTSTAMP:20261207T101319Z
+DTSTAMP:20261207T102949Z
 DTSTART:20261213T220000Z
 DTEND:20261214T055900Z
 SUMMARY:Main Street Holiday Lights

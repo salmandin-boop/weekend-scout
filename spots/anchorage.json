@@ -1,0 +1,88 @@
+{
+  "city": "anchorage",
+  "updated": "2026-12-07",
+  "source": "OpenTable Anchorage date-night list and alaska.org listings (hours and map coordinates, Nov–Dec 2026); joe.coffee listing for Snow City Cafe; Anchorage Museum and Alaska Zoo official pages",
+  "spots": [
+    {
+      "name": "Crow's Nest",
+      "kind": "dinner",
+      "cuisine": "Alaska seafood & steaks",
+      "area": "Downtown (Hotel Captain Cook)",
+      "lat": 61.218061,
+      "lon": -149.90062
+    },
+    {
+      "name": "ORSO",
+      "kind": "dinner",
+      "cuisine": "New American, Alaska seafood",
+      "area": "Downtown",
+      "lat": 61.217851,
+      "lon": -149.896433
+    },
+    {
+      "name": "Ginger",
+      "kind": "dinner",
+      "cuisine": "Pacific Rim",
+      "area": "Downtown",
+      "lat": 61.217853,
+      "lon": -149.890562
+    },
+    {
+      "name": "Glacier BrewHouse",
+      "kind": "lunch",
+      "cuisine": "Brewpub, seafood",
+      "area": "Downtown",
+      "lat": 61.217851,
+      "lon": -149.896433
+    },
+    {
+      "name": "Snow City Cafe",
+      "kind": "lunch",
+      "cuisine": "Breakfast & lunch cafe",
+      "area": "Downtown",
+      "lat": 61.2184695,
+      "lon": -149.9034057
+    },
+    {
+      "name": "Crush Wine Bistro & Cellar",
+      "kind": "drinks",
+      "cuisine": "Wine bar",
+      "area": "Downtown",
+      "lat": 61.219001,
+      "lon": -149.895958
+    },
+    {
+      "name": "Anchorage Museum",
+      "kind": "always",
+      "cuisine": "",
+      "area": "Downtown",
+      "lat": 61.216,
+      "lon": -149.885,
+      "price": "Tickets",
+      "blurb": "Alaska art, history and science museum; winter hours Tuesday–Saturday 10 a.m.–6 p.m., Sunday noon–6 p.m.",
+      "blurbEs": "Museo de arte, historia y ciencia de Alaska; horario de invierno de martes a sábado de 10 a.m. a 6 p.m. y domingo de mediodía a 6 p.m."
+    },
+    {
+      "name": "Alaska Zoo",
+      "kind": "always",
+      "cuisine": "",
+      "area": "South Anchorage",
+      "lat": 61.1248,
+      "lon": -149.79213,
+      "price": "$15–$25 (Zoo Lights)",
+      "blurb": "Arctic animals and, through Feb. 28, Zoo Lights on Friday to Sunday evenings, 5–8 p.m.",
+      "blurbEs": "Animales del Ártico y, hasta el 28 de febrero, Zoo Lights de viernes a domingo por la noche, de 5 a 8 p.m."
+    },
+    {
+      "name": "Tony Knowles Coastal Trail",
+      "kind": "always",
+      "cuisine": "",
+      "area": "Downtown to Kincaid Park",
+      "lat": 61.218,
+      "lon": -149.91,
+      "price": "Free",
+      "blurb": "Shoreline trail from downtown with Cook Inlet views; good for a winter walk or ski.",
+      "blurbEs": "Sendero costero desde el centro con vistas a Cook Inlet; ideal para caminar o esquiar en invierno."
+    }
+  ]
+}
