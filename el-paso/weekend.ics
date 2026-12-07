@@ -8,129 +8,193 @@ X-WR-CALDESC:Hand-checked weekend picks in El Paso, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:el-paso-winterfest-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261207T094427Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-TRANSP:TRANSPARENT
-SUMMARY:WinterFest
-LOCATION:San Jacinto Plaza and Downtown El Paso\, San Jacinto Plaza\, El P
- aso\, TX 79901
-DESCRIPTION:Downtown’s holiday season runs through Jan. 3 with the big t
- ree at San Jacinto Plaza and The Rink at the Convention Center\; Friday at
-  5 p.m. the rink hosts a BTS Night with a DJ and ornament decorating (skat
- ing is ticketed). Free to attend. Details: https://weekendscout.app/e/el-p
- aso/winterfest-2026-12/
-URL:https://weekendscout.app/e/el-paso/winterfest-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:el-paso-winterfest-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261207T094427Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-TRANSP:TRANSPARENT
-SUMMARY:WinterFest
-LOCATION:San Jacinto Plaza and Downtown El Paso\, San Jacinto Plaza\, El P
- aso\, TX 79901
-DESCRIPTION:Downtown’s holiday season runs through Jan. 3 with the big t
- ree at San Jacinto Plaza and The Rink at the Convention Center\; Friday at
-  5 p.m. the rink hosts a BTS Night with a DJ and ornament decorating (skat
- ing is ticketed). Free to attend. Details: https://weekendscout.app/e/el-p
- aso/winterfest-2026-12/
-URL:https://weekendscout.app/e/el-paso/winterfest-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:el-paso-winterfest-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261207T094427Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-TRANSP:TRANSPARENT
-SUMMARY:WinterFest
-LOCATION:San Jacinto Plaza and Downtown El Paso\, San Jacinto Plaza\, El P
- aso\, TX 79901
-DESCRIPTION:Downtown’s holiday season runs through Jan. 3 with the big t
- ree at San Jacinto Plaza and The Rink at the Convention Center\; Friday at
-  5 p.m. the rink hosts a BTS Night with a DJ and ornament decorating (skat
- ing is ticketed). Free to attend. Details: https://weekendscout.app/e/el-p
- aso/winterfest-2026-12/
-URL:https://weekendscout.app/e/el-paso/winterfest-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:el-paso-epso-christmas-on-broadway-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261207T094427Z
-DTSTART:20261205T023000Z
-DTEND:20261205T043000Z
-SUMMARY:EPSO: Christmas on Broadway
+UID:el-paso-mamma-mia-plaza-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261207T094512Z
+DTSTART:20261212T023000Z
+DTEND:20261212T043000Z
+SUMMARY:MAMMA MIA!
 LOCATION:Plaza Theatre\, 125 W Mills Ave\, El Paso\, TX 79901
-DESCRIPTION:The El Paso Symphony Orchestra\, conductor Bohuslav Rattay\, s
- oprano Arielle Jacobs and the UTEP Choral Union take a festive walk down B
- roadway. Doors at 6:30 p.m.\; clear-bag\, cashless venue. Check ticket pri
- ces. Details: https://weekendscout.app/e/el-paso/epso-christmas-on-broadwa
- y-2026-12/
-URL:https://weekendscout.app/e/el-paso/epso-christmas-on-broadway-2026-12/
+DESCRIPTION:The ABBA jukebox musical wraps its Broadway in El Paso run thi
+ s weekend at the restored 1930 Plaza. Doors open an hour before evening sh
+ ows. Check ticket prices. Details: https://weekendscout.app/e/el-paso/mamm
+ a-mia-plaza-2026-12/
+URL:https://weekendscout.app/e/el-paso/mamma-mia-plaza-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:el-paso-epso-christmas-on-broadway-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261207T094427Z
-DTSTART:20261206T023000Z
-DTEND:20261206T043000Z
-SUMMARY:EPSO: Christmas on Broadway
+UID:el-paso-mamma-mia-plaza-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261207T094512Z
+DTSTART:20261212T210000Z
+DTEND:20261212T230000Z
+SUMMARY:MAMMA MIA!
 LOCATION:Plaza Theatre\, 125 W Mills Ave\, El Paso\, TX 79901
-DESCRIPTION:The El Paso Symphony Orchestra\, conductor Bohuslav Rattay\, s
- oprano Arielle Jacobs and the UTEP Choral Union take a festive walk down B
- roadway. Doors at 6:30 p.m.\; clear-bag\, cashless venue. Check ticket pri
- ces. Details: https://weekendscout.app/e/el-paso/epso-christmas-on-broadwa
- y-2026-12/
-URL:https://weekendscout.app/e/el-paso/epso-christmas-on-broadway-2026-12/
+DESCRIPTION:The ABBA jukebox musical wraps its Broadway in El Paso run thi
+ s weekend at the restored 1930 Plaza. Doors open an hour before evening sh
+ ows. Check ticket prices. Details: https://weekendscout.app/e/el-paso/mamm
+ a-mia-plaza-2026-12/
+URL:https://weekendscout.app/e/el-paso/mamma-mia-plaza-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:el-paso-holiday-movies-plaza-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261207T094427Z
-DTSTART:20261206T220000Z
-DTEND:20261207T000000Z
-SUMMARY:Free Holiday Movies: It's a Wonderful Life & ELF
+UID:el-paso-mamma-mia-plaza-2026-12-sat-1@weekendscout.app
+DTSTAMP:20261207T094512Z
+DTSTART:20261213T023000Z
+DTEND:20261213T043000Z
+SUMMARY:MAMMA MIA!
 LOCATION:Plaza Theatre\, 125 W Mills Ave\, El Paso\, TX 79901
-DESCRIPTION:WinterFest’s free movie series shows It's a Wonderful Life a
- t 3 p.m. and ELF at 6 p.m. (both PG) in the restored 1930 theater. Doors o
- pen an hour before each film. Free. Details: https://weekendscout.app/e/el
- -paso/holiday-movies-plaza-2026-12/
-URL:https://weekendscout.app/e/el-paso/holiday-movies-plaza-2026-12/
+DESCRIPTION:The ABBA jukebox musical wraps its Broadway in El Paso run thi
+ s weekend at the restored 1930 Plaza. Doors open an hour before evening sh
+ ows. Check ticket prices. Details: https://weekendscout.app/e/el-paso/mamm
+ a-mia-plaza-2026-12/
+URL:https://weekendscout.app/e/el-paso/mamma-mia-plaza-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:el-paso-holiday-movies-plaza-2026-12-sun-1@weekendscout.app
-DTSTAMP:20261207T094427Z
-DTSTART:20261207T010000Z
-DTEND:20261207T030000Z
-SUMMARY:Free Holiday Movies: It's a Wonderful Life & ELF
+UID:el-paso-mamma-mia-plaza-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261207T094512Z
+DTSTART:20261213T200000Z
+DTEND:20261213T220000Z
+SUMMARY:MAMMA MIA!
 LOCATION:Plaza Theatre\, 125 W Mills Ave\, El Paso\, TX 79901
-DESCRIPTION:WinterFest’s free movie series shows It's a Wonderful Life a
- t 3 p.m. and ELF at 6 p.m. (both PG) in the restored 1930 theater. Doors o
- pen an hour before each film. Free. Details: https://weekendscout.app/e/el
- -paso/holiday-movies-plaza-2026-12/
-URL:https://weekendscout.app/e/el-paso/holiday-movies-plaza-2026-12/
+DESCRIPTION:The ABBA jukebox musical wraps its Broadway in El Paso run thi
+ s weekend at the restored 1930 Plaza. Doors open an hour before evening sh
+ ows. Check ticket prices. Details: https://weekendscout.app/e/el-paso/mamm
+ a-mia-plaza-2026-12/
+URL:https://weekendscout.app/e/el-paso/mamma-mia-plaza-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:el-paso-code3-comedy-show-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261207T094427Z
-DTSTART:20261205T020000Z
-DTEND:20261205T040000Z
-SUMMARY:CODE3 Comedy Show
-LOCATION:El Paso Comic Strip\, 1201 Airway Blvd\, El Paso\, TX 79925
-DESCRIPTION:A Friday night stand-up show at El Paso’s comedy club near t
- he airport. Check ticket prices. Details: https://weekendscout.app/e/el-pa
- so/code3-comedy-show-2026-12/
-URL:https://weekendscout.app/e/el-paso/code3-comedy-show-2026-12/
+UID:el-paso-mamma-mia-plaza-2026-12-sun-1@weekendscout.app
+DTSTAMP:20261207T094512Z
+DTSTART:20261214T013000Z
+DTEND:20261214T033000Z
+SUMMARY:MAMMA MIA!
+LOCATION:Plaza Theatre\, 125 W Mills Ave\, El Paso\, TX 79901
+DESCRIPTION:The ABBA jukebox musical wraps its Broadway in El Paso run thi
+ s weekend at the restored 1930 Plaza. Doors open an hour before evening sh
+ ows. Check ticket prices. Details: https://weekendscout.app/e/el-paso/mamm
+ a-mia-plaza-2026-12/
+URL:https://weekendscout.app/e/el-paso/mamma-mia-plaza-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:el-paso-wraiths-ghost-tour-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261207T094427Z
-DTSTART:20261205T030000Z
-DTEND:20261205T040000Z
-SUMMARY:Wraiths of the West Texas Wind: El Paso Ghost Tour
-LOCATION:San Jacinto Plaza\, 114 W Mills Ave\, El Paso\, TX 79901
-DESCRIPTION:An hour-long downtown ghost walk with local legends\, starting
-  at San Jacinto Plaza. Check details. Details: https://weekendscout.app/e/
- el-paso/wraiths-ghost-tour-2026-12/
-URL:https://weekendscout.app/e/el-paso/wraiths-ghost-tour-2026-12/
+UID:el-paso-rink-at-winterfest-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261207T094512Z
+DTSTART:20261212T000000Z
+DTEND:20261212T020000Z
+SUMMARY:The Rink at WinterFest: Rewind Y2K Night & Rinkville
+LOCATION:The Rink at WinterFest (El Paso Convention Center)\, 1 Civic Cent
+ er Plaza\, El Paso\, TX 79901
+DESCRIPTION:Downtown's real-ice rink hosts Rewind Y2K Night on Friday and 
+ Rinkville: A Grinchmas Celebration on Saturday\, with Grinch-themed decor\
+ , green hot chocolate and skating with the Grinch. Check ticket prices. De
+ tails: https://weekendscout.app/e/el-paso/rink-at-winterfest-2026-12/
+URL:https://weekendscout.app/e/el-paso/rink-at-winterfest-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:el-paso-rink-at-winterfest-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261207T094512Z
+DTSTART:20261213T000000Z
+DTEND:20261213T020000Z
+SUMMARY:The Rink at WinterFest: Rewind Y2K Night & Rinkville
+LOCATION:The Rink at WinterFest (El Paso Convention Center)\, 1 Civic Cent
+ er Plaza\, El Paso\, TX 79901
+DESCRIPTION:Downtown's real-ice rink hosts Rewind Y2K Night on Friday and 
+ Rinkville: A Grinchmas Celebration on Saturday\, with Grinch-themed decor\
+ , green hot chocolate and skating with the Grinch. Check ticket prices. De
+ tails: https://weekendscout.app/e/el-paso/rink-at-winterfest-2026-12/
+URL:https://weekendscout.app/e/el-paso/rink-at-winterfest-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:el-paso-free-movie-grinch-rink-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261207T094512Z
+DTSTART:20261213T020000Z
+DTEND:20261213T040000Z
+SUMMARY:Free Holiday Movies: The Grinch
+LOCATION:The Rink at WinterFest (El Paso Convention Center)\, 1 Civic Cent
+ er Plaza\, El Paso\, TX 79901
+DESCRIPTION:WinterFest's free movie series shows The Grinch (PG) on an out
+ door screen at The Rink during Saturday's Rinkville celebration. No ticket
+ s needed. Free. Details: https://weekendscout.app/e/el-paso/free-movie-gri
+ nch-rink-2026-12/
+URL:https://weekendscout.app/e/el-paso/free-movie-grinch-rink-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:el-paso-free-movie-gremlins-epma-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261207T094512Z
+DTSTART:20261212T220000Z
+DTEND:20261213T000000Z
+SUMMARY:Free Holiday Movies: Gremlins
+LOCATION:El Paso Museum of Art\, 1 Arts Festival Plaza\, El Paso\, TX 7990
+ 1
+DESCRIPTION:A free Saturday-afternoon screening of the 1984 holiday creatu
+ re comedy Gremlins (PG) at the art museum\, part of the WinterFest movie s
+ eries. No tickets needed. Free. Details: https://weekendscout.app/e/el-pas
+ o/free-movie-gremlins-epma-2026-12/
+URL:https://weekendscout.app/e/el-paso/free-movie-gremlins-epma-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:el-paso-epma-border-biennial-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261207T094512Z
+DTSTART:20261211T170000Z
+DTEND:20261212T010000Z
+SUMMARY:El Paso Museum of Art: 2026 Border Biennial
+LOCATION:El Paso Museum of Art\, 1 Arts Festival Plaza\, El Paso\, TX 7990
+ 1
+DESCRIPTION:The free downtown museum is showing the 2026 Border Biennial /
+  Bienal Fronteriza plus Connie Arismendi's A Borderlands Elegy\, which clo
+ ses Jan. 3. Free. Details: https://weekendscout.app/e/el-paso/epma-border-
+ biennial-2026-12/
+URL:https://weekendscout.app/e/el-paso/epma-border-biennial-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:el-paso-epma-border-biennial-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261207T094512Z
+DTSTART:20261212T170000Z
+DTEND:20261213T010000Z
+SUMMARY:El Paso Museum of Art: 2026 Border Biennial
+LOCATION:El Paso Museum of Art\, 1 Arts Festival Plaza\, El Paso\, TX 7990
+ 1
+DESCRIPTION:The free downtown museum is showing the 2026 Border Biennial /
+  Bienal Fronteriza plus Connie Arismendi's A Borderlands Elegy\, which clo
+ ses Jan. 3. Free. Details: https://weekendscout.app/e/el-paso/epma-border-
+ biennial-2026-12/
+URL:https://weekendscout.app/e/el-paso/epma-border-biennial-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:el-paso-epma-border-biennial-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261207T094512Z
+DTSTART:20261213T180000Z
+DTEND:20261213T220000Z
+SUMMARY:El Paso Museum of Art: 2026 Border Biennial
+LOCATION:El Paso Museum of Art\, 1 Arts Festival Plaza\, El Paso\, TX 7990
+ 1
+DESCRIPTION:The free downtown museum is showing the 2026 Border Biennial /
+  Bienal Fronteriza plus Connie Arismendi's A Borderlands Elegy\, which clo
+ ses Jan. 3. Free. Details: https://weekendscout.app/e/el-paso/epma-border-
+ biennial-2026-12/
+URL:https://weekendscout.app/e/el-paso/epma-border-biennial-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:el-paso-marisela-eterna-tour-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261207T094512Z
+DTSTART:20261213T030000Z
+DTEND:20261213T050000Z
+SUMMARY:Marisela: Eterna Tour
+LOCATION:Abraham Chavez Theatre\, 1 Civic Center Plaza\, El Paso\, TX 7990
+ 1
+DESCRIPTION:The Latin pop singer brings her Eterna Tour downtown on Saturd
+ ay night. Doors at 7 p.m. Check ticket prices. Details: https://weekendsco
+ ut.app/e/el-paso/marisela-eterna-tour-2026-12/
+URL:https://weekendscout.app/e/el-paso/marisela-eterna-tour-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:el-paso-a-tuna-christmas-jewel-box-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261207T094512Z
+DTSTART:20261213T213000Z
+DTEND:20261213T233000Z
+SUMMARY:Jewel Box Series: A Tuna Christmas
+LOCATION:Philanthropy Theatre at the Plaza Theatre Performing Arts Centre\
+ , 125 W Mills Ave\, El Paso\, TX 79901
+DESCRIPTION:The comic holiday play set in tiny Tuna\, Texas\, opens the Je
+ wel Box Series in the Plaza's intimate Philanthropy Theatre. Doors at 1:30
+  p.m. Check ticket prices. Details: https://weekendscout.app/e/el-paso/a-t
+ una-christmas-jewel-box-2026-12/
+URL:https://weekendscout.app/e/el-paso/a-tuna-christmas-jewel-box-2026-12/
 END:VEVENT
 END:VCALENDAR

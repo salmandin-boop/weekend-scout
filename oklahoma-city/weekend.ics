@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:oklahoma-city-okc-ballet-nutcracker-2026-fri-0@weekendscout.app
-DTSTAMP:20261207T094427Z
+DTSTAMP:20261207T094512Z
 DTSTART:20261212T010000Z
 DTEND:20261212T030000Z
 SUMMARY:Oklahoma City Ballet: The Nutcracker
@@ -22,7 +22,7 @@ URL:https://weekendscout.app/e/oklahoma-city/okc-ballet-nutcracker-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:oklahoma-city-okc-ballet-nutcracker-2026-sat-0@weekendscout.app
-DTSTAMP:20261207T094427Z
+DTSTAMP:20261207T094512Z
 DTSTART:20261212T200000Z
 DTEND:20261212T220000Z
 SUMMARY:Oklahoma City Ballet: The Nutcracker
@@ -35,7 +35,7 @@ URL:https://weekendscout.app/e/oklahoma-city/okc-ballet-nutcracker-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:oklahoma-city-okc-ballet-nutcracker-2026-sat-1@weekendscout.app
-DTSTAMP:20261207T094427Z
+DTSTAMP:20261207T094512Z
 DTSTART:20261213T010000Z
 DTEND:20261213T030000Z
 SUMMARY:Oklahoma City Ballet: The Nutcracker
@@ -48,7 +48,7 @@ URL:https://weekendscout.app/e/oklahoma-city/okc-ballet-nutcracker-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:oklahoma-city-okc-ballet-nutcracker-2026-sun-0@weekendscout.app
-DTSTAMP:20261207T094427Z
+DTSTAMP:20261207T094512Z
 DTSTART:20261213T190000Z
 DTEND:20261213T210000Z
 SUMMARY:Oklahoma City Ballet: The Nutcracker
@@ -61,7 +61,7 @@ URL:https://weekendscout.app/e/oklahoma-city/okc-ballet-nutcracker-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:oklahoma-city-okc-ballet-nutcracker-2026-sun-1@weekendscout.app
-DTSTAMP:20261207T094427Z
+DTSTAMP:20261207T094512Z
 DTSTART:20261213T230000Z
 DTEND:20261214T010000Z
 SUMMARY:Oklahoma City Ballet: The Nutcracker
@@ -74,7 +74,7 @@ URL:https://weekendscout.app/e/oklahoma-city/okc-ballet-nutcracker-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:oklahoma-city-bedlam-basketball-2026-sat-0@weekendscout.app
-DTSTAMP:20261207T094427Z
+DTSTAMP:20261207T094512Z
 DTSTART:20261212T193000Z
 DTEND:20261212T213000Z
 SUMMARY:Bedlam Basketball Doubleheader: OU vs. Oklahoma State
@@ -87,7 +87,7 @@ URL:https://weekendscout.app/e/oklahoma-city/bedlam-basketball-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:oklahoma-city-thunder-vs-raptors-2026-sun-0@weekendscout.app
-DTSTAMP:20261207T094427Z
+DTSTAMP:20261207T094512Z
 DTSTART:20261213T203000Z
 DTEND:20261213T223000Z
 SUMMARY:Thunder vs. Toronto Raptors
@@ -99,7 +99,7 @@ URL:https://weekendscout.app/e/oklahoma-city/thunder-vs-raptors-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:oklahoma-city-lyric-a-christmas-carol-fri-0@weekendscout.app
-DTSTAMP:20261207T094427Z
+DTSTAMP:20261207T094512Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 TRANSP:TRANSPARENT
@@ -114,7 +114,7 @@ URL:https://weekendscout.app/e/oklahoma-city/lyric-a-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:oklahoma-city-lyric-a-christmas-carol-sat-0@weekendscout.app
-DTSTAMP:20261207T094427Z
+DTSTAMP:20261207T094512Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
@@ -129,7 +129,7 @@ URL:https://weekendscout.app/e/oklahoma-city/lyric-a-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:oklahoma-city-lyric-a-christmas-carol-sun-0@weekendscout.app
-DTSTAMP:20261207T094427Z
+DTSTAMP:20261207T094512Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT
@@ -144,7 +144,7 @@ URL:https://weekendscout.app/e/oklahoma-city/lyric-a-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:oklahoma-city-devon-ice-rink-fri-0@weekendscout.app
-DTSTAMP:20261207T094427Z
+DTSTAMP:20261207T094512Z
 DTSTART:20261211T210000Z
 DTEND:20261212T050000Z
 SUMMARY:Devon Ice Rink at Myriad Gardens
@@ -158,7 +158,7 @@ URL:https://weekendscout.app/e/oklahoma-city/devon-ice-rink/
 END:VEVENT
 BEGIN:VEVENT
 UID:oklahoma-city-devon-ice-rink-sat-0@weekendscout.app
-DTSTAMP:20261207T094427Z
+DTSTAMP:20261207T094512Z
 DTSTART:20261212T170000Z
 DTEND:20261213T050000Z
 SUMMARY:Devon Ice Rink at Myriad Gardens
@@ -172,7 +172,7 @@ URL:https://weekendscout.app/e/oklahoma-city/devon-ice-rink/
 END:VEVENT
 BEGIN:VEVENT
 UID:oklahoma-city-devon-ice-rink-sun-0@weekendscout.app
-DTSTAMP:20261207T094427Z
+DTSTAMP:20261207T094512Z
 DTSTART:20261213T170000Z
 DTEND:20261214T010000Z
 SUMMARY:Devon Ice Rink at Myriad Gardens
@@ -186,7 +186,7 @@ URL:https://weekendscout.app/e/oklahoma-city/devon-ice-rink/
 END:VEVENT
 BEGIN:VEVENT
 UID:oklahoma-city-okc-zoo-safari-lights-fri-0@weekendscout.app
-DTSTAMP:20261207T094427Z
+DTSTAMP:20261207T094512Z
 DTSTART:20261211T233000Z
 DTEND:20261212T050000Z
 SUMMARY:Safari Lights at the OKC Zoo
@@ -199,7 +199,7 @@ URL:https://weekendscout.app/e/oklahoma-city/okc-zoo-safari-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:oklahoma-city-okc-zoo-safari-lights-sat-0@weekendscout.app
-DTSTAMP:20261207T094427Z
+DTSTAMP:20261207T094512Z
 DTSTART:20261212T233000Z
 DTEND:20261213T050000Z
 SUMMARY:Safari Lights at the OKC Zoo
@@ -212,7 +212,7 @@ URL:https://weekendscout.app/e/oklahoma-city/okc-zoo-safari-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:oklahoma-city-okc-zoo-safari-lights-sun-0@weekendscout.app
-DTSTAMP:20261207T094427Z
+DTSTAMP:20261207T094512Z
 DTSTART:20261213T233000Z
 DTEND:20261214T050000Z
 SUMMARY:Safari Lights at the OKC Zoo
@@ -225,7 +225,7 @@ URL:https://weekendscout.app/e/oklahoma-city/okc-zoo-safari-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:oklahoma-city-scissortail-sparkle-holiday-walk-fri-0@weekendscout.app
-DTSTAMP:20261207T094427Z
+DTSTAMP:20261207T094512Z
 DTSTART:20261211T233000Z
 DTEND:20261212T033000Z
 SUMMARY:SPARKLE Holiday Walk
@@ -238,7 +238,7 @@ URL:https://weekendscout.app/e/oklahoma-city/scissortail-sparkle-holiday-walk/
 END:VEVENT
 BEGIN:VEVENT
 UID:oklahoma-city-scissortail-sparkle-holiday-walk-sat-0@weekendscout.app
-DTSTAMP:20261207T094427Z
+DTSTAMP:20261207T094512Z
 DTSTART:20261212T233000Z
 DTEND:20261213T033000Z
 SUMMARY:SPARKLE Holiday Walk
@@ -251,7 +251,7 @@ URL:https://weekendscout.app/e/oklahoma-city/scissortail-sparkle-holiday-walk/
 END:VEVENT
 BEGIN:VEVENT
 UID:oklahoma-city-scissortail-sparkle-holiday-walk-sun-0@weekendscout.app
-DTSTAMP:20261207T094427Z
+DTSTAMP:20261207T094512Z
 DTSTART:20261213T233000Z
 DTEND:20261214T033000Z
 SUMMARY:SPARKLE Holiday Walk
@@ -264,7 +264,7 @@ URL:https://weekendscout.app/e/oklahoma-city/scissortail-sparkle-holiday-walk/
 END:VEVENT
 BEGIN:VEVENT
 UID:oklahoma-city-edmond-luminance-fri-0@weekendscout.app
-DTSTAMP:20261207T094427Z
+DTSTAMP:20261207T094512Z
 DTSTART:20261211T230000Z
 DTEND:20261212T040000Z
 SUMMARY:Luminance: An Enchanted Stroll
@@ -276,7 +276,7 @@ URL:https://weekendscout.app/e/oklahoma-city/edmond-luminance/
 END:VEVENT
 BEGIN:VEVENT
 UID:oklahoma-city-edmond-luminance-sat-0@weekendscout.app
-DTSTAMP:20261207T094427Z
+DTSTAMP:20261207T094512Z
 DTSTART:20261212T230000Z
 DTEND:20261213T040000Z
 SUMMARY:Luminance: An Enchanted Stroll
@@ -288,7 +288,7 @@ URL:https://weekendscout.app/e/oklahoma-city/edmond-luminance/
 END:VEVENT
 BEGIN:VEVENT
 UID:oklahoma-city-edmond-luminance-sun-0@weekendscout.app
-DTSTAMP:20261207T094427Z
+DTSTAMP:20261207T094512Z
 DTSTART:20261213T230000Z
 DTEND:20261214T040000Z
 SUMMARY:Luminance: An Enchanted Stroll
@@ -300,7 +300,7 @@ URL:https://weekendscout.app/e/oklahoma-city/edmond-luminance/
 END:VEVENT
 BEGIN:VEVENT
 UID:oklahoma-city-wheeler-wonderland-pop-up-shops-sat-0@weekendscout.app
-DTSTAMP:20261207T094427Z
+DTSTAMP:20261207T094512Z
 DTSTART:20261212T180000Z
 DTEND:20261212T230000Z
 SUMMARY:Wheeler Wonderland Pop-Up Shops
@@ -314,7 +314,7 @@ URL:https://weekendscout.app/e/oklahoma-city/wheeler-wonderland-pop-up-shops/
 END:VEVENT
 BEGIN:VEVENT
 UID:oklahoma-city-wheeler-wonderland-pop-up-shops-sun-0@weekendscout.app
-DTSTAMP:20261207T094427Z
+DTSTAMP:20261207T094512Z
 DTSTART:20261213T180000Z
 DTEND:20261213T230000Z
 SUMMARY:Wheeler Wonderland Pop-Up Shops
@@ -328,7 +328,7 @@ URL:https://weekendscout.app/e/oklahoma-city/wheeler-wonderland-pop-up-shops/
 END:VEVENT
 BEGIN:VEVENT
 UID:oklahoma-city-lights-on-broadway-2026-sat-0@weekendscout.app
-DTSTAMP:20261207T094427Z
+DTSTAMP:20261207T094512Z
 DTSTART:20261212T220000Z
 DTEND:20261213T010000Z
 SUMMARY:Lights on Broadway

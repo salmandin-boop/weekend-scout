@@ -8,224 +8,212 @@ X-WR-CALDESC:Hand-checked weekend picks in Sarasota, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:sarasota-holiday-night-of-lights-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261207T094427Z
-DTSTART:20261204T213000Z
-DTEND:20261205T020000Z
-SUMMARY:Holiday Night of Lights
-LOCATION:St. Armands Circle Park\, 1 St. Armands Cir\, Sarasota\, FL 34236
-DESCRIPTION:St. Armands Circle lights its 60-foot Christmas tree with a ca
- rol sing-along\, a Santa parade\, holiday entertainers and photos with Mr.
-  and Mrs. Claus. Many shops offer discounts\; book dinner ahead. Free. Det
- ails: https://weekendscout.app/e/sarasota/holiday-night-of-lights-2026-12/
-URL:https://weekendscout.app/e/sarasota/holiday-night-of-lights-2026-12/
+UID:sarasota-holiday-boat-parade-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261207T094512Z
+DTSTART:20261212T233000Z
+DTEND:20261213T013000Z
+SUMMARY:40th Annual Sarasota Holiday Boat Parade of Lights
+LOCATION:Bayfront Park\, 2 Marina Plaza\, Sarasota\, FL 34236
+DESCRIPTION:Decorated boats light up Sarasota Bay for the parade’s 40th 
+ year. Watch free from Bayfront Park\, or book dinner at Marina Jack for a 
+ view. Free. Details: https://weekendscout.app/e/sarasota/holiday-boat-para
+ de-2026-12/
+URL:https://weekendscout.app/e/sarasota/holiday-boat-parade-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:sarasota-downtown-sarasota-holiday-parade-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261207T094427Z
-DTSTART:20261206T000000Z
-DTEND:20261206T020000Z
-SUMMARY:30th Annual Downtown Sarasota Holiday Parade
-LOCATION:Main Street\, Downtown Sarasota\, Main St (US 301 to J.D. Hamel P
- ark)\, Sarasota\, FL 34236
-DESCRIPTION:Floats\, music and entertainment roll down Main Street from US
-  301 to J.D. Hamel Park in downtown's 30th holiday parade. Free. Details: 
- https://weekendscout.app/e/sarasota/downtown-sarasota-holiday-parade-2026-
- 12/
-URL:https://weekendscout.app/e/sarasota/downtown-sarasota-holiday-parade-2026-12/
+UID:sarasota-outlander-in-concert-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261207T094512Z
+DTSTART:20261213T000000Z
+DTEND:20261213T020000Z
+SUMMARY:Outlander In Concert
+LOCATION:Van Wezel Performing Arts Hall\, 777 N Tamiami Trail\, Sarasota\,
+  FL 34236
+DESCRIPTION:A live orchestra plays Bear McCreary’s score while the serie
+ s’ big scenes play on a giant screen. For mature audiences\; prices incl
+ ude fees. $51–$91. Details: https://weekendscout.app/e/sarasota/outlande
+ r-in-concert-2026-12/
+URL:https://weekendscout.app/e/sarasota/outlander-in-concert-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:sarasota-lights-in-bloom-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261207T094427Z
-DTSTART:20261205T223000Z
-DTEND:20261206T020000Z
+UID:sarasota-allman-betts-family-revival-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261207T094512Z
+DTSTART:20261214T000000Z
+DTEND:20261214T020000Z
+SUMMARY:Allman Betts Family Revival: A Decade of Revival
+LOCATION:Van Wezel Performing Arts Hall\, 777 N Tamiami Trail\, Sarasota\,
+  FL 34236
+DESCRIPTION:Devon Allman and Duane Betts bring their Southern rock tribute
+  tour to the Van Wezel. Prices include fees. $85–$152. Details: https://
+ weekendscout.app/e/sarasota/allman-betts-family-revival-2026-12/
+URL:https://weekendscout.app/e/sarasota/allman-betts-family-revival-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:sarasota-atomic-holiday-bazaar-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261207T094512Z
+DTSTART:20261212T170000Z
+DTEND:20261212T220000Z
+SUMMARY:Atomic Holiday Bazaar
+LOCATION:Robarts Arena\, 3000 Ringling Blvd\, Sarasota\, FL 34237
+DESCRIPTION:Sarasota’s big indie holiday market fills Robarts Arena at t
+ he fairgrounds with makers\, vintage and art. Tickets are sold only at the
+  door. $6 · kids 12 and under free. Details: https://weekendscout.app/e/s
+ arasota/atomic-holiday-bazaar-2026-12/
+URL:https://weekendscout.app/e/sarasota/atomic-holiday-bazaar-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:sarasota-atomic-holiday-bazaar-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261207T094512Z
+DTSTART:20261213T170000Z
+DTEND:20261213T220000Z
+SUMMARY:Atomic Holiday Bazaar
+LOCATION:Robarts Arena\, 3000 Ringling Blvd\, Sarasota\, FL 34237
+DESCRIPTION:Sarasota’s big indie holiday market fills Robarts Arena at t
+ he fairgrounds with makers\, vintage and art. Tickets are sold only at the
+  door. $6 · kids 12 and under free. Details: https://weekendscout.app/e/s
+ arasota/atomic-holiday-bazaar-2026-12/
+URL:https://weekendscout.app/e/sarasota/atomic-holiday-bazaar-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:sarasota-lights-in-bloom-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261207T094512Z
+DTSTART:20261211T223000Z
+DTEND:20261212T020000Z
 SUMMARY:Lights in Bloom
 LOCATION:Marie Selby Botanical Gardens\, Downtown Campus\, 1534 Mound St\,
   Sarasota\, FL 34236
-DESCRIPTION:Selby Gardens' bayfront campus glows with holiday light displa
- ys nightly from Dec. 5 to Jan. 2. Early entry at 5:30 p.m. costs more ($44
-  adults)\; kids 4 and under free\, no entry after 8 p.m. $34 adults · $19
-  ages 5–17 (6:30 p.m. entry). Details: https://weekendscout.app/e/saraso
- ta/lights-in-bloom-2026-12/
+DESCRIPTION:Selby Gardens’ bayfront campus glows with holiday lights nig
+ htly through Jan. 2. Early entry at 5:30 p.m. costs more ($44 adults)\; Sa
+ turday\, Dec. 12 is an all-inclusive night only ($225 adults). Kids 4 and 
+ under free\; last entry 8 p.m. $34 adults · $19 ages 5–17 (6:30 p.m. en
+ try). Details: https://weekendscout.app/e/sarasota/lights-in-bloom-2026-12
+ /
 URL:https://weekendscout.app/e/sarasota/lights-in-bloom-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:sarasota-lights-in-bloom-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261207T094427Z
-DTSTART:20261206T223000Z
-DTEND:20261207T020000Z
+DTSTAMP:20261207T094512Z
+DTSTART:20261213T223000Z
+DTEND:20261214T020000Z
 SUMMARY:Lights in Bloom
 LOCATION:Marie Selby Botanical Gardens\, Downtown Campus\, 1534 Mound St\,
   Sarasota\, FL 34236
-DESCRIPTION:Selby Gardens' bayfront campus glows with holiday light displa
- ys nightly from Dec. 5 to Jan. 2. Early entry at 5:30 p.m. costs more ($44
-  adults)\; kids 4 and under free\, no entry after 8 p.m. $34 adults · $19
-  ages 5–17 (6:30 p.m. entry). Details: https://weekendscout.app/e/saraso
- ta/lights-in-bloom-2026-12/
+DESCRIPTION:Selby Gardens’ bayfront campus glows with holiday lights nig
+ htly through Jan. 2. Early entry at 5:30 p.m. costs more ($44 adults)\; Sa
+ turday\, Dec. 12 is an all-inclusive night only ($225 adults). Kids 4 and 
+ under free\; last entry 8 p.m. $34 adults · $19 ages 5–17 (6:30 p.m. en
+ try). Details: https://weekendscout.app/e/sarasota/lights-in-bloom-2026-12
+ /
 URL:https://weekendscout.app/e/sarasota/lights-in-bloom-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:sarasota-sarasota-orchestra-tchaikovsky-strauss-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261207T094427Z
-DTSTART:20261206T003000Z
-DTEND:20261206T023000Z
-SUMMARY:Sarasota Orchestra: Tchaikovsky & Strauss
-LOCATION:Van Wezel Performing Arts Hall\, 777 N Tamiami Trail\, Sarasota\,
-  FL 34236
-DESCRIPTION:Music director Giancarlo Guerrero leads Strauss's Don Quixote 
- with the orchestra's principal cellist and violist\, plus Act II of Tchaik
- ovsky's The Nutcracker. About 2 hours with intermission. From $43. Details
- : https://weekendscout.app/e/sarasota/sarasota-orchestra-tchaikovsky-strau
- ss-2026-12/
-URL:https://weekendscout.app/e/sarasota/sarasota-orchestra-tchaikovsky-strauss-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:sarasota-sarasota-orchestra-tchaikovsky-strauss-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261207T094427Z
-DTSTART:20261206T193000Z
-DTEND:20261206T213000Z
-SUMMARY:Sarasota Orchestra: Tchaikovsky & Strauss
-LOCATION:Van Wezel Performing Arts Hall\, 777 N Tamiami Trail\, Sarasota\,
-  FL 34236
-DESCRIPTION:Music director Giancarlo Guerrero leads Strauss's Don Quixote 
- with the orchestra's principal cellist and violist\, plus Act II of Tchaik
- ovsky's The Nutcracker. About 2 hours with intermission. From $43. Details
- : https://weekendscout.app/e/sarasota/sarasota-orchestra-tchaikovsky-strau
- ss-2026-12/
-URL:https://weekendscout.app/e/sarasota/sarasota-orchestra-tchaikovsky-strauss-2026-12/
-END:VEVENT
-BEGIN:VEVENT
 UID:sarasota-a-motown-christmas-wbtt-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261207T094427Z
-DTSTART:20261205T003000Z
-DTEND:20261205T023000Z
+DTSTAMP:20261207T094512Z
+DTSTART:20261212T003000Z
+DTEND:20261212T023000Z
 SUMMARY:A Motown Christmas
 LOCATION:Westcoast Black Theatre Troupe\, 1012 N Orange Ave\, Sarasota\, F
  L 34236
-DESCRIPTION:WBTT's holiday revue mixes Motown hits with Christmas classics
-  in the Donelly Theatre\, running through Jan. 3. $60 · $25 students & mi
- litary. Details: https://weekendscout.app/e/sarasota/a-motown-christmas-wb
- tt-2026-12/
+DESCRIPTION:WBTT’s holiday revue mixes Motown hits with Christmas classi
+ cs in the Donelly Theatre\, running through Jan. 3. $60 · $25 students & 
+ military. Details: https://weekendscout.app/e/sarasota/a-motown-christmas-
+ wbtt-2026-12/
 URL:https://weekendscout.app/e/sarasota/a-motown-christmas-wbtt-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:sarasota-a-motown-christmas-wbtt-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261207T094427Z
-DTSTART:20261205T190000Z
-DTEND:20261205T210000Z
+DTSTAMP:20261207T094512Z
+DTSTART:20261212T190000Z
+DTEND:20261212T210000Z
 SUMMARY:A Motown Christmas
 LOCATION:Westcoast Black Theatre Troupe\, 1012 N Orange Ave\, Sarasota\, F
  L 34236
-DESCRIPTION:WBTT's holiday revue mixes Motown hits with Christmas classics
-  in the Donelly Theatre\, running through Jan. 3. $60 · $25 students & mi
- litary. Details: https://weekendscout.app/e/sarasota/a-motown-christmas-wb
- tt-2026-12/
+DESCRIPTION:WBTT’s holiday revue mixes Motown hits with Christmas classi
+ cs in the Donelly Theatre\, running through Jan. 3. $60 · $25 students & 
+ military. Details: https://weekendscout.app/e/sarasota/a-motown-christmas-
+ wbtt-2026-12/
 URL:https://weekendscout.app/e/sarasota/a-motown-christmas-wbtt-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:sarasota-a-motown-christmas-wbtt-2026-12-sat-1@weekendscout.app
-DTSTAMP:20261207T094427Z
-DTSTART:20261206T003000Z
-DTEND:20261206T023000Z
+DTSTAMP:20261207T094512Z
+DTSTART:20261213T003000Z
+DTEND:20261213T023000Z
 SUMMARY:A Motown Christmas
 LOCATION:Westcoast Black Theatre Troupe\, 1012 N Orange Ave\, Sarasota\, F
  L 34236
-DESCRIPTION:WBTT's holiday revue mixes Motown hits with Christmas classics
-  in the Donelly Theatre\, running through Jan. 3. $60 · $25 students & mi
- litary. Details: https://weekendscout.app/e/sarasota/a-motown-christmas-wb
- tt-2026-12/
+DESCRIPTION:WBTT’s holiday revue mixes Motown hits with Christmas classi
+ cs in the Donelly Theatre\, running through Jan. 3. $60 · $25 students & 
+ military. Details: https://weekendscout.app/e/sarasota/a-motown-christmas-
+ wbtt-2026-12/
 URL:https://weekendscout.app/e/sarasota/a-motown-christmas-wbtt-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:sarasota-a-motown-christmas-wbtt-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261207T094427Z
-DTSTART:20261206T190000Z
-DTEND:20261206T210000Z
+DTSTAMP:20261207T094512Z
+DTSTART:20261213T190000Z
+DTEND:20261213T210000Z
 SUMMARY:A Motown Christmas
 LOCATION:Westcoast Black Theatre Troupe\, 1012 N Orange Ave\, Sarasota\, F
  L 34236
-DESCRIPTION:WBTT's holiday revue mixes Motown hits with Christmas classics
-  in the Donelly Theatre\, running through Jan. 3. $60 · $25 students & mi
- litary. Details: https://weekendscout.app/e/sarasota/a-motown-christmas-wb
- tt-2026-12/
+DESCRIPTION:WBTT’s holiday revue mixes Motown hits with Christmas classi
+ cs in the Donelly Theatre\, running through Jan. 3. $60 · $25 students & 
+ military. Details: https://weekendscout.app/e/sarasota/a-motown-christmas-
+ wbtt-2026-12/
 URL:https://weekendscout.app/e/sarasota/a-motown-christmas-wbtt-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:sarasota-kimberly-akimbo-fst-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261207T094427Z
-DTSTART:20261205T010000Z
-DTEND:20261205T033000Z
+DTSTAMP:20261207T094512Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+TRANSP:TRANSPARENT
 SUMMARY:Kimberly Akimbo
 LOCATION:Florida Studio Theatre\, 1241 N Palm Ave\, Sarasota\, FL 34236
-DESCRIPTION:Florida Studio Theatre's winter mainstage opens with the Tony-
- winning musical about a New Jersey teen with a rare aging condition. Runs 
- through Jan. 3. Tickets. Details: https://weekendscout.app/e/sarasota/kimb
- erly-akimbo-fst-2026-12/
+DESCRIPTION:Florida Studio Theatre’s winter mainstage opens with the Ton
+ y-winning musical about a New Jersey teen with a rare aging condition. Run
+ s through Jan. 3\; check showtimes when booking. Tickets. Details: https:/
+ /weekendscout.app/e/sarasota/kimberly-akimbo-fst-2026-12/
 URL:https://weekendscout.app/e/sarasota/kimberly-akimbo-fst-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:sarasota-kimberly-akimbo-fst-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261207T094427Z
-DTSTART:20261205T200000Z
-DTEND:20261205T223000Z
+DTSTAMP:20261207T094512Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+TRANSP:TRANSPARENT
 SUMMARY:Kimberly Akimbo
 LOCATION:Florida Studio Theatre\, 1241 N Palm Ave\, Sarasota\, FL 34236
-DESCRIPTION:Florida Studio Theatre's winter mainstage opens with the Tony-
- winning musical about a New Jersey teen with a rare aging condition. Runs 
- through Jan. 3. Tickets. Details: https://weekendscout.app/e/sarasota/kimb
- erly-akimbo-fst-2026-12/
-URL:https://weekendscout.app/e/sarasota/kimberly-akimbo-fst-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:sarasota-kimberly-akimbo-fst-2026-12-sat-1@weekendscout.app
-DTSTAMP:20261207T094427Z
-DTSTART:20261206T010000Z
-DTEND:20261206T033000Z
-SUMMARY:Kimberly Akimbo
-LOCATION:Florida Studio Theatre\, 1241 N Palm Ave\, Sarasota\, FL 34236
-DESCRIPTION:Florida Studio Theatre's winter mainstage opens with the Tony-
- winning musical about a New Jersey teen with a rare aging condition. Runs 
- through Jan. 3. Tickets. Details: https://weekendscout.app/e/sarasota/kimb
- erly-akimbo-fst-2026-12/
+DESCRIPTION:Florida Studio Theatre’s winter mainstage opens with the Ton
+ y-winning musical about a New Jersey teen with a rare aging condition. Run
+ s through Jan. 3\; check showtimes when booking. Tickets. Details: https:/
+ /weekendscout.app/e/sarasota/kimberly-akimbo-fst-2026-12/
 URL:https://weekendscout.app/e/sarasota/kimberly-akimbo-fst-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:sarasota-kimberly-akimbo-fst-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261207T094427Z
-DTSTART:20261206T190000Z
-DTEND:20261206T213000Z
+DTSTAMP:20261207T094512Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+TRANSP:TRANSPARENT
 SUMMARY:Kimberly Akimbo
 LOCATION:Florida Studio Theatre\, 1241 N Palm Ave\, Sarasota\, FL 34236
-DESCRIPTION:Florida Studio Theatre's winter mainstage opens with the Tony-
- winning musical about a New Jersey teen with a rare aging condition. Runs 
- through Jan. 3. Tickets. Details: https://weekendscout.app/e/sarasota/kimb
- erly-akimbo-fst-2026-12/
-URL:https://weekendscout.app/e/sarasota/kimberly-akimbo-fst-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:sarasota-kimberly-akimbo-fst-2026-12-sun-1@weekendscout.app
-DTSTAMP:20261207T094427Z
-DTSTART:20261207T000000Z
-DTEND:20261207T023000Z
-SUMMARY:Kimberly Akimbo
-LOCATION:Florida Studio Theatre\, 1241 N Palm Ave\, Sarasota\, FL 34236
-DESCRIPTION:Florida Studio Theatre's winter mainstage opens with the Tony-
- winning musical about a New Jersey teen with a rare aging condition. Runs 
- through Jan. 3. Tickets. Details: https://weekendscout.app/e/sarasota/kimb
- erly-akimbo-fst-2026-12/
+DESCRIPTION:Florida Studio Theatre’s winter mainstage opens with the Ton
+ y-winning musical about a New Jersey teen with a rare aging condition. Run
+ s through Jan. 3\; check showtimes when booking. Tickets. Details: https:/
+ /weekendscout.app/e/sarasota/kimberly-akimbo-fst-2026-12/
 URL:https://weekendscout.app/e/sarasota/kimberly-akimbo-fst-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:sarasota-sarasota-farmers-market-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261207T094427Z
-DTSTART:20261205T120000Z
-DTEND:20261205T180000Z
+DTSTAMP:20261207T094512Z
+DTSTART:20261212T120000Z
+DTEND:20261212T180000Z
 SUMMARY:Sarasota Farmers Market
 LOCATION:Downtown Sarasota\, Lemon Ave & Main St\, Sarasota\, FL 34236
 DESCRIPTION:The big year-round Saturday market along Lemon Avenue downtown
- : produce\, food stalls\, flowers and crafts\, rain or shine. Go early for
-  the best pick. Free to browse. Details: https://weekendscout.app/e/saraso
- ta/sarasota-farmers-market-2026-12/
+ : produce\, food stalls\, flowers and crafts. Go early for the best pick. 
+ Free to browse. Details: https://weekendscout.app/e/sarasota/sarasota-farm
+ ers-market-2026-12/
 URL:https://weekendscout.app/e/sarasota/sarasota-farmers-market-2026-12/
 END:VEVENT
 END:VCALENDAR

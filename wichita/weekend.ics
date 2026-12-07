@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:wichita-illuminations-at-botanica-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261207T094427Z
+DTSTAMP:20261207T094513Z
 DTSTART:20261204T233000Z
 DTEND:20261205T040000Z
 SUMMARY:Illuminations at Botanica
@@ -23,7 +23,7 @@ URL:https://weekendscout.app/e/wichita/illuminations-at-botanica-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:wichita-illuminations-at-botanica-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261207T094427Z
+DTSTAMP:20261207T094513Z
 DTSTART:20261205T233000Z
 DTEND:20261206T040000Z
 SUMMARY:Illuminations at Botanica
@@ -37,7 +37,7 @@ URL:https://weekendscout.app/e/wichita/illuminations-at-botanica-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:wichita-illuminations-at-botanica-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261207T094427Z
+DTSTAMP:20261207T094513Z
 DTSTART:20261206T233000Z
 DTEND:20261207T040000Z
 SUMMARY:Illuminations at Botanica
@@ -51,7 +51,7 @@ URL:https://weekendscout.app/e/wichita/illuminations-at-botanica-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:wichita-wichita-thunder-vs-new-mexico-goatheads-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261207T094427Z
+DTSTAMP:20261207T094513Z
 DTSTART:20261205T010500Z
 DTEND:20261205T030500Z
 SUMMARY:Wichita Thunder vs. New Mexico Goatheads
@@ -63,7 +63,7 @@ URL:https://weekendscout.app/e/wichita/wichita-thunder-vs-new-mexico-goatheads-2
 END:VEVENT
 BEGIN:VEVENT
 UID:wichita-wso-handels-messiah-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261207T094427Z
+DTSTAMP:20261207T094513Z
 DTSTART:20261206T210000Z
 DTEND:20261206T230000Z
 SUMMARY:Handel's Messiah
@@ -75,7 +75,7 @@ URL:https://weekendscout.app/e/wichita/wso-handels-messiah-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:wichita-keeper-of-the-plains-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261207T094427Z
+DTSTAMP:20261207T094513Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 TRANSP:TRANSPARENT
@@ -88,7 +88,7 @@ URL:https://weekendscout.app/e/wichita/keeper-of-the-plains-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:wichita-keeper-of-the-plains-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261207T094427Z
+DTSTAMP:20261207T094513Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 TRANSP:TRANSPARENT
@@ -101,7 +101,7 @@ URL:https://weekendscout.app/e/wichita/keeper-of-the-plains-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:wichita-keeper-of-the-plains-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261207T094427Z
+DTSTAMP:20261207T094513Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT

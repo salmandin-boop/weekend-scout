@@ -8,122 +8,101 @@ X-WR-CALDESC:Hand-checked weekend picks in Bakersfield, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:bakersfield-bmoa-first-friday-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261207T094427Z
-DTSTART:20261204T190000Z
-DTEND:20261205T040000Z
-SUMMARY:First Friday: Free Admission at BMoA
-LOCATION:Bakersfield Museum of Art\, 1930 R St\, Bakersfield\, CA 93301
-DESCRIPTION:The Bakersfield Museum of Art is free all day on First Friday 
- and stays open late\, until 8 p.m. Free. Details: https://weekendscout.app
- /e/bakersfield/bmoa-first-friday-2026-12/
-URL:https://weekendscout.app/e/bakersfield/bmoa-first-friday-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:bakersfield-bso-home-for-the-holidays-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261207T094427Z
-DTSTART:20261205T023000Z
-DTEND:20261205T043000Z
-SUMMARY:Bakersfield Symphony: Home for the Holidays
-LOCATION:Dignity Health Theater\, 1001 Truxtun Ave\, Bakersfield\, CA 9330
- 1
-DESCRIPTION:The symphony's family holiday concert with the Bakersfield Col
- lege choirs\, the Bakersfield Master Chorale and The Children's Voice Stud
- io. Doors open at 5:30 p.m. $41.20–$66.95 · kids 12 & under $25.75. Det
- ails: https://weekendscout.app/e/bakersfield/bso-home-for-the-holidays-202
- 6-12/
-URL:https://weekendscout.app/e/bakersfield/bso-home-for-the-holidays-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:bakersfield-holidaylights-at-calm-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261207T094427Z
-DTSTART:20261205T013000Z
-DTEND:20261205T060000Z
-SUMMARY:HolidayLights at CALM
-LOCATION:California Living Museum (CALM)\, 10500 Alfred Harrell Hwy\, Bake
- rsfield\, CA 93306
-DESCRIPTION:CALM's 24th annual walk-through light show\, with Santa visits
- \, the Candy Cane Express and a craft area included. Buy timed tickets ahe
- ad online for Friday and Saturday. $19 adults · $16 kids 3–12. Details:
-  https://weekendscout.app/e/bakersfield/holidaylights-at-calm-2026-12/
-URL:https://weekendscout.app/e/bakersfield/holidaylights-at-calm-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:bakersfield-holidaylights-at-calm-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261207T094427Z
-DTSTART:20261206T013000Z
-DTEND:20261206T060000Z
-SUMMARY:HolidayLights at CALM
-LOCATION:California Living Museum (CALM)\, 10500 Alfred Harrell Hwy\, Bake
- rsfield\, CA 93306
-DESCRIPTION:CALM's 24th annual walk-through light show\, with Santa visits
- \, the Candy Cane Express and a craft area included. Buy timed tickets ahe
- ad online for Friday and Saturday. $19 adults · $16 kids 3–12. Details:
-  https://weekendscout.app/e/bakersfield/holidaylights-at-calm-2026-12/
-URL:https://weekendscout.app/e/bakersfield/holidaylights-at-calm-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:bakersfield-holidaylights-at-calm-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261207T094427Z
-DTSTART:20261207T013000Z
-DTEND:20261207T050000Z
-SUMMARY:HolidayLights at CALM
-LOCATION:California Living Museum (CALM)\, 10500 Alfred Harrell Hwy\, Bake
- rsfield\, CA 93306
-DESCRIPTION:CALM's 24th annual walk-through light show\, with Santa visits
- \, the Candy Cane Express and a craft area included. Buy timed tickets ahe
- ad online for Friday and Saturday. $19 adults · $16 kids 3–12. Details:
-  https://weekendscout.app/e/bakersfield/holidaylights-at-calm-2026-12/
-URL:https://weekendscout.app/e/bakersfield/holidaylights-at-calm-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:bakersfield-holiday-gnome-paint-party-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261207T094427Z
-DTSTART:20261205T210000Z
-DTEND:20261205T223000Z
-SUMMARY:"Holiday Gnome" Paint Party
-LOCATION:Corks & Strokes Studio\, 2623 F St\, Suite M\, Bakersfield\, CA 9
- 3301
-DESCRIPTION:A guided 90-minute painting class where you take home a holida
- y gnome canvas. The studio is upstairs with no elevator\; the entrance is 
- behind the building. $35. Details: https://weekendscout.app/e/bakersfield/
- holiday-gnome-paint-party-2026-12/
-URL:https://weekendscout.app/e/bakersfield/holiday-gnome-paint-party-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:bakersfield-talib-kweli-nile-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261207T094427Z
-DTSTART:20261206T040000Z
-DTEND:20261206T060000Z
-SUMMARY:Talib Kweli: One Night Only in Bakersfield
-LOCATION:Nile Theater\, 1721 19th St\, Bakersfield\, CA 93301
-DESCRIPTION:The Brooklyn rapper plays the downtown Nile Theater on Saturda
- y night. Tickets. Details: https://weekendscout.app/e/bakersfield/talib-kw
- eli-nile-2026-12/
-URL:https://weekendscout.app/e/bakersfield/talib-kweli-nile-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:bakersfield-bakersfield-condors-vs-ontario-reign-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261207T094427Z
-DTSTART:20261206T030000Z
-DTEND:20261206T050000Z
-SUMMARY:Bakersfield Condors vs. Ontario Reign
-LOCATION:Dignity Health Arena\, 1001 Truxtun Ave\, Bakersfield\, CA 93301
-DESCRIPTION:AHL hockey downtown as the Condors host Southern California ri
- val Ontario on Saturday night. Tickets. Details: https://weekendscout.app/
- e/bakersfield/bakersfield-condors-vs-ontario-reign-2026-12/
-URL:https://weekendscout.app/e/bakersfield/bakersfield-condors-vs-ontario-reign-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:bakersfield-gary-allan-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261207T094427Z
-DTSTART:20261207T030000Z
-DTEND:20261207T050000Z
-SUMMARY:Gary Allan
+UID:bakersfield-michael-blaustein-fox-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261207T094512Z
+DTSTART:20261212T030000Z
+DTEND:20261212T050000Z
+SUMMARY:Michael Blaustein: The Taste Me Tour
 LOCATION:The Bakersfield Fox Theater\, 2001 H St\, Bakersfield\, CA 93301
-DESCRIPTION:The country hitmaker behind "Right Where I Need to Be" and "Ev
- ery Storm" plays the restored 1930 Fox on Sunday night. Tickets. Details: 
- https://weekendscout.app/e/bakersfield/gary-allan-2026-12/
-URL:https://weekendscout.app/e/bakersfield/gary-allan-2026-12/
+DESCRIPTION:The stand-up comic brings the final leg of his Taste Me Tour t
+ o the restored 1930 Fox on Friday night. Check ticket prices. Details: htt
+ ps://weekendscout.app/e/bakersfield/michael-blaustein-fox-2026-12/
+URL:https://weekendscout.app/e/bakersfield/michael-blaustein-fox-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:bakersfield-glenn-miller-christmas-mood-fox-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261207T094512Z
+DTSTART:20261213T030000Z
+DTEND:20261213T050000Z
+SUMMARY:In the Christmas Mood with The Glenn Miller Orchestra
+LOCATION:The Bakersfield Fox Theater\, 2001 H St\, Bakersfield\, CA 93301
+DESCRIPTION:The famed big band swings through holiday favorites and Miller
+  classics at the downtown Fox on Saturday night. Check ticket prices. Deta
+ ils: https://weekendscout.app/e/bakersfield/glenn-miller-christmas-mood-fo
+ x-2026-12/
+URL:https://weekendscout.app/e/bakersfield/glenn-miller-christmas-mood-fox-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:bakersfield-bmoa-second-saturday-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261207T094512Z
+DTSTART:20261212T190000Z
+DTEND:20261213T010000Z
+SUMMARY:Second Saturday Family Day at BMoA
+LOCATION:Bakersfield Museum of Art\, 1930 R St\, Bakersfield\, CA 93301
+DESCRIPTION:Make an air-dry ceramic ornament inspired by exhibiting artist
+  Kieu Tran\, included with admission\; a docent tour runs 1–2 p.m. (rese
+ rvations recommended). $12 adults · $10 students & seniors · 5 & under f
+ ree. Details: https://weekendscout.app/e/bakersfield/bmoa-second-saturday-
+ 2026-12/
+URL:https://weekendscout.app/e/bakersfield/bmoa-second-saturday-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:bakersfield-nor-christmas-parade-2026-sat-0@weekendscout.app
+DTSTAMP:20261207T094512Z
+DTSTART:20261212T180000Z
+DTEND:20261212T200000Z
+SUMMARY:53rd Annual NOR Christmas Parade: Santa's Toy Shop
+LOCATION:North Chester Avenue\, N Chester Ave (China Grade Loop to Norris 
+ Rd)\, Bakersfield\, CA 93308
+DESCRIPTION:North of the River's long-running holiday parade rolls down No
+ rth Chester Avenue with a Santa's Toy Shop theme. Roads along the route cl
+ ose from 8 a.m. to 12:30 p.m. Free. Details: https://weekendscout.app/e/ba
+ kersfield/nor-christmas-parade-2026/
+URL:https://weekendscout.app/e/bakersfield/nor-christmas-parade-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:bakersfield-breakfast-with-santa-dave-busters-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261207T094512Z
+DTSTART:20261212T170000Z
+DTEND:20261212T190000Z
+SUMMARY:Breakfast with Santa at Dave & Buster's
+LOCATION:Dave & Buster's Bakersfield\, 1914 Wible Rd\, Bakersfield\, CA 93
+ 304
+DESCRIPTION:A two-hour holiday breakfast with Santa\; the full ticket adds
+  a $10 Power Card and three hours of unlimited video games. Kids under 2 d
+ on't need a ticket. $25.40 food-only · $33.01 with $10 game card (+ fees)
+ . Details: https://weekendscout.app/e/bakersfield/breakfast-with-santa-dav
+ e-busters-2026-12/
+URL:https://weekendscout.app/e/bakersfield/breakfast-with-santa-dave-busters-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:bakersfield-christmas-carol-cocktail-experience-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261207T094512Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+TRANSP:TRANSPARENT
+SUMMARY:A Christmas Carol Cocktail Experience
+LOCATION:The Westchester\, 2801 F St\, Bakersfield\, CA 93301
+DESCRIPTION:A 90-minute theatrical spin on Dickens with four cocktails inc
+ luded\, from the makers of the Serial Killer Speakeasy. Pick a 6\, 8 or 10
+  p.m. slot in the ticket selector. $65 · VIP front row $80 (+ fees). Deta
+ ils: https://weekendscout.app/e/bakersfield/christmas-carol-cocktail-exper
+ ience-2026-12/
+URL:https://weekendscout.app/e/bakersfield/christmas-carol-cocktail-experience-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:bakersfield-christmas-carol-cocktail-experience-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261207T094512Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+TRANSP:TRANSPARENT
+SUMMARY:A Christmas Carol Cocktail Experience
+LOCATION:The Westchester\, 2801 F St\, Bakersfield\, CA 93301
+DESCRIPTION:A 90-minute theatrical spin on Dickens with four cocktails inc
+ luded\, from the makers of the Serial Killer Speakeasy. Pick a 6\, 8 or 10
+  p.m. slot in the ticket selector. $65 · VIP front row $80 (+ fees). Deta
+ ils: https://weekendscout.app/e/bakersfield/christmas-carol-cocktail-exper
+ ience-2026-12/
+URL:https://weekendscout.app/e/bakersfield/christmas-carol-cocktail-experience-2026-12/
 END:VEVENT
 END:VCALENDAR
