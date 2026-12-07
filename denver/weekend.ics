@@ -9,9 +9,9 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:denver-colorado-ballet-nutcracker-fri-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261205T023000Z
-DTEND:20261205T043000Z
+DTSTAMP:20261207T084133Z
+DTSTART:20261212T023000Z
+DTEND:20261212T043000Z
 SUMMARY:Colorado Ballet: The Nutcracker
 LOCATION:Ellie Caulkins Opera House\, 1400 Curtis St\, Denver\, CO 80204
 DESCRIPTION:Colorado Ballet's holiday Nutcracker with a live orchestra. Re
@@ -22,9 +22,22 @@ URL:https://weekendscout.app/e/denver/colorado-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:denver-colorado-ballet-nutcracker-sat-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261205T200000Z
-DTEND:20261205T220000Z
+DTSTAMP:20261207T084133Z
+DTSTART:20261212T200000Z
+DTEND:20261212T220000Z
+SUMMARY:Colorado Ballet: The Nutcracker
+LOCATION:Ellie Caulkins Opera House\, 1400 Curtis St\, Denver\, CO 80204
+DESCRIPTION:Colorado Ballet's holiday Nutcracker with a live orchestra. Re
+ commended for ages 5 and up\; Saturday's 1 pm show is audio-described. Fro
+ m $40. Details: https://weekendscout.app/e/denver/colorado-ballet-nutcrack
+ er/
+URL:https://weekendscout.app/e/denver/colorado-ballet-nutcracker/
+END:VEVENT
+BEGIN:VEVENT
+UID:denver-colorado-ballet-nutcracker-sat-1@weekendscout.app
+DTSTAMP:20261207T084133Z
+DTSTART:20261213T013000Z
+DTEND:20261213T033000Z
 SUMMARY:Colorado Ballet: The Nutcracker
 LOCATION:Ellie Caulkins Opera House\, 1400 Curtis St\, Denver\, CO 80204
 DESCRIPTION:Colorado Ballet's holiday Nutcracker with a live orchestra. Re
@@ -35,9 +48,9 @@ URL:https://weekendscout.app/e/denver/colorado-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:denver-colorado-ballet-nutcracker-sun-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261206T200000Z
-DTEND:20261206T220000Z
+DTSTAMP:20261207T084133Z
+DTSTART:20261213T200000Z
+DTEND:20261213T220000Z
 SUMMARY:Colorado Ballet: The Nutcracker
 LOCATION:Ellie Caulkins Opera House\, 1400 Curtis St\, Denver\, CO 80204
 DESCRIPTION:Colorado Ballet's holiday Nutcracker with a live orchestra. Re
@@ -48,9 +61,9 @@ URL:https://weekendscout.app/e/denver/colorado-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:denver-colorado-ballet-nutcracker-sun-1@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261207T013000Z
-DTEND:20261207T033000Z
+DTSTAMP:20261207T084133Z
+DTSTART:20261214T013000Z
+DTEND:20261214T033000Z
 SUMMARY:Colorado Ballet: The Nutcracker
 LOCATION:Ellie Caulkins Opera House\, 1400 Curtis St\, Denver\, CO 80204
 DESCRIPTION:Colorado Ballet's holiday Nutcracker with a live orchestra. Re
@@ -60,130 +73,143 @@ DESCRIPTION:Colorado Ballet's holiday Nutcracker with a live orchestra. Re
 URL:https://weekendscout.app/e/denver/colorado-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
-UID:denver-colorado-symphony-a-classical-christmas-sat-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261206T023000Z
-DTEND:20261206T043000Z
-SUMMARY:Colorado Symphony: A Classical Christmas
+UID:denver-colorado-symphony-a-colorado-christmas-fri-0@weekendscout.app
+DTSTAMP:20261207T084133Z
+DTSTART:20261212T023000Z
+DTEND:20261212T043000Z
+SUMMARY:Colorado Symphony: A Colorado Christmas
 LOCATION:Boettcher Concert Hall\, 1000 14th St\, Denver\, CO 80202
-DESCRIPTION:The Colorado Symphony and Chorus perform holiday favorites fro
- m Handel's Hallelujah to Tchaikovsky and Holst\, conducted by Taylor Marti
- n. Tickets. Details: https://weekendscout.app/e/denver/colorado-symphony-a
- -classical-christmas/
-URL:https://weekendscout.app/e/denver/colorado-symphony-a-classical-christmas/
+DESCRIPTION:A family holiday concert with the Colorado Symphony Chorus and
+  Colorado Children's Chorale\, carols\, a sing-along and a visit from Sant
+ a and Mrs. Claus. Tickets. Details: https://weekendscout.app/e/denver/colo
+ rado-symphony-a-colorado-christmas/
+URL:https://weekendscout.app/e/denver/colorado-symphony-a-colorado-christmas/
 END:VEVENT
 BEGIN:VEVENT
-UID:denver-colorado-symphony-a-classical-christmas-sun-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261206T200000Z
-DTEND:20261206T220000Z
-SUMMARY:Colorado Symphony: A Classical Christmas
+UID:denver-colorado-symphony-a-colorado-christmas-sat-0@weekendscout.app
+DTSTAMP:20261207T084133Z
+DTSTART:20261212T213000Z
+DTEND:20261212T233000Z
+SUMMARY:Colorado Symphony: A Colorado Christmas
 LOCATION:Boettcher Concert Hall\, 1000 14th St\, Denver\, CO 80202
-DESCRIPTION:The Colorado Symphony and Chorus perform holiday favorites fro
- m Handel's Hallelujah to Tchaikovsky and Holst\, conducted by Taylor Marti
- n. Tickets. Details: https://weekendscout.app/e/denver/colorado-symphony-a
- -classical-christmas/
-URL:https://weekendscout.app/e/denver/colorado-symphony-a-classical-christmas/
+DESCRIPTION:A family holiday concert with the Colorado Symphony Chorus and
+  Colorado Children's Chorale\, carols\, a sing-along and a visit from Sant
+ a and Mrs. Claus. Tickets. Details: https://weekendscout.app/e/denver/colo
+ rado-symphony-a-colorado-christmas/
+URL:https://weekendscout.app/e/denver/colorado-symphony-a-colorado-christmas/
+END:VEVENT
+BEGIN:VEVENT
+UID:denver-colorado-symphony-a-colorado-christmas-sat-1@weekendscout.app
+DTSTAMP:20261207T084133Z
+DTSTART:20261213T010000Z
+DTEND:20261213T030000Z
+SUMMARY:Colorado Symphony: A Colorado Christmas
+LOCATION:Boettcher Concert Hall\, 1000 14th St\, Denver\, CO 80202
+DESCRIPTION:A family holiday concert with the Colorado Symphony Chorus and
+  Colorado Children's Chorale\, carols\, a sing-along and a visit from Sant
+ a and Mrs. Claus. Tickets. Details: https://weekendscout.app/e/denver/colo
+ rado-symphony-a-colorado-christmas/
+URL:https://weekendscout.app/e/denver/colorado-symphony-a-colorado-christmas/
+END:VEVENT
+BEGIN:VEVENT
+UID:denver-colorado-symphony-a-colorado-christmas-sun-0@weekendscout.app
+DTSTAMP:20261207T084133Z
+DTSTART:20261213T200000Z
+DTEND:20261213T220000Z
+SUMMARY:Colorado Symphony: A Colorado Christmas
+LOCATION:Boettcher Concert Hall\, 1000 14th St\, Denver\, CO 80202
+DESCRIPTION:A family holiday concert with the Colorado Symphony Chorus and
+  Colorado Children's Chorale\, carols\, a sing-along and a visit from Sant
+ a and Mrs. Claus. Tickets. Details: https://weekendscout.app/e/denver/colo
+ rado-symphony-a-colorado-christmas/
+URL:https://weekendscout.app/e/denver/colorado-symphony-a-colorado-christmas/
 END:VEVENT
 BEGIN:VEVENT
 UID:denver-dcpa-a-christmas-carol-fri-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
+DTSTAMP:20261207T084133Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
 TRANSP:TRANSPARENT
 SUMMARY:A Christmas Carol
 LOCATION:Wolf Theatre\, Denver Center for the Performing Arts\, 1400 Curti
  s St\, Denver\, CO 80204
 DESCRIPTION:The Denver Center's musical take on the Dickens classic\, runn
- ing through Dec 27. Sunday's 1:30 pm show has ASL\, audio description and 
- open captions. From $41. Details: https://weekendscout.app/e/denver/dcpa-a
- -christmas-carol/
+ ing through Dec 27. Recommended for ages 6 and up. From $41. Details: http
+ s://weekendscout.app/e/denver/dcpa-a-christmas-carol/
 URL:https://weekendscout.app/e/denver/dcpa-a-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:denver-dcpa-a-christmas-carol-sat-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
+DTSTAMP:20261207T084133Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
 SUMMARY:A Christmas Carol
 LOCATION:Wolf Theatre\, Denver Center for the Performing Arts\, 1400 Curti
  s St\, Denver\, CO 80204
 DESCRIPTION:The Denver Center's musical take on the Dickens classic\, runn
- ing through Dec 27. Sunday's 1:30 pm show has ASL\, audio description and 
- open captions. From $41. Details: https://weekendscout.app/e/denver/dcpa-a
- -christmas-carol/
+ ing through Dec 27. Recommended for ages 6 and up. From $41. Details: http
+ s://weekendscout.app/e/denver/dcpa-a-christmas-carol/
 URL:https://weekendscout.app/e/denver/dcpa-a-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:denver-dcpa-a-christmas-carol-sun-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261206T203000Z
-DTEND:20261206T223000Z
+DTSTAMP:20261207T084133Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+TRANSP:TRANSPARENT
 SUMMARY:A Christmas Carol
 LOCATION:Wolf Theatre\, Denver Center for the Performing Arts\, 1400 Curti
  s St\, Denver\, CO 80204
 DESCRIPTION:The Denver Center's musical take on the Dickens classic\, runn
- ing through Dec 27. Sunday's 1:30 pm show has ASL\, audio description and 
- open captions. From $41. Details: https://weekendscout.app/e/denver/dcpa-a
- -christmas-carol/
+ ing through Dec 27. Recommended for ages 6 and up. From $41. Details: http
+ s://weekendscout.app/e/denver/dcpa-a-christmas-carol/
 URL:https://weekendscout.app/e/denver/dcpa-a-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
-UID:denver-broncos-vs-dolphins-sun-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261206T210500Z
-DTEND:20261206T230500Z
-SUMMARY:Denver Broncos vs. Miami Dolphins
-LOCATION:Empower Field at Mile High\, 1701 Bryant St\, Denver\, CO 80204
-DESCRIPTION:The Broncos host the Dolphins at 2:05 pm\, Miami's first trip 
- to Denver since 2020. Tickets. Details: https://weekendscout.app/e/denver/
- broncos-vs-dolphins/
-URL:https://weekendscout.app/e/denver/broncos-vs-dolphins/
+UID:denver-avalanche-vs-capitals-sat-0@weekendscout.app
+DTSTAMP:20261207T084133Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+TRANSP:TRANSPARENT
+SUMMARY:Colorado Avalanche vs. Washington Capitals
+LOCATION:Ball Arena\, 1000 Chopper Circle\, Denver\, CO 80204
+DESCRIPTION:The Avalanche host the Capitals to open a five-game homestand 
+ at Ball Arena. Tickets. Details: https://weekendscout.app/e/denver/avalanc
+ he-vs-capitals/
+URL:https://weekendscout.app/e/denver/avalanche-vs-capitals/
 END:VEVENT
 BEGIN:VEVENT
-UID:denver-du-hockey-vs-north-dakota-fri-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261205T020000Z
-DTEND:20261205T040000Z
-SUMMARY:DU Pioneers Hockey vs. North Dakota
-LOCATION:Magness Arena\, 2240 Buchtel Blvd\, Denver\, CO 80210
-DESCRIPTION:The University of Denver hosts NCHC rival North Dakota in a Fr
- iday-Saturday series. Tickets. Details: https://weekendscout.app/e/denver/
- du-hockey-vs-north-dakota/
-URL:https://weekendscout.app/e/denver/du-hockey-vs-north-dakota/
+UID:denver-amber-autry-comedy-works-fri-0@weekendscout.app
+DTSTAMP:20261207T084133Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+TRANSP:TRANSPARENT
+SUMMARY:Amber Autry
+LOCATION:Comedy Works Downtown\, 1226 15th St\, Denver\, CO 80202
+DESCRIPTION:Comedian Amber Autry headlines Comedy Works Downtown in Larime
+ r Square on Friday and Saturday. Check ticket prices. Details: https://wee
+ kendscout.app/e/denver/amber-autry-comedy-works/
+URL:https://weekendscout.app/e/denver/amber-autry-comedy-works/
 END:VEVENT
 BEGIN:VEVENT
-UID:denver-du-hockey-vs-north-dakota-sat-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261206T010000Z
-DTEND:20261206T030000Z
-SUMMARY:DU Pioneers Hockey vs. North Dakota
-LOCATION:Magness Arena\, 2240 Buchtel Blvd\, Denver\, CO 80210
-DESCRIPTION:The University of Denver hosts NCHC rival North Dakota in a Fr
- iday-Saturday series. Tickets. Details: https://weekendscout.app/e/denver/
- du-hockey-vs-north-dakota/
-URL:https://weekendscout.app/e/denver/du-hockey-vs-north-dakota/
-END:VEVENT
-BEGIN:VEVENT
-UID:denver-9news-parade-of-lights-sat-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261206T010000Z
-DTEND:20261206T030000Z
-SUMMARY:9NEWS Parade of Lights
-LOCATION:Downtown Denver\, Downtown Denver\, starting at the City and Coun
- ty Building
-DESCRIPTION:Denver's 52nd holiday parade of lighted floats and balloons ki
- cks off at City Hall at 6 pm on a two-mile downtown route. The Parade Vill
- age & Market opens at 4 pm. Free (grandstand seats ticketed). Details: htt
- ps://weekendscout.app/e/denver/9news-parade-of-lights/
-URL:https://weekendscout.app/e/denver/9news-parade-of-lights/
+UID:denver-amber-autry-comedy-works-sat-0@weekendscout.app
+DTSTAMP:20261207T084133Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+TRANSP:TRANSPARENT
+SUMMARY:Amber Autry
+LOCATION:Comedy Works Downtown\, 1226 15th St\, Denver\, CO 80202
+DESCRIPTION:Comedian Amber Autry headlines Comedy Works Downtown in Larime
+ r Square on Friday and Saturday. Check ticket prices. Details: https://wee
+ kendscout.app/e/denver/amber-autry-comedy-works/
+URL:https://weekendscout.app/e/denver/amber-autry-comedy-works/
 END:VEVENT
 BEGIN:VEVENT
 UID:denver-denver-zoo-lights-fri-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261204T233000Z
-DTEND:20261205T050000Z
+DTSTAMP:20261207T084133Z
+DTSTART:20261211T233000Z
+DTEND:20261212T050000Z
 SUMMARY:Zoo Lights
 LOCATION:Denver Zoo\, 2300 Steele St\, Denver\, CO 80205
 DESCRIPTION:The zoo after dark\, lit up with animal-shaped light displays.
@@ -193,9 +219,9 @@ URL:https://weekendscout.app/e/denver/denver-zoo-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:denver-denver-zoo-lights-sat-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261205T233000Z
-DTEND:20261206T050000Z
+DTSTAMP:20261207T084133Z
+DTSTART:20261212T233000Z
+DTEND:20261213T050000Z
 SUMMARY:Zoo Lights
 LOCATION:Denver Zoo\, 2300 Steele St\, Denver\, CO 80205
 DESCRIPTION:The zoo after dark\, lit up with animal-shaped light displays.
@@ -205,9 +231,9 @@ URL:https://weekendscout.app/e/denver/denver-zoo-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:denver-denver-zoo-lights-sun-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261206T233000Z
-DTEND:20261207T040000Z
+DTSTAMP:20261207T084133Z
+DTSTART:20261213T233000Z
+DTEND:20261214T040000Z
 SUMMARY:Zoo Lights
 LOCATION:Denver Zoo\, 2300 Steele St\, Denver\, CO 80205
 DESCRIPTION:The zoo after dark\, lit up with animal-shaped light displays.
@@ -217,9 +243,9 @@ URL:https://weekendscout.app/e/denver/denver-zoo-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:denver-blossoms-of-light-fri-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261204T233000Z
-DTEND:20261205T040000Z
+DTSTAMP:20261207T084133Z
+DTSTART:20261211T233000Z
+DTEND:20261212T040000Z
 SUMMARY:Blossoms of Light
 LOCATION:Denver Botanic Gardens\, 1007 York St\, Denver\, CO 80206
 DESCRIPTION:The York Street gardens glow with holiday lights each evening.
@@ -229,9 +255,9 @@ URL:https://weekendscout.app/e/denver/blossoms-of-light/
 END:VEVENT
 BEGIN:VEVENT
 UID:denver-blossoms-of-light-sat-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261205T233000Z
-DTEND:20261206T040000Z
+DTSTAMP:20261207T084133Z
+DTSTART:20261212T233000Z
+DTEND:20261213T040000Z
 SUMMARY:Blossoms of Light
 LOCATION:Denver Botanic Gardens\, 1007 York St\, Denver\, CO 80206
 DESCRIPTION:The York Street gardens glow with holiday lights each evening.
@@ -241,9 +267,9 @@ URL:https://weekendscout.app/e/denver/blossoms-of-light/
 END:VEVENT
 BEGIN:VEVENT
 UID:denver-blossoms-of-light-sun-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261206T233000Z
-DTEND:20261207T040000Z
+DTSTAMP:20261207T084133Z
+DTSTART:20261213T233000Z
+DTEND:20261214T040000Z
 SUMMARY:Blossoms of Light
 LOCATION:Denver Botanic Gardens\, 1007 York St\, Denver\, CO 80206
 DESCRIPTION:The York Street gardens glow with holiday lights each evening.
@@ -253,9 +279,9 @@ URL:https://weekendscout.app/e/denver/blossoms-of-light/
 END:VEVENT
 BEGIN:VEVENT
 UID:denver-denver-christkindlmarket-fri-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261204T180000Z
-DTEND:20261205T040000Z
+DTSTAMP:20261207T084133Z
+DTSTART:20261211T180000Z
+DTEND:20261212T040000Z
 SUMMARY:Denver Christkindlmarket
 LOCATION:Tivoli Quad\, Auraria Campus\, 1000 Larimer St\, Denver\, CO 8020
  4
@@ -266,9 +292,9 @@ URL:https://weekendscout.app/e/denver/denver-christkindlmarket/
 END:VEVENT
 BEGIN:VEVENT
 UID:denver-denver-christkindlmarket-sat-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261205T180000Z
-DTEND:20261206T040000Z
+DTSTAMP:20261207T084133Z
+DTSTART:20261212T180000Z
+DTEND:20261213T040000Z
 SUMMARY:Denver Christkindlmarket
 LOCATION:Tivoli Quad\, Auraria Campus\, 1000 Larimer St\, Denver\, CO 8020
  4
@@ -279,9 +305,9 @@ URL:https://weekendscout.app/e/denver/denver-christkindlmarket/
 END:VEVENT
 BEGIN:VEVENT
 UID:denver-denver-christkindlmarket-sun-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261206T180000Z
-DTEND:20261207T040000Z
+DTSTAMP:20261207T084133Z
+DTSTART:20261213T180000Z
+DTEND:20261214T040000Z
 SUMMARY:Denver Christkindlmarket
 LOCATION:Tivoli Quad\, Auraria Campus\, 1000 Larimer St\, Denver\, CO 8020
  4
@@ -292,9 +318,9 @@ URL:https://weekendscout.app/e/denver/denver-christkindlmarket/
 END:VEVENT
 BEGIN:VEVENT
 UID:denver-mile-high-tree-drone-show-fri-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261205T000000Z
-DTEND:20261205T050000Z
+DTSTAMP:20261207T084133Z
+DTSTART:20261212T000000Z
+DTEND:20261212T050000Z
 SUMMARY:Mile High Tree & Drone Show
 LOCATION:Tivoli Quad\, Auraria Campus\, 1000 Larimer St\, Denver\, CO 8020
  4
@@ -305,9 +331,9 @@ URL:https://weekendscout.app/e/denver/mile-high-tree-drone-show/
 END:VEVENT
 BEGIN:VEVENT
 UID:denver-mile-high-tree-drone-show-sat-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261206T000000Z
-DTEND:20261206T050000Z
+DTSTAMP:20261207T084133Z
+DTSTART:20261213T000000Z
+DTEND:20261213T050000Z
 SUMMARY:Mile High Tree & Drone Show
 LOCATION:Tivoli Quad\, Auraria Campus\, 1000 Larimer St\, Denver\, CO 8020
  4
@@ -318,9 +344,9 @@ URL:https://weekendscout.app/e/denver/mile-high-tree-drone-show/
 END:VEVENT
 BEGIN:VEVENT
 UID:denver-mile-high-tree-drone-show-sun-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261207T000000Z
-DTEND:20261207T050000Z
+DTSTAMP:20261207T084133Z
+DTSTART:20261214T000000Z
+DTEND:20261214T050000Z
 SUMMARY:Mile High Tree & Drone Show
 LOCATION:Tivoli Quad\, Auraria Campus\, 1000 Larimer St\, Denver\, CO 8020
  4

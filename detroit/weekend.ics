@@ -8,164 +8,344 @@ X-WR-CALDESC:Hand-checked weekend picks in Detroit, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:detroit-pistons-vs-celtics-sat-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261206T003000Z
-DTEND:20261206T023000Z
-SUMMARY:Pistons vs. Boston Celtics
+UID:detroit-red-wings-vs-rangers-fri-0@weekendscout.app
+DTSTAMP:20261207T084133Z
+DTSTART:20261212T000000Z
+DTEND:20261212T020000Z
+SUMMARY:Red Wings vs. New York Rangers
 LOCATION:Little Caesars Arena\, 2645 Woodward Ave\, Detroit\, MI 48201
-DESCRIPTION:Saturday night NBA downtown as the Pistons host the Celtics. T
- ickets. Details: https://weekendscout.app/e/detroit/pistons-vs-celtics/
-URL:https://weekendscout.app/e/detroit/pistons-vs-celtics/
+DESCRIPTION:Friday night NHL downtown as the Red Wings host the Rangers. T
+ ickets. Details: https://weekendscout.app/e/detroit/red-wings-vs-rangers/
+URL:https://weekendscout.app/e/detroit/red-wings-vs-rangers/
 END:VEVENT
 BEGIN:VEVENT
-UID:detroit-michigan-vs-louisville-motor-city-madness-sat-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261205T170000Z
-DTEND:20261205T190000Z
-SUMMARY:Michigan vs. Louisville (Motor City Madness)
+UID:detroit-red-wings-vs-panthers-sat-0@weekendscout.app
+DTSTAMP:20261207T084133Z
+DTSTART:20261213T000000Z
+DTEND:20261213T020000Z
+SUMMARY:Red Wings vs. Florida Panthers
 LOCATION:Little Caesars Arena\, 2645 Woodward Ave\, Detroit\, MI 48201
-DESCRIPTION:The national champion Michigan men's basketball team plays Lou
- isville in a noon tip-off downtown. Tickets. Details: https://weekendscout
- .app/e/detroit/michigan-vs-louisville-motor-city-madness/
-URL:https://weekendscout.app/e/detroit/michigan-vs-louisville-motor-city-madness/
+DESCRIPTION:The Red Wings close a two-game home weekend against the Florid
+ a Panthers. Tickets. Details: https://weekendscout.app/e/detroit/red-wings
+ -vs-panthers/
+URL:https://weekendscout.app/e/detroit/red-wings-vs-panthers/
 END:VEVENT
 BEGIN:VEVENT
 UID:detroit-boop-fisher-fri-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261205T003000Z
-DTEND:20261205T023000Z
+DTSTAMP:20261207T084133Z
+DTSTART:20261212T003000Z
+DTEND:20261212T023000Z
 SUMMARY:BOOP! The Musical
 LOCATION:Fisher Theatre\, 3011 W Grand Blvd\, Detroit\, MI 48202
 DESCRIPTION:Betty Boop leaps from black-and-white into modern New York in 
- this Broadway musical comedy. Recommended for ages 5 and up\; Sunday 6:30 
- pm is captioned and audio described. Tickets. Details: https://weekendscou
- t.app/e/detroit/boop-fisher/
+ this Broadway musical comedy. Recommended for ages 5 and up. Tickets. Deta
+ ils: https://weekendscout.app/e/detroit/boop-fisher/
 URL:https://weekendscout.app/e/detroit/boop-fisher/
 END:VEVENT
 BEGIN:VEVENT
 UID:detroit-boop-fisher-sat-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261205T190000Z
-DTEND:20261205T210000Z
+DTSTAMP:20261207T084133Z
+DTSTART:20261212T190000Z
+DTEND:20261212T210000Z
 SUMMARY:BOOP! The Musical
 LOCATION:Fisher Theatre\, 3011 W Grand Blvd\, Detroit\, MI 48202
 DESCRIPTION:Betty Boop leaps from black-and-white into modern New York in 
- this Broadway musical comedy. Recommended for ages 5 and up\; Sunday 6:30 
- pm is captioned and audio described. Tickets. Details: https://weekendscou
- t.app/e/detroit/boop-fisher/
+ this Broadway musical comedy. Recommended for ages 5 and up. Tickets. Deta
+ ils: https://weekendscout.app/e/detroit/boop-fisher/
+URL:https://weekendscout.app/e/detroit/boop-fisher/
+END:VEVENT
+BEGIN:VEVENT
+UID:detroit-boop-fisher-sat-1@weekendscout.app
+DTSTAMP:20261207T084133Z
+DTSTART:20261213T003000Z
+DTEND:20261213T023000Z
+SUMMARY:BOOP! The Musical
+LOCATION:Fisher Theatre\, 3011 W Grand Blvd\, Detroit\, MI 48202
+DESCRIPTION:Betty Boop leaps from black-and-white into modern New York in 
+ this Broadway musical comedy. Recommended for ages 5 and up. Tickets. Deta
+ ils: https://weekendscout.app/e/detroit/boop-fisher/
 URL:https://weekendscout.app/e/detroit/boop-fisher/
 END:VEVENT
 BEGIN:VEVENT
 UID:detroit-boop-fisher-sun-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261206T180000Z
-DTEND:20261206T200000Z
+DTSTAMP:20261207T084133Z
+DTSTART:20261213T180000Z
+DTEND:20261213T200000Z
 SUMMARY:BOOP! The Musical
 LOCATION:Fisher Theatre\, 3011 W Grand Blvd\, Detroit\, MI 48202
 DESCRIPTION:Betty Boop leaps from black-and-white into modern New York in 
- this Broadway musical comedy. Recommended for ages 5 and up\; Sunday 6:30 
- pm is captioned and audio described. Tickets. Details: https://weekendscou
- t.app/e/detroit/boop-fisher/
+ this Broadway musical comedy. Recommended for ages 5 and up. Tickets. Deta
+ ils: https://weekendscout.app/e/detroit/boop-fisher/
 URL:https://weekendscout.app/e/detroit/boop-fisher/
 END:VEVENT
 BEGIN:VEVENT
 UID:detroit-boop-fisher-sun-1@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261206T233000Z
-DTEND:20261207T013000Z
+DTSTAMP:20261207T084133Z
+DTSTART:20261213T233000Z
+DTEND:20261214T013000Z
 SUMMARY:BOOP! The Musical
 LOCATION:Fisher Theatre\, 3011 W Grand Blvd\, Detroit\, MI 48202
 DESCRIPTION:Betty Boop leaps from black-and-white into modern New York in 
- this Broadway musical comedy. Recommended for ages 5 and up\; Sunday 6:30 
- pm is captioned and audio described. Tickets. Details: https://weekendscou
- t.app/e/detroit/boop-fisher/
+ this Broadway musical comedy. Recommended for ages 5 and up. Tickets. Deta
+ ils: https://weekendscout.app/e/detroit/boop-fisher/
 URL:https://weekendscout.app/e/detroit/boop-fisher/
 END:VEVENT
 BEGIN:VEVENT
-UID:detroit-suicide-machines-fillmore-fri-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-TRANSP:TRANSPARENT
-SUMMARY:The Suicide Machines: Celebrating 30 Years of Destruction By Defin
- ition
+UID:detroit-dso-home-for-the-holidays-fri-0@weekendscout.app
+DTSTAMP:20261207T084133Z
+DTSTART:20261211T154500Z
+DTEND:20261211T174500Z
+SUMMARY:Home for the Holidays
+LOCATION:Orchestra Hall\, 3711 Woodward Ave\, Detroit\, MI 48201
+DESCRIPTION:The Detroit Symphony Orchestra's holiday pops concert with Enr
+ ico Lopez-Yañez\, festive classics and a visit from Santa. About two hour
+ s. Tickets. Details: https://weekendscout.app/e/detroit/dso-home-for-the-h
+ olidays/
+URL:https://weekendscout.app/e/detroit/dso-home-for-the-holidays/
+END:VEVENT
+BEGIN:VEVENT
+UID:detroit-dso-home-for-the-holidays-fri-1@weekendscout.app
+DTSTAMP:20261207T084133Z
+DTSTART:20261212T010000Z
+DTEND:20261212T030000Z
+SUMMARY:Home for the Holidays
+LOCATION:Orchestra Hall\, 3711 Woodward Ave\, Detroit\, MI 48201
+DESCRIPTION:The Detroit Symphony Orchestra's holiday pops concert with Enr
+ ico Lopez-Yañez\, festive classics and a visit from Santa. About two hour
+ s. Tickets. Details: https://weekendscout.app/e/detroit/dso-home-for-the-h
+ olidays/
+URL:https://weekendscout.app/e/detroit/dso-home-for-the-holidays/
+END:VEVENT
+BEGIN:VEVENT
+UID:detroit-dso-home-for-the-holidays-sat-0@weekendscout.app
+DTSTAMP:20261207T084133Z
+DTSTART:20261212T200000Z
+DTEND:20261212T220000Z
+SUMMARY:Home for the Holidays
+LOCATION:Orchestra Hall\, 3711 Woodward Ave\, Detroit\, MI 48201
+DESCRIPTION:The Detroit Symphony Orchestra's holiday pops concert with Enr
+ ico Lopez-Yañez\, festive classics and a visit from Santa. About two hour
+ s. Tickets. Details: https://weekendscout.app/e/detroit/dso-home-for-the-h
+ olidays/
+URL:https://weekendscout.app/e/detroit/dso-home-for-the-holidays/
+END:VEVENT
+BEGIN:VEVENT
+UID:detroit-dso-home-for-the-holidays-sat-1@weekendscout.app
+DTSTAMP:20261207T084133Z
+DTSTART:20261213T010000Z
+DTEND:20261213T030000Z
+SUMMARY:Home for the Holidays
+LOCATION:Orchestra Hall\, 3711 Woodward Ave\, Detroit\, MI 48201
+DESCRIPTION:The Detroit Symphony Orchestra's holiday pops concert with Enr
+ ico Lopez-Yañez\, festive classics and a visit from Santa. About two hour
+ s. Tickets. Details: https://weekendscout.app/e/detroit/dso-home-for-the-h
+ olidays/
+URL:https://weekendscout.app/e/detroit/dso-home-for-the-holidays/
+END:VEVENT
+BEGIN:VEVENT
+UID:detroit-dso-home-for-the-holidays-sun-0@weekendscout.app
+DTSTAMP:20261207T084133Z
+DTSTART:20261213T200000Z
+DTEND:20261213T220000Z
+SUMMARY:Home for the Holidays
+LOCATION:Orchestra Hall\, 3711 Woodward Ave\, Detroit\, MI 48201
+DESCRIPTION:The Detroit Symphony Orchestra's holiday pops concert with Enr
+ ico Lopez-Yañez\, festive classics and a visit from Santa. About two hour
+ s. Tickets. Details: https://weekendscout.app/e/detroit/dso-home-for-the-h
+ olidays/
+URL:https://weekendscout.app/e/detroit/dso-home-for-the-holidays/
+END:VEVENT
+BEGIN:VEVENT
+UID:detroit-dso-home-for-the-holidays-sun-1@weekendscout.app
+DTSTAMP:20261207T084133Z
+DTSTART:20261214T000000Z
+DTEND:20261214T020000Z
+SUMMARY:Home for the Holidays
+LOCATION:Orchestra Hall\, 3711 Woodward Ave\, Detroit\, MI 48201
+DESCRIPTION:The Detroit Symphony Orchestra's holiday pops concert with Enr
+ ico Lopez-Yañez\, festive classics and a visit from Santa. About two hour
+ s. Tickets. Details: https://weekendscout.app/e/detroit/dso-home-for-the-h
+ olidays/
+URL:https://weekendscout.app/e/detroit/dso-home-for-the-holidays/
+END:VEVENT
+BEGIN:VEVENT
+UID:detroit-nutcracker-magical-christmas-ballet-fox-sun-0@weekendscout.app
+DTSTAMP:20261207T084133Z
+DTSTART:20261213T170000Z
+DTEND:20261213T190000Z
+SUMMARY:NUTCRACKER! Magical Christmas Ballet
+LOCATION:Fox Theatre\, 2211 Woodward Ave\, Detroit\, MI 48201
+DESCRIPTION:The touring holiday ballet with large-scale sets and puppets p
+ lays three shows at the Fox on Sunday. Tickets. Details: https://weekendsc
+ out.app/e/detroit/nutcracker-magical-christmas-ballet-fox/
+URL:https://weekendscout.app/e/detroit/nutcracker-magical-christmas-ballet-fox/
+END:VEVENT
+BEGIN:VEVENT
+UID:detroit-nutcracker-magical-christmas-ballet-fox-sun-1@weekendscout.app
+DTSTAMP:20261207T084133Z
+DTSTART:20261213T210000Z
+DTEND:20261213T230000Z
+SUMMARY:NUTCRACKER! Magical Christmas Ballet
+LOCATION:Fox Theatre\, 2211 Woodward Ave\, Detroit\, MI 48201
+DESCRIPTION:The touring holiday ballet with large-scale sets and puppets p
+ lays three shows at the Fox on Sunday. Tickets. Details: https://weekendsc
+ out.app/e/detroit/nutcracker-magical-christmas-ballet-fox/
+URL:https://weekendscout.app/e/detroit/nutcracker-magical-christmas-ballet-fox/
+END:VEVENT
+BEGIN:VEVENT
+UID:detroit-nutcracker-magical-christmas-ballet-fox-sun-2@weekendscout.app
+DTSTAMP:20261207T084133Z
+DTSTART:20261214T010000Z
+DTEND:20261214T030000Z
+SUMMARY:NUTCRACKER! Magical Christmas Ballet
+LOCATION:Fox Theatre\, 2211 Woodward Ave\, Detroit\, MI 48201
+DESCRIPTION:The touring holiday ballet with large-scale sets and puppets p
+ lays three shows at the Fox on Sunday. Tickets. Details: https://weekendsc
+ out.app/e/detroit/nutcracker-magical-christmas-ballet-fox/
+URL:https://weekendscout.app/e/detroit/nutcracker-magical-christmas-ballet-fox/
+END:VEVENT
+BEGIN:VEVENT
+UID:detroit-the-holiday-film-detroit-opera-sat-0@weekendscout.app
+DTSTAMP:20261207T084133Z
+DTSTART:20261213T003000Z
+DTEND:20261213T023000Z
+SUMMARY:The Holiday film with the Detroit Opera Orchestra
+LOCATION:Detroit Opera House\, 1526 Broadway St\, Detroit\, MI 48226
+DESCRIPTION:The romantic comedy plays on the big screen while the Detroit 
+ Opera Orchestra performs the score live. Tickets. Details: https://weekend
+ scout.app/e/detroit/the-holiday-film-detroit-opera/
+URL:https://weekendscout.app/e/detroit/the-holiday-film-detroit-opera/
+END:VEVENT
+BEGIN:VEVENT
+UID:detroit-charlie-brown-christmas-detroit-opera-sun-0@weekendscout.app
+DTSTAMP:20261207T084133Z
+DTSTART:20261213T200000Z
+DTEND:20261213T220000Z
+SUMMARY:A Charlie Brown Christmas: Live at the Opera House
+LOCATION:Detroit Opera House\, 1526 Broadway St\, Detroit\, MI 48226
+DESCRIPTION:A live staging of the Peanuts holiday special with an animated
+  backdrop and Vince Guaraldi's music played by the Detroit Opera Orchestra
+ . Tickets. Details: https://weekendscout.app/e/detroit/charlie-brown-chris
+ tmas-detroit-opera/
+URL:https://weekendscout.app/e/detroit/charlie-brown-christmas-detroit-opera/
+END:VEVENT
+BEGIN:VEVENT
+UID:detroit-rob-little-comedy-castle-fri-0@weekendscout.app
+DTSTAMP:20261207T084133Z
+DTSTART:20261212T001500Z
+DTEND:20261212T021500Z
+SUMMARY:Rob Little
+LOCATION:Mark Ridley's Comedy Castle\, 310 S Troy St\, Royal Oak\, MI 4806
+ 7
+DESCRIPTION:Stand-up from Rob Little\, named Happiest Comic in America on 
+ Last Comic Standing. Two-item minimum per person. $26–$31. Details: http
+ s://weekendscout.app/e/detroit/rob-little-comedy-castle/
+URL:https://weekendscout.app/e/detroit/rob-little-comedy-castle/
+END:VEVENT
+BEGIN:VEVENT
+UID:detroit-rob-little-comedy-castle-fri-1@weekendscout.app
+DTSTAMP:20261207T084133Z
+DTSTART:20261212T024500Z
+DTEND:20261212T044500Z
+SUMMARY:Rob Little
+LOCATION:Mark Ridley's Comedy Castle\, 310 S Troy St\, Royal Oak\, MI 4806
+ 7
+DESCRIPTION:Stand-up from Rob Little\, named Happiest Comic in America on 
+ Last Comic Standing. Two-item minimum per person. $26–$31. Details: http
+ s://weekendscout.app/e/detroit/rob-little-comedy-castle/
+URL:https://weekendscout.app/e/detroit/rob-little-comedy-castle/
+END:VEVENT
+BEGIN:VEVENT
+UID:detroit-rob-little-comedy-castle-sat-0@weekendscout.app
+DTSTAMP:20261207T084133Z
+DTSTART:20261213T000000Z
+DTEND:20261213T020000Z
+SUMMARY:Rob Little
+LOCATION:Mark Ridley's Comedy Castle\, 310 S Troy St\, Royal Oak\, MI 4806
+ 7
+DESCRIPTION:Stand-up from Rob Little\, named Happiest Comic in America on 
+ Last Comic Standing. Two-item minimum per person. $26–$31. Details: http
+ s://weekendscout.app/e/detroit/rob-little-comedy-castle/
+URL:https://weekendscout.app/e/detroit/rob-little-comedy-castle/
+END:VEVENT
+BEGIN:VEVENT
+UID:detroit-rob-little-comedy-castle-sat-1@weekendscout.app
+DTSTAMP:20261207T084133Z
+DTSTART:20261213T023000Z
+DTEND:20261213T043000Z
+SUMMARY:Rob Little
+LOCATION:Mark Ridley's Comedy Castle\, 310 S Troy St\, Royal Oak\, MI 4806
+ 7
+DESCRIPTION:Stand-up from Rob Little\, named Happiest Comic in America on 
+ Last Comic Standing. Two-item minimum per person. $26–$31. Details: http
+ s://weekendscout.app/e/detroit/rob-little-comedy-castle/
+URL:https://weekendscout.app/e/detroit/rob-little-comedy-castle/
+END:VEVENT
+BEGIN:VEVENT
+UID:detroit-josh-johnson-fillmore-fri-0@weekendscout.app
+DTSTAMP:20261207T084133Z
+DTSTART:20261212T000000Z
+DTEND:20261212T020000Z
+SUMMARY:Josh Johnson's Comedy Band Camp
 LOCATION:The Fillmore Detroit\, 2115 Woodward Ave\, Detroit\, MI 48201
-DESCRIPTION:Detroit's own ska-punk band marks 30 years of its debut album 
- with a hometown show. Tickets. Details: https://weekendscout.app/e/detroit
- /suicide-machines-fillmore/
-URL:https://weekendscout.app/e/detroit/suicide-machines-fillmore/
+DESCRIPTION:Comedian Josh Johnson brings his tour to the Fillmore for five
+  shows over the weekend. Check ticket prices. Details: https://weekendscou
+ t.app/e/detroit/josh-johnson-fillmore/
+URL:https://weekendscout.app/e/detroit/josh-johnson-fillmore/
 END:VEVENT
 BEGIN:VEVENT
-UID:detroit-underoath-fillmore-sun-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-TRANSP:TRANSPARENT
-SUMMARY:Underoath: Define the Great Line 20th Anniversary Tour
+UID:detroit-josh-johnson-fillmore-sat-0@weekendscout.app
+DTSTAMP:20261207T084133Z
+DTSTART:20261212T220000Z
+DTEND:20261213T000000Z
+SUMMARY:Josh Johnson's Comedy Band Camp
 LOCATION:The Fillmore Detroit\, 2115 Woodward Ave\, Detroit\, MI 48201
-DESCRIPTION:Underoath plays its breakthrough album with August Burns Red\,
-  Atreyu and Emery. Tickets. Details: https://weekendscout.app/e/detroit/un
- deroath-fillmore/
-URL:https://weekendscout.app/e/detroit/underoath-fillmore/
+DESCRIPTION:Comedian Josh Johnson brings his tour to the Fillmore for five
+  shows over the weekend. Check ticket prices. Details: https://weekendscou
+ t.app/e/detroit/josh-johnson-fillmore/
+URL:https://weekendscout.app/e/detroit/josh-johnson-fillmore/
 END:VEVENT
 BEGIN:VEVENT
-UID:detroit-drew-thomas-comedy-castle-fri-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261205T001500Z
-DTEND:20261205T021500Z
-SUMMARY:Drew Thomas
-LOCATION:Mark Ridley's Comedy Castle\, 310 S Troy St\, Royal Oak\, MI 4806
- 7
-DESCRIPTION:Stand-up from Drew Thomas at Royal Oak's long-running comedy c
- lub. Two-item minimum per person. $16–$31. Details: https://weekendscout
- .app/e/detroit/drew-thomas-comedy-castle/
-URL:https://weekendscout.app/e/detroit/drew-thomas-comedy-castle/
+UID:detroit-josh-johnson-fillmore-sat-1@weekendscout.app
+DTSTAMP:20261207T084133Z
+DTSTART:20261213T013000Z
+DTEND:20261213T033000Z
+SUMMARY:Josh Johnson's Comedy Band Camp
+LOCATION:The Fillmore Detroit\, 2115 Woodward Ave\, Detroit\, MI 48201
+DESCRIPTION:Comedian Josh Johnson brings his tour to the Fillmore for five
+  shows over the weekend. Check ticket prices. Details: https://weekendscou
+ t.app/e/detroit/josh-johnson-fillmore/
+URL:https://weekendscout.app/e/detroit/josh-johnson-fillmore/
 END:VEVENT
 BEGIN:VEVENT
-UID:detroit-drew-thomas-comedy-castle-fri-1@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261205T024500Z
-DTEND:20261205T044500Z
-SUMMARY:Drew Thomas
-LOCATION:Mark Ridley's Comedy Castle\, 310 S Troy St\, Royal Oak\, MI 4806
- 7
-DESCRIPTION:Stand-up from Drew Thomas at Royal Oak's long-running comedy c
- lub. Two-item minimum per person. $16–$31. Details: https://weekendscout
- .app/e/detroit/drew-thomas-comedy-castle/
-URL:https://weekendscout.app/e/detroit/drew-thomas-comedy-castle/
+UID:detroit-josh-johnson-fillmore-sun-0@weekendscout.app
+DTSTAMP:20261207T084133Z
+DTSTART:20261213T220000Z
+DTEND:20261214T000000Z
+SUMMARY:Josh Johnson's Comedy Band Camp
+LOCATION:The Fillmore Detroit\, 2115 Woodward Ave\, Detroit\, MI 48201
+DESCRIPTION:Comedian Josh Johnson brings his tour to the Fillmore for five
+  shows over the weekend. Check ticket prices. Details: https://weekendscou
+ t.app/e/detroit/josh-johnson-fillmore/
+URL:https://weekendscout.app/e/detroit/josh-johnson-fillmore/
 END:VEVENT
 BEGIN:VEVENT
-UID:detroit-drew-thomas-comedy-castle-sat-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261206T000000Z
-DTEND:20261206T020000Z
-SUMMARY:Drew Thomas
-LOCATION:Mark Ridley's Comedy Castle\, 310 S Troy St\, Royal Oak\, MI 4806
- 7
-DESCRIPTION:Stand-up from Drew Thomas at Royal Oak's long-running comedy c
- lub. Two-item minimum per person. $16–$31. Details: https://weekendscout
- .app/e/detroit/drew-thomas-comedy-castle/
-URL:https://weekendscout.app/e/detroit/drew-thomas-comedy-castle/
-END:VEVENT
-BEGIN:VEVENT
-UID:detroit-drew-thomas-comedy-castle-sat-1@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261206T023000Z
-DTEND:20261206T043000Z
-SUMMARY:Drew Thomas
-LOCATION:Mark Ridley's Comedy Castle\, 310 S Troy St\, Royal Oak\, MI 4806
- 7
-DESCRIPTION:Stand-up from Drew Thomas at Royal Oak's long-running comedy c
- lub. Two-item minimum per person. $16–$31. Details: https://weekendscout
- .app/e/detroit/drew-thomas-comedy-castle/
-URL:https://weekendscout.app/e/detroit/drew-thomas-comedy-castle/
+UID:detroit-josh-johnson-fillmore-sun-1@weekendscout.app
+DTSTAMP:20261207T084133Z
+DTSTART:20261214T010000Z
+DTEND:20261214T030000Z
+SUMMARY:Josh Johnson's Comedy Band Camp
+LOCATION:The Fillmore Detroit\, 2115 Woodward Ave\, Detroit\, MI 48201
+DESCRIPTION:Comedian Josh Johnson brings his tour to the Fillmore for five
+  shows over the weekend. Check ticket prices. Details: https://weekendscou
+ t.app/e/detroit/josh-johnson-fillmore/
+URL:https://weekendscout.app/e/detroit/josh-johnson-fillmore/
 END:VEVENT
 BEGIN:VEVENT
 UID:detroit-wild-lights-detroit-zoo-fri-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261204T220000Z
-DTEND:20261205T033000Z
+DTSTAMP:20261207T084133Z
+DTSTART:20261211T220000Z
+DTEND:20261212T033000Z
 SUMMARY:Wild Lights at the Detroit Zoo
 LOCATION:Detroit Zoo\, 8450 W 10 Mile Rd\, Royal Oak\, MI 48067
 DESCRIPTION:An evening walk through the zoo lit up with holiday light disp
@@ -175,9 +355,9 @@ URL:https://weekendscout.app/e/detroit/wild-lights-detroit-zoo/
 END:VEVENT
 BEGIN:VEVENT
 UID:detroit-wild-lights-detroit-zoo-sat-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261205T220000Z
-DTEND:20261206T033000Z
+DTSTAMP:20261207T084133Z
+DTSTART:20261212T220000Z
+DTEND:20261213T033000Z
 SUMMARY:Wild Lights at the Detroit Zoo
 LOCATION:Detroit Zoo\, 8450 W 10 Mile Rd\, Royal Oak\, MI 48067
 DESCRIPTION:An evening walk through the zoo lit up with holiday light disp
@@ -187,9 +367,9 @@ URL:https://weekendscout.app/e/detroit/wild-lights-detroit-zoo/
 END:VEVENT
 BEGIN:VEVENT
 UID:detroit-wild-lights-detroit-zoo-sun-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261206T220000Z
-DTEND:20261207T020000Z
+DTSTAMP:20261207T084133Z
+DTSTART:20261213T220000Z
+DTEND:20261214T020000Z
 SUMMARY:Wild Lights at the Detroit Zoo
 LOCATION:Detroit Zoo\, 8450 W 10 Mile Rd\, Royal Oak\, MI 48067
 DESCRIPTION:An evening walk through the zoo lit up with holiday light disp
@@ -199,9 +379,9 @@ URL:https://weekendscout.app/e/detroit/wild-lights-detroit-zoo/
 END:VEVENT
 BEGIN:VEVENT
 UID:detroit-downtown-detroit-markets-fri-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261204T160000Z
-DTEND:20261205T030000Z
+DTSTAMP:20261207T084133Z
+DTSTART:20261211T160000Z
+DTEND:20261212T030000Z
 SUMMARY:Downtown Detroit Markets
 LOCATION:Cadillac Square\, 60 Cadillac Square\, Detroit\, MI 48226
 DESCRIPTION:Holiday market cabins with local small businesses next to Camp
@@ -211,9 +391,9 @@ URL:https://weekendscout.app/e/detroit/downtown-detroit-markets/
 END:VEVENT
 BEGIN:VEVENT
 UID:detroit-downtown-detroit-markets-sat-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261205T160000Z
-DTEND:20261206T030000Z
+DTSTAMP:20261207T084133Z
+DTSTART:20261212T160000Z
+DTEND:20261213T030000Z
 SUMMARY:Downtown Detroit Markets
 LOCATION:Cadillac Square\, 60 Cadillac Square\, Detroit\, MI 48226
 DESCRIPTION:Holiday market cabins with local small businesses next to Camp
@@ -223,9 +403,9 @@ URL:https://weekendscout.app/e/detroit/downtown-detroit-markets/
 END:VEVENT
 BEGIN:VEVENT
 UID:detroit-downtown-detroit-markets-sun-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261206T160000Z
-DTEND:20261207T000000Z
+DTSTAMP:20261207T084133Z
+DTSTART:20261213T160000Z
+DTEND:20261214T000000Z
 SUMMARY:Downtown Detroit Markets
 LOCATION:Cadillac Square\, 60 Cadillac Square\, Detroit\, MI 48226
 DESCRIPTION:Holiday market cabins with local small businesses next to Camp
@@ -234,46 +414,10 @@ DESCRIPTION:Holiday market cabins with local small businesses next to Camp
 URL:https://weekendscout.app/e/detroit/downtown-detroit-markets/
 END:VEVENT
 BEGIN:VEVENT
-UID:detroit-1001-winter-wonders-fri-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261204T210000Z
-DTEND:20261205T010000Z
-SUMMARY:1001 Winter Wonders
-LOCATION:1001 Woodward\, 1001 Woodward Ave\, Detroit\, MI 48226
-DESCRIPTION:Free holiday fun downtown with photos with Santa and letter wr
- iting. Free. Details: https://weekendscout.app/e/detroit/1001-winter-wonde
- rs/
-URL:https://weekendscout.app/e/detroit/1001-winter-wonders/
-END:VEVENT
-BEGIN:VEVENT
-UID:detroit-1001-winter-wonders-sat-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261205T170000Z
-DTEND:20261206T010000Z
-SUMMARY:1001 Winter Wonders
-LOCATION:1001 Woodward\, 1001 Woodward Ave\, Detroit\, MI 48226
-DESCRIPTION:Free holiday fun downtown with photos with Santa and letter wr
- iting. Free. Details: https://weekendscout.app/e/detroit/1001-winter-wonde
- rs/
-URL:https://weekendscout.app/e/detroit/1001-winter-wonders/
-END:VEVENT
-BEGIN:VEVENT
-UID:detroit-1001-winter-wonders-sun-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261206T170000Z
-DTEND:20261206T230000Z
-SUMMARY:1001 Winter Wonders
-LOCATION:1001 Woodward\, 1001 Woodward Ave\, Detroit\, MI 48226
-DESCRIPTION:Free holiday fun downtown with photos with Santa and letter wr
- iting. Free. Details: https://weekendscout.app/e/detroit/1001-winter-wonde
- rs/
-URL:https://weekendscout.app/e/detroit/1001-winter-wonders/
-END:VEVENT
-BEGIN:VEVENT
 UID:detroit-rink-campus-martius-fri-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261204T160000Z
-DTEND:20261204T180000Z
+DTSTAMP:20261207T084133Z
+DTSTART:20261211T160000Z
+DTEND:20261211T180000Z
 SUMMARY:The Rink at Campus Martius Park
 LOCATION:Campus Martius Park\, 800 Woodward Ave\, Detroit\, MI 48226
 DESCRIPTION:Downtown's outdoor skating rink\, open until midnight Friday a
@@ -283,9 +427,9 @@ URL:https://weekendscout.app/e/detroit/rink-campus-martius/
 END:VEVENT
 BEGIN:VEVENT
 UID:detroit-rink-campus-martius-sat-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261205T160000Z
-DTEND:20261205T180000Z
+DTSTAMP:20261207T084133Z
+DTSTART:20261212T160000Z
+DTEND:20261212T180000Z
 SUMMARY:The Rink at Campus Martius Park
 LOCATION:Campus Martius Park\, 800 Woodward Ave\, Detroit\, MI 48226
 DESCRIPTION:Downtown's outdoor skating rink\, open until midnight Friday a
@@ -295,9 +439,9 @@ URL:https://weekendscout.app/e/detroit/rink-campus-martius/
 END:VEVENT
 BEGIN:VEVENT
 UID:detroit-rink-campus-martius-sun-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261206T160000Z
-DTEND:20261207T030000Z
+DTSTAMP:20261207T084133Z
+DTSTART:20261213T160000Z
+DTEND:20261214T030000Z
 SUMMARY:The Rink at Campus Martius Park
 LOCATION:Campus Martius Park\, 800 Woodward Ave\, Detroit\, MI 48226
 DESCRIPTION:Downtown's outdoor skating rink\, open until midnight Friday a

@@ -8,144 +8,94 @@ X-WR-CALDESC:Hand-checked weekend picks in San Francisco, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:san-francisco-sf-ballet-nutcracker-fri-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261205T030000Z
-DTEND:20261205T050000Z
-SUMMARY:San Francisco Ballet: Nutcracker
-LOCATION:War Memorial Opera House\, 301 Van Ness Ave\, San Francisco\, CA 
- 94102
-DESCRIPTION:San Francisco Ballet opens its holiday Nutcracker for the seas
- on. The show runs just under two hours with one intermission. Tickets. Det
- ails: https://weekendscout.app/e/san-francisco/sf-ballet-nutcracker/
-URL:https://weekendscout.app/e/san-francisco/sf-ballet-nutcracker/
-END:VEVENT
-BEGIN:VEVENT
-UID:san-francisco-sf-ballet-nutcracker-sat-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261205T220000Z
-DTEND:20261206T000000Z
-SUMMARY:San Francisco Ballet: Nutcracker
-LOCATION:War Memorial Opera House\, 301 Van Ness Ave\, San Francisco\, CA 
- 94102
-DESCRIPTION:San Francisco Ballet opens its holiday Nutcracker for the seas
- on. The show runs just under two hours with one intermission. Tickets. Det
- ails: https://weekendscout.app/e/san-francisco/sf-ballet-nutcracker/
-URL:https://weekendscout.app/e/san-francisco/sf-ballet-nutcracker/
-END:VEVENT
-BEGIN:VEVENT
-UID:san-francisco-sf-ballet-nutcracker-sat-1@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261206T030000Z
-DTEND:20261206T050000Z
-SUMMARY:San Francisco Ballet: Nutcracker
-LOCATION:War Memorial Opera House\, 301 Van Ness Ave\, San Francisco\, CA 
- 94102
-DESCRIPTION:San Francisco Ballet opens its holiday Nutcracker for the seas
- on. The show runs just under two hours with one intermission. Tickets. Det
- ails: https://weekendscout.app/e/san-francisco/sf-ballet-nutcracker/
-URL:https://weekendscout.app/e/san-francisco/sf-ballet-nutcracker/
-END:VEVENT
-BEGIN:VEVENT
-UID:san-francisco-sf-ballet-nutcracker-sun-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261206T220000Z
-DTEND:20261207T000000Z
-SUMMARY:San Francisco Ballet: Nutcracker
-LOCATION:War Memorial Opera House\, 301 Van Ness Ave\, San Francisco\, CA 
- 94102
-DESCRIPTION:San Francisco Ballet opens its holiday Nutcracker for the seas
- on. The show runs just under two hours with one intermission. Tickets. Det
- ails: https://weekendscout.app/e/san-francisco/sf-ballet-nutcracker/
-URL:https://weekendscout.app/e/san-francisco/sf-ballet-nutcracker/
-END:VEVENT
-BEGIN:VEVENT
-UID:san-francisco-sf-ballet-nutcracker-sun-1@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261207T030000Z
-DTEND:20261207T050000Z
-SUMMARY:San Francisco Ballet: Nutcracker
-LOCATION:War Memorial Opera House\, 301 Van Ness Ave\, San Francisco\, CA 
- 94102
-DESCRIPTION:San Francisco Ballet opens its holiday Nutcracker for the seas
- on. The show runs just under two hours with one intermission. Tickets. Det
- ails: https://weekendscout.app/e/san-francisco/sf-ballet-nutcracker/
-URL:https://weekendscout.app/e/san-francisco/sf-ballet-nutcracker/
-END:VEVENT
-BEGIN:VEVENT
 UID:san-francisco-lets-glow-sf-2026-fri-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261205T020000Z
-DTEND:20261205T040000Z
+DTSTAMP:20261207T084133Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+TRANSP:TRANSPARENT
 SUMMARY:Let's Glow SF
 LOCATION:Downtown San Francisco\, Downtown San Francisco\, CA
-DESCRIPTION:Light projections by local artists cover downtown buildings fo
- r ten nights. Friday's free kickoff starts at 6 pm at Harry Bridges Plaza 
- in front of the Ferry Building\, with the lights switched on at 7 pm. Free
- . Details: https://weekendscout.app/e/san-francisco/lets-glow-sf-2026/
+DESCRIPTION:Free light projections by local artists cover six downtown sit
+ es\, including the Ferry Building\, 101 California Street and Salesforce T
+ ower. This is the festival's final weekend\; it ends Sunday\, Dec. 13. Fre
+ e. Details: https://weekendscout.app/e/san-francisco/lets-glow-sf-2026/
 URL:https://weekendscout.app/e/san-francisco/lets-glow-sf-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-francisco-lets-glow-sf-2026-sat-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
+DTSTAMP:20261207T084133Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
 SUMMARY:Let's Glow SF
 LOCATION:Downtown San Francisco\, Downtown San Francisco\, CA
-DESCRIPTION:Light projections by local artists cover downtown buildings fo
- r ten nights. Friday's free kickoff starts at 6 pm at Harry Bridges Plaza 
- in front of the Ferry Building\, with the lights switched on at 7 pm. Free
- . Details: https://weekendscout.app/e/san-francisco/lets-glow-sf-2026/
+DESCRIPTION:Free light projections by local artists cover six downtown sit
+ es\, including the Ferry Building\, 101 California Street and Salesforce T
+ ower. This is the festival's final weekend\; it ends Sunday\, Dec. 13. Fre
+ e. Details: https://weekendscout.app/e/san-francisco/lets-glow-sf-2026/
 URL:https://weekendscout.app/e/san-francisco/lets-glow-sf-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-francisco-lets-glow-sf-2026-sun-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
+DTSTAMP:20261207T084133Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT
 SUMMARY:Let's Glow SF
 LOCATION:Downtown San Francisco\, Downtown San Francisco\, CA
-DESCRIPTION:Light projections by local artists cover downtown buildings fo
- r ten nights. Friday's free kickoff starts at 6 pm at Harry Bridges Plaza 
- in front of the Ferry Building\, with the lights switched on at 7 pm. Free
- . Details: https://weekendscout.app/e/san-francisco/lets-glow-sf-2026/
+DESCRIPTION:Free light projections by local artists cover six downtown sit
+ es\, including the Ferry Building\, 101 California Street and Salesforce T
+ ower. This is the festival's final weekend\; it ends Sunday\, Dec. 13. Fre
+ e. Details: https://weekendscout.app/e/san-francisco/lets-glow-sf-2026/
 URL:https://weekendscout.app/e/san-francisco/lets-glow-sf-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:san-francisco-great-dickens-christmas-fair-sat-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261205T180000Z
-DTEND:20261206T020000Z
-SUMMARY:Great Dickens Christmas Fair
-LOCATION:Cow Palace Exhibition Halls\, 2600 Geneva Ave\, Daly City\, CA 94
- 014
-DESCRIPTION:Step into Victorian London with costumed performers\, music\, 
- shops and pubs. Adults $50\, ages 5–12 $30\, under 5 free\; cheaper twil
- ight entry from 3 pm\, and parking is $20. From $20. Details: https://week
- endscout.app/e/san-francisco/great-dickens-christmas-fair/
-URL:https://weekendscout.app/e/san-francisco/great-dickens-christmas-fair/
+UID:san-francisco-lightscape-sf-botanical-garden-fri-0@weekendscout.app
+DTSTAMP:20261207T084133Z
+DTSTART:20261212T010000Z
+DTEND:20261212T030000Z
+SUMMARY:Lightscape
+LOCATION:San Francisco Botanical Garden\, 1199 9th Ave\, San Francisco\, C
+ A 94122
+DESCRIPTION:A one-mile after-dark trail of light art through the Botanical
+  Garden in Golden Gate Park. Timed entry from 5 pm (last entry 8:30 pm)\; 
+ kids 4 and under are free but still need a ticket. From $20. Details: http
+ s://weekendscout.app/e/san-francisco/lightscape-sf-botanical-garden/
+URL:https://weekendscout.app/e/san-francisco/lightscape-sf-botanical-garden/
 END:VEVENT
 BEGIN:VEVENT
-UID:san-francisco-great-dickens-christmas-fair-sun-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261206T180000Z
-DTEND:20261207T020000Z
-SUMMARY:Great Dickens Christmas Fair
-LOCATION:Cow Palace Exhibition Halls\, 2600 Geneva Ave\, Daly City\, CA 94
- 014
-DESCRIPTION:Step into Victorian London with costumed performers\, music\, 
- shops and pubs. Adults $50\, ages 5–12 $30\, under 5 free\; cheaper twil
- ight entry from 3 pm\, and parking is $20. From $20. Details: https://week
- endscout.app/e/san-francisco/great-dickens-christmas-fair/
-URL:https://weekendscout.app/e/san-francisco/great-dickens-christmas-fair/
+UID:san-francisco-lightscape-sf-botanical-garden-sat-0@weekendscout.app
+DTSTAMP:20261207T084133Z
+DTSTART:20261213T010000Z
+DTEND:20261213T030000Z
+SUMMARY:Lightscape
+LOCATION:San Francisco Botanical Garden\, 1199 9th Ave\, San Francisco\, C
+ A 94122
+DESCRIPTION:A one-mile after-dark trail of light art through the Botanical
+  Garden in Golden Gate Park. Timed entry from 5 pm (last entry 8:30 pm)\; 
+ kids 4 and under are free but still need a ticket. From $20. Details: http
+ s://weekendscout.app/e/san-francisco/lightscape-sf-botanical-garden/
+URL:https://weekendscout.app/e/san-francisco/lightscape-sf-botanical-garden/
+END:VEVENT
+BEGIN:VEVENT
+UID:san-francisco-lightscape-sf-botanical-garden-sun-0@weekendscout.app
+DTSTAMP:20261207T084133Z
+DTSTART:20261214T010000Z
+DTEND:20261214T030000Z
+SUMMARY:Lightscape
+LOCATION:San Francisco Botanical Garden\, 1199 9th Ave\, San Francisco\, C
+ A 94122
+DESCRIPTION:A one-mile after-dark trail of light art through the Botanical
+  Garden in Golden Gate Park. Timed entry from 5 pm (last entry 8:30 pm)\; 
+ kids 4 and under are free but still need a ticket. From $20. Details: http
+ s://weekendscout.app/e/san-francisco/lightscape-sf-botanical-garden/
+URL:https://weekendscout.app/e/san-francisco/lightscape-sf-botanical-garden/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-francisco-union-square-holiday-ice-rink-fri-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261204T180000Z
-DTEND:20261205T070000Z
+DTSTAMP:20261207T084133Z
+DTSTART:20261211T180000Z
+DTEND:20261212T070000Z
 SUMMARY:Union Square Holiday Ice Rink
 LOCATION:Union Square\, 333 Post St\, San Francisco\, CA
 DESCRIPTION:Skate under the city lights in the heart of Union Square. Hour
@@ -156,9 +106,9 @@ URL:https://weekendscout.app/e/san-francisco/union-square-holiday-ice-rink/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-francisco-union-square-holiday-ice-rink-sat-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261205T180000Z
-DTEND:20261206T070000Z
+DTSTAMP:20261207T084133Z
+DTSTART:20261212T180000Z
+DTEND:20261213T070000Z
 SUMMARY:Union Square Holiday Ice Rink
 LOCATION:Union Square\, 333 Post St\, San Francisco\, CA
 DESCRIPTION:Skate under the city lights in the heart of Union Square. Hour
@@ -169,9 +119,9 @@ URL:https://weekendscout.app/e/san-francisco/union-square-holiday-ice-rink/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-francisco-union-square-holiday-ice-rink-sun-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261206T180000Z
-DTEND:20261207T070000Z
+DTSTAMP:20261207T084133Z
+DTSTART:20261213T180000Z
+DTEND:20261214T070000Z
 SUMMARY:Union Square Holiday Ice Rink
 LOCATION:Union Square\, 333 Post St\, San Francisco\, CA
 DESCRIPTION:Skate under the city lights in the heart of Union Square. Hour
@@ -181,112 +131,58 @@ DESCRIPTION:Skate under the city lights in the heart of Union Square. Hour
 URL:https://weekendscout.app/e/san-francisco/union-square-holiday-ice-rink/
 END:VEVENT
 BEGIN:VEVENT
-UID:san-francisco-lightscape-sf-botanical-garden-fri-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261205T010000Z
-DTEND:20261205T030000Z
-SUMMARY:Lightscape
-LOCATION:San Francisco Botanical Garden\, 1199 9th Ave\, San Francisco\, C
- A 94122
-DESCRIPTION:An after-dark trail of light art through the Botanical Garden 
- in Golden Gate Park\, on paved paths. Timed entry from 5 pm\; kids 4 and u
- nder are free. From $20. Details: https://weekendscout.app/e/san-francisco
- /lightscape-sf-botanical-garden/
-URL:https://weekendscout.app/e/san-francisco/lightscape-sf-botanical-garden/
+UID:san-francisco-parol-lantern-festival-2026-sat-0@weekendscout.app
+DTSTAMP:20261207T084133Z
+DTSTART:20261212T230000Z
+DTEND:20261213T040000Z
+SUMMARY:Parol Lantern Festival
+LOCATION:Yerba Buena Center for the Arts\, 701 Mission St\, San Francisco\
+ , CA 94103
+DESCRIPTION:A free\, family-friendly celebration of Filipino Christmas wit
+ h a Taste of Christmas food hall (3–5 pm)\, a lantern stroll (5–7 pm)\
+ , performances and a closing dance party. Free. Details: https://weekendsc
+ out.app/e/san-francisco/parol-lantern-festival-2026/
+URL:https://weekendscout.app/e/san-francisco/parol-lantern-festival-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:san-francisco-lightscape-sf-botanical-garden-sat-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261206T010000Z
-DTEND:20261206T030000Z
-SUMMARY:Lightscape
-LOCATION:San Francisco Botanical Garden\, 1199 9th Ave\, San Francisco\, C
- A 94122
-DESCRIPTION:An after-dark trail of light art through the Botanical Garden 
- in Golden Gate Park\, on paved paths. Timed entry from 5 pm\; kids 4 and u
- nder are free. From $20. Details: https://weekendscout.app/e/san-francisco
- /lightscape-sf-botanical-garden/
-URL:https://weekendscout.app/e/san-francisco/lightscape-sf-botanical-garden/
+UID:san-francisco-great-dickens-christmas-fair-sat-0@weekendscout.app
+DTSTAMP:20261207T084133Z
+DTSTART:20261212T180000Z
+DTEND:20261213T020000Z
+SUMMARY:Great Dickens Christmas Fair
+LOCATION:Cow Palace Exhibition Halls\, 2600 Geneva Ave\, Daly City\, CA 94
+ 014
+DESCRIPTION:Step into Victorian London with costumed performers\, music\, 
+ shops and pubs. The fair runs through Dec. 20\, so one weekend remains aft
+ er this one. Tickets. Details: https://weekendscout.app/e/san-francisco/gr
+ eat-dickens-christmas-fair/
+URL:https://weekendscout.app/e/san-francisco/great-dickens-christmas-fair/
 END:VEVENT
 BEGIN:VEVENT
-UID:san-francisco-lightscape-sf-botanical-garden-sun-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261207T010000Z
-DTEND:20261207T030000Z
-SUMMARY:Lightscape
-LOCATION:San Francisco Botanical Garden\, 1199 9th Ave\, San Francisco\, C
- A 94122
-DESCRIPTION:An after-dark trail of light art through the Botanical Garden 
- in Golden Gate Park\, on paved paths. Timed entry from 5 pm\; kids 4 and u
- nder are free. From $20. Details: https://weekendscout.app/e/san-francisco
- /lightscape-sf-botanical-garden/
-URL:https://weekendscout.app/e/san-francisco/lightscape-sf-botanical-garden/
+UID:san-francisco-great-dickens-christmas-fair-sun-0@weekendscout.app
+DTSTAMP:20261207T084133Z
+DTSTART:20261213T180000Z
+DTEND:20261214T020000Z
+SUMMARY:Great Dickens Christmas Fair
+LOCATION:Cow Palace Exhibition Halls\, 2600 Geneva Ave\, Daly City\, CA 94
+ 014
+DESCRIPTION:Step into Victorian London with costumed performers\, music\, 
+ shops and pubs. The fair runs through Dec. 20\, so one weekend remains aft
+ er this one. Tickets. Details: https://weekendscout.app/e/san-francisco/gr
+ eat-dickens-christmas-fair/
+URL:https://weekendscout.app/e/san-francisco/great-dickens-christmas-fair/
 END:VEVENT
 BEGIN:VEVENT
-UID:san-francisco-pier-39-holiday-tree-snowfall-fri-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261205T010000Z
-DTEND:20261205T060000Z
-SUMMARY:PIER 39 Holiday Tree & Snowfall
-LOCATION:PIER 39\, Beach St & The Embarcadero\, San Francisco\, CA 94133
-DESCRIPTION:Snow falls every half hour from 5 to 10 pm around PIER 39's 60
- -foot Christmas tree at the Entrance Plaza. On Friday\, Santa visits for f
- ree festive activities. Free. Details: https://weekendscout.app/e/san-fran
- cisco/pier-39-holiday-tree-snowfall/
-URL:https://weekendscout.app/e/san-francisco/pier-39-holiday-tree-snowfall/
-END:VEVENT
-BEGIN:VEVENT
-UID:san-francisco-pier-39-holiday-tree-snowfall-sat-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261206T010000Z
-DTEND:20261206T060000Z
-SUMMARY:PIER 39 Holiday Tree & Snowfall
-LOCATION:PIER 39\, Beach St & The Embarcadero\, San Francisco\, CA 94133
-DESCRIPTION:Snow falls every half hour from 5 to 10 pm around PIER 39's 60
- -foot Christmas tree at the Entrance Plaza. On Friday\, Santa visits for f
- ree festive activities. Free. Details: https://weekendscout.app/e/san-fran
- cisco/pier-39-holiday-tree-snowfall/
-URL:https://weekendscout.app/e/san-francisco/pier-39-holiday-tree-snowfall/
-END:VEVENT
-BEGIN:VEVENT
-UID:san-francisco-pier-39-holiday-tree-snowfall-sun-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261207T010000Z
-DTEND:20261207T060000Z
-SUMMARY:PIER 39 Holiday Tree & Snowfall
-LOCATION:PIER 39\, Beach St & The Embarcadero\, San Francisco\, CA 94133
-DESCRIPTION:Snow falls every half hour from 5 to 10 pm around PIER 39's 60
- -foot Christmas tree at the Entrance Plaza. On Friday\, Santa visits for f
- ree festive activities. Free. Details: https://weekendscout.app/e/san-fran
- cisco/pier-39-holiday-tree-snowfall/
-URL:https://weekendscout.app/e/san-francisco/pier-39-holiday-tree-snowfall/
-END:VEVENT
-BEGIN:VEVENT
-UID:san-francisco-sunset-holiday-mercantile-sat-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261205T190000Z
-DTEND:20261206T010000Z
-SUMMARY:Sunset Holiday Mercantile
-LOCATION:San Francisco County Fair Building\, 1199 9th Ave\, San Francisco
- \, CA 94122
-DESCRIPTION:A holiday makers market in Golden Gate Park's County Fair Buil
- ding\, next to the Botanical Garden. Easy to pair with an evening at Light
- scape. Check details. Details: https://weekendscout.app/e/san-francisco/su
- nset-holiday-mercantile/
-URL:https://weekendscout.app/e/san-francisco/sunset-holiday-mercantile/
-END:VEVENT
-BEGIN:VEVENT
-UID:san-francisco-sunset-holiday-mercantile-sun-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261206T190000Z
-DTEND:20261207T010000Z
-SUMMARY:Sunset Holiday Mercantile
-LOCATION:San Francisco County Fair Building\, 1199 9th Ave\, San Francisco
- \, CA 94122
-DESCRIPTION:A holiday makers market in Golden Gate Park's County Fair Buil
- ding\, next to the Botanical Garden. Easy to pair with an evening at Light
- scape. Check details. Details: https://weekendscout.app/e/san-francisco/su
- nset-holiday-mercantile/
-URL:https://weekendscout.app/e/san-francisco/sunset-holiday-mercantile/
+UID:san-francisco-49ers-vs-rams-2026-12-13-sun-0@weekendscout.app
+DTSTAMP:20261207T084133Z
+DTSTART:20261213T212500Z
+DTEND:20261213T232500Z
+SUMMARY:49ers vs. Los Angeles Rams
+LOCATION:Levi's Stadium\, 4900 Marie P DeBartolo Way\, Santa Clara\, CA 95
+ 054
+DESCRIPTION:The 49ers host the rival Rams in Week 14 at Levi's Stadium in 
+ Santa Clara. Kickoff is 1:25 pm\, on FOX. Tickets. Details: https://weeken
+ dscout.app/e/san-francisco/49ers-vs-rams-2026-12-13/
+URL:https://weekendscout.app/e/san-francisco/49ers-vs-rams-2026-12-13/
 END:VEVENT
 END:VCALENDAR

@@ -8,177 +8,195 @@ X-WR-CALDESC:Hand-checked weekend picks in Miami, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:miami-art-basel-miami-beach-2026-fri-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261204T160000Z
-DTEND:20261204T230000Z
-SUMMARY:Art Basel Miami Beach
-LOCATION:Miami Beach Convention Center\, 1901 Convention Center Dr\, Miami
-  Beach\, FL 33139
-DESCRIPTION:The world's biggest modern and contemporary art fair opens to 
- the public for three days\, with hundreds of galleries filling the convent
- ion center. From $92 (reduced $68). Details: https://weekendscout.app/e/mi
- ami/art-basel-miami-beach-2026/
-URL:https://weekendscout.app/e/miami/art-basel-miami-beach-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:miami-art-basel-miami-beach-2026-sat-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261205T160000Z
-DTEND:20261205T230000Z
-SUMMARY:Art Basel Miami Beach
-LOCATION:Miami Beach Convention Center\, 1901 Convention Center Dr\, Miami
-  Beach\, FL 33139
-DESCRIPTION:The world's biggest modern and contemporary art fair opens to 
- the public for three days\, with hundreds of galleries filling the convent
- ion center. From $92 (reduced $68). Details: https://weekendscout.app/e/mi
- ami/art-basel-miami-beach-2026/
-URL:https://weekendscout.app/e/miami/art-basel-miami-beach-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:miami-art-basel-miami-beach-2026-sun-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261206T160000Z
-DTEND:20261206T230000Z
-SUMMARY:Art Basel Miami Beach
-LOCATION:Miami Beach Convention Center\, 1901 Convention Center Dr\, Miami
-  Beach\, FL 33139
-DESCRIPTION:The world's biggest modern and contemporary art fair opens to 
- the public for three days\, with hundreds of galleries filling the convent
- ion center. From $92 (reduced $68). Details: https://weekendscout.app/e/mi
- ami/art-basel-miami-beach-2026/
-URL:https://weekendscout.app/e/miami/art-basel-miami-beach-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:miami-rawayana-kaseya-center-fri-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261205T010000Z
-DTEND:20261205T030000Z
-SUMMARY:Rawayana: ¿Dónde Es El After? World Tour
+UID:miami-heat-knicks-2026-12-12-sat-0@weekendscout.app
+DTSTAMP:20261207T084133Z
+DTSTART:20261213T013000Z
+DTEND:20261213T033000Z
+SUMMARY:Miami Heat vs. New York Knicks
 LOCATION:Kaseya Center\, 601 Biscayne Blvd\, Miami\, FL 33132
-DESCRIPTION:The Venezuelan band Rawayana plays three nights downtown. Door
- s at 7 p.m. Check ticket prices. Details: https://weekendscout.app/e/miami
- /rawayana-kaseya-center/
-URL:https://weekendscout.app/e/miami/rawayana-kaseya-center/
+DESCRIPTION:The Heat host the Knicks downtown on Saturday night. Tip-off i
+ s 8:30 p.m. Tickets. Details: https://weekendscout.app/e/miami/heat-knicks
+ -2026-12-12/
+URL:https://weekendscout.app/e/miami/heat-knicks-2026-12-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:miami-rawayana-kaseya-center-sat-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261206T010000Z
-DTEND:20261206T030000Z
-SUMMARY:Rawayana: ¿Dónde Es El After? World Tour
-LOCATION:Kaseya Center\, 601 Biscayne Blvd\, Miami\, FL 33132
-DESCRIPTION:The Venezuelan band Rawayana plays three nights downtown. Door
- s at 7 p.m. Check ticket prices. Details: https://weekendscout.app/e/miami
- /rawayana-kaseya-center/
-URL:https://weekendscout.app/e/miami/rawayana-kaseya-center/
+UID:miami-dolphins-bears-2026-12-13-sun-0@weekendscout.app
+DTSTAMP:20261207T084133Z
+DTSTART:20261213T180000Z
+DTEND:20261213T200000Z
+SUMMARY:Miami Dolphins vs. Chicago Bears
+LOCATION:Hard Rock Stadium\, 347 Don Shula Dr\, Miami Gardens\, FL 33056
+DESCRIPTION:The Dolphins host the Bears in a Sunday 1 p.m. game\, billed a
+ s the team's Throwback game. Tickets. Details: https://weekendscout.app/e/
+ miami/dolphins-bears-2026-12-13/
+URL:https://weekendscout.app/e/miami/dolphins-bears-2026-12-13/
 END:VEVENT
 BEGIN:VEVENT
-UID:miami-rawayana-kaseya-center-sun-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261207T010000Z
-DTEND:20261207T030000Z
-SUMMARY:Rawayana: ¿Dónde Es El After? World Tour
-LOCATION:Kaseya Center\, 601 Biscayne Blvd\, Miami\, FL 33132
-DESCRIPTION:The Venezuelan band Rawayana plays three nights downtown. Door
- s at 7 p.m. Check ticket prices. Details: https://weekendscout.app/e/miami
- /rawayana-kaseya-center/
-URL:https://weekendscout.app/e/miami/rawayana-kaseya-center/
-END:VEVENT
-BEGIN:VEVENT
-UID:miami-a-beautiful-noise-arsht-fri-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261205T010000Z
-DTEND:20261205T030000Z
-SUMMARY:A Beautiful Noise: The Neil Diamond Musical
+UID:miami-miami-city-ballet-nutcracker-2026-fri-0@weekendscout.app
+DTSTAMP:20261207T084133Z
+DTSTART:20261212T000000Z
+DTEND:20261212T020000Z
+SUMMARY:George Balanchine's The Nutcracker (Miami City Ballet)
 LOCATION:Adrienne Arsht Center\, 1300 Biscayne Blvd\, Miami\, FL 33132
-DESCRIPTION:The Broadway musical about Neil Diamond's life and hits wraps 
- its Miami run in the Ziff Ballet Opera House. Recommended for ages 8 and u
- p. From $52.65. Details: https://weekendscout.app/e/miami/a-beautiful-nois
- e-arsht/
-URL:https://weekendscout.app/e/miami/a-beautiful-noise-arsht/
+DESCRIPTION:Miami City Ballet opens its holiday Nutcracker in the Ziff Bal
+ let Opera House on Friday at 7 p.m. It runs on select dates through Dec 27
+ . From $45. Details: https://weekendscout.app/e/miami/miami-city-ballet-nu
+ tcracker-2026/
+URL:https://weekendscout.app/e/miami/miami-city-ballet-nutcracker-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:miami-a-beautiful-noise-arsht-sat-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261205T190000Z
-DTEND:20261205T210000Z
-SUMMARY:A Beautiful Noise: The Neil Diamond Musical
-LOCATION:Adrienne Arsht Center\, 1300 Biscayne Blvd\, Miami\, FL 33132
-DESCRIPTION:The Broadway musical about Neil Diamond's life and hits wraps 
- its Miami run in the Ziff Ballet Opera House. Recommended for ages 8 and u
- p. From $52.65. Details: https://weekendscout.app/e/miami/a-beautiful-nois
- e-arsht/
-URL:https://weekendscout.app/e/miami/a-beautiful-noise-arsht/
+UID:miami-godfrey-miami-improv-fri-0@weekendscout.app
+DTSTAMP:20261207T084133Z
+DTSTART:20261212T003000Z
+DTEND:20261212T023000Z
+SUMMARY:Godfrey
+LOCATION:Miami Improv\, 3450 NW 83rd Ave\, Doral\, FL 33122
+DESCRIPTION:Stand-up comedian Godfrey plays five shows over the weekend in
+  Doral. Two-drink minimum. From $34.90. Details: https://weekendscout.app/
+ e/miami/godfrey-miami-improv/
+URL:https://weekendscout.app/e/miami/godfrey-miami-improv/
 END:VEVENT
 BEGIN:VEVENT
-UID:miami-a-beautiful-noise-arsht-sat-1@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261206T010000Z
-DTEND:20261206T030000Z
-SUMMARY:A Beautiful Noise: The Neil Diamond Musical
-LOCATION:Adrienne Arsht Center\, 1300 Biscayne Blvd\, Miami\, FL 33132
-DESCRIPTION:The Broadway musical about Neil Diamond's life and hits wraps 
- its Miami run in the Ziff Ballet Opera House. Recommended for ages 8 and u
- p. From $52.65. Details: https://weekendscout.app/e/miami/a-beautiful-nois
- e-arsht/
-URL:https://weekendscout.app/e/miami/a-beautiful-noise-arsht/
+UID:miami-godfrey-miami-improv-fri-1@weekendscout.app
+DTSTAMP:20261207T084133Z
+DTSTART:20261212T030000Z
+DTEND:20261212T050000Z
+SUMMARY:Godfrey
+LOCATION:Miami Improv\, 3450 NW 83rd Ave\, Doral\, FL 33122
+DESCRIPTION:Stand-up comedian Godfrey plays five shows over the weekend in
+  Doral. Two-drink minimum. From $34.90. Details: https://weekendscout.app/
+ e/miami/godfrey-miami-improv/
+URL:https://weekendscout.app/e/miami/godfrey-miami-improv/
 END:VEVENT
 BEGIN:VEVENT
-UID:miami-a-beautiful-noise-arsht-sun-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261206T180000Z
-DTEND:20261206T200000Z
-SUMMARY:A Beautiful Noise: The Neil Diamond Musical
-LOCATION:Adrienne Arsht Center\, 1300 Biscayne Blvd\, Miami\, FL 33132
-DESCRIPTION:The Broadway musical about Neil Diamond's life and hits wraps 
- its Miami run in the Ziff Ballet Opera House. Recommended for ages 8 and u
- p. From $52.65. Details: https://weekendscout.app/e/miami/a-beautiful-nois
- e-arsht/
-URL:https://weekendscout.app/e/miami/a-beautiful-noise-arsht/
+UID:miami-godfrey-miami-improv-sat-0@weekendscout.app
+DTSTAMP:20261207T084133Z
+DTSTART:20261213T000000Z
+DTEND:20261213T020000Z
+SUMMARY:Godfrey
+LOCATION:Miami Improv\, 3450 NW 83rd Ave\, Doral\, FL 33122
+DESCRIPTION:Stand-up comedian Godfrey plays five shows over the weekend in
+  Doral. Two-drink minimum. From $34.90. Details: https://weekendscout.app/
+ e/miami/godfrey-miami-improv/
+URL:https://weekendscout.app/e/miami/godfrey-miami-improv/
 END:VEVENT
 BEGIN:VEVENT
-UID:miami-a-beautiful-noise-arsht-sun-1@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261207T000000Z
-DTEND:20261207T020000Z
-SUMMARY:A Beautiful Noise: The Neil Diamond Musical
-LOCATION:Adrienne Arsht Center\, 1300 Biscayne Blvd\, Miami\, FL 33132
-DESCRIPTION:The Broadway musical about Neil Diamond's life and hits wraps 
- its Miami run in the Ziff Ballet Opera House. Recommended for ages 8 and u
- p. From $52.65. Details: https://weekendscout.app/e/miami/a-beautiful-nois
- e-arsht/
-URL:https://weekendscout.app/e/miami/a-beautiful-noise-arsht/
+UID:miami-godfrey-miami-improv-sat-1@weekendscout.app
+DTSTAMP:20261207T084133Z
+DTSTART:20261213T023000Z
+DTEND:20261213T043000Z
+SUMMARY:Godfrey
+LOCATION:Miami Improv\, 3450 NW 83rd Ave\, Doral\, FL 33122
+DESCRIPTION:Stand-up comedian Godfrey plays five shows over the weekend in
+  Doral. Two-drink minimum. From $34.90. Details: https://weekendscout.app/
+ e/miami/godfrey-miami-improv/
+URL:https://weekendscout.app/e/miami/godfrey-miami-improv/
+END:VEVENT
+BEGIN:VEVENT
+UID:miami-godfrey-miami-improv-sun-0@weekendscout.app
+DTSTAMP:20261207T084133Z
+DTSTART:20261214T000000Z
+DTEND:20261214T020000Z
+SUMMARY:Godfrey
+LOCATION:Miami Improv\, 3450 NW 83rd Ave\, Doral\, FL 33122
+DESCRIPTION:Stand-up comedian Godfrey plays five shows over the weekend in
+  Doral. Two-drink minimum. From $34.90. Details: https://weekendscout.app/
+ e/miami/godfrey-miami-improv/
+URL:https://weekendscout.app/e/miami/godfrey-miami-improv/
+END:VEVENT
+BEGIN:VEVENT
+UID:miami-nws-deneve-brahms-3-sat-0@weekendscout.app
+DTSTAMP:20261207T084133Z
+DTSTART:20261213T003000Z
+DTEND:20261213T023000Z
+SUMMARY:Denève: Brahms 3 (New World Symphony)
+LOCATION:New World Center\, 500 17th St\, Miami Beach\, FL 33139
+DESCRIPTION:Stéphane Denève leads the New World Symphony in Brahms' Thir
+ d Symphony\, with Time for Three playing Kevin Puts' Contact. Check ticket
+  prices. Details: https://weekendscout.app/e/miami/nws-deneve-brahms-3/
+URL:https://weekendscout.app/e/miami/nws-deneve-brahms-3/
+END:VEVENT
+BEGIN:VEVENT
+UID:miami-nws-deneve-brahms-3-sun-0@weekendscout.app
+DTSTAMP:20261207T084133Z
+DTSTART:20261213T190000Z
+DTEND:20261213T210000Z
+SUMMARY:Denève: Brahms 3 (New World Symphony)
+LOCATION:New World Center\, 500 17th St\, Miami Beach\, FL 33139
+DESCRIPTION:Stéphane Denève leads the New World Symphony in Brahms' Thir
+ d Symphony\, with Time for Three playing Kevin Puts' Contact. Check ticket
+  prices. Details: https://weekendscout.app/e/miami/nws-deneve-brahms-3/
+URL:https://weekendscout.app/e/miami/nws-deneve-brahms-3/
+END:VEVENT
+BEGIN:VEVENT
+UID:miami-nws-wallcast-deneve-brahms-3-sat-0@weekendscout.app
+DTSTAMP:20261207T084133Z
+DTSTART:20261213T003000Z
+DTEND:20261213T023000Z
+SUMMARY:WALLCAST Concert: Denève Brahms 3
+LOCATION:SoundScape Park\, 400 17th St\, Miami Beach\, FL 33139
+DESCRIPTION:Saturday's New World Symphony concert is shown live on the New
+  World Center's outdoor projection wall. No ticket needed\; bring a blanke
+ t or lawn chair and a picnic. Free. Details: https://weekendscout.app/e/mi
+ ami/nws-wallcast-deneve-brahms-3/
+URL:https://weekendscout.app/e/miami/nws-wallcast-deneve-brahms-3/
+END:VEVENT
+BEGIN:VEVENT
+UID:miami-miami-beach-holiday-extravaganza-2026-sat-0@weekendscout.app
+DTSTAMP:20261207T084133Z
+DTSTART:20261212T230000Z
+DTEND:20261213T020000Z
+SUMMARY:Miami Beach Holiday Extravaganza
+LOCATION:Lummus Park\, Ocean Dr between 13th St and 14th St\, Miami Beach\
+ , FL 33139
+DESCRIPTION:The city's free holiday night on Ocean Drive\, with two classi
+ cal concerts and drone shows at 7 and 8 p.m. Bring chairs or a blanket. Fr
+ ee. Details: https://weekendscout.app/e/miami/miami-beach-holiday-extravag
+ anza-2026/
+URL:https://weekendscout.app/e/miami/miami-beach-holiday-extravaganza-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:miami-santa-and-friends-lincoln-road-fri-0@weekendscout.app
+DTSTAMP:20261207T084133Z
+DTSTART:20261211T230000Z
+DTEND:20261212T020000Z
+SUMMARY:Celebrate the Holidays with Santa & Friends
+LOCATION:Lincoln Road\, 700 Lincoln Rd\, Miami Beach\, FL 33139
+DESCRIPTION:Santa and Mrs. Claus visit the Euclid Oval on Lincoln Road\, w
+ ith kids' crafts\, a DJ and holiday characters. Crafts are first come\, fi
+ rst served. Free. Details: https://weekendscout.app/e/miami/santa-and-frie
+ nds-lincoln-road/
+URL:https://weekendscout.app/e/miami/santa-and-friends-lincoln-road/
 END:VEVENT
 BEGIN:VEVENT
 UID:miami-zoo-lights-miami-fri-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261204T233000Z
-DTEND:20261205T030000Z
+DTSTAMP:20261207T084133Z
+DTSTART:20261211T233000Z
+DTEND:20261212T030000Z
 SUMMARY:Zoo Lights Miami
 LOCATION:Zoo Miami\, 12400 SW 152nd St\, Miami\, FL 33177
-DESCRIPTION:Zoo Miami's after-dark holiday light walk. It runs on select n
- ights through Dec 30. Check ticket prices. Details: https://weekendscout.a
- pp/e/miami/zoo-lights-miami/
+DESCRIPTION:Zoo Miami's after-dark holiday light walk\, open Friday and Sa
+ turday this weekend. It runs on select nights through Dec 30. Check ticket
+  prices. Details: https://weekendscout.app/e/miami/zoo-lights-miami/
 URL:https://weekendscout.app/e/miami/zoo-lights-miami/
 END:VEVENT
 BEGIN:VEVENT
 UID:miami-zoo-lights-miami-sat-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261205T233000Z
-DTEND:20261206T030000Z
+DTSTAMP:20261207T084133Z
+DTSTART:20261212T233000Z
+DTEND:20261213T030000Z
 SUMMARY:Zoo Lights Miami
 LOCATION:Zoo Miami\, 12400 SW 152nd St\, Miami\, FL 33177
-DESCRIPTION:Zoo Miami's after-dark holiday light walk. It runs on select n
- ights through Dec 30. Check ticket prices. Details: https://weekendscout.a
- pp/e/miami/zoo-lights-miami/
+DESCRIPTION:Zoo Miami's after-dark holiday light walk\, open Friday and Sa
+ turday this weekend. It runs on select nights through Dec 30. Check ticket
+  prices. Details: https://weekendscout.app/e/miami/zoo-lights-miami/
 URL:https://weekendscout.app/e/miami/zoo-lights-miami/
 END:VEVENT
 BEGIN:VEVENT
 UID:miami-luminosa-jungle-island-fri-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261204T223000Z
-DTEND:20261205T033000Z
+DTSTAMP:20261207T084133Z
+DTSTART:20261211T223000Z
+DTEND:20261212T033000Z
 SUMMARY:Luminosa: A Festival of Lights
 LOCATION:Jungle Island\, 1111 Parrot Jungle Trail\, Miami\, FL 33132
 DESCRIPTION:A walking trail of large light installations on Watson Island.
@@ -188,9 +206,9 @@ URL:https://weekendscout.app/e/miami/luminosa-jungle-island/
 END:VEVENT
 BEGIN:VEVENT
 UID:miami-luminosa-jungle-island-sat-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261205T223000Z
-DTEND:20261206T033000Z
+DTSTAMP:20261207T084133Z
+DTSTART:20261212T223000Z
+DTEND:20261213T033000Z
 SUMMARY:Luminosa: A Festival of Lights
 LOCATION:Jungle Island\, 1111 Parrot Jungle Trail\, Miami\, FL 33132
 DESCRIPTION:A walking trail of large light installations on Watson Island.
@@ -200,115 +218,14 @@ URL:https://weekendscout.app/e/miami/luminosa-jungle-island/
 END:VEVENT
 BEGIN:VEVENT
 UID:miami-luminosa-jungle-island-sun-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261206T223000Z
-DTEND:20261207T023000Z
+DTSTAMP:20261207T084133Z
+DTSTART:20261213T223000Z
+DTEND:20261214T023000Z
 SUMMARY:Luminosa: A Festival of Lights
 LOCATION:Jungle Island\, 1111 Parrot Jungle Trail\, Miami\, FL 33132
 DESCRIPTION:A walking trail of large light installations on Watson Island.
   Runs nightly through Jan 10. From $23.90. Details: https://weekendscout.a
  pp/e/miami/luminosa-jungle-island/
 URL:https://weekendscout.app/e/miami/luminosa-jungle-island/
-END:VEVENT
-BEGIN:VEVENT
-UID:miami-willy-chirino-lissette-navidad-sat-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261206T010000Z
-DTEND:20261206T030000Z
-SUMMARY:Willy Chirino & Lissette: Navidad en Familia
-LOCATION:The Fillmore Miami Beach at The Jackie Gleason Theater\, 1700 Was
- hington Ave\, Miami Beach\, FL 33139
-DESCRIPTION:Cuban-American salsa star Willy Chirino and singer Lissette br
- ing their Christmas show to Miami Beach. Check ticket prices. Details: htt
- ps://weekendscout.app/e/miami/willy-chirino-lissette-navidad/
-URL:https://weekendscout.app/e/miami/willy-chirino-lissette-navidad/
-END:VEVENT
-BEGIN:VEVENT
-UID:miami-cliff-cash-miami-improv-sun-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261207T010000Z
-DTEND:20261207T030000Z
-SUMMARY:Cliff Cash
-LOCATION:Miami Improv\, 3450 NW 83rd Ave\, Doral\, FL 33122
-DESCRIPTION:Stand-up comedian Cliff Cash plays one Sunday night show in Do
- ral. Two-drink minimum. From $34.90. Details: https://weekendscout.app/e/m
- iami/cliff-cash-miami-improv/
-URL:https://weekendscout.app/e/miami/cliff-cash-miami-improv/
-END:VEVENT
-BEGIN:VEVENT
-UID:miami-family-style-miami-art-basel-sat-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261205T190000Z
-DTEND:20261205T210000Z
-SUMMARY:Family Style Miami
-LOCATION:Maurice A. Ferré Park\, 1075 Biscayne Blvd\, Miami\, FL 33132
-DESCRIPTION:A waterfront food and streetwear festival during Miami Art Wee
- k\, with restaurant collaborations\, a children's area and music headlined
-  by Ty Dolla $ign. Free general admission must be booked online\; food and
-  drinks cost extra. Free general admission (book on Fever). Details: https
- ://weekendscout.app/e/miami/family-style-miami-art-basel/
-URL:https://weekendscout.app/e/miami/family-style-miami-art-basel/
-END:VEVENT
-BEGIN:VEVENT
-UID:miami-hive-wynwood-art-week-fri-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261204T210000Z
-DTEND:20261205T080000Z
-SUMMARY:Hive: A Cocktail\, Art and Culinary Village
-LOCATION:Wynwood Marketplace\, 2250 NW 2nd Ave\, Miami\, FL 33127
-DESCRIPTION:A free Art Week pop-up village in Wynwood with cocktails\, art
-  and food\, open late all weekend. RSVP online. Free (RSVP on Eventbrite).
-  Details: https://weekendscout.app/e/miami/hive-wynwood-art-week/
-URL:https://weekendscout.app/e/miami/hive-wynwood-art-week/
-END:VEVENT
-BEGIN:VEVENT
-UID:miami-hive-wynwood-art-week-sat-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261205T210000Z
-DTEND:20261206T080000Z
-SUMMARY:Hive: A Cocktail\, Art and Culinary Village
-LOCATION:Wynwood Marketplace\, 2250 NW 2nd Ave\, Miami\, FL 33127
-DESCRIPTION:A free Art Week pop-up village in Wynwood with cocktails\, art
-  and food\, open late all weekend. RSVP online. Free (RSVP on Eventbrite).
-  Details: https://weekendscout.app/e/miami/hive-wynwood-art-week/
-URL:https://weekendscout.app/e/miami/hive-wynwood-art-week/
-END:VEVENT
-BEGIN:VEVENT
-UID:miami-hive-wynwood-art-week-sun-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261206T210000Z
-DTEND:20261207T080000Z
-SUMMARY:Hive: A Cocktail\, Art and Culinary Village
-LOCATION:Wynwood Marketplace\, 2250 NW 2nd Ave\, Miami\, FL 33127
-DESCRIPTION:A free Art Week pop-up village in Wynwood with cocktails\, art
-  and food\, open late all weekend. RSVP online. Free (RSVP on Eventbrite).
-  Details: https://weekendscout.app/e/miami/hive-wynwood-art-week/
-URL:https://weekendscout.app/e/miami/hive-wynwood-art-week/
-END:VEVENT
-BEGIN:VEVENT
-UID:miami-tides-and-tidings-deering-estate-sat-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261205T150000Z
-DTEND:20261205T210000Z
-SUMMARY:Tides & Tidings: Holiday by the Bay
-LOCATION:Deering Estate\, 16701 SW 72nd Ave\, Palmetto Bay\, FL 33157
-DESCRIPTION:A holiday day on the bayfront estate with story time with Sant
- a's elves\, crafts\, lawn games\, a scavenger hunt and a holiday market. S
- anta photos cost extra. $18 adults\, $10 ages 4–14\, under 4 free. Detai
- ls: https://weekendscout.app/e/miami/tides-and-tidings-deering-estate/
-URL:https://weekendscout.app/e/miami/tides-and-tidings-deering-estate/
-END:VEVENT
-BEGIN:VEVENT
-UID:miami-miami-childrens-museum-menorah-lighting-fri-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261204T203000Z
-DTEND:20261204T223000Z
-SUMMARY:Series of Lights: Hanukkah Menorah Lighting
-LOCATION:Miami Children's Museum\, 980 MacArthur Causeway\, Miami\, FL 331
- 32
-DESCRIPTION:The children's museum marks the first night of Hanukkah with a
-  menorah lighting on Friday afternoon. Check admission. Details: https://w
- eekendscout.app/e/miami/miami-childrens-museum-menorah-lighting/
-URL:https://weekendscout.app/e/miami/miami-childrens-museum-menorah-lighting/
 END:VEVENT
 END:VCALENDAR

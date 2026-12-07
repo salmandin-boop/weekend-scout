@@ -8,191 +8,134 @@ X-WR-CALDESC:Hand-checked weekend picks in Minneapolis, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:minneapolis-wild-vs-flyers-sat-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261206T010000Z
-DTEND:20261206T030000Z
-SUMMARY:Minnesota Wild vs. Philadelphia Flyers
+UID:minneapolis-wild-vs-jets-sat-0@weekendscout.app
+DTSTAMP:20261207T084133Z
+DTSTART:20261212T203000Z
+DTEND:20261212T223000Z
+SUMMARY:Minnesota Wild vs. Winnipeg Jets
 LOCATION:Grand Casino Arena\, 199 W Kellogg Blvd\, St. Paul\, MN 55102
-DESCRIPTION:The Wild come home from a California road trip to host the Fly
- ers on Saturday night in downtown St. Paul. Tickets. Details: https://week
- endscout.app/e/minneapolis/wild-vs-flyers/
-URL:https://weekendscout.app/e/minneapolis/wild-vs-flyers/
+DESCRIPTION:The Wild host division rival Winnipeg in a 2:30 pm Saturday ma
+ tinee\, the first game of a seven-game homestand in downtown St. Paul. Tic
+ kets. Details: https://weekendscout.app/e/minneapolis/wild-vs-jets/
+URL:https://weekendscout.app/e/minneapolis/wild-vs-jets/
 END:VEVENT
 BEGIN:VEVENT
-UID:minneapolis-vikings-vs-panthers-sun-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261206T212500Z
-DTEND:20261206T232500Z
-SUMMARY:Vikings vs. Carolina Panthers
-LOCATION:U.S. Bank Stadium\, 401 Chicago Ave\, Minneapolis\, MN 55415
-DESCRIPTION:Week 13 of the NFL season: the Vikings host the Panthers in a 
- 3:25 pm Sunday kickoff\, only Carolina's second visit to U.S. Bank Stadium
- . Tickets. Details: https://weekendscout.app/e/minneapolis/vikings-vs-pant
- hers/
-URL:https://weekendscout.app/e/minneapolis/vikings-vs-panthers/
-END:VEVENT
-BEGIN:VEVENT
-UID:minneapolis-st-olaf-christmas-festival-fri-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261205T020000Z
-DTEND:20261205T040000Z
-SUMMARY:St. Olaf Christmas Festival
-LOCATION:Orchestra Hall\, 1111 Nicollet Mall\, Minneapolis\, MN 55403
-DESCRIPTION:St. Olaf College's choirs and orchestra bring their famous Chr
- istmas Festival to Orchestra Hall for three performances. Saturday evening
-  is also livestreamed. Check ticket prices. Details: https://weekendscout.
- app/e/minneapolis/st-olaf-christmas-festival/
-URL:https://weekendscout.app/e/minneapolis/st-olaf-christmas-festival/
-END:VEVENT
-BEGIN:VEVENT
-UID:minneapolis-st-olaf-christmas-festival-sat-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261205T200000Z
-DTEND:20261205T220000Z
-SUMMARY:St. Olaf Christmas Festival
-LOCATION:Orchestra Hall\, 1111 Nicollet Mall\, Minneapolis\, MN 55403
-DESCRIPTION:St. Olaf College's choirs and orchestra bring their famous Chr
- istmas Festival to Orchestra Hall for three performances. Saturday evening
-  is also livestreamed. Check ticket prices. Details: https://weekendscout.
- app/e/minneapolis/st-olaf-christmas-festival/
-URL:https://weekendscout.app/e/minneapolis/st-olaf-christmas-festival/
-END:VEVENT
-BEGIN:VEVENT
-UID:minneapolis-st-olaf-christmas-festival-sat-1@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261206T013000Z
-DTEND:20261206T033000Z
-SUMMARY:St. Olaf Christmas Festival
-LOCATION:Orchestra Hall\, 1111 Nicollet Mall\, Minneapolis\, MN 55403
-DESCRIPTION:St. Olaf College's choirs and orchestra bring their famous Chr
- istmas Festival to Orchestra Hall for three performances. Saturday evening
-  is also livestreamed. Check ticket prices. Details: https://weekendscout.
- app/e/minneapolis/st-olaf-christmas-festival/
-URL:https://weekendscout.app/e/minneapolis/st-olaf-christmas-festival/
-END:VEVENT
-BEGIN:VEVENT
-UID:minneapolis-acme-bengt-washburn-fri-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261205T010000Z
-DTEND:20261205T030000Z
-SUMMARY:Bengt Washburn
+UID:minneapolis-acme-michael-palascak-fri-0@weekendscout.app
+DTSTAMP:20261207T084133Z
+DTSTART:20261212T010000Z
+DTEND:20261212T030000Z
+SUMMARY:Michael Palascak
 LOCATION:Acme Comedy Company\, 708 N 1st St\, Minneapolis\, MN 55401
-DESCRIPTION:Clean\, deadpan stand-up from Bengt Washburn at the North Loop
- 's long-running comedy club\, with two shows each night. Check ticket pric
- es. Details: https://weekendscout.app/e/minneapolis/acme-bengt-washburn/
-URL:https://weekendscout.app/e/minneapolis/acme-bengt-washburn/
+DESCRIPTION:Stand-up from Michael Palascak at the North Loop's long-runnin
+ g comedy club\, with two shows on Friday and Saturday nights. Check ticket
+  prices. Details: https://weekendscout.app/e/minneapolis/acme-michael-pala
+ scak/
+URL:https://weekendscout.app/e/minneapolis/acme-michael-palascak/
 END:VEVENT
 BEGIN:VEVENT
-UID:minneapolis-acme-bengt-washburn-fri-1@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261205T033000Z
-DTEND:20261205T053000Z
-SUMMARY:Bengt Washburn
+UID:minneapolis-acme-michael-palascak-fri-1@weekendscout.app
+DTSTAMP:20261207T084133Z
+DTSTART:20261212T033000Z
+DTEND:20261212T053000Z
+SUMMARY:Michael Palascak
 LOCATION:Acme Comedy Company\, 708 N 1st St\, Minneapolis\, MN 55401
-DESCRIPTION:Clean\, deadpan stand-up from Bengt Washburn at the North Loop
- 's long-running comedy club\, with two shows each night. Check ticket pric
- es. Details: https://weekendscout.app/e/minneapolis/acme-bengt-washburn/
-URL:https://weekendscout.app/e/minneapolis/acme-bengt-washburn/
+DESCRIPTION:Stand-up from Michael Palascak at the North Loop's long-runnin
+ g comedy club\, with two shows on Friday and Saturday nights. Check ticket
+  prices. Details: https://weekendscout.app/e/minneapolis/acme-michael-pala
+ scak/
+URL:https://weekendscout.app/e/minneapolis/acme-michael-palascak/
 END:VEVENT
 BEGIN:VEVENT
-UID:minneapolis-acme-bengt-washburn-sat-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261206T010000Z
-DTEND:20261206T030000Z
-SUMMARY:Bengt Washburn
+UID:minneapolis-acme-michael-palascak-sat-0@weekendscout.app
+DTSTAMP:20261207T084133Z
+DTSTART:20261213T010000Z
+DTEND:20261213T030000Z
+SUMMARY:Michael Palascak
 LOCATION:Acme Comedy Company\, 708 N 1st St\, Minneapolis\, MN 55401
-DESCRIPTION:Clean\, deadpan stand-up from Bengt Washburn at the North Loop
- 's long-running comedy club\, with two shows each night. Check ticket pric
- es. Details: https://weekendscout.app/e/minneapolis/acme-bengt-washburn/
-URL:https://weekendscout.app/e/minneapolis/acme-bengt-washburn/
+DESCRIPTION:Stand-up from Michael Palascak at the North Loop's long-runnin
+ g comedy club\, with two shows on Friday and Saturday nights. Check ticket
+  prices. Details: https://weekendscout.app/e/minneapolis/acme-michael-pala
+ scak/
+URL:https://weekendscout.app/e/minneapolis/acme-michael-palascak/
 END:VEVENT
 BEGIN:VEVENT
-UID:minneapolis-acme-bengt-washburn-sat-1@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261206T033000Z
-DTEND:20261206T053000Z
-SUMMARY:Bengt Washburn
+UID:minneapolis-acme-michael-palascak-sat-1@weekendscout.app
+DTSTAMP:20261207T084133Z
+DTSTART:20261213T033000Z
+DTEND:20261213T053000Z
+SUMMARY:Michael Palascak
 LOCATION:Acme Comedy Company\, 708 N 1st St\, Minneapolis\, MN 55401
-DESCRIPTION:Clean\, deadpan stand-up from Bengt Washburn at the North Loop
- 's long-running comedy club\, with two shows each night. Check ticket pric
- es. Details: https://weekendscout.app/e/minneapolis/acme-bengt-washburn/
-URL:https://weekendscout.app/e/minneapolis/acme-bengt-washburn/
-END:VEVENT
-BEGIN:VEVENT
-UID:minneapolis-guthrie-christmas-carol-sun-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261206T190000Z
-DTEND:20261206T210000Z
-SUMMARY:A Christmas Carol
-LOCATION:Guthrie Theater\, 818 S 2nd St\, Minneapolis\, MN 55415
-DESCRIPTION:The Guthrie's beloved holiday staging of the Dickens classic\,
-  recommended for ages 8 and up. Sunday's 1 pm show is open-captioned\; che
- ck the calendar for other performances this weekend. $36–$161. Details: 
- https://weekendscout.app/e/minneapolis/guthrie-christmas-carol/
-URL:https://weekendscout.app/e/minneapolis/guthrie-christmas-carol/
+DESCRIPTION:Stand-up from Michael Palascak at the North Loop's long-runnin
+ g comedy club\, with two shows on Friday and Saturday nights. Check ticket
+  prices. Details: https://weekendscout.app/e/minneapolis/acme-michael-pala
+ scak/
+URL:https://weekendscout.app/e/minneapolis/acme-michael-palascak/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-ctc-grinch-fri-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261205T010000Z
-DTEND:20261205T030000Z
+DTSTAMP:20261207T084133Z
+DTSTART:20261212T010000Z
+DTEND:20261212T030000Z
 SUMMARY:Dr. Seuss's How the Grinch Stole Christmas
 LOCATION:Children's Theatre Company\, 2400 3rd Ave S\, Minneapolis\, MN 55
  404
 DESCRIPTION:Children's Theatre Company's musical take on the Seuss story\,
-  about 1 hour 50 minutes with intermission. Seats are limited and Saturday
- 's 2 pm show is sold out. From $80. Details: https://weekendscout.app/e/mi
- nneapolis/ctc-grinch/
+  about 1 hour 50 minutes with intermission. Seats are limited\; Saturday's
+  11 am show is ASL-interpreted and audio-described\, and Saturday's 2 pm s
+ how is sold out. $25–$130. Details: https://weekendscout.app/e/minneapol
+ is/ctc-grinch/
 URL:https://weekendscout.app/e/minneapolis/ctc-grinch/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-ctc-grinch-sat-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261205T170000Z
-DTEND:20261205T190000Z
+DTSTAMP:20261207T084133Z
+DTSTART:20261212T170000Z
+DTEND:20261212T190000Z
 SUMMARY:Dr. Seuss's How the Grinch Stole Christmas
 LOCATION:Children's Theatre Company\, 2400 3rd Ave S\, Minneapolis\, MN 55
  404
 DESCRIPTION:Children's Theatre Company's musical take on the Seuss story\,
-  about 1 hour 50 minutes with intermission. Seats are limited and Saturday
- 's 2 pm show is sold out. From $80. Details: https://weekendscout.app/e/mi
- nneapolis/ctc-grinch/
+  about 1 hour 50 minutes with intermission. Seats are limited\; Saturday's
+  11 am show is ASL-interpreted and audio-described\, and Saturday's 2 pm s
+ how is sold out. $25–$130. Details: https://weekendscout.app/e/minneapol
+ is/ctc-grinch/
 URL:https://weekendscout.app/e/minneapolis/ctc-grinch/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-ctc-grinch-sun-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261206T170000Z
-DTEND:20261206T190000Z
+DTSTAMP:20261207T084133Z
+DTSTART:20261213T200000Z
+DTEND:20261213T220000Z
 SUMMARY:Dr. Seuss's How the Grinch Stole Christmas
 LOCATION:Children's Theatre Company\, 2400 3rd Ave S\, Minneapolis\, MN 55
  404
 DESCRIPTION:Children's Theatre Company's musical take on the Seuss story\,
-  about 1 hour 50 minutes with intermission. Seats are limited and Saturday
- 's 2 pm show is sold out. From $80. Details: https://weekendscout.app/e/mi
- nneapolis/ctc-grinch/
+  about 1 hour 50 minutes with intermission. Seats are limited\; Saturday's
+  11 am show is ASL-interpreted and audio-described\, and Saturday's 2 pm s
+ how is sold out. $25–$130. Details: https://weekendscout.app/e/minneapol
+ is/ctc-grinch/
 URL:https://weekendscout.app/e/minneapolis/ctc-grinch/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-ctc-grinch-sun-1@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261206T200000Z
-DTEND:20261206T220000Z
+DTSTAMP:20261207T084133Z
+DTSTART:20261213T230000Z
+DTEND:20261214T010000Z
 SUMMARY:Dr. Seuss's How the Grinch Stole Christmas
 LOCATION:Children's Theatre Company\, 2400 3rd Ave S\, Minneapolis\, MN 55
  404
 DESCRIPTION:Children's Theatre Company's musical take on the Seuss story\,
-  about 1 hour 50 minutes with intermission. Seats are limited and Saturday
- 's 2 pm show is sold out. From $80. Details: https://weekendscout.app/e/mi
- nneapolis/ctc-grinch/
+  about 1 hour 50 minutes with intermission. Seats are limited\; Saturday's
+  11 am show is ASL-interpreted and audio-described\, and Saturday's 2 pm s
+ how is sold out. $25–$130. Details: https://weekendscout.app/e/minneapol
+ is/ctc-grinch/
 URL:https://weekendscout.app/e/minneapolis/ctc-grinch/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-european-christmas-market-fri-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261204T210000Z
-DTEND:20261205T030000Z
+DTSTAMP:20261207T084133Z
+DTSTART:20261211T210000Z
+DTEND:20261212T030000Z
 SUMMARY:European Christmas Market
 LOCATION:Union Depot East Plaza\, 240 E Kellogg Blvd\, St. Paul\, MN 55101
 DESCRIPTION:An outdoor holiday market at Union Depot with European treats\
@@ -203,9 +146,9 @@ URL:https://weekendscout.app/e/minneapolis/european-christmas-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-european-christmas-market-sat-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261205T170000Z
-DTEND:20261206T030000Z
+DTSTAMP:20261207T084133Z
+DTSTART:20261212T170000Z
+DTEND:20261213T030000Z
 SUMMARY:European Christmas Market
 LOCATION:Union Depot East Plaza\, 240 E Kellogg Blvd\, St. Paul\, MN 55101
 DESCRIPTION:An outdoor holiday market at Union Depot with European treats\
@@ -216,9 +159,9 @@ URL:https://weekendscout.app/e/minneapolis/european-christmas-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-european-christmas-market-sun-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261206T170000Z
-DTEND:20261207T000000Z
+DTSTAMP:20261207T084133Z
+DTSTART:20261213T170000Z
+DTEND:20261214T000000Z
 SUMMARY:European Christmas Market
 LOCATION:Union Depot East Plaza\, 240 E Kellogg Blvd\, St. Paul\, MN 55101
 DESCRIPTION:An outdoor holiday market at Union Depot with European treats\
@@ -229,9 +172,9 @@ URL:https://weekendscout.app/e/minneapolis/european-christmas-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-minneapolis-christkindl-market-fri-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261204T220000Z
-DTEND:20261205T030000Z
+DTSTAMP:20261207T084133Z
+DTSTART:20261211T220000Z
+DTEND:20261212T030000Z
 SUMMARY:Minneapolis Christkindl Market
 LOCATION:North Loop Green\, 350 N 5th St\, Minneapolis\, MN 55401
 DESCRIPTION:A German-inspired outdoor holiday market in the North Loop\, o
@@ -241,9 +184,9 @@ URL:https://weekendscout.app/e/minneapolis/minneapolis-christkindl-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-minneapolis-christkindl-market-sat-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261205T170000Z
-DTEND:20261206T030000Z
+DTSTAMP:20261207T084133Z
+DTSTART:20261212T170000Z
+DTEND:20261213T030000Z
 SUMMARY:Minneapolis Christkindl Market
 LOCATION:North Loop Green\, 350 N 5th St\, Minneapolis\, MN 55401
 DESCRIPTION:A German-inspired outdoor holiday market in the North Loop\, o
@@ -253,9 +196,9 @@ URL:https://weekendscout.app/e/minneapolis/minneapolis-christkindl-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-minneapolis-christkindl-market-sun-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261206T170000Z
-DTEND:20261207T010000Z
+DTSTAMP:20261207T084133Z
+DTSTART:20261213T170000Z
+DTEND:20261214T010000Z
 SUMMARY:Minneapolis Christkindl Market
 LOCATION:North Loop Green\, 350 N 5th St\, Minneapolis\, MN 55401
 DESCRIPTION:A German-inspired outdoor holiday market in the North Loop\, o
@@ -264,87 +207,10 @@ DESCRIPTION:A German-inspired outdoor holiday market in the North Loop\, o
 URL:https://weekendscout.app/e/minneapolis/minneapolis-christkindl-market/
 END:VEVENT
 BEGIN:VEVENT
-UID:minneapolis-union-depot-tree-lighting-sat-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261205T220000Z
-DTEND:20261206T023000Z
-SUMMARY:Holiday Tree Lighting & Movie Night
-LOCATION:Union Depot\, 240 E Kellogg Blvd\, St. Paul\, MN 55101
-DESCRIPTION:Union Depot's holiday kickoff starts at 4 pm with the Winter C
- arnival 2027 button reveal and The Mistletones\, then the tree lighting on
-  the North Plaza at 6 pm and a screening of The Polar Express. Free. Detai
- ls: https://weekendscout.app/e/minneapolis/union-depot-tree-lighting/
-URL:https://weekendscout.app/e/minneapolis/union-depot-tree-lighting/
-END:VEVENT
-BEGIN:VEVENT
-UID:minneapolis-gai-christmas-in-germany-sat-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261205T160000Z
-DTEND:20261205T220000Z
-SUMMARY:Christmas in Germany
-LOCATION:Germanic-American Institute\, 301 Summit Ave\, Saint Paul\, MN 55
- 102
-DESCRIPTION:A German holiday market and festival at the GAI Haus on Summit
-  Avenue\, with timed entry in two-hour windows. St. Nikolaus leads storyti
- mes on Sunday. $10 adults\, $5 ages 4–17\, 3 and under free. Details: ht
- tps://weekendscout.app/e/minneapolis/gai-christmas-in-germany/
-URL:https://weekendscout.app/e/minneapolis/gai-christmas-in-germany/
-END:VEVENT
-BEGIN:VEVENT
-UID:minneapolis-gai-christmas-in-germany-sun-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261206T160000Z
-DTEND:20261206T220000Z
-SUMMARY:Christmas in Germany
-LOCATION:Germanic-American Institute\, 301 Summit Ave\, Saint Paul\, MN 55
- 102
-DESCRIPTION:A German holiday market and festival at the GAI Haus on Summit
-  Avenue\, with timed entry in two-hour windows. St. Nikolaus leads storyti
- mes on Sunday. $10 adults\, $5 ages 4–17\, 3 and under free. Details: ht
- tps://weekendscout.app/e/minneapolis/gai-christmas-in-germany/
-URL:https://weekendscout.app/e/minneapolis/gai-christmas-in-germany/
-END:VEVENT
-BEGIN:VEVENT
-UID:minneapolis-norway-house-gingerbread-wonderland-fri-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261204T160000Z
-DTEND:20261204T230000Z
-SUMMARY:Gingerbread Wonderland
-LOCATION:Norway House\, 913 E Franklin Ave\, Minneapolis\, MN 55404
-DESCRIPTION:Norway House's yearly village of community-built gingerbread h
- ouses\, on view through January 7. Tickets. Details: https://weekendscout.
- app/e/minneapolis/norway-house-gingerbread-wonderland/
-URL:https://weekendscout.app/e/minneapolis/norway-house-gingerbread-wonderland/
-END:VEVENT
-BEGIN:VEVENT
-UID:minneapolis-norway-house-gingerbread-wonderland-sat-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261205T160000Z
-DTEND:20261205T230000Z
-SUMMARY:Gingerbread Wonderland
-LOCATION:Norway House\, 913 E Franklin Ave\, Minneapolis\, MN 55404
-DESCRIPTION:Norway House's yearly village of community-built gingerbread h
- ouses\, on view through January 7. Tickets. Details: https://weekendscout.
- app/e/minneapolis/norway-house-gingerbread-wonderland/
-URL:https://weekendscout.app/e/minneapolis/norway-house-gingerbread-wonderland/
-END:VEVENT
-BEGIN:VEVENT
-UID:minneapolis-norway-house-gingerbread-wonderland-sun-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261206T180000Z
-DTEND:20261206T230000Z
-SUMMARY:Gingerbread Wonderland
-LOCATION:Norway House\, 913 E Franklin Ave\, Minneapolis\, MN 55404
-DESCRIPTION:Norway House's yearly village of community-built gingerbread h
- ouses\, on view through January 7. Tickets. Details: https://weekendscout.
- app/e/minneapolis/norway-house-gingerbread-wonderland/
-URL:https://weekendscout.app/e/minneapolis/norway-house-gingerbread-wonderland/
-END:VEVENT
-BEGIN:VEVENT
 UID:minneapolis-arboretum-northern-lights-fri-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261204T223000Z
-DTEND:20261205T033000Z
+DTSTAMP:20261207T084133Z
+DTSTART:20261211T223000Z
+DTEND:20261212T033000Z
 SUMMARY:Northern Lights at the Arboretum
 LOCATION:Minnesota Landscape Arboretum\, 3675 Arboretum Dr\, Chaska\, MN 5
  5318
@@ -357,9 +223,9 @@ URL:https://weekendscout.app/e/minneapolis/arboretum-northern-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-arboretum-northern-lights-sat-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261205T223000Z
-DTEND:20261206T033000Z
+DTSTAMP:20261207T084133Z
+DTSTART:20261212T223000Z
+DTEND:20261213T033000Z
 SUMMARY:Northern Lights at the Arboretum
 LOCATION:Minnesota Landscape Arboretum\, 3675 Arboretum Dr\, Chaska\, MN 5
  5318
@@ -372,9 +238,9 @@ URL:https://weekendscout.app/e/minneapolis/arboretum-northern-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-arboretum-northern-lights-sun-0@weekendscout.app
-DTSTAMP:20261203T071917Z
-DTSTART:20261206T223000Z
-DTEND:20261207T033000Z
+DTSTAMP:20261207T084133Z
+DTSTART:20261213T223000Z
+DTEND:20261214T033000Z
 SUMMARY:Northern Lights at the Arboretum
 LOCATION:Minnesota Landscape Arboretum\, 3675 Arboretum Dr\, Chaska\, MN 5
  5318
@@ -384,5 +250,41 @@ DESCRIPTION:A self-guided\, roughly 3/4-mile evening walk through light di
  ee. Details: https://weekendscout.app/e/minneapolis/arboretum-northern-lig
  hts/
 URL:https://weekendscout.app/e/minneapolis/arboretum-northern-lights/
+END:VEVENT
+BEGIN:VEVENT
+UID:minneapolis-norway-house-gingerbread-wonderland-fri-0@weekendscout.app
+DTSTAMP:20261207T084133Z
+DTSTART:20261211T160000Z
+DTEND:20261211T230000Z
+SUMMARY:Gingerbread Wonderland
+LOCATION:Norway House\, 913 E Franklin Ave\, Minneapolis\, MN 55404
+DESCRIPTION:Norway House's yearly village of community-built gingerbread h
+ ouses\, on view through January 7. Tickets. Details: https://weekendscout.
+ app/e/minneapolis/norway-house-gingerbread-wonderland/
+URL:https://weekendscout.app/e/minneapolis/norway-house-gingerbread-wonderland/
+END:VEVENT
+BEGIN:VEVENT
+UID:minneapolis-norway-house-gingerbread-wonderland-sat-0@weekendscout.app
+DTSTAMP:20261207T084133Z
+DTSTART:20261212T160000Z
+DTEND:20261212T230000Z
+SUMMARY:Gingerbread Wonderland
+LOCATION:Norway House\, 913 E Franklin Ave\, Minneapolis\, MN 55404
+DESCRIPTION:Norway House's yearly village of community-built gingerbread h
+ ouses\, on view through January 7. Tickets. Details: https://weekendscout.
+ app/e/minneapolis/norway-house-gingerbread-wonderland/
+URL:https://weekendscout.app/e/minneapolis/norway-house-gingerbread-wonderland/
+END:VEVENT
+BEGIN:VEVENT
+UID:minneapolis-norway-house-gingerbread-wonderland-sun-0@weekendscout.app
+DTSTAMP:20261207T084133Z
+DTSTART:20261213T180000Z
+DTEND:20261213T230000Z
+SUMMARY:Gingerbread Wonderland
+LOCATION:Norway House\, 913 E Franklin Ave\, Minneapolis\, MN 55404
+DESCRIPTION:Norway House's yearly village of community-built gingerbread h
+ ouses\, on view through January 7. Tickets. Details: https://weekendscout.
+ app/e/minneapolis/norway-house-gingerbread-wonderland/
+URL:https://weekendscout.app/e/minneapolis/norway-house-gingerbread-wonderland/
 END:VEVENT
 END:VCALENDAR
