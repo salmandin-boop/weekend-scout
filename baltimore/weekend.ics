@@ -9,54 +9,54 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:baltimore-christmas-village-in-baltimore-fri-0@weekendscout.app
-DTSTAMP:20261207T084133Z
-DTSTART:20261204T170000Z
-DTEND:20261205T020000Z
+DTSTAMP:20261207T085844Z
+DTSTART:20261211T170000Z
+DTEND:20261212T020000Z
 SUMMARY:Christmas Village in Baltimore
 LOCATION:West Shore Park\, Inner Harbor\, 501 Light St\, Baltimore\, MD 21
  230
 DESCRIPTION:German-style holiday market at the Inner Harbor with food\, Gl
  ühwein and gift vendors in an outdoor market and a heated tent. The outdo
  or market is always free\; on select weekend days adults 18+ need a $5 sea
- son pass for the tent. Free. Details: https://weekendscout.app/e/baltimore
- /christmas-village-in-baltimore/
+ son pass for the tent. Runs through Dec 27. Free. Details: https://weekend
+ scout.app/e/baltimore/christmas-village-in-baltimore/
 URL:https://weekendscout.app/e/baltimore/christmas-village-in-baltimore/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-christmas-village-in-baltimore-sat-0@weekendscout.app
-DTSTAMP:20261207T084133Z
-DTSTART:20261205T170000Z
-DTEND:20261206T020000Z
+DTSTAMP:20261207T085844Z
+DTSTART:20261212T170000Z
+DTEND:20261213T020000Z
 SUMMARY:Christmas Village in Baltimore
 LOCATION:West Shore Park\, Inner Harbor\, 501 Light St\, Baltimore\, MD 21
  230
 DESCRIPTION:German-style holiday market at the Inner Harbor with food\, Gl
  ühwein and gift vendors in an outdoor market and a heated tent. The outdo
  or market is always free\; on select weekend days adults 18+ need a $5 sea
- son pass for the tent. Free. Details: https://weekendscout.app/e/baltimore
- /christmas-village-in-baltimore/
+ son pass for the tent. Runs through Dec 27. Free. Details: https://weekend
+ scout.app/e/baltimore/christmas-village-in-baltimore/
 URL:https://weekendscout.app/e/baltimore/christmas-village-in-baltimore/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-christmas-village-in-baltimore-sun-0@weekendscout.app
-DTSTAMP:20261207T084133Z
-DTSTART:20261206T170000Z
-DTEND:20261207T010000Z
+DTSTAMP:20261207T085844Z
+DTSTART:20261213T170000Z
+DTEND:20261214T010000Z
 SUMMARY:Christmas Village in Baltimore
 LOCATION:West Shore Park\, Inner Harbor\, 501 Light St\, Baltimore\, MD 21
  230
 DESCRIPTION:German-style holiday market at the Inner Harbor with food\, Gl
  ühwein and gift vendors in an outdoor market and a heated tent. The outdo
  or market is always free\; on select weekend days adults 18+ need a $5 sea
- son pass for the tent. Free. Details: https://weekendscout.app/e/baltimore
- /christmas-village-in-baltimore/
+ son pass for the tent. Runs through Dec 27. Free. Details: https://weekend
+ scout.app/e/baltimore/christmas-village-in-baltimore/
 URL:https://weekendscout.app/e/baltimore/christmas-village-in-baltimore/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-miracle-on-34th-street-fri-0@weekendscout.app
-DTSTAMP:20261207T084133Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
+DTSTAMP:20261207T085844Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
 TRANSP:TRANSPARENT
 SUMMARY:Miracle on 34th Street
 LOCATION:700 block of W. 34th Street\, Hampden\, 726 W 34th St\, Baltimore
@@ -69,9 +69,9 @@ URL:https://weekendscout.app/e/baltimore/miracle-on-34th-street/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-miracle-on-34th-street-sat-0@weekendscout.app
-DTSTAMP:20261207T084133Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
+DTSTAMP:20261207T085844Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
 SUMMARY:Miracle on 34th Street
 LOCATION:700 block of W. 34th Street\, Hampden\, 726 W 34th St\, Baltimore
@@ -84,9 +84,9 @@ URL:https://weekendscout.app/e/baltimore/miracle-on-34th-street/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-miracle-on-34th-street-sun-0@weekendscout.app
-DTSTAMP:20261207T084133Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
+DTSTAMP:20261207T085844Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT
 SUMMARY:Miracle on 34th Street
 LOCATION:700 block of W. 34th Street\, Hampden\, 726 W 34th St\, Baltimore
@@ -99,9 +99,9 @@ URL:https://weekendscout.app/e/baltimore/miracle-on-34th-street/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-chesapeake-shakespeare-christmas-carol-fri-0@weekendscout.app
-DTSTAMP:20261207T084133Z
-DTSTART:20261205T010000Z
-DTEND:20261205T030000Z
+DTSTAMP:20261207T085844Z
+DTSTART:20261212T010000Z
+DTEND:20261212T030000Z
 SUMMARY:A Christmas Carol
 LOCATION:Chesapeake Shakespeare Company\, 7 S Calvert St\, Baltimore\, MD 
  21202
@@ -113,9 +113,9 @@ URL:https://weekendscout.app/e/baltimore/chesapeake-shakespeare-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-chesapeake-shakespeare-christmas-carol-sat-0@weekendscout.app
-DTSTAMP:20261207T084133Z
-DTSTART:20261205T190000Z
-DTEND:20261205T210000Z
+DTSTAMP:20261207T085844Z
+DTSTART:20261212T190000Z
+DTEND:20261212T210000Z
 SUMMARY:A Christmas Carol
 LOCATION:Chesapeake Shakespeare Company\, 7 S Calvert St\, Baltimore\, MD 
  21202
@@ -127,9 +127,9 @@ URL:https://weekendscout.app/e/baltimore/chesapeake-shakespeare-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-chesapeake-shakespeare-christmas-carol-sun-0@weekendscout.app
-DTSTAMP:20261207T084133Z
-DTSTART:20261206T190000Z
-DTEND:20261206T210000Z
+DTSTAMP:20261207T085844Z
+DTSTART:20261213T190000Z
+DTEND:20261213T210000Z
 SUMMARY:A Christmas Carol
 LOCATION:Chesapeake Shakespeare Company\, 7 S Calvert St\, Baltimore\, MD 
  21202
@@ -141,250 +141,196 @@ URL:https://weekendscout.app/e/baltimore/chesapeake-shakespeare-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-charmz-the-other-reindeer-fri-0@weekendscout.app
-DTSTAMP:20261207T084133Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
+DTSTAMP:20261207T085844Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
 TRANSP:TRANSPARENT
 SUMMARY:CHARMZ: The Other Reindeer
 LOCATION:Baltimore Center Stage\, 700 N Calvert St\, Baltimore\, MD 21202
 DESCRIPTION:A new holiday musical set in a Motown-inspired North Pole\, ab
- out a reindeer who wants to shine as brightly as Rudolph. Each performance
-  this weekend has a local special guest\; Saturday has a matinee and an ev
- ening show. $30–$90. Details: https://weekendscout.app/e/baltimore/charm
- z-the-other-reindeer/
+ out a reindeer who wants to shine as brightly as Rudolph. This weekend's l
+ ocal special guests are Otis Rolley (Friday)\, Calvin Young (Saturday even
+ ing) and Maurette Brown Clark (Sunday). $30–$90. Details: https://weeken
+ dscout.app/e/baltimore/charmz-the-other-reindeer/
 URL:https://weekendscout.app/e/baltimore/charmz-the-other-reindeer/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-charmz-the-other-reindeer-sat-0@weekendscout.app
-DTSTAMP:20261207T084133Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
+DTSTAMP:20261207T085844Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
 SUMMARY:CHARMZ: The Other Reindeer
 LOCATION:Baltimore Center Stage\, 700 N Calvert St\, Baltimore\, MD 21202
 DESCRIPTION:A new holiday musical set in a Motown-inspired North Pole\, ab
- out a reindeer who wants to shine as brightly as Rudolph. Each performance
-  this weekend has a local special guest\; Saturday has a matinee and an ev
- ening show. $30–$90. Details: https://weekendscout.app/e/baltimore/charm
- z-the-other-reindeer/
-URL:https://weekendscout.app/e/baltimore/charmz-the-other-reindeer/
-END:VEVENT
-BEGIN:VEVENT
-UID:baltimore-charmz-the-other-reindeer-sat-1@weekendscout.app
-DTSTAMP:20261207T084133Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-TRANSP:TRANSPARENT
-SUMMARY:CHARMZ: The Other Reindeer
-LOCATION:Baltimore Center Stage\, 700 N Calvert St\, Baltimore\, MD 21202
-DESCRIPTION:A new holiday musical set in a Motown-inspired North Pole\, ab
- out a reindeer who wants to shine as brightly as Rudolph. Each performance
-  this weekend has a local special guest\; Saturday has a matinee and an ev
- ening show. $30–$90. Details: https://weekendscout.app/e/baltimore/charm
- z-the-other-reindeer/
+ out a reindeer who wants to shine as brightly as Rudolph. This weekend's l
+ ocal special guests are Otis Rolley (Friday)\, Calvin Young (Saturday even
+ ing) and Maurette Brown Clark (Sunday). $30–$90. Details: https://weeken
+ dscout.app/e/baltimore/charmz-the-other-reindeer/
 URL:https://weekendscout.app/e/baltimore/charmz-the-other-reindeer/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-charmz-the-other-reindeer-sun-0@weekendscout.app
-DTSTAMP:20261207T084133Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
+DTSTAMP:20261207T085844Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT
 SUMMARY:CHARMZ: The Other Reindeer
 LOCATION:Baltimore Center Stage\, 700 N Calvert St\, Baltimore\, MD 21202
 DESCRIPTION:A new holiday musical set in a Motown-inspired North Pole\, ab
- out a reindeer who wants to shine as brightly as Rudolph. Each performance
-  this weekend has a local special guest\; Saturday has a matinee and an ev
- ening show. $30–$90. Details: https://weekendscout.app/e/baltimore/charm
- z-the-other-reindeer/
+ out a reindeer who wants to shine as brightly as Rudolph. This weekend's l
+ ocal special guests are Otis Rolley (Friday)\, Calvin Young (Saturday even
+ ing) and Maurette Brown Clark (Sunday). $30–$90. Details: https://weeken
+ dscout.app/e/baltimore/charmz-the-other-reindeer/
 URL:https://weekendscout.app/e/baltimore/charmz-the-other-reindeer/
 END:VEVENT
 BEGIN:VEVENT
-UID:baltimore-bso-home-alone-in-concert-fri-0@weekendscout.app
-DTSTAMP:20261207T084133Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-TRANSP:TRANSPARENT
-SUMMARY:BSO: Home Alone in Concert
+UID:baltimore-bso-cirque-nutcracker-sat-0@weekendscout.app
+DTSTAMP:20261207T085844Z
+DTSTART:20261212T183000Z
+DTEND:20261212T203000Z
+SUMMARY:BSO: Cirque Nutcracker
 LOCATION:Joseph Meyerhoff Symphony Hall\, 1212 Cathedral St\, Baltimore\, 
  MD 21201
-DESCRIPTION:The Baltimore Symphony Orchestra plays John Williams' score li
- ve while Home Alone is shown on the big screen. Check ticket prices. Detai
- ls: https://weekendscout.app/e/baltimore/bso-home-alone-in-concert/
-URL:https://weekendscout.app/e/baltimore/bso-home-alone-in-concert/
+DESCRIPTION:The Baltimore Symphony Orchestra plays Tchaikovsky's The Nutcr
+ acker\, conducted by Jiannan Cheng\, while Troupe Vertigo performs acrobat
+ ics on stage. Two shows Saturday at the Meyerhoff. Check ticket prices. De
+ tails: https://weekendscout.app/e/baltimore/bso-cirque-nutcracker/
+URL:https://weekendscout.app/e/baltimore/bso-cirque-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
-UID:baltimore-bso-home-alone-in-concert-sat-0@weekendscout.app
-DTSTAMP:20261207T084133Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-TRANSP:TRANSPARENT
-SUMMARY:BSO: Home Alone in Concert
+UID:baltimore-bso-cirque-nutcracker-sat-1@weekendscout.app
+DTSTAMP:20261207T085844Z
+DTSTART:20261213T003000Z
+DTEND:20261213T023000Z
+SUMMARY:BSO: Cirque Nutcracker
 LOCATION:Joseph Meyerhoff Symphony Hall\, 1212 Cathedral St\, Baltimore\, 
  MD 21201
-DESCRIPTION:The Baltimore Symphony Orchestra plays John Williams' score li
- ve while Home Alone is shown on the big screen. Check ticket prices. Detai
- ls: https://weekendscout.app/e/baltimore/bso-home-alone-in-concert/
-URL:https://weekendscout.app/e/baltimore/bso-home-alone-in-concert/
+DESCRIPTION:The Baltimore Symphony Orchestra plays Tchaikovsky's The Nutcr
+ acker\, conducted by Jiannan Cheng\, while Troupe Vertigo performs acrobat
+ ics on stage. Two shows Saturday at the Meyerhoff. Check ticket prices. De
+ tails: https://weekendscout.app/e/baltimore/bso-cirque-nutcracker/
+URL:https://weekendscout.app/e/baltimore/bso-cirque-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
-UID:baltimore-bso-home-alone-in-concert-sun-0@weekendscout.app
-DTSTAMP:20261207T084133Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-TRANSP:TRANSPARENT
-SUMMARY:BSO: Home Alone in Concert
-LOCATION:Joseph Meyerhoff Symphony Hall\, 1212 Cathedral St\, Baltimore\, 
- MD 21201
-DESCRIPTION:The Baltimore Symphony Orchestra plays John Williams' score li
- ve while Home Alone is shown on the big screen. Check ticket prices. Detai
- ls: https://weekendscout.app/e/baltimore/bso-home-alone-in-concert/
-URL:https://weekendscout.app/e/baltimore/bso-home-alone-in-concert/
-END:VEVENT
-BEGIN:VEVENT
-UID:baltimore-unmistakably-maryland-nutcracker-fri-0@weekendscout.app
-DTSTAMP:20261207T084133Z
-DTSTART:20261205T000000Z
-DTEND:20261205T020000Z
-SUMMARY:Unmistakably Maryland Nutcracker
-LOCATION:Stephens Hall Theatre\, Towson University\, 7900 Stephens Ave\, T
- owson\, MD 21252
-DESCRIPTION:MidAtlantic Youth Ballet's Nutcracker with a Maryland twist\, 
- danced by a cast ranging from age 4 to adult. Four performances Friday to 
- Sunday. $15–$35. Details: https://weekendscout.app/e/baltimore/unmistaka
- bly-maryland-nutcracker/
-URL:https://weekendscout.app/e/baltimore/unmistakably-maryland-nutcracker/
-END:VEVENT
-BEGIN:VEVENT
-UID:baltimore-unmistakably-maryland-nutcracker-sat-0@weekendscout.app
-DTSTAMP:20261207T084133Z
-DTSTART:20261205T180000Z
-DTEND:20261205T200000Z
-SUMMARY:Unmistakably Maryland Nutcracker
-LOCATION:Stephens Hall Theatre\, Towson University\, 7900 Stephens Ave\, T
- owson\, MD 21252
-DESCRIPTION:MidAtlantic Youth Ballet's Nutcracker with a Maryland twist\, 
- danced by a cast ranging from age 4 to adult. Four performances Friday to 
- Sunday. $15–$35. Details: https://weekendscout.app/e/baltimore/unmistaka
- bly-maryland-nutcracker/
-URL:https://weekendscout.app/e/baltimore/unmistakably-maryland-nutcracker/
-END:VEVENT
-BEGIN:VEVENT
-UID:baltimore-unmistakably-maryland-nutcracker-sat-1@weekendscout.app
-DTSTAMP:20261207T084133Z
-DTSTART:20261205T230000Z
-DTEND:20261206T010000Z
-SUMMARY:Unmistakably Maryland Nutcracker
-LOCATION:Stephens Hall Theatre\, Towson University\, 7900 Stephens Ave\, T
- owson\, MD 21252
-DESCRIPTION:MidAtlantic Youth Ballet's Nutcracker with a Maryland twist\, 
- danced by a cast ranging from age 4 to adult. Four performances Friday to 
- Sunday. $15–$35. Details: https://weekendscout.app/e/baltimore/unmistaka
- bly-maryland-nutcracker/
-URL:https://weekendscout.app/e/baltimore/unmistakably-maryland-nutcracker/
-END:VEVENT
-BEGIN:VEVENT
-UID:baltimore-unmistakably-maryland-nutcracker-sun-0@weekendscout.app
-DTSTAMP:20261207T084133Z
-DTSTART:20261206T180000Z
-DTEND:20261206T200000Z
-SUMMARY:Unmistakably Maryland Nutcracker
-LOCATION:Stephens Hall Theatre\, Towson University\, 7900 Stephens Ave\, T
- owson\, MD 21252
-DESCRIPTION:MidAtlantic Youth Ballet's Nutcracker with a Maryland twist\, 
- danced by a cast ranging from age 4 to adult. Four performances Friday to 
- Sunday. $15–$35. Details: https://weekendscout.app/e/baltimore/unmistaka
- bly-maryland-nutcracker/
-URL:https://weekendscout.app/e/baltimore/unmistakably-maryland-nutcracker/
-END:VEVENT
-BEGIN:VEVENT
-UID:baltimore-brunch-with-santa-maryland-zoo-sun-0@weekendscout.app
-DTSTAMP:20261207T084133Z
-DTSTART:20261206T163000Z
-DTEND:20261206T180000Z
-SUMMARY:Brunch with Santa
-LOCATION:The Maryland Zoo\, 1 Safari Pl\, Baltimore\, MD 21217
-DESCRIPTION:Buffet brunch from Miss Shirley's Cafe in the zoo's Mansion Ho
- use\, with a visit from Santa\, a penguin ambassador\, two crafts and a gi
- ft for each child. Includes same-day zoo admission\; Saturday is sold out.
-  From $48. Details: https://weekendscout.app/e/baltimore/brunch-with-santa
- -maryland-zoo/
-URL:https://weekendscout.app/e/baltimore/brunch-with-santa-maryland-zoo/
-END:VEVENT
-BEGIN:VEVENT
-UID:baltimore-mayors-christmas-parade-sun-0@weekendscout.app
-DTSTAMP:20261207T084133Z
-DTSTART:20261206T180000Z
-DTEND:20261206T210000Z
-SUMMARY:Mayor's Christmas Parade
-LOCATION:Hampden and Medfield\, Hampden\, Baltimore\, MD 21211
-DESCRIPTION:Baltimore's long-running holiday parade rolls along a 2.5-mile
-  route through Hampden and Medfield. Free. Details: https://weekendscout.a
- pp/e/baltimore/mayors-christmas-parade/
-URL:https://weekendscout.app/e/baltimore/mayors-christmas-parade/
-END:VEVENT
-BEGIN:VEVENT
-UID:baltimore-rock-orchestra-by-candlelight-lyric-fri-0@weekendscout.app
-DTSTAMP:20261207T084133Z
-DTSTART:20261205T010000Z
-DTEND:20261205T030000Z
-SUMMARY:The Rock Orchestra by Candlelight
-LOCATION:The Lyric\, 140 W Mount Royal Ave\, Baltimore\, MD 21201
-DESCRIPTION:A candlelit orchestral rock concert on the Lyric stage. Doors 
- open at 7 p.m. Tickets. Details: https://weekendscout.app/e/baltimore/rock
- -orchestra-by-candlelight-lyric/
-URL:https://weekendscout.app/e/baltimore/rock-orchestra-by-candlelight-lyric/
-END:VEVENT
-BEGIN:VEVENT
-UID:baltimore-jazz-funk-soul-keystone-korner-sat-0@weekendscout.app
-DTSTAMP:20261207T084133Z
-DTSTART:20261205T230000Z
-DTEND:20261206T033000Z
-SUMMARY:Jazz Funk Soul with Jeff Lorber
+UID:baltimore-artemis-keystone-korner-fri-0@weekendscout.app
+DTSTAMP:20261207T085844Z
+DTSTART:20261211T230000Z
+DTEND:20261212T010000Z
+SUMMARY:Artemis: Sketches of Miles
 LOCATION:Keystone Korner Baltimore\, 1350 Lancaster St\, Baltimore\, MD 21
  231
-DESCRIPTION:Smooth-jazz supergroup Jazz Funk Soul (Jeff Lorber\, Everette 
- Harp and Paul Jackson Jr.) plays the Harbor East jazz club. Regular seats 
- $55\, premium $65. From $55. Details: https://weekendscout.app/e/baltimore
- /jazz-funk-soul-keystone-korner/
-URL:https://weekendscout.app/e/baltimore/jazz-funk-soul-keystone-korner/
+DESCRIPTION:All-star jazz group Artemis (Renee Rosnes\, Ingrid Jensen\, Ni
+ cole Glover\, Noriko Ueda and Allison Miller) plays the Harbor East jazz c
+ lub. Regular seats $45\, premium $55. $45–$55. Details: https://weekends
+ cout.app/e/baltimore/artemis-keystone-korner/
+URL:https://weekendscout.app/e/baltimore/artemis-keystone-korner/
 END:VEVENT
 BEGIN:VEVENT
-UID:baltimore-brett-goldstein-hippodrome-sat-0@weekendscout.app
-DTSTAMP:20261207T084133Z
-DTSTART:20261206T000000Z
-DTEND:20261206T020000Z
-SUMMARY:Brett Goldstein: Sex\, Death & Small Talk
-LOCATION:Hippodrome Theatre at the France-Merrick Performing Arts Center\,
-  12 N Eutaw St\, Baltimore\, MD 21201
-DESCRIPTION:Ted Lasso writer and actor Brett Goldstein brings his stand-up
-  tour to the Hippodrome. Tickets. Details: https://weekendscout.app/e/balt
- imore/brett-goldstein-hippodrome/
-URL:https://weekendscout.app/e/baltimore/brett-goldstein-hippodrome/
+UID:baltimore-artemis-keystone-korner-sat-0@weekendscout.app
+DTSTAMP:20261207T085844Z
+DTSTART:20261212T230000Z
+DTEND:20261213T010000Z
+SUMMARY:Artemis: Sketches of Miles
+LOCATION:Keystone Korner Baltimore\, 1350 Lancaster St\, Baltimore\, MD 21
+ 231
+DESCRIPTION:All-star jazz group Artemis (Renee Rosnes\, Ingrid Jensen\, Ni
+ cole Glover\, Noriko Ueda and Allison Miller) plays the Harbor East jazz c
+ lub. Regular seats $45\, premium $55. $45–$55. Details: https://weekends
+ cout.app/e/baltimore/artemis-keystone-korner/
+URL:https://weekendscout.app/e/baltimore/artemis-keystone-korner/
 END:VEVENT
 BEGIN:VEVENT
-UID:baltimore-ian-fidance-magoobys-fri-0@weekendscout.app
-DTSTAMP:20261207T084133Z
-DTSTART:20261205T000000Z
-DTEND:20261205T020000Z
-SUMMARY:Ian Fidance
-LOCATION:Magooby's Joke House\, 9603 Deereco Rd\, Timonium\, MD 21093
-DESCRIPTION:Stand-up comedian Ian Fidance headlines the Timonium comedy cl
- ub. Friday doors open at 6:15 p.m. Check ticket prices. Details: https://w
- eekendscout.app/e/baltimore/ian-fidance-magoobys/
-URL:https://weekendscout.app/e/baltimore/ian-fidance-magoobys/
+UID:baltimore-whos-in-zooville-maryland-zoo-sat-0@weekendscout.app
+DTSTAMP:20261207T085844Z
+DTSTART:20261212T150000Z
+DTEND:20261212T210000Z
+SUMMARY:Holly-Days: Who's in Zooville
+LOCATION:The Maryland Zoo\, 1 Safari Pl\, Baltimore\, MD 21217
+DESCRIPTION:Grinch-themed Holly-Days weekend at the zoo with crafts\, Sant
+ a visits (11 a.m.–1 p.m.)\, a Grinchy storytime at 1 p.m.\, train and ca
+ rousel rides and keeper chats. Saturday adds an ugly-sweater costume conte
+ st. Free with Zoo admission. Details: https://weekendscout.app/e/baltimore
+ /whos-in-zooville-maryland-zoo/
+URL:https://weekendscout.app/e/baltimore/whos-in-zooville-maryland-zoo/
 END:VEVENT
 BEGIN:VEVENT
-UID:baltimore-ian-fidance-magoobys-sat-0@weekendscout.app
-DTSTAMP:20261207T084133Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-TRANSP:TRANSPARENT
-SUMMARY:Ian Fidance
-LOCATION:Magooby's Joke House\, 9603 Deereco Rd\, Timonium\, MD 21093
-DESCRIPTION:Stand-up comedian Ian Fidance headlines the Timonium comedy cl
- ub. Friday doors open at 6:15 p.m. Check ticket prices. Details: https://w
- eekendscout.app/e/baltimore/ian-fidance-magoobys/
-URL:https://weekendscout.app/e/baltimore/ian-fidance-magoobys/
+UID:baltimore-whos-in-zooville-maryland-zoo-sun-0@weekendscout.app
+DTSTAMP:20261207T085844Z
+DTSTART:20261213T150000Z
+DTEND:20261213T210000Z
+SUMMARY:Holly-Days: Who's in Zooville
+LOCATION:The Maryland Zoo\, 1 Safari Pl\, Baltimore\, MD 21217
+DESCRIPTION:Grinch-themed Holly-Days weekend at the zoo with crafts\, Sant
+ a visits (11 a.m.–1 p.m.)\, a Grinchy storytime at 1 p.m.\, train and ca
+ rousel rides and keeper chats. Saturday adds an ugly-sweater costume conte
+ st. Free with Zoo admission. Details: https://weekendscout.app/e/baltimore
+ /whos-in-zooville-maryland-zoo/
+URL:https://weekendscout.app/e/baltimore/whos-in-zooville-maryland-zoo/
+END:VEVENT
+BEGIN:VEVENT
+UID:baltimore-david-cross-baltimore-soundstage-sat-0@weekendscout.app
+DTSTAMP:20261207T085844Z
+DTSTART:20261213T000000Z
+DTEND:20261213T020000Z
+SUMMARY:David Cross
+LOCATION:Baltimore Soundstage\, 124 Market Pl\, Baltimore\, MD 21202
+DESCRIPTION:Comedian David Cross (Arrested Development\, Mr. Show) does st
+ and-up\, presented by The Port Comedy Club. Doors open at 6 p.m. Tickets. 
+ Details: https://weekendscout.app/e/baltimore/david-cross-baltimore-sounds
+ tage/
+URL:https://weekendscout.app/e/baltimore/david-cross-baltimore-soundstage/
+END:VEVENT
+BEGIN:VEVENT
+UID:baltimore-ballet-theatre-of-maryland-nutcracker-sat-0@weekendscout.app
+DTSTAMP:20261207T085844Z
+DTSTART:20261212T180000Z
+DTEND:20261212T200000Z
+SUMMARY:The Nutcracker
+LOCATION:Maryland Hall\, 801 Chase St\, Annapolis\, MD 21401
+DESCRIPTION:Ballet Theatre of Maryland's full-length Nutcracker at Marylan
+ d Hall in Annapolis\, with two shows each day this weekend. Tickets are so
+ ld through BalletMaryland.org or Eventbrite. Tickets. Details: https://wee
+ kendscout.app/e/baltimore/ballet-theatre-of-maryland-nutcracker/
+URL:https://weekendscout.app/e/baltimore/ballet-theatre-of-maryland-nutcracker/
+END:VEVENT
+BEGIN:VEVENT
+UID:baltimore-ballet-theatre-of-maryland-nutcracker-sat-1@weekendscout.app
+DTSTAMP:20261207T085844Z
+DTSTART:20261213T000000Z
+DTEND:20261213T020000Z
+SUMMARY:The Nutcracker
+LOCATION:Maryland Hall\, 801 Chase St\, Annapolis\, MD 21401
+DESCRIPTION:Ballet Theatre of Maryland's full-length Nutcracker at Marylan
+ d Hall in Annapolis\, with two shows each day this weekend. Tickets are so
+ ld through BalletMaryland.org or Eventbrite. Tickets. Details: https://wee
+ kendscout.app/e/baltimore/ballet-theatre-of-maryland-nutcracker/
+URL:https://weekendscout.app/e/baltimore/ballet-theatre-of-maryland-nutcracker/
+END:VEVENT
+BEGIN:VEVENT
+UID:baltimore-ballet-theatre-of-maryland-nutcracker-sun-0@weekendscout.app
+DTSTAMP:20261207T085844Z
+DTSTART:20261213T180000Z
+DTEND:20261213T200000Z
+SUMMARY:The Nutcracker
+LOCATION:Maryland Hall\, 801 Chase St\, Annapolis\, MD 21401
+DESCRIPTION:Ballet Theatre of Maryland's full-length Nutcracker at Marylan
+ d Hall in Annapolis\, with two shows each day this weekend. Tickets are so
+ ld through BalletMaryland.org or Eventbrite. Tickets. Details: https://wee
+ kendscout.app/e/baltimore/ballet-theatre-of-maryland-nutcracker/
+URL:https://weekendscout.app/e/baltimore/ballet-theatre-of-maryland-nutcracker/
+END:VEVENT
+BEGIN:VEVENT
+UID:baltimore-ballet-theatre-of-maryland-nutcracker-sun-1@weekendscout.app
+DTSTAMP:20261207T085844Z
+DTSTART:20261213T213000Z
+DTEND:20261213T233000Z
+SUMMARY:The Nutcracker
+LOCATION:Maryland Hall\, 801 Chase St\, Annapolis\, MD 21401
+DESCRIPTION:Ballet Theatre of Maryland's full-length Nutcracker at Marylan
+ d Hall in Annapolis\, with two shows each day this weekend. Tickets are so
+ ld through BalletMaryland.org or Eventbrite. Tickets. Details: https://wee
+ kendscout.app/e/baltimore/ballet-theatre-of-maryland-nutcracker/
+URL:https://weekendscout.app/e/baltimore/ballet-theatre-of-maryland-nutcracker/
 END:VEVENT
 END:VCALENDAR

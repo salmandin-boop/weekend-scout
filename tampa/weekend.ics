@@ -8,24 +8,10 @@ X-WR-CALDESC:Hand-checked weekend picks in Tampa, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:tampa-tampa-santa-fest-tree-lighting-2026-sat-0@weekendscout.app
-DTSTAMP:20261207T084133Z
-DTSTART:20261205T180000Z
-DTEND:20261205T200000Z
-SUMMARY:Tampa's Santa Fest & Tree Lighting
-LOCATION:Curtis Hixon Waterfront Park\, 600 N Ashley Dr\, Tampa\, FL 33602
-DESCRIPTION:The city's holiday parade steps off downtown at 1 p.m.\, follo
- wed by Santa photos\, crafts and bounce houses in the park\, the tree ligh
- ting at 6:25 p.m. and a free outdoor screening of The Best Christmas Pagea
- nt Ever. Free. Details: https://weekendscout.app/e/tampa/tampa-santa-fest-
- tree-lighting-2026/
-URL:https://weekendscout.app/e/tampa/tampa-santa-fest-tree-lighting-2026/
-END:VEVENT
-BEGIN:VEVENT
 UID:tampa-winter-village-curtis-hixon-fri-0@weekendscout.app
-DTSTAMP:20261207T084133Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
+DTSTAMP:20261207T085844Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
 TRANSP:TRANSPARENT
 SUMMARY:Winter Village
 LOCATION:Curtis Hixon Waterfront Park\, 600 N Ashley Dr\, Tampa\, FL 33602
@@ -38,9 +24,9 @@ URL:https://weekendscout.app/e/tampa/winter-village-curtis-hixon/
 END:VEVENT
 BEGIN:VEVENT
 UID:tampa-winter-village-curtis-hixon-sat-0@weekendscout.app
-DTSTAMP:20261207T084133Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
+DTSTAMP:20261207T085844Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
 SUMMARY:Winter Village
 LOCATION:Curtis Hixon Waterfront Park\, 600 N Ashley Dr\, Tampa\, FL 33602
@@ -53,9 +39,9 @@ URL:https://weekendscout.app/e/tampa/winter-village-curtis-hixon/
 END:VEVENT
 BEGIN:VEVENT
 UID:tampa-winter-village-curtis-hixon-sun-0@weekendscout.app
-DTSTAMP:20261207T084133Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
+DTSTAMP:20261207T085844Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT
 SUMMARY:Winter Village
 LOCATION:Curtis Hixon Waterfront Park\, 600 N Ashley Dr\, Tampa\, FL 33602
@@ -67,79 +53,95 @@ DESCRIPTION:Downtown's riverfront holiday village with an outdoor ice rink
 URL:https://weekendscout.app/e/tampa/winter-village-curtis-hixon/
 END:VEVENT
 BEGIN:VEVENT
-UID:tampa-max-amini-tampa-theatre-fri-0@weekendscout.app
-DTSTAMP:20261207T084133Z
-DTSTART:20261204T233000Z
-DTEND:20261205T013000Z
-SUMMARY:Max Amini Live in Tampa!
-LOCATION:Tampa Theatre\, 711 N Franklin St\, Tampa\, FL 33602
-DESCRIPTION:Comedian Max Amini headlines two Friday shows on the historic 
- Tampa Theatre stage. From $38.50. Details: https://weekendscout.app/e/tamp
- a/max-amini-tampa-theatre/
-URL:https://weekendscout.app/e/tampa/max-amini-tampa-theatre/
+UID:tampa-holiday-pops-straz-2026-fri-0@weekendscout.app
+DTSTAMP:20261207T085844Z
+DTSTART:20261212T003000Z
+DTEND:20261212T023000Z
+SUMMARY:The Florida Orchestra: Holiday Pops
+LOCATION:Straz Center\, Ferguson Hall\, 1010 N W C MacInnes Pl\, Tampa\, F
+ L 33602
+DESCRIPTION:The Florida Orchestra's annual Holiday Pops concert\, Tampa Ba
+ y's long-running holiday tradition\, at the Straz Center. Tickets. Details
+ : https://weekendscout.app/e/tampa/holiday-pops-straz-2026/
+URL:https://weekendscout.app/e/tampa/holiday-pops-straz-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:tampa-max-amini-tampa-theatre-fri-1@weekendscout.app
-DTSTAMP:20261207T084133Z
-DTSTART:20261205T023000Z
-DTEND:20261205T043000Z
-SUMMARY:Max Amini Live in Tampa!
-LOCATION:Tampa Theatre\, 711 N Franklin St\, Tampa\, FL 33602
-DESCRIPTION:Comedian Max Amini headlines two Friday shows on the historic 
- Tampa Theatre stage. From $38.50. Details: https://weekendscout.app/e/tamp
- a/max-amini-tampa-theatre/
-URL:https://weekendscout.app/e/tampa/max-amini-tampa-theatre/
+UID:tampa-holiday-pops-mahaffey-2026-sat-0@weekendscout.app
+DTSTAMP:20261207T085844Z
+DTSTART:20261212T190000Z
+DTEND:20261212T210000Z
+SUMMARY:The Florida Orchestra: Holiday Pops
+LOCATION:Mahaffey Theater\, 400 1st St S\, St. Petersburg\, FL 33701
+DESCRIPTION:The Florida Orchestra's Holiday Pops moves across the bay to S
+ t. Petersburg for a Saturday matinee and evening show. Ages 5–18 can get
+  $20 advance tickets through the orchestra's Ticket Center. Tickets. Detai
+ ls: https://weekendscout.app/e/tampa/holiday-pops-mahaffey-2026/
+URL:https://weekendscout.app/e/tampa/holiday-pops-mahaffey-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:tampa-ira-glass-stories-saturday-night-sat-0@weekendscout.app
-DTSTAMP:20261207T084133Z
-DTSTART:20261206T010000Z
-DTEND:20261206T030000Z
-SUMMARY:Ira Glass: Stories For a Saturday Night
-LOCATION:Tampa Theatre\, 711 N Franklin St\, Tampa\, FL 33602
-DESCRIPTION:This American Life host Ira Glass recreates the radio show on 
- stage with classic segments\, narration and music\, co-presented with WUSF
- . From $53.50. Details: https://weekendscout.app/e/tampa/ira-glass-stories
- -saturday-night/
-URL:https://weekendscout.app/e/tampa/ira-glass-stories-saturday-night/
+UID:tampa-holiday-pops-mahaffey-2026-sat-1@weekendscout.app
+DTSTAMP:20261207T085844Z
+DTSTART:20261213T003000Z
+DTEND:20261213T023000Z
+SUMMARY:The Florida Orchestra: Holiday Pops
+LOCATION:Mahaffey Theater\, 400 1st St S\, St. Petersburg\, FL 33701
+DESCRIPTION:The Florida Orchestra's Holiday Pops moves across the bay to S
+ t. Petersburg for a Saturday matinee and evening show. Ages 5–18 can get
+  $20 advance tickets through the orchestra's Ticket Center. Tickets. Detai
+ ls: https://weekendscout.app/e/tampa/holiday-pops-mahaffey-2026/
+URL:https://weekendscout.app/e/tampa/holiday-pops-mahaffey-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:tampa-sing-along-white-christmas-tampa-theatre-sun-0@weekendscout.app
-DTSTAMP:20261207T084133Z
-DTSTART:20261206T200000Z
-DTEND:20261206T220000Z
-SUMMARY:Sing-Along White Christmas (1954)
-LOCATION:Tampa Theatre\, 711 N Franklin St\, Tampa\, FL 33602
-DESCRIPTION:The 1954 Bing Crosby musical with lyrics on screen\, part of T
- ampa Theatre's Holiday Classics series. Open seating\; doors open an hour 
- before. $17. Details: https://weekendscout.app/e/tampa/sing-along-white-ch
- ristmas-tampa-theatre/
-URL:https://weekendscout.app/e/tampa/sing-along-white-christmas-tampa-theatre/
+UID:tampa-lightning-vs-penguins-2026-12-12-sat-0@weekendscout.app
+DTSTAMP:20261207T085844Z
+DTSTART:20261212T203000Z
+DTEND:20261212T223000Z
+SUMMARY:Lightning vs. Penguins
+LOCATION:Benchmark International Arena\, 401 Channelside Dr\, Tampa\, FL 3
+ 3602
+DESCRIPTION:The Tampa Bay Lightning host the Pittsburgh Penguins in a Satu
+ rday afternoon game downtown. Doors open an hour before puck drop. Tickets
+ . Details: https://weekendscout.app/e/tampa/lightning-vs-penguins-2026-12-
+ 12/
+URL:https://weekendscout.app/e/tampa/lightning-vs-penguins-2026-12-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:tampa-sing-along-white-christmas-tampa-theatre-sun-1@weekendscout.app
-DTSTAMP:20261207T084133Z
-DTSTART:20261207T000000Z
-DTEND:20261207T020000Z
-SUMMARY:Sing-Along White Christmas (1954)
+UID:tampa-fab-four-hard-days-night-tampa-theatre-sat-0@weekendscout.app
+DTSTAMP:20261207T085844Z
+DTSTART:20261213T003000Z
+DTEND:20261213T023000Z
+SUMMARY:The Fab Four: Tribute to the Beatles' A Hard Day's Night
 LOCATION:Tampa Theatre\, 711 N Franklin St\, Tampa\, FL 33602
-DESCRIPTION:The 1954 Bing Crosby musical with lyrics on screen\, part of T
- ampa Theatre's Holiday Classics series. Open seating\; doors open an hour 
- before. $17. Details: https://weekendscout.app/e/tampa/sing-along-white-ch
- ristmas-tampa-theatre/
-URL:https://weekendscout.app/e/tampa/sing-along-white-christmas-tampa-theatre/
+DESCRIPTION:The Emmy-winning Beatles tribute marks 60 years of A Hard Day'
+ s Night with the film's soundtrack and hits from every era\, plus three co
+ stume changes. Doors open at 6:30 p.m. From $29.50 + fees. Details: https:
+ //weekendscout.app/e/tampa/fab-four-hard-days-night-tampa-theatre/
+URL:https://weekendscout.app/e/tampa/fab-four-hard-days-night-tampa-theatre/
 END:VEVENT
 BEGIN:VEVENT
-UID:tampa-zootampa-christmas-in-the-wild-sun-0@weekendscout.app
-DTSTAMP:20261207T084133Z
-DTSTART:20261206T210000Z
-DTEND:20261206T230000Z
-SUMMARY:Christmas in the Wild
-LOCATION:ZooTampa at Lowry Park\, 1101 W Sligh Ave\, Tampa\, FL 33604
-DESCRIPTION:ZooTampa's after-4 p.m. holiday event with more than a million
-  lights and a 30-foot light-show tree\, on select nights. Kids 2 and under
-  are free. From $34.95. Details: https://weekendscout.app/e/tampa/zootampa
- -christmas-in-the-wild/
-URL:https://weekendscout.app/e/tampa/zootampa-christmas-in-the-wild/
+UID:tampa-elf-tampa-theatre-2026-sun-0@weekendscout.app
+DTSTAMP:20261207T085844Z
+DTSTART:20261213T200000Z
+DTEND:20261213T220000Z
+SUMMARY:Elf (2003)
+LOCATION:Tampa Theatre\, 711 N Franklin St\, Tampa\, FL 33602
+DESCRIPTION:Will Ferrell's holiday comedy on the big screen\, part of Tamp
+ a Theatre's Holiday Classics series. Open seating\; doors open an hour bef
+ ore. $13. Details: https://weekendscout.app/e/tampa/elf-tampa-theatre-2026
+ /
+URL:https://weekendscout.app/e/tampa/elf-tampa-theatre-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:tampa-tma-free-family-day-seasons-givings-sun-0@weekendscout.app
+DTSTAMP:20261207T085844Z
+DTSTART:20261213T160000Z
+DTEND:20261213T210000Z
+SUMMARY:Children's Board Free Family Day: Season's Givings
+LOCATION:Tampa Museum of Art\, 120 W Gasparilla Plaza\, Tampa\, FL 33602
+DESCRIPTION:Free museum day for families with hands-on jewelry\, holiday c
+ ard and gift making inspired by ancient Egyptian jewelry and David Hockney
+ \, plus music\, performances and gallery activities. Free. Details: https:
+ //weekendscout.app/e/tampa/tma-free-family-day-seasons-givings/
+URL:https://weekendscout.app/e/tampa/tma-free-family-day-seasons-givings/
 END:VEVENT
 END:VCALENDAR

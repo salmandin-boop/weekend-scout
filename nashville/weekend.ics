@@ -8,192 +8,254 @@ X-WR-CALDESC:Hand-checked weekend picks in Nashville, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:nashville-home-alone-in-concert-nashville-symphony-fri-0@weekendscout.app
-DTSTAMP:20261207T084133Z
-DTSTART:20261205T013000Z
-DTEND:20261205T033000Z
-SUMMARY:Home Alone in Concert
-LOCATION:Schermerhorn Symphony Center\, 1 Symphony Pl\, Nashville\, TN 372
- 01
-DESCRIPTION:The Nashville Symphony plays John Williams' score live while H
- ome Alone (rated PG) screens above the orchestra. Tickets. Details: https:
- //weekendscout.app/e/nashville/home-alone-in-concert-nashville-symphony/
-URL:https://weekendscout.app/e/nashville/home-alone-in-concert-nashville-symphony/
-END:VEVENT
-BEGIN:VEVENT
-UID:nashville-home-alone-in-concert-nashville-symphony-sat-0@weekendscout.app
-DTSTAMP:20261207T084133Z
-DTSTART:20261205T200000Z
-DTEND:20261205T220000Z
-SUMMARY:Home Alone in Concert
-LOCATION:Schermerhorn Symphony Center\, 1 Symphony Pl\, Nashville\, TN 372
- 01
-DESCRIPTION:The Nashville Symphony plays John Williams' score live while H
- ome Alone (rated PG) screens above the orchestra. Tickets. Details: https:
- //weekendscout.app/e/nashville/home-alone-in-concert-nashville-symphony/
-URL:https://weekendscout.app/e/nashville/home-alone-in-concert-nashville-symphony/
-END:VEVENT
-BEGIN:VEVENT
-UID:nashville-home-alone-in-concert-nashville-symphony-sat-1@weekendscout.app
-DTSTAMP:20261207T084133Z
-DTSTART:20261206T013000Z
-DTEND:20261206T033000Z
-SUMMARY:Home Alone in Concert
-LOCATION:Schermerhorn Symphony Center\, 1 Symphony Pl\, Nashville\, TN 372
- 01
-DESCRIPTION:The Nashville Symphony plays John Williams' score live while H
- ome Alone (rated PG) screens above the orchestra. Tickets. Details: https:
- //weekendscout.app/e/nashville/home-alone-in-concert-nashville-symphony/
-URL:https://weekendscout.app/e/nashville/home-alone-in-concert-nashville-symphony/
-END:VEVENT
-BEGIN:VEVENT
-UID:nashville-home-alone-in-concert-nashville-symphony-sun-0@weekendscout.app
-DTSTAMP:20261207T084133Z
-DTSTART:20261206T200000Z
-DTEND:20261206T220000Z
-SUMMARY:Home Alone in Concert
-LOCATION:Schermerhorn Symphony Center\, 1 Symphony Pl\, Nashville\, TN 372
- 01
-DESCRIPTION:The Nashville Symphony plays John Williams' score live while H
- ome Alone (rated PG) screens above the orchestra. Tickets. Details: https:
- //weekendscout.app/e/nashville/home-alone-in-concert-nashville-symphony/
-URL:https://weekendscout.app/e/nashville/home-alone-in-concert-nashville-symphony/
+UID:nashville-nashville-ballet-nutcracker-fri-0@weekendscout.app
+DTSTAMP:20261207T085844Z
+DTSTART:20261212T010000Z
+DTEND:20261212T030000Z
+SUMMARY:Nashville's Nutcracker
+LOCATION:TPAC Jackson Hall\, 505 Deaderick St\, Nashville\, TN 37243
+DESCRIPTION:Nashville Ballet's holiday production plays Friday at 7 p.m.\,
+  Saturday at 2 and 7 p.m. and Sunday at 2 p.m. It runs through Dec. 27. Ti
+ ckets. Details: https://weekendscout.app/e/nashville/nashville-ballet-nutc
+ racker/
+URL:https://weekendscout.app/e/nashville/nashville-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:nashville-nashville-ballet-nutcracker-sat-0@weekendscout.app
-DTSTAMP:20261207T084133Z
-DTSTART:20261205T200000Z
-DTEND:20261205T220000Z
+DTSTAMP:20261207T085844Z
+DTSTART:20261212T200000Z
+DTEND:20261212T220000Z
 SUMMARY:Nashville's Nutcracker
 LOCATION:TPAC Jackson Hall\, 505 Deaderick St\, Nashville\, TN 37243
-DESCRIPTION:Nashville Ballet's holiday production continues with 2 p.m. an
- d 7 p.m. shows Saturday and a 2 p.m. matinee Sunday. It runs through Dec. 
- 27. Tickets. Details: https://weekendscout.app/e/nashville/nashville-balle
- t-nutcracker/
+DESCRIPTION:Nashville Ballet's holiday production plays Friday at 7 p.m.\,
+  Saturday at 2 and 7 p.m. and Sunday at 2 p.m. It runs through Dec. 27. Ti
+ ckets. Details: https://weekendscout.app/e/nashville/nashville-ballet-nutc
+ racker/
 URL:https://weekendscout.app/e/nashville/nashville-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:nashville-nashville-ballet-nutcracker-sat-1@weekendscout.app
-DTSTAMP:20261207T084133Z
-DTSTART:20261206T010000Z
-DTEND:20261206T030000Z
+DTSTAMP:20261207T085844Z
+DTSTART:20261213T010000Z
+DTEND:20261213T030000Z
 SUMMARY:Nashville's Nutcracker
 LOCATION:TPAC Jackson Hall\, 505 Deaderick St\, Nashville\, TN 37243
-DESCRIPTION:Nashville Ballet's holiday production continues with 2 p.m. an
- d 7 p.m. shows Saturday and a 2 p.m. matinee Sunday. It runs through Dec. 
- 27. Tickets. Details: https://weekendscout.app/e/nashville/nashville-balle
- t-nutcracker/
+DESCRIPTION:Nashville Ballet's holiday production plays Friday at 7 p.m.\,
+  Saturday at 2 and 7 p.m. and Sunday at 2 p.m. It runs through Dec. 27. Ti
+ ckets. Details: https://weekendscout.app/e/nashville/nashville-ballet-nutc
+ racker/
 URL:https://weekendscout.app/e/nashville/nashville-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:nashville-nashville-ballet-nutcracker-sun-0@weekendscout.app
-DTSTAMP:20261207T084133Z
-DTSTART:20261206T200000Z
-DTEND:20261206T220000Z
+DTSTAMP:20261207T085844Z
+DTSTART:20261213T200000Z
+DTEND:20261213T220000Z
 SUMMARY:Nashville's Nutcracker
 LOCATION:TPAC Jackson Hall\, 505 Deaderick St\, Nashville\, TN 37243
-DESCRIPTION:Nashville Ballet's holiday production continues with 2 p.m. an
- d 7 p.m. shows Saturday and a 2 p.m. matinee Sunday. It runs through Dec. 
- 27. Tickets. Details: https://weekendscout.app/e/nashville/nashville-balle
- t-nutcracker/
+DESCRIPTION:Nashville Ballet's holiday production plays Friday at 7 p.m.\,
+  Saturday at 2 and 7 p.m. and Sunday at 2 p.m. It runs through Dec. 27. Ti
+ ckets. Details: https://weekendscout.app/e/nashville/nashville-ballet-nutc
+ racker/
 URL:https://weekendscout.app/e/nashville/nashville-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
-UID:nashville-mavericks-ryman-fri-0@weekendscout.app
-DTSTAMP:20261207T084133Z
-DTSTART:20261205T020000Z
-DTEND:20261205T040000Z
-SUMMARY:The Mavericks
-LOCATION:Ryman Auditorium\, 116 Rep. John Lewis Way N\, Nashville\, TN 372
- 19
-DESCRIPTION:The Mavericks play two nights at the Ryman with special guests
-  including Emily West\, James Otto\, Jim Lauderdale and Sierra Hull (not a
- ll guests both nights). Tickets. Details: https://weekendscout.app/e/nashv
- ille/mavericks-ryman/
-URL:https://weekendscout.app/e/nashville/mavericks-ryman/
+UID:nashville-nashville-rep-frozen-fri-0@weekendscout.app
+DTSTAMP:20261207T085844Z
+DTSTART:20261212T013000Z
+DTEND:20261212T033000Z
+SUMMARY:Disney's Frozen: The Broadway Musical
+LOCATION:TPAC Polk Theater\, 505 Deaderick St\, Nashville\, TN 37243
+DESCRIPTION:Nashville Repertory Theatre stages the Frozen musical at TPAC.
+  Saturday's 2 p.m. show is ASL-interpreted and open-captioned. From $38.50
+ . Details: https://weekendscout.app/e/nashville/nashville-rep-frozen/
+URL:https://weekendscout.app/e/nashville/nashville-rep-frozen/
 END:VEVENT
 BEGIN:VEVENT
-UID:nashville-mavericks-ryman-sat-0@weekendscout.app
-DTSTAMP:20261207T084133Z
-DTSTART:20261206T020000Z
-DTEND:20261206T040000Z
-SUMMARY:The Mavericks
-LOCATION:Ryman Auditorium\, 116 Rep. John Lewis Way N\, Nashville\, TN 372
- 19
-DESCRIPTION:The Mavericks play two nights at the Ryman with special guests
-  including Emily West\, James Otto\, Jim Lauderdale and Sierra Hull (not a
- ll guests both nights). Tickets. Details: https://weekendscout.app/e/nashv
- ille/mavericks-ryman/
-URL:https://weekendscout.app/e/nashville/mavericks-ryman/
+UID:nashville-nashville-rep-frozen-sat-0@weekendscout.app
+DTSTAMP:20261207T085844Z
+DTSTART:20261212T200000Z
+DTEND:20261212T220000Z
+SUMMARY:Disney's Frozen: The Broadway Musical
+LOCATION:TPAC Polk Theater\, 505 Deaderick St\, Nashville\, TN 37243
+DESCRIPTION:Nashville Repertory Theatre stages the Frozen musical at TPAC.
+  Saturday's 2 p.m. show is ASL-interpreted and open-captioned. From $38.50
+ . Details: https://weekendscout.app/e/nashville/nashville-rep-frozen/
+URL:https://weekendscout.app/e/nashville/nashville-rep-frozen/
 END:VEVENT
 BEGIN:VEVENT
-UID:nashville-grand-ole-opry-dec-4-6-fri-0@weekendscout.app
-DTSTAMP:20261207T084133Z
-DTSTART:20261205T010000Z
-DTEND:20261205T030000Z
+UID:nashville-nashville-rep-frozen-sat-1@weekendscout.app
+DTSTAMP:20261207T085844Z
+DTSTART:20261213T013000Z
+DTEND:20261213T033000Z
+SUMMARY:Disney's Frozen: The Broadway Musical
+LOCATION:TPAC Polk Theater\, 505 Deaderick St\, Nashville\, TN 37243
+DESCRIPTION:Nashville Repertory Theatre stages the Frozen musical at TPAC.
+  Saturday's 2 p.m. show is ASL-interpreted and open-captioned. From $38.50
+ . Details: https://weekendscout.app/e/nashville/nashville-rep-frozen/
+URL:https://weekendscout.app/e/nashville/nashville-rep-frozen/
+END:VEVENT
+BEGIN:VEVENT
+UID:nashville-nashville-rep-frozen-sun-0@weekendscout.app
+DTSTAMP:20261207T085844Z
+DTSTART:20261213T200000Z
+DTEND:20261213T220000Z
+SUMMARY:Disney's Frozen: The Broadway Musical
+LOCATION:TPAC Polk Theater\, 505 Deaderick St\, Nashville\, TN 37243
+DESCRIPTION:Nashville Repertory Theatre stages the Frozen musical at TPAC.
+  Saturday's 2 p.m. show is ASL-interpreted and open-captioned. From $38.50
+ . Details: https://weekendscout.app/e/nashville/nashville-rep-frozen/
+URL:https://weekendscout.app/e/nashville/nashville-rep-frozen/
+END:VEVENT
+BEGIN:VEVENT
+UID:nashville-grand-ole-opry-dec-11-13-fri-0@weekendscout.app
+DTSTAMP:20261207T085844Z
+DTSTART:20261212T010000Z
+DTEND:20261212T030000Z
 SUMMARY:Grand Ole Opry
 LOCATION:Grand Ole Opry House\, 600 Opry Mills Dr\, Nashville\, TN 37214
-DESCRIPTION:Opry 100 shows Friday (Craig Morgan\, John Conlee) and Saturda
- y (Bill Anderson\, James Barker Band)\, then Opry Country Christmas on Sun
- day with The War And Treaty and Riders In The Sky. Tickets. Details: https
- ://weekendscout.app/e/nashville/grand-ole-opry-dec-4-6/
-URL:https://weekendscout.app/e/nashville/grand-ole-opry-dec-4-6/
+DESCRIPTION:Opry 100 shows Friday (Randy Travis\, Josh Turner\, Ricky Skag
+ gs) and Saturday (Ashley McBryde\, Gretchen Wilson)\, then Opry Country Ch
+ ristmas on Sunday with Scotty McCreery and Ashley McBryde. Tickets. Detail
+ s: https://weekendscout.app/e/nashville/grand-ole-opry-dec-11-13/
+URL:https://weekendscout.app/e/nashville/grand-ole-opry-dec-11-13/
 END:VEVENT
 BEGIN:VEVENT
-UID:nashville-grand-ole-opry-dec-4-6-sat-0@weekendscout.app
-DTSTAMP:20261207T084133Z
-DTSTART:20261206T010000Z
-DTEND:20261206T030000Z
+UID:nashville-grand-ole-opry-dec-11-13-sat-0@weekendscout.app
+DTSTAMP:20261207T085844Z
+DTSTART:20261213T010000Z
+DTEND:20261213T030000Z
 SUMMARY:Grand Ole Opry
 LOCATION:Grand Ole Opry House\, 600 Opry Mills Dr\, Nashville\, TN 37214
-DESCRIPTION:Opry 100 shows Friday (Craig Morgan\, John Conlee) and Saturda
- y (Bill Anderson\, James Barker Band)\, then Opry Country Christmas on Sun
- day with The War And Treaty and Riders In The Sky. Tickets. Details: https
- ://weekendscout.app/e/nashville/grand-ole-opry-dec-4-6/
-URL:https://weekendscout.app/e/nashville/grand-ole-opry-dec-4-6/
+DESCRIPTION:Opry 100 shows Friday (Randy Travis\, Josh Turner\, Ricky Skag
+ gs) and Saturday (Ashley McBryde\, Gretchen Wilson)\, then Opry Country Ch
+ ristmas on Sunday with Scotty McCreery and Ashley McBryde. Tickets. Detail
+ s: https://weekendscout.app/e/nashville/grand-ole-opry-dec-11-13/
+URL:https://weekendscout.app/e/nashville/grand-ole-opry-dec-11-13/
 END:VEVENT
 BEGIN:VEVENT
-UID:nashville-grand-ole-opry-dec-4-6-sun-0@weekendscout.app
-DTSTAMP:20261207T084133Z
-DTSTART:20261207T010000Z
-DTEND:20261207T030000Z
+UID:nashville-grand-ole-opry-dec-11-13-sun-0@weekendscout.app
+DTSTAMP:20261207T085844Z
+DTSTART:20261214T010000Z
+DTEND:20261214T030000Z
 SUMMARY:Grand Ole Opry
 LOCATION:Grand Ole Opry House\, 600 Opry Mills Dr\, Nashville\, TN 37214
-DESCRIPTION:Opry 100 shows Friday (Craig Morgan\, John Conlee) and Saturda
- y (Bill Anderson\, James Barker Band)\, then Opry Country Christmas on Sun
- day with The War And Treaty and Riders In The Sky. Tickets. Details: https
- ://weekendscout.app/e/nashville/grand-ole-opry-dec-4-6/
-URL:https://weekendscout.app/e/nashville/grand-ole-opry-dec-4-6/
+DESCRIPTION:Opry 100 shows Friday (Randy Travis\, Josh Turner\, Ricky Skag
+ gs) and Saturday (Ashley McBryde\, Gretchen Wilson)\, then Opry Country Ch
+ ristmas on Sunday with Scotty McCreery and Ashley McBryde. Tickets. Detail
+ s: https://weekendscout.app/e/nashville/grand-ole-opry-dec-11-13/
+URL:https://weekendscout.app/e/nashville/grand-ole-opry-dec-11-13/
 END:VEVENT
 BEGIN:VEVENT
-UID:nashville-predators-blue-jackets-sat-0@weekendscout.app
-DTSTAMP:20261207T084133Z
-DTSTART:20261205T190000Z
-DTEND:20261205T210000Z
-SUMMARY:Predators vs. Columbus Blue Jackets
+UID:nashville-leanne-morgan-bridgestone-fri-0@weekendscout.app
+DTSTAMP:20261207T085844Z
+DTSTART:20261212T010000Z
+DTEND:20261212T030000Z
+SUMMARY:Leanne Morgan: The Time Of Our Lives Tour
 LOCATION:Bridgestone Arena\, 501 Broadway\, Nashville\, TN 37203
-DESCRIPTION:The Preds host Columbus in a 1 p.m. Saturday matinee downtown.
-  Tickets. Details: https://weekendscout.app/e/nashville/predators-blue-jac
- kets/
-URL:https://weekendscout.app/e/nashville/predators-blue-jackets/
+DESCRIPTION:The Tennessee-raised comedian brings her arena tour downtown F
+ riday night\; doors open at 5:30 p.m. Tickets. Details: https://weekendsco
+ ut.app/e/nashville/leanne-morgan-bridgestone/
+URL:https://weekendscout.app/e/nashville/leanne-morgan-bridgestone/
 END:VEVENT
 BEGIN:VEVENT
-UID:nashville-titans-commanders-sun-0@weekendscout.app
-DTSTAMP:20261207T084133Z
-DTSTART:20261206T180000Z
-DTEND:20261206T200000Z
-SUMMARY:Titans vs. Washington Commanders
-LOCATION:Nissan Stadium\, 1 Titans Way\, Nashville\, TN 37213
-DESCRIPTION:The Titans host Washington at noon\, with Dave McGinnis induct
- ed into the Titans Ring of Honor at halftime. Check ticket prices. Details
- : https://weekendscout.app/e/nashville/titans-commanders/
-URL:https://weekendscout.app/e/nashville/titans-commanders/
+UID:nashville-tommee-profitt-birth-of-a-king-sat-0@weekendscout.app
+DTSTAMP:20261207T085844Z
+DTSTART:20261213T013000Z
+DTEND:20261213T033000Z
+SUMMARY:Tommee Profitt: The Birth of a King
+LOCATION:Bridgestone Arena\, 501 Broadway\, Nashville\, TN 37203
+DESCRIPTION:A big live Christmas show based on Tommee Profitt's album\, wi
+ th 20-plus artists\, a 60-piece orchestra\, a 100-voice choir and a full b
+ and. Tickets. Details: https://weekendscout.app/e/nashville/tommee-profitt
+ -birth-of-a-king/
+URL:https://weekendscout.app/e/nashville/tommee-profitt-birth-of-a-king/
+END:VEVENT
+BEGIN:VEVENT
+UID:nashville-tommee-profitt-birth-of-a-king-sun-0@weekendscout.app
+DTSTAMP:20261207T085844Z
+DTSTART:20261214T010000Z
+DTEND:20261214T030000Z
+SUMMARY:Tommee Profitt: The Birth of a King
+LOCATION:Bridgestone Arena\, 501 Broadway\, Nashville\, TN 37203
+DESCRIPTION:A big live Christmas show based on Tommee Profitt's album\, wi
+ th 20-plus artists\, a 60-piece orchestra\, a 100-voice choir and a full b
+ and. Tickets. Details: https://weekendscout.app/e/nashville/tommee-profitt
+ -birth-of-a-king/
+URL:https://weekendscout.app/e/nashville/tommee-profitt-birth-of-a-king/
+END:VEVENT
+BEGIN:VEVENT
+UID:nashville-drew-ellie-holcomb-neighborly-christmas-fri-0@weekendscout.app
+DTSTAMP:20261207T085844Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+TRANSP:TRANSPARENT
+SUMMARY:Drew and Ellie Holcomb's Neighborly Christmas
+LOCATION:Schermerhorn Symphony Center\, 1 Symphony Pl\, Nashville\, TN 372
+ 01
+DESCRIPTION:The Nashville husband-and-wife duo's annual holiday concert at
+  the Schermerhorn (presented without the Nashville Symphony). Check the ti
+ cket page for the start time. Tickets. Details: https://weekendscout.app/e
+ /nashville/drew-ellie-holcomb-neighborly-christmas/
+URL:https://weekendscout.app/e/nashville/drew-ellie-holcomb-neighborly-christmas/
+END:VEVENT
+BEGIN:VEVENT
+UID:nashville-nashville-nights-under-lights-dec-12-sat-0@weekendscout.app
+DTSTAMP:20261207T085844Z
+DTSTART:20261213T020000Z
+DTEND:20261213T033000Z
+SUMMARY:Nashville Nights Under Lights
+LOCATION:Riverfront Park\, 100 1st Ave N\, Nashville\, TN 37201
+DESCRIPTION:A free riverfront night of music and lights from 8 to 9:30 p.m
+ .\, ending with a 10-minute drone show at 9:15. Part of the Winter Rocks s
+ eries. Free. Details: https://weekendscout.app/e/nashville/nashville-night
+ s-under-lights-dec-12/
+URL:https://weekendscout.app/e/nashville/nashville-nights-under-lights-dec-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:nashville-nashvillage-holiday-market-fri-0@weekendscout.app
+DTSTAMP:20261207T085844Z
+DTSTART:20261211T170000Z
+DTEND:20261211T190000Z
+SUMMARY:Nashvillage Holiday Market
+LOCATION:Walk of Fame Park\, 121 4th Ave S\, Nashville\, TN 37201
+DESCRIPTION:The free downtown holiday market's final weekend opens at 11 a
+ .m. daily\, with a Christmas Vacation movie night Friday 7–9 p.m. and a 
+ Kids & Family Day with Santa photos Saturday. Free. Details: https://weeke
+ ndscout.app/e/nashville/nashvillage-holiday-market/
+URL:https://weekendscout.app/e/nashville/nashvillage-holiday-market/
+END:VEVENT
+BEGIN:VEVENT
+UID:nashville-nashvillage-holiday-market-sat-0@weekendscout.app
+DTSTAMP:20261207T085844Z
+DTSTART:20261212T170000Z
+DTEND:20261212T190000Z
+SUMMARY:Nashvillage Holiday Market
+LOCATION:Walk of Fame Park\, 121 4th Ave S\, Nashville\, TN 37201
+DESCRIPTION:The free downtown holiday market's final weekend opens at 11 a
+ .m. daily\, with a Christmas Vacation movie night Friday 7–9 p.m. and a 
+ Kids & Family Day with Santa photos Saturday. Free. Details: https://weeke
+ ndscout.app/e/nashville/nashvillage-holiday-market/
+URL:https://weekendscout.app/e/nashville/nashvillage-holiday-market/
+END:VEVENT
+BEGIN:VEVENT
+UID:nashville-nashvillage-holiday-market-sun-0@weekendscout.app
+DTSTAMP:20261207T085844Z
+DTSTART:20261213T170000Z
+DTEND:20261213T190000Z
+SUMMARY:Nashvillage Holiday Market
+LOCATION:Walk of Fame Park\, 121 4th Ave S\, Nashville\, TN 37201
+DESCRIPTION:The free downtown holiday market's final weekend opens at 11 a
+ .m. daily\, with a Christmas Vacation movie night Friday 7–9 p.m. and a 
+ Kids & Family Day with Santa photos Saturday. Free. Details: https://weeke
+ ndscout.app/e/nashville/nashvillage-holiday-market/
+URL:https://weekendscout.app/e/nashville/nashvillage-holiday-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:nashville-nashville-zoo-glow-wild-fri-0@weekendscout.app
-DTSTAMP:20261207T084133Z
-DTSTART:20261204T230000Z
-DTEND:20261205T030000Z
+DTSTAMP:20261207T085844Z
+DTSTART:20261211T230000Z
+DTEND:20261212T030000Z
 SUMMARY:Glow Wild at Nashville Zoo
 LOCATION:Nashville Zoo at Grassmere\, 3777 Nolensville Pike\, Nashville\, 
  TN 37211
@@ -205,9 +267,9 @@ URL:https://weekendscout.app/e/nashville/nashville-zoo-glow-wild/
 END:VEVENT
 BEGIN:VEVENT
 UID:nashville-nashville-zoo-glow-wild-sat-0@weekendscout.app
-DTSTAMP:20261207T084133Z
-DTSTART:20261205T230000Z
-DTEND:20261206T030000Z
+DTSTAMP:20261207T085844Z
+DTSTART:20261212T230000Z
+DTEND:20261213T030000Z
 SUMMARY:Glow Wild at Nashville Zoo
 LOCATION:Nashville Zoo at Grassmere\, 3777 Nolensville Pike\, Nashville\, 
  TN 37211
@@ -219,9 +281,9 @@ URL:https://weekendscout.app/e/nashville/nashville-zoo-glow-wild/
 END:VEVENT
 BEGIN:VEVENT
 UID:nashville-nashville-zoo-glow-wild-sun-0@weekendscout.app
-DTSTAMP:20261207T084133Z
-DTSTART:20261206T230000Z
-DTEND:20261207T030000Z
+DTSTAMP:20261207T085844Z
+DTSTART:20261213T230000Z
+DTEND:20261214T030000Z
 SUMMARY:Glow Wild at Nashville Zoo
 LOCATION:Nashville Zoo at Grassmere\, 3777 Nolensville Pike\, Nashville\, 
  TN 37211
@@ -233,9 +295,9 @@ URL:https://weekendscout.app/e/nashville/nashville-zoo-glow-wild/
 END:VEVENT
 BEGIN:VEVENT
 UID:nashville-cheekwood-holiday-lights-fri-0@weekendscout.app
-DTSTAMP:20261207T084133Z
-DTSTART:20261204T223000Z
-DTEND:20261205T040000Z
+DTSTAMP:20261207T085844Z
+DTSTART:20261211T223000Z
+DTEND:20261212T040000Z
 SUMMARY:Holiday LIGHTS at Cheekwood
 LOCATION:Cheekwood Estate & Gardens\, 1200 Forrest Park Dr\, Nashville\, T
  N 37205
@@ -247,9 +309,9 @@ URL:https://weekendscout.app/e/nashville/cheekwood-holiday-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:nashville-cheekwood-holiday-lights-sat-0@weekendscout.app
-DTSTAMP:20261207T084133Z
-DTSTART:20261205T223000Z
-DTEND:20261206T040000Z
+DTSTAMP:20261207T085844Z
+DTSTART:20261212T223000Z
+DTEND:20261213T040000Z
 SUMMARY:Holiday LIGHTS at Cheekwood
 LOCATION:Cheekwood Estate & Gardens\, 1200 Forrest Park Dr\, Nashville\, T
  N 37205
@@ -261,9 +323,9 @@ URL:https://weekendscout.app/e/nashville/cheekwood-holiday-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:nashville-cheekwood-holiday-lights-sun-0@weekendscout.app
-DTSTAMP:20261207T084133Z
-DTSTART:20261206T223000Z
-DTEND:20261207T040000Z
+DTSTAMP:20261207T085844Z
+DTSTART:20261213T223000Z
+DTEND:20261214T040000Z
 SUMMARY:Holiday LIGHTS at Cheekwood
 LOCATION:Cheekwood Estate & Gardens\, 1200 Forrest Park Dr\, Nashville\, T
  N 37205
@@ -272,86 +334,5 @@ DESCRIPTION:Cheekwood's gardens glow with holiday lights nightly from 4:30
  are free. From $20. Details: https://weekendscout.app/e/nashville/cheekwoo
  d-holiday-lights/
 URL:https://weekendscout.app/e/nashville/cheekwood-holiday-lights/
-END:VEVENT
-BEGIN:VEVENT
-UID:nashville-nashvillage-holiday-market-fri-0@weekendscout.app
-DTSTAMP:20261207T084133Z
-DTSTART:20261204T170000Z
-DTEND:20261205T030000Z
-SUMMARY:Nashvillage Holiday Market
-LOCATION:Walk of Fame Park\, 121 4th Ave S\, Nashville\, TN 37201
-DESCRIPTION:A free outdoor holiday market downtown with local vendors\, op
- en 11 a.m. to 9 p.m. Friday and Saturday and 11 a.m. to 5 p.m. Sunday. A 2
- 1+ Holiday Cocktail Bash on Saturday night is ticketed. Free. Details: htt
- ps://weekendscout.app/e/nashville/nashvillage-holiday-market/
-URL:https://weekendscout.app/e/nashville/nashvillage-holiday-market/
-END:VEVENT
-BEGIN:VEVENT
-UID:nashville-nashvillage-holiday-market-sat-0@weekendscout.app
-DTSTAMP:20261207T084133Z
-DTSTART:20261205T170000Z
-DTEND:20261206T030000Z
-SUMMARY:Nashvillage Holiday Market
-LOCATION:Walk of Fame Park\, 121 4th Ave S\, Nashville\, TN 37201
-DESCRIPTION:A free outdoor holiday market downtown with local vendors\, op
- en 11 a.m. to 9 p.m. Friday and Saturday and 11 a.m. to 5 p.m. Sunday. A 2
- 1+ Holiday Cocktail Bash on Saturday night is ticketed. Free. Details: htt
- ps://weekendscout.app/e/nashville/nashvillage-holiday-market/
-URL:https://weekendscout.app/e/nashville/nashvillage-holiday-market/
-END:VEVENT
-BEGIN:VEVENT
-UID:nashville-nashvillage-holiday-market-sun-0@weekendscout.app
-DTSTAMP:20261207T084133Z
-DTSTART:20261206T170000Z
-DTEND:20261206T230000Z
-SUMMARY:Nashvillage Holiday Market
-LOCATION:Walk of Fame Park\, 121 4th Ave S\, Nashville\, TN 37201
-DESCRIPTION:A free outdoor holiday market downtown with local vendors\, op
- en 11 a.m. to 9 p.m. Friday and Saturday and 11 a.m. to 5 p.m. Sunday. A 2
- 1+ Holiday Cocktail Bash on Saturday night is ticketed. Free. Details: htt
- ps://weekendscout.app/e/nashville/nashvillage-holiday-market/
-URL:https://weekendscout.app/e/nashville/nashvillage-holiday-market/
-END:VEVENT
-BEGIN:VEVENT
-UID:nashville-gaylord-opryland-country-christmas-fri-0@weekendscout.app
-DTSTAMP:20261207T084133Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-TRANSP:TRANSPARENT
-SUMMARY:A Country Christmas at Gaylord Opryland
-LOCATION:Gaylord Opryland Resort\, 2800 Opryland Dr\, Nashville\, TN 37214
-DESCRIPTION:Walk the resort's decorated atriums and catch the free Delta A
- trium light and fountain show\; ICE! featuring Home Alone and other attrac
- tions are ticketed. Free to look\; ICE! ticketed. Details: https://weekend
- scout.app/e/nashville/gaylord-opryland-country-christmas/
-URL:https://weekendscout.app/e/nashville/gaylord-opryland-country-christmas/
-END:VEVENT
-BEGIN:VEVENT
-UID:nashville-gaylord-opryland-country-christmas-sat-0@weekendscout.app
-DTSTAMP:20261207T084133Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-TRANSP:TRANSPARENT
-SUMMARY:A Country Christmas at Gaylord Opryland
-LOCATION:Gaylord Opryland Resort\, 2800 Opryland Dr\, Nashville\, TN 37214
-DESCRIPTION:Walk the resort's decorated atriums and catch the free Delta A
- trium light and fountain show\; ICE! featuring Home Alone and other attrac
- tions are ticketed. Free to look\; ICE! ticketed. Details: https://weekend
- scout.app/e/nashville/gaylord-opryland-country-christmas/
-URL:https://weekendscout.app/e/nashville/gaylord-opryland-country-christmas/
-END:VEVENT
-BEGIN:VEVENT
-UID:nashville-gaylord-opryland-country-christmas-sun-0@weekendscout.app
-DTSTAMP:20261207T084133Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-TRANSP:TRANSPARENT
-SUMMARY:A Country Christmas at Gaylord Opryland
-LOCATION:Gaylord Opryland Resort\, 2800 Opryland Dr\, Nashville\, TN 37214
-DESCRIPTION:Walk the resort's decorated atriums and catch the free Delta A
- trium light and fountain show\; ICE! featuring Home Alone and other attrac
- tions are ticketed. Free to look\; ICE! ticketed. Details: https://weekend
- scout.app/e/nashville/gaylord-opryland-country-christmas/
-URL:https://weekendscout.app/e/nashville/gaylord-opryland-country-christmas/
 END:VEVENT
 END:VCALENDAR
