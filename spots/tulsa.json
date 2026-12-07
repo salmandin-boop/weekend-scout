@@ -1,7 +1,7 @@
 {
   "city": "tulsa",
-  "updated": "2026-11-25",
-  "source": "Philbrook official site (Nov 2026). Restaurants not yet added.",
+  "updated": "2026-12-07",
+  "source": "Philbrook official site and Tulsa Botanic Garden official site (Dec 2026). Restaurants and bars not yet added (could not be verified this week).",
   "spots": [
     {
       "name": "Philbrook Museum of Art",
@@ -10,9 +10,20 @@
       "area": "Midtown",
       "lat": 36.12385,
       "lon": -95.97009,
-      "price": "Tickets",
-      "blurb": "Art museum in a 1920s villa with formal gardens; holiday Festival lights run through Dec. 23.",
-      "blurbEs": "Museo de arte en una villa de los años 20 con jardines formales; las luces navideñas del Festival siguen hasta el 23 de diciembre."
+      "price": "$18 adults, $8 youth",
+      "blurb": "Art museum in a 1920s villa with formal gardens; holiday Festival Nights light up the gardens on select evenings through Dec. 27.",
+      "blurbEs": "Museo de arte en una villa de los años 20 con jardines formales; las Festival Nights iluminan los jardines en noches seleccionadas hasta el 27 de diciembre."
+    },
+    {
+      "name": "Tulsa Botanic Garden",
+      "kind": "always",
+      "cuisine": "",
+      "area": "North Tulsa",
+      "lat": 36.20657,
+      "lon": -96.06213,
+      "price": "$20 adults, $9 kids (Garden of Lights)",
+      "blurb": "Gardens northwest of downtown; through Dec. 30 the Botanic Garden of Lights opens evenings from 5 to 9 p.m., on paved, stroller- and wheelchair-friendly paths.",
+      "blurbEs": "Jardines al noroeste del centro; hasta el 30 de diciembre el Botanic Garden of Lights abre por las noches de 5 a 9 p.m., con senderos pavimentados aptos para carriolas y sillas de ruedas."
     }
   ]
 }

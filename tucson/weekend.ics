@@ -8,224 +8,261 @@ X-WR-CALDESC:Hand-checked weekend picks in Tucson, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:tucson-lightsup-tucson-botanical-gardens-2026-12-04-fri-0@weekendscout.app
-DTSTAMP:20261207T102949Z
-DTSTART:20261205T010000Z
-DTEND:20261205T043000Z
+UID:tucson-fourth-avenue-winter-street-fair-2026-12-11-fri-0@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261211T170000Z
+DTEND:20261212T000000Z
+SUMMARY:Fourth Avenue Winter Street Fair
+LOCATION:Fourth Avenue\, N 4th Ave\, Tucson\, AZ 85705
+DESCRIPTION:Arts and crafts booths\, food and street performers fill histo
+ ric Fourth Avenue for three days. Admission is free. Free. Details: https:
+ //weekendscout.app/e/tucson/fourth-avenue-winter-street-fair-2026-12-11/
+URL:https://weekendscout.app/e/tucson/fourth-avenue-winter-street-fair-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:tucson-fourth-avenue-winter-street-fair-2026-12-11-sat-0@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261212T170000Z
+DTEND:20261213T000000Z
+SUMMARY:Fourth Avenue Winter Street Fair
+LOCATION:Fourth Avenue\, N 4th Ave\, Tucson\, AZ 85705
+DESCRIPTION:Arts and crafts booths\, food and street performers fill histo
+ ric Fourth Avenue for three days. Admission is free. Free. Details: https:
+ //weekendscout.app/e/tucson/fourth-avenue-winter-street-fair-2026-12-11/
+URL:https://weekendscout.app/e/tucson/fourth-avenue-winter-street-fair-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:tucson-fourth-avenue-winter-street-fair-2026-12-11-sun-0@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261213T170000Z
+DTEND:20261213T230000Z
+SUMMARY:Fourth Avenue Winter Street Fair
+LOCATION:Fourth Avenue\, N 4th Ave\, Tucson\, AZ 85705
+DESCRIPTION:Arts and crafts booths\, food and street performers fill histo
+ ric Fourth Avenue for three days. Admission is free. Free. Details: https:
+ //weekendscout.app/e/tucson/fourth-avenue-winter-street-fair-2026-12-11/
+URL:https://weekendscout.app/e/tucson/fourth-avenue-winter-street-fair-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:tucson-lightsup-tucson-botanical-gardens-2026-12-11-fri-0@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261212T010000Z
+DTEND:20261212T043000Z
 SUMMARY:LightsUp! A Festival of Illumination
 LOCATION:Tucson Botanical Gardens\, 2150 N Alvernon Way\, Tucson\, AZ 8571
  2
 DESCRIPTION:The gardens’ evening light festival\, open Tuesday to Sunday
-  through January 10. Last tickets at 9 p.m.\; it can sell out\, so book ah
- ead. Tickets. Details: https://weekendscout.app/e/tucson/lightsup-tucson-b
- otanical-gardens-2026-12-04/
-URL:https://weekendscout.app/e/tucson/lightsup-tucson-botanical-gardens-2026-12-04/
+  through January 10. Last tickets at 9 p.m.\; it does sell out\, so book a
+ head. Tickets. Details: https://weekendscout.app/e/tucson/lightsup-tucson-
+ botanical-gardens-2026-12-11/
+URL:https://weekendscout.app/e/tucson/lightsup-tucson-botanical-gardens-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
-UID:tucson-lightsup-tucson-botanical-gardens-2026-12-04-sat-0@weekendscout.app
-DTSTAMP:20261207T102949Z
-DTSTART:20261206T010000Z
-DTEND:20261206T043000Z
+UID:tucson-lightsup-tucson-botanical-gardens-2026-12-11-sat-0@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261213T010000Z
+DTEND:20261213T043000Z
 SUMMARY:LightsUp! A Festival of Illumination
 LOCATION:Tucson Botanical Gardens\, 2150 N Alvernon Way\, Tucson\, AZ 8571
  2
 DESCRIPTION:The gardens’ evening light festival\, open Tuesday to Sunday
-  through January 10. Last tickets at 9 p.m.\; it can sell out\, so book ah
- ead. Tickets. Details: https://weekendscout.app/e/tucson/lightsup-tucson-b
- otanical-gardens-2026-12-04/
-URL:https://weekendscout.app/e/tucson/lightsup-tucson-botanical-gardens-2026-12-04/
+  through January 10. Last tickets at 9 p.m.\; it does sell out\, so book a
+ head. Tickets. Details: https://weekendscout.app/e/tucson/lightsup-tucson-
+ botanical-gardens-2026-12-11/
+URL:https://weekendscout.app/e/tucson/lightsup-tucson-botanical-gardens-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
-UID:tucson-lightsup-tucson-botanical-gardens-2026-12-04-sun-0@weekendscout.app
-DTSTAMP:20261207T102949Z
-DTSTART:20261207T010000Z
-DTEND:20261207T043000Z
+UID:tucson-lightsup-tucson-botanical-gardens-2026-12-11-sun-0@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261214T010000Z
+DTEND:20261214T043000Z
 SUMMARY:LightsUp! A Festival of Illumination
 LOCATION:Tucson Botanical Gardens\, 2150 N Alvernon Way\, Tucson\, AZ 8571
  2
 DESCRIPTION:The gardens’ evening light festival\, open Tuesday to Sunday
-  through January 10. Last tickets at 9 p.m.\; it can sell out\, so book ah
- ead. Tickets. Details: https://weekendscout.app/e/tucson/lightsup-tucson-b
- otanical-gardens-2026-12-04/
-URL:https://weekendscout.app/e/tucson/lightsup-tucson-botanical-gardens-2026-12-04/
+  through January 10. Last tickets at 9 p.m.\; it does sell out\, so book a
+ head. Tickets. Details: https://weekendscout.app/e/tucson/lightsup-tucson-
+ botanical-gardens-2026-12-11/
+URL:https://weekendscout.app/e/tucson/lightsup-tucson-botanical-gardens-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
-UID:tucson-holiday-nights-tohono-chul-2026-12-05-sat-0@weekendscout.app
-DTSTAMP:20261207T102949Z
-DTSTART:20261206T010000Z
-DTEND:20261206T040000Z
+UID:tucson-holiday-nights-tohono-chul-2026-12-11-fri-0@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261212T010000Z
+DTEND:20261212T040000Z
 SUMMARY:Holiday Nights
 LOCATION:Tohono Chul\, 7366 N Paseo del Norte\, Tucson\, AZ 85704
-DESCRIPTION:Tohono Chul’s gardens glow with holiday lights on its openin
- g public weekend. Friday is members’ night\; under-2s are free. $25 ($10
-  ages 2–17). Details: https://weekendscout.app/e/tucson/holiday-nights-t
- ohono-chul-2026-12-05/
-URL:https://weekendscout.app/e/tucson/holiday-nights-tohono-chul-2026-12-05/
+DESCRIPTION:Tohono Chul’s desert gardens glow with holiday lights Friday
+  through Sunday. Members pay $20 and under-2s are free. $25 ($10 ages 2–
+ 17). Details: https://weekendscout.app/e/tucson/holiday-nights-tohono-chul
+ -2026-12-11/
+URL:https://weekendscout.app/e/tucson/holiday-nights-tohono-chul-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
-UID:tucson-holiday-nights-tohono-chul-2026-12-05-sun-0@weekendscout.app
-DTSTAMP:20261207T102949Z
-DTSTART:20261207T010000Z
-DTEND:20261207T040000Z
+UID:tucson-holiday-nights-tohono-chul-2026-12-11-sat-0@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261213T010000Z
+DTEND:20261213T040000Z
 SUMMARY:Holiday Nights
 LOCATION:Tohono Chul\, 7366 N Paseo del Norte\, Tucson\, AZ 85704
-DESCRIPTION:Tohono Chul’s gardens glow with holiday lights on its openin
- g public weekend. Friday is members’ night\; under-2s are free. $25 ($10
-  ages 2–17). Details: https://weekendscout.app/e/tucson/holiday-nights-t
- ohono-chul-2026-12-05/
-URL:https://weekendscout.app/e/tucson/holiday-nights-tohono-chul-2026-12-05/
+DESCRIPTION:Tohono Chul’s desert gardens glow with holiday lights Friday
+  through Sunday. Members pay $20 and under-2s are free. $25 ($10 ages 2–
+ 17). Details: https://weekendscout.app/e/tucson/holiday-nights-tohono-chul
+ -2026-12-11/
+URL:https://weekendscout.app/e/tucson/holiday-nights-tohono-chul-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
-UID:tucson-tso-scheherazade-2026-12-04-fri-0@weekendscout.app
-DTSTAMP:20261207T102949Z
-DTSTART:20261205T023000Z
-DTEND:20261205T043000Z
-SUMMARY:Tucson Symphony Orchestra: Scheherazade
-LOCATION:Linda Ronstadt Music Hall\, 260 S Church Ave\, Tucson\, AZ 85701
-DESCRIPTION:Guest conductor Christopher Allen leads Rimsky-Korsakov’s Sc
- heherazade\, plus Kris Bowers’ music with violinist Charles Yang. $21–
- $115. Details: https://weekendscout.app/e/tucson/tso-scheherazade-2026-12-
- 04/
-URL:https://weekendscout.app/e/tucson/tso-scheherazade-2026-12-04/
+UID:tucson-holiday-nights-tohono-chul-2026-12-11-sun-0@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261214T010000Z
+DTEND:20261214T040000Z
+SUMMARY:Holiday Nights
+LOCATION:Tohono Chul\, 7366 N Paseo del Norte\, Tucson\, AZ 85704
+DESCRIPTION:Tohono Chul’s desert gardens glow with holiday lights Friday
+  through Sunday. Members pay $20 and under-2s are free. $25 ($10 ages 2–
+ 17). Details: https://weekendscout.app/e/tucson/holiday-nights-tohono-chul
+ -2026-12-11/
+URL:https://weekendscout.app/e/tucson/holiday-nights-tohono-chul-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
-UID:tucson-tso-scheherazade-2026-12-04-sun-0@weekendscout.app
-DTSTAMP:20261207T102949Z
-DTSTART:20261206T210000Z
-DTEND:20261206T230000Z
-SUMMARY:Tucson Symphony Orchestra: Scheherazade
-LOCATION:Linda Ronstadt Music Hall\, 260 S Church Ave\, Tucson\, AZ 85701
-DESCRIPTION:Guest conductor Christopher Allen leads Rimsky-Korsakov’s Sc
- heherazade\, plus Kris Bowers’ music with violinist Charles Yang. $21–
- $115. Details: https://weekendscout.app/e/tucson/tso-scheherazade-2026-12-
- 04/
-URL:https://weekendscout.app/e/tucson/tso-scheherazade-2026-12-04/
-END:VEVENT
-BEGIN:VEVENT
-UID:tucson-hadestown-broadway-in-tucson-2026-12-04-fri-0@weekendscout.app
-DTSTAMP:20261207T102949Z
-DTSTART:20261205T023000Z
-DTEND:20261205T043000Z
-SUMMARY:Hadestown
-LOCATION:Centennial Hall\, 1020 E University Blvd\, Tucson\, AZ 85721
-DESCRIPTION:The Tony-winning folk-opera musical on tour with Broadway in T
- ucson\, three days only. Recommended for ages 8 and up. Tickets. Details: 
- https://weekendscout.app/e/tucson/hadestown-broadway-in-tucson-2026-12-04/
-URL:https://weekendscout.app/e/tucson/hadestown-broadway-in-tucson-2026-12-04/
-END:VEVENT
-BEGIN:VEVENT
-UID:tucson-hadestown-broadway-in-tucson-2026-12-04-sat-0@weekendscout.app
-DTSTAMP:20261207T102949Z
-DTSTART:20261206T023000Z
-DTEND:20261206T043000Z
-SUMMARY:Hadestown
-LOCATION:Centennial Hall\, 1020 E University Blvd\, Tucson\, AZ 85721
-DESCRIPTION:The Tony-winning folk-opera musical on tour with Broadway in T
- ucson\, three days only. Recommended for ages 8 and up. Tickets. Details: 
- https://weekendscout.app/e/tucson/hadestown-broadway-in-tucson-2026-12-04/
-URL:https://weekendscout.app/e/tucson/hadestown-broadway-in-tucson-2026-12-04/
-END:VEVENT
-BEGIN:VEVENT
-UID:tucson-hadestown-broadway-in-tucson-2026-12-04-sun-0@weekendscout.app
-DTSTAMP:20261207T102949Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-TRANSP:TRANSPARENT
-SUMMARY:Hadestown
-LOCATION:Centennial Hall\, 1020 E University Blvd\, Tucson\, AZ 85721
-DESCRIPTION:The Tony-winning folk-opera musical on tour with Broadway in T
- ucson\, three days only. Recommended for ages 8 and up. Tickets. Details: 
- https://weekendscout.app/e/tucson/hadestown-broadway-in-tucson-2026-12-04/
-URL:https://weekendscout.app/e/tucson/hadestown-broadway-in-tucson-2026-12-04/
-END:VEVENT
-BEGIN:VEVENT
-UID:tucson-little-shop-of-horrors-atc-2026-12-04-fri-0@weekendscout.app
-DTSTAMP:20261207T102949Z
-DTSTART:20261205T023000Z
-DTEND:20261205T043000Z
-SUMMARY:Little Shop of Horrors
-LOCATION:Temple of Music and Art\, 330 S Scott Ave\, Tucson\, AZ 85701
-DESCRIPTION:Arizona Theatre Company’s take on the cult musical about a f
- lorist and his bloodthirsty plant\, running through December 20. Friday is
-  Pride Night. Tickets. Details: https://weekendscout.app/e/tucson/little-s
- hop-of-horrors-atc-2026-12-04/
-URL:https://weekendscout.app/e/tucson/little-shop-of-horrors-atc-2026-12-04/
-END:VEVENT
-BEGIN:VEVENT
-UID:tucson-little-shop-of-horrors-atc-2026-12-04-sat-0@weekendscout.app
-DTSTAMP:20261207T102949Z
-DTSTART:20261205T210000Z
-DTEND:20261205T230000Z
-SUMMARY:Little Shop of Horrors
-LOCATION:Temple of Music and Art\, 330 S Scott Ave\, Tucson\, AZ 85701
-DESCRIPTION:Arizona Theatre Company’s take on the cult musical about a f
- lorist and his bloodthirsty plant\, running through December 20. Friday is
-  Pride Night. Tickets. Details: https://weekendscout.app/e/tucson/little-s
- hop-of-horrors-atc-2026-12-04/
-URL:https://weekendscout.app/e/tucson/little-shop-of-horrors-atc-2026-12-04/
-END:VEVENT
-BEGIN:VEVENT
-UID:tucson-little-shop-of-horrors-atc-2026-12-04-sat-1@weekendscout.app
-DTSTAMP:20261207T102949Z
-DTSTART:20261206T023000Z
-DTEND:20261206T043000Z
-SUMMARY:Little Shop of Horrors
-LOCATION:Temple of Music and Art\, 330 S Scott Ave\, Tucson\, AZ 85701
-DESCRIPTION:Arizona Theatre Company’s take on the cult musical about a f
- lorist and his bloodthirsty plant\, running through December 20. Friday is
-  Pride Night. Tickets. Details: https://weekendscout.app/e/tucson/little-s
- hop-of-horrors-atc-2026-12-04/
-URL:https://weekendscout.app/e/tucson/little-shop-of-horrors-atc-2026-12-04/
-END:VEVENT
-BEGIN:VEVENT
-UID:tucson-little-shop-of-horrors-atc-2026-12-04-sun-0@weekendscout.app
-DTSTAMP:20261207T102949Z
-DTSTART:20261206T220000Z
-DTEND:20261207T000000Z
-SUMMARY:Little Shop of Horrors
-LOCATION:Temple of Music and Art\, 330 S Scott Ave\, Tucson\, AZ 85701
-DESCRIPTION:Arizona Theatre Company’s take on the cult musical about a f
- lorist and his bloodthirsty plant\, running through December 20. Friday is
-  Pride Night. Tickets. Details: https://weekendscout.app/e/tucson/little-s
- hop-of-horrors-atc-2026-12-04/
-URL:https://weekendscout.app/e/tucson/little-shop-of-horrors-atc-2026-12-04/
-END:VEVENT
-BEGIN:VEVENT
-UID:tucson-aj-mclean-fox-tucson-2026-12-05-sat-0@weekendscout.app
-DTSTAMP:20261207T102949Z
-DTSTART:20261206T023000Z
-DTEND:20261206T043000Z
-SUMMARY:AJ McLean presents Alexander James: The Better Man Tour
+UID:tucson-wbc-nutcracker-fox-tucson-2026-12-11-fri-0@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261212T020000Z
+DTEND:20261212T040000Z
+SUMMARY:World Ballet Company: The Nutcracker
 LOCATION:Fox Tucson Theatre\, 17 W Congress St\, Tucson\, AZ 85701
-DESCRIPTION:The Backstreet Boys singer on his first solo tour\, at the res
- tored 1930 downtown theater. Prices include fees. $24–$93. Details: http
- s://weekendscout.app/e/tucson/aj-mclean-fox-tucson-2026-12-05/
-URL:https://weekendscout.app/e/tucson/aj-mclean-fox-tucson-2026-12-05/
+DESCRIPTION:A touring Nutcracker with 40 dancers and more than 150 hand-se
+ wn costumes\, about 1 hour 40 minutes with intermission. Recommended for a
+ ges 2 and up\; prices include fees. $62–$137. Details: https://weekendsc
+ out.app/e/tucson/wbc-nutcracker-fox-tucson-2026-12-11/
+URL:https://weekendscout.app/e/tucson/wbc-nutcracker-fox-tucson-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
-UID:tucson-holiday-classic-films-fox-tucson-2026-12-06-sun-0@weekendscout.app
-DTSTAMP:20261207T102949Z
-DTSTART:20261206T210000Z
-DTEND:20261206T230000Z
-SUMMARY:Holiday Classics: Holiday Affair & The Apartment
+UID:tucson-wbc-nutcracker-fox-tucson-2026-12-11-sat-0@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261212T210000Z
+DTEND:20261212T230000Z
+SUMMARY:World Ballet Company: The Nutcracker
 LOCATION:Fox Tucson Theatre\, 17 W Congress St\, Tucson\, AZ 85701
-DESCRIPTION:A Sunday double bill of holiday-set classics on the big screen
- : Holiday Affair (1949) at 2 p.m.\, then The Apartment (1960) at 4 p.m. $1
- 2 per film. $12. Details: https://weekendscout.app/e/tucson/holiday-classi
- c-films-fox-tucson-2026-12-06/
-URL:https://weekendscout.app/e/tucson/holiday-classic-films-fox-tucson-2026-12-06/
+DESCRIPTION:A touring Nutcracker with 40 dancers and more than 150 hand-se
+ wn costumes\, about 1 hour 40 minutes with intermission. Recommended for a
+ ges 2 and up\; prices include fees. $62–$137. Details: https://weekendsc
+ out.app/e/tucson/wbc-nutcracker-fox-tucson-2026-12-11/
+URL:https://weekendscout.app/e/tucson/wbc-nutcracker-fox-tucson-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
-UID:tucson-holiday-classic-films-fox-tucson-2026-12-06-sun-1@weekendscout.app
-DTSTAMP:20261207T102949Z
-DTSTART:20261206T230000Z
-DTEND:20261207T010000Z
-SUMMARY:Holiday Classics: Holiday Affair & The Apartment
-LOCATION:Fox Tucson Theatre\, 17 W Congress St\, Tucson\, AZ 85701
-DESCRIPTION:A Sunday double bill of holiday-set classics on the big screen
- : Holiday Affair (1949) at 2 p.m.\, then The Apartment (1960) at 4 p.m. $1
- 2 per film. $12. Details: https://weekendscout.app/e/tucson/holiday-classi
- c-films-fox-tucson-2026-12-06/
-URL:https://weekendscout.app/e/tucson/holiday-classic-films-fox-tucson-2026-12-06/
+UID:tucson-magical-cirque-christmas-centennial-hall-2026-12-11-fri-0@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261212T023000Z
+DTEND:20261212T043000Z
+SUMMARY:A Magical Cirque Christmas
+LOCATION:Centennial Hall\, 1020 E University Blvd\, Tucson\, AZ 85721
+DESCRIPTION:Circus acts\, magic and holiday music from Broadway in Tucson\
+ , two nights only. Recommended for ages 5 and up\; everyone needs a ticket
+ . Tickets. Details: https://weekendscout.app/e/tucson/magical-cirque-chris
+ tmas-centennial-hall-2026-12-11/
+URL:https://weekendscout.app/e/tucson/magical-cirque-christmas-centennial-hall-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:tucson-magical-cirque-christmas-centennial-hall-2026-12-11-sat-0@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261213T023000Z
+DTEND:20261213T043000Z
+SUMMARY:A Magical Cirque Christmas
+LOCATION:Centennial Hall\, 1020 E University Blvd\, Tucson\, AZ 85721
+DESCRIPTION:Circus acts\, magic and holiday music from Broadway in Tucson\
+ , two nights only. Recommended for ages 5 and up\; everyone needs a ticket
+ . Tickets. Details: https://weekendscout.app/e/tucson/magical-cirque-chris
+ tmas-centennial-hall-2026-12-11/
+URL:https://weekendscout.app/e/tucson/magical-cirque-christmas-centennial-hall-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:tucson-little-shop-of-horrors-atc-2026-12-11-fri-0@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261212T023000Z
+DTEND:20261212T043000Z
+SUMMARY:Little Shop of Horrors
+LOCATION:Temple of Music and Art\, 330 S Scott Ave\, Tucson\, AZ 85701
+DESCRIPTION:Arizona Theatre Company’s family-friendly take on the cult m
+ usical about a florist and his bloodthirsty plant. The Tucson run ends Dec
+ ember 20. Tickets. Details: https://weekendscout.app/e/tucson/little-shop-
+ of-horrors-atc-2026-12-11/
+URL:https://weekendscout.app/e/tucson/little-shop-of-horrors-atc-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:tucson-little-shop-of-horrors-atc-2026-12-11-sat-0@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261212T210000Z
+DTEND:20261212T230000Z
+SUMMARY:Little Shop of Horrors
+LOCATION:Temple of Music and Art\, 330 S Scott Ave\, Tucson\, AZ 85701
+DESCRIPTION:Arizona Theatre Company’s family-friendly take on the cult m
+ usical about a florist and his bloodthirsty plant. The Tucson run ends Dec
+ ember 20. Tickets. Details: https://weekendscout.app/e/tucson/little-shop-
+ of-horrors-atc-2026-12-11/
+URL:https://weekendscout.app/e/tucson/little-shop-of-horrors-atc-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:tucson-little-shop-of-horrors-atc-2026-12-11-sat-1@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261213T023000Z
+DTEND:20261213T043000Z
+SUMMARY:Little Shop of Horrors
+LOCATION:Temple of Music and Art\, 330 S Scott Ave\, Tucson\, AZ 85701
+DESCRIPTION:Arizona Theatre Company’s family-friendly take on the cult m
+ usical about a florist and his bloodthirsty plant. The Tucson run ends Dec
+ ember 20. Tickets. Details: https://weekendscout.app/e/tucson/little-shop-
+ of-horrors-atc-2026-12-11/
+URL:https://weekendscout.app/e/tucson/little-shop-of-horrors-atc-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:tucson-little-shop-of-horrors-atc-2026-12-11-sun-0@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261213T220000Z
+DTEND:20261214T000000Z
+SUMMARY:Little Shop of Horrors
+LOCATION:Temple of Music and Art\, 330 S Scott Ave\, Tucson\, AZ 85701
+DESCRIPTION:Arizona Theatre Company’s family-friendly take on the cult m
+ usical about a florist and his bloodthirsty plant. The Tucson run ends Dec
+ ember 20. Tickets. Details: https://weekendscout.app/e/tucson/little-shop-
+ of-horrors-atc-2026-12-11/
+URL:https://weekendscout.app/e/tucson/little-shop-of-horrors-atc-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:tucson-roadrunners-henderson-2026-12-11-fri-0@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261212T020000Z
+DTEND:20261212T040000Z
+SUMMARY:Tucson Roadrunners vs. Henderson Silver Knights
+LOCATION:Tucson Arena\, 260 S Church Ave\, Tucson\, AZ 85701
+DESCRIPTION:AHL hockey downtown: the Roadrunners host Henderson on back-to
+ -back nights. Check ticket prices. Details: https://weekendscout.app/e/tuc
+ son/roadrunners-henderson-2026-12-11/
+URL:https://weekendscout.app/e/tucson/roadrunners-henderson-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:tucson-roadrunners-henderson-2026-12-11-sat-0@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261213T020000Z
+DTEND:20261213T040000Z
+SUMMARY:Tucson Roadrunners vs. Henderson Silver Knights
+LOCATION:Tucson Arena\, 260 S Church Ave\, Tucson\, AZ 85701
+DESCRIPTION:AHL hockey downtown: the Roadrunners host Henderson on back-to
+ -back nights. Check ticket prices. Details: https://weekendscout.app/e/tuc
+ son/roadrunners-henderson-2026-12-11/
+URL:https://weekendscout.app/e/tucson/roadrunners-henderson-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:tucson-kathy-griffin-rialto-2026-12-12-sat-0@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261213T030000Z
+DTEND:20261213T050000Z
+SUMMARY:Kathy Griffin: New Face\, New Tour
+LOCATION:Rialto Theatre\, 318 E Congress St\, Tucson\, AZ 85701
+DESCRIPTION:Kathy Griffin brings her New Face\, New Tour stand-up show to 
+ the downtown Rialto. Doors 7 p.m.\; ages 6 and up\; prices include fees. $
+ 46.50–$97.95. Details: https://weekendscout.app/e/tucson/kathy-griffin-r
+ ialto-2026-12-12/
+URL:https://weekendscout.app/e/tucson/kathy-griffin-rialto-2026-12-12/
 END:VEVENT
 END:VCALENDAR

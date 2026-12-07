@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:reno-home-for-the-holidays-greater-nevada-field-2026-12-11-fri-0@weekendscout.app
-DTSTAMP:20261207T102950Z
+DTSTAMP:20261207T110759Z
 DTSTART:20261212T010000Z
 DTEND:20261212T050000Z
 SUMMARY:Home for the Holidays
@@ -22,7 +22,7 @@ URL:https://weekendscout.app/e/reno/home-for-the-holidays-greater-nevada-field-2
 END:VEVENT
 BEGIN:VEVENT
 UID:reno-home-for-the-holidays-greater-nevada-field-2026-12-11-sat-0@weekendscout.app
-DTSTAMP:20261207T102950Z
+DTSTAMP:20261207T110759Z
 DTSTART:20261213T010000Z
 DTEND:20261213T050000Z
 SUMMARY:Home for the Holidays
@@ -35,7 +35,7 @@ URL:https://weekendscout.app/e/reno/home-for-the-holidays-greater-nevada-field-2
 END:VEVENT
 BEGIN:VEVENT
 UID:reno-home-for-the-holidays-greater-nevada-field-2026-12-11-sun-0@weekendscout.app
-DTSTAMP:20261207T102950Z
+DTSTAMP:20261207T110759Z
 DTSTART:20261214T010000Z
 DTEND:20261214T050000Z
 SUMMARY:Home for the Holidays
@@ -48,7 +48,7 @@ URL:https://weekendscout.app/e/reno/home-for-the-holidays-greater-nevada-field-2
 END:VEVENT
 BEGIN:VEVENT
 UID:reno-trivium-grand-sierra-2026-12-11-fri-0@weekendscout.app
-DTSTAMP:20261207T102950Z
+DTSTAMP:20261207T110759Z
 DTSTART:20261212T023500Z
 DTEND:20261212T043500Z
 SUMMARY:Trivium with In Flames
@@ -62,7 +62,7 @@ URL:https://weekendscout.app/e/reno/trivium-grand-sierra-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:reno-nevada-wbb-saint-marys-2026-12-12-sat-0@weekendscout.app
-DTSTAMP:20261207T102950Z
+DTSTAMP:20261207T110759Z
 DTSTART:20261212T210000Z
 DTEND:20261212T230000Z
 SUMMARY:Nevada Wolf Pack vs. Saint Mary's (women's basketball)
@@ -74,7 +74,7 @@ URL:https://weekendscout.app/e/reno/nevada-wbb-saint-marys-2026-12-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:reno-nevada-mbb-sam-houston-2026-12-12-sat-0@weekendscout.app
-DTSTAMP:20261207T102950Z
+DTSTAMP:20261207T110759Z
 DTSTART:20261213T030000Z
 DTEND:20261213T050000Z
 SUMMARY:Nevada Wolf Pack vs. Sam Houston (men's basketball)
@@ -86,7 +86,7 @@ URL:https://weekendscout.app/e/reno/nevada-mbb-sam-houston-2026-12-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:reno-hands-on-second-saturday-nevada-museum-of-art-2026-12-12-sat-0@weekendscout.app
-DTSTAMP:20261207T102950Z
+DTSTAMP:20261207T110759Z
 DTSTART:20261212T180000Z
 DTEND:20261213T020000Z
 SUMMARY:Hands ON! Second Saturday
@@ -99,7 +99,7 @@ URL:https://weekendscout.app/e/reno/hands-on-second-saturday-nevada-museum-of-ar
 END:VEVENT
 BEGIN:VEVENT
 UID:reno-tower-of-power-grand-sierra-2026-12-12-sat-0@weekendscout.app
-DTSTAMP:20261207T102950Z
+DTSTAMP:20261207T110759Z
 DTSTART:20261213T040000Z
 DTEND:20261213T060000Z
 SUMMARY:Tower of Power: Holidays & Hits
@@ -113,7 +113,7 @@ URL:https://weekendscout.app/e/reno/tower-of-power-grand-sierra-2026-12-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:reno-reno-santa-crawl-2026-12-12-sat-0@weekendscout.app
-DTSTAMP:20261207T102950Z
+DTSTAMP:20261207T110759Z
 DTSTART:20261213T040000Z
 DTEND:20261213T075900Z
 SUMMARY:Reno Santa Crawl
@@ -125,7 +125,7 @@ URL:https://weekendscout.app/e/reno/reno-santa-crawl-2026-12-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:reno-laugh-factory-reno-2026-12-11-fri-0@weekendscout.app
-DTSTAMP:20261207T102950Z
+DTSTAMP:20261207T110759Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 TRANSP:TRANSPARENT
@@ -140,7 +140,7 @@ URL:https://weekendscout.app/e/reno/laugh-factory-reno-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:reno-laugh-factory-reno-2026-12-11-sat-0@weekendscout.app
-DTSTAMP:20261207T102950Z
+DTSTAMP:20261207T110759Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
@@ -155,7 +155,7 @@ URL:https://weekendscout.app/e/reno/laugh-factory-reno-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:reno-laugh-factory-reno-2026-12-11-sun-0@weekendscout.app
-DTSTAMP:20261207T102950Z
+DTSTAMP:20261207T110759Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT

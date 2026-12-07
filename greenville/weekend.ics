@@ -8,142 +8,131 @@ X-WR-CALDESC:Hand-checked weekend picks in Greenville, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:greenville-gso-holiday-at-peace-2026-12-04-fri-0@weekendscout.app
-DTSTAMP:20261207T102949Z
-DTSTART:20261205T000000Z
-DTEND:20261205T020000Z
-SUMMARY:Holiday at Peace: Greenville's Favorite Family Christmas Tradition
-LOCATION:Peace Center\, 300 S Main St\, Greenville\, SC 29601
-DESCRIPTION:The Greenville Symphony Orchestra's holiday spectacular mixes 
- old traditions with new surprises\, with national guest artists and local 
- talent. Billed as perfect for ages 7 and up. Tickets. Details: https://wee
- kendscout.app/e/greenville/gso-holiday-at-peace-2026-12-04/
-URL:https://weekendscout.app/e/greenville/gso-holiday-at-peace-2026-12-04/
+UID:greenville-trans-siberian-orchestra-2026-12-11-fri-0@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261211T200000Z
+DTEND:20261211T220000Z
+SUMMARY:Trans-Siberian Orchestra: The Ghosts of Christmas Eve
+LOCATION:Bon Secours Wellness Arena\, 650 N Academy St\, Greenville\, SC 2
+ 9601
+DESCRIPTION:The rock orchestra's 30th-anniversary winter tour brings its l
+ ights-and-lasers holiday show to the arena for two shows on Friday. Ticket
+ s. Details: https://weekendscout.app/e/greenville/trans-siberian-orchestra
+ -2026-12-11/
+URL:https://weekendscout.app/e/greenville/trans-siberian-orchestra-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
-UID:greenville-gso-holiday-at-peace-2026-12-04-sat-0@weekendscout.app
-DTSTAMP:20261207T102949Z
-DTSTART:20261206T000000Z
-DTEND:20261206T020000Z
-SUMMARY:Holiday at Peace: Greenville's Favorite Family Christmas Tradition
-LOCATION:Peace Center\, 300 S Main St\, Greenville\, SC 29601
-DESCRIPTION:The Greenville Symphony Orchestra's holiday spectacular mixes 
- old traditions with new surprises\, with national guest artists and local 
- talent. Billed as perfect for ages 7 and up. Tickets. Details: https://wee
- kendscout.app/e/greenville/gso-holiday-at-peace-2026-12-04/
-URL:https://weekendscout.app/e/greenville/gso-holiday-at-peace-2026-12-04/
+UID:greenville-trans-siberian-orchestra-2026-12-11-fri-1@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261212T003000Z
+DTEND:20261212T023000Z
+SUMMARY:Trans-Siberian Orchestra: The Ghosts of Christmas Eve
+LOCATION:Bon Secours Wellness Arena\, 650 N Academy St\, Greenville\, SC 2
+ 9601
+DESCRIPTION:The rock orchestra's 30th-anniversary winter tour brings its l
+ ights-and-lasers holiday show to the arena for two shows on Friday. Ticket
+ s. Details: https://weekendscout.app/e/greenville/trans-siberian-orchestra
+ -2026-12-11/
+URL:https://weekendscout.app/e/greenville/trans-siberian-orchestra-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
-UID:greenville-gso-holiday-at-peace-2026-12-04-sun-0@weekendscout.app
-DTSTAMP:20261207T102949Z
-DTSTART:20261206T190000Z
-DTEND:20261206T210000Z
-SUMMARY:Holiday at Peace: Greenville's Favorite Family Christmas Tradition
+UID:greenville-nutcracker-once-upon-a-time-in-greenville-2026-12-11-fri-0@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261212T003000Z
+DTEND:20261212T023000Z
+SUMMARY:The Nutcracker: Once Upon A Time in Greenville
 LOCATION:Peace Center\, 300 S Main St\, Greenville\, SC 29601
-DESCRIPTION:The Greenville Symphony Orchestra's holiday spectacular mixes 
- old traditions with new surprises\, with national guest artists and local 
- talent. Billed as perfect for ages 7 and up. Tickets. Details: https://wee
- kendscout.app/e/greenville/gso-holiday-at-peace-2026-12-04/
-URL:https://weekendscout.app/e/greenville/gso-holiday-at-peace-2026-12-04/
+DESCRIPTION:A Greenville-set take on The Nutcracker in the Peace Center Co
+ ncert Hall\, with four performances over the weekend. Tickets. Details: ht
+ tps://weekendscout.app/e/greenville/nutcracker-once-upon-a-time-in-greenvi
+ lle-2026-12-11/
+URL:https://weekendscout.app/e/greenville/nutcracker-once-upon-a-time-in-greenville-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
-UID:greenville-swamp-rabbits-savannah-2026-12-04-fri-0@weekendscout.app
-DTSTAMP:20261207T102949Z
-DTSTART:20261205T000500Z
-DTEND:20261205T020500Z
+UID:greenville-nutcracker-once-upon-a-time-in-greenville-2026-12-11-sat-0@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261212T190000Z
+DTEND:20261212T210000Z
+SUMMARY:The Nutcracker: Once Upon A Time in Greenville
+LOCATION:Peace Center\, 300 S Main St\, Greenville\, SC 29601
+DESCRIPTION:A Greenville-set take on The Nutcracker in the Peace Center Co
+ ncert Hall\, with four performances over the weekend. Tickets. Details: ht
+ tps://weekendscout.app/e/greenville/nutcracker-once-upon-a-time-in-greenvi
+ lle-2026-12-11/
+URL:https://weekendscout.app/e/greenville/nutcracker-once-upon-a-time-in-greenville-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:greenville-nutcracker-once-upon-a-time-in-greenville-2026-12-11-sat-1@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261213T003000Z
+DTEND:20261213T023000Z
+SUMMARY:The Nutcracker: Once Upon A Time in Greenville
+LOCATION:Peace Center\, 300 S Main St\, Greenville\, SC 29601
+DESCRIPTION:A Greenville-set take on The Nutcracker in the Peace Center Co
+ ncert Hall\, with four performances over the weekend. Tickets. Details: ht
+ tps://weekendscout.app/e/greenville/nutcracker-once-upon-a-time-in-greenvi
+ lle-2026-12-11/
+URL:https://weekendscout.app/e/greenville/nutcracker-once-upon-a-time-in-greenville-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:greenville-nutcracker-once-upon-a-time-in-greenville-2026-12-11-sun-0@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261213T190000Z
+DTEND:20261213T210000Z
+SUMMARY:The Nutcracker: Once Upon A Time in Greenville
+LOCATION:Peace Center\, 300 S Main St\, Greenville\, SC 29601
+DESCRIPTION:A Greenville-set take on The Nutcracker in the Peace Center Co
+ ncert Hall\, with four performances over the weekend. Tickets. Details: ht
+ tps://weekendscout.app/e/greenville/nutcracker-once-upon-a-time-in-greenvi
+ lle-2026-12-11/
+URL:https://weekendscout.app/e/greenville/nutcracker-once-upon-a-time-in-greenville-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:greenville-scgsah-winter-dance-performance-2026-12-12-sat-0@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261213T003000Z
+DTEND:20261213T023000Z
+SUMMARY:Winter Dance Performance: SC Governor's School for the Arts and Hu
+ manities
+LOCATION:Peace Center\, 300 S Main St\, Greenville\, SC 29601
+DESCRIPTION:Student dancers from the South Carolina Governor's School for 
+ the Arts and Humanities perform in the Gunter Theatre at the Peace Center.
+  Check ticket prices. Details: https://weekendscout.app/e/greenville/scgsa
+ h-winter-dance-performance-2026-12-12/
+URL:https://weekendscout.app/e/greenville/scgsah-winter-dance-performance-2026-12-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:greenville-scgsah-winter-dance-performance-2026-12-12-sun-0@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261213T190000Z
+DTEND:20261213T210000Z
+SUMMARY:Winter Dance Performance: SC Governor's School for the Arts and Hu
+ manities
+LOCATION:Peace Center\, 300 S Main St\, Greenville\, SC 29601
+DESCRIPTION:Student dancers from the South Carolina Governor's School for 
+ the Arts and Humanities perform in the Gunter Theatre at the Peace Center.
+  Check ticket prices. Details: https://weekendscout.app/e/greenville/scgsa
+ h-winter-dance-performance-2026-12-12/
+URL:https://weekendscout.app/e/greenville/scgsah-winter-dance-performance-2026-12-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:greenville-swamp-rabbits-savannah-2026-12-12-sat-0@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261213T000500Z
+DTEND:20261213T020500Z
 SUMMARY:Greenville Swamp Rabbits vs. Savannah Ghost Pirates
 LOCATION:Bon Secours Wellness Arena\, 650 N Academy St\, Greenville\, SC 2
  9601
-DESCRIPTION:Friday night ECHL hockey downtown as the Swamp Rabbits host th
- e Savannah Ghost Pirates. Tickets. Details: https://weekendscout.app/e/gre
- enville/swamp-rabbits-savannah-2026-12-04/
-URL:https://weekendscout.app/e/greenville/swamp-rabbits-savannah-2026-12-04/
-END:VEVENT
-BEGIN:VEVENT
-UID:greenville-poinsettia-christmas-parade-2026-12-05-sat-0@weekendscout.app
-DTSTAMP:20261207T102949Z
-DTSTART:20261205T233000Z
-DTEND:20261206T013000Z
-SUMMARY:Poinsettia Christmas Parade
-LOCATION:Main Street\, downtown Greenville\, S Main St from College St to 
- the Poinsett Hotel\, Greenville\, SC 29601
-DESCRIPTION:Greenville's century-old Christmas parade rolls down Main Stre
- et from College Street to the Poinsett Hotel on Saturday evening. Free. De
- tails: https://weekendscout.app/e/greenville/poinsettia-christmas-parade-2
- 026-12-05/
-URL:https://weekendscout.app/e/greenville/poinsettia-christmas-parade-2026-12-05/
-END:VEVENT
-BEGIN:VEVENT
-UID:greenville-bryan-callen-comedy-zone-2026-12-04-fri-0@weekendscout.app
-DTSTAMP:20261207T102949Z
-DTSTART:20261205T000000Z
-DTEND:20261205T020000Z
-SUMMARY:Bryan Callen
-LOCATION:Greenville Comedy Zone @ Revel Event Center\, 304 E Stone Ave\, G
- reenville\, SC 29609
-DESCRIPTION:Stand-up from comedian and actor Bryan Callen\, with four show
- s over three nights. Tickets. Details: https://weekendscout.app/e/greenvil
- le/bryan-callen-comedy-zone-2026-12-04/
-URL:https://weekendscout.app/e/greenville/bryan-callen-comedy-zone-2026-12-04/
-END:VEVENT
-BEGIN:VEVENT
-UID:greenville-bryan-callen-comedy-zone-2026-12-04-sat-0@weekendscout.app
-DTSTAMP:20261207T102949Z
-DTSTART:20261205T230000Z
-DTEND:20261206T010000Z
-SUMMARY:Bryan Callen
-LOCATION:Greenville Comedy Zone @ Revel Event Center\, 304 E Stone Ave\, G
- reenville\, SC 29609
-DESCRIPTION:Stand-up from comedian and actor Bryan Callen\, with four show
- s over three nights. Tickets. Details: https://weekendscout.app/e/greenvil
- le/bryan-callen-comedy-zone-2026-12-04/
-URL:https://weekendscout.app/e/greenville/bryan-callen-comedy-zone-2026-12-04/
-END:VEVENT
-BEGIN:VEVENT
-UID:greenville-bryan-callen-comedy-zone-2026-12-04-sat-1@weekendscout.app
-DTSTAMP:20261207T102949Z
-DTSTART:20261206T020000Z
-DTEND:20261206T040000Z
-SUMMARY:Bryan Callen
-LOCATION:Greenville Comedy Zone @ Revel Event Center\, 304 E Stone Ave\, G
- reenville\, SC 29609
-DESCRIPTION:Stand-up from comedian and actor Bryan Callen\, with four show
- s over three nights. Tickets. Details: https://weekendscout.app/e/greenvil
- le/bryan-callen-comedy-zone-2026-12-04/
-URL:https://weekendscout.app/e/greenville/bryan-callen-comedy-zone-2026-12-04/
-END:VEVENT
-BEGIN:VEVENT
-UID:greenville-bryan-callen-comedy-zone-2026-12-04-sun-0@weekendscout.app
-DTSTAMP:20261207T102949Z
-DTSTART:20261206T230000Z
-DTEND:20261207T010000Z
-SUMMARY:Bryan Callen
-LOCATION:Greenville Comedy Zone @ Revel Event Center\, 304 E Stone Ave\, G
- reenville\, SC 29609
-DESCRIPTION:Stand-up from comedian and actor Bryan Callen\, with four show
- s over three nights. Tickets. Details: https://weekendscout.app/e/greenvil
- le/bryan-callen-comedy-zone-2026-12-04/
-URL:https://weekendscout.app/e/greenville/bryan-callen-comedy-zone-2026-12-04/
-END:VEVENT
-BEGIN:VEVENT
-UID:greenville-pentatonix-christmas-in-the-city-2026-12-06-sun-0@weekendscout.app
-DTSTAMP:20261207T102949Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-TRANSP:TRANSPARENT
-SUMMARY:Pentatonix: Christmas In The City Tour
-LOCATION:Bon Secours Wellness Arena\, 650 N Academy St\, Greenville\, SC 2
- 9601
-DESCRIPTION:The a cappella group brings its Christmas in the City Tour to 
- the arena on Sunday. Tickets. Details: https://weekendscout.app/e/greenvil
- le/pentatonix-christmas-in-the-city-2026-12-06/
-URL:https://weekendscout.app/e/greenville/pentatonix-christmas-in-the-city-2026-12-06/
+DESCRIPTION:Saturday night ECHL hockey downtown as the Swamp Rabbits host 
+ the Savannah Ghost Pirates. Tickets. Details: https://weekendscout.app/e/g
+ reenville/swamp-rabbits-savannah-2026-12-12/
+URL:https://weekendscout.app/e/greenville/swamp-rabbits-savannah-2026-12-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:greenville-united-community-ice-on-main-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261207T102949Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
+DTSTAMP:20261207T110758Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
 TRANSP:TRANSPARENT
 SUMMARY:United Community Ice on Main
 LOCATION:Village Green\, downtown Greenville\, Downtown Greenville\, SC 29
@@ -156,9 +145,9 @@ URL:https://weekendscout.app/e/greenville/united-community-ice-on-main-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:greenville-united-community-ice-on-main-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261207T102949Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
+DTSTAMP:20261207T110758Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
 SUMMARY:United Community Ice on Main
 LOCATION:Village Green\, downtown Greenville\, Downtown Greenville\, SC 29
@@ -171,9 +160,9 @@ URL:https://weekendscout.app/e/greenville/united-community-ice-on-main-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:greenville-united-community-ice-on-main-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261207T102949Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
+DTSTAMP:20261207T110758Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT
 SUMMARY:United Community Ice on Main
 LOCATION:Village Green\, downtown Greenville\, Downtown Greenville\, SC 29
@@ -186,38 +175,38 @@ URL:https://weekendscout.app/e/greenville/united-community-ice-on-main-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:greenville-falls-park-on-the-reedy-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261207T102949Z
-DTSTART:20261204T130000Z
-DTEND:20261205T020000Z
+DTSTAMP:20261207T110758Z
+DTSTART:20261211T130000Z
+DTEND:20261212T020000Z
 SUMMARY:Falls Park on the Reedy
 LOCATION:Falls Park on the Reedy\, 601 S Main St\, Greenville\, SC 29601
 DESCRIPTION:Downtown waterfalls\, gardens and the curved Liberty Bridge\, 
- a few blocks from the Saturday parade route and Ice on Main. Free. Details
- : https://weekendscout.app/e/greenville/falls-park-on-the-reedy-2026-12/
+ a short walk from the Peace Center and Ice on Main. Free. Details: https:/
+ /weekendscout.app/e/greenville/falls-park-on-the-reedy-2026-12/
 URL:https://weekendscout.app/e/greenville/falls-park-on-the-reedy-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:greenville-falls-park-on-the-reedy-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261207T102949Z
-DTSTART:20261205T130000Z
-DTEND:20261206T020000Z
+DTSTAMP:20261207T110758Z
+DTSTART:20261212T130000Z
+DTEND:20261213T020000Z
 SUMMARY:Falls Park on the Reedy
 LOCATION:Falls Park on the Reedy\, 601 S Main St\, Greenville\, SC 29601
 DESCRIPTION:Downtown waterfalls\, gardens and the curved Liberty Bridge\, 
- a few blocks from the Saturday parade route and Ice on Main. Free. Details
- : https://weekendscout.app/e/greenville/falls-park-on-the-reedy-2026-12/
+ a short walk from the Peace Center and Ice on Main. Free. Details: https:/
+ /weekendscout.app/e/greenville/falls-park-on-the-reedy-2026-12/
 URL:https://weekendscout.app/e/greenville/falls-park-on-the-reedy-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:greenville-falls-park-on-the-reedy-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261207T102949Z
-DTSTART:20261206T130000Z
-DTEND:20261207T020000Z
+DTSTAMP:20261207T110758Z
+DTSTART:20261213T130000Z
+DTEND:20261214T020000Z
 SUMMARY:Falls Park on the Reedy
 LOCATION:Falls Park on the Reedy\, 601 S Main St\, Greenville\, SC 29601
 DESCRIPTION:Downtown waterfalls\, gardens and the curved Liberty Bridge\, 
- a few blocks from the Saturday parade route and Ice on Main. Free. Details
- : https://weekendscout.app/e/greenville/falls-park-on-the-reedy-2026-12/
+ a short walk from the Peace Center and Ice on Main. Free. Details: https:/
+ /weekendscout.app/e/greenville/falls-park-on-the-reedy-2026-12/
 URL:https://weekendscout.app/e/greenville/falls-park-on-the-reedy-2026-12/
 END:VEVENT
 END:VCALENDAR

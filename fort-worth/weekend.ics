@@ -8,335 +8,413 @@ X-WR-CALDESC:Hand-checked weekend picks in Fort Worth, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:fort-worth-christmas-in-the-stockyards-2026-12-05-sat-0@weekendscout.app
-DTSTAMP:20261207T102949Z
-DTSTART:20261205T170000Z
-DTEND:20261206T020000Z
-SUMMARY:Christmas in the Stockyards
-LOCATION:Fort Worth Stockyards\, 131 E Exchange Ave\, Fort Worth\, TX 7616
- 4
-DESCRIPTION:The 25th annual holiday day in the Stockyards: a 4 p.m. Christ
- mas parade\, photos with Cowboy Santa\, Mrs. Claus story time\, a holiday 
- ice rink\, armadillo races\, face painting and carolers. Check details. De
- tails: https://weekendscout.app/e/fort-worth/christmas-in-the-stockyards-2
- 026-12-05/
-URL:https://weekendscout.app/e/fort-worth/christmas-in-the-stockyards-2026-12-05/
-END:VEVENT
-BEGIN:VEVENT
-UID:fort-worth-fort-worth-herd-cattle-drive-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261207T102949Z
-DTSTART:20261204T173000Z
-DTEND:20261204T193000Z
-SUMMARY:Fort Worth Herd Cattle Drive
-LOCATION:Fort Worth Stockyards\, 131 E Exchange Ave\, Fort Worth\, TX 7616
- 4
-DESCRIPTION:Real longhorns are driven down Exchange Avenue by drovers twic
- e a day\, every day\, in the historic Stockyards. Free. Details: https://w
- eekendscout.app/e/fort-worth/fort-worth-herd-cattle-drive-2026-12/
-URL:https://weekendscout.app/e/fort-worth/fort-worth-herd-cattle-drive-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:fort-worth-fort-worth-herd-cattle-drive-2026-12-fri-1@weekendscout.app
-DTSTAMP:20261207T102949Z
-DTSTART:20261204T220000Z
-DTEND:20261205T000000Z
-SUMMARY:Fort Worth Herd Cattle Drive
-LOCATION:Fort Worth Stockyards\, 131 E Exchange Ave\, Fort Worth\, TX 7616
- 4
-DESCRIPTION:Real longhorns are driven down Exchange Avenue by drovers twic
- e a day\, every day\, in the historic Stockyards. Free. Details: https://w
- eekendscout.app/e/fort-worth/fort-worth-herd-cattle-drive-2026-12/
-URL:https://weekendscout.app/e/fort-worth/fort-worth-herd-cattle-drive-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:fort-worth-fort-worth-herd-cattle-drive-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261207T102949Z
-DTSTART:20261205T173000Z
-DTEND:20261205T193000Z
-SUMMARY:Fort Worth Herd Cattle Drive
-LOCATION:Fort Worth Stockyards\, 131 E Exchange Ave\, Fort Worth\, TX 7616
- 4
-DESCRIPTION:Real longhorns are driven down Exchange Avenue by drovers twic
- e a day\, every day\, in the historic Stockyards. Free. Details: https://w
- eekendscout.app/e/fort-worth/fort-worth-herd-cattle-drive-2026-12/
-URL:https://weekendscout.app/e/fort-worth/fort-worth-herd-cattle-drive-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:fort-worth-fort-worth-herd-cattle-drive-2026-12-sat-1@weekendscout.app
-DTSTAMP:20261207T102949Z
-DTSTART:20261205T220000Z
-DTEND:20261206T000000Z
-SUMMARY:Fort Worth Herd Cattle Drive
-LOCATION:Fort Worth Stockyards\, 131 E Exchange Ave\, Fort Worth\, TX 7616
- 4
-DESCRIPTION:Real longhorns are driven down Exchange Avenue by drovers twic
- e a day\, every day\, in the historic Stockyards. Free. Details: https://w
- eekendscout.app/e/fort-worth/fort-worth-herd-cattle-drive-2026-12/
-URL:https://weekendscout.app/e/fort-worth/fort-worth-herd-cattle-drive-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:fort-worth-fort-worth-herd-cattle-drive-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261207T102949Z
-DTSTART:20261206T173000Z
-DTEND:20261206T193000Z
-SUMMARY:Fort Worth Herd Cattle Drive
-LOCATION:Fort Worth Stockyards\, 131 E Exchange Ave\, Fort Worth\, TX 7616
- 4
-DESCRIPTION:Real longhorns are driven down Exchange Avenue by drovers twic
- e a day\, every day\, in the historic Stockyards. Free. Details: https://w
- eekendscout.app/e/fort-worth/fort-worth-herd-cattle-drive-2026-12/
-URL:https://weekendscout.app/e/fort-worth/fort-worth-herd-cattle-drive-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:fort-worth-fort-worth-herd-cattle-drive-2026-12-sun-1@weekendscout.app
-DTSTAMP:20261207T102949Z
-DTSTART:20261206T220000Z
-DTEND:20261207T000000Z
-SUMMARY:Fort Worth Herd Cattle Drive
-LOCATION:Fort Worth Stockyards\, 131 E Exchange Ave\, Fort Worth\, TX 7616
- 4
-DESCRIPTION:Real longhorns are driven down Exchange Avenue by drovers twic
- e a day\, every day\, in the historic Stockyards. Free. Details: https://w
- eekendscout.app/e/fort-worth/fort-worth-herd-cattle-drive-2026-12/
-URL:https://weekendscout.app/e/fort-worth/fort-worth-herd-cattle-drive-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:fort-worth-stockyards-championship-rodeo-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261207T102949Z
-DTSTART:20261205T013000Z
-DTEND:20261205T033000Z
-SUMMARY:Stockyards Championship Rodeo
-LOCATION:Cowtown Coliseum\, 121 E Exchange Ave\, Fort Worth\, TX 76164
-DESCRIPTION:Bull riding\, bronc riding\, roping and barrel racing in the a
- rena that hosted the world’s first indoor rodeo. Friday night show plus 
- Saturday and Sunday matinees. Tickets. Details: https://weekendscout.app/e
- /fort-worth/stockyards-championship-rodeo-2026-12/
-URL:https://weekendscout.app/e/fort-worth/stockyards-championship-rodeo-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:fort-worth-stockyards-championship-rodeo-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261207T102949Z
-DTSTART:20261205T193000Z
-DTEND:20261205T213000Z
-SUMMARY:Stockyards Championship Rodeo
-LOCATION:Cowtown Coliseum\, 121 E Exchange Ave\, Fort Worth\, TX 76164
-DESCRIPTION:Bull riding\, bronc riding\, roping and barrel racing in the a
- rena that hosted the world’s first indoor rodeo. Friday night show plus 
- Saturday and Sunday matinees. Tickets. Details: https://weekendscout.app/e
- /fort-worth/stockyards-championship-rodeo-2026-12/
-URL:https://weekendscout.app/e/fort-worth/stockyards-championship-rodeo-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:fort-worth-stockyards-championship-rodeo-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261207T102949Z
-DTSTART:20261206T193000Z
-DTEND:20261206T213000Z
-SUMMARY:Stockyards Championship Rodeo
-LOCATION:Cowtown Coliseum\, 121 E Exchange Ave\, Fort Worth\, TX 76164
-DESCRIPTION:Bull riding\, bronc riding\, roping and barrel racing in the a
- rena that hosted the world’s first indoor rodeo. Friday night show plus 
- Saturday and Sunday matinees. Tickets. Details: https://weekendscout.app/e
- /fort-worth/stockyards-championship-rodeo-2026-12/
-URL:https://weekendscout.app/e/fort-worth/stockyards-championship-rodeo-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:fort-worth-christmas-in-the-garden-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261207T102949Z
-DTSTART:20261204T233000Z
-DTEND:20261205T013000Z
-SUMMARY:Christmas in the Garden
-LOCATION:Fort Worth Botanic Garden\, 3220 Botanic Garden Blvd\, Fort Worth
- \, TX 76107
-DESCRIPTION:A one-mile nighttime trail of 22 light installations set to ho
- liday music\, led by the Winter Cathedral light tunnel\, with Santa’s Vi
- llage and local food vendors. Timed entry 5:30–8 p.m.\; Friday is a pet-
- friendly Tails & Trails night. From $20 adults\, $13 kids (advance). Detai
- ls: https://weekendscout.app/e/fort-worth/christmas-in-the-garden-2026-12/
-URL:https://weekendscout.app/e/fort-worth/christmas-in-the-garden-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:fort-worth-christmas-in-the-garden-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261207T102949Z
-DTSTART:20261205T233000Z
-DTEND:20261206T013000Z
-SUMMARY:Christmas in the Garden
-LOCATION:Fort Worth Botanic Garden\, 3220 Botanic Garden Blvd\, Fort Worth
- \, TX 76107
-DESCRIPTION:A one-mile nighttime trail of 22 light installations set to ho
- liday music\, led by the Winter Cathedral light tunnel\, with Santa’s Vi
- llage and local food vendors. Timed entry 5:30–8 p.m.\; Friday is a pet-
- friendly Tails & Trails night. From $20 adults\, $13 kids (advance). Detai
- ls: https://weekendscout.app/e/fort-worth/christmas-in-the-garden-2026-12/
-URL:https://weekendscout.app/e/fort-worth/christmas-in-the-garden-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:fort-worth-christmas-in-the-garden-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261207T102949Z
-DTSTART:20261206T233000Z
-DTEND:20261207T013000Z
-SUMMARY:Christmas in the Garden
-LOCATION:Fort Worth Botanic Garden\, 3220 Botanic Garden Blvd\, Fort Worth
- \, TX 76107
-DESCRIPTION:A one-mile nighttime trail of 22 light installations set to ho
- liday music\, led by the Winter Cathedral light tunnel\, with Santa’s Vi
- llage and local food vendors. Timed entry 5:30–8 p.m.\; Friday is a pet-
- friendly Tails & Trails night. From $20 adults\, $13 kids (advance). Detai
- ls: https://weekendscout.app/e/fort-worth/christmas-in-the-garden-2026-12/
-URL:https://weekendscout.app/e/fort-worth/christmas-in-the-garden-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:fort-worth-mamma-mia-bass-hall-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261207T102949Z
-DTSTART:20261205T013000Z
-DTEND:20261205T033000Z
-SUMMARY:Mamma Mia!
+UID:fort-worth-the-nutcracker-bass-hall-2026-12-11-fri-0@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261212T020000Z
+DTEND:20261212T040000Z
+SUMMARY:Texas Ballet Theater: The Nutcracker
 LOCATION:Bass Performance Hall\, 525 Commerce St\, Fort Worth\, TX 76102
-DESCRIPTION:The ABBA jukebox musical plays Broadway at the Bass\, with six
-  performances this weekend. From $50. Details: https://weekendscout.app/e/
- fort-worth/mamma-mia-bass-hall-2026-12/
-URL:https://weekendscout.app/e/fort-worth/mamma-mia-bass-hall-2026-12/
+DESCRIPTION:Texas Ballet Theater’s holiday Nutcracker opens its Fort Wor
+ th run at Bass Hall\, with five performances this weekend. Tickets. Detail
+ s: https://weekendscout.app/e/fort-worth/the-nutcracker-bass-hall-2026-12-
+ 11/
+URL:https://weekendscout.app/e/fort-worth/the-nutcracker-bass-hall-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
-UID:fort-worth-mamma-mia-bass-hall-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261207T102949Z
-DTSTART:20261205T193000Z
-DTEND:20261205T213000Z
-SUMMARY:Mamma Mia!
+UID:fort-worth-the-nutcracker-bass-hall-2026-12-11-sat-0@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261212T200000Z
+DTEND:20261212T220000Z
+SUMMARY:Texas Ballet Theater: The Nutcracker
 LOCATION:Bass Performance Hall\, 525 Commerce St\, Fort Worth\, TX 76102
-DESCRIPTION:The ABBA jukebox musical plays Broadway at the Bass\, with six
-  performances this weekend. From $50. Details: https://weekendscout.app/e/
- fort-worth/mamma-mia-bass-hall-2026-12/
-URL:https://weekendscout.app/e/fort-worth/mamma-mia-bass-hall-2026-12/
+DESCRIPTION:Texas Ballet Theater’s holiday Nutcracker opens its Fort Wor
+ th run at Bass Hall\, with five performances this weekend. Tickets. Detail
+ s: https://weekendscout.app/e/fort-worth/the-nutcracker-bass-hall-2026-12-
+ 11/
+URL:https://weekendscout.app/e/fort-worth/the-nutcracker-bass-hall-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
-UID:fort-worth-mamma-mia-bass-hall-2026-12-sat-1@weekendscout.app
-DTSTAMP:20261207T102949Z
-DTSTART:20261206T013000Z
-DTEND:20261206T033000Z
-SUMMARY:Mamma Mia!
+UID:fort-worth-the-nutcracker-bass-hall-2026-12-11-sat-1@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261213T020000Z
+DTEND:20261213T040000Z
+SUMMARY:Texas Ballet Theater: The Nutcracker
 LOCATION:Bass Performance Hall\, 525 Commerce St\, Fort Worth\, TX 76102
-DESCRIPTION:The ABBA jukebox musical plays Broadway at the Bass\, with six
-  performances this weekend. From $50. Details: https://weekendscout.app/e/
- fort-worth/mamma-mia-bass-hall-2026-12/
-URL:https://weekendscout.app/e/fort-worth/mamma-mia-bass-hall-2026-12/
+DESCRIPTION:Texas Ballet Theater’s holiday Nutcracker opens its Fort Wor
+ th run at Bass Hall\, with five performances this weekend. Tickets. Detail
+ s: https://weekendscout.app/e/fort-worth/the-nutcracker-bass-hall-2026-12-
+ 11/
+URL:https://weekendscout.app/e/fort-worth/the-nutcracker-bass-hall-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
-UID:fort-worth-mamma-mia-bass-hall-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261207T102949Z
-DTSTART:20261206T193000Z
-DTEND:20261206T213000Z
-SUMMARY:Mamma Mia!
+UID:fort-worth-the-nutcracker-bass-hall-2026-12-11-sun-0@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261213T200000Z
+DTEND:20261213T220000Z
+SUMMARY:Texas Ballet Theater: The Nutcracker
 LOCATION:Bass Performance Hall\, 525 Commerce St\, Fort Worth\, TX 76102
-DESCRIPTION:The ABBA jukebox musical plays Broadway at the Bass\, with six
-  performances this weekend. From $50. Details: https://weekendscout.app/e/
- fort-worth/mamma-mia-bass-hall-2026-12/
-URL:https://weekendscout.app/e/fort-worth/mamma-mia-bass-hall-2026-12/
+DESCRIPTION:Texas Ballet Theater’s holiday Nutcracker opens its Fort Wor
+ th run at Bass Hall\, with five performances this weekend. Tickets. Detail
+ s: https://weekendscout.app/e/fort-worth/the-nutcracker-bass-hall-2026-12-
+ 11/
+URL:https://weekendscout.app/e/fort-worth/the-nutcracker-bass-hall-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
-UID:fort-worth-mamma-mia-bass-hall-2026-12-sun-1@weekendscout.app
-DTSTAMP:20261207T102949Z
-DTSTART:20261207T003000Z
-DTEND:20261207T023000Z
-SUMMARY:Mamma Mia!
+UID:fort-worth-the-nutcracker-bass-hall-2026-12-11-sun-1@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261214T010000Z
+DTEND:20261214T030000Z
+SUMMARY:Texas Ballet Theater: The Nutcracker
 LOCATION:Bass Performance Hall\, 525 Commerce St\, Fort Worth\, TX 76102
-DESCRIPTION:The ABBA jukebox musical plays Broadway at the Bass\, with six
-  performances this weekend. From $50. Details: https://weekendscout.app/e/
- fort-worth/mamma-mia-bass-hall-2026-12/
-URL:https://weekendscout.app/e/fort-worth/mamma-mia-bass-hall-2026-12/
+DESCRIPTION:Texas Ballet Theater’s holiday Nutcracker opens its Fort Wor
+ th run at Bass Hall\, with five performances this weekend. Tickets. Detail
+ s: https://weekendscout.app/e/fort-worth/the-nutcracker-bass-hall-2026-12-
+ 11/
+URL:https://weekendscout.app/e/fort-worth/the-nutcracker-bass-hall-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
-UID:fort-worth-neal-mccoy-billy-bobs-2026-12-04-fri-0@weekendscout.app
-DTSTAMP:20261207T102949Z
-DTSTART:20261205T040000Z
-DTEND:20261205T060000Z
-SUMMARY:Neal McCoy
+UID:fort-worth-sisters-christmas-catechism-2026-12-11-fri-0@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261212T013000Z
+DTEND:20261212T033000Z
+SUMMARY:Sister's Christmas Catechism
+LOCATION:McDavid Studio\, 301 E 5th St\, Fort Worth\, TX 76102
+DESCRIPTION:A holiday mystery comedy from the creators of Late Nite Catech
+ ism: Sister hunts for the Magi’s gold and drafts audience members into a
+  living nativity. About two hours with one intermission. From $39. Details
+ : https://weekendscout.app/e/fort-worth/sisters-christmas-catechism-2026-1
+ 2-11/
+URL:https://weekendscout.app/e/fort-worth/sisters-christmas-catechism-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:fort-worth-sisters-christmas-catechism-2026-12-11-sat-0@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261212T210000Z
+DTEND:20261212T230000Z
+SUMMARY:Sister's Christmas Catechism
+LOCATION:McDavid Studio\, 301 E 5th St\, Fort Worth\, TX 76102
+DESCRIPTION:A holiday mystery comedy from the creators of Late Nite Catech
+ ism: Sister hunts for the Magi’s gold and drafts audience members into a
+  living nativity. About two hours with one intermission. From $39. Details
+ : https://weekendscout.app/e/fort-worth/sisters-christmas-catechism-2026-1
+ 2-11/
+URL:https://weekendscout.app/e/fort-worth/sisters-christmas-catechism-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:fort-worth-sisters-christmas-catechism-2026-12-11-sat-1@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261213T013000Z
+DTEND:20261213T033000Z
+SUMMARY:Sister's Christmas Catechism
+LOCATION:McDavid Studio\, 301 E 5th St\, Fort Worth\, TX 76102
+DESCRIPTION:A holiday mystery comedy from the creators of Late Nite Catech
+ ism: Sister hunts for the Magi’s gold and drafts audience members into a
+  living nativity. About two hours with one intermission. From $39. Details
+ : https://weekendscout.app/e/fort-worth/sisters-christmas-catechism-2026-1
+ 2-11/
+URL:https://weekendscout.app/e/fort-worth/sisters-christmas-catechism-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:fort-worth-sisters-christmas-catechism-2026-12-11-sun-0@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261213T210000Z
+DTEND:20261213T230000Z
+SUMMARY:Sister's Christmas Catechism
+LOCATION:McDavid Studio\, 301 E 5th St\, Fort Worth\, TX 76102
+DESCRIPTION:A holiday mystery comedy from the creators of Late Nite Catech
+ ism: Sister hunts for the Magi’s gold and drafts audience members into a
+  living nativity. About two hours with one intermission. From $39. Details
+ : https://weekendscout.app/e/fort-worth/sisters-christmas-catechism-2026-1
+ 2-11/
+URL:https://weekendscout.app/e/fort-worth/sisters-christmas-catechism-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:fort-worth-fwso-hook-in-concert-2026-12-12-sat-0@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261213T013000Z
+DTEND:20261213T033000Z
+SUMMARY:Fort Worth Symphony: Hook in Concert
+LOCATION:Will Rogers Memorial Auditorium\, 3401 W Lancaster Ave\, Fort Wor
+ th\, TX 76107
+DESCRIPTION:The Fort Worth Symphony presents Hook in Concert at Will Roger
+ s. A 6:30 p.m. pre-concert Q&A with screenwriter J.V. Hart and conductor D
+ eanna Tham is included with your ticket. Tickets. Details: https://weekend
+ scout.app/e/fort-worth/fwso-hook-in-concert-2026-12-12/
+URL:https://weekendscout.app/e/fort-worth/fwso-hook-in-concert-2026-12-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:fort-worth-mike-ryan-billy-bobs-2026-12-12-sat-0@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261213T040000Z
+DTEND:20261213T060000Z
+SUMMARY:Mike Ryan
 LOCATION:Billy Bob's Texas\, 2520 Rodeo Plaza\, Fort Worth\, TX 76164
-DESCRIPTION:Country hitmaker Neal McCoy headlines the main stage at the wo
- rld’s largest honky-tonk. Minors are welcome with a parent or guardian. 
- Tickets. Details: https://weekendscout.app/e/fort-worth/neal-mccoy-billy-b
- obs-2026-12-04/
-URL:https://weekendscout.app/e/fort-worth/neal-mccoy-billy-bobs-2026-12-04/
+DESCRIPTION:Texas country singer Mike Ryan headlines the main stage at the
+  world’s largest honky-tonk\, with JD Myers on the Honky Tonk Stage at 8
+  p.m. Doors at 6 p.m. Tickets. Details: https://weekendscout.app/e/fort-wo
+ rth/mike-ryan-billy-bobs-2026-12-12/
+URL:https://weekendscout.app/e/fort-worth/mike-ryan-billy-bobs-2026-12-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:fort-worth-dustin-lynch-billy-bobs-2026-12-05-sat-0@weekendscout.app
-DTSTAMP:20261207T102949Z
-DTSTART:20261206T040000Z
-DTEND:20261206T060000Z
-SUMMARY:Dustin Lynch
-LOCATION:Billy Bob's Texas\, 2520 Rodeo Plaza\, Fort Worth\, TX 76164
-DESCRIPTION:Country star Dustin Lynch plays the main stage Saturday night.
-  Doors at 6 p.m.\; minors need a parent or guardian. Tickets. Details: htt
- ps://weekendscout.app/e/fort-worth/dustin-lynch-billy-bobs-2026-12-05/
-URL:https://weekendscout.app/e/fort-worth/dustin-lynch-billy-bobs-2026-12-05/
+UID:fort-worth-stockyards-championship-rodeo-2026-12-11-fri-0@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261212T013000Z
+DTEND:20261212T033000Z
+SUMMARY:Stockyards Championship Rodeo
+LOCATION:Cowtown Coliseum\, 121 E Exchange Ave\, Fort Worth\, TX 76164
+DESCRIPTION:Bull riding\, bronc riding\, roping and barrel racing in the a
+ rena that hosted the world’s first indoor rodeo. Friday and Saturday nig
+ ht shows plus a Sunday matinee. Tickets. Details: https://weekendscout.app
+ /e/fort-worth/stockyards-championship-rodeo-2026-12-11/
+URL:https://weekendscout.app/e/fort-worth/stockyards-championship-rodeo-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
-UID:fort-worth-a-christmas-carol-casa-manana-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261207T102949Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-TRANSP:TRANSPARENT
+UID:fort-worth-stockyards-championship-rodeo-2026-12-11-sat-0@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261213T013000Z
+DTEND:20261213T033000Z
+SUMMARY:Stockyards Championship Rodeo
+LOCATION:Cowtown Coliseum\, 121 E Exchange Ave\, Fort Worth\, TX 76164
+DESCRIPTION:Bull riding\, bronc riding\, roping and barrel racing in the a
+ rena that hosted the world’s first indoor rodeo. Friday and Saturday nig
+ ht shows plus a Sunday matinee. Tickets. Details: https://weekendscout.app
+ /e/fort-worth/stockyards-championship-rodeo-2026-12-11/
+URL:https://weekendscout.app/e/fort-worth/stockyards-championship-rodeo-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:fort-worth-stockyards-championship-rodeo-2026-12-11-sun-0@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261213T193000Z
+DTEND:20261213T213000Z
+SUMMARY:Stockyards Championship Rodeo
+LOCATION:Cowtown Coliseum\, 121 E Exchange Ave\, Fort Worth\, TX 76164
+DESCRIPTION:Bull riding\, bronc riding\, roping and barrel racing in the a
+ rena that hosted the world’s first indoor rodeo. Friday and Saturday nig
+ ht shows plus a Sunday matinee. Tickets. Details: https://weekendscout.app
+ /e/fort-worth/stockyards-championship-rodeo-2026-12-11/
+URL:https://weekendscout.app/e/fort-worth/stockyards-championship-rodeo-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:fort-worth-christmas-in-the-garden-2026-12-11-fri-0@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261211T233000Z
+DTEND:20261212T021500Z
+SUMMARY:Christmas in the Garden
+LOCATION:Fort Worth Botanic Garden\, 3220 Botanic Garden Blvd\, Fort Worth
+ \, TX 76107
+DESCRIPTION:A nighttime trail of holiday light installations led by the Wi
+ nter Cathedral light tunnel\, with timed entry 5:30–8 p.m. Meet the Ice 
+ Queen Saturday 6–8 p.m.\; free 3D festive glasses Sunday while supplies 
+ last. Advance from $20 adults\, $13 kids 3–12. Details: https://weekends
+ cout.app/e/fort-worth/christmas-in-the-garden-2026-12-11/
+URL:https://weekendscout.app/e/fort-worth/christmas-in-the-garden-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:fort-worth-christmas-in-the-garden-2026-12-11-sat-0@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261212T233000Z
+DTEND:20261213T021500Z
+SUMMARY:Christmas in the Garden
+LOCATION:Fort Worth Botanic Garden\, 3220 Botanic Garden Blvd\, Fort Worth
+ \, TX 76107
+DESCRIPTION:A nighttime trail of holiday light installations led by the Wi
+ nter Cathedral light tunnel\, with timed entry 5:30–8 p.m. Meet the Ice 
+ Queen Saturday 6–8 p.m.\; free 3D festive glasses Sunday while supplies 
+ last. Advance from $20 adults\, $13 kids 3–12. Details: https://weekends
+ cout.app/e/fort-worth/christmas-in-the-garden-2026-12-11/
+URL:https://weekendscout.app/e/fort-worth/christmas-in-the-garden-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:fort-worth-christmas-in-the-garden-2026-12-11-sun-0@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261213T233000Z
+DTEND:20261214T021500Z
+SUMMARY:Christmas in the Garden
+LOCATION:Fort Worth Botanic Garden\, 3220 Botanic Garden Blvd\, Fort Worth
+ \, TX 76107
+DESCRIPTION:A nighttime trail of holiday light installations led by the Wi
+ nter Cathedral light tunnel\, with timed entry 5:30–8 p.m. Meet the Ice 
+ Queen Saturday 6–8 p.m.\; free 3D festive glasses Sunday while supplies 
+ last. Advance from $20 adults\, $13 kids 3–12. Details: https://weekends
+ cout.app/e/fort-worth/christmas-in-the-garden-2026-12-11/
+URL:https://weekendscout.app/e/fort-worth/christmas-in-the-garden-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:fort-worth-fort-worth-herd-cattle-drive-2026-12-11-fri-0@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261211T173000Z
+DTEND:20261211T193000Z
+SUMMARY:Fort Worth Herd Cattle Drive
+LOCATION:Fort Worth Stockyards\, 131 E Exchange Ave\, Fort Worth\, TX 7616
+ 4
+DESCRIPTION:Real longhorns are driven down Exchange Avenue by drovers twic
+ e a day in the historic Stockyards\; watch from the sidewalks near the Sto
+ ckyards Visitor Center. Free. Details: https://weekendscout.app/e/fort-wor
+ th/fort-worth-herd-cattle-drive-2026-12-11/
+URL:https://weekendscout.app/e/fort-worth/fort-worth-herd-cattle-drive-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:fort-worth-fort-worth-herd-cattle-drive-2026-12-11-fri-1@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261211T220000Z
+DTEND:20261212T000000Z
+SUMMARY:Fort Worth Herd Cattle Drive
+LOCATION:Fort Worth Stockyards\, 131 E Exchange Ave\, Fort Worth\, TX 7616
+ 4
+DESCRIPTION:Real longhorns are driven down Exchange Avenue by drovers twic
+ e a day in the historic Stockyards\; watch from the sidewalks near the Sto
+ ckyards Visitor Center. Free. Details: https://weekendscout.app/e/fort-wor
+ th/fort-worth-herd-cattle-drive-2026-12-11/
+URL:https://weekendscout.app/e/fort-worth/fort-worth-herd-cattle-drive-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:fort-worth-fort-worth-herd-cattle-drive-2026-12-11-sat-0@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261212T173000Z
+DTEND:20261212T193000Z
+SUMMARY:Fort Worth Herd Cattle Drive
+LOCATION:Fort Worth Stockyards\, 131 E Exchange Ave\, Fort Worth\, TX 7616
+ 4
+DESCRIPTION:Real longhorns are driven down Exchange Avenue by drovers twic
+ e a day in the historic Stockyards\; watch from the sidewalks near the Sto
+ ckyards Visitor Center. Free. Details: https://weekendscout.app/e/fort-wor
+ th/fort-worth-herd-cattle-drive-2026-12-11/
+URL:https://weekendscout.app/e/fort-worth/fort-worth-herd-cattle-drive-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:fort-worth-fort-worth-herd-cattle-drive-2026-12-11-sat-1@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261212T220000Z
+DTEND:20261213T000000Z
+SUMMARY:Fort Worth Herd Cattle Drive
+LOCATION:Fort Worth Stockyards\, 131 E Exchange Ave\, Fort Worth\, TX 7616
+ 4
+DESCRIPTION:Real longhorns are driven down Exchange Avenue by drovers twic
+ e a day in the historic Stockyards\; watch from the sidewalks near the Sto
+ ckyards Visitor Center. Free. Details: https://weekendscout.app/e/fort-wor
+ th/fort-worth-herd-cattle-drive-2026-12-11/
+URL:https://weekendscout.app/e/fort-worth/fort-worth-herd-cattle-drive-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:fort-worth-fort-worth-herd-cattle-drive-2026-12-11-sun-0@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261213T173000Z
+DTEND:20261213T193000Z
+SUMMARY:Fort Worth Herd Cattle Drive
+LOCATION:Fort Worth Stockyards\, 131 E Exchange Ave\, Fort Worth\, TX 7616
+ 4
+DESCRIPTION:Real longhorns are driven down Exchange Avenue by drovers twic
+ e a day in the historic Stockyards\; watch from the sidewalks near the Sto
+ ckyards Visitor Center. Free. Details: https://weekendscout.app/e/fort-wor
+ th/fort-worth-herd-cattle-drive-2026-12-11/
+URL:https://weekendscout.app/e/fort-worth/fort-worth-herd-cattle-drive-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:fort-worth-fort-worth-herd-cattle-drive-2026-12-11-sun-1@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261213T220000Z
+DTEND:20261214T000000Z
+SUMMARY:Fort Worth Herd Cattle Drive
+LOCATION:Fort Worth Stockyards\, 131 E Exchange Ave\, Fort Worth\, TX 7616
+ 4
+DESCRIPTION:Real longhorns are driven down Exchange Avenue by drovers twic
+ e a day in the historic Stockyards\; watch from the sidewalks near the Sto
+ ckyards Visitor Center. Free. Details: https://weekendscout.app/e/fort-wor
+ th/fort-worth-herd-cattle-drive-2026-12-11/
+URL:https://weekendscout.app/e/fort-worth/fort-worth-herd-cattle-drive-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:fort-worth-a-christmas-carol-casa-manana-2026-12-12-sat-0@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261212T190000Z
+DTEND:20261212T210000Z
 SUMMARY:A Christmas Carol
 LOCATION:Casa Mañana\, 3101 W Lancaster Ave\, Fort Worth\, TX 76107
 DESCRIPTION:Casa Mañana’s A Christmas Carol: A New Musical Comedy\, a p
- op-scored take on the Dickens classic for all audiences. See the theater
- ’s site for showtimes. Tickets. Details: https://weekendscout.app/e/fort
- -worth/a-christmas-carol-casa-manana-2026-12/
-URL:https://weekendscout.app/e/fort-worth/a-christmas-carol-casa-manana-2026-12/
+ op-scored take on the Dickens classic suitable for all audiences. Tickets.
+  Details: https://weekendscout.app/e/fort-worth/a-christmas-carol-casa-man
+ ana-2026-12-12/
+URL:https://weekendscout.app/e/fort-worth/a-christmas-carol-casa-manana-2026-12-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:fort-worth-a-christmas-carol-casa-manana-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261207T102949Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-TRANSP:TRANSPARENT
+UID:fort-worth-a-christmas-carol-casa-manana-2026-12-12-sat-1@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261212T230000Z
+DTEND:20261213T010000Z
 SUMMARY:A Christmas Carol
 LOCATION:Casa Mañana\, 3101 W Lancaster Ave\, Fort Worth\, TX 76107
 DESCRIPTION:Casa Mañana’s A Christmas Carol: A New Musical Comedy\, a p
- op-scored take on the Dickens classic for all audiences. See the theater
- ’s site for showtimes. Tickets. Details: https://weekendscout.app/e/fort
- -worth/a-christmas-carol-casa-manana-2026-12/
-URL:https://weekendscout.app/e/fort-worth/a-christmas-carol-casa-manana-2026-12/
+ op-scored take on the Dickens classic suitable for all audiences. Tickets.
+  Details: https://weekendscout.app/e/fort-worth/a-christmas-carol-casa-man
+ ana-2026-12-12/
+URL:https://weekendscout.app/e/fort-worth/a-christmas-carol-casa-manana-2026-12-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:fort-worth-amon-carter-museum-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261207T102949Z
-DTSTART:20261204T160000Z
-DTEND:20261204T230000Z
+UID:fort-worth-a-christmas-carol-casa-manana-2026-12-12-sun-0@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261213T170000Z
+DTEND:20261213T190000Z
+SUMMARY:A Christmas Carol
+LOCATION:Casa Mañana\, 3101 W Lancaster Ave\, Fort Worth\, TX 76107
+DESCRIPTION:Casa Mañana’s A Christmas Carol: A New Musical Comedy\, a p
+ op-scored take on the Dickens classic suitable for all audiences. Tickets.
+  Details: https://weekendscout.app/e/fort-worth/a-christmas-carol-casa-man
+ ana-2026-12-12/
+URL:https://weekendscout.app/e/fort-worth/a-christmas-carol-casa-manana-2026-12-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:fort-worth-a-christmas-carol-casa-manana-2026-12-12-sun-1@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261213T210000Z
+DTEND:20261213T230000Z
+SUMMARY:A Christmas Carol
+LOCATION:Casa Mañana\, 3101 W Lancaster Ave\, Fort Worth\, TX 76107
+DESCRIPTION:Casa Mañana’s A Christmas Carol: A New Musical Comedy\, a p
+ op-scored take on the Dickens classic suitable for all audiences. Tickets.
+  Details: https://weekendscout.app/e/fort-worth/a-christmas-carol-casa-man
+ ana-2026-12-12/
+URL:https://weekendscout.app/e/fort-worth/a-christmas-carol-casa-manana-2026-12-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:fort-worth-amon-carter-museum-2026-12-11-fri-0@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261211T160000Z
+DTEND:20261211T230000Z
 SUMMARY:Amon Carter Museum of American Art
 LOCATION:Amon Carter Museum of American Art\, 3501 Camp Bowie Blvd\, Fort 
  Worth\, TX 76107
 DESCRIPTION:Free admission to one of the country’s great collections of 
  American art\, in the Cultural District. Open Fri–Sat 10–5 and Sun noo
  n–5. Free. Details: https://weekendscout.app/e/fort-worth/amon-carter-mu
- seum-2026-12/
-URL:https://weekendscout.app/e/fort-worth/amon-carter-museum-2026-12/
+ seum-2026-12-11/
+URL:https://weekendscout.app/e/fort-worth/amon-carter-museum-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
-UID:fort-worth-amon-carter-museum-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261207T102949Z
-DTSTART:20261205T160000Z
-DTEND:20261205T230000Z
+UID:fort-worth-amon-carter-museum-2026-12-11-sat-0@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261212T160000Z
+DTEND:20261212T230000Z
 SUMMARY:Amon Carter Museum of American Art
 LOCATION:Amon Carter Museum of American Art\, 3501 Camp Bowie Blvd\, Fort 
  Worth\, TX 76107
 DESCRIPTION:Free admission to one of the country’s great collections of 
  American art\, in the Cultural District. Open Fri–Sat 10–5 and Sun noo
  n–5. Free. Details: https://weekendscout.app/e/fort-worth/amon-carter-mu
- seum-2026-12/
-URL:https://weekendscout.app/e/fort-worth/amon-carter-museum-2026-12/
+ seum-2026-12-11/
+URL:https://weekendscout.app/e/fort-worth/amon-carter-museum-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
-UID:fort-worth-amon-carter-museum-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261207T102949Z
-DTSTART:20261206T180000Z
-DTEND:20261206T230000Z
+UID:fort-worth-amon-carter-museum-2026-12-11-sun-0@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261213T180000Z
+DTEND:20261213T230000Z
 SUMMARY:Amon Carter Museum of American Art
 LOCATION:Amon Carter Museum of American Art\, 3501 Camp Bowie Blvd\, Fort 
  Worth\, TX 76107
 DESCRIPTION:Free admission to one of the country’s great collections of 
  American art\, in the Cultural District. Open Fri–Sat 10–5 and Sun noo
  n–5. Free. Details: https://weekendscout.app/e/fort-worth/amon-carter-mu
- seum-2026-12/
-URL:https://weekendscout.app/e/fort-worth/amon-carter-museum-2026-12/
+ seum-2026-12-11/
+URL:https://weekendscout.app/e/fort-worth/amon-carter-museum-2026-12-11/
 END:VEVENT
 END:VCALENDAR

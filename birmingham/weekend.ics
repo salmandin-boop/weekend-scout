@@ -8,77 +8,188 @@ X-WR-CALDESC:Hand-checked weekend picks in Birmingham, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:birmingham-ali-siddiq-bjcc-2026-12-04-fri-0@weekendscout.app
-DTSTAMP:20261207T102949Z
-DTSTART:20261205T010000Z
-DTEND:20261205T030000Z
-SUMMARY:Ali Siddiq: The Custom Fit Tour
-LOCATION:BJCC Concert Hall\, 2100 Richard Arrington Jr Blvd N\, Birmingham
- \, AL 35203
-DESCRIPTION:The Houston storyteller brings his new stand-up tour to the BJ
- CC Concert Hall. It is a phone-free show\, so no recording. Tickets. Detai
- ls: https://weekendscout.app/e/birmingham/ali-siddiq-bjcc-2026-12-04/
-URL:https://weekendscout.app/e/birmingham/ali-siddiq-bjcc-2026-12-04/
-END:VEVENT
-BEGIN:VEVENT
-UID:birmingham-act-of-congress-aso-2026-12-04-fri-0@weekendscout.app
-DTSTAMP:20261207T102949Z
-DTSTART:20261205T013000Z
-DTEND:20261205T033000Z
-SUMMARY:Act of Congress with the Alabama Symphony Orchestra
+UID:birmingham-alabama-theatre-holiday-film-series-2026-12-11-fri-0@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261212T010000Z
+DTEND:20261212T030000Z
+SUMMARY:Alabama Theatre Holiday Film Series
 LOCATION:Alabama Theatre\, 1817 3rd Ave N\, Birmingham\, AL 35203
-DESCRIPTION:Birmingham's acoustic band joins the Alabama Symphony Orchestr
- a for a SuperPOPS! night at the historic Alabama Theatre. Doors open at 6:
- 30 p.m. Tickets. Details: https://weekendscout.app/e/birmingham/act-of-con
- gress-aso-2026-12-04/
-URL:https://weekendscout.app/e/birmingham/act-of-congress-aso-2026-12-04/
+DESCRIPTION:Holiday classics on the big screen\, each opening with a sing-
+ along on the Mighty Wurlitzer organ: White Christmas (open captions) Frida
+ y\, The Polar Express and Christmas Vacation (sold out) Saturday\, A Chris
+ tmas Story and It's a Wonderful Life Sunday. General admission\; doors ope
+ n an hour before showtime. $15 per movie\; 2 and under free. Details: http
+ s://weekendscout.app/e/birmingham/alabama-theatre-holiday-film-series-2026
+ -12-11/
+URL:https://weekendscout.app/e/birmingham/alabama-theatre-holiday-film-series-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
-UID:birmingham-los-tigres-del-norte-bjcc-2026-12-05-sat-0@weekendscout.app
-DTSTAMP:20261207T102949Z
-DTSTART:20261206T020000Z
-DTEND:20261206T040000Z
-SUMMARY:Los Tigres del Norte
+UID:birmingham-alabama-theatre-holiday-film-series-2026-12-11-sat-0@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261212T200000Z
+DTEND:20261212T220000Z
+SUMMARY:Alabama Theatre Holiday Film Series
+LOCATION:Alabama Theatre\, 1817 3rd Ave N\, Birmingham\, AL 35203
+DESCRIPTION:Holiday classics on the big screen\, each opening with a sing-
+ along on the Mighty Wurlitzer organ: White Christmas (open captions) Frida
+ y\, The Polar Express and Christmas Vacation (sold out) Saturday\, A Chris
+ tmas Story and It's a Wonderful Life Sunday. General admission\; doors ope
+ n an hour before showtime. $15 per movie\; 2 and under free. Details: http
+ s://weekendscout.app/e/birmingham/alabama-theatre-holiday-film-series-2026
+ -12-11/
+URL:https://weekendscout.app/e/birmingham/alabama-theatre-holiday-film-series-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:birmingham-alabama-theatre-holiday-film-series-2026-12-11-sat-1@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261213T010000Z
+DTEND:20261213T030000Z
+SUMMARY:Alabama Theatre Holiday Film Series
+LOCATION:Alabama Theatre\, 1817 3rd Ave N\, Birmingham\, AL 35203
+DESCRIPTION:Holiday classics on the big screen\, each opening with a sing-
+ along on the Mighty Wurlitzer organ: White Christmas (open captions) Frida
+ y\, The Polar Express and Christmas Vacation (sold out) Saturday\, A Chris
+ tmas Story and It's a Wonderful Life Sunday. General admission\; doors ope
+ n an hour before showtime. $15 per movie\; 2 and under free. Details: http
+ s://weekendscout.app/e/birmingham/alabama-theatre-holiday-film-series-2026
+ -12-11/
+URL:https://weekendscout.app/e/birmingham/alabama-theatre-holiday-film-series-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:birmingham-alabama-theatre-holiday-film-series-2026-12-11-sun-0@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261213T200000Z
+DTEND:20261213T220000Z
+SUMMARY:Alabama Theatre Holiday Film Series
+LOCATION:Alabama Theatre\, 1817 3rd Ave N\, Birmingham\, AL 35203
+DESCRIPTION:Holiday classics on the big screen\, each opening with a sing-
+ along on the Mighty Wurlitzer organ: White Christmas (open captions) Frida
+ y\, The Polar Express and Christmas Vacation (sold out) Saturday\, A Chris
+ tmas Story and It's a Wonderful Life Sunday. General admission\; doors ope
+ n an hour before showtime. $15 per movie\; 2 and under free. Details: http
+ s://weekendscout.app/e/birmingham/alabama-theatre-holiday-film-series-2026
+ -12-11/
+URL:https://weekendscout.app/e/birmingham/alabama-theatre-holiday-film-series-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:birmingham-alabama-theatre-holiday-film-series-2026-12-11-sun-1@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261214T010000Z
+DTEND:20261214T030000Z
+SUMMARY:Alabama Theatre Holiday Film Series
+LOCATION:Alabama Theatre\, 1817 3rd Ave N\, Birmingham\, AL 35203
+DESCRIPTION:Holiday classics on the big screen\, each opening with a sing-
+ along on the Mighty Wurlitzer organ: White Christmas (open captions) Frida
+ y\, The Polar Express and Christmas Vacation (sold out) Saturday\, A Chris
+ tmas Story and It's a Wonderful Life Sunday. General admission\; doors ope
+ n an hour before showtime. $15 per movie\; 2 and under free. Details: http
+ s://weekendscout.app/e/birmingham/alabama-theatre-holiday-film-series-2026
+ -12-11/
+URL:https://weekendscout.app/e/birmingham/alabama-theatre-holiday-film-series-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:birmingham-alabama-ballet-nutcracker-2026-12-12-sat-0@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261212T193000Z
+DTEND:20261212T213000Z
+SUMMARY:Alabama Ballet: George Balanchine's The Nutcracker
 LOCATION:BJCC Concert Hall\, 2100 Richard Arrington Jr Blvd N\, Birmingham
  \, AL 35203
-DESCRIPTION:The norteño legends play a Saturday night concert at the BJCC
-  Concert Hall. Check ticket prices. Details: https://weekendscout.app/e/bi
- rmingham/los-tigres-del-norte-bjcc-2026-12-05/
-URL:https://weekendscout.app/e/birmingham/los-tigres-del-norte-bjcc-2026-12-05/
+DESCRIPTION:Alabama Ballet opens its run of Balanchine's The Nutcracker\, 
+ a holiday show for all ages that runs about two hours. Check ticket prices
+ . Details: https://weekendscout.app/e/birmingham/alabama-ballet-nutcracker
+ -2026-12-12/
+URL:https://weekendscout.app/e/birmingham/alabama-ballet-nutcracker-2026-12-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:birmingham-vulcan-holidays-on-the-mountain-2026-12-05-sat-0@weekendscout.app
-DTSTAMP:20261207T102949Z
-DTSTART:20261205T220000Z
-DTEND:20261206T020000Z
-SUMMARY:Vulcan's Holidays on the Mountain
-LOCATION:Vulcan Park & Museum\, 1701 Valley View Dr\, Birmingham\, AL 3520
- 9
-DESCRIPTION:Santa photos\, a holiday market with 25+ local vendors\, live 
- music\, food trucks and kids' activities like crafts\, a bounce house and 
- face painting\, with free hot chocolate while it lasts. Under 5 free\; cas
- h bar for adults. $10 adults\, $6 ages 5–12. Details: https://weekendsco
- ut.app/e/birmingham/vulcan-holidays-on-the-mountain-2026-12-05/
-URL:https://weekendscout.app/e/birmingham/vulcan-holidays-on-the-mountain-2026-12-05/
-END:VEVENT
-BEGIN:VEVENT
-UID:birmingham-vienna-light-orchestra-bjcc-2026-12-06-sun-0@weekendscout.app
-DTSTAMP:20261207T102949Z
-DTSTART:20261206T210000Z
-DTEND:20261206T230000Z
-SUMMARY:Vienna Light Orchestra Christmas Tour 2026
+UID:birmingham-alabama-ballet-nutcracker-2026-12-12-sat-1@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261213T000000Z
+DTEND:20261213T020000Z
+SUMMARY:Alabama Ballet: George Balanchine's The Nutcracker
 LOCATION:BJCC Concert Hall\, 2100 Richard Arrington Jr Blvd N\, Birmingham
  \, AL 35203
-DESCRIPTION:A Sunday afternoon Christmas concert at the BJCC Concert Hall.
-  Check ticket prices. Details: https://weekendscout.app/e/birmingham/vienn
- a-light-orchestra-bjcc-2026-12-06/
-URL:https://weekendscout.app/e/birmingham/vienna-light-orchestra-bjcc-2026-12-06/
+DESCRIPTION:Alabama Ballet opens its run of Balanchine's The Nutcracker\, 
+ a holiday show for all ages that runs about two hours. Check ticket prices
+ . Details: https://weekendscout.app/e/birmingham/alabama-ballet-nutcracker
+ -2026-12-12/
+URL:https://weekendscout.app/e/birmingham/alabama-ballet-nutcracker-2026-12-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:birmingham-alabama-ballet-nutcracker-2026-12-12-sun-0@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261213T193000Z
+DTEND:20261213T213000Z
+SUMMARY:Alabama Ballet: George Balanchine's The Nutcracker
+LOCATION:BJCC Concert Hall\, 2100 Richard Arrington Jr Blvd N\, Birmingham
+ \, AL 35203
+DESCRIPTION:Alabama Ballet opens its run of Balanchine's The Nutcracker\, 
+ a holiday show for all ages that runs about two hours. Check ticket prices
+ . Details: https://weekendscout.app/e/birmingham/alabama-ballet-nutcracker
+ -2026-12-12/
+URL:https://weekendscout.app/e/birmingham/alabama-ballet-nutcracker-2026-12-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:birmingham-cm-newton-classic-alabama-st-johns-2026-12-12-sat-0@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261212T203000Z
+DTEND:20261212T223000Z
+SUMMARY:C.M. Newton Classic: Alabama vs. St. John's
+LOCATION:Legacy Arena at the BJCC\, 2100 Richard Arrington Jr Blvd N\, Bir
+ mingham\, AL 35203
+DESCRIPTION:Alabama men's basketball takes on St. John's in the annual C.M
+ . Newton Classic in downtown Birmingham. Check ticket prices. Details: htt
+ ps://weekendscout.app/e/birmingham/cm-newton-classic-alabama-st-johns-2026
+ -12-12/
+URL:https://weekendscout.app/e/birmingham/cm-newton-classic-alabama-st-johns-2026-12-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:birmingham-glow-wild-birmingham-zoo-2026-12-11-fri-0@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261211T230000Z
+DTEND:20261212T030000Z
+SUMMARY:Glow Wild: A Holiday Lantern Festival
+LOCATION:Birmingham Zoo\, 2630 Cahaba Rd\, Birmingham\, AL 35223
+DESCRIPTION:Animal lanterns light up the zoo after dark\, with local schoo
+ l choirs each night and a mariachi band plus Santa visits (5:30–7:30 p.m
+ .) on Saturday. Last entry 8 p.m.\; closed on rainy nights\, and advance t
+ ickets are cheaper. $25 adults\, $16 ages 2–12 (advance). Details: https
+ ://weekendscout.app/e/birmingham/glow-wild-birmingham-zoo-2026-12-11/
+URL:https://weekendscout.app/e/birmingham/glow-wild-birmingham-zoo-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:birmingham-glow-wild-birmingham-zoo-2026-12-11-sat-0@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261212T230000Z
+DTEND:20261213T030000Z
+SUMMARY:Glow Wild: A Holiday Lantern Festival
+LOCATION:Birmingham Zoo\, 2630 Cahaba Rd\, Birmingham\, AL 35223
+DESCRIPTION:Animal lanterns light up the zoo after dark\, with local schoo
+ l choirs each night and a mariachi band plus Santa visits (5:30–7:30 p.m
+ .) on Saturday. Last entry 8 p.m.\; closed on rainy nights\, and advance t
+ ickets are cheaper. $25 adults\, $16 ages 2–12 (advance). Details: https
+ ://weekendscout.app/e/birmingham/glow-wild-birmingham-zoo-2026-12-11/
+URL:https://weekendscout.app/e/birmingham/glow-wild-birmingham-zoo-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:birmingham-glow-wild-birmingham-zoo-2026-12-11-sun-0@weekendscout.app
+DTSTAMP:20261207T110758Z
+DTSTART:20261213T230000Z
+DTEND:20261214T030000Z
+SUMMARY:Glow Wild: A Holiday Lantern Festival
+LOCATION:Birmingham Zoo\, 2630 Cahaba Rd\, Birmingham\, AL 35223
+DESCRIPTION:Animal lanterns light up the zoo after dark\, with local schoo
+ l choirs each night and a mariachi band plus Santa visits (5:30–7:30 p.m
+ .) on Saturday. Last entry 8 p.m.\; closed on rainy nights\, and advance t
+ ickets are cheaper. $25 adults\, $16 ages 2–12 (advance). Details: https
+ ://weekendscout.app/e/birmingham/glow-wild-birmingham-zoo-2026-12-11/
+URL:https://weekendscout.app/e/birmingham/glow-wild-birmingham-zoo-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:birmingham-birmingham-museum-of-art-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261207T102949Z
-DTSTART:20261205T160000Z
-DTEND:20261205T230000Z
+DTSTAMP:20261207T110758Z
+DTSTART:20261212T160000Z
+DTEND:20261212T230000Z
 SUMMARY:Birmingham Museum of Art
 LOCATION:Birmingham Museum of Art\, 2000 Rev. Abraham Woods Jr. Blvd\, Bir
  mingham\, AL 35203
@@ -90,9 +201,9 @@ URL:https://weekendscout.app/e/birmingham/birmingham-museum-of-art-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:birmingham-birmingham-museum-of-art-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261207T102949Z
-DTSTART:20261206T180000Z
-DTEND:20261206T230000Z
+DTSTAMP:20261207T110758Z
+DTSTART:20261213T180000Z
+DTEND:20261213T230000Z
 SUMMARY:Birmingham Museum of Art
 LOCATION:Birmingham Museum of Art\, 2000 Rev. Abraham Woods Jr. Blvd\, Bir
  mingham\, AL 35203
