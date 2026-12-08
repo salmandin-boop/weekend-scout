@@ -8,331 +8,327 @@ X-WR-CALDESC:Hand-checked weekend picks in Phoenix, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:phoenix-phoenix-zoolights-fri-0@weekendscout.app
-DTSTAMP:20261208T234522Z
-DTSTART:20261128T003000Z
-DTEND:20261128T053000Z
-SUMMARY:ZooLights
-LOCATION:Phoenix Zoo\, 455 N Galvin Pkwy\, Phoenix\, AZ 85008
-DESCRIPTION:The zoo's big light show\, nightly through mid-January. Kids 2
-  and under free. $35 ($30 members). Details: https://weekendscout.app/e/ph
- oenix/phoenix-zoolights/
-URL:https://weekendscout.app/e/phoenix/phoenix-zoolights/
-END:VEVENT
-BEGIN:VEVENT
-UID:phoenix-phoenix-zoolights-sat-0@weekendscout.app
-DTSTAMP:20261208T234522Z
-DTSTART:20261129T003000Z
-DTEND:20261129T053000Z
-SUMMARY:ZooLights
-LOCATION:Phoenix Zoo\, 455 N Galvin Pkwy\, Phoenix\, AZ 85008
-DESCRIPTION:The zoo's big light show\, nightly through mid-January. Kids 2
-  and under free. $35 ($30 members). Details: https://weekendscout.app/e/ph
- oenix/phoenix-zoolights/
-URL:https://weekendscout.app/e/phoenix/phoenix-zoolights/
-END:VEVENT
-BEGIN:VEVENT
-UID:phoenix-phoenix-zoolights-sun-0@weekendscout.app
-DTSTAMP:20261208T234522Z
-DTSTART:20261130T003000Z
-DTEND:20261130T053000Z
-SUMMARY:ZooLights
-LOCATION:Phoenix Zoo\, 455 N Galvin Pkwy\, Phoenix\, AZ 85008
-DESCRIPTION:The zoo's big light show\, nightly through mid-January. Kids 2
-  and under free. $35 ($30 members). Details: https://weekendscout.app/e/ph
- oenix/phoenix-zoolights/
-URL:https://weekendscout.app/e/phoenix/phoenix-zoolights/
-END:VEVENT
-BEGIN:VEVENT
-UID:phoenix-glendale-glitters-fri-0@weekendscout.app
-DTSTAMP:20261208T234522Z
-DTSTART:20261128T000000Z
-DTEND:20261128T050000Z
-SUMMARY:Glendale Glitters
-LOCATION:Murphy Park\, Historic Downtown Glendale\, 7010 N 58th Ave\, Glen
- dale\, AZ 85301
-DESCRIPTION:Downtown Glendale lights up for the season. The lighting cerem
- ony is Friday at 5:30 p.m. Free. Details: https://weekendscout.app/e/phoen
- ix/glendale-glitters/
-URL:https://weekendscout.app/e/phoenix/glendale-glitters/
-END:VEVENT
-BEGIN:VEVENT
-UID:phoenix-glendale-glitters-sat-0@weekendscout.app
-DTSTAMP:20261208T234522Z
-DTSTART:20261129T000000Z
-DTEND:20261129T050000Z
-SUMMARY:Glendale Glitters
-LOCATION:Murphy Park\, Historic Downtown Glendale\, 7010 N 58th Ave\, Glen
- dale\, AZ 85301
-DESCRIPTION:Downtown Glendale lights up for the season. The lighting cerem
- ony is Friday at 5:30 p.m. Free. Details: https://weekendscout.app/e/phoen
- ix/glendale-glitters/
-URL:https://weekendscout.app/e/phoenix/glendale-glitters/
-END:VEVENT
-BEGIN:VEVENT
-UID:phoenix-glendale-glitters-sun-0@weekendscout.app
-DTSTAMP:20261208T234522Z
-DTSTART:20261130T000000Z
-DTEND:20261130T050000Z
-SUMMARY:Glendale Glitters
-LOCATION:Murphy Park\, Historic Downtown Glendale\, 7010 N 58th Ave\, Glen
- dale\, AZ 85301
-DESCRIPTION:Downtown Glendale lights up for the season. The lighting cerem
- ony is Friday at 5:30 p.m. Free. Details: https://weekendscout.app/e/phoen
- ix/glendale-glitters/
-URL:https://weekendscout.app/e/phoenix/glendale-glitters/
-END:VEVENT
-BEGIN:VEVENT
-UID:phoenix-tempe-fantasy-of-lights-sat-0@weekendscout.app
-DTSTAMP:20261208T234522Z
-DTSTART:20261128T230000Z
-DTEND:20261129T030000Z
-SUMMARY:Fantasy of Lights Parade & Tree Lighting
-LOCATION:Mill Avenue\, Downtown Tempe\, Mill Ave & Centerpoint Plaza\, Tem
- pe\, AZ 85281
-DESCRIPTION:A lighted street parade down Mill Ave at 6 p.m.\, then the tre
- e lighting. Free. Details: https://weekendscout.app/e/phoenix/tempe-fantas
- y-of-lights/
-URL:https://weekendscout.app/e/phoenix/tempe-fantasy-of-lights/
-END:VEVENT
-BEGIN:VEVENT
-UID:phoenix-mesa-temple-lights-fri-0@weekendscout.app
-DTSTAMP:20261208T234522Z
-DTSTART:20261128T000000Z
-DTEND:20261128T050000Z
-SUMMARY:Mesa Temple Christmas Lights
-LOCATION:Mesa Arizona Temple\, 101 S LeSueur\, Mesa\, AZ 85204
-DESCRIPTION:One of the Valley's biggest free light displays\, with nativit
- y scenes and music. Free. Details: https://weekendscout.app/e/phoenix/mesa
- -temple-lights/
-URL:https://weekendscout.app/e/phoenix/mesa-temple-lights/
-END:VEVENT
-BEGIN:VEVENT
-UID:phoenix-mesa-temple-lights-sat-0@weekendscout.app
-DTSTAMP:20261208T234522Z
-DTSTART:20261129T000000Z
-DTEND:20261129T050000Z
-SUMMARY:Mesa Temple Christmas Lights
-LOCATION:Mesa Arizona Temple\, 101 S LeSueur\, Mesa\, AZ 85204
-DESCRIPTION:One of the Valley's biggest free light displays\, with nativit
- y scenes and music. Free. Details: https://weekendscout.app/e/phoenix/mesa
- -temple-lights/
-URL:https://weekendscout.app/e/phoenix/mesa-temple-lights/
-END:VEVENT
-BEGIN:VEVENT
-UID:phoenix-mesa-temple-lights-sun-0@weekendscout.app
-DTSTAMP:20261208T234522Z
-DTSTART:20261130T000000Z
-DTEND:20261130T050000Z
-SUMMARY:Mesa Temple Christmas Lights
-LOCATION:Mesa Arizona Temple\, 101 S LeSueur\, Mesa\, AZ 85204
-DESCRIPTION:One of the Valley's biggest free light displays\, with nativit
- y scenes and music. Free. Details: https://weekendscout.app/e/phoenix/mesa
- -temple-lights/
-URL:https://weekendscout.app/e/phoenix/mesa-temple-lights/
-END:VEVENT
-BEGIN:VEVENT
-UID:phoenix-christmas-at-the-princess-fri-0@weekendscout.app
-DTSTAMP:20261208T234522Z
-DTSTART:20261127T230000Z
-DTEND:20261128T060000Z
-SUMMARY:Christmas at the Princess
-LOCATION:Fairmont Scottsdale Princess\, 7575 E Princess Dr\, Scottsdale\, 
- AZ 85255
-DESCRIPTION:A resort-wide holiday festival with millions of lights\, an ic
- e rink and a 'snow' area. Parking extra. From $35. Details: https://weeken
- dscout.app/e/phoenix/christmas-at-the-princess/
-URL:https://weekendscout.app/e/phoenix/christmas-at-the-princess/
-END:VEVENT
-BEGIN:VEVENT
-UID:phoenix-christmas-at-the-princess-sat-0@weekendscout.app
-DTSTAMP:20261208T234522Z
-DTSTART:20261128T230000Z
-DTEND:20261129T060000Z
-SUMMARY:Christmas at the Princess
-LOCATION:Fairmont Scottsdale Princess\, 7575 E Princess Dr\, Scottsdale\, 
- AZ 85255
-DESCRIPTION:A resort-wide holiday festival with millions of lights\, an ic
- e rink and a 'snow' area. Parking extra. From $35. Details: https://weeken
- dscout.app/e/phoenix/christmas-at-the-princess/
-URL:https://weekendscout.app/e/phoenix/christmas-at-the-princess/
-END:VEVENT
-BEGIN:VEVENT
-UID:phoenix-christmas-at-the-princess-sun-0@weekendscout.app
-DTSTAMP:20261208T234522Z
-DTSTART:20261129T230000Z
-DTEND:20261130T060000Z
-SUMMARY:Christmas at the Princess
-LOCATION:Fairmont Scottsdale Princess\, 7575 E Princess Dr\, Scottsdale\, 
- AZ 85255
-DESCRIPTION:A resort-wide holiday festival with millions of lights\, an ic
- e rink and a 'snow' area. Parking extra. From $35. Details: https://weeken
- dscout.app/e/phoenix/christmas-at-the-princess/
-URL:https://weekendscout.app/e/phoenix/christmas-at-the-princess/
-END:VEVENT
-BEGIN:VEVENT
-UID:phoenix-mccormick-stillman-holiday-lights-fri-0@weekendscout.app
-DTSTAMP:20261208T234522Z
-DTSTART:20261128T003000Z
-DTEND:20261128T043000Z
-SUMMARY:Holiday Lights at McCormick-Stillman Railroad Park
-LOCATION:McCormick-Stillman Railroad Park\, 7301 E Indian Bend Rd\, Scotts
- dale\, AZ 85250
-DESCRIPTION:Ride the train through the lights and see Santa. $15 (ages 3+)
- . Details: https://weekendscout.app/e/phoenix/mccormick-stillman-holiday-l
- ights/
-URL:https://weekendscout.app/e/phoenix/mccormick-stillman-holiday-lights/
-END:VEVENT
-BEGIN:VEVENT
-UID:phoenix-mccormick-stillman-holiday-lights-sat-0@weekendscout.app
-DTSTAMP:20261208T234522Z
-DTSTART:20261129T003000Z
-DTEND:20261129T043000Z
-SUMMARY:Holiday Lights at McCormick-Stillman Railroad Park
-LOCATION:McCormick-Stillman Railroad Park\, 7301 E Indian Bend Rd\, Scotts
- dale\, AZ 85250
-DESCRIPTION:Ride the train through the lights and see Santa. $15 (ages 3+)
- . Details: https://weekendscout.app/e/phoenix/mccormick-stillman-holiday-l
- ights/
-URL:https://weekendscout.app/e/phoenix/mccormick-stillman-holiday-lights/
-END:VEVENT
-BEGIN:VEVENT
-UID:phoenix-mccormick-stillman-holiday-lights-sun-0@weekendscout.app
-DTSTAMP:20261208T234522Z
-DTSTART:20261130T003000Z
-DTEND:20261130T043000Z
-SUMMARY:Holiday Lights at McCormick-Stillman Railroad Park
-LOCATION:McCormick-Stillman Railroad Park\, 7301 E Indian Bend Rd\, Scotts
- dale\, AZ 85250
-DESCRIPTION:Ride the train through the lights and see Santa. $15 (ages 3+)
- . Details: https://weekendscout.app/e/phoenix/mccormick-stillman-holiday-l
- ights/
-URL:https://weekendscout.app/e/phoenix/mccormick-stillman-holiday-lights/
-END:VEVENT
-BEGIN:VEVENT
-UID:phoenix-ballet-etudes-nutcracker-fri-0@weekendscout.app
-DTSTAMP:20261208T234522Z
-DTSTART:20261128T020000Z
-DTEND:20261128T040000Z
-SUMMARY:Ballet Etudes' Nutcracker
-LOCATION:Chandler Center for the Arts\, 250 N Arizona Ave\, Chandler\, AZ 
- 85225
-DESCRIPTION:The company's 40th-anniversary Nutcracker. $42.50. Details: ht
- tps://weekendscout.app/e/phoenix/ballet-etudes-nutcracker/
-URL:https://weekendscout.app/e/phoenix/ballet-etudes-nutcracker/
-END:VEVENT
-BEGIN:VEVENT
-UID:phoenix-ballet-etudes-nutcracker-sat-0@weekendscout.app
-DTSTAMP:20261208T234522Z
-DTSTART:20261128T210000Z
-DTEND:20261128T230000Z
-SUMMARY:Ballet Etudes' Nutcracker
-LOCATION:Chandler Center for the Arts\, 250 N Arizona Ave\, Chandler\, AZ 
- 85225
-DESCRIPTION:The company's 40th-anniversary Nutcracker. $42.50. Details: ht
- tps://weekendscout.app/e/phoenix/ballet-etudes-nutcracker/
-URL:https://weekendscout.app/e/phoenix/ballet-etudes-nutcracker/
-END:VEVENT
-BEGIN:VEVENT
-UID:phoenix-ballet-etudes-nutcracker-sat-1@weekendscout.app
-DTSTAMP:20261208T234522Z
-DTSTART:20261129T020000Z
-DTEND:20261129T040000Z
-SUMMARY:Ballet Etudes' Nutcracker
-LOCATION:Chandler Center for the Arts\, 250 N Arizona Ave\, Chandler\, AZ 
- 85225
-DESCRIPTION:The company's 40th-anniversary Nutcracker. $42.50. Details: ht
- tps://weekendscout.app/e/phoenix/ballet-etudes-nutcracker/
-URL:https://weekendscout.app/e/phoenix/ballet-etudes-nutcracker/
-END:VEVENT
-BEGIN:VEVENT
-UID:phoenix-ballet-etudes-nutcracker-sun-0@weekendscout.app
-DTSTAMP:20261208T234522Z
-DTSTART:20261129T220000Z
-DTEND:20261130T000000Z
-SUMMARY:Ballet Etudes' Nutcracker
-LOCATION:Chandler Center for the Arts\, 250 N Arizona Ave\, Chandler\, AZ 
- 85225
-DESCRIPTION:The company's 40th-anniversary Nutcracker. $42.50. Details: ht
- tps://weekendscout.app/e/phoenix/ballet-etudes-nutcracker/
-URL:https://weekendscout.app/e/phoenix/ballet-etudes-nutcracker/
-END:VEVENT
-BEGIN:VEVENT
-UID:phoenix-puppet-theater-little-red-hen-fri-0@weekendscout.app
-DTSTAMP:20261208T234522Z
-DTSTART:20261127T170000Z
-DTEND:20261127T190000Z
-SUMMARY:The Little Red Hen
-LOCATION:Great Arizona Puppet Theater\, 302 W Latham St\, Phoenix\, AZ 850
- 03
-DESCRIPTION:A puppet show for young kids at Phoenix's historic puppet thea
- ter. $10 kids\, $15 adults. Details: https://weekendscout.app/e/phoenix/pu
- ppet-theater-little-red-hen/
-URL:https://weekendscout.app/e/phoenix/puppet-theater-little-red-hen/
-END:VEVENT
-BEGIN:VEVENT
-UID:phoenix-puppet-theater-little-red-hen-sat-0@weekendscout.app
-DTSTAMP:20261208T234522Z
-DTSTART:20261128T170000Z
-DTEND:20261128T190000Z
-SUMMARY:The Little Red Hen
-LOCATION:Great Arizona Puppet Theater\, 302 W Latham St\, Phoenix\, AZ 850
- 03
-DESCRIPTION:A puppet show for young kids at Phoenix's historic puppet thea
- ter. $10 kids\, $15 adults. Details: https://weekendscout.app/e/phoenix/pu
- ppet-theater-little-red-hen/
-URL:https://weekendscout.app/e/phoenix/puppet-theater-little-red-hen/
-END:VEVENT
-BEGIN:VEVENT
-UID:phoenix-puppet-theater-little-red-hen-sat-1@weekendscout.app
-DTSTAMP:20261208T234522Z
-DTSTART:20261128T210000Z
-DTEND:20261128T230000Z
-SUMMARY:The Little Red Hen
-LOCATION:Great Arizona Puppet Theater\, 302 W Latham St\, Phoenix\, AZ 850
- 03
-DESCRIPTION:A puppet show for young kids at Phoenix's historic puppet thea
- ter. $10 kids\, $15 adults. Details: https://weekendscout.app/e/phoenix/pu
- ppet-theater-little-red-hen/
-URL:https://weekendscout.app/e/phoenix/puppet-theater-little-red-hen/
-END:VEVENT
-BEGIN:VEVENT
-UID:phoenix-puppet-theater-little-red-hen-sun-0@weekendscout.app
-DTSTAMP:20261208T234522Z
-DTSTART:20261129T210000Z
-DTEND:20261129T230000Z
-SUMMARY:The Little Red Hen
-LOCATION:Great Arizona Puppet Theater\, 302 W Latham St\, Phoenix\, AZ 850
- 03
-DESCRIPTION:A puppet show for young kids at Phoenix's historic puppet thea
- ter. $10 kids\, $15 adults. Details: https://weekendscout.app/e/phoenix/pu
- ppet-theater-little-red-hen/
-URL:https://weekendscout.app/e/phoenix/puppet-theater-little-red-hen/
-END:VEVENT
-BEGIN:VEVENT
-UID:phoenix-scottsdale-farmers-market-santa-sat-0@weekendscout.app
-DTSTAMP:20261208T234522Z
-DTSTART:20261128T150000Z
-DTEND:20261128T200000Z
-SUMMARY:Old Town Scottsdale Farmers Market (with Santa)
-LOCATION:Old Town Scottsdale Farmers Market\, 3939 N Drinkwater Blvd\, Sco
- ttsdale\, AZ 85251
-DESCRIPTION:Local food and crafts\, with free Santa photos 9 a.m.–noon. 
- Free. Details: https://weekendscout.app/e/phoenix/scottsdale-farmers-marke
- t-santa/
-URL:https://weekendscout.app/e/phoenix/scottsdale-farmers-market-santa/
-END:VEVENT
-BEGIN:VEVENT
-UID:phoenix-suns-mavericks-2026-11-27-fri-0@weekendscout.app
-DTSTAMP:20261208T234522Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-TRANSP:TRANSPARENT
-SUMMARY:Phoenix Suns vs. Dallas Mavericks
+UID:phoenix-suns-vs-timberwolves-dec-12-sat-0@weekendscout.app
+DTSTAMP:20261208T235721Z
+DTSTART:20261213T020000Z
+DTEND:20261213T040000Z
+SUMMARY:Phoenix Suns vs. Minnesota Timberwolves
 LOCATION:Mortgage Matchup Center\, 201 E Jefferson St\, Phoenix\, AZ 85004
-DESCRIPTION:The Suns host the Mavericks downtown on Black Friday night. Ti
- ckets. Details: https://weekendscout.app/e/phoenix/suns-mavericks-2026-11-
- 27/
-URL:https://weekendscout.app/e/phoenix/suns-mavericks-2026-11-27/
+DESCRIPTION:The Suns host the Timberwolves downtown on Saturday night. Che
+ ck ticket prices. Details: https://weekendscout.app/e/phoenix/suns-vs-timb
+ erwolves-dec-12/
+URL:https://weekendscout.app/e/phoenix/suns-vs-timberwolves-dec-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:phoenix-ballet-arizona-nutcracker-2026-fri-0@weekendscout.app
+DTSTAMP:20261208T235721Z
+DTSTART:20261212T023000Z
+DTEND:20261212T043000Z
+SUMMARY:Ballet Arizona: The Nutcracker
+LOCATION:Symphony Hall\, 75 N 2nd St\, Phoenix\, AZ 85004
+DESCRIPTION:Ballet Arizona's holiday Nutcracker opens its run at Symphony 
+ Hall this weekend\, with five performances Friday through Sunday. Tickets.
+  Details: https://weekendscout.app/e/phoenix/ballet-arizona-nutcracker-202
+ 6/
+URL:https://weekendscout.app/e/phoenix/ballet-arizona-nutcracker-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:phoenix-ballet-arizona-nutcracker-2026-sat-0@weekendscout.app
+DTSTAMP:20261208T235721Z
+DTSTART:20261212T210000Z
+DTEND:20261212T230000Z
+SUMMARY:Ballet Arizona: The Nutcracker
+LOCATION:Symphony Hall\, 75 N 2nd St\, Phoenix\, AZ 85004
+DESCRIPTION:Ballet Arizona's holiday Nutcracker opens its run at Symphony 
+ Hall this weekend\, with five performances Friday through Sunday. Tickets.
+  Details: https://weekendscout.app/e/phoenix/ballet-arizona-nutcracker-202
+ 6/
+URL:https://weekendscout.app/e/phoenix/ballet-arizona-nutcracker-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:phoenix-ballet-arizona-nutcracker-2026-sat-1@weekendscout.app
+DTSTAMP:20261208T235721Z
+DTSTART:20261213T023000Z
+DTEND:20261213T043000Z
+SUMMARY:Ballet Arizona: The Nutcracker
+LOCATION:Symphony Hall\, 75 N 2nd St\, Phoenix\, AZ 85004
+DESCRIPTION:Ballet Arizona's holiday Nutcracker opens its run at Symphony 
+ Hall this weekend\, with five performances Friday through Sunday. Tickets.
+  Details: https://weekendscout.app/e/phoenix/ballet-arizona-nutcracker-202
+ 6/
+URL:https://weekendscout.app/e/phoenix/ballet-arizona-nutcracker-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:phoenix-ballet-arizona-nutcracker-2026-sun-0@weekendscout.app
+DTSTAMP:20261208T235721Z
+DTSTART:20261213T200000Z
+DTEND:20261213T220000Z
+SUMMARY:Ballet Arizona: The Nutcracker
+LOCATION:Symphony Hall\, 75 N 2nd St\, Phoenix\, AZ 85004
+DESCRIPTION:Ballet Arizona's holiday Nutcracker opens its run at Symphony 
+ Hall this weekend\, with five performances Friday through Sunday. Tickets.
+  Details: https://weekendscout.app/e/phoenix/ballet-arizona-nutcracker-202
+ 6/
+URL:https://weekendscout.app/e/phoenix/ballet-arizona-nutcracker-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:phoenix-ballet-arizona-nutcracker-2026-sun-1@weekendscout.app
+DTSTAMP:20261208T235721Z
+DTSTART:20261214T003000Z
+DTEND:20261214T023000Z
+SUMMARY:Ballet Arizona: The Nutcracker
+LOCATION:Symphony Hall\, 75 N 2nd St\, Phoenix\, AZ 85004
+DESCRIPTION:Ballet Arizona's holiday Nutcracker opens its run at Symphony 
+ Hall this weekend\, with five performances Friday through Sunday. Tickets.
+  Details: https://weekendscout.app/e/phoenix/ballet-arizona-nutcracker-202
+ 6/
+URL:https://weekendscout.app/e/phoenix/ballet-arizona-nutcracker-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:phoenix-las-noches-de-las-luminarias-2026-fri-0@weekendscout.app
+DTSTAMP:20261208T235721Z
+DTSTART:20261212T003000Z
+DTEND:20261212T043000Z
+SUMMARY:Las Noches de las Luminarias
+LOCATION:Desert Botanical Garden\, 1201 N Galvin Pkwy\, Phoenix\, AZ 85008
+DESCRIPTION:Thousands of luminarias\, light displays and live music on the
+  desert trails. Runs 5:30 to 9:30 p.m. each night. Adults from $39.95\, ki
+ ds $18.95. Details: https://weekendscout.app/e/phoenix/las-noches-de-las-l
+ uminarias-2026/
+URL:https://weekendscout.app/e/phoenix/las-noches-de-las-luminarias-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:phoenix-las-noches-de-las-luminarias-2026-sat-0@weekendscout.app
+DTSTAMP:20261208T235721Z
+DTSTART:20261213T003000Z
+DTEND:20261213T043000Z
+SUMMARY:Las Noches de las Luminarias
+LOCATION:Desert Botanical Garden\, 1201 N Galvin Pkwy\, Phoenix\, AZ 85008
+DESCRIPTION:Thousands of luminarias\, light displays and live music on the
+  desert trails. Runs 5:30 to 9:30 p.m. each night. Adults from $39.95\, ki
+ ds $18.95. Details: https://weekendscout.app/e/phoenix/las-noches-de-las-l
+ uminarias-2026/
+URL:https://weekendscout.app/e/phoenix/las-noches-de-las-luminarias-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:phoenix-las-noches-de-las-luminarias-2026-sun-0@weekendscout.app
+DTSTAMP:20261208T235721Z
+DTSTART:20261214T003000Z
+DTEND:20261214T043000Z
+SUMMARY:Las Noches de las Luminarias
+LOCATION:Desert Botanical Garden\, 1201 N Galvin Pkwy\, Phoenix\, AZ 85008
+DESCRIPTION:Thousands of luminarias\, light displays and live music on the
+  desert trails. Runs 5:30 to 9:30 p.m. each night. Adults from $39.95\, ki
+ ds $18.95. Details: https://weekendscout.app/e/phoenix/las-noches-de-las-l
+ uminarias-2026/
+URL:https://weekendscout.app/e/phoenix/las-noches-de-las-luminarias-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:phoenix-phoenix-zoo-zoolights-2026-fri-0@weekendscout.app
+DTSTAMP:20261208T235721Z
+DTSTART:20261212T003000Z
+DTEND:20261212T053000Z
+SUMMARY:ZooLights at the Phoenix Zoo
+LOCATION:Phoenix Zoo\, 455 N Galvin Pkwy\, Phoenix\, AZ 85008
+DESCRIPTION:The zoo's holiday light show\, with illuminated lanterns and l
+ ight displays\, open evenings from 5:30 to 10:30 p.m. From $30 (members)\,
+  $35 general. Details: https://weekendscout.app/e/phoenix/phoenix-zoo-zool
+ ights-2026/
+URL:https://weekendscout.app/e/phoenix/phoenix-zoo-zoolights-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:phoenix-phoenix-zoo-zoolights-2026-sat-0@weekendscout.app
+DTSTAMP:20261208T235721Z
+DTSTART:20261213T003000Z
+DTEND:20261213T053000Z
+SUMMARY:ZooLights at the Phoenix Zoo
+LOCATION:Phoenix Zoo\, 455 N Galvin Pkwy\, Phoenix\, AZ 85008
+DESCRIPTION:The zoo's holiday light show\, with illuminated lanterns and l
+ ight displays\, open evenings from 5:30 to 10:30 p.m. From $30 (members)\,
+  $35 general. Details: https://weekendscout.app/e/phoenix/phoenix-zoo-zool
+ ights-2026/
+URL:https://weekendscout.app/e/phoenix/phoenix-zoo-zoolights-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:phoenix-phoenix-zoo-zoolights-2026-sun-0@weekendscout.app
+DTSTAMP:20261208T235721Z
+DTSTART:20261214T003000Z
+DTEND:20261214T053000Z
+SUMMARY:ZooLights at the Phoenix Zoo
+LOCATION:Phoenix Zoo\, 455 N Galvin Pkwy\, Phoenix\, AZ 85008
+DESCRIPTION:The zoo's holiday light show\, with illuminated lanterns and l
+ ight displays\, open evenings from 5:30 to 10:30 p.m. From $30 (members)\,
+  $35 general. Details: https://weekendscout.app/e/phoenix/phoenix-zoo-zool
+ ights-2026/
+URL:https://weekendscout.app/e/phoenix/phoenix-zoo-zoolights-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:phoenix-glendale-glitters-2026-fri-0@weekendscout.app
+DTSTAMP:20261208T235721Z
+DTSTART:20261212T000000Z
+DTEND:20261212T050000Z
+SUMMARY:Glendale Glitters
+LOCATION:Murphy Park\, Historic Downtown Glendale\, 7010 N 58th Ave\, Glen
+ dale\, AZ 85301
+DESCRIPTION:Millions of holiday lights fill downtown Glendale from 5 to 10
+  p.m. nightly. Friday and Saturday add holiday shopping and live entertain
+ ment. Free. Details: https://weekendscout.app/e/phoenix/glendale-glitters-
+ 2026/
+URL:https://weekendscout.app/e/phoenix/glendale-glitters-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:phoenix-glendale-glitters-2026-sat-0@weekendscout.app
+DTSTAMP:20261208T235721Z
+DTSTART:20261213T000000Z
+DTEND:20261213T050000Z
+SUMMARY:Glendale Glitters
+LOCATION:Murphy Park\, Historic Downtown Glendale\, 7010 N 58th Ave\, Glen
+ dale\, AZ 85301
+DESCRIPTION:Millions of holiday lights fill downtown Glendale from 5 to 10
+  p.m. nightly. Friday and Saturday add holiday shopping and live entertain
+ ment. Free. Details: https://weekendscout.app/e/phoenix/glendale-glitters-
+ 2026/
+URL:https://weekendscout.app/e/phoenix/glendale-glitters-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:phoenix-glendale-glitters-2026-sun-0@weekendscout.app
+DTSTAMP:20261208T235721Z
+DTSTART:20261214T000000Z
+DTEND:20261214T050000Z
+SUMMARY:Glendale Glitters
+LOCATION:Murphy Park\, Historic Downtown Glendale\, 7010 N 58th Ave\, Glen
+ dale\, AZ 85301
+DESCRIPTION:Millions of holiday lights fill downtown Glendale from 5 to 10
+  p.m. nightly. Friday and Saturday add holiday shopping and live entertain
+ ment. Free. Details: https://weekendscout.app/e/phoenix/glendale-glitters-
+ 2026/
+URL:https://weekendscout.app/e/phoenix/glendale-glitters-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:phoenix-tempe-fantasy-of-lights-boat-parade-2026-sat-0@weekendscout.app
+DTSTAMP:20261208T235721Z
+DTSTART:20261212T230000Z
+DTEND:20261213T010000Z
+SUMMARY:Fantasy of Lights Boat Parade
+LOCATION:Tempe Beach Park\, 80 W Rio Salado Pkwy\, Tempe\, AZ 85281
+DESCRIPTION:Lit-up boats parade across Tempe Town Lake\, followed by firew
+ orks. The park opens at 4 p.m.\, the parade starts at 7 p.m. and fireworks
+  start at 8:15 p.m. Free. Details: https://weekendscout.app/e/phoenix/temp
+ e-fantasy-of-lights-boat-parade-2026/
+URL:https://weekendscout.app/e/phoenix/tempe-fantasy-of-lights-boat-parade-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:phoenix-sedav-vaaki-indian-market-2026-sat-0@weekendscout.app
+DTSTAMP:20261208T235721Z
+DTSTART:20261212T160000Z
+DTEND:20261212T180000Z
+SUMMARY:49th S'edav Va'aki Museum Indian Market
+LOCATION:S'edav Va'aki Museum\, 4619 E Washington St\, Phoenix\, AZ 85034
+DESCRIPTION:More than 100 Native American artists sell jewelry\, pottery\,
+  baskets and paintings. There are also hands-on activities\, dance perform
+ ances and traditional food. $10\; kids 12 and under free. Details: https:/
+ /weekendscout.app/e/phoenix/sedav-vaaki-indian-market-2026/
+URL:https://weekendscout.app/e/phoenix/sedav-vaaki-indian-market-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:phoenix-sedav-vaaki-indian-market-2026-sun-0@weekendscout.app
+DTSTAMP:20261208T235721Z
+DTSTART:20261213T160000Z
+DTEND:20261213T180000Z
+SUMMARY:49th S'edav Va'aki Museum Indian Market
+LOCATION:S'edav Va'aki Museum\, 4619 E Washington St\, Phoenix\, AZ 85034
+DESCRIPTION:More than 100 Native American artists sell jewelry\, pottery\,
+  baskets and paintings. There are also hands-on activities\, dance perform
+ ances and traditional food. $10\; kids 12 and under free. Details: https:/
+ /weekendscout.app/e/phoenix/sedav-vaaki-indian-market-2026/
+URL:https://weekendscout.app/e/phoenix/sedav-vaaki-indian-market-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:phoenix-pete-holmes-stand-up-live-phoenix-fri-0@weekendscout.app
+DTSTAMP:20261208T235721Z
+DTSTART:20261212T020000Z
+DTEND:20261212T040000Z
+SUMMARY:Pete Holmes: The Pete Here Now Tour
+LOCATION:Stand Up Live Phoenix\, 50 W Jefferson St\, Phoenix\, AZ 85003
+DESCRIPTION:Comedian Pete Holmes plays two shows each night on Friday and 
+ Saturday. Shows are 21+\, except the late Friday show\, which is 18+. Tick
+ ets. Details: https://weekendscout.app/e/phoenix/pete-holmes-stand-up-live
+ -phoenix/
+URL:https://weekendscout.app/e/phoenix/pete-holmes-stand-up-live-phoenix/
+END:VEVENT
+BEGIN:VEVENT
+UID:phoenix-pete-holmes-stand-up-live-phoenix-fri-1@weekendscout.app
+DTSTAMP:20261208T235721Z
+DTSTART:20261212T044500Z
+DTEND:20261212T064500Z
+SUMMARY:Pete Holmes: The Pete Here Now Tour
+LOCATION:Stand Up Live Phoenix\, 50 W Jefferson St\, Phoenix\, AZ 85003
+DESCRIPTION:Comedian Pete Holmes plays two shows each night on Friday and 
+ Saturday. Shows are 21+\, except the late Friday show\, which is 18+. Tick
+ ets. Details: https://weekendscout.app/e/phoenix/pete-holmes-stand-up-live
+ -phoenix/
+URL:https://weekendscout.app/e/phoenix/pete-holmes-stand-up-live-phoenix/
+END:VEVENT
+BEGIN:VEVENT
+UID:phoenix-pete-holmes-stand-up-live-phoenix-sat-0@weekendscout.app
+DTSTAMP:20261208T235721Z
+DTSTART:20261213T020000Z
+DTEND:20261213T040000Z
+SUMMARY:Pete Holmes: The Pete Here Now Tour
+LOCATION:Stand Up Live Phoenix\, 50 W Jefferson St\, Phoenix\, AZ 85003
+DESCRIPTION:Comedian Pete Holmes plays two shows each night on Friday and 
+ Saturday. Shows are 21+\, except the late Friday show\, which is 18+. Tick
+ ets. Details: https://weekendscout.app/e/phoenix/pete-holmes-stand-up-live
+ -phoenix/
+URL:https://weekendscout.app/e/phoenix/pete-holmes-stand-up-live-phoenix/
+END:VEVENT
+BEGIN:VEVENT
+UID:phoenix-pete-holmes-stand-up-live-phoenix-sat-1@weekendscout.app
+DTSTAMP:20261208T235721Z
+DTSTART:20261213T044500Z
+DTEND:20261213T064500Z
+SUMMARY:Pete Holmes: The Pete Here Now Tour
+LOCATION:Stand Up Live Phoenix\, 50 W Jefferson St\, Phoenix\, AZ 85003
+DESCRIPTION:Comedian Pete Holmes plays two shows each night on Friday and 
+ Saturday. Shows are 21+\, except the late Friday show\, which is 18+. Tick
+ ets. Details: https://weekendscout.app/e/phoenix/pete-holmes-stand-up-live
+ -phoenix/
+URL:https://weekendscout.app/e/phoenix/pete-holmes-stand-up-live-phoenix/
+END:VEVENT
+BEGIN:VEVENT
+UID:phoenix-phoenix-art-museum-weekend-fri-0@weekendscout.app
+DTSTAMP:20261208T235721Z
+DTSTART:20261211T170000Z
+DTEND:20261212T030000Z
+SUMMARY:Phoenix Art Museum
+LOCATION:Phoenix Art Museum\, 1625 N Central Ave\, Phoenix\, AZ 85004
+DESCRIPTION:The Southwest's largest art museum. Open Friday 10 a.m. to 8 p
+ .m.\, Saturday 10 a.m. to 5 p.m. and Sunday noon to 5 p.m. Tickets. Detail
+ s: https://weekendscout.app/e/phoenix/phoenix-art-museum-weekend/
+URL:https://weekendscout.app/e/phoenix/phoenix-art-museum-weekend/
+END:VEVENT
+BEGIN:VEVENT
+UID:phoenix-phoenix-art-museum-weekend-sat-0@weekendscout.app
+DTSTAMP:20261208T235721Z
+DTSTART:20261212T170000Z
+DTEND:20261213T000000Z
+SUMMARY:Phoenix Art Museum
+LOCATION:Phoenix Art Museum\, 1625 N Central Ave\, Phoenix\, AZ 85004
+DESCRIPTION:The Southwest's largest art museum. Open Friday 10 a.m. to 8 p
+ .m.\, Saturday 10 a.m. to 5 p.m. and Sunday noon to 5 p.m. Tickets. Detail
+ s: https://weekendscout.app/e/phoenix/phoenix-art-museum-weekend/
+URL:https://weekendscout.app/e/phoenix/phoenix-art-museum-weekend/
+END:VEVENT
+BEGIN:VEVENT
+UID:phoenix-phoenix-art-museum-weekend-sun-0@weekendscout.app
+DTSTAMP:20261208T235721Z
+DTSTART:20261213T190000Z
+DTEND:20261214T000000Z
+SUMMARY:Phoenix Art Museum
+LOCATION:Phoenix Art Museum\, 1625 N Central Ave\, Phoenix\, AZ 85004
+DESCRIPTION:The Southwest's largest art museum. Open Friday 10 a.m. to 8 p
+ .m.\, Saturday 10 a.m. to 5 p.m. and Sunday noon to 5 p.m. Tickets. Detail
+ s: https://weekendscout.app/e/phoenix/phoenix-art-museum-weekend/
+URL:https://weekendscout.app/e/phoenix/phoenix-art-museum-weekend/
 END:VEVENT
 END:VCALENDAR

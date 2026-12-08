@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:los-angeles-la-kings-canucks-elf-night-sat-0@weekendscout.app
-DTSTAMP:20261208T234522Z
+DTSTAMP:20261208T235721Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
@@ -22,7 +22,7 @@ URL:https://weekendscout.app/e/los-angeles/la-kings-canucks-elf-night/
 END:VEVENT
 BEGIN:VEVENT
 UID:los-angeles-la-zoo-lights-2026-fri-0@weekendscout.app
-DTSTAMP:20261208T234522Z
+DTSTAMP:20261208T235721Z
 DTSTART:20261212T020000Z
 DTEND:20261212T060000Z
 SUMMARY:L.A. Zoo Lights: Animals Aglow
@@ -35,7 +35,7 @@ URL:https://weekendscout.app/e/los-angeles/la-zoo-lights-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:los-angeles-la-zoo-lights-2026-sat-0@weekendscout.app
-DTSTAMP:20261208T234522Z
+DTSTAMP:20261208T235721Z
 DTSTART:20261213T020000Z
 DTEND:20261213T060000Z
 SUMMARY:L.A. Zoo Lights: Animals Aglow
@@ -48,7 +48,7 @@ URL:https://weekendscout.app/e/los-angeles/la-zoo-lights-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:los-angeles-la-zoo-lights-2026-sun-0@weekendscout.app
-DTSTAMP:20261208T234522Z
+DTSTAMP:20261208T235721Z
 DTSTART:20261214T020000Z
 DTEND:20261214T060000Z
 SUMMARY:L.A. Zoo Lights: Animals Aglow
@@ -61,7 +61,7 @@ URL:https://weekendscout.app/e/los-angeles/la-zoo-lights-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:los-angeles-descanso-enchanted-forest-of-light-2026-fri-0@weekendscout.app
-DTSTAMP:20261208T234522Z
+DTSTAMP:20261208T235721Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 TRANSP:TRANSPARENT
@@ -76,7 +76,7 @@ URL:https://weekendscout.app/e/los-angeles/descanso-enchanted-forest-of-light-20
 END:VEVENT
 BEGIN:VEVENT
 UID:los-angeles-descanso-enchanted-forest-of-light-2026-sat-0@weekendscout.app
-DTSTAMP:20261208T234522Z
+DTSTAMP:20261208T235721Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
@@ -91,7 +91,7 @@ URL:https://weekendscout.app/e/los-angeles/descanso-enchanted-forest-of-light-20
 END:VEVENT
 BEGIN:VEVENT
 UID:los-angeles-descanso-enchanted-forest-of-light-2026-sun-0@weekendscout.app
-DTSTAMP:20261208T234522Z
+DTSTAMP:20261208T235721Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT
@@ -106,7 +106,7 @@ URL:https://weekendscout.app/e/los-angeles/descanso-enchanted-forest-of-light-20
 END:VEVENT
 BEGIN:VEVENT
 UID:los-angeles-elf-the-musical-pantages-2026-fri-0@weekendscout.app
-DTSTAMP:20261208T234522Z
+DTSTAMP:20261208T235721Z
 DTSTART:20261212T033000Z
 DTEND:20261212T053000Z
 SUMMARY:Elf The Musical
@@ -120,7 +120,7 @@ URL:https://weekendscout.app/e/los-angeles/elf-the-musical-pantages-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:los-angeles-elf-the-musical-pantages-2026-sat-0@weekendscout.app
-DTSTAMP:20261208T234522Z
+DTSTAMP:20261208T235721Z
 DTSTART:20261212T210000Z
 DTEND:20261212T230000Z
 SUMMARY:Elf The Musical
@@ -134,7 +134,7 @@ URL:https://weekendscout.app/e/los-angeles/elf-the-musical-pantages-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:los-angeles-elf-the-musical-pantages-2026-sat-1@weekendscout.app
-DTSTAMP:20261208T234522Z
+DTSTAMP:20261208T235721Z
 DTSTART:20261213T033000Z
 DTEND:20261213T053000Z
 SUMMARY:Elf The Musical
@@ -148,7 +148,7 @@ URL:https://weekendscout.app/e/los-angeles/elf-the-musical-pantages-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:los-angeles-elf-the-musical-pantages-2026-sun-0@weekendscout.app
-DTSTAMP:20261208T234522Z
+DTSTAMP:20261208T235721Z
 DTSTART:20261213T210000Z
 DTEND:20261213T230000Z
 SUMMARY:Elf The Musical
@@ -162,7 +162,7 @@ URL:https://weekendscout.app/e/los-angeles/elf-the-musical-pantages-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:los-angeles-elf-the-musical-pantages-2026-sun-1@weekendscout.app
-DTSTAMP:20261208T234522Z
+DTSTAMP:20261208T235721Z
 DTSTART:20261214T023000Z
 DTEND:20261214T043000Z
 SUMMARY:Elf The Musical
@@ -176,7 +176,7 @@ URL:https://weekendscout.app/e/los-angeles/elf-the-musical-pantages-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:los-angeles-la-ballet-nutcracker-royce-hall-fri-0@weekendscout.app
-DTSTAMP:20261208T234522Z
+DTSTAMP:20261208T235721Z
 DTSTART:20261212T033000Z
 DTEND:20261212T053000Z
 SUMMARY:Los Angeles Ballet: The Nutcracker
@@ -188,7 +188,7 @@ URL:https://weekendscout.app/e/los-angeles/la-ballet-nutcracker-royce-hall/
 END:VEVENT
 BEGIN:VEVENT
 UID:los-angeles-la-ballet-nutcracker-royce-hall-sat-0@weekendscout.app
-DTSTAMP:20261208T234522Z
+DTSTAMP:20261208T235721Z
 DTSTART:20261212T220000Z
 DTEND:20261213T000000Z
 SUMMARY:Los Angeles Ballet: The Nutcracker
@@ -200,7 +200,7 @@ URL:https://weekendscout.app/e/los-angeles/la-ballet-nutcracker-royce-hall/
 END:VEVENT
 BEGIN:VEVENT
 UID:los-angeles-la-ballet-nutcracker-royce-hall-sat-1@weekendscout.app
-DTSTAMP:20261208T234522Z
+DTSTAMP:20261208T235721Z
 DTSTART:20261213T033000Z
 DTEND:20261213T053000Z
 SUMMARY:Los Angeles Ballet: The Nutcracker
@@ -212,7 +212,7 @@ URL:https://weekendscout.app/e/los-angeles/la-ballet-nutcracker-royce-hall/
 END:VEVENT
 BEGIN:VEVENT
 UID:los-angeles-la-ballet-nutcracker-royce-hall-sun-0@weekendscout.app
-DTSTAMP:20261208T234522Z
+DTSTAMP:20261208T235721Z
 DTSTART:20261213T220000Z
 DTEND:20261214T000000Z
 SUMMARY:Los Angeles Ballet: The Nutcracker
@@ -224,7 +224,7 @@ URL:https://weekendscout.app/e/los-angeles/la-ballet-nutcracker-royce-hall/
 END:VEVENT
 BEGIN:VEVENT
 UID:los-angeles-kroq-almost-acoustic-christmas-2026-sat-0@weekendscout.app
-DTSTAMP:20261208T234522Z
+DTSTAMP:20261208T235721Z
 DTSTART:20261213T013000Z
 DTEND:20261213T033000Z
 SUMMARY:KROQ Almost Acoustic Christmas
@@ -237,7 +237,7 @@ URL:https://weekendscout.app/e/los-angeles/kroq-almost-acoustic-christmas-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:los-angeles-marina-del-rey-holiday-boat-parade-2026-sat-0@weekendscout.app
-DTSTAMP:20261208T234522Z
+DTSTAMP:20261208T235721Z
 DTSTART:20261213T000000Z
 DTEND:20261213T020000Z
 SUMMARY:Marina del Rey Holiday Boat Parade
@@ -251,7 +251,7 @@ URL:https://weekendscout.app/e/los-angeles/marina-del-rey-holiday-boat-parade-20
 END:VEVENT
 BEGIN:VEVENT
 UID:los-angeles-la-phil-simply-beethoven-dudamel-sat-0@weekendscout.app
-DTSTAMP:20261208T234522Z
+DTSTAMP:20261208T235721Z
 DTSTART:20261213T040000Z
 DTEND:20261213T060000Z
 SUMMARY:LA Phil: Dudamel Conducts Beethoven's Fifth and Piano Concerto No.
@@ -266,7 +266,7 @@ URL:https://weekendscout.app/e/los-angeles/la-phil-simply-beethoven-dudamel/
 END:VEVENT
 BEGIN:VEVENT
 UID:los-angeles-la-phil-simply-beethoven-dudamel-sun-0@weekendscout.app
-DTSTAMP:20261208T234522Z
+DTSTAMP:20261208T235721Z
 DTSTART:20261213T220000Z
 DTEND:20261214T000000Z
 SUMMARY:LA Phil: Dudamel Conducts Beethoven's Fifth and Piano Concerto No.
@@ -281,7 +281,7 @@ URL:https://weekendscout.app/e/los-angeles/la-phil-simply-beethoven-dudamel/
 END:VEVENT
 BEGIN:VEVENT
 UID:los-angeles-la-phil-holiday-brass-2026-sat-0@weekendscout.app
-DTSTAMP:20261208T234522Z
+DTSTAMP:20261208T235721Z
 DTSTART:20261212T220000Z
 DTEND:20261213T000000Z
 SUMMARY:Holiday Brass (LA Phil chamber music)
@@ -295,7 +295,7 @@ URL:https://weekendscout.app/e/los-angeles/la-phil-holiday-brass-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:los-angeles-griffith-observatory-free-fri-0@weekendscout.app
-DTSTAMP:20261208T234522Z
+DTSTAMP:20261208T235721Z
 DTSTART:20261211T200000Z
 DTEND:20261212T060000Z
 SUMMARY:Griffith Observatory
@@ -309,7 +309,7 @@ URL:https://weekendscout.app/e/los-angeles/griffith-observatory-free/
 END:VEVENT
 BEGIN:VEVENT
 UID:los-angeles-griffith-observatory-free-sat-0@weekendscout.app
-DTSTAMP:20261208T234522Z
+DTSTAMP:20261208T235721Z
 DTSTART:20261212T180000Z
 DTEND:20261213T060000Z
 SUMMARY:Griffith Observatory
@@ -323,7 +323,7 @@ URL:https://weekendscout.app/e/los-angeles/griffith-observatory-free/
 END:VEVENT
 BEGIN:VEVENT
 UID:los-angeles-griffith-observatory-free-sun-0@weekendscout.app
-DTSTAMP:20261208T234522Z
+DTSTAMP:20261208T235721Z
 DTSTART:20261213T180000Z
 DTEND:20261214T060000Z
 SUMMARY:Griffith Observatory
@@ -337,7 +337,7 @@ URL:https://weekendscout.app/e/los-angeles/griffith-observatory-free/
 END:VEVENT
 BEGIN:VEVENT
 UID:los-angeles-getty-center-free-fri-0@weekendscout.app
-DTSTAMP:20261208T234522Z
+DTSTAMP:20261208T235721Z
 DTSTART:20261211T180000Z
 DTEND:20261211T200000Z
 SUMMARY:The Getty Center
@@ -351,7 +351,7 @@ URL:https://weekendscout.app/e/los-angeles/getty-center-free/
 END:VEVENT
 BEGIN:VEVENT
 UID:los-angeles-getty-center-free-sat-0@weekendscout.app
-DTSTAMP:20261208T234522Z
+DTSTAMP:20261208T235721Z
 DTSTART:20261212T180000Z
 DTEND:20261213T050000Z
 SUMMARY:The Getty Center
@@ -365,7 +365,7 @@ URL:https://weekendscout.app/e/los-angeles/getty-center-free/
 END:VEVENT
 BEGIN:VEVENT
 UID:los-angeles-getty-center-free-sun-0@weekendscout.app
-DTSTAMP:20261208T234522Z
+DTSTAMP:20261208T235721Z
 DTSTART:20261213T180000Z
 DTEND:20261213T200000Z
 SUMMARY:The Getty Center
