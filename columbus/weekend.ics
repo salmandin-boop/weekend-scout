@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:columbus-balletmet-nutcracker-2026-fri-0@weekendscout.app
-DTSTAMP:20261207T201502Z
+DTSTAMP:20261208T003102Z
 DTSTART:20261212T003000Z
 DTEND:20261212T023000Z
 SUMMARY:BalletMet: The Nutcracker
@@ -22,7 +22,7 @@ URL:https://weekendscout.app/e/columbus/balletmet-nutcracker-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:columbus-balletmet-nutcracker-2026-sat-0@weekendscout.app
-DTSTAMP:20261207T201502Z
+DTSTAMP:20261208T003102Z
 DTSTART:20261212T170000Z
 DTEND:20261212T190000Z
 SUMMARY:BalletMet: The Nutcracker
@@ -35,7 +35,7 @@ URL:https://weekendscout.app/e/columbus/balletmet-nutcracker-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:columbus-balletmet-nutcracker-2026-sat-1@weekendscout.app
-DTSTAMP:20261207T201502Z
+DTSTAMP:20261208T003102Z
 DTSTART:20261212T223000Z
 DTEND:20261213T003000Z
 SUMMARY:BalletMet: The Nutcracker
@@ -48,7 +48,7 @@ URL:https://weekendscout.app/e/columbus/balletmet-nutcracker-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:columbus-balletmet-nutcracker-2026-sun-0@weekendscout.app
-DTSTAMP:20261207T201502Z
+DTSTAMP:20261208T003102Z
 DTSTART:20261213T170000Z
 DTEND:20261213T190000Z
 SUMMARY:BalletMet: The Nutcracker
@@ -61,7 +61,7 @@ URL:https://weekendscout.app/e/columbus/balletmet-nutcracker-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:columbus-balletmet-nutcracker-2026-sun-1@weekendscout.app
-DTSTAMP:20261207T201502Z
+DTSTAMP:20261208T003102Z
 DTSTART:20261213T223000Z
 DTEND:20261214T003000Z
 SUMMARY:BalletMet: The Nutcracker
@@ -74,7 +74,7 @@ URL:https://weekendscout.app/e/columbus/balletmet-nutcracker-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:columbus-wanderlights-wander-nights-fri-0@weekendscout.app
-DTSTAMP:20261207T201502Z
+DTSTAMP:20261208T003102Z
 DTSTART:20261211T220000Z
 DTEND:20261212T030000Z
 SUMMARY:Wanderlights & Wander Nights
@@ -89,7 +89,7 @@ URL:https://weekendscout.app/e/columbus/wanderlights-wander-nights/
 END:VEVENT
 BEGIN:VEVENT
 UID:columbus-wanderlights-wander-nights-sat-0@weekendscout.app
-DTSTAMP:20261207T201502Z
+DTSTAMP:20261208T003102Z
 DTSTART:20261212T220000Z
 DTEND:20261213T030000Z
 SUMMARY:Wanderlights & Wander Nights
@@ -104,7 +104,7 @@ URL:https://weekendscout.app/e/columbus/wanderlights-wander-nights/
 END:VEVENT
 BEGIN:VEVENT
 UID:columbus-wanderlights-wander-nights-sun-0@weekendscout.app
-DTSTAMP:20261207T201502Z
+DTSTAMP:20261208T003102Z
 DTSTART:20261213T220000Z
 DTEND:20261214T030000Z
 SUMMARY:Wanderlights & Wander Nights
@@ -119,7 +119,7 @@ URL:https://weekendscout.app/e/columbus/wanderlights-wander-nights/
 END:VEVENT
 BEGIN:VEVENT
 UID:columbus-columbus-zoo-wildlights-fri-0@weekendscout.app
-DTSTAMP:20261207T201502Z
+DTSTAMP:20261208T003102Z
 DTSTART:20261211T220000Z
 DTEND:20261212T030000Z
 SUMMARY:Wildlights
@@ -132,7 +132,7 @@ URL:https://weekendscout.app/e/columbus/columbus-zoo-wildlights/
 END:VEVENT
 BEGIN:VEVENT
 UID:columbus-columbus-zoo-wildlights-sat-0@weekendscout.app
-DTSTAMP:20261207T201502Z
+DTSTAMP:20261208T003102Z
 DTSTART:20261212T220000Z
 DTEND:20261213T030000Z
 SUMMARY:Wildlights
@@ -145,7 +145,7 @@ URL:https://weekendscout.app/e/columbus/columbus-zoo-wildlights/
 END:VEVENT
 BEGIN:VEVENT
 UID:columbus-columbus-zoo-wildlights-sun-0@weekendscout.app
-DTSTAMP:20261207T201502Z
+DTSTAMP:20261208T003102Z
 DTSTART:20261213T220000Z
 DTEND:20261214T020000Z
 SUMMARY:Wildlights
@@ -158,7 +158,7 @@ URL:https://weekendscout.app/e/columbus/columbus-zoo-wildlights/
 END:VEVENT
 BEGIN:VEVENT
 UID:columbus-conservatory-aglow-fri-0@weekendscout.app
-DTSTAMP:20261207T201502Z
+DTSTAMP:20261208T003102Z
 DTSTART:20261211T220000Z
 DTEND:20261212T030000Z
 SUMMARY:Conservatory Aglow
@@ -173,7 +173,7 @@ URL:https://weekendscout.app/e/columbus/conservatory-aglow/
 END:VEVENT
 BEGIN:VEVENT
 UID:columbus-conservatory-aglow-sat-0@weekendscout.app
-DTSTAMP:20261207T201502Z
+DTSTAMP:20261208T003102Z
 DTSTART:20261212T220000Z
 DTEND:20261213T030000Z
 SUMMARY:Conservatory Aglow
@@ -188,7 +188,7 @@ URL:https://weekendscout.app/e/columbus/conservatory-aglow/
 END:VEVENT
 BEGIN:VEVENT
 UID:columbus-conservatory-aglow-sun-0@weekendscout.app
-DTSTAMP:20261207T201502Z
+DTSTAMP:20261208T003102Z
 DTSTART:20261213T220000Z
 DTEND:20261214T020000Z
 SUMMARY:Conservatory Aglow
@@ -203,7 +203,7 @@ URL:https://weekendscout.app/e/columbus/conservatory-aglow/
 END:VEVENT
 BEGIN:VEVENT
 UID:columbus-christkindlmarkt-dublin-fri-0@weekendscout.app
-DTSTAMP:20261207T201502Z
+DTSTAMP:20261208T003102Z
 DTSTART:20261211T170000Z
 DTEND:20261212T020000Z
 SUMMARY:Christkindlmarkt Dublin
@@ -216,7 +216,7 @@ URL:https://weekendscout.app/e/columbus/christkindlmarkt-dublin/
 END:VEVENT
 BEGIN:VEVENT
 UID:columbus-christkindlmarkt-dublin-sat-0@weekendscout.app
-DTSTAMP:20261207T201502Z
+DTSTAMP:20261208T003102Z
 DTSTART:20261212T170000Z
 DTEND:20261213T020000Z
 SUMMARY:Christkindlmarkt Dublin
@@ -229,7 +229,7 @@ URL:https://weekendscout.app/e/columbus/christkindlmarkt-dublin/
 END:VEVENT
 BEGIN:VEVENT
 UID:columbus-christkindlmarkt-dublin-sun-0@weekendscout.app
-DTSTAMP:20261207T201502Z
+DTSTAMP:20261208T003102Z
 DTSTART:20261213T170000Z
 DTEND:20261214T010000Z
 SUMMARY:Christkindlmarkt Dublin
@@ -242,7 +242,7 @@ URL:https://weekendscout.app/e/columbus/christkindlmarkt-dublin/
 END:VEVENT
 BEGIN:VEVENT
 UID:columbus-blue-jackets-vs-canadiens-2026-12-12-sat-0@weekendscout.app
-DTSTAMP:20261207T201502Z
+DTSTAMP:20261208T003102Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
@@ -256,7 +256,7 @@ URL:https://weekendscout.app/e/columbus/blue-jackets-vs-canadiens-2026-12-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:columbus-kevin-james-thornton-funny-bone-sun-0@weekendscout.app
-DTSTAMP:20261207T201502Z
+DTSTAMP:20261208T003102Z
 DTSTART:20261213T200000Z
 DTEND:20261213T220000Z
 SUMMARY:Kevin James Thornton
