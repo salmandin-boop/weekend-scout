@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:hartford-winterfest-hartford-2026-12-11-fri-0@weekendscout.app
-DTSTAMP:20261208T003102Z
+DTSTAMP:20261208T060909Z
 DTSTART:20261211T160000Z
 DTEND:20261212T010000Z
 SUMMARY:Winterfest Hartford
@@ -23,7 +23,7 @@ URL:https://weekendscout.app/e/hartford/winterfest-hartford-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:hartford-winterfest-hartford-2026-12-11-sat-0@weekendscout.app
-DTSTAMP:20261208T003102Z
+DTSTAMP:20261208T060909Z
 DTSTART:20261212T160000Z
 DTEND:20261213T010000Z
 SUMMARY:Winterfest Hartford
@@ -37,7 +37,7 @@ URL:https://weekendscout.app/e/hartford/winterfest-hartford-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:hartford-winterfest-hartford-2026-12-11-sun-0@weekendscout.app
-DTSTAMP:20261208T003102Z
+DTSTAMP:20261208T060909Z
 DTSTART:20261213T160000Z
 DTEND:20261214T010000Z
 SUMMARY:Winterfest Hartford
@@ -51,7 +51,7 @@ URL:https://weekendscout.app/e/hartford/winterfest-hartford-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:hartford-pratt-street-winter-village-2026-12-12-sat-0@weekendscout.app
-DTSTAMP:20261208T003102Z
+DTSTAMP:20261208T060909Z
 DTSTART:20261212T160000Z
 DTEND:20261212T210000Z
 SUMMARY:Pratt Street Winter Village
@@ -65,7 +65,7 @@ URL:https://weekendscout.app/e/hartford/pratt-street-winter-village-2026-12-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:hartford-pratt-street-winter-village-2026-12-12-sun-0@weekendscout.app
-DTSTAMP:20261208T003102Z
+DTSTAMP:20261208T060909Z
 DTSTART:20261213T160000Z
 DTEND:20261213T210000Z
 SUMMARY:Pratt Street Winter Village
@@ -79,7 +79,7 @@ URL:https://weekendscout.app/e/hartford/pratt-street-winter-village-2026-12-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:hartford-festival-of-trees-wadsworth-2026-12-11-fri-0@weekendscout.app
-DTSTAMP:20261208T003102Z
+DTSTAMP:20261208T060909Z
 DTSTART:20261211T160000Z
 DTEND:20261211T220000Z
 SUMMARY:Festival of Trees & Traditions
@@ -92,7 +92,7 @@ URL:https://weekendscout.app/e/hartford/festival-of-trees-wadsworth-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:hartford-festival-of-trees-wadsworth-2026-12-11-sat-0@weekendscout.app
-DTSTAMP:20261208T003102Z
+DTSTAMP:20261208T060909Z
 DTSTART:20261212T150000Z
 DTEND:20261212T220000Z
 SUMMARY:Festival of Trees & Traditions
@@ -105,7 +105,7 @@ URL:https://weekendscout.app/e/hartford/festival-of-trees-wadsworth-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:hartford-festival-of-trees-wadsworth-2026-12-11-sun-0@weekendscout.app
-DTSTAMP:20261208T003102Z
+DTSTAMP:20261208T060909Z
 DTSTART:20261213T150000Z
 DTEND:20261213T220000Z
 SUMMARY:Festival of Trees & Traditions
@@ -118,7 +118,7 @@ URL:https://weekendscout.app/e/hartford/festival-of-trees-wadsworth-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:hartford-a-christmas-carol-hartford-stage-2026-12-11-fri-0@weekendscout.app
-DTSTAMP:20261208T003102Z
+DTSTAMP:20261208T060909Z
 DTSTART:20261212T003000Z
 DTEND:20261212T023000Z
 SUMMARY:A Christmas Carol: A Ghost Story of Christmas
@@ -131,7 +131,7 @@ URL:https://weekendscout.app/e/hartford/a-christmas-carol-hartford-stage-2026-12
 END:VEVENT
 BEGIN:VEVENT
 UID:hartford-a-christmas-carol-hartford-stage-2026-12-11-sat-0@weekendscout.app
-DTSTAMP:20261208T003102Z
+DTSTAMP:20261208T060909Z
 DTSTART:20261212T190000Z
 DTEND:20261212T210000Z
 SUMMARY:A Christmas Carol: A Ghost Story of Christmas
@@ -144,7 +144,7 @@ URL:https://weekendscout.app/e/hartford/a-christmas-carol-hartford-stage-2026-12
 END:VEVENT
 BEGIN:VEVENT
 UID:hartford-a-christmas-carol-hartford-stage-2026-12-11-sat-1@weekendscout.app
-DTSTAMP:20261208T003102Z
+DTSTAMP:20261208T060909Z
 DTSTART:20261213T003000Z
 DTEND:20261213T023000Z
 SUMMARY:A Christmas Carol: A Ghost Story of Christmas
@@ -157,7 +157,7 @@ URL:https://weekendscout.app/e/hartford/a-christmas-carol-hartford-stage-2026-12
 END:VEVENT
 BEGIN:VEVENT
 UID:hartford-a-christmas-carol-hartford-stage-2026-12-11-sun-0@weekendscout.app
-DTSTAMP:20261208T003102Z
+DTSTAMP:20261208T060909Z
 DTSTART:20261213T190000Z
 DTEND:20261213T210000Z
 SUMMARY:A Christmas Carol: A Ghost Story of Christmas
@@ -170,7 +170,7 @@ URL:https://weekendscout.app/e/hartford/a-christmas-carol-hartford-stage-2026-12
 END:VEVENT
 BEGIN:VEVENT
 UID:hartford-hells-kitchen-bushnell-2026-12-11-fri-0@weekendscout.app
-DTSTAMP:20261208T003102Z
+DTSTAMP:20261208T060909Z
 DTSTART:20261212T003000Z
 DTEND:20261212T023000Z
 SUMMARY:Alicia Keys' Hell's Kitchen
@@ -183,7 +183,7 @@ URL:https://weekendscout.app/e/hartford/hells-kitchen-bushnell-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:hartford-hells-kitchen-bushnell-2026-12-11-sat-0@weekendscout.app
-DTSTAMP:20261208T003102Z
+DTSTAMP:20261208T060909Z
 DTSTART:20261212T190000Z
 DTEND:20261212T210000Z
 SUMMARY:Alicia Keys' Hell's Kitchen
@@ -196,7 +196,7 @@ URL:https://weekendscout.app/e/hartford/hells-kitchen-bushnell-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:hartford-hells-kitchen-bushnell-2026-12-11-sat-1@weekendscout.app
-DTSTAMP:20261208T003102Z
+DTSTAMP:20261208T060909Z
 DTSTART:20261213T003000Z
 DTEND:20261213T023000Z
 SUMMARY:Alicia Keys' Hell's Kitchen
@@ -209,7 +209,7 @@ URL:https://weekendscout.app/e/hartford/hells-kitchen-bushnell-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:hartford-hells-kitchen-bushnell-2026-12-11-sun-0@weekendscout.app
-DTSTAMP:20261208T003102Z
+DTSTAMP:20261208T060909Z
 DTSTART:20261213T180000Z
 DTEND:20261213T200000Z
 SUMMARY:Alicia Keys' Hell's Kitchen
@@ -222,7 +222,7 @@ URL:https://weekendscout.app/e/hartford/hells-kitchen-bushnell-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:hartford-hells-kitchen-bushnell-2026-12-11-sun-1@weekendscout.app
-DTSTAMP:20261208T003102Z
+DTSTAMP:20261208T060909Z
 DTSTART:20261213T233000Z
 DTEND:20261214T013000Z
 SUMMARY:Alicia Keys' Hell's Kitchen
@@ -235,7 +235,7 @@ URL:https://weekendscout.app/e/hartford/hells-kitchen-bushnell-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:hartford-christmas-on-the-rocks-theaterworks-2026-12-11-fri-0@weekendscout.app
-DTSTAMP:20261208T003102Z
+DTSTAMP:20261208T060909Z
 DTSTART:20261212T010000Z
 DTEND:20261212T030000Z
 SUMMARY:Christmas on the Rocks
@@ -248,7 +248,7 @@ URL:https://weekendscout.app/e/hartford/christmas-on-the-rocks-theaterworks-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:hartford-christmas-on-the-rocks-theaterworks-2026-12-11-sat-0@weekendscout.app
-DTSTAMP:20261208T003102Z
+DTSTAMP:20261208T060909Z
 DTSTART:20261212T210000Z
 DTEND:20261212T230000Z
 SUMMARY:Christmas on the Rocks
@@ -261,7 +261,7 @@ URL:https://weekendscout.app/e/hartford/christmas-on-the-rocks-theaterworks-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:hartford-christmas-on-the-rocks-theaterworks-2026-12-11-sat-1@weekendscout.app
-DTSTAMP:20261208T003102Z
+DTSTAMP:20261208T060909Z
 DTSTART:20261213T010000Z
 DTEND:20261213T030000Z
 SUMMARY:Christmas on the Rocks
@@ -274,7 +274,7 @@ URL:https://weekendscout.app/e/hartford/christmas-on-the-rocks-theaterworks-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:hartford-christmas-on-the-rocks-theaterworks-2026-12-11-sun-0@weekendscout.app
-DTSTAMP:20261208T003102Z
+DTSTAMP:20261208T060909Z
 DTSTART:20261213T193000Z
 DTEND:20261213T213000Z
 SUMMARY:Christmas on the Rocks
@@ -287,7 +287,7 @@ URL:https://weekendscout.app/e/hartford/christmas-on-the-rocks-theaterworks-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:hartford-christmas-on-the-rocks-theaterworks-2026-12-11-sun-1@weekendscout.app
-DTSTAMP:20261208T003102Z
+DTSTAMP:20261208T060909Z
 DTSTART:20261213T233000Z
 DTEND:20261214T013000Z
 SUMMARY:Christmas on the Rocks
@@ -300,7 +300,7 @@ URL:https://weekendscout.app/e/hartford/christmas-on-the-rocks-theaterworks-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:hartford-eric-andre-funny-bone-hartford-2026-12-11-fri-0@weekendscout.app
-DTSTAMP:20261208T003102Z
+DTSTAMP:20261208T060909Z
 DTSTART:20261212T000000Z
 DTEND:20261212T020000Z
 SUMMARY:Eric André: Subtle
@@ -314,7 +314,7 @@ URL:https://weekendscout.app/e/hartford/eric-andre-funny-bone-hartford-2026-12-1
 END:VEVENT
 BEGIN:VEVENT
 UID:hartford-eric-andre-funny-bone-hartford-2026-12-11-fri-1@weekendscout.app
-DTSTAMP:20261208T003102Z
+DTSTAMP:20261208T060909Z
 DTSTART:20261212T023000Z
 DTEND:20261212T043000Z
 SUMMARY:Eric André: Subtle
@@ -328,7 +328,7 @@ URL:https://weekendscout.app/e/hartford/eric-andre-funny-bone-hartford-2026-12-1
 END:VEVENT
 BEGIN:VEVENT
 UID:hartford-eric-andre-funny-bone-hartford-2026-12-11-sat-0@weekendscout.app
-DTSTAMP:20261208T003102Z
+DTSTAMP:20261208T060909Z
 DTSTART:20261212T233000Z
 DTEND:20261213T013000Z
 SUMMARY:Eric André: Subtle
@@ -342,7 +342,7 @@ URL:https://weekendscout.app/e/hartford/eric-andre-funny-bone-hartford-2026-12-1
 END:VEVENT
 BEGIN:VEVENT
 UID:hartford-eric-andre-funny-bone-hartford-2026-12-11-sat-1@weekendscout.app
-DTSTAMP:20261208T003102Z
+DTSTAMP:20261208T060909Z
 DTSTART:20261213T020000Z
 DTEND:20261213T040000Z
 SUMMARY:Eric André: Subtle
@@ -356,7 +356,7 @@ URL:https://weekendscout.app/e/hartford/eric-andre-funny-bone-hartford-2026-12-1
 END:VEVENT
 BEGIN:VEVENT
 UID:hartford-mihali-infinity-hartford-2026-12-12-sat-0@weekendscout.app
-DTSTAMP:20261208T003102Z
+DTSTAMP:20261208T060909Z
 DTSTART:20261213T010000Z
 DTEND:20261213T030000Z
 SUMMARY:Mihali presents: Mihalidaze
@@ -368,7 +368,7 @@ URL:https://weekendscout.app/e/hartford/mihali-infinity-hartford-2026-12-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:hartford-hartford-wolf-pack-vs-rochester-americans-2026-12-11-fri-0@weekendscout.app
-DTSTAMP:20261208T003102Z
+DTSTAMP:20261208T060909Z
 DTSTART:20261212T000000Z
 DTEND:20261212T020000Z
 SUMMARY:Hartford Wolf Pack vs. Rochester Americans
@@ -381,7 +381,7 @@ URL:https://weekendscout.app/e/hartford/hartford-wolf-pack-vs-rochester-american
 END:VEVENT
 BEGIN:VEVENT
 UID:hartford-uconn-womens-basketball-vs-tennessee-2026-12-12-sat-0@weekendscout.app
-DTSTAMP:20261208T003102Z
+DTSTAMP:20261208T060909Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT

@@ -8,159 +8,254 @@ X-WR-CALDESC:Hand-checked weekend picks in Ithaca, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:ithaca-shop-small-downtown-ithaca-2026-fri-0@weekendscout.app
-DTSTAMP:20261208T003102Z
-DTSTART:20261127T150000Z
-DTEND:20261127T170000Z
-SUMMARY:Shop Small Business Weekend
-LOCATION:Downtown Ithaca Commons\, The Commons\, Ithaca\, NY 14850
-DESCRIPTION:Specials at Downtown Ithaca’s independent shops\, a limited-
- edition tote with qualifying purchases\, and free gift wrapping at the vis
- itor center (110 N Tioga St). Free. Details: https://weekendscout.app/e/it
- haca/shop-small-downtown-ithaca-2026/
-URL:https://weekendscout.app/e/ithaca/shop-small-downtown-ithaca-2026/
+UID:ithaca-ithaca-ballet-nutcracker-2026-fri-0@weekendscout.app
+DTSTAMP:20261208T060909Z
+DTSTART:20261212T003000Z
+DTEND:20261212T023000Z
+SUMMARY:Ithaca Ballet: The Nutcracker
+LOCATION:State Theatre of Ithaca\, 107 W State St\, Ithaca\, NY 14850
+DESCRIPTION:Ithaca Ballet’s holiday Nutcracker in the restored 1928 Stat
+ e Theatre downtown. All ages\; doors open an hour before each show. Ticket
+ s. Details: https://weekendscout.app/e/ithaca/ithaca-ballet-nutcracker-202
+ 6/
+URL:https://weekendscout.app/e/ithaca/ithaca-ballet-nutcracker-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:ithaca-shop-small-downtown-ithaca-2026-sat-0@weekendscout.app
-DTSTAMP:20261208T003102Z
-DTSTART:20261128T150000Z
-DTEND:20261128T170000Z
-SUMMARY:Shop Small Business Weekend
-LOCATION:Downtown Ithaca Commons\, The Commons\, Ithaca\, NY 14850
-DESCRIPTION:Specials at Downtown Ithaca’s independent shops\, a limited-
- edition tote with qualifying purchases\, and free gift wrapping at the vis
- itor center (110 N Tioga St). Free. Details: https://weekendscout.app/e/it
- haca/shop-small-downtown-ithaca-2026/
-URL:https://weekendscout.app/e/ithaca/shop-small-downtown-ithaca-2026/
+UID:ithaca-ithaca-ballet-nutcracker-2026-sat-0@weekendscout.app
+DTSTAMP:20261208T060909Z
+DTSTART:20261212T200000Z
+DTEND:20261212T220000Z
+SUMMARY:Ithaca Ballet: The Nutcracker
+LOCATION:State Theatre of Ithaca\, 107 W State St\, Ithaca\, NY 14850
+DESCRIPTION:Ithaca Ballet’s holiday Nutcracker in the restored 1928 Stat
+ e Theatre downtown. All ages\; doors open an hour before each show. Ticket
+ s. Details: https://weekendscout.app/e/ithaca/ithaca-ballet-nutcracker-202
+ 6/
+URL:https://weekendscout.app/e/ithaca/ithaca-ballet-nutcracker-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:ithaca-shop-small-downtown-ithaca-2026-sun-0@weekendscout.app
-DTSTAMP:20261208T003102Z
-DTSTART:20261129T160000Z
-DTEND:20261129T180000Z
-SUMMARY:Shop Small Business Weekend
-LOCATION:Downtown Ithaca Commons\, The Commons\, Ithaca\, NY 14850
-DESCRIPTION:Specials at Downtown Ithaca’s independent shops\, a limited-
- edition tote with qualifying purchases\, and free gift wrapping at the vis
- itor center (110 N Tioga St). Free. Details: https://weekendscout.app/e/it
- haca/shop-small-downtown-ithaca-2026/
-URL:https://weekendscout.app/e/ithaca/shop-small-downtown-ithaca-2026/
+UID:ithaca-ithaca-ballet-nutcracker-2026-sun-0@weekendscout.app
+DTSTAMP:20261208T060909Z
+DTSTART:20261213T200000Z
+DTEND:20261213T220000Z
+SUMMARY:Ithaca Ballet: The Nutcracker
+LOCATION:State Theatre of Ithaca\, 107 W State St\, Ithaca\, NY 14850
+DESCRIPTION:Ithaca Ballet’s holiday Nutcracker in the restored 1928 Stat
+ e Theatre downtown. All ages\; doors open an hour before each show. Ticket
+ s. Details: https://weekendscout.app/e/ithaca/ithaca-ballet-nutcracker-202
+ 6/
+URL:https://weekendscout.app/e/ithaca/ithaca-ballet-nutcracker-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:ithaca-ithaca-farmers-market-nov-2026-sat-0@weekendscout.app
-DTSTAMP:20261208T003102Z
-DTSTART:20261128T150000Z
-DTEND:20261128T190000Z
+UID:ithaca-ithaca-concert-band-holiday-2026-fri-0@weekendscout.app
+DTSTAMP:20261208T060909Z
+DTSTART:20261212T000000Z
+DTEND:20261212T020000Z
+SUMMARY:Ithaca Concert Band Holiday Concert
+LOCATION:Ford Hall\, Ithaca College\, Whalen Center for Music\, 953 Danby 
+ Rd\, Ithaca\, NY 14850
+DESCRIPTION:The community band’s annual free holiday concert of seasonal
+  favorites on the Ithaca College campus. Donations welcome. Free. Details:
+  https://weekendscout.app/e/ithaca/ithaca-concert-band-holiday-2026/
+URL:https://weekendscout.app/e/ithaca/ithaca-concert-band-holiday-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:ithaca-christmas-carol-cocktail-hangar-2026-fri-0@weekendscout.app
+DTSTAMP:20261208T060909Z
+DTSTART:20261211T230000Z
+DTEND:20261212T010000Z
+SUMMARY:A Christmas Carol Cocktail Experience
+LOCATION:Hangar Theatre\, 801 Taughannock Blvd\, Ithaca\, NY 14850
+DESCRIPTION:An immersive\, darker take on Dickens’ story served with fou
+ r holiday cocktails\, about 90 minutes. Mocktails on request. Tickets. Det
+ ails: https://weekendscout.app/e/ithaca/christmas-carol-cocktail-hangar-20
+ 26/
+URL:https://weekendscout.app/e/ithaca/christmas-carol-cocktail-hangar-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:ithaca-christmas-carol-cocktail-hangar-2026-fri-1@weekendscout.app
+DTSTAMP:20261208T060909Z
+DTSTART:20261212T010000Z
+DTEND:20261212T030000Z
+SUMMARY:A Christmas Carol Cocktail Experience
+LOCATION:Hangar Theatre\, 801 Taughannock Blvd\, Ithaca\, NY 14850
+DESCRIPTION:An immersive\, darker take on Dickens’ story served with fou
+ r holiday cocktails\, about 90 minutes. Mocktails on request. Tickets. Det
+ ails: https://weekendscout.app/e/ithaca/christmas-carol-cocktail-hangar-20
+ 26/
+URL:https://weekendscout.app/e/ithaca/christmas-carol-cocktail-hangar-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:ithaca-christmas-carol-cocktail-hangar-2026-fri-2@weekendscout.app
+DTSTAMP:20261208T060909Z
+DTSTART:20261212T030000Z
+DTEND:20261212T050000Z
+SUMMARY:A Christmas Carol Cocktail Experience
+LOCATION:Hangar Theatre\, 801 Taughannock Blvd\, Ithaca\, NY 14850
+DESCRIPTION:An immersive\, darker take on Dickens’ story served with fou
+ r holiday cocktails\, about 90 minutes. Mocktails on request. Tickets. Det
+ ails: https://weekendscout.app/e/ithaca/christmas-carol-cocktail-hangar-20
+ 26/
+URL:https://weekendscout.app/e/ithaca/christmas-carol-cocktail-hangar-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:ithaca-christmas-carol-cocktail-hangar-2026-sat-0@weekendscout.app
+DTSTAMP:20261208T060909Z
+DTSTART:20261212T230000Z
+DTEND:20261213T010000Z
+SUMMARY:A Christmas Carol Cocktail Experience
+LOCATION:Hangar Theatre\, 801 Taughannock Blvd\, Ithaca\, NY 14850
+DESCRIPTION:An immersive\, darker take on Dickens’ story served with fou
+ r holiday cocktails\, about 90 minutes. Mocktails on request. Tickets. Det
+ ails: https://weekendscout.app/e/ithaca/christmas-carol-cocktail-hangar-20
+ 26/
+URL:https://weekendscout.app/e/ithaca/christmas-carol-cocktail-hangar-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:ithaca-christmas-carol-cocktail-hangar-2026-sat-1@weekendscout.app
+DTSTAMP:20261208T060909Z
+DTSTART:20261213T010000Z
+DTEND:20261213T030000Z
+SUMMARY:A Christmas Carol Cocktail Experience
+LOCATION:Hangar Theatre\, 801 Taughannock Blvd\, Ithaca\, NY 14850
+DESCRIPTION:An immersive\, darker take on Dickens’ story served with fou
+ r holiday cocktails\, about 90 minutes. Mocktails on request. Tickets. Det
+ ails: https://weekendscout.app/e/ithaca/christmas-carol-cocktail-hangar-20
+ 26/
+URL:https://weekendscout.app/e/ithaca/christmas-carol-cocktail-hangar-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:ithaca-christmas-carol-cocktail-hangar-2026-sat-2@weekendscout.app
+DTSTAMP:20261208T060909Z
+DTSTART:20261213T030000Z
+DTEND:20261213T050000Z
+SUMMARY:A Christmas Carol Cocktail Experience
+LOCATION:Hangar Theatre\, 801 Taughannock Blvd\, Ithaca\, NY 14850
+DESCRIPTION:An immersive\, darker take on Dickens’ story served with fou
+ r holiday cocktails\, about 90 minutes. Mocktails on request. Tickets. Det
+ ails: https://weekendscout.app/e/ithaca/christmas-carol-cocktail-hangar-20
+ 26/
+URL:https://weekendscout.app/e/ithaca/christmas-carol-cocktail-hangar-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:ithaca-south-hill-cider-music-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261208T060909Z
+DTSTART:20261211T230000Z
+DTEND:20261212T010000Z
+SUMMARY:Live music at South Hill Cider
+LOCATION:South Hill Cider\, 550 Sandbank Rd\, Ithaca\, NY 14850
+DESCRIPTION:Cielle plays the cidery on Friday\, and the Sim Redmond Trio w
+ ith guest Saul Shama on Saturday. Farm cider in the tasting room south of 
+ town. Check ticket prices. Details: https://weekendscout.app/e/ithaca/sout
+ h-hill-cider-music-2026-12/
+URL:https://weekendscout.app/e/ithaca/south-hill-cider-music-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:ithaca-south-hill-cider-music-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261208T060909Z
+DTSTART:20261212T223000Z
+DTEND:20261213T003000Z
+SUMMARY:Live music at South Hill Cider
+LOCATION:South Hill Cider\, 550 Sandbank Rd\, Ithaca\, NY 14850
+DESCRIPTION:Cielle plays the cidery on Friday\, and the Sim Redmond Trio w
+ ith guest Saul Shama on Saturday. Farm cider in the tasting room south of 
+ town. Check ticket prices. Details: https://weekendscout.app/e/ithaca/sout
+ h-hill-cider-music-2026-12/
+URL:https://weekendscout.app/e/ithaca/south-hill-cider-music-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:ithaca-sciencenter-2026-12-12-fri-0@weekendscout.app
+DTSTAMP:20261208T060909Z
+DTSTART:20261211T150000Z
+DTEND:20261211T220000Z
+SUMMARY:Sciencenter: Math Fun & Cornell Prototyping Demo Day
+LOCATION:Sciencenter\, 601 1st St\, Ithaca\, NY 14850
+DESCRIPTION:Hands-on science museum open 10–5. Saturday brings Math Fun 
+ with MathHappens (11–3)\; on Sunday Cornell students demo their inventio
+ ns (2–3). Tickets. Details: https://weekendscout.app/e/ithaca/sciencente
+ r-2026-12-12/
+URL:https://weekendscout.app/e/ithaca/sciencenter-2026-12-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:ithaca-sciencenter-2026-12-12-sat-0@weekendscout.app
+DTSTAMP:20261208T060909Z
+DTSTART:20261212T150000Z
+DTEND:20261212T220000Z
+SUMMARY:Sciencenter: Math Fun & Cornell Prototyping Demo Day
+LOCATION:Sciencenter\, 601 1st St\, Ithaca\, NY 14850
+DESCRIPTION:Hands-on science museum open 10–5. Saturday brings Math Fun 
+ with MathHappens (11–3)\; on Sunday Cornell students demo their inventio
+ ns (2–3). Tickets. Details: https://weekendscout.app/e/ithaca/sciencente
+ r-2026-12-12/
+URL:https://weekendscout.app/e/ithaca/sciencenter-2026-12-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:ithaca-sciencenter-2026-12-12-sun-0@weekendscout.app
+DTSTAMP:20261208T060909Z
+DTSTART:20261213T150000Z
+DTEND:20261213T220000Z
+SUMMARY:Sciencenter: Math Fun & Cornell Prototyping Demo Day
+LOCATION:Sciencenter\, 601 1st St\, Ithaca\, NY 14850
+DESCRIPTION:Hands-on science museum open 10–5. Saturday brings Math Fun 
+ with MathHappens (11–3)\; on Sunday Cornell students demo their inventio
+ ns (2–3). Tickets. Details: https://weekendscout.app/e/ithaca/sciencente
+ r-2026-12-12/
+URL:https://weekendscout.app/e/ithaca/sciencenter-2026-12-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:ithaca-johnson-museum-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261208T060909Z
+DTSTART:20261211T150000Z
+DTEND:20261211T220000Z
+SUMMARY:Herbert F. Johnson Museum of Art
+LOCATION:Herbert F. Johnson Museum of Art\, 114 Central Ave\, Ithaca\, NY 
+ 14853
+DESCRIPTION:Free art museum on the Cornell campus with a fifth-floor view 
+ over Cayuga Lake. Last weekend before its winter closure (Dec 21 – Jan 2
+ 5). Free. Details: https://weekendscout.app/e/ithaca/johnson-museum-2026-1
+ 2/
+URL:https://weekendscout.app/e/ithaca/johnson-museum-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:ithaca-johnson-museum-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261208T060909Z
+DTSTART:20261212T170000Z
+DTEND:20261212T210000Z
+SUMMARY:Herbert F. Johnson Museum of Art
+LOCATION:Herbert F. Johnson Museum of Art\, 114 Central Ave\, Ithaca\, NY 
+ 14853
+DESCRIPTION:Free art museum on the Cornell campus with a fifth-floor view 
+ over Cayuga Lake. Last weekend before its winter closure (Dec 21 – Jan 2
+ 5). Free. Details: https://weekendscout.app/e/ithaca/johnson-museum-2026-1
+ 2/
+URL:https://weekendscout.app/e/ithaca/johnson-museum-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:ithaca-johnson-museum-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261208T060909Z
+DTSTART:20261213T170000Z
+DTEND:20261213T210000Z
+SUMMARY:Herbert F. Johnson Museum of Art
+LOCATION:Herbert F. Johnson Museum of Art\, 114 Central Ave\, Ithaca\, NY 
+ 14853
+DESCRIPTION:Free art museum on the Cornell campus with a fifth-floor view 
+ over Cayuga Lake. Last weekend before its winter closure (Dec 21 – Jan 2
+ 5). Free. Details: https://weekendscout.app/e/ithaca/johnson-museum-2026-1
+ 2/
+URL:https://weekendscout.app/e/ithaca/johnson-museum-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:ithaca-ithaca-farmers-market-dec-2026-sat-0@weekendscout.app
+DTSTAMP:20261208T060909Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+TRANSP:TRANSPARENT
 SUMMARY:Ithaca Farmers Market
 LOCATION:Steamboat Landing\, 545 3rd St\, Ithaca\, NY 14850
-DESCRIPTION:The waterfront pavilion market on its last weekend of Sunday h
- ours for the year: farms\, bakers\, crafts and hot food. Free entry. Detai
- ls: https://weekendscout.app/e/ithaca/ithaca-farmers-market-nov-2026/
-URL:https://weekendscout.app/e/ithaca/ithaca-farmers-market-nov-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:ithaca-ithaca-farmers-market-nov-2026-sun-0@weekendscout.app
-DTSTAMP:20261208T003102Z
-DTSTART:20261129T150000Z
-DTEND:20261129T190000Z
-SUMMARY:Ithaca Farmers Market
-LOCATION:Steamboat Landing\, 545 3rd St\, Ithaca\, NY 14850
-DESCRIPTION:The waterfront pavilion market on its last weekend of Sunday h
- ours for the year: farms\, bakers\, crafts and hot food. Free entry. Detai
- ls: https://weekendscout.app/e/ithaca/ithaca-farmers-market-nov-2026/
-URL:https://weekendscout.app/e/ithaca/ithaca-farmers-market-nov-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:ithaca-cornell-st-lawrence-mbb-2026-11-28-sat-0@weekendscout.app
-DTSTAMP:20261208T003102Z
-DTSTART:20261129T000000Z
-DTEND:20261129T020000Z
-SUMMARY:Cornell vs. St. Lawrence (men’s basketball)
-LOCATION:Newman Arena\, Bartels Hall\, 144 East Ave\, Ithaca\, NY 14850
-DESCRIPTION:The Big Red host St. Lawrence on Saturday night on the Cornell
-  campus. Tickets. Details: https://weekendscout.app/e/ithaca/cornell-st-la
- wrence-mbb-2026-11-28/
-URL:https://weekendscout.app/e/ithaca/cornell-st-lawrence-mbb-2026-11-28/
-END:VEVENT
-BEGIN:VEVENT
-UID:ithaca-cornell-botanic-gardens-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261208T003102Z
-DTSTART:20261127T130000Z
-DTEND:20261127T213000Z
-SUMMARY:Cornell Botanic Gardens
-LOCATION:Cornell Botanic Gardens\, 124 Comstock Knoll Dr\, Ithaca\, NY 148
- 50
-DESCRIPTION:Gardens\, trails and the F. R. Newman Arboretum are open dawn 
- to dusk every day. A good walk off the turkey\; park at the Mundy Wildflow
- er Garden lot for the arboretum. Free. Details: https://weekendscout.app/e
- /ithaca/cornell-botanic-gardens-2026-11/
-URL:https://weekendscout.app/e/ithaca/cornell-botanic-gardens-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:ithaca-cornell-botanic-gardens-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261208T003102Z
-DTSTART:20261128T130000Z
-DTEND:20261128T213000Z
-SUMMARY:Cornell Botanic Gardens
-LOCATION:Cornell Botanic Gardens\, 124 Comstock Knoll Dr\, Ithaca\, NY 148
- 50
-DESCRIPTION:Gardens\, trails and the F. R. Newman Arboretum are open dawn 
- to dusk every day. A good walk off the turkey\; park at the Mundy Wildflow
- er Garden lot for the arboretum. Free. Details: https://weekendscout.app/e
- /ithaca/cornell-botanic-gardens-2026-11/
-URL:https://weekendscout.app/e/ithaca/cornell-botanic-gardens-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:ithaca-cornell-botanic-gardens-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261208T003102Z
-DTSTART:20261129T130000Z
-DTEND:20261129T213000Z
-SUMMARY:Cornell Botanic Gardens
-LOCATION:Cornell Botanic Gardens\, 124 Comstock Knoll Dr\, Ithaca\, NY 148
- 50
-DESCRIPTION:Gardens\, trails and the F. R. Newman Arboretum are open dawn 
- to dusk every day. A good walk off the turkey\; park at the Mundy Wildflow
- er Garden lot for the arboretum. Free. Details: https://weekendscout.app/e
- /ithaca/cornell-botanic-gardens-2026-11/
-URL:https://weekendscout.app/e/ithaca/cornell-botanic-gardens-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:ithaca-ithaca-falls-2026-11-fri-0@weekendscout.app
-DTSTAMP:20261208T003102Z
-DTSTART:20261127T130000Z
-DTEND:20261127T213000Z
-SUMMARY:Ithaca Falls
-LOCATION:Ithaca Falls Natural Area\, Lake St & Lincoln St\, Ithaca\, NY 14
- 850
-DESCRIPTION:A 150-foot waterfall a short walk from Fall Creek\, right in t
- he city. Short flat path to the viewpoint. Free. Details: https://weekends
- cout.app/e/ithaca/ithaca-falls-2026-11/
-URL:https://weekendscout.app/e/ithaca/ithaca-falls-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:ithaca-ithaca-falls-2026-11-sat-0@weekendscout.app
-DTSTAMP:20261208T003102Z
-DTSTART:20261128T130000Z
-DTEND:20261128T213000Z
-SUMMARY:Ithaca Falls
-LOCATION:Ithaca Falls Natural Area\, Lake St & Lincoln St\, Ithaca\, NY 14
- 850
-DESCRIPTION:A 150-foot waterfall a short walk from Fall Creek\, right in t
- he city. Short flat path to the viewpoint. Free. Details: https://weekends
- cout.app/e/ithaca/ithaca-falls-2026-11/
-URL:https://weekendscout.app/e/ithaca/ithaca-falls-2026-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:ithaca-ithaca-falls-2026-11-sun-0@weekendscout.app
-DTSTAMP:20261208T003102Z
-DTSTART:20261129T130000Z
-DTEND:20261129T213000Z
-SUMMARY:Ithaca Falls
-LOCATION:Ithaca Falls Natural Area\, Lake St & Lincoln St\, Ithaca\, NY 14
- 850
-DESCRIPTION:A 150-foot waterfall a short walk from Fall Creek\, right in t
- he city. Short flat path to the viewpoint. Free. Details: https://weekends
- cout.app/e/ithaca/ithaca-falls-2026-11/
-URL:https://weekendscout.app/e/ithaca/ithaca-falls-2026-11/
+DESCRIPTION:The Saturday market runs through December at the waterfront pa
+ vilion: farms\, bakers\, crafts and holiday gifts. Check the market for th
+ is week’s hours. Free entry. Details: https://weekendscout.app/e/ithaca/
+ ithaca-farmers-market-dec-2026/
+URL:https://weekendscout.app/e/ithaca/ithaca-farmers-market-dec-2026/
 END:VEVENT
 END:VCALENDAR

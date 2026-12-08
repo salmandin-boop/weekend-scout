@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:tampa-winter-village-curtis-hixon-fri-0@weekendscout.app
-DTSTAMP:20261208T003102Z
+DTSTAMP:20261208T060909Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 TRANSP:TRANSPARENT
@@ -24,7 +24,7 @@ URL:https://weekendscout.app/e/tampa/winter-village-curtis-hixon/
 END:VEVENT
 BEGIN:VEVENT
 UID:tampa-winter-village-curtis-hixon-sat-0@weekendscout.app
-DTSTAMP:20261208T003102Z
+DTSTAMP:20261208T060909Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
@@ -39,7 +39,7 @@ URL:https://weekendscout.app/e/tampa/winter-village-curtis-hixon/
 END:VEVENT
 BEGIN:VEVENT
 UID:tampa-winter-village-curtis-hixon-sun-0@weekendscout.app
-DTSTAMP:20261208T003102Z
+DTSTAMP:20261208T060909Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT
@@ -54,7 +54,7 @@ URL:https://weekendscout.app/e/tampa/winter-village-curtis-hixon/
 END:VEVENT
 BEGIN:VEVENT
 UID:tampa-holiday-pops-straz-2026-fri-0@weekendscout.app
-DTSTAMP:20261208T003102Z
+DTSTAMP:20261208T060909Z
 DTSTART:20261212T003000Z
 DTEND:20261212T023000Z
 SUMMARY:The Florida Orchestra: Holiday Pops
@@ -67,7 +67,7 @@ URL:https://weekendscout.app/e/tampa/holiday-pops-straz-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:tampa-holiday-pops-mahaffey-2026-sat-0@weekendscout.app
-DTSTAMP:20261208T003102Z
+DTSTAMP:20261208T060909Z
 DTSTART:20261212T190000Z
 DTEND:20261212T210000Z
 SUMMARY:The Florida Orchestra: Holiday Pops
@@ -80,7 +80,7 @@ URL:https://weekendscout.app/e/tampa/holiday-pops-mahaffey-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:tampa-holiday-pops-mahaffey-2026-sat-1@weekendscout.app
-DTSTAMP:20261208T003102Z
+DTSTAMP:20261208T060909Z
 DTSTART:20261213T003000Z
 DTEND:20261213T023000Z
 SUMMARY:The Florida Orchestra: Holiday Pops
@@ -93,7 +93,7 @@ URL:https://weekendscout.app/e/tampa/holiday-pops-mahaffey-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:tampa-lightning-vs-penguins-2026-12-12-sat-0@weekendscout.app
-DTSTAMP:20261208T003102Z
+DTSTAMP:20261208T060909Z
 DTSTART:20261212T203000Z
 DTEND:20261212T223000Z
 SUMMARY:Lightning vs. Penguins
@@ -107,7 +107,7 @@ URL:https://weekendscout.app/e/tampa/lightning-vs-penguins-2026-12-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:tampa-fab-four-hard-days-night-tampa-theatre-sat-0@weekendscout.app
-DTSTAMP:20261208T003102Z
+DTSTAMP:20261208T060909Z
 DTSTART:20261213T003000Z
 DTEND:20261213T023000Z
 SUMMARY:The Fab Four: Tribute to the Beatles' A Hard Day's Night
@@ -120,7 +120,7 @@ URL:https://weekendscout.app/e/tampa/fab-four-hard-days-night-tampa-theatre/
 END:VEVENT
 BEGIN:VEVENT
 UID:tampa-elf-tampa-theatre-2026-sun-0@weekendscout.app
-DTSTAMP:20261208T003102Z
+DTSTAMP:20261208T060909Z
 DTSTART:20261213T200000Z
 DTEND:20261213T220000Z
 SUMMARY:Elf (2003)
@@ -133,7 +133,7 @@ URL:https://weekendscout.app/e/tampa/elf-tampa-theatre-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:tampa-tma-free-family-day-seasons-givings-sun-0@weekendscout.app
-DTSTAMP:20261208T003102Z
+DTSTAMP:20261208T060909Z
 DTSTART:20261213T160000Z
 DTEND:20261213T210000Z
 SUMMARY:Children's Board Free Family Day: Season's Givings

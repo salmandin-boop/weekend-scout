@@ -8,257 +8,379 @@ X-WR-CALDESC:Hand-checked weekend picks in San Diego, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:san-diego-liberty-station-tree-lighting-fri-0@weekendscout.app
-DTSTAMP:20261208T003102Z
-DTSTART:20261128T010000Z
-DTEND:20261128T050000Z
-SUMMARY:Liberty Station Holiday Tree Lighting
-LOCATION:Liberty Station North Promenade\, 2848 Dewey Rd\, San Diego\, CA 
- 92106
-DESCRIPTION:An 88-foot pine lights up\, with live entertainment\, fire-tru
- ck rides and a screening of The Grinch. Free. Details: https://weekendscou
- t.app/e/san-diego/liberty-station-tree-lighting/
-URL:https://weekendscout.app/e/san-diego/liberty-station-tree-lighting/
+UID:san-diego-sleepless-in-seattle-rady-shell-fri-0@weekendscout.app
+DTSTAMP:20261208T060909Z
+DTSTART:20261212T033000Z
+DTEND:20261212T053000Z
+SUMMARY:Sleepless in Seattle in Concert
+LOCATION:The Rady Shell at Jacobs Park\, 222 Marina Park Way\, San Diego\,
+  CA 92101
+DESCRIPTION:The San Diego Symphony plays the film's score live while the 1
+ 993 rom-com screens on a giant HD screen by the bay. $39–$129. Details: 
+ https://weekendscout.app/e/san-diego/sleepless-in-seattle-rady-shell/
+URL:https://weekendscout.app/e/san-diego/sleepless-in-seattle-rady-shell/
 END:VEVENT
 BEGIN:VEVENT
-UID:san-diego-swiss-winter-village-sd-fri-0@weekendscout.app
-DTSTAMP:20261208T003102Z
-DTSTART:20261127T230000Z
-DTEND:20261128T010000Z
-SUMMARY:Swiss Winter Village
-LOCATION:Liberty Station South Lawn\, 2850 Roosevelt Rd\, San Diego\, CA 9
- 2106
-DESCRIPTION:An alpine-style holiday market with fondue and mulled wine. $1
- 2.90–$16.90. Details: https://weekendscout.app/e/san-diego/swiss-winter-
- village-sd/
-URL:https://weekendscout.app/e/san-diego/swiss-winter-village-sd/
+UID:san-diego-home-alone-2-rady-shell-sat-0@weekendscout.app
+DTSTAMP:20261208T060909Z
+DTSTART:20261213T020000Z
+DTEND:20261213T050000Z
+SUMMARY:Home Alone 2: Lost in New York – Live in Concert
+LOCATION:The Rady Shell at Jacobs Park\, 222 Marina Park Way\, San Diego\,
+  CA 92101
+DESCRIPTION:The holiday movie screens outdoors while the San Diego Symphon
+ y plays John Williams' score live. $57–$129. Details: https://weekendsco
+ ut.app/e/san-diego/home-alone-2-rady-shell/
+URL:https://weekendscout.app/e/san-diego/home-alone-2-rady-shell/
 END:VEVENT
 BEGIN:VEVENT
-UID:san-diego-swiss-winter-village-sd-sat-0@weekendscout.app
-DTSTAMP:20261208T003102Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-TRANSP:TRANSPARENT
-SUMMARY:Swiss Winter Village
-LOCATION:Liberty Station South Lawn\, 2850 Roosevelt Rd\, San Diego\, CA 9
- 2106
-DESCRIPTION:An alpine-style holiday market with fondue and mulled wine. $1
- 2.90–$16.90. Details: https://weekendscout.app/e/san-diego/swiss-winter-
- village-sd/
-URL:https://weekendscout.app/e/san-diego/swiss-winter-village-sd/
+UID:san-diego-jo-koy-civic-theatre-sat-0@weekendscout.app
+DTSTAMP:20261208T060909Z
+DTSTART:20261213T033000Z
+DTEND:20261213T053000Z
+SUMMARY:Jo Koy: Koy Meets World Tour
+LOCATION:San Diego Civic Theatre\, 1100 Third Ave\, San Diego\, CA 92101
+DESCRIPTION:The stand-up star brings his new tour downtown. Doors open an 
+ hour before the show. Tickets. Details: https://weekendscout.app/e/san-die
+ go/jo-koy-civic-theatre/
+URL:https://weekendscout.app/e/san-diego/jo-koy-civic-theatre/
 END:VEVENT
 BEGIN:VEVENT
-UID:san-diego-swiss-winter-village-sd-sun-0@weekendscout.app
-DTSTAMP:20261208T003102Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-TRANSP:TRANSPARENT
-SUMMARY:Swiss Winter Village
-LOCATION:Liberty Station South Lawn\, 2850 Roosevelt Rd\, San Diego\, CA 9
- 2106
-DESCRIPTION:An alpine-style holiday market with fondue and mulled wine. $1
- 2.90–$16.90. Details: https://weekendscout.app/e/san-diego/swiss-winter-
- village-sd/
-URL:https://weekendscout.app/e/san-diego/swiss-winter-village-sd/
+UID:san-diego-old-globe-grinch-2026-fri-0@weekendscout.app
+DTSTAMP:20261208T060909Z
+DTSTART:20261212T030000Z
+DTEND:20261212T050000Z
+SUMMARY:Dr. Seuss's How the Grinch Stole Christmas!
+LOCATION:The Old Globe\, 1363 Old Globe Way\, San Diego\, CA 92101
+DESCRIPTION:The Old Globe's family holiday musical in Balboa Park. Friday'
+ s show is ASL-interpreted and Saturday adds a 10 a.m. sensory-friendly per
+ formance. Tickets. Details: https://weekendscout.app/e/san-diego/old-globe
+ -grinch-2026/
+URL:https://weekendscout.app/e/san-diego/old-globe-grinch-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:san-diego-surfin-santa-seaport-sat-0@weekendscout.app
-DTSTAMP:20261208T003102Z
-DTSTART:20261128T210000Z
-DTEND:20261129T000000Z
-SUMMARY:Surfin' Santa at Seaport Village
-LOCATION:Seaport Village\, 849 W Harbor Dr\, San Diego\, CA 92101
-DESCRIPTION:Santa arrives with a parade\, live music and street performers
- . Free. Details: https://weekendscout.app/e/san-diego/surfin-santa-seaport
- /
-URL:https://weekendscout.app/e/san-diego/surfin-santa-seaport/
+UID:san-diego-old-globe-grinch-2026-sat-0@weekendscout.app
+DTSTAMP:20261208T060909Z
+DTSTART:20261212T180000Z
+DTEND:20261212T200000Z
+SUMMARY:Dr. Seuss's How the Grinch Stole Christmas!
+LOCATION:The Old Globe\, 1363 Old Globe Way\, San Diego\, CA 92101
+DESCRIPTION:The Old Globe's family holiday musical in Balboa Park. Friday'
+ s show is ASL-interpreted and Saturday adds a 10 a.m. sensory-friendly per
+ formance. Tickets. Details: https://weekendscout.app/e/san-diego/old-globe
+ -grinch-2026/
+URL:https://weekendscout.app/e/san-diego/old-globe-grinch-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:san-diego-sd-made-holiday-market-sat-0@weekendscout.app
-DTSTAMP:20261208T003102Z
-DTSTART:20261128T180000Z
-DTEND:20261129T010000Z
-SUMMARY:San Diego Made Holiday Market
-LOCATION:NTC Park at Liberty Station\, 2455 Cushing Rd\, San Diego\, CA 92
- 106
-DESCRIPTION:Shop gifts from local makers. Kids under 10 free. $5–$6. Det
- ails: https://weekendscout.app/e/san-diego/sd-made-holiday-market/
-URL:https://weekendscout.app/e/san-diego/sd-made-holiday-market/
+UID:san-diego-old-globe-grinch-2026-sat-1@weekendscout.app
+DTSTAMP:20261208T060909Z
+DTSTART:20261212T183000Z
+DTEND:20261212T203000Z
+SUMMARY:Dr. Seuss's How the Grinch Stole Christmas!
+LOCATION:The Old Globe\, 1363 Old Globe Way\, San Diego\, CA 92101
+DESCRIPTION:The Old Globe's family holiday musical in Balboa Park. Friday'
+ s show is ASL-interpreted and Saturday adds a 10 a.m. sensory-friendly per
+ formance. Tickets. Details: https://weekendscout.app/e/san-diego/old-globe
+ -grinch-2026/
+URL:https://weekendscout.app/e/san-diego/old-globe-grinch-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:san-diego-fiesta-of-lights-old-town-fri-0@weekendscout.app
-DTSTAMP:20261208T003102Z
-DTSTART:20261127T180000Z
-DTEND:20261128T050000Z
+UID:san-diego-old-globe-grinch-2026-sat-2@weekendscout.app
+DTSTAMP:20261208T060909Z
+DTSTART:20261212T220000Z
+DTEND:20261213T000000Z
+SUMMARY:Dr. Seuss's How the Grinch Stole Christmas!
+LOCATION:The Old Globe\, 1363 Old Globe Way\, San Diego\, CA 92101
+DESCRIPTION:The Old Globe's family holiday musical in Balboa Park. Friday'
+ s show is ASL-interpreted and Saturday adds a 10 a.m. sensory-friendly per
+ formance. Tickets. Details: https://weekendscout.app/e/san-diego/old-globe
+ -grinch-2026/
+URL:https://weekendscout.app/e/san-diego/old-globe-grinch-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:san-diego-old-globe-grinch-2026-sat-3@weekendscout.app
+DTSTAMP:20261208T060909Z
+DTSTART:20261213T010000Z
+DTEND:20261213T030000Z
+SUMMARY:Dr. Seuss's How the Grinch Stole Christmas!
+LOCATION:The Old Globe\, 1363 Old Globe Way\, San Diego\, CA 92101
+DESCRIPTION:The Old Globe's family holiday musical in Balboa Park. Friday'
+ s show is ASL-interpreted and Saturday adds a 10 a.m. sensory-friendly per
+ formance. Tickets. Details: https://weekendscout.app/e/san-diego/old-globe
+ -grinch-2026/
+URL:https://weekendscout.app/e/san-diego/old-globe-grinch-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:san-diego-old-globe-grinch-2026-sun-0@weekendscout.app
+DTSTAMP:20261208T060909Z
+DTSTART:20261213T183000Z
+DTEND:20261213T203000Z
+SUMMARY:Dr. Seuss's How the Grinch Stole Christmas!
+LOCATION:The Old Globe\, 1363 Old Globe Way\, San Diego\, CA 92101
+DESCRIPTION:The Old Globe's family holiday musical in Balboa Park. Friday'
+ s show is ASL-interpreted and Saturday adds a 10 a.m. sensory-friendly per
+ formance. Tickets. Details: https://weekendscout.app/e/san-diego/old-globe
+ -grinch-2026/
+URL:https://weekendscout.app/e/san-diego/old-globe-grinch-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:san-diego-old-globe-grinch-2026-sun-1@weekendscout.app
+DTSTAMP:20261208T060909Z
+DTSTART:20261213T220000Z
+DTEND:20261214T000000Z
+SUMMARY:Dr. Seuss's How the Grinch Stole Christmas!
+LOCATION:The Old Globe\, 1363 Old Globe Way\, San Diego\, CA 92101
+DESCRIPTION:The Old Globe's family holiday musical in Balboa Park. Friday'
+ s show is ASL-interpreted and Saturday adds a 10 a.m. sensory-friendly per
+ formance. Tickets. Details: https://weekendscout.app/e/san-diego/old-globe
+ -grinch-2026/
+URL:https://weekendscout.app/e/san-diego/old-globe-grinch-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:san-diego-old-globe-grinch-2026-sun-2@weekendscout.app
+DTSTAMP:20261208T060909Z
+DTSTART:20261214T010000Z
+DTEND:20261214T030000Z
+SUMMARY:Dr. Seuss's How the Grinch Stole Christmas!
+LOCATION:The Old Globe\, 1363 Old Globe Way\, San Diego\, CA 92101
+DESCRIPTION:The Old Globe's family holiday musical in Balboa Park. Friday'
+ s show is ASL-interpreted and Saturday adds a 10 a.m. sensory-friendly per
+ formance. Tickets. Details: https://weekendscout.app/e/san-diego/old-globe
+ -grinch-2026/
+URL:https://weekendscout.app/e/san-diego/old-globe-grinch-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:san-diego-encinitas-ballet-nutcracker-2026-sat-0@weekendscout.app
+DTSTAMP:20261208T060909Z
+DTSTART:20261212T210000Z
+DTEND:20261212T230000Z
+SUMMARY:The Nutcracker – Encinitas Ballet
+LOCATION:San Dieguito Academy Performing Arts Center\, 800 Santa Fe Dr\, E
+ ncinitas\, CA 92024
+DESCRIPTION:A North County holiday Nutcracker presented with the City of E
+ ncinitas\, with three shows this weekend. Tickets. Details: https://weeken
+ dscout.app/e/san-diego/encinitas-ballet-nutcracker-2026/
+URL:https://weekendscout.app/e/san-diego/encinitas-ballet-nutcracker-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:san-diego-encinitas-ballet-nutcracker-2026-sat-1@weekendscout.app
+DTSTAMP:20261208T060909Z
+DTSTART:20261213T010000Z
+DTEND:20261213T030000Z
+SUMMARY:The Nutcracker – Encinitas Ballet
+LOCATION:San Dieguito Academy Performing Arts Center\, 800 Santa Fe Dr\, E
+ ncinitas\, CA 92024
+DESCRIPTION:A North County holiday Nutcracker presented with the City of E
+ ncinitas\, with three shows this weekend. Tickets. Details: https://weeken
+ dscout.app/e/san-diego/encinitas-ballet-nutcracker-2026/
+URL:https://weekendscout.app/e/san-diego/encinitas-ballet-nutcracker-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:san-diego-encinitas-ballet-nutcracker-2026-sun-0@weekendscout.app
+DTSTAMP:20261208T060909Z
+DTSTART:20261213T210000Z
+DTEND:20261213T230000Z
+SUMMARY:The Nutcracker – Encinitas Ballet
+LOCATION:San Dieguito Academy Performing Arts Center\, 800 Santa Fe Dr\, E
+ ncinitas\, CA 92024
+DESCRIPTION:A North County holiday Nutcracker presented with the City of E
+ ncinitas\, with three shows this weekend. Tickets. Details: https://weeken
+ dscout.app/e/san-diego/encinitas-ballet-nutcracker-2026/
+URL:https://weekendscout.app/e/san-diego/encinitas-ballet-nutcracker-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:san-diego-meet-the-brass-march-of-the-toys-sat-0@weekendscout.app
+DTSTAMP:20261208T060909Z
+DTSTART:20261212T180000Z
+DTEND:20261212T200000Z
+SUMMARY:Meet The Brass: March of the Toys
+LOCATION:Jacobs Music Center\, 1245 Seventh Ave\, San Diego\, CA 92101
+DESCRIPTION:A short\, sensory-friendly San Diego Symphony brass concert ma
+ de for kids ages 0–5. General admission\; everyone needs a ticket\, incl
+ uding babies. Tickets. Details: https://weekendscout.app/e/san-diego/meet-
+ the-brass-march-of-the-toys/
+URL:https://weekendscout.app/e/san-diego/meet-the-brass-march-of-the-toys/
+END:VEVENT
+BEGIN:VEVENT
+UID:san-diego-meet-the-brass-march-of-the-toys-sat-1@weekendscout.app
+DTSTAMP:20261208T060909Z
+DTSTART:20261212T193000Z
+DTEND:20261212T213000Z
+SUMMARY:Meet The Brass: March of the Toys
+LOCATION:Jacobs Music Center\, 1245 Seventh Ave\, San Diego\, CA 92101
+DESCRIPTION:A short\, sensory-friendly San Diego Symphony brass concert ma
+ de for kids ages 0–5. General admission\; everyone needs a ticket\, incl
+ uding babies. Tickets. Details: https://weekendscout.app/e/san-diego/meet-
+ the-brass-march-of-the-toys/
+URL:https://weekendscout.app/e/san-diego/meet-the-brass-march-of-the-toys/
+END:VEVENT
+BEGIN:VEVENT
+UID:san-diego-sd-bay-parade-of-lights-2026-sun-0@weekendscout.app
+DTSTAMP:20261208T060909Z
+DTSTART:20261214T013000Z
+DTEND:20261214T033000Z
+SUMMARY:San Diego Bay Parade of Lights
+LOCATION:San Diego Bay Embarcadero\, N Harbor Dr\, San Diego\, CA 92101
+DESCRIPTION:Lit-up boats cruise from Shelter Island past the Embarcadero a
+ nd Seaport Village toward Coronado. Watch free from the waterfront\; arriv
+ e early. Free. Details: https://weekendscout.app/e/san-diego/sd-bay-parade
+ -of-lights-2026/
+URL:https://weekendscout.app/e/san-diego/sd-bay-parade-of-lights-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:san-diego-fiesta-of-lights-old-town-2026-fri-0@weekendscout.app
+DTSTAMP:20261208T060909Z
+DTSTART:20261211T180000Z
+DTEND:20261212T050000Z
 SUMMARY:Fiesta of Lights
 LOCATION:Fiesta de Reyes\, Old Town\, 2754 Calhoun St\, San Diego\, CA 921
  10
-DESCRIPTION:Old Town's courtyard glows with lights and holiday music every
-  day through Jan 6. Free. Details: https://weekendscout.app/e/san-diego/fi
- esta-of-lights-old-town/
-URL:https://weekendscout.app/e/san-diego/fiesta-of-lights-old-town/
+DESCRIPTION:Old Town's Fiesta de Reyes courtyard glows with holiday lights
+ \, with an hourly light show after dark. Free. Details: https://weekendsco
+ ut.app/e/san-diego/fiesta-of-lights-old-town-2026/
+URL:https://weekendscout.app/e/san-diego/fiesta-of-lights-old-town-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:san-diego-fiesta-of-lights-old-town-sat-0@weekendscout.app
-DTSTAMP:20261208T003102Z
-DTSTART:20261128T180000Z
-DTEND:20261129T050000Z
+UID:san-diego-fiesta-of-lights-old-town-2026-sat-0@weekendscout.app
+DTSTAMP:20261208T060909Z
+DTSTART:20261212T180000Z
+DTEND:20261213T050000Z
 SUMMARY:Fiesta of Lights
 LOCATION:Fiesta de Reyes\, Old Town\, 2754 Calhoun St\, San Diego\, CA 921
  10
-DESCRIPTION:Old Town's courtyard glows with lights and holiday music every
-  day through Jan 6. Free. Details: https://weekendscout.app/e/san-diego/fi
- esta-of-lights-old-town/
-URL:https://weekendscout.app/e/san-diego/fiesta-of-lights-old-town/
+DESCRIPTION:Old Town's Fiesta de Reyes courtyard glows with holiday lights
+ \, with an hourly light show after dark. Free. Details: https://weekendsco
+ ut.app/e/san-diego/fiesta-of-lights-old-town-2026/
+URL:https://weekendscout.app/e/san-diego/fiesta-of-lights-old-town-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:san-diego-fiesta-of-lights-old-town-sun-0@weekendscout.app
-DTSTAMP:20261208T003102Z
-DTSTART:20261129T180000Z
-DTEND:20261130T050000Z
+UID:san-diego-fiesta-of-lights-old-town-2026-sun-0@weekendscout.app
+DTSTAMP:20261208T060909Z
+DTSTART:20261213T180000Z
+DTEND:20261214T050000Z
 SUMMARY:Fiesta of Lights
 LOCATION:Fiesta de Reyes\, Old Town\, 2754 Calhoun St\, San Diego\, CA 921
  10
-DESCRIPTION:Old Town's courtyard glows with lights and holiday music every
-  day through Jan 6. Free. Details: https://weekendscout.app/e/san-diego/fi
- esta-of-lights-old-town/
-URL:https://weekendscout.app/e/san-diego/fiesta-of-lights-old-town/
+DESCRIPTION:Old Town's Fiesta de Reyes courtyard glows with holiday lights
+ \, with an hourly light show after dark. Free. Details: https://weekendsco
+ ut.app/e/san-diego/fiesta-of-lights-old-town-2026/
+URL:https://weekendscout.app/e/san-diego/fiesta-of-lights-old-town-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:san-diego-skating-by-the-sea-fri-0@weekendscout.app
-DTSTAMP:20261208T003102Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-TRANSP:TRANSPARENT
+UID:san-diego-swiss-winter-village-sd-2026-fri-0@weekendscout.app
+DTSTAMP:20261208T060909Z
+DTSTART:20261211T230000Z
+DTEND:20261212T050000Z
+SUMMARY:Swiss Winter Village
+LOCATION:Liberty Station South Lawn\, 2850 Roosevelt Rd\, San Diego\, CA 9
+ 2106
+DESCRIPTION:An alpine-style holiday village with fondue\, mulled wine and 
+ Swiss treats at Liberty Station. $12.90–$16.90. Details: https://weekend
+ scout.app/e/san-diego/swiss-winter-village-sd-2026/
+URL:https://weekendscout.app/e/san-diego/swiss-winter-village-sd-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:san-diego-swiss-winter-village-sd-2026-sat-0@weekendscout.app
+DTSTAMP:20261208T060909Z
+DTSTART:20261212T190000Z
+DTEND:20261213T060000Z
+SUMMARY:Swiss Winter Village
+LOCATION:Liberty Station South Lawn\, 2850 Roosevelt Rd\, San Diego\, CA 9
+ 2106
+DESCRIPTION:An alpine-style holiday village with fondue\, mulled wine and 
+ Swiss treats at Liberty Station. $12.90–$16.90. Details: https://weekend
+ scout.app/e/san-diego/swiss-winter-village-sd-2026/
+URL:https://weekendscout.app/e/san-diego/swiss-winter-village-sd-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:san-diego-swiss-winter-village-sd-2026-sun-0@weekendscout.app
+DTSTAMP:20261208T060909Z
+DTSTART:20261213T190000Z
+DTEND:20261214T050000Z
+SUMMARY:Swiss Winter Village
+LOCATION:Liberty Station South Lawn\, 2850 Roosevelt Rd\, San Diego\, CA 9
+ 2106
+DESCRIPTION:An alpine-style holiday village with fondue\, mulled wine and 
+ Swiss treats at Liberty Station. $12.90–$16.90. Details: https://weekend
+ scout.app/e/san-diego/swiss-winter-village-sd-2026/
+URL:https://weekendscout.app/e/san-diego/swiss-winter-village-sd-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:san-diego-skating-by-the-sea-2026-fri-0@weekendscout.app
+DTSTAMP:20261208T060909Z
+DTSTART:20261211T220000Z
+DTEND:20261212T060000Z
 SUMMARY:Skating by the Sea
 LOCATION:Hotel del Coronado\, 1500 Orange Ave\, Coronado\, CA 92118
-DESCRIPTION:Skate on the beach at the Del. Price includes 90 minutes and r
- entals. $40–$45. Details: https://weekendscout.app/e/san-diego/skating-b
- y-the-sea/
-URL:https://weekendscout.app/e/san-diego/skating-by-the-sea/
+DESCRIPTION:Ice skate on the beach at the Del. Tickets cover 90 minutes wi
+ th skate rentals\; weekend sessions before noon are $35. $35–$45. Detail
+ s: https://weekendscout.app/e/san-diego/skating-by-the-sea-2026/
+URL:https://weekendscout.app/e/san-diego/skating-by-the-sea-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:san-diego-skating-by-the-sea-sat-0@weekendscout.app
-DTSTAMP:20261208T003102Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-TRANSP:TRANSPARENT
+UID:san-diego-skating-by-the-sea-2026-sat-0@weekendscout.app
+DTSTAMP:20261208T060909Z
+DTSTART:20261212T180000Z
+DTEND:20261213T060000Z
 SUMMARY:Skating by the Sea
 LOCATION:Hotel del Coronado\, 1500 Orange Ave\, Coronado\, CA 92118
-DESCRIPTION:Skate on the beach at the Del. Price includes 90 minutes and r
- entals. $40–$45. Details: https://weekendscout.app/e/san-diego/skating-b
- y-the-sea/
-URL:https://weekendscout.app/e/san-diego/skating-by-the-sea/
+DESCRIPTION:Ice skate on the beach at the Del. Tickets cover 90 minutes wi
+ th skate rentals\; weekend sessions before noon are $35. $35–$45. Detail
+ s: https://weekendscout.app/e/san-diego/skating-by-the-sea-2026/
+URL:https://weekendscout.app/e/san-diego/skating-by-the-sea-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:san-diego-skating-by-the-sea-sun-0@weekendscout.app
-DTSTAMP:20261208T003102Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-TRANSP:TRANSPARENT
+UID:san-diego-skating-by-the-sea-2026-sun-0@weekendscout.app
+DTSTAMP:20261208T060909Z
+DTSTART:20261213T180000Z
+DTEND:20261214T060000Z
 SUMMARY:Skating by the Sea
 LOCATION:Hotel del Coronado\, 1500 Orange Ave\, Coronado\, CA 92118
-DESCRIPTION:Skate on the beach at the Del. Price includes 90 minutes and r
- entals. $40–$45. Details: https://weekendscout.app/e/san-diego/skating-b
- y-the-sea/
-URL:https://weekendscout.app/e/san-diego/skating-by-the-sea/
+DESCRIPTION:Ice skate on the beach at the Del. Tickets cover 90 minutes wi
+ th skate rentals\; weekend sessions before noon are $35. $35–$45. Detail
+ s: https://weekendscout.app/e/san-diego/skating-by-the-sea-2026/
+URL:https://weekendscout.app/e/san-diego/skating-by-the-sea-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:san-diego-big-bad-voodoo-daddy-holiday-sat-0@weekendscout.app
-DTSTAMP:20261208T003102Z
-DTSTART:20261129T033000Z
-DTEND:20261129T053000Z
-SUMMARY:Big Bad Voodoo Daddy Holiday Show
-LOCATION:Balboa Theatre\, 868 4th Ave\, San Diego\, CA 92101
-DESCRIPTION:Swing-band holiday favorites downtown. From $57.65. Details: h
- ttps://weekendscout.app/e/san-diego/big-bad-voodoo-daddy-holiday/
-URL:https://weekendscout.app/e/san-diego/big-bad-voodoo-daddy-holiday/
-END:VEVENT
-BEGIN:VEVENT
-UID:san-diego-greyboy-allstars-fri-0@weekendscout.app
-DTSTAMP:20261208T003102Z
-DTSTART:20261128T030000Z
-DTEND:20261128T050000Z
-SUMMARY:The Greyboy Allstars with DJ Greyboy
-LOCATION:The Observatory North Park\, 2891 University Ave\, San Diego\, CA
-  92104
-DESCRIPTION:San Diego's own funk-jazz band\, home for the holiday. Tickets
- . Details: https://weekendscout.app/e/san-diego/greyboy-allstars/
-URL:https://weekendscout.app/e/san-diego/greyboy-allstars/
-END:VEVENT
-BEGIN:VEVENT
-UID:san-diego-old-globe-grinch-fri-0@weekendscout.app
-DTSTAMP:20261208T003102Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
+UID:san-diego-sdbg-lightscape-2026-fri-0@weekendscout.app
+DTSTAMP:20261208T060909Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
 TRANSP:TRANSPARENT
-SUMMARY:Dr. Seuss' How the Grinch Stole Christmas!
-LOCATION:The Old Globe\, 1363 Old Globe Way\, San Diego\, CA 92101
-DESCRIPTION:The Old Globe's beloved family musical in Balboa Park. Tickets
- . Details: https://weekendscout.app/e/san-diego/old-globe-grinch/
-URL:https://weekendscout.app/e/san-diego/old-globe-grinch/
-END:VEVENT
-BEGIN:VEVENT
-UID:san-diego-old-globe-grinch-sat-0@weekendscout.app
-DTSTAMP:20261208T003102Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-TRANSP:TRANSPARENT
-SUMMARY:Dr. Seuss' How the Grinch Stole Christmas!
-LOCATION:The Old Globe\, 1363 Old Globe Way\, San Diego\, CA 92101
-DESCRIPTION:The Old Globe's beloved family musical in Balboa Park. Tickets
- . Details: https://weekendscout.app/e/san-diego/old-globe-grinch/
-URL:https://weekendscout.app/e/san-diego/old-globe-grinch/
-END:VEVENT
-BEGIN:VEVENT
-UID:san-diego-old-globe-grinch-sun-0@weekendscout.app
-DTSTAMP:20261208T003102Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-TRANSP:TRANSPARENT
-SUMMARY:Dr. Seuss' How the Grinch Stole Christmas!
-LOCATION:The Old Globe\, 1363 Old Globe Way\, San Diego\, CA 92101
-DESCRIPTION:The Old Globe's beloved family musical in Balboa Park. Tickets
- . Details: https://weekendscout.app/e/san-diego/old-globe-grinch/
-URL:https://weekendscout.app/e/san-diego/old-globe-grinch/
-END:VEVENT
-BEGIN:VEVENT
-UID:san-diego-sdbg-lightscape-fri-0@weekendscout.app
-DTSTAMP:20261208T003102Z
-DTSTART:20261128T010000Z
-DTEND:20261128T030000Z
 SUMMARY:Lightscape
 LOCATION:San Diego Botanic Garden\, 300 Quail Gardens Dr\, Encinitas\, CA 
  92024
-DESCRIPTION:An illuminated trail through the gardens\; entry from 5 p.m. P
- rices vary by date. From $28. Details: https://weekendscout.app/e/san-dieg
- o/sdbg-lightscape/
-URL:https://weekendscout.app/e/san-diego/sdbg-lightscape/
+DESCRIPTION:An illuminated evening trail through the gardens. Adults from 
+ $28\, kids from $18\, ages 2 and under free\; prices vary by date. From $1
+ 8. Details: https://weekendscout.app/e/san-diego/sdbg-lightscape-2026/
+URL:https://weekendscout.app/e/san-diego/sdbg-lightscape-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:san-diego-sdbg-lightscape-sat-0@weekendscout.app
-DTSTAMP:20261208T003102Z
-DTSTART:20261129T010000Z
-DTEND:20261129T030000Z
+UID:san-diego-sdbg-lightscape-2026-sat-0@weekendscout.app
+DTSTAMP:20261208T060909Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+TRANSP:TRANSPARENT
 SUMMARY:Lightscape
 LOCATION:San Diego Botanic Garden\, 300 Quail Gardens Dr\, Encinitas\, CA 
  92024
-DESCRIPTION:An illuminated trail through the gardens\; entry from 5 p.m. P
- rices vary by date. From $28. Details: https://weekendscout.app/e/san-dieg
- o/sdbg-lightscape/
-URL:https://weekendscout.app/e/san-diego/sdbg-lightscape/
+DESCRIPTION:An illuminated evening trail through the gardens. Adults from 
+ $28\, kids from $18\, ages 2 and under free\; prices vary by date. From $1
+ 8. Details: https://weekendscout.app/e/san-diego/sdbg-lightscape-2026/
+URL:https://weekendscout.app/e/san-diego/sdbg-lightscape-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:san-diego-sdbg-lightscape-sun-0@weekendscout.app
-DTSTAMP:20261208T003102Z
-DTSTART:20261130T010000Z
-DTEND:20261130T030000Z
+UID:san-diego-sdbg-lightscape-2026-sun-0@weekendscout.app
+DTSTAMP:20261208T060909Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+TRANSP:TRANSPARENT
 SUMMARY:Lightscape
 LOCATION:San Diego Botanic Garden\, 300 Quail Gardens Dr\, Encinitas\, CA 
  92024
-DESCRIPTION:An illuminated trail through the gardens\; entry from 5 p.m. P
- rices vary by date. From $28. Details: https://weekendscout.app/e/san-dieg
- o/sdbg-lightscape/
-URL:https://weekendscout.app/e/san-diego/sdbg-lightscape/
+DESCRIPTION:An illuminated evening trail through the gardens. Adults from 
+ $28\, kids from $18\, ages 2 and under free\; prices vary by date. From $1
+ 8. Details: https://weekendscout.app/e/san-diego/sdbg-lightscape-2026/
+URL:https://weekendscout.app/e/san-diego/sdbg-lightscape-2026/
 END:VEVENT
 END:VCALENDAR
