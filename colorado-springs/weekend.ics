@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:colorado-springs-electric-safari-2026-12-11-fri-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261212T000000Z
 DTEND:20261212T033000Z
 SUMMARY:Electric Safari
@@ -24,7 +24,7 @@ URL:https://weekendscout.app/e/colorado-springs/electric-safari-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:colorado-springs-electric-safari-2026-12-11-sat-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261213T000000Z
 DTEND:20261213T033000Z
 SUMMARY:Electric Safari
@@ -39,7 +39,7 @@ URL:https://weekendscout.app/e/colorado-springs/electric-safari-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:colorado-springs-electric-safari-2026-12-11-sun-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261214T000000Z
 DTEND:20261214T033000Z
 SUMMARY:Electric Safari
@@ -54,7 +54,7 @@ URL:https://weekendscout.app/e/colorado-springs/electric-safari-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:colorado-springs-cc-hockey-st-thomas-2026-12-11-fri-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261212T020000Z
 DTEND:20261212T040000Z
 SUMMARY:Colorado College Tigers vs. St. Thomas (hockey)
@@ -67,7 +67,7 @@ URL:https://weekendscout.app/e/colorado-springs/cc-hockey-st-thomas-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:colorado-springs-cc-hockey-st-thomas-2026-12-11-sat-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261213T010000Z
 DTEND:20261213T030000Z
 SUMMARY:Colorado College Tigers vs. St. Thomas (hockey)
@@ -80,7 +80,7 @@ URL:https://weekendscout.app/e/colorado-springs/cc-hockey-st-thomas-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:colorado-springs-trace-bundy-acoustic-holiday-2026-12-11-fri-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261212T020000Z
 DTEND:20261212T060000Z
 SUMMARY:Trace Bundy's Acoustic Holiday Show\, with Andy McKee
@@ -94,7 +94,7 @@ URL:https://weekendscout.app/e/colorado-springs/trace-bundy-acoustic-holiday-202
 END:VEVENT
 BEGIN:VEVENT
 UID:colorado-springs-old-colorado-city-christkindlmarket-2026-12-11-fri-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261211T190000Z
 DTEND:20261212T030000Z
 SUMMARY:Old Colorado City Christkindlmarket
@@ -107,7 +107,7 @@ URL:https://weekendscout.app/e/colorado-springs/old-colorado-city-christkindlmar
 END:VEVENT
 BEGIN:VEVENT
 UID:colorado-springs-old-colorado-city-christkindlmarket-2026-12-11-sat-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261212T190000Z
 DTEND:20261213T030000Z
 SUMMARY:Old Colorado City Christkindlmarket
@@ -120,7 +120,7 @@ URL:https://weekendscout.app/e/colorado-springs/old-colorado-city-christkindlmar
 END:VEVENT
 BEGIN:VEVENT
 UID:colorado-springs-old-colorado-city-christkindlmarket-2026-12-11-sun-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261213T190000Z
 DTEND:20261214T030000Z
 SUMMARY:Old Colorado City Christkindlmarket
@@ -133,7 +133,7 @@ URL:https://weekendscout.app/e/colorado-springs/old-colorado-city-christkindlmar
 END:VEVENT
 BEGIN:VEVENT
 UID:colorado-springs-rock-ledge-ranch-holiday-evening-2026-12-12-sat-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261212T220000Z
 DTEND:20261213T030000Z
 SUMMARY:Holiday Evening at Rock Ledge Ranch
@@ -148,7 +148,7 @@ URL:https://weekendscout.app/e/colorado-springs/rock-ledge-ranch-holiday-evening
 END:VEVENT
 BEGIN:VEVENT
 UID:colorado-springs-skate-in-the-park-2026-12-11-fri-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 TRANSP:TRANSPARENT
@@ -163,7 +163,7 @@ URL:https://weekendscout.app/e/colorado-springs/skate-in-the-park-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:colorado-springs-skate-in-the-park-2026-12-11-sat-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
@@ -178,7 +178,7 @@ URL:https://weekendscout.app/e/colorado-springs/skate-in-the-park-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:colorado-springs-skate-in-the-park-2026-12-11-sun-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261213T200000Z
 DTEND:20261213T220000Z
 SUMMARY:Skate in the Park
@@ -192,7 +192,7 @@ URL:https://weekendscout.app/e/colorado-springs/skate-in-the-park-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:colorado-springs-white-christmas-fac-2026-12-11-sat-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
@@ -207,7 +207,7 @@ URL:https://weekendscout.app/e/colorado-springs/white-christmas-fac-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:colorado-springs-white-christmas-fac-2026-12-11-sun-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT
@@ -222,7 +222,7 @@ URL:https://weekendscout.app/e/colorado-springs/white-christmas-fac-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:colorado-springs-christmas-joy-2026-12-13-sun-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261213T203000Z
 DTEND:20261213T223000Z
 SUMMARY:Christmas Joy!
@@ -236,7 +236,7 @@ URL:https://weekendscout.app/e/colorado-springs/christmas-joy-2026-12-13/
 END:VEVENT
 BEGIN:VEVENT
 UID:colorado-springs-christmas-joy-2026-12-13-sun-1@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261213T233000Z
 DTEND:20261214T013000Z
 SUMMARY:Christmas Joy!
@@ -250,7 +250,7 @@ URL:https://weekendscout.app/e/colorado-springs/christmas-joy-2026-12-13/
 END:VEVENT
 BEGIN:VEVENT
 UID:colorado-springs-pioneers-museum-2026-12-11-fri-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261211T170000Z
 DTEND:20261212T000000Z
 SUMMARY:Colorado Springs Pioneers Museum
@@ -264,7 +264,7 @@ URL:https://weekendscout.app/e/colorado-springs/pioneers-museum-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:colorado-springs-pioneers-museum-2026-12-11-sat-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261212T170000Z
 DTEND:20261213T000000Z
 SUMMARY:Colorado Springs Pioneers Museum
@@ -278,7 +278,7 @@ URL:https://weekendscout.app/e/colorado-springs/pioneers-museum-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:colorado-springs-pioneers-museum-2026-12-11-sun-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261213T170000Z
 DTEND:20261214T000000Z
 SUMMARY:Colorado Springs Pioneers Museum

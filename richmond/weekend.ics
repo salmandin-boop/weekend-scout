@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:richmond-richmond-ballet-nutcracker-fri-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261212T000000Z
 DTEND:20261212T020000Z
 SUMMARY:Richmond Ballet: The Nutcracker
@@ -23,7 +23,7 @@ URL:https://weekendscout.app/e/richmond/richmond-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:richmond-richmond-ballet-nutcracker-sat-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261212T190000Z
 DTEND:20261212T210000Z
 SUMMARY:Richmond Ballet: The Nutcracker
@@ -37,7 +37,7 @@ URL:https://weekendscout.app/e/richmond/richmond-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:richmond-richmond-ballet-nutcracker-sat-1@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261213T000000Z
 DTEND:20261213T020000Z
 SUMMARY:Richmond Ballet: The Nutcracker
@@ -51,7 +51,7 @@ URL:https://weekendscout.app/e/richmond/richmond-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:richmond-richmond-ballet-nutcracker-sun-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261213T180000Z
 DTEND:20261213T200000Z
 SUMMARY:Richmond Ballet: The Nutcracker
@@ -65,7 +65,7 @@ URL:https://weekendscout.app/e/richmond/richmond-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:richmond-richmond-ballet-nutcracker-sun-1@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261213T223000Z
 DTEND:20261214T003000Z
 SUMMARY:Richmond Ballet: The Nutcracker
@@ -79,7 +79,7 @@ URL:https://weekendscout.app/e/richmond/richmond-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:richmond-kountry-wayne-funny-bone-fri-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261212T000000Z
 DTEND:20261212T020000Z
 SUMMARY:Kountry Wayne
@@ -92,7 +92,7 @@ URL:https://weekendscout.app/e/richmond/kountry-wayne-funny-bone/
 END:VEVENT
 BEGIN:VEVENT
 UID:richmond-kountry-wayne-funny-bone-fri-1@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261212T024500Z
 DTEND:20261212T044500Z
 SUMMARY:Kountry Wayne
@@ -105,7 +105,7 @@ URL:https://weekendscout.app/e/richmond/kountry-wayne-funny-bone/
 END:VEVENT
 BEGIN:VEVENT
 UID:richmond-kountry-wayne-funny-bone-sat-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261212T233000Z
 DTEND:20261213T013000Z
 SUMMARY:Kountry Wayne
@@ -118,7 +118,7 @@ URL:https://weekendscout.app/e/richmond/kountry-wayne-funny-bone/
 END:VEVENT
 BEGIN:VEVENT
 UID:richmond-kountry-wayne-funny-bone-sat-1@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261213T021500Z
 DTEND:20261213T041500Z
 SUMMARY:Kountry Wayne
@@ -131,7 +131,7 @@ URL:https://weekendscout.app/e/richmond/kountry-wayne-funny-bone/
 END:VEVENT
 BEGIN:VEVENT
 UID:richmond-kountry-wayne-funny-bone-sun-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261213T230000Z
 DTEND:20261214T010000Z
 SUMMARY:Kountry Wayne
@@ -144,7 +144,7 @@ URL:https://weekendscout.app/e/richmond/kountry-wayne-funny-bone/
 END:VEVENT
 BEGIN:VEVENT
 UID:richmond-yuletides-at-agecroft-sun-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261213T170000Z
 DTEND:20261213T220000Z
 SUMMARY:Yuletides at Agecroft: Christmas Open House
@@ -157,7 +157,7 @@ URL:https://weekendscout.app/e/richmond/yuletides-at-agecroft/
 END:VEVENT
 BEGIN:VEVENT
 UID:richmond-gardenfest-of-lights-lewis-ginter-fri-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261211T210000Z
 DTEND:20261212T030000Z
 SUMMARY:Dominion Energy GardenFest of Lights
@@ -171,7 +171,7 @@ URL:https://weekendscout.app/e/richmond/gardenfest-of-lights-lewis-ginter/
 END:VEVENT
 BEGIN:VEVENT
 UID:richmond-gardenfest-of-lights-lewis-ginter-sat-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261212T210000Z
 DTEND:20261213T030000Z
 SUMMARY:Dominion Energy GardenFest of Lights
@@ -185,7 +185,7 @@ URL:https://weekendscout.app/e/richmond/gardenfest-of-lights-lewis-ginter/
 END:VEVENT
 BEGIN:VEVENT
 UID:richmond-gardenfest-of-lights-lewis-ginter-sun-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261213T210000Z
 DTEND:20261214T030000Z
 SUMMARY:Dominion Energy GardenFest of Lights
@@ -199,7 +199,7 @@ URL:https://weekendscout.app/e/richmond/gardenfest-of-lights-lewis-ginter/
 END:VEVENT
 BEGIN:VEVENT
 UID:richmond-winterworld-carmax-park-fri-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 TRANSP:TRANSPARENT
@@ -215,7 +215,7 @@ URL:https://weekendscout.app/e/richmond/winterworld-carmax-park/
 END:VEVENT
 BEGIN:VEVENT
 UID:richmond-winterworld-carmax-park-sat-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
@@ -231,7 +231,7 @@ URL:https://weekendscout.app/e/richmond/winterworld-carmax-park/
 END:VEVENT
 BEGIN:VEVENT
 UID:richmond-winterworld-carmax-park-sun-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT
@@ -247,7 +247,7 @@ URL:https://weekendscout.app/e/richmond/winterworld-carmax-park/
 END:VEVENT
 BEGIN:VEVENT
 UID:richmond-va-rep-christmas-carol-fri-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 TRANSP:TRANSPARENT
@@ -262,7 +262,7 @@ URL:https://weekendscout.app/e/richmond/va-rep-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:richmond-va-rep-christmas-carol-sat-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
@@ -277,7 +277,7 @@ URL:https://weekendscout.app/e/richmond/va-rep-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:richmond-va-rep-christmas-carol-sun-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT
@@ -292,7 +292,7 @@ URL:https://weekendscout.app/e/richmond/va-rep-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:richmond-spiders-mbb-elon-sat-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
@@ -305,7 +305,7 @@ URL:https://weekendscout.app/e/richmond/spiders-mbb-elon/
 END:VEVENT
 BEGIN:VEVENT
 UID:richmond-vcu-womens-basketball-new-hampshire-sun-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT
@@ -318,7 +318,7 @@ URL:https://weekendscout.app/e/richmond/vcu-womens-basketball-new-hampshire/
 END:VEVENT
 BEGIN:VEVENT
 UID:richmond-light-up-the-tracks-ashland-fri-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 TRANSP:TRANSPARENT
@@ -332,7 +332,7 @@ URL:https://weekendscout.app/e/richmond/light-up-the-tracks-ashland/
 END:VEVENT
 BEGIN:VEVENT
 UID:richmond-light-up-the-tracks-ashland-sat-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
@@ -346,7 +346,7 @@ URL:https://weekendscout.app/e/richmond/light-up-the-tracks-ashland/
 END:VEVENT
 BEGIN:VEVENT
 UID:richmond-light-up-the-tracks-ashland-sun-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT
@@ -360,7 +360,7 @@ URL:https://weekendscout.app/e/richmond/light-up-the-tracks-ashland/
 END:VEVENT
 BEGIN:VEVENT
 UID:richmond-vmfa-free-general-admission-fri-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261211T150000Z
 DTEND:20261212T020000Z
 SUMMARY:Virginia Museum of Fine Arts
@@ -374,7 +374,7 @@ URL:https://weekendscout.app/e/richmond/vmfa-free-general-admission/
 END:VEVENT
 BEGIN:VEVENT
 UID:richmond-vmfa-free-general-admission-sat-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261212T150000Z
 DTEND:20261212T220000Z
 SUMMARY:Virginia Museum of Fine Arts
@@ -388,7 +388,7 @@ URL:https://weekendscout.app/e/richmond/vmfa-free-general-admission/
 END:VEVENT
 BEGIN:VEVENT
 UID:richmond-vmfa-free-general-admission-sun-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261213T150000Z
 DTEND:20261213T220000Z
 SUMMARY:Virginia Museum of Fine Arts

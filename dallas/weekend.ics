@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:dallas-holidays-with-the-dso-2026-fri-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261212T013000Z
 DTEND:20261212T033000Z
 SUMMARY:Holidays with the DSO
@@ -21,7 +21,7 @@ URL:https://weekendscout.app/e/dallas/holidays-with-the-dso-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-holidays-with-the-dso-2026-sat-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261212T200000Z
 DTEND:20261212T220000Z
 SUMMARY:Holidays with the DSO
@@ -33,7 +33,7 @@ URL:https://weekendscout.app/e/dallas/holidays-with-the-dso-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-holidays-with-the-dso-2026-sat-1@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261213T013000Z
 DTEND:20261213T033000Z
 SUMMARY:Holidays with the DSO
@@ -45,7 +45,7 @@ URL:https://weekendscout.app/e/dallas/holidays-with-the-dso-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-holidays-with-the-dso-2026-sun-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261213T200000Z
 DTEND:20261213T220000Z
 SUMMARY:Holidays with the DSO
@@ -57,7 +57,7 @@ URL:https://weekendscout.app/e/dallas/holidays-with-the-dso-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-family-holidays-dso-2026-sat-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261212T170000Z
 DTEND:20261212T190000Z
 SUMMARY:Family Holidays with the DSO
@@ -69,7 +69,7 @@ URL:https://weekendscout.app/e/dallas/family-holidays-dso-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-dtc-christmas-carol-2026-fri-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261212T013000Z
 DTEND:20261212T033000Z
 SUMMARY:A Christmas Carol
@@ -81,7 +81,7 @@ URL:https://weekendscout.app/e/dallas/dtc-christmas-carol-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-dtc-christmas-carol-2026-sat-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261212T200000Z
 DTEND:20261212T220000Z
 SUMMARY:A Christmas Carol
@@ -93,7 +93,7 @@ URL:https://weekendscout.app/e/dallas/dtc-christmas-carol-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-dtc-christmas-carol-2026-sat-1@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261213T013000Z
 DTEND:20261213T033000Z
 SUMMARY:A Christmas Carol
@@ -105,7 +105,7 @@ URL:https://weekendscout.app/e/dallas/dtc-christmas-carol-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-dtc-christmas-carol-2026-sun-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261213T200000Z
 DTEND:20261213T220000Z
 SUMMARY:A Christmas Carol
@@ -117,7 +117,7 @@ URL:https://weekendscout.app/e/dallas/dtc-christmas-carol-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-stars-blues-2026-12-12-sat-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261213T010000Z
 DTEND:20261213T030000Z
 SUMMARY:Dallas Stars vs. St. Louis Blues
@@ -129,7 +129,7 @@ URL:https://weekendscout.app/e/dallas/stars-blues-2026-12-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-trixie-katya-dallas-2026-fri-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261212T013000Z
 DTEND:20261212T033000Z
 SUMMARY:The Bald and the Beautiful LIVE: Very Bald\, Very Beautiful
@@ -141,7 +141,7 @@ URL:https://weekendscout.app/e/dallas/trixie-katya-dallas-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-nutcracker-magical-christmas-ballet-dallas-sat-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261212T210000Z
 DTEND:20261212T230000Z
 SUMMARY:NUTCRACKER! Magical Christmas Ballet
@@ -153,7 +153,7 @@ URL:https://weekendscout.app/e/dallas/nutcracker-magical-christmas-ballet-dallas
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-nutcracker-magical-christmas-ballet-dallas-sat-1@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261213T010000Z
 DTEND:20261213T030000Z
 SUMMARY:NUTCRACKER! Magical Christmas Ballet
@@ -165,7 +165,7 @@ URL:https://weekendscout.app/e/dallas/nutcracker-magical-christmas-ballet-dallas
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-arboretum-holiday-fri-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261211T150000Z
 DTEND:20261212T040000Z
 SUMMARY:Holiday at the Arboretum
@@ -178,7 +178,7 @@ URL:https://weekendscout.app/e/dallas/arboretum-holiday/
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-arboretum-holiday-sat-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261212T150000Z
 DTEND:20261213T040000Z
 SUMMARY:Holiday at the Arboretum
@@ -191,7 +191,7 @@ URL:https://weekendscout.app/e/dallas/arboretum-holiday/
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-arboretum-holiday-sun-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261213T150000Z
 DTEND:20261214T040000Z
 SUMMARY:Holiday at the Arboretum
@@ -204,7 +204,7 @@ URL:https://weekendscout.app/e/dallas/arboretum-holiday/
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-texas-christkindl-market-fri-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 TRANSP:TRANSPARENT
@@ -218,7 +218,7 @@ URL:https://weekendscout.app/e/dallas/texas-christkindl-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-texas-christkindl-market-sat-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
@@ -232,7 +232,7 @@ URL:https://weekendscout.app/e/dallas/texas-christkindl-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-texas-christkindl-market-sun-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT
@@ -246,7 +246,7 @@ URL:https://weekendscout.app/e/dallas/texas-christkindl-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-klyde-warren-night-market-2026-12-11-fri-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261211T230000Z
 DTEND:20261212T040000Z
 SUMMARY:The Night Market
@@ -259,7 +259,7 @@ URL:https://weekendscout.app/e/dallas/klyde-warren-night-market-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-klyde-warren-spark-2026-12-12-sat-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261212T160000Z
 DTEND:20261212T180000Z
 SUMMARY:SPARK! in the Park
@@ -271,7 +271,7 @@ URL:https://weekendscout.app/e/dallas/klyde-warren-spark-2026-12-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-ramazinis-circus-klyde-warren-2026-sun-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261213T180000Z
 DTEND:20261213T200000Z
 SUMMARY:The Ramazinis Circus Holiday Show

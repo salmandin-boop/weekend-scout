@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:charlotte-charlotte-ballet-nutcracker-2026-fri-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261212T003000Z
 DTEND:20261212T023000Z
 SUMMARY:Charlotte Ballet: Nutcracker
@@ -21,7 +21,7 @@ URL:https://weekendscout.app/e/charlotte/charlotte-ballet-nutcracker-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:charlotte-charlotte-ballet-nutcracker-2026-sat-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261212T190000Z
 DTEND:20261212T210000Z
 SUMMARY:Charlotte Ballet: Nutcracker
@@ -33,7 +33,7 @@ URL:https://weekendscout.app/e/charlotte/charlotte-ballet-nutcracker-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:charlotte-charlotte-ballet-nutcracker-2026-sat-1@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261213T000000Z
 DTEND:20261213T020000Z
 SUMMARY:Charlotte Ballet: Nutcracker
@@ -45,7 +45,7 @@ URL:https://weekendscout.app/e/charlotte/charlotte-ballet-nutcracker-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:charlotte-charlotte-ballet-nutcracker-2026-sun-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261213T190000Z
 DTEND:20261213T210000Z
 SUMMARY:Charlotte Ballet: Nutcracker
@@ -57,7 +57,7 @@ URL:https://weekendscout.app/e/charlotte/charlotte-ballet-nutcracker-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:charlotte-charlotte-ballet-nutcracker-2026-sun-1@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261214T000000Z
 DTEND:20261214T020000Z
 SUMMARY:Charlotte Ballet: Nutcracker
@@ -69,7 +69,7 @@ URL:https://weekendscout.app/e/charlotte/charlotte-ballet-nutcracker-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:charlotte-cso-cirque-de-noel-2026-fri-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261212T003000Z
 DTEND:20261212T023000Z
 SUMMARY:Charlotte Symphony: Cirque de Noel
@@ -81,7 +81,7 @@ URL:https://weekendscout.app/e/charlotte/cso-cirque-de-noel-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:charlotte-cso-cirque-de-noel-2026-sat-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261212T200000Z
 DTEND:20261212T220000Z
 SUMMARY:Charlotte Symphony: Cirque de Noel
@@ -93,7 +93,7 @@ URL:https://weekendscout.app/e/charlotte/cso-cirque-de-noel-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:charlotte-cso-cirque-de-noel-2026-sat-1@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261213T003000Z
 DTEND:20261213T023000Z
 SUMMARY:Charlotte Symphony: Cirque de Noel
@@ -105,7 +105,7 @@ URL:https://weekendscout.app/e/charlotte/cso-cirque-de-noel-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:charlotte-cso-cirque-de-noel-2026-sun-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261213T200000Z
 DTEND:20261213T220000Z
 SUMMARY:Charlotte Symphony: Cirque de Noel
@@ -117,7 +117,7 @@ URL:https://weekendscout.app/e/charlotte/cso-cirque-de-noel-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:charlotte-three-spirits-2026-fri-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261212T000000Z
 DTEND:20261212T020000Z
 SUMMARY:The Three Spirits
@@ -129,7 +129,7 @@ URL:https://weekendscout.app/e/charlotte/three-spirits-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:charlotte-three-spirits-2026-sat-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261212T200000Z
 DTEND:20261212T220000Z
 SUMMARY:The Three Spirits
@@ -141,7 +141,7 @@ URL:https://weekendscout.app/e/charlotte/three-spirits-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:charlotte-three-spirits-2026-sat-1@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261213T000000Z
 DTEND:20261213T020000Z
 SUMMARY:The Three Spirits
@@ -153,7 +153,7 @@ URL:https://weekendscout.app/e/charlotte/three-spirits-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:charlotte-three-spirits-2026-sun-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261213T180000Z
 DTEND:20261213T200000Z
 SUMMARY:The Three Spirits
@@ -165,7 +165,7 @@ URL:https://weekendscout.app/e/charlotte/three-spirits-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:charlotte-three-spirits-2026-sun-1@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261213T220000Z
 DTEND:20261214T000000Z
 SUMMARY:The Three Spirits
@@ -177,7 +177,7 @@ URL:https://weekendscout.app/e/charlotte/three-spirits-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:charlotte-tso-charlotte-2026-sat-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261212T200000Z
 DTEND:20261212T220000Z
 SUMMARY:Trans-Siberian Orchestra: The Ghosts of Christmas Eve
@@ -189,7 +189,7 @@ URL:https://weekendscout.app/e/charlotte/tso-charlotte-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:charlotte-tso-charlotte-2026-sat-1@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261213T003000Z
 DTEND:20261213T023000Z
 SUMMARY:Trans-Siberian Orchestra: The Ghosts of Christmas Eve
@@ -201,7 +201,7 @@ URL:https://weekendscout.app/e/charlotte/tso-charlotte-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:charlotte-panthers-saints-2026-12-13-sun-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261213T180000Z
 DTEND:20261213T200000Z
 SUMMARY:Carolina Panthers vs. New Orleans Saints
@@ -213,7 +213,7 @@ URL:https://weekendscout.app/e/charlotte/panthers-saints-2026-12-13/
 END:VEVENT
 BEGIN:VEVENT
 UID:charlotte-christmas-town-usa-2026-fri-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261211T223000Z
 DTEND:20261212T030000Z
 SUMMARY:Christmas Town USA
@@ -226,7 +226,7 @@ URL:https://weekendscout.app/e/charlotte/christmas-town-usa-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:charlotte-christmas-town-usa-2026-sat-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261212T223000Z
 DTEND:20261213T030000Z
 SUMMARY:Christmas Town USA
@@ -239,7 +239,7 @@ URL:https://weekendscout.app/e/charlotte/christmas-town-usa-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:charlotte-christmas-town-usa-2026-sun-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261213T223000Z
 DTEND:20261214T030000Z
 SUMMARY:Christmas Town USA
@@ -252,7 +252,7 @@ URL:https://weekendscout.app/e/charlotte/christmas-town-usa-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:charlotte-speedway-christmas-2026-fri-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261211T230000Z
 DTEND:20261212T030000Z
 SUMMARY:Speedway Christmas
@@ -265,7 +265,7 @@ URL:https://weekendscout.app/e/charlotte/speedway-christmas-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:charlotte-speedway-christmas-2026-sat-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261212T230000Z
 DTEND:20261213T030000Z
 SUMMARY:Speedway Christmas
@@ -278,7 +278,7 @@ URL:https://weekendscout.app/e/charlotte/speedway-christmas-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:charlotte-speedway-christmas-2026-sun-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261213T230000Z
 DTEND:20261214T030000Z
 SUMMARY:Speedway Christmas
@@ -291,7 +291,7 @@ URL:https://weekendscout.app/e/charlotte/speedway-christmas-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:charlotte-omb-christmas-market-2026-fri-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261211T170000Z
 DTEND:20261212T020000Z
 SUMMARY:OMB Christmas Market
@@ -304,7 +304,7 @@ URL:https://weekendscout.app/e/charlotte/omb-christmas-market-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:charlotte-omb-christmas-market-2026-sat-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261212T170000Z
 DTEND:20261213T020000Z
 SUMMARY:OMB Christmas Market
@@ -317,7 +317,7 @@ URL:https://weekendscout.app/e/charlotte/omb-christmas-market-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:charlotte-omb-christmas-market-2026-sun-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261213T170000Z
 DTEND:20261214T000000Z
 SUMMARY:OMB Christmas Market

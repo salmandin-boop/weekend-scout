@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:rochester-its-a-wonderful-life-rpo-2026-fri-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261212T003000Z
 DTEND:20261212T030000Z
 SUMMARY:It's A Wonderful Life in Concert
@@ -23,7 +23,7 @@ URL:https://weekendscout.app/e/rochester/its-a-wonderful-life-rpo-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:rochester-let-it-snow-geva-2026-fri-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261212T000000Z
 DTEND:20261212T020000Z
 SUMMARY:Let It Snow: A Holiday Cabaret
@@ -36,7 +36,7 @@ URL:https://weekendscout.app/e/rochester/let-it-snow-geva-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:rochester-let-it-snow-geva-2026-sat-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261212T183000Z
 DTEND:20261212T203000Z
 SUMMARY:Let It Snow: A Holiday Cabaret
@@ -49,7 +49,7 @@ URL:https://weekendscout.app/e/rochester/let-it-snow-geva-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:rochester-let-it-snow-geva-2026-sat-1@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261213T000000Z
 DTEND:20261213T020000Z
 SUMMARY:Let It Snow: A Holiday Cabaret
@@ -62,7 +62,7 @@ URL:https://weekendscout.app/e/rochester/let-it-snow-geva-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:rochester-let-it-snow-geva-2026-sun-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261213T163000Z
 DTEND:20261213T183000Z
 SUMMARY:Let It Snow: A Holiday Cabaret
@@ -75,7 +75,7 @@ URL:https://weekendscout.app/e/rochester/let-it-snow-geva-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:rochester-geva-christmas-carol-2026-fri-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261212T003000Z
 DTEND:20261212T023000Z
 SUMMARY:A Christmas Carol
@@ -87,7 +87,7 @@ URL:https://weekendscout.app/e/rochester/geva-christmas-carol-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:rochester-geva-christmas-carol-2026-sat-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261212T190000Z
 DTEND:20261212T210000Z
 SUMMARY:A Christmas Carol
@@ -99,7 +99,7 @@ URL:https://weekendscout.app/e/rochester/geva-christmas-carol-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:rochester-geva-christmas-carol-2026-sat-1@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261213T003000Z
 DTEND:20261213T023000Z
 SUMMARY:A Christmas Carol
@@ -111,7 +111,7 @@ URL:https://weekendscout.app/e/rochester/geva-christmas-carol-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:rochester-geva-christmas-carol-2026-sun-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261213T170000Z
 DTEND:20261213T190000Z
 SUMMARY:A Christmas Carol
@@ -123,7 +123,7 @@ URL:https://weekendscout.app/e/rochester/geva-christmas-carol-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:rochester-geva-christmas-carol-2026-sun-1@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261213T220000Z
 DTEND:20261214T000000Z
 SUMMARY:A Christmas Carol
@@ -135,7 +135,7 @@ URL:https://weekendscout.app/e/rochester/geva-christmas-carol-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:rochester-roc-holiday-village-2026-fri-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261211T210000Z
 DTEND:20261212T040000Z
 SUMMARY:ROC Holiday Village
@@ -148,7 +148,7 @@ URL:https://weekendscout.app/e/rochester/roc-holiday-village-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:rochester-roc-holiday-village-2026-sat-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261212T160000Z
 DTEND:20261213T040000Z
 SUMMARY:ROC Holiday Village
@@ -161,7 +161,7 @@ URL:https://weekendscout.app/e/rochester/roc-holiday-village-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:rochester-roc-holiday-village-2026-sun-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261213T160000Z
 DTEND:20261213T230000Z
 SUMMARY:ROC Holiday Village
@@ -174,7 +174,7 @@ URL:https://weekendscout.app/e/rochester/roc-holiday-village-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:rochester-mag-holiday-sip-shop-2026-fri-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261211T220000Z
 DTEND:20261212T010000Z
 SUMMARY:Holiday Sip & Shop at MAG
@@ -187,7 +187,7 @@ URL:https://weekendscout.app/e/rochester/mag-holiday-sip-shop-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:rochester-stars-with-santa-rmsc-2026-sat-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261212T140000Z
 DTEND:20261212T160000Z
 SUMMARY:Stars with Santa & Holiday Laser
@@ -200,7 +200,7 @@ URL:https://weekendscout.app/e/rochester/stars-with-santa-rmsc-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:rochester-stars-with-santa-rmsc-2026-sat-1@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261212T144000Z
 DTEND:20261212T164000Z
 SUMMARY:Stars with Santa & Holiday Laser
@@ -213,7 +213,7 @@ URL:https://weekendscout.app/e/rochester/stars-with-santa-rmsc-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:rochester-stars-with-santa-rmsc-2026-sat-2@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261212T151500Z
 DTEND:20261212T171500Z
 SUMMARY:Stars with Santa & Holiday Laser
@@ -226,7 +226,7 @@ URL:https://weekendscout.app/e/rochester/stars-with-santa-rmsc-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:rochester-stars-with-santa-rmsc-2026-sun-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261213T170000Z
 DTEND:20261213T190000Z
 SUMMARY:Stars with Santa & Holiday Laser
@@ -239,7 +239,7 @@ URL:https://weekendscout.app/e/rochester/stars-with-santa-rmsc-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:rochester-lost-weekend-laser-rmsc-2026-fri-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261211T201500Z
 DTEND:20261211T221500Z
 SUMMARY:Lost Weekend Planetarium Experience
@@ -251,7 +251,7 @@ URL:https://weekendscout.app/e/rochester/lost-weekend-laser-rmsc-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:rochester-lost-weekend-laser-rmsc-2026-sat-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261213T010000Z
 DTEND:20261213T030000Z
 SUMMARY:Lost Weekend Planetarium Experience
@@ -263,7 +263,7 @@ URL:https://weekendscout.app/e/rochester/lost-weekend-laser-rmsc-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:rochester-lost-weekend-laser-rmsc-2026-sat-1@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261213T021500Z
 DTEND:20261213T041500Z
 SUMMARY:Lost Weekend Planetarium Experience
@@ -275,7 +275,7 @@ URL:https://weekendscout.app/e/rochester/lost-weekend-laser-rmsc-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:rochester-lost-weekend-laser-rmsc-2026-sun-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261213T191500Z
 DTEND:20261213T211500Z
 SUMMARY:Lost Weekend Planetarium Experience
@@ -287,7 +287,7 @@ URL:https://weekendscout.app/e/rochester/lost-weekend-laser-rmsc-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:rochester-lost-weekend-laser-rmsc-2026-sun-1@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261213T211500Z
 DTEND:20261213T231500Z
 SUMMARY:Lost Weekend Planetarium Experience
@@ -299,7 +299,7 @@ URL:https://weekendscout.app/e/rochester/lost-weekend-laser-rmsc-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:rochester-public-market-saturday-2026-12-12-sat-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261212T110000Z
 DTEND:20261212T200000Z
 SUMMARY:Saturday at the Public Market
@@ -311,7 +311,7 @@ URL:https://weekendscout.app/e/rochester/public-market-saturday-2026-12-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:rochester-rpo-naz-andreas-mozart-2026-sun-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261213T190000Z
 DTEND:20261213T203000Z
 SUMMARY:Sunday Matinees at NAZ: Andreas & Mozart
@@ -325,7 +325,7 @@ URL:https://weekendscout.app/e/rochester/rpo-naz-andreas-mozart-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:rochester-rit-hockey-niagara-2026-12-12-sat-0@weekendscout.app
-DTSTAMP:20261208T060909Z
+DTSTAMP:20261208T234522Z
 DTSTART:20261212T220500Z
 DTEND:20261213T000500Z
 SUMMARY:RIT Tigers vs. Niagara (Men's Hockey)
