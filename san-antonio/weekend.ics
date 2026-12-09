@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:san-antonio-spurs-vs-clippers-dec-13-sun-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261214T000000Z
 DTEND:20261214T020000Z
 SUMMARY:Spurs vs. LA Clippers
@@ -22,7 +22,7 @@ URL:https://weekendscout.app/e/san-antonio/spurs-vs-clippers-dec-13/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-antonio-river-walk-holiday-lights-fri-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 TRANSP:TRANSPARENT
@@ -37,7 +37,7 @@ URL:https://weekendscout.app/e/san-antonio/river-walk-holiday-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-antonio-river-walk-holiday-lights-sat-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
@@ -52,7 +52,7 @@ URL:https://weekendscout.app/e/san-antonio/river-walk-holiday-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-antonio-river-walk-holiday-lights-sun-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT
@@ -67,7 +67,7 @@ URL:https://weekendscout.app/e/san-antonio/river-walk-holiday-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-antonio-san-antonio-zoo-lights-fri-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 TRANSP:TRANSPARENT
@@ -81,7 +81,7 @@ URL:https://weekendscout.app/e/san-antonio/san-antonio-zoo-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-antonio-san-antonio-zoo-lights-sat-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
@@ -95,7 +95,7 @@ URL:https://weekendscout.app/e/san-antonio/san-antonio-zoo-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-antonio-san-antonio-zoo-lights-sun-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT
@@ -109,7 +109,7 @@ URL:https://weekendscout.app/e/san-antonio/san-antonio-zoo-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-antonio-illuminate-family-night-fri-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261212T000000Z
 DTEND:20261212T020000Z
 SUMMARY:Family Night at Illuminate
@@ -123,7 +123,7 @@ URL:https://weekendscout.app/e/san-antonio/illuminate-family-night/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-antonio-hayes-carll-stable-hall-sat-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
@@ -136,7 +136,7 @@ URL:https://weekendscout.app/e/san-antonio/hayes-carll-stable-hall/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-antonio-the-swingles-stable-hall-sun-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT
@@ -149,7 +149,7 @@ URL:https://weekendscout.app/e/san-antonio/the-swingles-stable-hall/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-antonio-pearl-weekend-market-sat-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
@@ -162,7 +162,7 @@ URL:https://weekendscout.app/e/san-antonio/pearl-weekend-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-antonio-pearl-weekend-market-sun-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT
@@ -172,5 +172,61 @@ DESCRIPTION:Pearl's weekend market has local farmers and ranchers on Satur
  day and local artisans on Sunday\, rain or shine. Free entry. Details: htt
  ps://weekendscout.app/e/san-antonio/pearl-weekend-market/
 URL:https://weekendscout.app/e/san-antonio/pearl-weekend-market/
+END:VEVENT
+BEGIN:VEVENT
+UID:san-antonio-ballet-san-antonio-nutcracker-fri-0@weekendscout.app
+DTSTAMP:20261209T000143Z
+DTSTART:20261212T013000Z
+DTEND:20261212T033000Z
+SUMMARY:Ballet San Antonio: The Nutcracker
+LOCATION:H-E-B Performance Hall\, Tobin Center for the Performing Arts\, 1
+ 00 Auditorium Circle\, San Antonio\, TX 78205
+DESCRIPTION:Ballet San Antonio's Nutcracker\, with live orchestra and loca
+ l young dancers\, plays its final weekend at the Tobin Center. Tickets. De
+ tails: https://weekendscout.app/e/san-antonio/ballet-san-antonio-nutcracke
+ r/
+URL:https://weekendscout.app/e/san-antonio/ballet-san-antonio-nutcracker/
+END:VEVENT
+BEGIN:VEVENT
+UID:san-antonio-ballet-san-antonio-nutcracker-sat-0@weekendscout.app
+DTSTAMP:20261209T000143Z
+DTSTART:20261212T200000Z
+DTEND:20261212T220000Z
+SUMMARY:Ballet San Antonio: The Nutcracker
+LOCATION:H-E-B Performance Hall\, Tobin Center for the Performing Arts\, 1
+ 00 Auditorium Circle\, San Antonio\, TX 78205
+DESCRIPTION:Ballet San Antonio's Nutcracker\, with live orchestra and loca
+ l young dancers\, plays its final weekend at the Tobin Center. Tickets. De
+ tails: https://weekendscout.app/e/san-antonio/ballet-san-antonio-nutcracke
+ r/
+URL:https://weekendscout.app/e/san-antonio/ballet-san-antonio-nutcracker/
+END:VEVENT
+BEGIN:VEVENT
+UID:san-antonio-ballet-san-antonio-nutcracker-sat-1@weekendscout.app
+DTSTAMP:20261209T000143Z
+DTSTART:20261213T013000Z
+DTEND:20261213T033000Z
+SUMMARY:Ballet San Antonio: The Nutcracker
+LOCATION:H-E-B Performance Hall\, Tobin Center for the Performing Arts\, 1
+ 00 Auditorium Circle\, San Antonio\, TX 78205
+DESCRIPTION:Ballet San Antonio's Nutcracker\, with live orchestra and loca
+ l young dancers\, plays its final weekend at the Tobin Center. Tickets. De
+ tails: https://weekendscout.app/e/san-antonio/ballet-san-antonio-nutcracke
+ r/
+URL:https://weekendscout.app/e/san-antonio/ballet-san-antonio-nutcracker/
+END:VEVENT
+BEGIN:VEVENT
+UID:san-antonio-ballet-san-antonio-nutcracker-sun-0@weekendscout.app
+DTSTAMP:20261209T000143Z
+DTSTART:20261213T200000Z
+DTEND:20261213T220000Z
+SUMMARY:Ballet San Antonio: The Nutcracker
+LOCATION:H-E-B Performance Hall\, Tobin Center for the Performing Arts\, 1
+ 00 Auditorium Circle\, San Antonio\, TX 78205
+DESCRIPTION:Ballet San Antonio's Nutcracker\, with live orchestra and loca
+ l young dancers\, plays its final weekend at the Tobin Center. Tickets. De
+ tails: https://weekendscout.app/e/san-antonio/ballet-san-antonio-nutcracke
+ r/
+URL:https://weekendscout.app/e/san-antonio/ballet-san-antonio-nutcracker/
 END:VEVENT
 END:VCALENDAR

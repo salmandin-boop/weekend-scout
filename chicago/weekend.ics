@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:chicago-christkindlmarket-daley-plaza-fri-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261211T170000Z
 DTEND:20261211T190000Z
 SUMMARY:Christkindlmarket Chicago
@@ -22,7 +22,7 @@ URL:https://weekendscout.app/e/chicago/christkindlmarket-daley-plaza/
 END:VEVENT
 BEGIN:VEVENT
 UID:chicago-christkindlmarket-daley-plaza-sat-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261212T170000Z
 DTEND:20261212T190000Z
 SUMMARY:Christkindlmarket Chicago
@@ -35,7 +35,7 @@ URL:https://weekendscout.app/e/chicago/christkindlmarket-daley-plaza/
 END:VEVENT
 BEGIN:VEVENT
 UID:chicago-christkindlmarket-daley-plaza-sun-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261213T170000Z
 DTEND:20261213T190000Z
 SUMMARY:Christkindlmarket Chicago
@@ -48,7 +48,7 @@ URL:https://weekendscout.app/e/chicago/christkindlmarket-daley-plaza/
 END:VEVENT
 BEGIN:VEVENT
 UID:chicago-zoolights-lincoln-park-zoo-fri-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261211T223000Z
 DTEND:20261212T030000Z
 SUMMARY:ZooLights at Lincoln Park Zoo
@@ -61,7 +61,7 @@ URL:https://weekendscout.app/e/chicago/zoolights-lincoln-park-zoo/
 END:VEVENT
 BEGIN:VEVENT
 UID:chicago-zoolights-lincoln-park-zoo-sat-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261212T223000Z
 DTEND:20261213T030000Z
 SUMMARY:ZooLights at Lincoln Park Zoo
@@ -74,7 +74,7 @@ URL:https://weekendscout.app/e/chicago/zoolights-lincoln-park-zoo/
 END:VEVENT
 BEGIN:VEVENT
 UID:chicago-zoolights-lincoln-park-zoo-sun-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261213T223000Z
 DTEND:20261214T030000Z
 SUMMARY:ZooLights at Lincoln Park Zoo
@@ -87,7 +87,7 @@ URL:https://weekendscout.app/e/chicago/zoolights-lincoln-park-zoo/
 END:VEVENT
 BEGIN:VEVENT
 UID:chicago-joffrey-nutcracker-2026-fri-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261212T010000Z
 DTEND:20261212T030000Z
 SUMMARY:The Joffrey Ballet: The Nutcracker
@@ -99,7 +99,7 @@ URL:https://weekendscout.app/e/chicago/joffrey-nutcracker-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:chicago-joffrey-nutcracker-2026-sat-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261212T200000Z
 DTEND:20261212T220000Z
 SUMMARY:The Joffrey Ballet: The Nutcracker
@@ -111,7 +111,7 @@ URL:https://weekendscout.app/e/chicago/joffrey-nutcracker-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:chicago-joffrey-nutcracker-2026-sun-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261213T190000Z
 DTEND:20261213T210000Z
 SUMMARY:The Joffrey Ballet: The Nutcracker
@@ -123,7 +123,7 @@ URL:https://weekendscout.app/e/chicago/joffrey-nutcracker-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:chicago-blackhawks-vs-mammoth-dec12-sat-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
@@ -136,7 +136,7 @@ URL:https://weekendscout.app/e/chicago/blackhawks-vs-mammoth-dec12/
 END:VEVENT
 BEGIN:VEVENT
 UID:chicago-bulls-vs-rockets-dec13-sun-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261213T230000Z
 DTEND:20261214T010000Z
 SUMMARY:Bulls vs. Houston Rockets
@@ -148,7 +148,7 @@ URL:https://weekendscout.app/e/chicago/bulls-vs-rockets-dec13/
 END:VEVENT
 BEGIN:VEVENT
 UID:chicago-second-city-not-today-santa-sun-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261213T213000Z
 DTEND:20261213T233000Z
 SUMMARY:The Second City's Not Today\, Santa
@@ -161,7 +161,7 @@ URL:https://weekendscout.app/e/chicago/second-city-not-today-santa/
 END:VEVENT
 BEGIN:VEVENT
 UID:chicago-second-city-not-today-santa-sun-1@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261214T020000Z
 DTEND:20261214T040000Z
 SUMMARY:The Second City's Not Today\, Santa
@@ -174,7 +174,7 @@ URL:https://weekendscout.app/e/chicago/second-city-not-today-santa/
 END:VEVENT
 BEGIN:VEVENT
 UID:chicago-straight-no-chaser-chicago-theatre-sat-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261212T210000Z
 DTEND:20261212T230000Z
 SUMMARY:Straight No Chaser: Making Spirits Bright Tour
@@ -186,7 +186,7 @@ URL:https://weekendscout.app/e/chicago/straight-no-chaser-chicago-theatre/
 END:VEVENT
 BEGIN:VEVENT
 UID:chicago-brett-eldredge-glow-chicago-theatre-fri-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261212T020000Z
 DTEND:20261212T040000Z
 SUMMARY:Brett Eldredge: Glow 10 Year Anniversary Tour
@@ -198,7 +198,7 @@ URL:https://weekendscout.app/e/chicago/brett-eldredge-glow-chicago-theatre/
 END:VEVENT
 BEGIN:VEVENT
 UID:chicago-charlie-brown-christmas-auditorium-sat-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261212T190000Z
 DTEND:20261212T210000Z
 SUMMARY:A Charlie Brown Christmas: Live at The Auditorium
@@ -211,7 +211,7 @@ URL:https://weekendscout.app/e/chicago/charlie-brown-christmas-auditorium/
 END:VEVENT
 BEGIN:VEVENT
 UID:chicago-lincoln-park-conservatory-frosty-and-bright-fri-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261211T160000Z
 DTEND:20261211T223000Z
 SUMMARY:Frosty and Bright Winter Flower Show
@@ -225,7 +225,7 @@ URL:https://weekendscout.app/e/chicago/lincoln-park-conservatory-frosty-and-brig
 END:VEVENT
 BEGIN:VEVENT
 UID:chicago-lincoln-park-conservatory-frosty-and-bright-sat-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261212T160000Z
 DTEND:20261212T223000Z
 SUMMARY:Frosty and Bright Winter Flower Show
@@ -239,7 +239,7 @@ URL:https://weekendscout.app/e/chicago/lincoln-park-conservatory-frosty-and-brig
 END:VEVENT
 BEGIN:VEVENT
 UID:chicago-lincoln-park-conservatory-frosty-and-bright-sun-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261213T160000Z
 DTEND:20261213T223000Z
 SUMMARY:Frosty and Bright Winter Flower Show
@@ -253,7 +253,7 @@ URL:https://weekendscout.app/e/chicago/lincoln-park-conservatory-frosty-and-brig
 END:VEVENT
 BEGIN:VEVENT
 UID:chicago-navy-pier-winter-wonderfest-fri-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261211T160000Z
 DTEND:20261211T180000Z
 SUMMARY:Wintrust Winter WonderFest
@@ -266,7 +266,7 @@ URL:https://weekendscout.app/e/chicago/navy-pier-winter-wonderfest/
 END:VEVENT
 BEGIN:VEVENT
 UID:chicago-navy-pier-winter-wonderfest-sat-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261212T160000Z
 DTEND:20261212T180000Z
 SUMMARY:Wintrust Winter WonderFest
@@ -279,7 +279,7 @@ URL:https://weekendscout.app/e/chicago/navy-pier-winter-wonderfest/
 END:VEVENT
 BEGIN:VEVENT
 UID:chicago-navy-pier-winter-wonderfest-sun-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261213T160000Z
 DTEND:20261213T180000Z
 SUMMARY:Wintrust Winter WonderFest

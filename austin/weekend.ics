@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:austin-ballet-austin-nutcracker-2026-fri-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261212T013000Z
 DTEND:20261212T033000Z
 SUMMARY:The Nutcracker
@@ -22,7 +22,7 @@ URL:https://weekendscout.app/e/austin/ballet-austin-nutcracker-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:austin-ballet-austin-nutcracker-2026-sat-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261212T200000Z
 DTEND:20261212T220000Z
 SUMMARY:The Nutcracker
@@ -35,7 +35,7 @@ URL:https://weekendscout.app/e/austin/ballet-austin-nutcracker-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:austin-ballet-austin-nutcracker-2026-sat-1@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261213T013000Z
 DTEND:20261213T033000Z
 SUMMARY:The Nutcracker
@@ -48,7 +48,7 @@ URL:https://weekendscout.app/e/austin/ballet-austin-nutcracker-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:austin-ballet-austin-nutcracker-2026-sun-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261213T200000Z
 DTEND:20261213T220000Z
 SUMMARY:The Nutcracker
@@ -61,7 +61,7 @@ URL:https://weekendscout.app/e/austin/ballet-austin-nutcracker-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:austin-trail-of-lights-2026-fri-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261212T000000Z
 DTEND:20261212T040000Z
 SUMMARY:Austin Trail of Lights
@@ -74,7 +74,7 @@ URL:https://weekendscout.app/e/austin/trail-of-lights-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:austin-trail-of-lights-2026-sat-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261213T000000Z
 DTEND:20261213T040000Z
 SUMMARY:Austin Trail of Lights
@@ -87,7 +87,7 @@ URL:https://weekendscout.app/e/austin/trail-of-lights-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:austin-trail-of-lights-2026-sun-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261214T000000Z
 DTEND:20261214T040000Z
 SUMMARY:Austin Trail of Lights
@@ -100,7 +100,7 @@ URL:https://weekendscout.app/e/austin/trail-of-lights-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:austin-armadillo-christmas-bazaar-2026-sat-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261212T170000Z
 DTEND:20261213T033000Z
 SUMMARY:Armadillo Christmas Bazaar
@@ -113,7 +113,7 @@ URL:https://weekendscout.app/e/austin/armadillo-christmas-bazaar-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:austin-armadillo-christmas-bazaar-2026-sun-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261213T170000Z
 DTEND:20261214T020000Z
 SUMMARY:Armadillo Christmas Bazaar
@@ -126,7 +126,7 @@ URL:https://weekendscout.app/e/austin/armadillo-christmas-bazaar-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:austin-zach-holiday-market-2026-sat-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261212T210000Z
 DTEND:20261213T010000Z
 SUMMARY:Holiday Market at ZACH
@@ -139,7 +139,7 @@ URL:https://weekendscout.app/e/austin/zach-holiday-market-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:austin-texas-stars-grand-rapids-fri-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261212T010000Z
 DTEND:20261212T030000Z
 SUMMARY:Texas Stars vs. Grand Rapids Griffins
@@ -152,7 +152,7 @@ URL:https://weekendscout.app/e/austin/texas-stars-grand-rapids/
 END:VEVENT
 BEGIN:VEVENT
 UID:austin-texas-stars-grand-rapids-sat-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261213T010000Z
 DTEND:20261213T030000Z
 SUMMARY:Texas Stars vs. Grand Rapids Griffins
@@ -165,7 +165,7 @@ URL:https://weekendscout.app/e/austin/texas-stars-grand-rapids/
 END:VEVENT
 BEGIN:VEVENT
 UID:austin-molly-tuttle-marty-stuart-sun-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261214T020000Z
 DTEND:20261214T040000Z
 SUMMARY:Molly Tuttle x Marty Stuart: Guitars on Fire
@@ -178,7 +178,7 @@ URL:https://weekendscout.app/e/austin/molly-tuttle-marty-stuart/
 END:VEVENT
 BEGIN:VEVENT
 UID:austin-graham-reynolds-ruins-holidays-2026-fri-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261212T020000Z
 DTEND:20261212T040000Z
 SUMMARY:Graham Reynolds Ruins the Holidays
@@ -191,7 +191,7 @@ URL:https://weekendscout.app/e/austin/graham-reynolds-ruins-holidays-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:austin-graham-reynolds-ruins-holidays-2026-sat-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261213T020000Z
 DTEND:20261213T040000Z
 SUMMARY:Graham Reynolds Ruins the Holidays
@@ -204,7 +204,7 @@ URL:https://weekendscout.app/e/austin/graham-reynolds-ruins-holidays-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:austin-esthers-follies-fri-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261212T010000Z
 DTEND:20261212T023000Z
 SUMMARY:Esther's Follies
@@ -216,7 +216,7 @@ URL:https://weekendscout.app/e/austin/esthers-follies/
 END:VEVENT
 BEGIN:VEVENT
 UID:austin-esthers-follies-fri-1@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261212T030000Z
 DTEND:20261212T043000Z
 SUMMARY:Esther's Follies
@@ -228,7 +228,7 @@ URL:https://weekendscout.app/e/austin/esthers-follies/
 END:VEVENT
 BEGIN:VEVENT
 UID:austin-esthers-follies-sat-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261213T010000Z
 DTEND:20261213T023000Z
 SUMMARY:Esther's Follies
@@ -240,7 +240,7 @@ URL:https://weekendscout.app/e/austin/esthers-follies/
 END:VEVENT
 BEGIN:VEVENT
 UID:austin-esthers-follies-sat-1@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261213T030000Z
 DTEND:20261213T043000Z
 SUMMARY:Esther's Follies
@@ -252,7 +252,7 @@ URL:https://weekendscout.app/e/austin/esthers-follies/
 END:VEVENT
 BEGIN:VEVENT
 UID:austin-cap-city-lizabanks-fri-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261212T013000Z
 DTEND:20261212T033000Z
 SUMMARY:LizaBanks at Cap City Comedy Club
@@ -265,7 +265,7 @@ URL:https://weekendscout.app/e/austin/cap-city-lizabanks/
 END:VEVENT
 BEGIN:VEVENT
 UID:austin-cap-city-lizabanks-fri-1@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261212T034500Z
 DTEND:20261212T054500Z
 SUMMARY:LizaBanks at Cap City Comedy Club
@@ -278,7 +278,7 @@ URL:https://weekendscout.app/e/austin/cap-city-lizabanks/
 END:VEVENT
 BEGIN:VEVENT
 UID:austin-cap-city-lizabanks-sat-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261213T010000Z
 DTEND:20261213T030000Z
 SUMMARY:LizaBanks at Cap City Comedy Club
@@ -291,7 +291,7 @@ URL:https://weekendscout.app/e/austin/cap-city-lizabanks/
 END:VEVENT
 BEGIN:VEVENT
 UID:austin-cap-city-lizabanks-sat-1@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261213T031500Z
 DTEND:20261213T051500Z
 SUMMARY:LizaBanks at Cap City Comedy Club
@@ -304,7 +304,7 @@ URL:https://weekendscout.app/e/austin/cap-city-lizabanks/
 END:VEVENT
 BEGIN:VEVENT
 UID:austin-cap-city-lizabanks-sun-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261214T013000Z
 DTEND:20261214T033000Z
 SUMMARY:LizaBanks at Cap City Comedy Club
@@ -317,7 +317,7 @@ URL:https://weekendscout.app/e/austin/cap-city-lizabanks/
 END:VEVENT
 BEGIN:VEVENT
 UID:austin-mozarts-festival-of-lights-fri-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261212T000000Z
 DTEND:20261212T020000Z
 SUMMARY:Mozart's Festival of Lights
@@ -331,7 +331,7 @@ URL:https://weekendscout.app/e/austin/mozarts-festival-of-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:austin-mozarts-festival-of-lights-sat-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261213T000000Z
 DTEND:20261213T020000Z
 SUMMARY:Mozart's Festival of Lights
@@ -345,7 +345,7 @@ URL:https://weekendscout.app/e/austin/mozarts-festival-of-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:austin-mozarts-festival-of-lights-sun-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261214T000000Z
 DTEND:20261214T020000Z
 SUMMARY:Mozart's Festival of Lights

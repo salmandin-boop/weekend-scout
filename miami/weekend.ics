@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:miami-heat-knicks-2026-12-12-sat-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261213T013000Z
 DTEND:20261213T033000Z
 SUMMARY:Miami Heat vs. New York Knicks
@@ -21,7 +21,7 @@ URL:https://weekendscout.app/e/miami/heat-knicks-2026-12-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:miami-dolphins-bears-2026-12-13-sun-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261213T180000Z
 DTEND:20261213T200000Z
 SUMMARY:Miami Dolphins vs. Chicago Bears
@@ -33,7 +33,7 @@ URL:https://weekendscout.app/e/miami/dolphins-bears-2026-12-13/
 END:VEVENT
 BEGIN:VEVENT
 UID:miami-miami-city-ballet-nutcracker-2026-fri-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261212T000000Z
 DTEND:20261212T020000Z
 SUMMARY:George Balanchine's The Nutcracker (Miami City Ballet)
@@ -46,7 +46,7 @@ URL:https://weekendscout.app/e/miami/miami-city-ballet-nutcracker-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:miami-godfrey-miami-improv-fri-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261212T003000Z
 DTEND:20261212T023000Z
 SUMMARY:Godfrey
@@ -58,7 +58,7 @@ URL:https://weekendscout.app/e/miami/godfrey-miami-improv/
 END:VEVENT
 BEGIN:VEVENT
 UID:miami-godfrey-miami-improv-fri-1@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261212T030000Z
 DTEND:20261212T050000Z
 SUMMARY:Godfrey
@@ -70,7 +70,7 @@ URL:https://weekendscout.app/e/miami/godfrey-miami-improv/
 END:VEVENT
 BEGIN:VEVENT
 UID:miami-godfrey-miami-improv-sat-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261213T000000Z
 DTEND:20261213T020000Z
 SUMMARY:Godfrey
@@ -82,7 +82,7 @@ URL:https://weekendscout.app/e/miami/godfrey-miami-improv/
 END:VEVENT
 BEGIN:VEVENT
 UID:miami-godfrey-miami-improv-sat-1@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261213T023000Z
 DTEND:20261213T043000Z
 SUMMARY:Godfrey
@@ -94,7 +94,7 @@ URL:https://weekendscout.app/e/miami/godfrey-miami-improv/
 END:VEVENT
 BEGIN:VEVENT
 UID:miami-godfrey-miami-improv-sun-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261214T000000Z
 DTEND:20261214T020000Z
 SUMMARY:Godfrey
@@ -106,7 +106,7 @@ URL:https://weekendscout.app/e/miami/godfrey-miami-improv/
 END:VEVENT
 BEGIN:VEVENT
 UID:miami-nws-deneve-brahms-3-sat-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261213T003000Z
 DTEND:20261213T023000Z
 SUMMARY:Denève: Brahms 3 (New World Symphony)
@@ -118,7 +118,7 @@ URL:https://weekendscout.app/e/miami/nws-deneve-brahms-3/
 END:VEVENT
 BEGIN:VEVENT
 UID:miami-nws-deneve-brahms-3-sun-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261213T190000Z
 DTEND:20261213T210000Z
 SUMMARY:Denève: Brahms 3 (New World Symphony)
@@ -130,7 +130,7 @@ URL:https://weekendscout.app/e/miami/nws-deneve-brahms-3/
 END:VEVENT
 BEGIN:VEVENT
 UID:miami-nws-wallcast-deneve-brahms-3-sat-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261213T003000Z
 DTEND:20261213T023000Z
 SUMMARY:WALLCAST Concert: Denève Brahms 3
@@ -143,7 +143,7 @@ URL:https://weekendscout.app/e/miami/nws-wallcast-deneve-brahms-3/
 END:VEVENT
 BEGIN:VEVENT
 UID:miami-miami-beach-holiday-extravaganza-2026-sat-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261212T230000Z
 DTEND:20261213T020000Z
 SUMMARY:Miami Beach Holiday Extravaganza
@@ -157,7 +157,7 @@ URL:https://weekendscout.app/e/miami/miami-beach-holiday-extravaganza-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:miami-santa-and-friends-lincoln-road-fri-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261211T230000Z
 DTEND:20261212T020000Z
 SUMMARY:Celebrate the Holidays with Santa & Friends
@@ -170,7 +170,7 @@ URL:https://weekendscout.app/e/miami/santa-and-friends-lincoln-road/
 END:VEVENT
 BEGIN:VEVENT
 UID:miami-zoo-lights-miami-fri-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261211T233000Z
 DTEND:20261212T030000Z
 SUMMARY:Zoo Lights Miami
@@ -182,7 +182,7 @@ URL:https://weekendscout.app/e/miami/zoo-lights-miami/
 END:VEVENT
 BEGIN:VEVENT
 UID:miami-zoo-lights-miami-sat-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261212T233000Z
 DTEND:20261213T030000Z
 SUMMARY:Zoo Lights Miami
@@ -194,7 +194,7 @@ URL:https://weekendscout.app/e/miami/zoo-lights-miami/
 END:VEVENT
 BEGIN:VEVENT
 UID:miami-luminosa-jungle-island-fri-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261211T223000Z
 DTEND:20261212T033000Z
 SUMMARY:Luminosa: A Festival of Lights
@@ -206,7 +206,7 @@ URL:https://weekendscout.app/e/miami/luminosa-jungle-island/
 END:VEVENT
 BEGIN:VEVENT
 UID:miami-luminosa-jungle-island-sat-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261212T223000Z
 DTEND:20261213T033000Z
 SUMMARY:Luminosa: A Festival of Lights
@@ -218,7 +218,7 @@ URL:https://weekendscout.app/e/miami/luminosa-jungle-island/
 END:VEVENT
 BEGIN:VEVENT
 UID:miami-luminosa-jungle-island-sun-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261213T223000Z
 DTEND:20261214T023000Z
 SUMMARY:Luminosa: A Festival of Lights

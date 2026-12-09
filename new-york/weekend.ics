@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:new-york-z100-jingle-ball-msg-fri-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261212T000000Z
 DTEND:20261212T020000Z
 SUMMARY:Z100's Jingle Ball
@@ -23,7 +23,7 @@ URL:https://weekendscout.app/e/new-york/z100-jingle-ball-msg/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-york-rangers-vs-blue-jackets-sun-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261213T230000Z
 DTEND:20261214T010000Z
 SUMMARY:New York Rangers vs. Columbus Blue Jackets
@@ -36,7 +36,7 @@ URL:https://weekendscout.app/e/new-york/rangers-vs-blue-jackets/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-york-nets-vs-celtics-sun-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261213T200000Z
 DTEND:20261213T220000Z
 SUMMARY:Brooklyn Nets vs. Boston Celtics
@@ -48,7 +48,7 @@ URL:https://weekendscout.app/e/new-york/nets-vs-celtics/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-york-radio-city-christmas-spectacular-fri-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 TRANSP:TRANSPARENT
@@ -61,7 +61,7 @@ URL:https://weekendscout.app/e/new-york/radio-city-christmas-spectacular/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-york-radio-city-christmas-spectacular-sat-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
@@ -74,7 +74,7 @@ URL:https://weekendscout.app/e/new-york/radio-city-christmas-spectacular/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-york-radio-city-christmas-spectacular-sun-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT
@@ -87,7 +87,7 @@ URL:https://weekendscout.app/e/new-york/radio-city-christmas-spectacular/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-york-nycb-nutcracker-fri-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 TRANSP:TRANSPARENT
@@ -101,7 +101,7 @@ URL:https://weekendscout.app/e/new-york/nycb-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-york-nycb-nutcracker-sat-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
@@ -115,7 +115,7 @@ URL:https://weekendscout.app/e/new-york/nycb-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-york-nycb-nutcracker-sun-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT
@@ -129,7 +129,7 @@ URL:https://weekendscout.app/e/new-york/nycb-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-york-nybg-holiday-train-show-fri-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261211T150000Z
 DTEND:20261212T010000Z
 SUMMARY:Holiday Train Show at NYBG
@@ -142,7 +142,7 @@ URL:https://weekendscout.app/e/new-york/nybg-holiday-train-show/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-york-nybg-holiday-train-show-sat-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261212T150000Z
 DTEND:20261213T010000Z
 SUMMARY:Holiday Train Show at NYBG
@@ -155,7 +155,7 @@ URL:https://weekendscout.app/e/new-york/nybg-holiday-train-show/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-york-bronx-zoo-holiday-lights-fri-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261211T213000Z
 DTEND:20261211T233000Z
 SUMMARY:Bronx Zoo Holiday Lights
@@ -168,7 +168,7 @@ URL:https://weekendscout.app/e/new-york/bronx-zoo-holiday-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-york-bronx-zoo-holiday-lights-sat-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261212T213000Z
 DTEND:20261212T233000Z
 SUMMARY:Bronx Zoo Holiday Lights
@@ -181,7 +181,7 @@ URL:https://weekendscout.app/e/new-york/bronx-zoo-holiday-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-york-bronx-zoo-holiday-lights-sun-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261213T213000Z
 DTEND:20261213T233000Z
 SUMMARY:Bronx Zoo Holiday Lights
@@ -194,7 +194,7 @@ URL:https://weekendscout.app/e/new-york/bronx-zoo-holiday-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-york-rockefeller-center-tree-fri-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 TRANSP:TRANSPARENT
@@ -207,7 +207,7 @@ URL:https://weekendscout.app/e/new-york/rockefeller-center-tree/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-york-rockefeller-center-tree-sat-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
@@ -220,7 +220,7 @@ URL:https://weekendscout.app/e/new-york/rockefeller-center-tree/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-york-rockefeller-center-tree-sun-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT
@@ -233,7 +233,7 @@ URL:https://weekendscout.app/e/new-york/rockefeller-center-tree/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-york-bryant-park-winter-village-fri-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261211T130000Z
 DTEND:20261211T150000Z
 SUMMARY:Bank of America Winter Village at Bryant Park
@@ -246,7 +246,7 @@ URL:https://weekendscout.app/e/new-york/bryant-park-winter-village/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-york-bryant-park-winter-village-sat-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261212T130000Z
 DTEND:20261212T150000Z
 SUMMARY:Bank of America Winter Village at Bryant Park
@@ -259,7 +259,7 @@ URL:https://weekendscout.app/e/new-york/bryant-park-winter-village/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-york-bryant-park-winter-village-sun-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART:20261213T130000Z
 DTEND:20261213T150000Z
 SUMMARY:Bank of America Winter Village at Bryant Park
@@ -272,7 +272,7 @@ URL:https://weekendscout.app/e/new-york/bryant-park-winter-village/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-york-union-square-holiday-market-fri-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 TRANSP:TRANSPARENT
@@ -286,7 +286,7 @@ URL:https://weekendscout.app/e/new-york/union-square-holiday-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-york-union-square-holiday-market-sat-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
@@ -300,7 +300,7 @@ URL:https://weekendscout.app/e/new-york/union-square-holiday-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-york-union-square-holiday-market-sun-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT
@@ -314,7 +314,7 @@ URL:https://weekendscout.app/e/new-york/union-square-holiday-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-york-dyker-heights-lights-fri-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 TRANSP:TRANSPARENT
@@ -328,7 +328,7 @@ URL:https://weekendscout.app/e/new-york/dyker-heights-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-york-dyker-heights-lights-sat-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
@@ -342,7 +342,7 @@ URL:https://weekendscout.app/e/new-york/dyker-heights-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-york-dyker-heights-lights-sun-0@weekendscout.app
-DTSTAMP:20261208T235721Z
+DTSTAMP:20261209T000143Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT
