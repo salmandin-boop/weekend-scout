@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:st-louis-blues-lightning-sun-0@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART:20261214T010000Z
 DTEND:20261214T030000Z
 SUMMARY:Blues vs. Lightning
@@ -21,7 +21,7 @@ URL:https://weekendscout.app/e/st-louis/blues-lightning/
 END:VEVENT
 BEGIN:VEVENT
 UID:st-louis-slu-billikens-depaul-sat-0@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
@@ -35,7 +35,7 @@ URL:https://weekendscout.app/e/st-louis/slu-billikens-depaul/
 END:VEVENT
 BEGIN:VEVENT
 UID:st-louis-slso-in-unison-christmas-fri-0@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART:20261212T013000Z
 DTEND:20261212T033000Z
 SUMMARY:IN UNISON Christmas
@@ -49,7 +49,7 @@ URL:https://weekendscout.app/e/st-louis/slso-in-unison-christmas/
 END:VEVENT
 BEGIN:VEVENT
 UID:st-louis-slso-muppet-christmas-carol-sat-0@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART:20261213T010000Z
 DTEND:20261213T030000Z
 SUMMARY:The Muppet Christmas Carol in Concert
@@ -62,7 +62,7 @@ URL:https://weekendscout.app/e/st-louis/slso-muppet-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:st-louis-slso-muppet-christmas-carol-sun-0@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART:20261213T200000Z
 DTEND:20261213T220000Z
 SUMMARY:The Muppet Christmas Carol in Concert
@@ -75,7 +75,7 @@ URL:https://weekendscout.app/e/st-louis/slso-muppet-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:st-louis-slso-muppet-christmas-carol-sun-1@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART:20261214T010000Z
 DTEND:20261214T030000Z
 SUMMARY:The Muppet Christmas Carol in Concert
@@ -88,7 +88,7 @@ URL:https://weekendscout.app/e/st-louis/slso-muppet-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:st-louis-brett-eldredge-fox-sat-0@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART:20261213T020000Z
 DTEND:20261213T040000Z
 SUMMARY:Brett Eldredge: Glow 10 Year Anniversary Tour
@@ -100,7 +100,7 @@ URL:https://weekendscout.app/e/st-louis/brett-eldredge-fox/
 END:VEVENT
 BEGIN:VEVENT
 UID:st-louis-love-actually-in-concert-fox-sun-0@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART:20261214T010000Z
 DTEND:20261214T030000Z
 SUMMARY:Love Actually in Concert
@@ -113,7 +113,7 @@ URL:https://weekendscout.app/e/st-louis/love-actually-in-concert-fox/
 END:VEVENT
 BEGIN:VEVENT
 UID:st-louis-preacher-lawson-helium-fri-0@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART:20261212T010000Z
 DTEND:20261212T030000Z
 SUMMARY:Preacher Lawson
@@ -127,7 +127,7 @@ URL:https://weekendscout.app/e/st-louis/preacher-lawson-helium/
 END:VEVENT
 BEGIN:VEVENT
 UID:st-louis-preacher-lawson-helium-fri-1@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART:20261212T031500Z
 DTEND:20261212T051500Z
 SUMMARY:Preacher Lawson
@@ -141,7 +141,7 @@ URL:https://weekendscout.app/e/st-louis/preacher-lawson-helium/
 END:VEVENT
 BEGIN:VEVENT
 UID:st-louis-preacher-lawson-helium-sat-0@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART:20261213T010000Z
 DTEND:20261213T030000Z
 SUMMARY:Preacher Lawson
@@ -155,7 +155,7 @@ URL:https://weekendscout.app/e/st-louis/preacher-lawson-helium/
 END:VEVENT
 BEGIN:VEVENT
 UID:st-louis-preacher-lawson-helium-sat-1@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART:20261213T033000Z
 DTEND:20261213T053000Z
 SUMMARY:Preacher Lawson
@@ -169,7 +169,7 @@ URL:https://weekendscout.app/e/st-louis/preacher-lawson-helium/
 END:VEVENT
 BEGIN:VEVENT
 UID:st-louis-preacher-lawson-helium-sun-0@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART:20261214T010000Z
 DTEND:20261214T030000Z
 SUMMARY:Preacher Lawson
@@ -183,7 +183,7 @@ URL:https://weekendscout.app/e/st-louis/preacher-lawson-helium/
 END:VEVENT
 BEGIN:VEVENT
 UID:st-louis-slam-winter-celebrations-sat-0@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART:20261212T160000Z
 DTEND:20261212T220000Z
 SUMMARY:Winter Celebrations at SLAM
@@ -198,7 +198,7 @@ URL:https://weekendscout.app/e/st-louis/slam-winter-celebrations/
 END:VEVENT
 BEGIN:VEVENT
 UID:st-louis-slam-winter-celebrations-sun-0@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART:20261213T160000Z
 DTEND:20261213T220000Z
 SUMMARY:Winter Celebrations at SLAM
@@ -213,7 +213,7 @@ URL:https://weekendscout.app/e/st-louis/slam-winter-celebrations/
 END:VEVENT
 BEGIN:VEVENT
 UID:st-louis-winterfest-kiener-plaza-fri-0@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART:20261211T220000Z
 DTEND:20261212T020000Z
 SUMMARY:Winterfest at Kiener Plaza
@@ -227,7 +227,7 @@ URL:https://weekendscout.app/e/st-louis/winterfest-kiener-plaza/
 END:VEVENT
 BEGIN:VEVENT
 UID:st-louis-winterfest-kiener-plaza-sat-0@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART:20261212T180000Z
 DTEND:20261213T020000Z
 SUMMARY:Winterfest at Kiener Plaza
@@ -241,7 +241,7 @@ URL:https://weekendscout.app/e/st-louis/winterfest-kiener-plaza/
 END:VEVENT
 BEGIN:VEVENT
 UID:st-louis-winterfest-kiener-plaza-sun-0@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART:20261213T180000Z
 DTEND:20261214T020000Z
 SUMMARY:Winterfest at Kiener Plaza
@@ -255,7 +255,7 @@ URL:https://weekendscout.app/e/st-louis/winterfest-kiener-plaza/
 END:VEVENT
 BEGIN:VEVENT
 UID:st-louis-garden-glow-mobot-fri-0@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 TRANSP:TRANSPARENT
@@ -271,7 +271,7 @@ URL:https://weekendscout.app/e/st-louis/garden-glow-mobot/
 END:VEVENT
 BEGIN:VEVENT
 UID:st-louis-garden-glow-mobot-sat-0@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
@@ -287,7 +287,7 @@ URL:https://weekendscout.app/e/st-louis/garden-glow-mobot/
 END:VEVENT
 BEGIN:VEVENT
 UID:st-louis-garden-glow-mobot-sun-0@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT
@@ -303,7 +303,7 @@ URL:https://weekendscout.app/e/st-louis/garden-glow-mobot/
 END:VEVENT
 BEGIN:VEVENT
 UID:st-louis-st-charles-christmas-traditions-fri-0@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART:20261212T000000Z
 DTEND:20261212T023000Z
 SUMMARY:Saint Charles Christmas Traditions
@@ -317,7 +317,7 @@ URL:https://weekendscout.app/e/st-louis/st-charles-christmas-traditions/
 END:VEVENT
 BEGIN:VEVENT
 UID:st-louis-st-charles-christmas-traditions-sat-0@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART:20261212T180000Z
 DTEND:20261213T023000Z
 SUMMARY:Saint Charles Christmas Traditions
@@ -331,7 +331,7 @@ URL:https://weekendscout.app/e/st-louis/st-charles-christmas-traditions/
 END:VEVENT
 BEGIN:VEVENT
 UID:st-louis-st-charles-christmas-traditions-sun-0@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART:20261213T180000Z
 DTEND:20261213T230000Z
 SUMMARY:Saint Charles Christmas Traditions

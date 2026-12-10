@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:baltimore-christmas-village-in-baltimore-fri-0@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART:20261211T170000Z
 DTEND:20261212T020000Z
 SUMMARY:Christmas Village in Baltimore
@@ -24,7 +24,7 @@ URL:https://weekendscout.app/e/baltimore/christmas-village-in-baltimore/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-christmas-village-in-baltimore-sat-0@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART:20261212T170000Z
 DTEND:20261213T020000Z
 SUMMARY:Christmas Village in Baltimore
@@ -39,7 +39,7 @@ URL:https://weekendscout.app/e/baltimore/christmas-village-in-baltimore/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-christmas-village-in-baltimore-sun-0@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART:20261213T170000Z
 DTEND:20261214T010000Z
 SUMMARY:Christmas Village in Baltimore
@@ -54,7 +54,7 @@ URL:https://weekendscout.app/e/baltimore/christmas-village-in-baltimore/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-miracle-on-34th-street-fri-0@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 TRANSP:TRANSPARENT
@@ -69,7 +69,7 @@ URL:https://weekendscout.app/e/baltimore/miracle-on-34th-street/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-miracle-on-34th-street-sat-0@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
@@ -84,7 +84,7 @@ URL:https://weekendscout.app/e/baltimore/miracle-on-34th-street/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-miracle-on-34th-street-sun-0@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT
@@ -99,7 +99,7 @@ URL:https://weekendscout.app/e/baltimore/miracle-on-34th-street/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-chesapeake-shakespeare-christmas-carol-fri-0@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART:20261212T010000Z
 DTEND:20261212T030000Z
 SUMMARY:A Christmas Carol
@@ -113,7 +113,7 @@ URL:https://weekendscout.app/e/baltimore/chesapeake-shakespeare-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-chesapeake-shakespeare-christmas-carol-sat-0@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART:20261212T190000Z
 DTEND:20261212T210000Z
 SUMMARY:A Christmas Carol
@@ -127,7 +127,7 @@ URL:https://weekendscout.app/e/baltimore/chesapeake-shakespeare-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-chesapeake-shakespeare-christmas-carol-sun-0@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART:20261213T190000Z
 DTEND:20261213T210000Z
 SUMMARY:A Christmas Carol
@@ -141,7 +141,7 @@ URL:https://weekendscout.app/e/baltimore/chesapeake-shakespeare-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-charmz-the-other-reindeer-fri-0@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 TRANSP:TRANSPARENT
@@ -156,7 +156,7 @@ URL:https://weekendscout.app/e/baltimore/charmz-the-other-reindeer/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-charmz-the-other-reindeer-sat-0@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
@@ -171,7 +171,7 @@ URL:https://weekendscout.app/e/baltimore/charmz-the-other-reindeer/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-charmz-the-other-reindeer-sun-0@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT
@@ -186,7 +186,7 @@ URL:https://weekendscout.app/e/baltimore/charmz-the-other-reindeer/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-bso-cirque-nutcracker-sat-0@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART:20261212T183000Z
 DTEND:20261212T203000Z
 SUMMARY:BSO: Cirque Nutcracker
@@ -200,7 +200,7 @@ URL:https://weekendscout.app/e/baltimore/bso-cirque-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-bso-cirque-nutcracker-sat-1@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART:20261213T003000Z
 DTEND:20261213T023000Z
 SUMMARY:BSO: Cirque Nutcracker
@@ -214,7 +214,7 @@ URL:https://weekendscout.app/e/baltimore/bso-cirque-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-artemis-keystone-korner-fri-0@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART:20261211T230000Z
 DTEND:20261212T010000Z
 SUMMARY:Artemis: Sketches of Miles
@@ -228,7 +228,7 @@ URL:https://weekendscout.app/e/baltimore/artemis-keystone-korner/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-artemis-keystone-korner-sat-0@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART:20261212T230000Z
 DTEND:20261213T010000Z
 SUMMARY:Artemis: Sketches of Miles
@@ -242,7 +242,7 @@ URL:https://weekendscout.app/e/baltimore/artemis-keystone-korner/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-whos-in-zooville-maryland-zoo-sat-0@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART:20261212T150000Z
 DTEND:20261212T210000Z
 SUMMARY:Holly-Days: Who's in Zooville
@@ -256,7 +256,7 @@ URL:https://weekendscout.app/e/baltimore/whos-in-zooville-maryland-zoo/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-whos-in-zooville-maryland-zoo-sun-0@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART:20261213T150000Z
 DTEND:20261213T210000Z
 SUMMARY:Holly-Days: Who's in Zooville
@@ -270,7 +270,7 @@ URL:https://weekendscout.app/e/baltimore/whos-in-zooville-maryland-zoo/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-david-cross-baltimore-soundstage-sat-0@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART:20261213T000000Z
 DTEND:20261213T020000Z
 SUMMARY:David Cross
@@ -283,7 +283,7 @@ URL:https://weekendscout.app/e/baltimore/david-cross-baltimore-soundstage/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-ballet-theatre-of-maryland-nutcracker-sat-0@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART:20261212T180000Z
 DTEND:20261212T200000Z
 SUMMARY:The Nutcracker
@@ -296,7 +296,7 @@ URL:https://weekendscout.app/e/baltimore/ballet-theatre-of-maryland-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-ballet-theatre-of-maryland-nutcracker-sat-1@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART:20261213T000000Z
 DTEND:20261213T020000Z
 SUMMARY:The Nutcracker
@@ -309,7 +309,7 @@ URL:https://weekendscout.app/e/baltimore/ballet-theatre-of-maryland-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-ballet-theatre-of-maryland-nutcracker-sun-0@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART:20261213T180000Z
 DTEND:20261213T200000Z
 SUMMARY:The Nutcracker
@@ -322,7 +322,7 @@ URL:https://weekendscout.app/e/baltimore/ballet-theatre-of-maryland-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-ballet-theatre-of-maryland-nutcracker-sun-1@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART:20261213T213000Z
 DTEND:20261213T233000Z
 SUMMARY:The Nutcracker

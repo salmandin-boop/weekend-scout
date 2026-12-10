@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:pittsburgh-pbt-nutcracker-fri-0@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART:20261212T000000Z
 DTEND:20261212T020000Z
 SUMMARY:Pittsburgh Ballet Theatre: The Nutcracker
@@ -23,7 +23,7 @@ URL:https://weekendscout.app/e/pittsburgh/pbt-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-pbt-nutcracker-sat-0@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART:20261212T190000Z
 DTEND:20261212T210000Z
 SUMMARY:Pittsburgh Ballet Theatre: The Nutcracker
@@ -37,7 +37,7 @@ URL:https://weekendscout.app/e/pittsburgh/pbt-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-pbt-nutcracker-sat-1@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART:20261213T000000Z
 DTEND:20261213T020000Z
 SUMMARY:Pittsburgh Ballet Theatre: The Nutcracker
@@ -51,7 +51,7 @@ URL:https://weekendscout.app/e/pittsburgh/pbt-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-pbt-nutcracker-sun-0@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART:20261213T170000Z
 DTEND:20261213T190000Z
 SUMMARY:Pittsburgh Ballet Theatre: The Nutcracker
@@ -65,7 +65,7 @@ URL:https://weekendscout.app/e/pittsburgh/pbt-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-pbt-nutcracker-sun-1@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART:20261213T213000Z
 DTEND:20261213T233000Z
 SUMMARY:Pittsburgh Ballet Theatre: The Nutcracker
@@ -79,7 +79,7 @@ URL:https://weekendscout.app/e/pittsburgh/pbt-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-pso-holiday-pops-fri-0@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 TRANSP:TRANSPARENT
@@ -94,7 +94,7 @@ URL:https://weekendscout.app/e/pittsburgh/pso-holiday-pops/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-pso-holiday-pops-sat-0@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
@@ -109,7 +109,7 @@ URL:https://weekendscout.app/e/pittsburgh/pso-holiday-pops/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-pso-holiday-pops-sun-0@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT
@@ -124,7 +124,7 @@ URL:https://weekendscout.app/e/pittsburgh/pso-holiday-pops/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-seth-meyers-wylie-sat-0@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART:20261213T010000Z
 DTEND:20261213T030000Z
 SUMMARY:Seth Meyers: Live
@@ -137,7 +137,7 @@ URL:https://weekendscout.app/e/pittsburgh/seth-meyers-wylie/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-silverstein-story-of-the-year-fri-0@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART:20261211T230000Z
 DTEND:20261212T010000Z
 SUMMARY:Silverstein & Story of the Year: Camp Screamo Tour
@@ -150,7 +150,7 @@ URL:https://weekendscout.app/e/pittsburgh/silverstein-story-of-the-year/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-jamie-lissow-improv-fri-0@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 TRANSP:TRANSPARENT
@@ -164,7 +164,7 @@ URL:https://weekendscout.app/e/pittsburgh/jamie-lissow-improv/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-jamie-lissow-improv-sat-0@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
@@ -178,7 +178,7 @@ URL:https://weekendscout.app/e/pittsburgh/jamie-lissow-improv/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-jamie-lissow-improv-sun-0@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT
@@ -192,7 +192,7 @@ URL:https://weekendscout.app/e/pittsburgh/jamie-lissow-improv/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-peoples-gas-holiday-market-fri-0@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART:20261211T160000Z
 DTEND:20261212T023000Z
 SUMMARY:Peoples Gas Holiday Market
@@ -205,7 +205,7 @@ URL:https://weekendscout.app/e/pittsburgh/peoples-gas-holiday-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-peoples-gas-holiday-market-sat-0@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART:20261212T160000Z
 DTEND:20261213T023000Z
 SUMMARY:Peoples Gas Holiday Market
@@ -218,7 +218,7 @@ URL:https://weekendscout.app/e/pittsburgh/peoples-gas-holiday-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-peoples-gas-holiday-market-sun-0@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART:20261213T160000Z
 DTEND:20261213T230000Z
 SUMMARY:Peoples Gas Holiday Market
@@ -231,7 +231,7 @@ URL:https://weekendscout.app/e/pittsburgh/peoples-gas-holiday-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-phipps-holiday-magic-fri-0@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 TRANSP:TRANSPARENT
@@ -246,7 +246,7 @@ URL:https://weekendscout.app/e/pittsburgh/phipps-holiday-magic/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-phipps-holiday-magic-sat-0@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
@@ -261,7 +261,7 @@ URL:https://weekendscout.app/e/pittsburgh/phipps-holiday-magic/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-phipps-holiday-magic-sun-0@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT
@@ -276,7 +276,7 @@ URL:https://weekendscout.app/e/pittsburgh/phipps-holiday-magic/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-skate-with-santa-schenley-sun-0@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART:20261213T183000Z
 DTEND:20261213T200000Z
 SUMMARY:Skate with Santa
@@ -288,7 +288,7 @@ URL:https://weekendscout.app/e/pittsburgh/skate-with-santa-schenley/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-south-side-kids-breakfast-santa-sat-0@weekendscout.app
-DTSTAMP:20261209T000143Z
+DTSTAMP:20261210T065534Z
 DTSTART:20261212T150000Z
 DTEND:20261212T170000Z
 SUMMARY:South Side Kids Breakfast with Santa
