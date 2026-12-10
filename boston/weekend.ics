@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:boston-bruins-devils-dec12-sat-0@weekendscout.app
-DTSTAMP:20261210T065533Z
+DTSTAMP:20261210T080513Z
 DTSTART:20261212T230000Z
 DTEND:20261213T010000Z
 SUMMARY:Bruins vs. Devils
@@ -21,7 +21,7 @@ URL:https://weekendscout.app/e/boston/bruins-devils-dec12/
 END:VEVENT
 BEGIN:VEVENT
 UID:boston-kiss108-jingle-ball-2026-sun-0@weekendscout.app
-DTSTAMP:20261210T065533Z
+DTSTAMP:20261210T080513Z
 DTSTART:20261213T230000Z
 DTEND:20261214T010000Z
 SUMMARY:KISS 108's Jingle Ball
@@ -34,7 +34,7 @@ URL:https://weekendscout.app/e/boston/kiss108-jingle-ball-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:boston-frostival-drone-show-common-sat-0@weekendscout.app
-DTSTAMP:20261210T065533Z
+DTSTAMP:20261210T080513Z
 DTSTART:20261212T230000Z
 DTEND:20261212T231500Z
 SUMMARY:Holiday Drone Show on Boston Common
@@ -46,7 +46,7 @@ URL:https://weekendscout.app/e/boston/frostival-drone-show-common/
 END:VEVENT
 BEGIN:VEVENT
 UID:boston-frostival-drone-show-common-sat-1@weekendscout.app
-DTSTAMP:20261210T065533Z
+DTSTAMP:20261210T080513Z
 DTSTART:20261213T010000Z
 DTEND:20261213T011500Z
 SUMMARY:Holiday Drone Show on Boston Common
@@ -58,7 +58,7 @@ URL:https://weekendscout.app/e/boston/frostival-drone-show-common/
 END:VEVENT
 BEGIN:VEVENT
 UID:boston-snowport-holiday-market-fri-0@weekendscout.app
-DTSTAMP:20261210T065533Z
+DTSTAMP:20261210T080513Z
 DTSTART:20261211T160000Z
 DTEND:20261212T020000Z
 SUMMARY:Snowport Holiday Market
@@ -71,7 +71,7 @@ URL:https://weekendscout.app/e/boston/snowport-holiday-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:boston-snowport-holiday-market-sat-0@weekendscout.app
-DTSTAMP:20261210T065533Z
+DTSTAMP:20261210T080513Z
 DTSTART:20261212T150000Z
 DTEND:20261213T020000Z
 SUMMARY:Snowport Holiday Market
@@ -84,7 +84,7 @@ URL:https://weekendscout.app/e/boston/snowport-holiday-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:boston-snowport-holiday-market-sun-0@weekendscout.app
-DTSTAMP:20261210T065533Z
+DTSTAMP:20261210T080513Z
 DTSTART:20261213T150000Z
 DTEND:20261214T010000Z
 SUMMARY:Snowport Holiday Market
@@ -97,7 +97,7 @@ URL:https://weekendscout.app/e/boston/snowport-holiday-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:boston-sowa-christmas-market-fri-0@weekendscout.app
-DTSTAMP:20261210T065533Z
+DTSTAMP:20261210T080513Z
 DTSTART:20261211T210000Z
 DTEND:20261212T030000Z
 SUMMARY:SoWa Christmas Market
@@ -110,7 +110,7 @@ URL:https://weekendscout.app/e/boston/sowa-christmas-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:boston-sowa-christmas-market-sat-0@weekendscout.app
-DTSTAMP:20261210T065533Z
+DTSTAMP:20261210T080513Z
 DTSTART:20261212T150000Z
 DTEND:20261213T030000Z
 SUMMARY:SoWa Christmas Market
@@ -123,7 +123,7 @@ URL:https://weekendscout.app/e/boston/sowa-christmas-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:boston-sowa-christmas-market-sun-0@weekendscout.app
-DTSTAMP:20261210T065533Z
+DTSTAMP:20261210T080513Z
 DTSTART:20261213T150000Z
 DTEND:20261214T000000Z
 SUMMARY:SoWa Christmas Market
@@ -136,7 +136,7 @@ URL:https://weekendscout.app/e/boston/sowa-christmas-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:boston-boston-ballet-nutcracker-fri-0@weekendscout.app
-DTSTAMP:20261210T065533Z
+DTSTAMP:20261210T080513Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 TRANSP:TRANSPARENT
@@ -149,7 +149,7 @@ URL:https://weekendscout.app/e/boston/boston-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:boston-boston-ballet-nutcracker-sat-0@weekendscout.app
-DTSTAMP:20261210T065533Z
+DTSTAMP:20261210T080513Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
@@ -162,7 +162,7 @@ URL:https://weekendscout.app/e/boston/boston-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:boston-boston-ballet-nutcracker-sun-0@weekendscout.app
-DTSTAMP:20261210T065533Z
+DTSTAMP:20261210T080513Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT
@@ -175,7 +175,7 @@ URL:https://weekendscout.app/e/boston/boston-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:boston-zoolights-stone-zoo-fri-0@weekendscout.app
-DTSTAMP:20261210T065533Z
+DTSTAMP:20261210T080513Z
 DTSTART:20261211T210000Z
 DTEND:20261212T023000Z
 SUMMARY:ZooLights at Stone Zoo
@@ -187,7 +187,7 @@ URL:https://weekendscout.app/e/boston/zoolights-stone-zoo/
 END:VEVENT
 BEGIN:VEVENT
 UID:boston-zoolights-stone-zoo-sat-0@weekendscout.app
-DTSTAMP:20261210T065533Z
+DTSTAMP:20261210T080513Z
 DTSTART:20261212T210000Z
 DTEND:20261213T023000Z
 SUMMARY:ZooLights at Stone Zoo
@@ -199,7 +199,7 @@ URL:https://weekendscout.app/e/boston/zoolights-stone-zoo/
 END:VEVENT
 BEGIN:VEVENT
 UID:boston-zoolights-stone-zoo-sun-0@weekendscout.app
-DTSTAMP:20261210T065533Z
+DTSTAMP:20261210T080513Z
 DTSTART:20261213T210000Z
 DTEND:20261214T023000Z
 SUMMARY:ZooLights at Stone Zoo
@@ -211,7 +211,7 @@ URL:https://weekendscout.app/e/boston/zoolights-stone-zoo/
 END:VEVENT
 BEGIN:VEVENT
 UID:boston-holiday-pops-2026-fri-0@weekendscout.app
-DTSTAMP:20261210T065533Z
+DTSTAMP:20261210T080513Z
 DTSTART:20261211T200000Z
 DTEND:20261211T220000Z
 SUMMARY:Holiday Pops
@@ -224,7 +224,7 @@ URL:https://weekendscout.app/e/boston/holiday-pops-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:boston-holiday-pops-2026-fri-1@weekendscout.app
-DTSTAMP:20261210T065533Z
+DTSTAMP:20261210T080513Z
 DTSTART:20261212T003000Z
 DTEND:20261212T023000Z
 SUMMARY:Holiday Pops
@@ -237,7 +237,7 @@ URL:https://weekendscout.app/e/boston/holiday-pops-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:boston-holiday-pops-2026-sat-0@weekendscout.app
-DTSTAMP:20261210T065533Z
+DTSTAMP:20261210T080513Z
 DTSTART:20261212T200000Z
 DTEND:20261212T220000Z
 SUMMARY:Holiday Pops
@@ -250,7 +250,7 @@ URL:https://weekendscout.app/e/boston/holiday-pops-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:boston-holiday-pops-2026-sat-1@weekendscout.app
-DTSTAMP:20261210T065533Z
+DTSTAMP:20261210T080513Z
 DTSTART:20261213T003000Z
 DTEND:20261213T023000Z
 SUMMARY:Holiday Pops
@@ -263,7 +263,7 @@ URL:https://weekendscout.app/e/boston/holiday-pops-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:boston-holiday-pops-2026-sun-0@weekendscout.app
-DTSTAMP:20261210T065533Z
+DTSTAMP:20261210T080513Z
 DTSTART:20261213T200000Z
 DTEND:20261213T220000Z
 SUMMARY:Holiday Pops
@@ -276,7 +276,7 @@ URL:https://weekendscout.app/e/boston/holiday-pops-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:boston-holiday-pops-kids-matinee-2026-sat-0@weekendscout.app
-DTSTAMP:20261210T065533Z
+DTSTAMP:20261210T080513Z
 DTSTART:20261212T160000Z
 DTEND:20261212T180000Z
 SUMMARY:Holiday Pops Kids' Matinee
@@ -289,7 +289,7 @@ URL:https://weekendscout.app/e/boston/holiday-pops-kids-matinee-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:boston-holiday-pops-kids-matinee-2026-sun-0@weekendscout.app
-DTSTAMP:20261210T065533Z
+DTSTAMP:20261210T080513Z
 DTSTART:20261213T160000Z
 DTEND:20261213T180000Z
 SUMMARY:Holiday Pops Kids' Matinee

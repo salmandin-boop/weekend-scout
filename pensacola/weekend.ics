@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:pensacola-jeff-dunham-2026-12-11-fri-0@weekendscout.app
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261210T080513Z
 DTSTART:20261212T010000Z
 DTEND:20261212T030000Z
 SUMMARY:Jeff Dunham – Inappropriate Contact
@@ -21,7 +21,7 @@ URL:https://weekendscout.app/e/pensacola/jeff-dunham-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:pensacola-christmas-on-the-coast-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261210T080513Z
 DTSTART:20261212T013000Z
 DTEND:20261212T033000Z
 SUMMARY:Pensacola Children's Chorus: Christmas on the Coast
@@ -34,7 +34,7 @@ URL:https://weekendscout.app/e/pensacola/christmas-on-the-coast-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:pensacola-christmas-on-the-coast-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261210T080513Z
 DTSTART:20261212T203000Z
 DTEND:20261212T223000Z
 SUMMARY:Pensacola Children's Chorus: Christmas on the Coast
@@ -47,7 +47,7 @@ URL:https://weekendscout.app/e/pensacola/christmas-on-the-coast-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:pensacola-christmas-on-the-coast-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261210T080513Z
 DTSTART:20261213T203000Z
 DTEND:20261213T223000Z
 SUMMARY:Pensacola Children's Chorus: Christmas on the Coast
@@ -60,7 +60,7 @@ URL:https://weekendscout.app/e/pensacola/christmas-on-the-coast-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:pensacola-pensacola-christmas-parade-2026-12-12-sat-0@weekendscout.app
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261210T080513Z
 DTSTART:20261212T233000Z
 DTEND:20261213T013000Z
 SUMMARY:Pensacola Christmas Parade
@@ -73,7 +73,7 @@ URL:https://weekendscout.app/e/pensacola/pensacola-christmas-parade-2026-12-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:pensacola-winterfest-polar-express-tour-2026-12-11-fri-0@weekendscout.app
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261210T080513Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 TRANSP:TRANSPARENT
@@ -87,7 +87,7 @@ URL:https://weekendscout.app/e/pensacola/winterfest-polar-express-tour-2026-12-1
 END:VEVENT
 BEGIN:VEVENT
 UID:pensacola-palafox-market-2026-12-12-sat-0@weekendscout.app
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261210T080513Z
 DTSTART:20261212T150000Z
 DTEND:20261212T200000Z
 SUMMARY:Palafox Market
@@ -100,7 +100,7 @@ URL:https://weekendscout.app/e/pensacola/palafox-market-2026-12-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:pensacola-historic-pensacola-village-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261210T080513Z
 DTSTART:20261211T160000Z
 DTEND:20261211T220000Z
 SUMMARY:Historic Pensacola museums
@@ -113,7 +113,7 @@ URL:https://weekendscout.app/e/pensacola/historic-pensacola-village-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:pensacola-historic-pensacola-village-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261210T080513Z
 DTSTART:20261212T160000Z
 DTEND:20261212T220000Z
 SUMMARY:Historic Pensacola museums
@@ -126,7 +126,7 @@ URL:https://weekendscout.app/e/pensacola/historic-pensacola-village-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:pensacola-historic-pensacola-village-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261210T080513Z
 DTSTART:20261213T180000Z
 DTEND:20261213T220000Z
 SUMMARY:Historic Pensacola museums
@@ -139,7 +139,7 @@ URL:https://weekendscout.app/e/pensacola/historic-pensacola-village-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:pensacola-gulf-breeze-zoo-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261210T080513Z
 DTSTART:20261211T150000Z
 DTEND:20261211T220000Z
 SUMMARY:Gulf Breeze Zoo
@@ -151,7 +151,7 @@ URL:https://weekendscout.app/e/pensacola/gulf-breeze-zoo-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:pensacola-gulf-breeze-zoo-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261210T080513Z
 DTSTART:20261212T150000Z
 DTEND:20261212T220000Z
 SUMMARY:Gulf Breeze Zoo
@@ -163,7 +163,7 @@ URL:https://weekendscout.app/e/pensacola/gulf-breeze-zoo-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:pensacola-gulf-breeze-zoo-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261210T065534Z
+DTSTAMP:20261210T080513Z
 DTSTART:20261213T150000Z
 DTEND:20261213T220000Z
 SUMMARY:Gulf Breeze Zoo
