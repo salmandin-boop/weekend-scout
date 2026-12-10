@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:ann-arbor-ebird-friends-holiday-show-2026-12-12-sat-0@weekendscout.app
-DTSTAMP:20261210T081416Z
+DTSTAMP:20261210T091904Z
 DTSTART:20261212T190000Z
 DTEND:20261212T210000Z
 SUMMARY:Ebird & Friends Holiday Show
@@ -23,7 +23,7 @@ URL:https://weekendscout.app/e/ann-arbor/ebird-friends-holiday-show-2026-12-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:ann-arbor-ebird-friends-holiday-show-2026-12-12-sat-1@weekendscout.app
-DTSTAMP:20261210T081416Z
+DTSTAMP:20261210T091904Z
 DTSTART:20261213T010000Z
 DTEND:20261213T030000Z
 SUMMARY:Ebird & Friends Holiday Show
@@ -37,7 +37,7 @@ URL:https://weekendscout.app/e/ann-arbor/ebird-friends-holiday-show-2026-12-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:ann-arbor-jon-mclaughlin-the-ark-2026-12-13-sun-0@weekendscout.app
-DTSTAMP:20261210T081416Z
+DTSTAMP:20261210T091904Z
 DTSTART:20261214T003000Z
 DTEND:20261214T023000Z
 SUMMARY:Jon McLaughlin: Home For The Holidays
@@ -49,7 +49,7 @@ URL:https://weekendscout.app/e/ann-arbor/jon-mclaughlin-the-ark-2026-12-13/
 END:VEVENT
 BEGIN:VEVENT
 UID:ann-arbor-umnh-planetarium-shows-2026-12-12-sat-0@weekendscout.app
-DTSTAMP:20261210T081416Z
+DTSTAMP:20261210T091904Z
 DTSTART:20261212T170000Z
 DTEND:20261212T174500Z
 SUMMARY:Planetarium Shows: Sky Tonight\, T.REX & More
@@ -63,7 +63,7 @@ URL:https://weekendscout.app/e/ann-arbor/umnh-planetarium-shows-2026-12-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:ann-arbor-umnh-planetarium-shows-2026-12-12-sat-1@weekendscout.app
-DTSTAMP:20261210T081416Z
+DTSTAMP:20261210T091904Z
 DTSTART:20261212T180000Z
 DTEND:20261212T184500Z
 SUMMARY:Planetarium Shows: Sky Tonight\, T.REX & More
@@ -77,7 +77,7 @@ URL:https://weekendscout.app/e/ann-arbor/umnh-planetarium-shows-2026-12-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:ann-arbor-umnh-planetarium-shows-2026-12-12-sat-2@weekendscout.app
-DTSTAMP:20261210T081416Z
+DTSTAMP:20261210T091904Z
 DTSTART:20261212T190000Z
 DTEND:20261212T194500Z
 SUMMARY:Planetarium Shows: Sky Tonight\, T.REX & More
@@ -91,7 +91,7 @@ URL:https://weekendscout.app/e/ann-arbor/umnh-planetarium-shows-2026-12-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:ann-arbor-umnh-planetarium-shows-2026-12-12-sat-3@weekendscout.app
-DTSTAMP:20261210T081416Z
+DTSTAMP:20261210T091904Z
 DTSTART:20261212T200000Z
 DTEND:20261212T204500Z
 SUMMARY:Planetarium Shows: Sky Tonight\, T.REX & More
@@ -105,7 +105,7 @@ URL:https://weekendscout.app/e/ann-arbor/umnh-planetarium-shows-2026-12-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:ann-arbor-umnh-planetarium-shows-2026-12-12-sun-0@weekendscout.app
-DTSTAMP:20261210T081416Z
+DTSTAMP:20261210T091904Z
 DTSTART:20261213T200000Z
 DTEND:20261213T204500Z
 SUMMARY:Planetarium Shows: Sky Tonight\, T.REX & More
@@ -119,7 +119,7 @@ URL:https://weekendscout.app/e/ann-arbor/umnh-planetarium-shows-2026-12-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:ann-arbor-ann-arbor-farmers-market-2026-12-12-sat-0@weekendscout.app
-DTSTAMP:20261210T081416Z
+DTSTAMP:20261210T091904Z
 DTSTART:20261212T120000Z
 DTEND:20261212T200000Z
 SUMMARY:Ann Arbor Farmers Market
@@ -132,7 +132,7 @@ URL:https://weekendscout.app/e/ann-arbor/ann-arbor-farmers-market-2026-12-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:ann-arbor-umma-2026-12-11-fri-0@weekendscout.app
-DTSTAMP:20261210T081416Z
+DTSTAMP:20261210T091904Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 TRANSP:TRANSPARENT
@@ -146,7 +146,7 @@ URL:https://weekendscout.app/e/ann-arbor/umma-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:ann-arbor-umma-2026-12-11-sat-0@weekendscout.app
-DTSTAMP:20261210T081416Z
+DTSTAMP:20261210T091904Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
@@ -160,7 +160,7 @@ URL:https://weekendscout.app/e/ann-arbor/umma-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:ann-arbor-umma-2026-12-11-sun-0@weekendscout.app
-DTSTAMP:20261210T081416Z
+DTSTAMP:20261210T091904Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT
@@ -171,5 +171,164 @@ DESCRIPTION:One of the largest university art museums in the country\, alw
  r current hours before you go. Free admission. Details: https://weekendsco
  ut.app/e/ann-arbor/umma-2026-12-11/
 URL:https://weekendscout.app/e/ann-arbor/umma-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:ann-arbor-iballet-nutcracker-power-center-2026-12-11-fri-0@weekendscout.app
+DTSTAMP:20261210T091904Z
+DTSTART:20261212T000000Z
+DTEND:20261212T020000Z
+SUMMARY:The Nutcracker presented by iBallet Studio
+LOCATION:Power Center for the Performing Arts\, 121 Fletcher St\, Ann Arbo
+ r\, MI 48109
+DESCRIPTION:iBallet Studio's Nutcracker brings dancers from leading ballet
+  companies to the Power Center\, backed by a live orchestra of more than 4
+ 0 University of Michigan musicians. Four shows: Friday evening\, two on Sa
+ turday and a Sunday matinee. Tickets. Details: https://weekendscout.app/e/
+ ann-arbor/iballet-nutcracker-power-center-2026-12-11/
+URL:https://weekendscout.app/e/ann-arbor/iballet-nutcracker-power-center-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:ann-arbor-iballet-nutcracker-power-center-2026-12-11-sat-0@weekendscout.app
+DTSTAMP:20261210T091904Z
+DTSTART:20261212T180000Z
+DTEND:20261212T200000Z
+SUMMARY:The Nutcracker presented by iBallet Studio
+LOCATION:Power Center for the Performing Arts\, 121 Fletcher St\, Ann Arbo
+ r\, MI 48109
+DESCRIPTION:iBallet Studio's Nutcracker brings dancers from leading ballet
+  companies to the Power Center\, backed by a live orchestra of more than 4
+ 0 University of Michigan musicians. Four shows: Friday evening\, two on Sa
+ turday and a Sunday matinee. Tickets. Details: https://weekendscout.app/e/
+ ann-arbor/iballet-nutcracker-power-center-2026-12-11/
+URL:https://weekendscout.app/e/ann-arbor/iballet-nutcracker-power-center-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:ann-arbor-iballet-nutcracker-power-center-2026-12-11-sat-1@weekendscout.app
+DTSTAMP:20261210T091904Z
+DTSTART:20261212T230000Z
+DTEND:20261213T010000Z
+SUMMARY:The Nutcracker presented by iBallet Studio
+LOCATION:Power Center for the Performing Arts\, 121 Fletcher St\, Ann Arbo
+ r\, MI 48109
+DESCRIPTION:iBallet Studio's Nutcracker brings dancers from leading ballet
+  companies to the Power Center\, backed by a live orchestra of more than 4
+ 0 University of Michigan musicians. Four shows: Friday evening\, two on Sa
+ turday and a Sunday matinee. Tickets. Details: https://weekendscout.app/e/
+ ann-arbor/iballet-nutcracker-power-center-2026-12-11/
+URL:https://weekendscout.app/e/ann-arbor/iballet-nutcracker-power-center-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:ann-arbor-iballet-nutcracker-power-center-2026-12-11-sun-0@weekendscout.app
+DTSTAMP:20261210T091904Z
+DTSTART:20261213T190000Z
+DTEND:20261213T210000Z
+SUMMARY:The Nutcracker presented by iBallet Studio
+LOCATION:Power Center for the Performing Arts\, 121 Fletcher St\, Ann Arbo
+ r\, MI 48109
+DESCRIPTION:iBallet Studio's Nutcracker brings dancers from leading ballet
+  companies to the Power Center\, backed by a live orchestra of more than 4
+ 0 University of Michigan musicians. Four shows: Friday evening\, two on Sa
+ turday and a Sunday matinee. Tickets. Details: https://weekendscout.app/e/
+ ann-arbor/iballet-nutcracker-power-center-2026-12-11/
+URL:https://weekendscout.app/e/ann-arbor/iballet-nutcracker-power-center-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:ann-arbor-umgass-princess-ida-2026-12-11-fri-0@weekendscout.app
+DTSTAMP:20261210T091904Z
+DTSTART:20261212T010000Z
+DTEND:20261212T030000Z
+SUMMARY:Princess Ida (U-M Gilbert & Sullivan Society)
+LOCATION:Lydia Mendelssohn Theatre\, 911 N University Ave\, Ann Arbor\, MI
+  48109
+DESCRIPTION:The University of Michigan Gilbert & Sullivan Society stages t
+ he comic operetta Princess Ida at the Lydia Mendelssohn Theatre in the Mic
+ higan League. Shows Friday at 8 p.m.\, Saturday at 2 and 8 p.m.\, and Sund
+ ay at 2 p.m. Tickets. Details: https://weekendscout.app/e/ann-arbor/umgass
+ -princess-ida-2026-12-11/
+URL:https://weekendscout.app/e/ann-arbor/umgass-princess-ida-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:ann-arbor-umgass-princess-ida-2026-12-11-sat-0@weekendscout.app
+DTSTAMP:20261210T091904Z
+DTSTART:20261212T190000Z
+DTEND:20261212T210000Z
+SUMMARY:Princess Ida (U-M Gilbert & Sullivan Society)
+LOCATION:Lydia Mendelssohn Theatre\, 911 N University Ave\, Ann Arbor\, MI
+  48109
+DESCRIPTION:The University of Michigan Gilbert & Sullivan Society stages t
+ he comic operetta Princess Ida at the Lydia Mendelssohn Theatre in the Mic
+ higan League. Shows Friday at 8 p.m.\, Saturday at 2 and 8 p.m.\, and Sund
+ ay at 2 p.m. Tickets. Details: https://weekendscout.app/e/ann-arbor/umgass
+ -princess-ida-2026-12-11/
+URL:https://weekendscout.app/e/ann-arbor/umgass-princess-ida-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:ann-arbor-umgass-princess-ida-2026-12-11-sat-1@weekendscout.app
+DTSTAMP:20261210T091904Z
+DTSTART:20261213T010000Z
+DTEND:20261213T030000Z
+SUMMARY:Princess Ida (U-M Gilbert & Sullivan Society)
+LOCATION:Lydia Mendelssohn Theatre\, 911 N University Ave\, Ann Arbor\, MI
+  48109
+DESCRIPTION:The University of Michigan Gilbert & Sullivan Society stages t
+ he comic operetta Princess Ida at the Lydia Mendelssohn Theatre in the Mic
+ higan League. Shows Friday at 8 p.m.\, Saturday at 2 and 8 p.m.\, and Sund
+ ay at 2 p.m. Tickets. Details: https://weekendscout.app/e/ann-arbor/umgass
+ -princess-ida-2026-12-11/
+URL:https://weekendscout.app/e/ann-arbor/umgass-princess-ida-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:ann-arbor-umgass-princess-ida-2026-12-11-sun-0@weekendscout.app
+DTSTAMP:20261210T091904Z
+DTSTART:20261213T190000Z
+DTEND:20261213T210000Z
+SUMMARY:Princess Ida (U-M Gilbert & Sullivan Society)
+LOCATION:Lydia Mendelssohn Theatre\, 911 N University Ave\, Ann Arbor\, MI
+  48109
+DESCRIPTION:The University of Michigan Gilbert & Sullivan Society stages t
+ he comic operetta Princess Ida at the Lydia Mendelssohn Theatre in the Mic
+ higan League. Shows Friday at 8 p.m.\, Saturday at 2 and 8 p.m.\, and Sund
+ ay at 2 p.m. Tickets. Details: https://weekendscout.app/e/ann-arbor/umgass
+ -princess-ida-2026-12-11/
+URL:https://weekendscout.app/e/ann-arbor/umgass-princess-ida-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:ann-arbor-ann-arbor-hands-on-museum-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261210T091904Z
+DTSTART:20261211T150000Z
+DTEND:20261211T220000Z
+SUMMARY:Ann Arbor Hands-On Museum
+LOCATION:Ann Arbor Hands-On Museum\, 220 E Ann St\, Ann Arbor\, MI 48104
+DESCRIPTION:Downtown's interactive science museum is open 10 a.m. to 5 p.m
+ . all weekend\, with floors of hands-on exhibits for curious kids. Admissi
+ on is $16 for adults and children\; babies under 2 are free. $16. Details:
+  https://weekendscout.app/e/ann-arbor/ann-arbor-hands-on-museum-2026-12/
+URL:https://weekendscout.app/e/ann-arbor/ann-arbor-hands-on-museum-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:ann-arbor-ann-arbor-hands-on-museum-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261210T091904Z
+DTSTART:20261212T150000Z
+DTEND:20261212T220000Z
+SUMMARY:Ann Arbor Hands-On Museum
+LOCATION:Ann Arbor Hands-On Museum\, 220 E Ann St\, Ann Arbor\, MI 48104
+DESCRIPTION:Downtown's interactive science museum is open 10 a.m. to 5 p.m
+ . all weekend\, with floors of hands-on exhibits for curious kids. Admissi
+ on is $16 for adults and children\; babies under 2 are free. $16. Details:
+  https://weekendscout.app/e/ann-arbor/ann-arbor-hands-on-museum-2026-12/
+URL:https://weekendscout.app/e/ann-arbor/ann-arbor-hands-on-museum-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:ann-arbor-ann-arbor-hands-on-museum-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261210T091904Z
+DTSTART:20261213T150000Z
+DTEND:20261213T220000Z
+SUMMARY:Ann Arbor Hands-On Museum
+LOCATION:Ann Arbor Hands-On Museum\, 220 E Ann St\, Ann Arbor\, MI 48104
+DESCRIPTION:Downtown's interactive science museum is open 10 a.m. to 5 p.m
+ . all weekend\, with floors of hands-on exhibits for curious kids. Admissi
+ on is $16 for adults and children\; babies under 2 are free. $16. Details:
+  https://weekendscout.app/e/ann-arbor/ann-arbor-hands-on-museum-2026-12/
+URL:https://weekendscout.app/e/ann-arbor/ann-arbor-hands-on-museum-2026-12/
 END:VEVENT
 END:VCALENDAR

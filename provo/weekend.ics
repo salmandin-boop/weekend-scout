@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:provo-a-christmas-story-scera-2026-12-11-fri-0@weekendscout.app
-DTSTAMP:20261210T081416Z
+DTSTAMP:20261210T091904Z
 DTSTART:20261212T023000Z
 DTEND:20261212T043000Z
 SUMMARY:A Christmas Story: The Musical
@@ -22,7 +22,7 @@ URL:https://weekendscout.app/e/provo/a-christmas-story-scera-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:provo-a-christmas-story-scera-2026-12-11-sat-0@weekendscout.app
-DTSTAMP:20261210T081416Z
+DTSTAMP:20261210T091904Z
 DTSTART:20261213T023000Z
 DTEND:20261213T043000Z
 SUMMARY:A Christmas Story: The Musical
@@ -35,7 +35,7 @@ URL:https://weekendscout.app/e/provo/a-christmas-story-scera-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:provo-christmas-makers-market-scera-2026-12-11-fri-0@weekendscout.app
-DTSTAMP:20261210T081416Z
+DTSTAMP:20261210T091904Z
 DTSTART:20261212T000000Z
 DTEND:20261212T030000Z
 SUMMARY:Christmas Maker's Market
@@ -48,7 +48,7 @@ URL:https://weekendscout.app/e/provo/christmas-makers-market-scera-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:provo-christmas-makers-market-scera-2026-12-11-sat-0@weekendscout.app
-DTSTAMP:20261210T081416Z
+DTSTAMP:20261210T091904Z
 DTSTART:20261212T180000Z
 DTEND:20261213T020000Z
 SUMMARY:Christmas Maker's Market
@@ -61,7 +61,7 @@ URL:https://weekendscout.app/e/provo/christmas-makers-market-scera-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:provo-luminaria-thanksgiving-point-2026-12-11-fri-0@weekendscout.app
-DTSTAMP:20261210T081416Z
+DTSTAMP:20261210T091904Z
 DTSTART:20261211T230000Z
 DTEND:20261212T010000Z
 SUMMARY:Luminaria
@@ -75,7 +75,7 @@ URL:https://weekendscout.app/e/provo/luminaria-thanksgiving-point-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:provo-luminaria-thanksgiving-point-2026-12-11-sat-0@weekendscout.app
-DTSTAMP:20261210T081416Z
+DTSTAMP:20261210T091904Z
 DTSTART:20261212T230000Z
 DTEND:20261213T010000Z
 SUMMARY:Luminaria
@@ -89,7 +89,7 @@ URL:https://weekendscout.app/e/provo/luminaria-thanksgiving-point-2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:provo-byu-mbb-cal-state-fullerton-2026-12-12-sat-0@weekendscout.app
-DTSTAMP:20261210T081416Z
+DTSTAMP:20261210T091904Z
 DTSTART:20261212T213000Z
 DTEND:20261212T233000Z
 SUMMARY:BYU vs. Cal State Fullerton (men's basketball)
@@ -101,7 +101,7 @@ URL:https://weekendscout.app/e/provo/byu-mbb-cal-state-fullerton-2026-12-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:provo-byu-wbb-cal-baptist-2026-12-12-sat-0@weekendscout.app
-DTSTAMP:20261210T081416Z
+DTSTAMP:20261210T091904Z
 DTSTART:20261213T000000Z
 DTEND:20261213T020000Z
 SUMMARY:BYU vs. Cal Baptist (women's basketball)
@@ -110,5 +110,63 @@ DESCRIPTION:BYU women's basketball hosts Cal Baptist in Provo on Saturday
  evening\, a few hours after the men's game. Tickets. Details: https://week
  endscout.app/e/provo/byu-wbb-cal-baptist-2026-12-12/
 URL:https://weekendscout.app/e/provo/byu-wbb-cal-baptist-2026-12-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:provo-pioneer-christmas-provo-2026-12-11-fri-0@weekendscout.app
+DTSTAMP:20261210T091904Z
+DTSTART:20261212T000000Z
+DTEND:20261212T030000Z
+SUMMARY:A Pioneer Christmas
+LOCATION:Provo Pioneer Village\, 600 N 500 W\, Provo\, UT 84601
+DESCRIPTION:Provo Pioneer Village's evening Christmas celebration in North
+  Park\, with live music\, crafters\, storytelling\, Father Christmas and a
+  short Christmas program at 5:30\, 6:15 and 7 p.m. The DUP museum adds a C
+ hristmas market\, pioneer games and a fishing pond for kids. Free (donatio
+ ns welcome). Details: https://weekendscout.app/e/provo/pioneer-christmas-p
+ rovo-2026-12-11/
+URL:https://weekendscout.app/e/provo/pioneer-christmas-provo-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:provo-pioneer-christmas-provo-2026-12-11-sat-0@weekendscout.app
+DTSTAMP:20261210T091904Z
+DTSTART:20261213T000000Z
+DTEND:20261213T030000Z
+SUMMARY:A Pioneer Christmas
+LOCATION:Provo Pioneer Village\, 600 N 500 W\, Provo\, UT 84601
+DESCRIPTION:Provo Pioneer Village's evening Christmas celebration in North
+  Park\, with live music\, crafters\, storytelling\, Father Christmas and a
+  short Christmas program at 5:30\, 6:15 and 7 p.m. The DUP museum adds a C
+ hristmas market\, pioneer games and a fishing pond for kids. Free (donatio
+ ns welcome). Details: https://weekendscout.app/e/provo/pioneer-christmas-p
+ rovo-2026-12-11/
+URL:https://weekendscout.app/e/provo/pioneer-christmas-provo-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:provo-utah-valley-christkindlmarkt-2026-12-11-fri-0@weekendscout.app
+DTSTAMP:20261210T091904Z
+DTSTART:20261211T190000Z
+DTEND:20261212T040000Z
+SUMMARY:Utah Valley Christkindlmarkt
+LOCATION:Provo Historic Courthouse\, 51 S University Ave\, Provo\, UT 8460
+ 1
+DESCRIPTION:The first Utah Valley Christkindlmarkt\, a German-style Christ
+ mas market from the Provo Farmers Market at the historic county courthouse
+  downtown\, open noon to 9 p.m. through Saturday. Free. Details: https://w
+ eekendscout.app/e/provo/utah-valley-christkindlmarkt-2026-12-11/
+URL:https://weekendscout.app/e/provo/utah-valley-christkindlmarkt-2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:provo-utah-valley-christkindlmarkt-2026-12-11-sat-0@weekendscout.app
+DTSTAMP:20261210T091904Z
+DTSTART:20261212T190000Z
+DTEND:20261213T040000Z
+SUMMARY:Utah Valley Christkindlmarkt
+LOCATION:Provo Historic Courthouse\, 51 S University Ave\, Provo\, UT 8460
+ 1
+DESCRIPTION:The first Utah Valley Christkindlmarkt\, a German-style Christ
+ mas market from the Provo Farmers Market at the historic county courthouse
+  downtown\, open noon to 9 p.m. through Saturday. Free. Details: https://w
+ eekendscout.app/e/provo/utah-valley-christkindlmarkt-2026-12-11/
+URL:https://weekendscout.app/e/provo/utah-valley-christkindlmarkt-2026-12-11/
 END:VEVENT
 END:VCALENDAR
