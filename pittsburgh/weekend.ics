@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:pittsburgh-pbt-nutcracker-fri-0@weekendscout.app
-DTSTAMP:20261214T102418Z
+DTSTAMP:20261214T103425Z
 DTSTART:20261219T000000Z
 DTEND:20261219T020000Z
 SUMMARY:Pittsburgh Ballet Theatre: The Nutcracker
@@ -23,7 +23,7 @@ URL:https://weekendscout.app/e/pittsburgh/pbt-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-pbt-nutcracker-sat-0@weekendscout.app
-DTSTAMP:20261214T102418Z
+DTSTAMP:20261214T103425Z
 DTSTART:20261219T190000Z
 DTEND:20261219T210000Z
 SUMMARY:Pittsburgh Ballet Theatre: The Nutcracker
@@ -37,7 +37,7 @@ URL:https://weekendscout.app/e/pittsburgh/pbt-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-pbt-nutcracker-sat-1@weekendscout.app
-DTSTAMP:20261214T102418Z
+DTSTAMP:20261214T103425Z
 DTSTART:20261220T000000Z
 DTEND:20261220T020000Z
 SUMMARY:Pittsburgh Ballet Theatre: The Nutcracker
@@ -51,7 +51,7 @@ URL:https://weekendscout.app/e/pittsburgh/pbt-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-pbt-nutcracker-sun-0@weekendscout.app
-DTSTAMP:20261214T102418Z
+DTSTAMP:20261214T103425Z
 DTSTART:20261220T170000Z
 DTEND:20261220T190000Z
 SUMMARY:Pittsburgh Ballet Theatre: The Nutcracker
@@ -65,7 +65,7 @@ URL:https://weekendscout.app/e/pittsburgh/pbt-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-pbt-nutcracker-sun-1@weekendscout.app
-DTSTAMP:20261214T102418Z
+DTSTAMP:20261214T103425Z
 DTSTART:20261220T213000Z
 DTEND:20261220T233000Z
 SUMMARY:Pittsburgh Ballet Theatre: The Nutcracker
@@ -79,7 +79,7 @@ URL:https://weekendscout.app/e/pittsburgh/pbt-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-pso-holiday-pops-fri-0@weekendscout.app
-DTSTAMP:20261214T102418Z
+DTSTAMP:20261214T103425Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 TRANSP:TRANSPARENT
@@ -94,7 +94,7 @@ URL:https://weekendscout.app/e/pittsburgh/pso-holiday-pops/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-pso-holiday-pops-sat-0@weekendscout.app
-DTSTAMP:20261214T102418Z
+DTSTAMP:20261214T103425Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 TRANSP:TRANSPARENT
@@ -109,7 +109,7 @@ URL:https://weekendscout.app/e/pittsburgh/pso-holiday-pops/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-pso-holiday-pops-sun-0@weekendscout.app
-DTSTAMP:20261214T102418Z
+DTSTAMP:20261214T103425Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 TRANSP:TRANSPARENT
@@ -124,7 +124,7 @@ URL:https://weekendscout.app/e/pittsburgh/pso-holiday-pops/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-phipps-holiday-magic-fri-0@weekendscout.app
-DTSTAMP:20261214T102418Z
+DTSTAMP:20261214T103425Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 TRANSP:TRANSPARENT
@@ -139,7 +139,7 @@ URL:https://weekendscout.app/e/pittsburgh/phipps-holiday-magic/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-phipps-holiday-magic-sat-0@weekendscout.app
-DTSTAMP:20261214T102418Z
+DTSTAMP:20261214T103425Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 TRANSP:TRANSPARENT
@@ -154,7 +154,7 @@ URL:https://weekendscout.app/e/pittsburgh/phipps-holiday-magic/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-phipps-holiday-magic-sun-0@weekendscout.app
-DTSTAMP:20261214T102418Z
+DTSTAMP:20261214T103425Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 TRANSP:TRANSPARENT
@@ -169,7 +169,7 @@ URL:https://weekendscout.app/e/pittsburgh/phipps-holiday-magic/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-peoples-gas-holiday-market-fri-0@weekendscout.app
-DTSTAMP:20261214T102418Z
+DTSTAMP:20261214T103425Z
 DTSTART:20261218T160000Z
 DTEND:20261219T023000Z
 SUMMARY:Peoples Gas Holiday Market
@@ -182,7 +182,7 @@ URL:https://weekendscout.app/e/pittsburgh/peoples-gas-holiday-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-peoples-gas-holiday-market-sat-0@weekendscout.app
-DTSTAMP:20261214T102418Z
+DTSTAMP:20261214T103425Z
 DTSTART:20261219T160000Z
 DTEND:20261220T023000Z
 SUMMARY:Peoples Gas Holiday Market
@@ -195,7 +195,7 @@ URL:https://weekendscout.app/e/pittsburgh/peoples-gas-holiday-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-peoples-gas-holiday-market-sun-0@weekendscout.app
-DTSTAMP:20261214T102418Z
+DTSTAMP:20261214T103425Z
 DTSTART:20261220T160000Z
 DTEND:20261220T230000Z
 SUMMARY:Peoples Gas Holiday Market
@@ -208,7 +208,7 @@ URL:https://weekendscout.app/e/pittsburgh/peoples-gas-holiday-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-penguins-kraken-fri-0@weekendscout.app
-DTSTAMP:20261214T102418Z
+DTSTAMP:20261214T103425Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 TRANSP:TRANSPARENT
@@ -221,7 +221,7 @@ URL:https://weekendscout.app/e/pittsburgh/penguins-kraken/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-trivium-wylie-fri-0@weekendscout.app
-DTSTAMP:20261214T102418Z
+DTSTAMP:20261214T103425Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 TRANSP:TRANSPARENT
@@ -235,7 +235,7 @@ URL:https://weekendscout.app/e/pittsburgh/trivium-wylie/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-steelers-ravens-sun-0@weekendscout.app
-DTSTAMP:20261214T102418Z
+DTSTAMP:20261214T103425Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 TRANSP:TRANSPARENT
