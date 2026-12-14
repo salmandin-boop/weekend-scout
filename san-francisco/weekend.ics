@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:san-francisco-sf-ballet-nutcracker-fri-0@weekendscout.app
-DTSTAMP:20261214T091258Z
+DTSTAMP:20261214T091945Z
 DTSTART:20261218T220000Z
 DTEND:20261219T000000Z
 SUMMARY:San Francisco Ballet: Nutcracker
@@ -22,7 +22,7 @@ URL:https://weekendscout.app/e/san-francisco/sf-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-francisco-sf-ballet-nutcracker-fri-1@weekendscout.app
-DTSTAMP:20261214T091258Z
+DTSTAMP:20261214T091945Z
 DTSTART:20261219T030000Z
 DTEND:20261219T050000Z
 SUMMARY:San Francisco Ballet: Nutcracker
@@ -35,7 +35,7 @@ URL:https://weekendscout.app/e/san-francisco/sf-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-francisco-sf-ballet-nutcracker-sat-0@weekendscout.app
-DTSTAMP:20261214T091258Z
+DTSTAMP:20261214T091945Z
 DTSTART:20261219T220000Z
 DTEND:20261220T000000Z
 SUMMARY:San Francisco Ballet: Nutcracker
@@ -48,7 +48,7 @@ URL:https://weekendscout.app/e/san-francisco/sf-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-francisco-sf-ballet-nutcracker-sat-1@weekendscout.app
-DTSTAMP:20261214T091258Z
+DTSTAMP:20261214T091945Z
 DTSTART:20261220T030000Z
 DTEND:20261220T050000Z
 SUMMARY:San Francisco Ballet: Nutcracker
@@ -61,7 +61,7 @@ URL:https://weekendscout.app/e/san-francisco/sf-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-francisco-sf-ballet-nutcracker-sun-0@weekendscout.app
-DTSTAMP:20261214T091258Z
+DTSTAMP:20261214T091945Z
 DTSTART:20261220T220000Z
 DTEND:20261221T000000Z
 SUMMARY:San Francisco Ballet: Nutcracker
@@ -74,7 +74,7 @@ URL:https://weekendscout.app/e/san-francisco/sf-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-francisco-sf-ballet-nutcracker-sun-1@weekendscout.app
-DTSTAMP:20261214T091258Z
+DTSTAMP:20261214T091945Z
 DTSTART:20261221T030000Z
 DTEND:20261221T050000Z
 SUMMARY:San Francisco Ballet: Nutcracker
@@ -87,7 +87,7 @@ URL:https://weekendscout.app/e/san-francisco/sf-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-francisco-lightscape-sf-botanical-garden-fri-0@weekendscout.app
-DTSTAMP:20261214T091258Z
+DTSTAMP:20261214T091945Z
 DTSTART:20261219T010000Z
 DTEND:20261219T043000Z
 SUMMARY:Lightscape
@@ -101,7 +101,7 @@ URL:https://weekendscout.app/e/san-francisco/lightscape-sf-botanical-garden/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-francisco-lightscape-sf-botanical-garden-sat-0@weekendscout.app
-DTSTAMP:20261214T091258Z
+DTSTAMP:20261214T091945Z
 DTSTART:20261220T010000Z
 DTEND:20261220T043000Z
 SUMMARY:Lightscape
@@ -115,7 +115,7 @@ URL:https://weekendscout.app/e/san-francisco/lightscape-sf-botanical-garden/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-francisco-lightscape-sf-botanical-garden-sun-0@weekendscout.app
-DTSTAMP:20261214T091258Z
+DTSTAMP:20261214T091945Z
 DTSTART:20261221T010000Z
 DTEND:20261221T043000Z
 SUMMARY:Lightscape
@@ -129,7 +129,7 @@ URL:https://weekendscout.app/e/san-francisco/lightscape-sf-botanical-garden/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-francisco-union-square-holiday-ice-rink-fri-0@weekendscout.app
-DTSTAMP:20261214T091258Z
+DTSTAMP:20261214T091945Z
 DTSTART:20261218T180000Z
 DTEND:20261219T070000Z
 SUMMARY:Union Square Holiday Ice Rink
@@ -142,7 +142,7 @@ URL:https://weekendscout.app/e/san-francisco/union-square-holiday-ice-rink/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-francisco-union-square-holiday-ice-rink-sat-0@weekendscout.app
-DTSTAMP:20261214T091258Z
+DTSTAMP:20261214T091945Z
 DTSTART:20261219T180000Z
 DTEND:20261220T070000Z
 SUMMARY:Union Square Holiday Ice Rink
@@ -155,7 +155,7 @@ URL:https://weekendscout.app/e/san-francisco/union-square-holiday-ice-rink/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-francisco-union-square-holiday-ice-rink-sun-0@weekendscout.app
-DTSTAMP:20261214T091258Z
+DTSTAMP:20261214T091945Z
 DTSTART:20261220T180000Z
 DTEND:20261221T070000Z
 SUMMARY:Union Square Holiday Ice Rink
@@ -168,7 +168,7 @@ URL:https://weekendscout.app/e/san-francisco/union-square-holiday-ice-rink/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-francisco-great-dickens-christmas-fair-sat-0@weekendscout.app
-DTSTAMP:20261214T091258Z
+DTSTAMP:20261214T091945Z
 DTSTART:20261219T180000Z
 DTEND:20261220T020000Z
 SUMMARY:Great Dickens Christmas Fair
@@ -182,7 +182,7 @@ URL:https://weekendscout.app/e/san-francisco/great-dickens-christmas-fair/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-francisco-great-dickens-christmas-fair-sun-0@weekendscout.app
-DTSTAMP:20261214T091258Z
+DTSTAMP:20261214T091945Z
 DTSTART:20261220T180000Z
 DTEND:20261221T020000Z
 SUMMARY:Great Dickens Christmas Fair
@@ -196,7 +196,7 @@ URL:https://weekendscout.app/e/san-francisco/great-dickens-christmas-fair/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-francisco-sf-playhouse-rent-fri-0@weekendscout.app
-DTSTAMP:20261214T091258Z
+DTSTAMP:20261214T091945Z
 DTSTART:20261219T040000Z
 DTEND:20261219T060000Z
 SUMMARY:Rent
@@ -209,7 +209,7 @@ URL:https://weekendscout.app/e/san-francisco/sf-playhouse-rent/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-francisco-sf-playhouse-rent-sat-0@weekendscout.app
-DTSTAMP:20261214T091258Z
+DTSTAMP:20261214T091945Z
 DTSTART:20261219T220000Z
 DTEND:20261220T000000Z
 SUMMARY:Rent
@@ -222,7 +222,7 @@ URL:https://weekendscout.app/e/san-francisco/sf-playhouse-rent/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-francisco-sf-playhouse-rent-sat-1@weekendscout.app
-DTSTAMP:20261214T091258Z
+DTSTAMP:20261214T091945Z
 DTSTART:20261220T040000Z
 DTEND:20261220T060000Z
 SUMMARY:Rent
@@ -235,7 +235,7 @@ URL:https://weekendscout.app/e/san-francisco/sf-playhouse-rent/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-francisco-sf-playhouse-rent-sun-0@weekendscout.app
-DTSTAMP:20261214T091258Z
+DTSTAMP:20261214T091945Z
 DTSTART:20261220T220000Z
 DTEND:20261221T000000Z
 SUMMARY:Rent
@@ -248,7 +248,7 @@ URL:https://weekendscout.app/e/san-francisco/sf-playhouse-rent/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-francisco-allman-betts-family-revival-fillmore-2026-sat-0@weekendscout.app
-DTSTAMP:20261214T091258Z
+DTSTAMP:20261214T091945Z
 DTSTART:20261220T033000Z
 DTEND:20261220T053000Z
 SUMMARY:Allman Betts Family Revival: A Decade of Revival
@@ -261,7 +261,7 @@ URL:https://weekendscout.app/e/san-francisco/allman-betts-family-revival-fillmor
 END:VEVENT
 BEGIN:VEVENT
 UID:san-francisco-allman-betts-family-revival-fillmore-2026-sun-0@weekendscout.app
-DTSTAMP:20261214T091258Z
+DTSTAMP:20261214T091945Z
 DTSTART:20261221T033000Z
 DTEND:20261221T053000Z
 SUMMARY:Allman Betts Family Revival: A Decade of Revival
@@ -274,7 +274,7 @@ URL:https://weekendscout.app/e/san-francisco/allman-betts-family-revival-fillmor
 END:VEVENT
 BEGIN:VEVENT
 UID:san-francisco-ferry-plaza-farmers-market-2026-12-19-sat-0@weekendscout.app
-DTSTAMP:20261214T091258Z
+DTSTAMP:20261214T091945Z
 DTSTART:20261219T160000Z
 DTEND:20261219T220000Z
 SUMMARY:Ferry Plaza Farmers Market
@@ -288,7 +288,7 @@ URL:https://weekendscout.app/e/san-francisco/ferry-plaza-farmers-market-2026-12-
 END:VEVENT
 BEGIN:VEVENT
 UID:san-francisco-union-square-winter-walk-2026-fri-0@weekendscout.app
-DTSTAMP:20261214T091258Z
+DTSTAMP:20261214T091945Z
 DTSTART:20261218T190000Z
 DTEND:20261219T040000Z
 SUMMARY:Winter Walk Holiday Market
@@ -301,7 +301,7 @@ URL:https://weekendscout.app/e/san-francisco/union-square-winter-walk-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-francisco-union-square-winter-walk-2026-sat-0@weekendscout.app
-DTSTAMP:20261214T091258Z
+DTSTAMP:20261214T091945Z
 DTSTART:20261219T190000Z
 DTEND:20261219T210000Z
 SUMMARY:Winter Walk Holiday Market
@@ -314,7 +314,7 @@ URL:https://weekendscout.app/e/san-francisco/union-square-winter-walk-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-francisco-union-square-winter-walk-2026-sun-0@weekendscout.app
-DTSTAMP:20261214T091258Z
+DTSTAMP:20261214T091945Z
 DTSTART:20261220T190000Z
 DTEND:20261221T040000Z
 SUMMARY:Winter Walk Holiday Market
