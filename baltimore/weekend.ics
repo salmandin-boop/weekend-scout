@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:baltimore-christmas-village-in-baltimore-fri-0@weekendscout.app
-DTSTAMP:20261214T103459Z
+DTSTAMP:20261214T110947Z
 DTSTART:20261218T170000Z
 DTEND:20261219T020000Z
 SUMMARY:Christmas Village in Baltimore
@@ -24,7 +24,7 @@ URL:https://weekendscout.app/e/baltimore/christmas-village-in-baltimore/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-christmas-village-in-baltimore-sat-0@weekendscout.app
-DTSTAMP:20261214T103459Z
+DTSTAMP:20261214T110947Z
 DTSTART:20261219T170000Z
 DTEND:20261220T020000Z
 SUMMARY:Christmas Village in Baltimore
@@ -39,7 +39,7 @@ URL:https://weekendscout.app/e/baltimore/christmas-village-in-baltimore/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-christmas-village-in-baltimore-sun-0@weekendscout.app
-DTSTAMP:20261214T103459Z
+DTSTAMP:20261214T110947Z
 DTSTART:20261220T170000Z
 DTEND:20261221T010000Z
 SUMMARY:Christmas Village in Baltimore
@@ -54,7 +54,7 @@ URL:https://weekendscout.app/e/baltimore/christmas-village-in-baltimore/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-miracle-on-34th-street-fri-0@weekendscout.app
-DTSTAMP:20261214T103459Z
+DTSTAMP:20261214T110947Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 TRANSP:TRANSPARENT
@@ -69,7 +69,7 @@ URL:https://weekendscout.app/e/baltimore/miracle-on-34th-street/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-miracle-on-34th-street-sat-0@weekendscout.app
-DTSTAMP:20261214T103459Z
+DTSTAMP:20261214T110947Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 TRANSP:TRANSPARENT
@@ -84,7 +84,7 @@ URL:https://weekendscout.app/e/baltimore/miracle-on-34th-street/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-miracle-on-34th-street-sun-0@weekendscout.app
-DTSTAMP:20261214T103459Z
+DTSTAMP:20261214T110947Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 TRANSP:TRANSPARENT
@@ -99,7 +99,7 @@ URL:https://weekendscout.app/e/baltimore/miracle-on-34th-street/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-twas-the-night-before-cirque-du-soleil-fri-0@weekendscout.app
-DTSTAMP:20261214T103459Z
+DTSTAMP:20261214T110947Z
 DTSTART:20261219T010000Z
 DTEND:20261219T030000Z
 SUMMARY:'Twas the Night Before by Cirque du Soleil
@@ -113,7 +113,7 @@ URL:https://weekendscout.app/e/baltimore/twas-the-night-before-cirque-du-soleil/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-twas-the-night-before-cirque-du-soleil-sat-0@weekendscout.app
-DTSTAMP:20261214T103459Z
+DTSTAMP:20261214T110947Z
 DTSTART:20261219T180000Z
 DTEND:20261219T200000Z
 SUMMARY:'Twas the Night Before by Cirque du Soleil
@@ -127,7 +127,7 @@ URL:https://weekendscout.app/e/baltimore/twas-the-night-before-cirque-du-soleil/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-twas-the-night-before-cirque-du-soleil-sat-1@weekendscout.app
-DTSTAMP:20261214T103459Z
+DTSTAMP:20261214T110947Z
 DTSTART:20261219T210000Z
 DTEND:20261219T230000Z
 SUMMARY:'Twas the Night Before by Cirque du Soleil
@@ -141,7 +141,7 @@ URL:https://weekendscout.app/e/baltimore/twas-the-night-before-cirque-du-soleil/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-twas-the-night-before-cirque-du-soleil-sat-2@weekendscout.app
-DTSTAMP:20261214T103459Z
+DTSTAMP:20261214T110947Z
 DTSTART:20261220T003000Z
 DTEND:20261220T023000Z
 SUMMARY:'Twas the Night Before by Cirque du Soleil
@@ -155,7 +155,7 @@ URL:https://weekendscout.app/e/baltimore/twas-the-night-before-cirque-du-soleil/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-twas-the-night-before-cirque-du-soleil-sun-0@weekendscout.app
-DTSTAMP:20261214T103459Z
+DTSTAMP:20261214T110947Z
 DTSTART:20261220T170000Z
 DTEND:20261220T190000Z
 SUMMARY:'Twas the Night Before by Cirque du Soleil
@@ -169,7 +169,7 @@ URL:https://weekendscout.app/e/baltimore/twas-the-night-before-cirque-du-soleil/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-twas-the-night-before-cirque-du-soleil-sun-1@weekendscout.app
-DTSTAMP:20261214T103459Z
+DTSTAMP:20261214T110947Z
 DTSTART:20261220T200000Z
 DTEND:20261220T220000Z
 SUMMARY:'Twas the Night Before by Cirque du Soleil
@@ -183,7 +183,7 @@ URL:https://weekendscout.app/e/baltimore/twas-the-night-before-cirque-du-soleil/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-twas-the-night-before-cirque-du-soleil-sun-2@weekendscout.app
-DTSTAMP:20261214T103459Z
+DTSTAMP:20261214T110947Z
 DTSTART:20261220T230000Z
 DTEND:20261221T010000Z
 SUMMARY:'Twas the Night Before by Cirque du Soleil
@@ -197,7 +197,7 @@ URL:https://weekendscout.app/e/baltimore/twas-the-night-before-cirque-du-soleil/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-chesapeake-shakespeare-christmas-carol-fri-0@weekendscout.app
-DTSTAMP:20261214T103459Z
+DTSTAMP:20261214T110947Z
 DTSTART:20261219T010000Z
 DTEND:20261219T030000Z
 SUMMARY:A Christmas Carol
@@ -211,7 +211,7 @@ URL:https://weekendscout.app/e/baltimore/chesapeake-shakespeare-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-chesapeake-shakespeare-christmas-carol-sat-0@weekendscout.app
-DTSTAMP:20261214T103459Z
+DTSTAMP:20261214T110947Z
 DTSTART:20261219T190000Z
 DTEND:20261219T210000Z
 SUMMARY:A Christmas Carol
@@ -225,7 +225,7 @@ URL:https://weekendscout.app/e/baltimore/chesapeake-shakespeare-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-chesapeake-shakespeare-christmas-carol-sat-1@weekendscout.app
-DTSTAMP:20261214T103459Z
+DTSTAMP:20261214T110947Z
 DTSTART:20261220T010000Z
 DTEND:20261220T030000Z
 SUMMARY:A Christmas Carol
@@ -239,7 +239,7 @@ URL:https://weekendscout.app/e/baltimore/chesapeake-shakespeare-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-chesapeake-shakespeare-christmas-carol-sun-0@weekendscout.app
-DTSTAMP:20261214T103459Z
+DTSTAMP:20261214T110947Z
 DTSTART:20261220T190000Z
 DTEND:20261220T210000Z
 SUMMARY:A Christmas Carol
@@ -253,7 +253,7 @@ URL:https://weekendscout.app/e/baltimore/chesapeake-shakespeare-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-bso-holiday-pops-sat-0@weekendscout.app
-DTSTAMP:20261214T103459Z
+DTSTAMP:20261214T110947Z
 DTSTART:20261219T183000Z
 DTEND:20261219T203000Z
 SUMMARY:BSO: Holiday Pops
@@ -268,7 +268,7 @@ URL:https://weekendscout.app/e/baltimore/bso-holiday-pops/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-bso-holiday-pops-sat-1@weekendscout.app
-DTSTAMP:20261214T103459Z
+DTSTAMP:20261214T110947Z
 DTSTART:20261220T003000Z
 DTEND:20261220T023000Z
 SUMMARY:BSO: Holiday Pops
@@ -283,7 +283,7 @@ URL:https://weekendscout.app/e/baltimore/bso-holiday-pops/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-bso-holiday-pops-sun-0@weekendscout.app
-DTSTAMP:20261214T103459Z
+DTSTAMP:20261214T110947Z
 DTSTART:20261220T200000Z
 DTEND:20261220T220000Z
 SUMMARY:BSO: Holiday Pops
@@ -298,7 +298,7 @@ URL:https://weekendscout.app/e/baltimore/bso-holiday-pops/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-baylor-project-keystone-korner-fri-0@weekendscout.app
-DTSTAMP:20261214T103459Z
+DTSTAMP:20261214T110947Z
 DTSTART:20261218T230000Z
 DTEND:20261219T010000Z
 SUMMARY:The Baylor Project
@@ -312,7 +312,7 @@ URL:https://weekendscout.app/e/baltimore/baylor-project-keystone-korner/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-baylor-project-keystone-korner-fri-1@weekendscout.app
-DTSTAMP:20261214T103459Z
+DTSTAMP:20261214T110947Z
 DTSTART:20261219T013000Z
 DTEND:20261219T033000Z
 SUMMARY:The Baylor Project
@@ -326,7 +326,7 @@ URL:https://weekendscout.app/e/baltimore/baylor-project-keystone-korner/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-baylor-project-keystone-korner-sat-0@weekendscout.app
-DTSTAMP:20261214T103459Z
+DTSTAMP:20261214T110947Z
 DTSTART:20261219T230000Z
 DTEND:20261220T010000Z
 SUMMARY:The Baylor Project
@@ -340,7 +340,7 @@ URL:https://weekendscout.app/e/baltimore/baylor-project-keystone-korner/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-baylor-project-keystone-korner-sat-1@weekendscout.app
-DTSTAMP:20261214T103459Z
+DTSTAMP:20261214T110947Z
 DTSTART:20261220T013000Z
 DTEND:20261220T033000Z
 SUMMARY:The Baylor Project
@@ -354,7 +354,7 @@ URL:https://weekendscout.app/e/baltimore/baylor-project-keystone-korner/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-baltimore-blast-home-weekend-sat-0@weekendscout.app
-DTSTAMP:20261214T103459Z
+DTSTAMP:20261214T110947Z
 DTSTART:20261219T230500Z
 DTEND:20261220T010500Z
 SUMMARY:Baltimore Blast home games
@@ -367,7 +367,7 @@ URL:https://weekendscout.app/e/baltimore/baltimore-blast-home-weekend/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-baltimore-blast-home-weekend-sun-0@weekendscout.app
-DTSTAMP:20261214T103459Z
+DTSTAMP:20261214T110947Z
 DTSTART:20261220T220500Z
 DTEND:20261221T000500Z
 SUMMARY:Baltimore Blast home games
@@ -380,7 +380,7 @@ URL:https://weekendscout.app/e/baltimore/baltimore-blast-home-weekend/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-rickey-smiley-baltimore-comedy-factory-fri-0@weekendscout.app
-DTSTAMP:20261214T103459Z
+DTSTAMP:20261214T110947Z
 DTSTART:20261219T003000Z
 DTEND:20261219T023000Z
 SUMMARY:Rickey Smiley
@@ -393,7 +393,7 @@ URL:https://weekendscout.app/e/baltimore/rickey-smiley-baltimore-comedy-factory/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-port-discovery-winter-break-sat-0@weekendscout.app
-DTSTAMP:20261214T103459Z
+DTSTAMP:20261214T110947Z
 DTSTART:20261219T150000Z
 DTEND:20261219T220000Z
 SUMMARY:Winter fun at Port Discovery
@@ -409,7 +409,7 @@ URL:https://weekendscout.app/e/baltimore/port-discovery-winter-break/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-port-discovery-winter-break-sun-0@weekendscout.app
-DTSTAMP:20261214T103459Z
+DTSTAMP:20261214T110947Z
 DTSTART:20261220T160000Z
 DTEND:20261220T220000Z
 SUMMARY:Winter fun at Port Discovery

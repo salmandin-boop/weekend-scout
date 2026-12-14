@@ -9,69 +9,127 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:dallas-holidays-with-the-dso-2026-fri-0@weekendscout.app
-DTSTAMP:20261214T103459Z
-DTSTART:20261212T013000Z
-DTEND:20261212T033000Z
+DTSTAMP:20261214T110947Z
+DTSTART:20261219T013000Z
+DTEND:20261219T033000Z
 SUMMARY:Holidays with the DSO
 LOCATION:Meyerson Symphony Center\, 2301 Flora St\, Dallas\, TX 75201
 DESCRIPTION:The Dallas Symphony Orchestra\, Chorus and Children's Chorus p
- lay Christmas classics and sing-alongs\, led by Lawrence Loh. From $58. De
- tails: https://weekendscout.app/e/dallas/holidays-with-the-dso-2026/
+ lay Christmas classics and sing-alongs in the final weekend of the run. Fr
+ om $58. Details: https://weekendscout.app/e/dallas/holidays-with-the-dso-2
+ 026/
 URL:https://weekendscout.app/e/dallas/holidays-with-the-dso-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-holidays-with-the-dso-2026-sat-0@weekendscout.app
-DTSTAMP:20261214T103459Z
-DTSTART:20261212T200000Z
-DTEND:20261212T220000Z
+DTSTAMP:20261214T110947Z
+DTSTART:20261219T200000Z
+DTEND:20261219T220000Z
 SUMMARY:Holidays with the DSO
 LOCATION:Meyerson Symphony Center\, 2301 Flora St\, Dallas\, TX 75201
 DESCRIPTION:The Dallas Symphony Orchestra\, Chorus and Children's Chorus p
- lay Christmas classics and sing-alongs\, led by Lawrence Loh. From $58. De
- tails: https://weekendscout.app/e/dallas/holidays-with-the-dso-2026/
+ lay Christmas classics and sing-alongs in the final weekend of the run. Fr
+ om $58. Details: https://weekendscout.app/e/dallas/holidays-with-the-dso-2
+ 026/
 URL:https://weekendscout.app/e/dallas/holidays-with-the-dso-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-holidays-with-the-dso-2026-sat-1@weekendscout.app
-DTSTAMP:20261214T103459Z
-DTSTART:20261213T013000Z
-DTEND:20261213T033000Z
+DTSTAMP:20261214T110947Z
+DTSTART:20261220T013000Z
+DTEND:20261220T033000Z
 SUMMARY:Holidays with the DSO
 LOCATION:Meyerson Symphony Center\, 2301 Flora St\, Dallas\, TX 75201
 DESCRIPTION:The Dallas Symphony Orchestra\, Chorus and Children's Chorus p
- lay Christmas classics and sing-alongs\, led by Lawrence Loh. From $58. De
- tails: https://weekendscout.app/e/dallas/holidays-with-the-dso-2026/
+ lay Christmas classics and sing-alongs in the final weekend of the run. Fr
+ om $58. Details: https://weekendscout.app/e/dallas/holidays-with-the-dso-2
+ 026/
 URL:https://weekendscout.app/e/dallas/holidays-with-the-dso-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-holidays-with-the-dso-2026-sun-0@weekendscout.app
-DTSTAMP:20261214T103459Z
-DTSTART:20261213T200000Z
-DTEND:20261213T220000Z
+DTSTAMP:20261214T110947Z
+DTSTART:20261220T200000Z
+DTEND:20261220T220000Z
 SUMMARY:Holidays with the DSO
 LOCATION:Meyerson Symphony Center\, 2301 Flora St\, Dallas\, TX 75201
 DESCRIPTION:The Dallas Symphony Orchestra\, Chorus and Children's Chorus p
- lay Christmas classics and sing-alongs\, led by Lawrence Loh. From $58. De
- tails: https://weekendscout.app/e/dallas/holidays-with-the-dso-2026/
+ lay Christmas classics and sing-alongs in the final weekend of the run. Fr
+ om $58. Details: https://weekendscout.app/e/dallas/holidays-with-the-dso-2
+ 026/
 URL:https://weekendscout.app/e/dallas/holidays-with-the-dso-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:dallas-family-holidays-dso-2026-sat-0@weekendscout.app
-DTSTAMP:20261214T103459Z
-DTSTART:20261212T170000Z
-DTEND:20261212T190000Z
-SUMMARY:Family Holidays with the DSO
-LOCATION:Meyerson Symphony Center\, 2301 Flora St\, Dallas\, TX 75201
-DESCRIPTION:A one-hour\, kid-friendly holiday concert at 11 a.m.\, with pr
- e-concert activities from 9:45 a.m. From $48. Details: https://weekendscou
- t.app/e/dallas/family-holidays-dso-2026/
-URL:https://weekendscout.app/e/dallas/family-holidays-dso-2026/
+UID:dallas-ballet-north-texas-nutcracker-2026-fri-0@weekendscout.app
+DTSTAMP:20261214T110947Z
+DTSTART:20261219T020000Z
+DTEND:20261219T040000Z
+SUMMARY:The Nutcracker
+LOCATION:Moody Performance Hall\, 2520 Flora St\, Dallas\, TX 75201
+DESCRIPTION:Ballet North Texas dances the Tchaikovsky holiday classic\, wi
+ th five shows including a sensory-friendly Saturday matinee at 2 p.m. Chec
+ k ticket prices. Details: https://weekendscout.app/e/dallas/ballet-north-t
+ exas-nutcracker-2026/
+URL:https://weekendscout.app/e/dallas/ballet-north-texas-nutcracker-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:dallas-ballet-north-texas-nutcracker-2026-sat-0@weekendscout.app
+DTSTAMP:20261214T110947Z
+DTSTART:20261219T200000Z
+DTEND:20261219T220000Z
+SUMMARY:The Nutcracker
+LOCATION:Moody Performance Hall\, 2520 Flora St\, Dallas\, TX 75201
+DESCRIPTION:Ballet North Texas dances the Tchaikovsky holiday classic\, wi
+ th five shows including a sensory-friendly Saturday matinee at 2 p.m. Chec
+ k ticket prices. Details: https://weekendscout.app/e/dallas/ballet-north-t
+ exas-nutcracker-2026/
+URL:https://weekendscout.app/e/dallas/ballet-north-texas-nutcracker-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:dallas-ballet-north-texas-nutcracker-2026-sat-1@weekendscout.app
+DTSTAMP:20261214T110947Z
+DTSTART:20261220T020000Z
+DTEND:20261220T040000Z
+SUMMARY:The Nutcracker
+LOCATION:Moody Performance Hall\, 2520 Flora St\, Dallas\, TX 75201
+DESCRIPTION:Ballet North Texas dances the Tchaikovsky holiday classic\, wi
+ th five shows including a sensory-friendly Saturday matinee at 2 p.m. Chec
+ k ticket prices. Details: https://weekendscout.app/e/dallas/ballet-north-t
+ exas-nutcracker-2026/
+URL:https://weekendscout.app/e/dallas/ballet-north-texas-nutcracker-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:dallas-ballet-north-texas-nutcracker-2026-sun-0@weekendscout.app
+DTSTAMP:20261214T110947Z
+DTSTART:20261220T190000Z
+DTEND:20261220T210000Z
+SUMMARY:The Nutcracker
+LOCATION:Moody Performance Hall\, 2520 Flora St\, Dallas\, TX 75201
+DESCRIPTION:Ballet North Texas dances the Tchaikovsky holiday classic\, wi
+ th five shows including a sensory-friendly Saturday matinee at 2 p.m. Chec
+ k ticket prices. Details: https://weekendscout.app/e/dallas/ballet-north-t
+ exas-nutcracker-2026/
+URL:https://weekendscout.app/e/dallas/ballet-north-texas-nutcracker-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:dallas-ballet-north-texas-nutcracker-2026-sun-1@weekendscout.app
+DTSTAMP:20261214T110947Z
+DTSTART:20261220T230000Z
+DTEND:20261221T010000Z
+SUMMARY:The Nutcracker
+LOCATION:Moody Performance Hall\, 2520 Flora St\, Dallas\, TX 75201
+DESCRIPTION:Ballet North Texas dances the Tchaikovsky holiday classic\, wi
+ th five shows including a sensory-friendly Saturday matinee at 2 p.m. Chec
+ k ticket prices. Details: https://weekendscout.app/e/dallas/ballet-north-t
+ exas-nutcracker-2026/
+URL:https://weekendscout.app/e/dallas/ballet-north-texas-nutcracker-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-dtc-christmas-carol-2026-fri-0@weekendscout.app
-DTSTAMP:20261214T103459Z
-DTSTART:20261212T013000Z
-DTEND:20261212T033000Z
+DTSTAMP:20261214T110947Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+TRANSP:TRANSPARENT
 SUMMARY:A Christmas Carol
 LOCATION:Wyly Theatre\, 2400 Flora St\, Dallas\, TX 75201
 DESCRIPTION:Dallas Theater Center's 90-minute holiday ghost story runs thr
@@ -81,21 +139,10 @@ URL:https://weekendscout.app/e/dallas/dtc-christmas-carol-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-dtc-christmas-carol-2026-sat-0@weekendscout.app
-DTSTAMP:20261214T103459Z
-DTSTART:20261212T200000Z
-DTEND:20261212T220000Z
-SUMMARY:A Christmas Carol
-LOCATION:Wyly Theatre\, 2400 Flora St\, Dallas\, TX 75201
-DESCRIPTION:Dallas Theater Center's 90-minute holiday ghost story runs thr
- ough Dec. 27. Not recommended for children under 5. Tickets. Details: http
- s://weekendscout.app/e/dallas/dtc-christmas-carol-2026/
-URL:https://weekendscout.app/e/dallas/dtc-christmas-carol-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:dallas-dtc-christmas-carol-2026-sat-1@weekendscout.app
-DTSTAMP:20261214T103459Z
-DTSTART:20261213T013000Z
-DTEND:20261213T033000Z
+DTSTAMP:20261214T110947Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+TRANSP:TRANSPARENT
 SUMMARY:A Christmas Carol
 LOCATION:Wyly Theatre\, 2400 Flora St\, Dallas\, TX 75201
 DESCRIPTION:Dallas Theater Center's 90-minute holiday ghost story runs thr
@@ -105,9 +152,10 @@ URL:https://weekendscout.app/e/dallas/dtc-christmas-carol-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-dtc-christmas-carol-2026-sun-0@weekendscout.app
-DTSTAMP:20261214T103459Z
-DTSTART:20261213T200000Z
-DTEND:20261213T220000Z
+DTSTAMP:20261214T110947Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
 SUMMARY:A Christmas Carol
 LOCATION:Wyly Theatre\, 2400 Flora St\, Dallas\, TX 75201
 DESCRIPTION:Dallas Theater Center's 90-minute holiday ghost story runs thr
@@ -116,58 +164,22 @@ DESCRIPTION:Dallas Theater Center's 90-minute holiday ghost story runs thr
 URL:https://weekendscout.app/e/dallas/dtc-christmas-carol-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:dallas-stars-blues-2026-12-12-sat-0@weekendscout.app
-DTSTAMP:20261214T103459Z
-DTSTART:20261213T010000Z
-DTEND:20261213T030000Z
-SUMMARY:Dallas Stars vs. St. Louis Blues
+UID:dallas-mavericks-bulls-2026-12-19-sat-0@weekendscout.app
+DTSTAMP:20261214T110947Z
+DTSTART:20261220T010000Z
+DTEND:20261220T030000Z
+SUMMARY:Dallas Mavericks vs. Chicago Bulls
 LOCATION:American Airlines Center\, 2500 Victory Ave\, Dallas\, TX 75219
-DESCRIPTION:It's the Stars' Hall of Fame Game: doors open at 5:30 p.m. and
-  early arrivals get a commemorative poster. Tickets. Details: https://week
- endscout.app/e/dallas/stars-blues-2026-12-12/
-URL:https://weekendscout.app/e/dallas/stars-blues-2026-12-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:dallas-trixie-katya-dallas-2026-fri-0@weekendscout.app
-DTSTAMP:20261214T103459Z
-DTSTART:20261212T013000Z
-DTEND:20261212T033000Z
-SUMMARY:The Bald and the Beautiful LIVE: Very Bald\, Very Beautiful
-LOCATION:Music Hall at Fair Park\, 909 1st Ave\, Dallas\, TX 75210
-DESCRIPTION:Trixie Mattel and Katya bring their comedy podcast to the stag
- e for one night. Tickets. Details: https://weekendscout.app/e/dallas/trixi
- e-katya-dallas-2026/
-URL:https://weekendscout.app/e/dallas/trixie-katya-dallas-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:dallas-nutcracker-magical-christmas-ballet-dallas-sat-0@weekendscout.app
-DTSTAMP:20261214T103459Z
-DTSTART:20261212T210000Z
-DTEND:20261212T230000Z
-SUMMARY:NUTCRACKER! Magical Christmas Ballet
-LOCATION:Music Hall at Fair Park\, 909 1st Ave\, Dallas\, TX 75210
-DESCRIPTION:The touring Nutcracker production stops at Fair Park for two S
- aturday shows. Tickets. Details: https://weekendscout.app/e/dallas/nutcrac
- ker-magical-christmas-ballet-dallas/
-URL:https://weekendscout.app/e/dallas/nutcracker-magical-christmas-ballet-dallas/
-END:VEVENT
-BEGIN:VEVENT
-UID:dallas-nutcracker-magical-christmas-ballet-dallas-sat-1@weekendscout.app
-DTSTAMP:20261214T103459Z
-DTSTART:20261213T010000Z
-DTEND:20261213T030000Z
-SUMMARY:NUTCRACKER! Magical Christmas Ballet
-LOCATION:Music Hall at Fair Park\, 909 1st Ave\, Dallas\, TX 75210
-DESCRIPTION:The touring Nutcracker production stops at Fair Park for two S
- aturday shows. Tickets. Details: https://weekendscout.app/e/dallas/nutcrac
- ker-magical-christmas-ballet-dallas/
-URL:https://weekendscout.app/e/dallas/nutcracker-magical-christmas-ballet-dallas/
+DESCRIPTION:The Mavs host the Bulls on Saturday night at American Airlines
+  Center. Tickets. Details: https://weekendscout.app/e/dallas/mavericks-bul
+ ls-2026-12-19/
+URL:https://weekendscout.app/e/dallas/mavericks-bulls-2026-12-19/
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-arboretum-holiday-fri-0@weekendscout.app
-DTSTAMP:20261214T103459Z
-DTSTART:20261211T150000Z
-DTEND:20261212T040000Z
+DTSTAMP:20261214T110947Z
+DTSTART:20261218T150000Z
+DTEND:20261219T040000Z
 SUMMARY:Holiday at the Arboretum
 LOCATION:Dallas Arboretum\, 8525 Garland Rd\, Dallas\, TX 75218
 DESCRIPTION:Holiday gardens by day (9 a.m.–5 p.m.\; kids 3–12 from $17
@@ -178,9 +190,9 @@ URL:https://weekendscout.app/e/dallas/arboretum-holiday/
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-arboretum-holiday-sat-0@weekendscout.app
-DTSTAMP:20261214T103459Z
-DTSTART:20261212T150000Z
-DTEND:20261213T040000Z
+DTSTAMP:20261214T110947Z
+DTSTART:20261219T150000Z
+DTEND:20261220T040000Z
 SUMMARY:Holiday at the Arboretum
 LOCATION:Dallas Arboretum\, 8525 Garland Rd\, Dallas\, TX 75218
 DESCRIPTION:Holiday gardens by day (9 a.m.–5 p.m.\; kids 3–12 from $17
@@ -191,9 +203,9 @@ URL:https://weekendscout.app/e/dallas/arboretum-holiday/
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-arboretum-holiday-sun-0@weekendscout.app
-DTSTAMP:20261214T103459Z
-DTSTART:20261213T150000Z
-DTEND:20261214T040000Z
+DTSTAMP:20261214T110947Z
+DTSTART:20261220T150000Z
+DTEND:20261221T040000Z
 SUMMARY:Holiday at the Arboretum
 LOCATION:Dallas Arboretum\, 8525 Garland Rd\, Dallas\, TX 75218
 DESCRIPTION:Holiday gardens by day (9 a.m.–5 p.m.\; kids 3–12 from $17
@@ -203,82 +215,82 @@ DESCRIPTION:Holiday gardens by day (9 a.m.–5 p.m.\; kids 3–12 from $17
 URL:https://weekendscout.app/e/dallas/arboretum-holiday/
 END:VEVENT
 BEGIN:VEVENT
+UID:dallas-klyde-warren-dsa-shea-ferrara-2026-12-18-fri-0@weekendscout.app
+DTSTAMP:20261214T110947Z
+DTSTART:20261219T000000Z
+DTEND:20261219T020000Z
+SUMMARY:Dallas Sounds Amplified: Shea Ferrara
+LOCATION:Klyde Warren Park\, 2012 Woodall Rodgers Fwy\, Dallas\, TX 75201
+DESCRIPTION:Shea Ferrara plays a free Friday-evening set in the Dallas Sou
+ nds Amplified series on the park's Muse Family Performance Pavilion. Free.
+  Details: https://weekendscout.app/e/dallas/klyde-warren-dsa-shea-ferrara-
+ 2026-12-18/
+URL:https://weekendscout.app/e/dallas/klyde-warren-dsa-shea-ferrara-2026-12-18/
+END:VEVENT
+BEGIN:VEVENT
+UID:dallas-klyde-warren-santa-saturday-2026-12-19-sat-0@weekendscout.app
+DTSTAMP:20261214T110947Z
+DTSTART:20261219T190000Z
+DTEND:20261219T220000Z
+SUMMARY:Santa Saturday
+LOCATION:Klyde Warren Park\, 2012 Woodall Rodgers Fwy\, Dallas\, TX 75201
+DESCRIPTION:Santa visits Klyde Warren Park on Hart Boulevard on Saturday a
+ fternoon. Check event page. Details: https://weekendscout.app/e/dallas/kly
+ de-warren-santa-saturday-2026-12-19/
+URL:https://weekendscout.app/e/dallas/klyde-warren-santa-saturday-2026-12-19/
+END:VEVENT
+BEGIN:VEVENT
+UID:dallas-klyde-warren-villancicos-flamenco-2026-12-19-sat-0@weekendscout.app
+DTSTAMP:20261214T110947Z
+DTSTART:20261219T180000Z
+DTEND:20261219T200000Z
+SUMMARY:Christmas Villancicos with Flamenco Fever
+LOCATION:Klyde Warren Park\, 2012 Woodall Rodgers Fwy\, Dallas\, TX 75201
+DESCRIPTION:Flamenco Fever performs Spanish Christmas carols on the park's
+  performance pavilion. Check event page. Details: https://weekendscout.app
+ /e/dallas/klyde-warren-villancicos-flamenco-2026-12-19/
+URL:https://weekendscout.app/e/dallas/klyde-warren-villancicos-flamenco-2026-12-19/
+END:VEVENT
+BEGIN:VEVENT
 UID:dallas-texas-christkindl-market-fri-0@weekendscout.app
-DTSTAMP:20261214T103459Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
+DTSTAMP:20261214T110947Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
 TRANSP:TRANSPARENT
 SUMMARY:Texas Christkindl Market
 LOCATION:Globe Life Field North Plaza\, 1650 E Randol Mill Rd\, Arlington\
  , TX 76011
-DESCRIPTION:The free outdoor holiday market at Globe Life Field in Arlingt
- on runs through Dec. 23. Free entry. Details: https://weekendscout.app/e/d
- allas/texas-christkindl-market/
+DESCRIPTION:The free outdoor German-style holiday market at Globe Life Fie
+ ld in Arlington runs through Dec. 23. Free entry. Details: https://weekend
+ scout.app/e/dallas/texas-christkindl-market/
 URL:https://weekendscout.app/e/dallas/texas-christkindl-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-texas-christkindl-market-sat-0@weekendscout.app
-DTSTAMP:20261214T103459Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
+DTSTAMP:20261214T110947Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
 TRANSP:TRANSPARENT
 SUMMARY:Texas Christkindl Market
 LOCATION:Globe Life Field North Plaza\, 1650 E Randol Mill Rd\, Arlington\
  , TX 76011
-DESCRIPTION:The free outdoor holiday market at Globe Life Field in Arlingt
- on runs through Dec. 23. Free entry. Details: https://weekendscout.app/e/d
- allas/texas-christkindl-market/
+DESCRIPTION:The free outdoor German-style holiday market at Globe Life Fie
+ ld in Arlington runs through Dec. 23. Free entry. Details: https://weekend
+ scout.app/e/dallas/texas-christkindl-market/
 URL:https://weekendscout.app/e/dallas/texas-christkindl-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-texas-christkindl-market-sun-0@weekendscout.app
-DTSTAMP:20261214T103459Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTAMP:20261214T110947Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
 TRANSP:TRANSPARENT
 SUMMARY:Texas Christkindl Market
 LOCATION:Globe Life Field North Plaza\, 1650 E Randol Mill Rd\, Arlington\
  , TX 76011
-DESCRIPTION:The free outdoor holiday market at Globe Life Field in Arlingt
- on runs through Dec. 23. Free entry. Details: https://weekendscout.app/e/d
- allas/texas-christkindl-market/
+DESCRIPTION:The free outdoor German-style holiday market at Globe Life Fie
+ ld in Arlington runs through Dec. 23. Free entry. Details: https://weekend
+ scout.app/e/dallas/texas-christkindl-market/
 URL:https://weekendscout.app/e/dallas/texas-christkindl-market/
-END:VEVENT
-BEGIN:VEVENT
-UID:dallas-klyde-warren-night-market-2026-12-11-fri-0@weekendscout.app
-DTSTAMP:20261214T103459Z
-DTSTART:20261211T230000Z
-DTEND:20261212T040000Z
-SUMMARY:The Night Market
-LOCATION:Klyde Warren Park\, 2012 Woodall Rodgers Fwy\, Dallas\, TX 75201
-DESCRIPTION:Local vendors sell vintage\, streetwear\, jewelry\, art and ha
- ndmade goods\, with food and music on the East Lawn. Check event page. Det
- ails: https://weekendscout.app/e/dallas/klyde-warren-night-market-2026-12-
- 11/
-URL:https://weekendscout.app/e/dallas/klyde-warren-night-market-2026-12-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:dallas-klyde-warren-spark-2026-12-12-sat-0@weekendscout.app
-DTSTAMP:20261214T103459Z
-DTSTART:20261212T160000Z
-DTEND:20261212T180000Z
-SUMMARY:SPARK! in the Park
-LOCATION:Klyde Warren Park\, 2012 Woodall Rodgers Fwy\, Dallas\, TX 75201
-DESCRIPTION:Free pop-up creative activities in the Children's Park\, follo
- wed by the free Build Your City! craft from noon to 2 p.m. Free. Details: 
- https://weekendscout.app/e/dallas/klyde-warren-spark-2026-12-12/
-URL:https://weekendscout.app/e/dallas/klyde-warren-spark-2026-12-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:dallas-ramazinis-circus-klyde-warren-2026-sun-0@weekendscout.app
-DTSTAMP:20261214T103459Z
-DTSTART:20261213T180000Z
-DTEND:20261213T200000Z
-SUMMARY:The Ramazinis Circus Holiday Show
-LOCATION:Klyde Warren Park\, 2012 Woodall Rodgers Fwy\, Dallas\, TX 75201
-DESCRIPTION:A circus duo with Ringling Bros. roots performs acrobatics and
-  comedy for all ages in the Children's Park. Check event page. Details: ht
- tps://weekendscout.app/e/dallas/ramazinis-circus-klyde-warren-2026/
-URL:https://weekendscout.app/e/dallas/ramazinis-circus-klyde-warren-2026/
 END:VEVENT
 END:VCALENDAR
