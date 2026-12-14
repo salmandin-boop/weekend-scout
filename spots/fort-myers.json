@@ -1,8 +1,48 @@
 {
  "city": "fort-myers",
- "updated": "2026-12-02",
- "source": "Partial first pass (Dec 2, 2026): evergreen picks confirmed on official venue pages; dinner, lunch and drinks spots still to be added by the weekly update",
+ "updated": "2026-12-14",
+ "source": "Partial first pass (Dec 2, 2026): evergreen picks confirmed on official venue pages; dinner, lunch and drinks spots still to be added by the weekly update; dinner/lunch/drinks added Dec 2026 from OpenTable's Fort Myers date-night list, Visit Fort Myers listings/'best bars & bites downtown' guide and Luminary Hotel dining page",
  "spots": [
+  {
+   "name": "The Veranda",
+   "kind": "dinner",
+   "cuisine": "Steakhouse & seafood",
+   "area": "Downtown (River District)",
+   "lat": 26.6416348,
+   "lon": -81.8694348
+  },
+  {
+   "name": "The Silver King Coastal Kitchen",
+   "kind": "dinner",
+   "cuisine": "Mediterranean small plates & seafood",
+   "area": "Downtown (River District)",
+   "lat": 26.6452425,
+   "lon": -81.8709091
+  },
+  {
+   "name": "Oxbow Bar & Grill",
+   "kind": "lunch",
+   "cuisine": "Casual coastal / American (riverfront)",
+   "area": "Downtown (River District)",
+   "lat": 26.6470193,
+   "lon": -81.8710501
+  },
+  {
+   "name": "Ella Mae's Diner",
+   "kind": "lunch",
+   "cuisine": "Southern diner",
+   "area": "Downtown (River District)",
+   "lat": 26.6452425,
+   "lon": -81.8709091
+  },
+  {
+   "name": "Beacon Social Drinkery",
+   "kind": "drinks",
+   "cuisine": "Rooftop cocktails, wine & tapas",
+   "area": "Downtown (River District)",
+   "lat": 26.6452425,
+   "lon": -81.8709091
+  },
   {
    "name": "Edison and Ford Winter Estates",
    "kind": "always",

@@ -1,7 +1,7 @@
 {
  "city": "wichita",
- "updated": "2026-12-02",
- "source": "Well-known year-round attractions; coordinates from OpenStreetMap Nominatim (Nov 30, 2026); Botanica coordinates corrected to match tools/venues.json (701 N Amidon St) on Dec 2, 2026",
+ "updated": "2026-12-14",
+ "source": "Well-known year-round attractions; coordinates from OpenStreetMap Nominatim (Nov 30, 2026); Botanica coordinates corrected to match tools/venues.json (701 N Amidon St) on Dec 2, 2026; dinner/lunch/drinks added Dec 2026 from OpenTable (Wichita date-night, lunch, cocktails and Old Town lists/profiles) and Visit Wichita date-night guide",
  "spots": [
   {
    "name": "Botanica Wichita",
@@ -68,6 +68,54 @@
    "price": "Free",
    "blurb": "Brick-street district with restaurants and bars",
    "blurbEs": "Distrito de calles de ladrillo con restaurantes y bares"
+  },
+  {
+   "name": "Georges French Bistro",
+   "kind": "dinner",
+   "cuisine": "French",
+   "area": "College Hill",
+   "lat": 37.694165,
+   "lon": -97.282253
+  },
+  {
+   "name": "Siena Tuscan Steakhouse",
+   "kind": "dinner",
+   "cuisine": "Steakhouse / Tuscan",
+   "area": "Downtown",
+   "lat": 37.685726,
+   "lon": -97.335314
+  },
+  {
+   "name": "Larkspur Bistro and Bar",
+   "kind": "dinner",
+   "cuisine": "Mediterranean / American bistro",
+   "area": "Old Town",
+   "lat": 37.6862304,
+   "lon": -97.3273216
+  },
+  {
+   "name": "Vora Restaurant European",
+   "kind": "dinner",
+   "cuisine": "European",
+   "area": "East Douglas",
+   "lat": 37.68661,
+   "lon": -97.2971238
+  },
+  {
+   "name": "Dockum",
+   "kind": "drinks",
+   "cuisine": "Speakeasy cocktail bar",
+   "area": "Downtown",
+   "lat": 37.685696,
+   "lon": -97.335308
+  },
+  {
+   "name": "Lava & Tonic",
+   "kind": "drinks",
+   "cuisine": "Tiki cocktail bar",
+   "area": "Douglas Design District",
+   "lat": 37.6864863,
+   "lon": -97.3166293
   }
  ]
 }

@@ -8,188 +8,247 @@ X-WR-CALDESC:Hand-checked weekend picks in Boise, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:boise-steelheads-tulsa-oilers-2026-12-11-fri-0@weekendscout.app
-DTSTAMP:20261214T094324Z
-DTSTART:20261212T021000Z
-DTEND:20261212T041000Z
-SUMMARY:Idaho Steelheads vs. Tulsa Oilers
-LOCATION:Idaho Central Arena\, 233 S Capitol Blvd\, Boise\, ID 83702
-DESCRIPTION:ECHL hockey downtown on Friday and Saturday nights\; Saturday'
- s game has a Higgins & Rutledge giveaway. Tickets. Details: https://weeken
- dscout.app/e/boise/steelheads-tulsa-oilers-2026-12-11/
-URL:https://weekendscout.app/e/boise/steelheads-tulsa-oilers-2026-12-11/
+UID:boise-ballet-idaho-nutcracker-2026-12-18-fri-0@weekendscout.app
+DTSTAMP:20261214T101332Z
+DTSTART:20261219T020000Z
+DTEND:20261219T040000Z
+SUMMARY:Ballet Idaho: The Nutcracker
+LOCATION:Morrison Center for the Performing Arts\, 2201 W Friendship Ln\, 
+ Boise\, ID 83725
+DESCRIPTION:Ballet Idaho dances Tchaikovsky's holiday classic with the Boi
+ se Philharmonic playing the score live. Recommended for ages 5 and up\; ev
+ eryone needs a ticket. From $48.25 (fees included). Details: https://weeke
+ ndscout.app/e/boise/ballet-idaho-nutcracker-2026-12-18/
+URL:https://weekendscout.app/e/boise/ballet-idaho-nutcracker-2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
-UID:boise-steelheads-tulsa-oilers-2026-12-11-sat-0@weekendscout.app
-DTSTAMP:20261214T094324Z
-DTSTART:20261213T021000Z
-DTEND:20261213T041000Z
-SUMMARY:Idaho Steelheads vs. Tulsa Oilers
-LOCATION:Idaho Central Arena\, 233 S Capitol Blvd\, Boise\, ID 83702
-DESCRIPTION:ECHL hockey downtown on Friday and Saturday nights\; Saturday'
- s game has a Higgins & Rutledge giveaway. Tickets. Details: https://weeken
- dscout.app/e/boise/steelheads-tulsa-oilers-2026-12-11/
-URL:https://weekendscout.app/e/boise/steelheads-tulsa-oilers-2026-12-11/
+UID:boise-ballet-idaho-nutcracker-2026-12-18-sat-0@weekendscout.app
+DTSTAMP:20261214T101332Z
+DTSTART:20261219T210000Z
+DTEND:20261219T230000Z
+SUMMARY:Ballet Idaho: The Nutcracker
+LOCATION:Morrison Center for the Performing Arts\, 2201 W Friendship Ln\, 
+ Boise\, ID 83725
+DESCRIPTION:Ballet Idaho dances Tchaikovsky's holiday classic with the Boi
+ se Philharmonic playing the score live. Recommended for ages 5 and up\; ev
+ eryone needs a ticket. From $48.25 (fees included). Details: https://weeke
+ ndscout.app/e/boise/ballet-idaho-nutcracker-2026-12-18/
+URL:https://weekendscout.app/e/boise/ballet-idaho-nutcracker-2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
-UID:boise-winter-garden-aglow-2026-12-11-fri-0@weekendscout.app
-DTSTAMP:20261214T094324Z
-DTSTART:20261212T010000Z
-DTEND:20261212T040000Z
+UID:boise-ballet-idaho-nutcracker-2026-12-18-sat-1@weekendscout.app
+DTSTAMP:20261214T101332Z
+DTSTART:20261220T020000Z
+DTEND:20261220T040000Z
+SUMMARY:Ballet Idaho: The Nutcracker
+LOCATION:Morrison Center for the Performing Arts\, 2201 W Friendship Ln\, 
+ Boise\, ID 83725
+DESCRIPTION:Ballet Idaho dances Tchaikovsky's holiday classic with the Boi
+ se Philharmonic playing the score live. Recommended for ages 5 and up\; ev
+ eryone needs a ticket. From $48.25 (fees included). Details: https://weeke
+ ndscout.app/e/boise/ballet-idaho-nutcracker-2026-12-18/
+URL:https://weekendscout.app/e/boise/ballet-idaho-nutcracker-2026-12-18/
+END:VEVENT
+BEGIN:VEVENT
+UID:boise-ballet-idaho-nutcracker-2026-12-18-sun-0@weekendscout.app
+DTSTAMP:20261214T101332Z
+DTSTART:20261220T190000Z
+DTEND:20261220T210000Z
+SUMMARY:Ballet Idaho: The Nutcracker
+LOCATION:Morrison Center for the Performing Arts\, 2201 W Friendship Ln\, 
+ Boise\, ID 83725
+DESCRIPTION:Ballet Idaho dances Tchaikovsky's holiday classic with the Boi
+ se Philharmonic playing the score live. Recommended for ages 5 and up\; ev
+ eryone needs a ticket. From $48.25 (fees included). Details: https://weeke
+ ndscout.app/e/boise/ballet-idaho-nutcracker-2026-12-18/
+URL:https://weekendscout.app/e/boise/ballet-idaho-nutcracker-2026-12-18/
+END:VEVENT
+BEGIN:VEVENT
+UID:boise-ballet-idaho-nutcracker-2026-12-18-sun-1@weekendscout.app
+DTSTAMP:20261214T101332Z
+DTSTART:20261221T000000Z
+DTEND:20261221T020000Z
+SUMMARY:Ballet Idaho: The Nutcracker
+LOCATION:Morrison Center for the Performing Arts\, 2201 W Friendship Ln\, 
+ Boise\, ID 83725
+DESCRIPTION:Ballet Idaho dances Tchaikovsky's holiday classic with the Boi
+ se Philharmonic playing the score live. Recommended for ages 5 and up\; ev
+ eryone needs a ticket. From $48.25 (fees included). Details: https://weeke
+ ndscout.app/e/boise/ballet-idaho-nutcracker-2026-12-18/
+URL:https://weekendscout.app/e/boise/ballet-idaho-nutcracker-2026-12-18/
+END:VEVENT
+BEGIN:VEVENT
+UID:boise-winter-garden-aglow-2026-12-18-fri-0@weekendscout.app
+DTSTAMP:20261214T101332Z
+DTSTART:20261219T010000Z
+DTEND:20261219T040000Z
 SUMMARY:Winter Garden aGlow
 LOCATION:Idaho Botanical Garden\, 2355 Old Penitentiary Rd\, Boise\, ID 83
  712
 DESCRIPTION:The botanical garden's holiday light show\, with the Yuletide 
- Bar (21+) on Friday and Saturday and Santa on Sunday\, a discount night. T
- imed entry\; no pets. $20 adults\, $16 youth\; Sun discount $16/$11\; unde
- r 3 free. Details: https://weekendscout.app/e/boise/winter-garden-aglow-20
- 26-12-11/
-URL:https://weekendscout.app/e/boise/winter-garden-aglow-2026-12-11/
+ Bar on Friday and Saturday (plus a choir in the garden Friday) and Santa o
+ n Sunday. No pets\; trained service animals welcome. $20 adults\, $16 yout
+ h\; under 3 free. Details: https://weekendscout.app/e/boise/winter-garden-
+ aglow-2026-12-18/
+URL:https://weekendscout.app/e/boise/winter-garden-aglow-2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
-UID:boise-winter-garden-aglow-2026-12-11-sat-0@weekendscout.app
-DTSTAMP:20261214T094324Z
-DTSTART:20261213T010000Z
-DTEND:20261213T040000Z
+UID:boise-winter-garden-aglow-2026-12-18-sat-0@weekendscout.app
+DTSTAMP:20261214T101332Z
+DTSTART:20261220T010000Z
+DTEND:20261220T040000Z
 SUMMARY:Winter Garden aGlow
 LOCATION:Idaho Botanical Garden\, 2355 Old Penitentiary Rd\, Boise\, ID 83
  712
 DESCRIPTION:The botanical garden's holiday light show\, with the Yuletide 
- Bar (21+) on Friday and Saturday and Santa on Sunday\, a discount night. T
- imed entry\; no pets. $20 adults\, $16 youth\; Sun discount $16/$11\; unde
- r 3 free. Details: https://weekendscout.app/e/boise/winter-garden-aglow-20
- 26-12-11/
-URL:https://weekendscout.app/e/boise/winter-garden-aglow-2026-12-11/
+ Bar on Friday and Saturday (plus a choir in the garden Friday) and Santa o
+ n Sunday. No pets\; trained service animals welcome. $20 adults\, $16 yout
+ h\; under 3 free. Details: https://weekendscout.app/e/boise/winter-garden-
+ aglow-2026-12-18/
+URL:https://weekendscout.app/e/boise/winter-garden-aglow-2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
-UID:boise-winter-garden-aglow-2026-12-11-sun-0@weekendscout.app
-DTSTAMP:20261214T094324Z
-DTSTART:20261214T000000Z
-DTEND:20261214T030000Z
+UID:boise-winter-garden-aglow-2026-12-18-sun-0@weekendscout.app
+DTSTAMP:20261214T101332Z
+DTSTART:20261221T000000Z
+DTEND:20261221T030000Z
 SUMMARY:Winter Garden aGlow
 LOCATION:Idaho Botanical Garden\, 2355 Old Penitentiary Rd\, Boise\, ID 83
  712
 DESCRIPTION:The botanical garden's holiday light show\, with the Yuletide 
- Bar (21+) on Friday and Saturday and Santa on Sunday\, a discount night. T
- imed entry\; no pets. $20 adults\, $16 youth\; Sun discount $16/$11\; unde
- r 3 free. Details: https://weekendscout.app/e/boise/winter-garden-aglow-20
- 26-12-11/
-URL:https://weekendscout.app/e/boise/winter-garden-aglow-2026-12-11/
+ Bar on Friday and Saturday (plus a choir in the garden Friday) and Santa o
+ n Sunday. No pets\; trained service animals welcome. $20 adults\, $16 yout
+ h\; under 3 free. Details: https://weekendscout.app/e/boise/winter-garden-
+ aglow-2026-12-18/
+URL:https://weekendscout.app/e/boise/winter-garden-aglow-2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
-UID:boise-holidays-on-the-grove-2026-12-11-fri-0@weekendscout.app
-DTSTAMP:20261214T094324Z
-DTSTART:20261211T230000Z
-DTEND:20261212T030000Z
+UID:boise-holidays-on-the-grove-2026-12-18-fri-0@weekendscout.app
+DTSTAMP:20261214T101332Z
+DTSTART:20261218T230000Z
+DTEND:20261219T030000Z
 SUMMARY:Holidays on the Grove
 LOCATION:Grove Plaza\, 827 W Main St\, Boise\, ID 83702
-DESCRIPTION:Evening holiday programming with vendors on downtown's Grove P
- laza: the Capital Quad Choir on Friday\, and singer Kendra Kae at 4 p.m. p
- lus Santa Paws from 5 to 7 p.m. on Saturday. Weather permitting. Free to a
- ttend. Details: https://weekendscout.app/e/boise/holidays-on-the-grove-202
- 6-12-11/
-URL:https://weekendscout.app/e/boise/holidays-on-the-grove-2026-12-11/
+DESCRIPTION:The last weekend of holiday vendors on downtown's Grove Plaza:
+  the Amity Elementary School Choir sings at 6 p.m. Friday\, and Santa visi
+ ts from 5 to 7 p.m. Saturday. Weather permitting. Free to attend. Details:
+  https://weekendscout.app/e/boise/holidays-on-the-grove-2026-12-18/
+URL:https://weekendscout.app/e/boise/holidays-on-the-grove-2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
-UID:boise-holidays-on-the-grove-2026-12-11-sat-0@weekendscout.app
-DTSTAMP:20261214T094324Z
-DTSTART:20261212T230000Z
-DTEND:20261213T030000Z
+UID:boise-holidays-on-the-grove-2026-12-18-sat-0@weekendscout.app
+DTSTAMP:20261214T101332Z
+DTSTART:20261219T230000Z
+DTEND:20261220T030000Z
 SUMMARY:Holidays on the Grove
 LOCATION:Grove Plaza\, 827 W Main St\, Boise\, ID 83702
-DESCRIPTION:Evening holiday programming with vendors on downtown's Grove P
- laza: the Capital Quad Choir on Friday\, and singer Kendra Kae at 4 p.m. p
- lus Santa Paws from 5 to 7 p.m. on Saturday. Weather permitting. Free to a
- ttend. Details: https://weekendscout.app/e/boise/holidays-on-the-grove-202
- 6-12-11/
-URL:https://weekendscout.app/e/boise/holidays-on-the-grove-2026-12-11/
+DESCRIPTION:The last weekend of holiday vendors on downtown's Grove Plaza:
+  the Amity Elementary School Choir sings at 6 p.m. Friday\, and Santa visi
+ ts from 5 to 7 p.m. Saturday. Weather permitting. Free to attend. Details:
+  https://weekendscout.app/e/boise/holidays-on-the-grove-2026-12-18/
+URL:https://weekendscout.app/e/boise/holidays-on-the-grove-2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
-UID:boise-capital-city-public-market-2026-12-12-sat-0@weekendscout.app
-DTSTAMP:20261214T094324Z
-DTSTART:20261212T163000Z
-DTEND:20261212T203000Z
+UID:boise-capital-city-public-market-2026-12-19-sat-0@weekendscout.app
+DTSTAMP:20261214T101332Z
+DTSTART:20261219T163000Z
+DTEND:20261219T203000Z
 SUMMARY:Capital City Public Market
 LOCATION:Grove Plaza\, 827 W Main St\, Boise\, ID 83702
-DESCRIPTION:Downtown's Saturday market with local food\, makers\, nonprofi
- ts and live music\; it runs every Saturday through Dec 19. Free. Details: 
- https://weekendscout.app/e/boise/capital-city-public-market-2026-12-12/
-URL:https://weekendscout.app/e/boise/capital-city-public-market-2026-12-12/
+DESCRIPTION:Downtown's Saturday market with local food\, makers and live m
+ usic holds its last market of the season this Saturday. Free. Details: htt
+ ps://weekendscout.app/e/boise/capital-city-public-market-2026-12-19/
+URL:https://weekendscout.app/e/boise/capital-city-public-market-2026-12-19/
 END:VEVENT
 BEGIN:VEVENT
-UID:boise-a-little-princess-2026-12-11-fri-0@weekendscout.app
-DTSTAMP:20261214T094324Z
-DTSTART:20261212T023000Z
-DTEND:20261212T043000Z
+UID:boise-zoo-boise-3-dollar-days-2026-12-19-sat-0@weekendscout.app
+DTSTAMP:20261214T101332Z
+DTSTART:20261219T170000Z
+DTEND:20261220T000000Z
+SUMMARY:Zoo Boise $3 admission days
+LOCATION:Zoo Boise\, 355 Julia Davis Dr\, Boise\, ID 83702
+DESCRIPTION:Zoo Boise's winter-break deal starts Saturday: $3 admission da
+ ily through Dec 31\, with $3.33 hot dogs\, popcorn and fountain drinks. La
+ st admission is 4 p.m. $3 admission. Details: https://weekendscout.app/e/b
+ oise/zoo-boise-3-dollar-days-2026-12-19/
+URL:https://weekendscout.app/e/boise/zoo-boise-3-dollar-days-2026-12-19/
+END:VEVENT
+BEGIN:VEVENT
+UID:boise-zoo-boise-3-dollar-days-2026-12-19-sun-0@weekendscout.app
+DTSTAMP:20261214T101332Z
+DTSTART:20261220T170000Z
+DTEND:20261221T000000Z
+SUMMARY:Zoo Boise $3 admission days
+LOCATION:Zoo Boise\, 355 Julia Davis Dr\, Boise\, ID 83702
+DESCRIPTION:Zoo Boise's winter-break deal starts Saturday: $3 admission da
+ ily through Dec 31\, with $3.33 hot dogs\, popcorn and fountain drinks. La
+ st admission is 4 p.m. $3 admission. Details: https://weekendscout.app/e/b
+ oise/zoo-boise-3-dollar-days-2026-12-19/
+URL:https://weekendscout.app/e/boise/zoo-boise-3-dollar-days-2026-12-19/
+END:VEVENT
+BEGIN:VEVENT
+UID:boise-front-street-fights-37-2026-12-18-fri-0@weekendscout.app
+DTSTAMP:20261214T101332Z
+DTSTART:20261219T020000Z
+DTEND:20261219T040000Z
+SUMMARY:Front Street Fights 37
+LOCATION:Idaho Central Arena\, 233 S Capitol Blvd\, Boise\, ID 83702
+DESCRIPTION:A night of live combat-sports bouts at the downtown arena on F
+ riday. Check ticket prices. Details: https://weekendscout.app/e/boise/fron
+ t-street-fights-37-2026-12-18/
+URL:https://weekendscout.app/e/boise/front-street-fights-37-2026-12-18/
+END:VEVENT
+BEGIN:VEVENT
+UID:boise-candlelight-christmas-boise-2026-12-18-fri-0@weekendscout.app
+DTSTAMP:20261214T101332Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+TRANSP:TRANSPARENT
+SUMMARY:Candlelight: Christmas concerts
+LOCATION:Egyptian Theatre\, 700 W Main St\, Boise\, ID 83702
+DESCRIPTION:Holiday music by candlelight in the historic Egyptian Theatre:
+  Christmas Classics on Friday and Christmas Carols on Strings on Saturday.
+  From $46. Details: https://weekendscout.app/e/boise/candlelight-christmas
+ -boise-2026-12-18/
+URL:https://weekendscout.app/e/boise/candlelight-christmas-boise-2026-12-18/
+END:VEVENT
+BEGIN:VEVENT
+UID:boise-candlelight-christmas-boise-2026-12-18-sat-0@weekendscout.app
+DTSTAMP:20261214T101332Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+TRANSP:TRANSPARENT
+SUMMARY:Candlelight: Christmas concerts
+LOCATION:Egyptian Theatre\, 700 W Main St\, Boise\, ID 83702
+DESCRIPTION:Holiday music by candlelight in the historic Egyptian Theatre:
+  Christmas Classics on Friday and Christmas Carols on Strings on Saturday.
+  From $46. Details: https://weekendscout.app/e/boise/candlelight-christmas
+ -boise-2026-12-18/
+URL:https://weekendscout.app/e/boise/candlelight-christmas-boise-2026-12-18/
+END:VEVENT
+BEGIN:VEVENT
+UID:boise-a-little-princess-2026-12-18-fri-0@weekendscout.app
+DTSTAMP:20261214T101332Z
+DTSTART:20261219T023000Z
+DTEND:20261219T043000Z
 SUMMARY:A Little Princess
 LOCATION:Boise Little Theater\, 100 E Fort St\, Boise\, ID 83702
 DESCRIPTION:The community theater's holiday-season production of the class
- ic story\, running through Dec 19. Tickets. Details: https://weekendscout.
- app/e/boise/a-little-princess-2026-12-11/
-URL:https://weekendscout.app/e/boise/a-little-princess-2026-12-11/
+ ic story plays its final weekend\, closing Saturday. Tickets. Details: htt
+ ps://weekendscout.app/e/boise/a-little-princess-2026-12-18/
+URL:https://weekendscout.app/e/boise/a-little-princess-2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
-UID:boise-a-little-princess-2026-12-11-sat-0@weekendscout.app
-DTSTAMP:20261214T094324Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
+UID:boise-a-little-princess-2026-12-18-sat-0@weekendscout.app
+DTSTAMP:20261214T101332Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
 TRANSP:TRANSPARENT
 SUMMARY:A Little Princess
 LOCATION:Boise Little Theater\, 100 E Fort St\, Boise\, ID 83702
 DESCRIPTION:The community theater's holiday-season production of the class
- ic story\, running through Dec 19. Tickets. Details: https://weekendscout.
- app/e/boise/a-little-princess-2026-12-11/
-URL:https://weekendscout.app/e/boise/a-little-princess-2026-12-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:boise-a-little-princess-2026-12-11-sun-0@weekendscout.app
-DTSTAMP:20261214T094324Z
-DTSTART:20261213T210000Z
-DTEND:20261213T230000Z
-SUMMARY:A Little Princess
-LOCATION:Boise Little Theater\, 100 E Fort St\, Boise\, ID 83702
-DESCRIPTION:The community theater's holiday-season production of the class
- ic story\, running through Dec 19. Tickets. Details: https://weekendscout.
- app/e/boise/a-little-princess-2026-12-11/
-URL:https://weekendscout.app/e/boise/a-little-princess-2026-12-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:boise-boise-state-mbb-tamucc-2026-12-12-sat-0@weekendscout.app
-DTSTAMP:20261214T094324Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-TRANSP:TRANSPARENT
-SUMMARY:Boise State Men's Basketball vs. Texas A&M-Corpus Christi
-LOCATION:ExtraMile Arena\, 1910 University Dr\, Boise\, ID 83725
-DESCRIPTION:The Broncos host the Islanders in a nonconference game on camp
- us. Tickets. Details: https://weekendscout.app/e/boise/boise-state-mbb-tam
- ucc-2026-12-12/
-URL:https://weekendscout.app/e/boise/boise-state-mbb-tamucc-2026-12-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:boise-millennial-choirs-fall-on-your-knees-2026-fri-0@weekendscout.app
-DTSTAMP:20261214T094324Z
-DTSTART:20261212T000000Z
-DTEND:20261212T020000Z
-SUMMARY:Millennial Choirs & Orchestras: Fall on Your Knees
-LOCATION:Morrison Center for the Performing Arts\, 2201 W Friendship Ln\, 
- Boise\, ID 83725
-DESCRIPTION:A youth choir and orchestra's Christmas concert\, with two per
- formances on Friday. Tickets. Details: https://weekendscout.app/e/boise/mi
- llennial-choirs-fall-on-your-knees-2026/
-URL:https://weekendscout.app/e/boise/millennial-choirs-fall-on-your-knees-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:boise-millennial-choirs-fall-on-your-knees-2026-fri-1@weekendscout.app
-DTSTAMP:20261214T094324Z
-DTSTART:20261212T030000Z
-DTEND:20261212T050000Z
-SUMMARY:Millennial Choirs & Orchestras: Fall on Your Knees
-LOCATION:Morrison Center for the Performing Arts\, 2201 W Friendship Ln\, 
- Boise\, ID 83725
-DESCRIPTION:A youth choir and orchestra's Christmas concert\, with two per
- formances on Friday. Tickets. Details: https://weekendscout.app/e/boise/mi
- llennial-choirs-fall-on-your-knees-2026/
-URL:https://weekendscout.app/e/boise/millennial-choirs-fall-on-your-knees-2026/
+ ic story plays its final weekend\, closing Saturday. Tickets. Details: htt
+ ps://weekendscout.app/e/boise/a-little-princess-2026-12-18/
+URL:https://weekendscout.app/e/boise/a-little-princess-2026-12-18/
 END:VEVENT
 END:VCALENDAR
