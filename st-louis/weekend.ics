@@ -8,339 +8,452 @@ X-WR-CALDESC:Hand-checked weekend picks in St. Louis, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:st-louis-blues-lightning-sun-0@weekendscout.app
-DTSTAMP:20261214T083729Z
-DTSTART:20261214T010000Z
-DTEND:20261214T030000Z
-SUMMARY:Blues vs. Lightning
-LOCATION:Enterprise Center\, 1401 Clark Ave\, St. Louis\, MO 63103
-DESCRIPTION:The St. Louis Blues host the Tampa Bay Lightning in a Sunday n
- ight game downtown. Tickets. Details: https://weekendscout.app/e/st-louis/
- blues-lightning/
-URL:https://weekendscout.app/e/st-louis/blues-lightning/
-END:VEVENT
-BEGIN:VEVENT
-UID:st-louis-slu-billikens-depaul-sat-0@weekendscout.app
-DTSTAMP:20261214T083729Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-TRANSP:TRANSPARENT
-SUMMARY:Billikens vs. DePaul
-LOCATION:Chaifetz Arena\, 1 S Compton Ave\, St. Louis\, MO 63103
-DESCRIPTION:Saint Louis University men's basketball hosts DePaul on Saturd
- ay in the home half of a new home-and-home series. Tip-off time had not be
- en posted when we checked. Check ticket prices. Details: https://weekendsc
- out.app/e/st-louis/slu-billikens-depaul/
-URL:https://weekendscout.app/e/st-louis/slu-billikens-depaul/
-END:VEVENT
-BEGIN:VEVENT
-UID:st-louis-slso-in-unison-christmas-fri-0@weekendscout.app
-DTSTAMP:20261214T083729Z
-DTSTART:20261212T013000Z
-DTEND:20261212T033000Z
-SUMMARY:IN UNISON Christmas
+UID:st-louis-slso-mercy-holiday-celebration-fri-0@weekendscout.app
+DTSTAMP:20261214T090752Z
+DTSTART:20261218T163000Z
+DTEND:20261218T183000Z
+SUMMARY:Mercy Holiday Celebration
 LOCATION:Powell Hall\, 718 N Grand Blvd\, St. Louis\, MO 63103
-DESCRIPTION:St. Louis-born singer and actor Jenifer Lewis returns to Powel
- l Hall for the first time since 2012\, joining the St. Louis Symphony and 
- the IN UNISON Chorus under Kevin McBeth for a holiday concert. Check ticke
- t prices. Details: https://weekendscout.app/e/st-louis/slso-in-unison-chri
- stmas/
-URL:https://weekendscout.app/e/st-louis/slso-in-unison-christmas/
+DESCRIPTION:Broadway star Norm Lewis joins the St. Louis Symphony Orchestr
+ a and Chorus\, led by Erin Freeman\, for a holiday concert of carols and s
+ easonal favorites old and new. Check ticket prices. Details: https://weeke
+ ndscout.app/e/st-louis/slso-mercy-holiday-celebration/
+URL:https://weekendscout.app/e/st-louis/slso-mercy-holiday-celebration/
 END:VEVENT
 BEGIN:VEVENT
-UID:st-louis-slso-muppet-christmas-carol-sat-0@weekendscout.app
-DTSTAMP:20261214T083729Z
-DTSTART:20261213T010000Z
-DTEND:20261213T030000Z
-SUMMARY:The Muppet Christmas Carol in Concert
+UID:st-louis-slso-mercy-holiday-celebration-fri-1@weekendscout.app
+DTSTAMP:20261214T090752Z
+DTSTART:20261219T013000Z
+DTEND:20261219T033000Z
+SUMMARY:Mercy Holiday Celebration
 LOCATION:Powell Hall\, 718 N Grand Blvd\, St. Louis\, MO 63103
-DESCRIPTION:The St. Louis Symphony plays the score live while The Muppet C
- hristmas Carol screens at Powell Hall. Runs about 2 hours with intermissio
- n\, and audio description is available for the film. Check ticket prices. 
- Details: https://weekendscout.app/e/st-louis/slso-muppet-christmas-carol/
-URL:https://weekendscout.app/e/st-louis/slso-muppet-christmas-carol/
+DESCRIPTION:Broadway star Norm Lewis joins the St. Louis Symphony Orchestr
+ a and Chorus\, led by Erin Freeman\, for a holiday concert of carols and s
+ easonal favorites old and new. Check ticket prices. Details: https://weeke
+ ndscout.app/e/st-louis/slso-mercy-holiday-celebration/
+URL:https://weekendscout.app/e/st-louis/slso-mercy-holiday-celebration/
 END:VEVENT
 BEGIN:VEVENT
-UID:st-louis-slso-muppet-christmas-carol-sun-0@weekendscout.app
-DTSTAMP:20261214T083729Z
-DTSTART:20261213T200000Z
-DTEND:20261213T220000Z
-SUMMARY:The Muppet Christmas Carol in Concert
+UID:st-louis-slso-mercy-holiday-celebration-sat-0@weekendscout.app
+DTSTAMP:20261214T090752Z
+DTSTART:20261219T200000Z
+DTEND:20261219T220000Z
+SUMMARY:Mercy Holiday Celebration
 LOCATION:Powell Hall\, 718 N Grand Blvd\, St. Louis\, MO 63103
-DESCRIPTION:The St. Louis Symphony plays the score live while The Muppet C
- hristmas Carol screens at Powell Hall. Runs about 2 hours with intermissio
- n\, and audio description is available for the film. Check ticket prices. 
- Details: https://weekendscout.app/e/st-louis/slso-muppet-christmas-carol/
-URL:https://weekendscout.app/e/st-louis/slso-muppet-christmas-carol/
+DESCRIPTION:Broadway star Norm Lewis joins the St. Louis Symphony Orchestr
+ a and Chorus\, led by Erin Freeman\, for a holiday concert of carols and s
+ easonal favorites old and new. Check ticket prices. Details: https://weeke
+ ndscout.app/e/st-louis/slso-mercy-holiday-celebration/
+URL:https://weekendscout.app/e/st-louis/slso-mercy-holiday-celebration/
 END:VEVENT
 BEGIN:VEVENT
-UID:st-louis-slso-muppet-christmas-carol-sun-1@weekendscout.app
-DTSTAMP:20261214T083729Z
-DTSTART:20261214T010000Z
-DTEND:20261214T030000Z
-SUMMARY:The Muppet Christmas Carol in Concert
+UID:st-louis-slso-mercy-holiday-celebration-sat-1@weekendscout.app
+DTSTAMP:20261214T090752Z
+DTSTART:20261220T013000Z
+DTEND:20261220T033000Z
+SUMMARY:Mercy Holiday Celebration
 LOCATION:Powell Hall\, 718 N Grand Blvd\, St. Louis\, MO 63103
-DESCRIPTION:The St. Louis Symphony plays the score live while The Muppet C
- hristmas Carol screens at Powell Hall. Runs about 2 hours with intermissio
- n\, and audio description is available for the film. Check ticket prices. 
- Details: https://weekendscout.app/e/st-louis/slso-muppet-christmas-carol/
-URL:https://weekendscout.app/e/st-louis/slso-muppet-christmas-carol/
+DESCRIPTION:Broadway star Norm Lewis joins the St. Louis Symphony Orchestr
+ a and Chorus\, led by Erin Freeman\, for a holiday concert of carols and s
+ easonal favorites old and new. Check ticket prices. Details: https://weeke
+ ndscout.app/e/st-louis/slso-mercy-holiday-celebration/
+URL:https://weekendscout.app/e/st-louis/slso-mercy-holiday-celebration/
 END:VEVENT
 BEGIN:VEVENT
-UID:st-louis-brett-eldredge-fox-sat-0@weekendscout.app
-DTSTAMP:20261214T083729Z
-DTSTART:20261213T020000Z
-DTEND:20261213T040000Z
-SUMMARY:Brett Eldredge: Glow 10 Year Anniversary Tour
+UID:st-louis-slso-mercy-holiday-celebration-sun-0@weekendscout.app
+DTSTAMP:20261214T090752Z
+DTSTART:20261220T200000Z
+DTEND:20261220T220000Z
+SUMMARY:Mercy Holiday Celebration
+LOCATION:Powell Hall\, 718 N Grand Blvd\, St. Louis\, MO 63103
+DESCRIPTION:Broadway star Norm Lewis joins the St. Louis Symphony Orchestr
+ a and Chorus\, led by Erin Freeman\, for a holiday concert of carols and s
+ easonal favorites old and new. Check ticket prices. Details: https://weeke
+ ndscout.app/e/st-louis/slso-mercy-holiday-celebration/
+URL:https://weekendscout.app/e/st-louis/slso-mercy-holiday-celebration/
+END:VEVENT
+BEGIN:VEVENT
+UID:st-louis-cirque-dreams-holidaze-fox-fri-0@weekendscout.app
+DTSTAMP:20261214T090752Z
+DTSTART:20261219T010000Z
+DTEND:20261219T030000Z
+SUMMARY:Cirque Dreams Holidaze
 LOCATION:Fabulous Fox Theatre\, 527 N Grand Blvd\, St. Louis\, MO 63103
-DESCRIPTION:Country singer Brett Eldredge brings his holiday Glow 10 Year 
- Anniversary Tour to the Fox for one Saturday night show. Tickets. Details:
-  https://weekendscout.app/e/st-louis/brett-eldredge-fox/
-URL:https://weekendscout.app/e/st-louis/brett-eldredge-fox/
+DESCRIPTION:Broadway-style holiday show packed with circus acts\, followin
+ g Clara into the fantasy world of Holidaze on Christmas Eve\; about 1.5 ho
+ urs with intermission. Friday is Kids' Night: a free ticket for kids 17 an
+ d under with each full-price adult ticket in select sections. From $34.50.
+  Details: https://weekendscout.app/e/st-louis/cirque-dreams-holidaze-fox/
+URL:https://weekendscout.app/e/st-louis/cirque-dreams-holidaze-fox/
 END:VEVENT
 BEGIN:VEVENT
-UID:st-louis-love-actually-in-concert-fox-sun-0@weekendscout.app
-DTSTAMP:20261214T083729Z
-DTSTART:20261214T010000Z
-DTEND:20261214T030000Z
-SUMMARY:Love Actually in Concert
+UID:st-louis-cirque-dreams-holidaze-fox-sat-0@weekendscout.app
+DTSTAMP:20261214T090752Z
+DTSTART:20261219T170000Z
+DTEND:20261219T190000Z
+SUMMARY:Cirque Dreams Holidaze
 LOCATION:Fabulous Fox Theatre\, 527 N Grand Blvd\, St. Louis\, MO 63103
-DESCRIPTION:The holiday rom-com Love Actually screens with a live orchestr
- a playing Craig Armstrong's score and the film's holiday favorites. Everyo
- ne needs a ticket regardless of age. From $49.50. Details: https://weekend
- scout.app/e/st-louis/love-actually-in-concert-fox/
-URL:https://weekendscout.app/e/st-louis/love-actually-in-concert-fox/
+DESCRIPTION:Broadway-style holiday show packed with circus acts\, followin
+ g Clara into the fantasy world of Holidaze on Christmas Eve\; about 1.5 ho
+ urs with intermission. Friday is Kids' Night: a free ticket for kids 17 an
+ d under with each full-price adult ticket in select sections. From $34.50.
+  Details: https://weekendscout.app/e/st-louis/cirque-dreams-holidaze-fox/
+URL:https://weekendscout.app/e/st-louis/cirque-dreams-holidaze-fox/
 END:VEVENT
 BEGIN:VEVENT
-UID:st-louis-preacher-lawson-helium-fri-0@weekendscout.app
-DTSTAMP:20261214T083729Z
-DTSTART:20261212T010000Z
-DTEND:20261212T030000Z
-SUMMARY:Preacher Lawson
-LOCATION:Helium Comedy Club\, 1151 St Louis Galleria St\, St. Louis\, MO 6
- 3117
-DESCRIPTION:America's Got Talent standout Preacher Lawson headlines five s
- hows over the weekend. Helium is an 18+ venue with a two-item minimum. Che
- ck ticket prices. Details: https://weekendscout.app/e/st-louis/preacher-la
- wson-helium/
-URL:https://weekendscout.app/e/st-louis/preacher-lawson-helium/
+UID:st-louis-cirque-dreams-holidaze-fox-sat-1@weekendscout.app
+DTSTAMP:20261214T090752Z
+DTSTART:20261219T210000Z
+DTEND:20261219T230000Z
+SUMMARY:Cirque Dreams Holidaze
+LOCATION:Fabulous Fox Theatre\, 527 N Grand Blvd\, St. Louis\, MO 63103
+DESCRIPTION:Broadway-style holiday show packed with circus acts\, followin
+ g Clara into the fantasy world of Holidaze on Christmas Eve\; about 1.5 ho
+ urs with intermission. Friday is Kids' Night: a free ticket for kids 17 an
+ d under with each full-price adult ticket in select sections. From $34.50.
+  Details: https://weekendscout.app/e/st-louis/cirque-dreams-holidaze-fox/
+URL:https://weekendscout.app/e/st-louis/cirque-dreams-holidaze-fox/
 END:VEVENT
 BEGIN:VEVENT
-UID:st-louis-preacher-lawson-helium-fri-1@weekendscout.app
-DTSTAMP:20261214T083729Z
-DTSTART:20261212T031500Z
-DTEND:20261212T051500Z
-SUMMARY:Preacher Lawson
-LOCATION:Helium Comedy Club\, 1151 St Louis Galleria St\, St. Louis\, MO 6
- 3117
-DESCRIPTION:America's Got Talent standout Preacher Lawson headlines five s
- hows over the weekend. Helium is an 18+ venue with a two-item minimum. Che
- ck ticket prices. Details: https://weekendscout.app/e/st-louis/preacher-la
- wson-helium/
-URL:https://weekendscout.app/e/st-louis/preacher-lawson-helium/
+UID:st-louis-cirque-dreams-holidaze-fox-sat-2@weekendscout.app
+DTSTAMP:20261214T090752Z
+DTSTART:20261220T010000Z
+DTEND:20261220T030000Z
+SUMMARY:Cirque Dreams Holidaze
+LOCATION:Fabulous Fox Theatre\, 527 N Grand Blvd\, St. Louis\, MO 63103
+DESCRIPTION:Broadway-style holiday show packed with circus acts\, followin
+ g Clara into the fantasy world of Holidaze on Christmas Eve\; about 1.5 ho
+ urs with intermission. Friday is Kids' Night: a free ticket for kids 17 an
+ d under with each full-price adult ticket in select sections. From $34.50.
+  Details: https://weekendscout.app/e/st-louis/cirque-dreams-holidaze-fox/
+URL:https://weekendscout.app/e/st-louis/cirque-dreams-holidaze-fox/
 END:VEVENT
 BEGIN:VEVENT
-UID:st-louis-preacher-lawson-helium-sat-0@weekendscout.app
-DTSTAMP:20261214T083729Z
-DTSTART:20261213T010000Z
-DTEND:20261213T030000Z
-SUMMARY:Preacher Lawson
-LOCATION:Helium Comedy Club\, 1151 St Louis Galleria St\, St. Louis\, MO 6
- 3117
-DESCRIPTION:America's Got Talent standout Preacher Lawson headlines five s
- hows over the weekend. Helium is an 18+ venue with a two-item minimum. Che
- ck ticket prices. Details: https://weekendscout.app/e/st-louis/preacher-la
- wson-helium/
-URL:https://weekendscout.app/e/st-louis/preacher-lawson-helium/
+UID:st-louis-nutcracker-magical-christmas-ballet-fox-sun-0@weekendscout.app
+DTSTAMP:20261214T090752Z
+DTSTART:20261220T200000Z
+DTEND:20261220T220000Z
+SUMMARY:Nutcracker! Magical Christmas Ballet
+LOCATION:Fabulous Fox Theatre\, 527 N Grand Blvd\, St. Louis\, MO 63103
+DESCRIPTION:Touring holiday ballet set to Tchaikovsky's score\, with an in
+ ternational cast\, puppetry and European-made sets and costumes. The 2 p.m
+ . show is audio described\; everyone needs a ticket regardless of age. Fro
+ m $35.50. Details: https://weekendscout.app/e/st-louis/nutcracker-magical-
+ christmas-ballet-fox/
+URL:https://weekendscout.app/e/st-louis/nutcracker-magical-christmas-ballet-fox/
 END:VEVENT
 BEGIN:VEVENT
-UID:st-louis-preacher-lawson-helium-sat-1@weekendscout.app
-DTSTAMP:20261214T083729Z
-DTSTART:20261213T033000Z
-DTEND:20261213T053000Z
-SUMMARY:Preacher Lawson
-LOCATION:Helium Comedy Club\, 1151 St Louis Galleria St\, St. Louis\, MO 6
- 3117
-DESCRIPTION:America's Got Talent standout Preacher Lawson headlines five s
- hows over the weekend. Helium is an 18+ venue with a two-item minimum. Che
- ck ticket prices. Details: https://weekendscout.app/e/st-louis/preacher-la
- wson-helium/
-URL:https://weekendscout.app/e/st-louis/preacher-lawson-helium/
+UID:st-louis-nutcracker-magical-christmas-ballet-fox-sun-1@weekendscout.app
+DTSTAMP:20261214T090752Z
+DTSTART:20261221T003000Z
+DTEND:20261221T023000Z
+SUMMARY:Nutcracker! Magical Christmas Ballet
+LOCATION:Fabulous Fox Theatre\, 527 N Grand Blvd\, St. Louis\, MO 63103
+DESCRIPTION:Touring holiday ballet set to Tchaikovsky's score\, with an in
+ ternational cast\, puppetry and European-made sets and costumes. The 2 p.m
+ . show is audio described\; everyone needs a ticket regardless of age. Fro
+ m $35.50. Details: https://weekendscout.app/e/st-louis/nutcracker-magical-
+ christmas-ballet-fox/
+URL:https://weekendscout.app/e/st-louis/nutcracker-magical-christmas-ballet-fox/
 END:VEVENT
 BEGIN:VEVENT
-UID:st-louis-preacher-lawson-helium-sun-0@weekendscout.app
-DTSTAMP:20261214T083729Z
-DTSTART:20261214T010000Z
-DTEND:20261214T030000Z
-SUMMARY:Preacher Lawson
-LOCATION:Helium Comedy Club\, 1151 St Louis Galleria St\, St. Louis\, MO 6
- 3117
-DESCRIPTION:America's Got Talent standout Preacher Lawson headlines five s
- hows over the weekend. Helium is an 18+ venue with a two-item minimum. Che
- ck ticket prices. Details: https://weekendscout.app/e/st-louis/preacher-la
- wson-helium/
-URL:https://weekendscout.app/e/st-louis/preacher-lawson-helium/
+UID:st-louis-slb-nutcracker-touhill-fri-0@weekendscout.app
+DTSTAMP:20261214T090752Z
+DTSTART:20261219T010000Z
+DTEND:20261219T030000Z
+SUMMARY:Saint Louis Ballet: The Nutcracker
+LOCATION:Touhill Performing Arts Center\, 1 Touhill Circle\, St. Louis\, M
+ O 63121
+DESCRIPTION:Saint Louis Ballet's Gen Horiuchi production of The Nutcracker
+ \, with a cast of more than 120 dancers. Children under 3 can sit on a lap
+  with a free lap pass from the ticket office. From $49. Details: https://w
+ eekendscout.app/e/st-louis/slb-nutcracker-touhill/
+URL:https://weekendscout.app/e/st-louis/slb-nutcracker-touhill/
 END:VEVENT
 BEGIN:VEVENT
-UID:st-louis-slam-winter-celebrations-sat-0@weekendscout.app
-DTSTAMP:20261214T083729Z
-DTSTART:20261212T160000Z
-DTEND:20261212T220000Z
-SUMMARY:Winter Celebrations at SLAM
-LOCATION:Saint Louis Art Museum\, 1 Fine Arts Dr\, St. Louis\, MO 63110
-DESCRIPTION:Free family festival of holiday traditions from around the wor
- ld\, with art activities\, a Winter Wonderland Family Lounge and stage per
- formances from 11:30 a.m. to 3 p.m. Saturday brings Nutcracker excerpts an
- d a Misfit Marionettes puppet show\; Sunday has Irish dance\, Danza Folkl
- órica St. Louis and a youth orchestra. Free. Details: https://weekendscou
- t.app/e/st-louis/slam-winter-celebrations/
-URL:https://weekendscout.app/e/st-louis/slam-winter-celebrations/
+UID:st-louis-slb-nutcracker-touhill-sat-0@weekendscout.app
+DTSTAMP:20261214T090752Z
+DTSTART:20261219T200000Z
+DTEND:20261219T220000Z
+SUMMARY:Saint Louis Ballet: The Nutcracker
+LOCATION:Touhill Performing Arts Center\, 1 Touhill Circle\, St. Louis\, M
+ O 63121
+DESCRIPTION:Saint Louis Ballet's Gen Horiuchi production of The Nutcracker
+ \, with a cast of more than 120 dancers. Children under 3 can sit on a lap
+  with a free lap pass from the ticket office. From $49. Details: https://w
+ eekendscout.app/e/st-louis/slb-nutcracker-touhill/
+URL:https://weekendscout.app/e/st-louis/slb-nutcracker-touhill/
 END:VEVENT
 BEGIN:VEVENT
-UID:st-louis-slam-winter-celebrations-sun-0@weekendscout.app
-DTSTAMP:20261214T083729Z
-DTSTART:20261213T160000Z
-DTEND:20261213T220000Z
-SUMMARY:Winter Celebrations at SLAM
-LOCATION:Saint Louis Art Museum\, 1 Fine Arts Dr\, St. Louis\, MO 63110
-DESCRIPTION:Free family festival of holiday traditions from around the wor
- ld\, with art activities\, a Winter Wonderland Family Lounge and stage per
- formances from 11:30 a.m. to 3 p.m. Saturday brings Nutcracker excerpts an
- d a Misfit Marionettes puppet show\; Sunday has Irish dance\, Danza Folkl
- órica St. Louis and a youth orchestra. Free. Details: https://weekendscou
- t.app/e/st-louis/slam-winter-celebrations/
-URL:https://weekendscout.app/e/st-louis/slam-winter-celebrations/
+UID:st-louis-slb-nutcracker-touhill-sat-1@weekendscout.app
+DTSTAMP:20261214T090752Z
+DTSTART:20261220T010000Z
+DTEND:20261220T030000Z
+SUMMARY:Saint Louis Ballet: The Nutcracker
+LOCATION:Touhill Performing Arts Center\, 1 Touhill Circle\, St. Louis\, M
+ O 63121
+DESCRIPTION:Saint Louis Ballet's Gen Horiuchi production of The Nutcracker
+ \, with a cast of more than 120 dancers. Children under 3 can sit on a lap
+  with a free lap pass from the ticket office. From $49. Details: https://w
+ eekendscout.app/e/st-louis/slb-nutcracker-touhill/
+URL:https://weekendscout.app/e/st-louis/slb-nutcracker-touhill/
+END:VEVENT
+BEGIN:VEVENT
+UID:st-louis-slb-nutcracker-touhill-sun-0@weekendscout.app
+DTSTAMP:20261214T090752Z
+DTSTART:20261220T200000Z
+DTEND:20261220T220000Z
+SUMMARY:Saint Louis Ballet: The Nutcracker
+LOCATION:Touhill Performing Arts Center\, 1 Touhill Circle\, St. Louis\, M
+ O 63121
+DESCRIPTION:Saint Louis Ballet's Gen Horiuchi production of The Nutcracker
+ \, with a cast of more than 120 dancers. Children under 3 can sit on a lap
+  with a free lap pass from the ticket office. From $49. Details: https://w
+ eekendscout.app/e/st-louis/slb-nutcracker-touhill/
+URL:https://weekendscout.app/e/st-louis/slb-nutcracker-touhill/
 END:VEVENT
 BEGIN:VEVENT
 UID:st-louis-winterfest-kiener-plaza-fri-0@weekendscout.app
-DTSTAMP:20261214T083729Z
-DTSTART:20261211T220000Z
-DTEND:20261212T020000Z
+DTSTAMP:20261214T090752Z
+DTSTART:20261218T220000Z
+DTEND:20261219T020000Z
 SUMMARY:Winterfest at Kiener Plaza
 LOCATION:Kiener Plaza\, 500 Chestnut St\, St. Louis\, MO 63101
-DESCRIPTION:Free downtown winter festival\, open through Jan. 3\, with an 
- outdoor skating rink (rentals $15 adults\, $10 ages 3–15\; kids skate fr
- ee Friday\; free with your own skates). Saturday from 3 to 5 p.m. brings i
- ce carving and a holiday market. Free. Details: https://weekendscout.app/e
- /st-louis/winterfest-kiener-plaza/
+DESCRIPTION:Free downtown winter festival with an outdoor skating rink (re
+ ntals $15 adults\, $10 ages 3–15\; kids skate free Friday\; free with yo
+ ur own skates). Saturday from 2 to 7 p.m. adds an art gallery. Free. Detai
+ ls: https://weekendscout.app/e/st-louis/winterfest-kiener-plaza/
 URL:https://weekendscout.app/e/st-louis/winterfest-kiener-plaza/
 END:VEVENT
 BEGIN:VEVENT
 UID:st-louis-winterfest-kiener-plaza-sat-0@weekendscout.app
-DTSTAMP:20261214T083729Z
-DTSTART:20261212T180000Z
-DTEND:20261213T020000Z
+DTSTAMP:20261214T090752Z
+DTSTART:20261219T180000Z
+DTEND:20261220T020000Z
 SUMMARY:Winterfest at Kiener Plaza
 LOCATION:Kiener Plaza\, 500 Chestnut St\, St. Louis\, MO 63101
-DESCRIPTION:Free downtown winter festival\, open through Jan. 3\, with an 
- outdoor skating rink (rentals $15 adults\, $10 ages 3–15\; kids skate fr
- ee Friday\; free with your own skates). Saturday from 3 to 5 p.m. brings i
- ce carving and a holiday market. Free. Details: https://weekendscout.app/e
- /st-louis/winterfest-kiener-plaza/
+DESCRIPTION:Free downtown winter festival with an outdoor skating rink (re
+ ntals $15 adults\, $10 ages 3–15\; kids skate free Friday\; free with yo
+ ur own skates). Saturday from 2 to 7 p.m. adds an art gallery. Free. Detai
+ ls: https://weekendscout.app/e/st-louis/winterfest-kiener-plaza/
 URL:https://weekendscout.app/e/st-louis/winterfest-kiener-plaza/
 END:VEVENT
 BEGIN:VEVENT
 UID:st-louis-winterfest-kiener-plaza-sun-0@weekendscout.app
-DTSTAMP:20261214T083729Z
-DTSTART:20261213T180000Z
-DTEND:20261214T020000Z
+DTSTAMP:20261214T090752Z
+DTSTART:20261220T180000Z
+DTEND:20261221T020000Z
 SUMMARY:Winterfest at Kiener Plaza
 LOCATION:Kiener Plaza\, 500 Chestnut St\, St. Louis\, MO 63101
-DESCRIPTION:Free downtown winter festival\, open through Jan. 3\, with an 
- outdoor skating rink (rentals $15 adults\, $10 ages 3–15\; kids skate fr
- ee Friday\; free with your own skates). Saturday from 3 to 5 p.m. brings i
- ce carving and a holiday market. Free. Details: https://weekendscout.app/e
- /st-louis/winterfest-kiener-plaza/
+DESCRIPTION:Free downtown winter festival with an outdoor skating rink (re
+ ntals $15 adults\, $10 ages 3–15\; kids skate free Friday\; free with yo
+ ur own skates). Saturday from 2 to 7 p.m. adds an art gallery. Free. Detai
+ ls: https://weekendscout.app/e/st-louis/winterfest-kiener-plaza/
 URL:https://weekendscout.app/e/st-louis/winterfest-kiener-plaza/
 END:VEVENT
 BEGIN:VEVENT
 UID:st-louis-garden-glow-mobot-fri-0@weekendscout.app
-DTSTAMP:20261214T083729Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-TRANSP:TRANSPARENT
+DTSTAMP:20261214T090752Z
+DTSTART:20261218T223000Z
+DTEND:20261219T040000Z
 SUMMARY:Garden Glow
 LOCATION:Missouri Botanical Garden\, 4344 Shaw Blvd\, St. Louis\, MO 63110
 DESCRIPTION:Nearly two million lights fill the Missouri Botanical Garden f
- or its holiday light walk\, about a mile long\; admission includes the Hol
- iday Flower and Train Show. Nonmember adult tickets run $22–$25 dependin
- g on the night\, kids 12 and under less\; buy before 4:30 p.m. for the bes
- t rate. Check ticket prices. Details: https://weekendscout.app/e/st-louis/
- garden-glow-mobot/
+ or its holiday light walk\, open 4:30 to 10 p.m. with last entry at 8:45. 
+ Nonmember adult tickets run $22–$25 depending on the night and kids 12 a
+ nd under $6–$12\; buy before 4:30 p.m. for the best rate. Check ticket p
+ rices. Details: https://weekendscout.app/e/st-louis/garden-glow-mobot/
 URL:https://weekendscout.app/e/st-louis/garden-glow-mobot/
 END:VEVENT
 BEGIN:VEVENT
 UID:st-louis-garden-glow-mobot-sat-0@weekendscout.app
-DTSTAMP:20261214T083729Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-TRANSP:TRANSPARENT
+DTSTAMP:20261214T090752Z
+DTSTART:20261219T223000Z
+DTEND:20261220T040000Z
 SUMMARY:Garden Glow
 LOCATION:Missouri Botanical Garden\, 4344 Shaw Blvd\, St. Louis\, MO 63110
 DESCRIPTION:Nearly two million lights fill the Missouri Botanical Garden f
- or its holiday light walk\, about a mile long\; admission includes the Hol
- iday Flower and Train Show. Nonmember adult tickets run $22–$25 dependin
- g on the night\, kids 12 and under less\; buy before 4:30 p.m. for the bes
- t rate. Check ticket prices. Details: https://weekendscout.app/e/st-louis/
- garden-glow-mobot/
+ or its holiday light walk\, open 4:30 to 10 p.m. with last entry at 8:45. 
+ Nonmember adult tickets run $22–$25 depending on the night and kids 12 a
+ nd under $6–$12\; buy before 4:30 p.m. for the best rate. Check ticket p
+ rices. Details: https://weekendscout.app/e/st-louis/garden-glow-mobot/
 URL:https://weekendscout.app/e/st-louis/garden-glow-mobot/
 END:VEVENT
 BEGIN:VEVENT
 UID:st-louis-garden-glow-mobot-sun-0@weekendscout.app
-DTSTAMP:20261214T083729Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-TRANSP:TRANSPARENT
+DTSTAMP:20261214T090752Z
+DTSTART:20261220T223000Z
+DTEND:20261221T040000Z
 SUMMARY:Garden Glow
 LOCATION:Missouri Botanical Garden\, 4344 Shaw Blvd\, St. Louis\, MO 63110
 DESCRIPTION:Nearly two million lights fill the Missouri Botanical Garden f
- or its holiday light walk\, about a mile long\; admission includes the Hol
- iday Flower and Train Show. Nonmember adult tickets run $22–$25 dependin
- g on the night\, kids 12 and under less\; buy before 4:30 p.m. for the bes
- t rate. Check ticket prices. Details: https://weekendscout.app/e/st-louis/
- garden-glow-mobot/
+ or its holiday light walk\, open 4:30 to 10 p.m. with last entry at 8:45. 
+ Nonmember adult tickets run $22–$25 depending on the night and kids 12 a
+ nd under $6–$12\; buy before 4:30 p.m. for the best rate. Check ticket p
+ rices. Details: https://weekendscout.app/e/st-louis/garden-glow-mobot/
 URL:https://weekendscout.app/e/st-louis/garden-glow-mobot/
 END:VEVENT
 BEGIN:VEVENT
 UID:st-louis-st-charles-christmas-traditions-fri-0@weekendscout.app
-DTSTAMP:20261214T083729Z
-DTSTART:20261212T000000Z
-DTEND:20261212T023000Z
+DTSTAMP:20261214T090752Z
+DTSTART:20261219T000000Z
+DTEND:20261219T023000Z
 SUMMARY:Saint Charles Christmas Traditions
 LOCATION:Historic Main Street\, Main St\, St. Charles\, MO 63301
 DESCRIPTION:Free Dickens-style holiday festival on Historic Main Street wi
- th Victorian carolers\, roasted chestnuts and costumed Legends of Christma
- s characters. Santa welcomes visitors at the Historic KATY Train Depot in 
- Frontier Park on Saturdays and Sundays. Free. Details: https://weekendscou
- t.app/e/st-louis/st-charles-christmas-traditions/
+ th Victorian carolers and costumed Legends of Christmas characters. Santa 
+ welcomes visitors at the Historic KATY Train Depot in Frontier Park on Sat
+ urday and Sunday. Free. Details: https://weekendscout.app/e/st-louis/st-ch
+ arles-christmas-traditions/
 URL:https://weekendscout.app/e/st-louis/st-charles-christmas-traditions/
 END:VEVENT
 BEGIN:VEVENT
 UID:st-louis-st-charles-christmas-traditions-sat-0@weekendscout.app
-DTSTAMP:20261214T083729Z
-DTSTART:20261212T180000Z
-DTEND:20261213T023000Z
+DTSTAMP:20261214T090752Z
+DTSTART:20261219T180000Z
+DTEND:20261220T023000Z
 SUMMARY:Saint Charles Christmas Traditions
 LOCATION:Historic Main Street\, Main St\, St. Charles\, MO 63301
 DESCRIPTION:Free Dickens-style holiday festival on Historic Main Street wi
- th Victorian carolers\, roasted chestnuts and costumed Legends of Christma
- s characters. Santa welcomes visitors at the Historic KATY Train Depot in 
- Frontier Park on Saturdays and Sundays. Free. Details: https://weekendscou
- t.app/e/st-louis/st-charles-christmas-traditions/
+ th Victorian carolers and costumed Legends of Christmas characters. Santa 
+ welcomes visitors at the Historic KATY Train Depot in Frontier Park on Sat
+ urday and Sunday. Free. Details: https://weekendscout.app/e/st-louis/st-ch
+ arles-christmas-traditions/
 URL:https://weekendscout.app/e/st-louis/st-charles-christmas-traditions/
 END:VEVENT
 BEGIN:VEVENT
 UID:st-louis-st-charles-christmas-traditions-sun-0@weekendscout.app
-DTSTAMP:20261214T083729Z
-DTSTART:20261213T180000Z
-DTEND:20261213T230000Z
+DTSTAMP:20261214T090752Z
+DTSTART:20261220T180000Z
+DTEND:20261220T230000Z
 SUMMARY:Saint Charles Christmas Traditions
 LOCATION:Historic Main Street\, Main St\, St. Charles\, MO 63301
 DESCRIPTION:Free Dickens-style holiday festival on Historic Main Street wi
- th Victorian carolers\, roasted chestnuts and costumed Legends of Christma
- s characters. Santa welcomes visitors at the Historic KATY Train Depot in 
- Frontier Park on Saturdays and Sundays. Free. Details: https://weekendscou
- t.app/e/st-louis/st-charles-christmas-traditions/
+ th Victorian carolers and costumed Legends of Christmas characters. Santa 
+ welcomes visitors at the Historic KATY Train Depot in Frontier Park on Sat
+ urday and Sunday. Free. Details: https://weekendscout.app/e/st-louis/st-ch
+ arles-christmas-traditions/
 URL:https://weekendscout.app/e/st-louis/st-charles-christmas-traditions/
+END:VEVENT
+BEGIN:VEVENT
+UID:st-louis-slam-festive-friday-fri-0@weekendscout.app
+DTSTAMP:20261214T090752Z
+DTSTART:20261218T220000Z
+DTEND:20261219T020000Z
+SUMMARY:Festive Friday at SLAM
+LOCATION:Saint Louis Art Museum\, 1 Fine Arts Dr\, St. Louis\, MO 63110
+DESCRIPTION:The last Festive Friday of the season brings free holiday prog
+ rams from 4 to 8 p.m.: art-making\, a gallery talk\, the Vox Una Youth Cho
+ rale\, the Greenleaf Singers and a 7 p.m. Town and Country Symphony Orches
+ tra concert (check its ticket link). A holiday pop-up bar runs in Sculptur
+ e Hall. Free. Details: https://weekendscout.app/e/st-louis/slam-festive-fr
+ iday/
+URL:https://weekendscout.app/e/st-louis/slam-festive-friday/
+END:VEVENT
+BEGIN:VEVENT
+UID:st-louis-slu-billikens-jackson-state-sun-0@weekendscout.app
+DTSTAMP:20261214T090752Z
+DTSTART:20261220T200000Z
+DTEND:20261220T220000Z
+SUMMARY:Billikens vs. Jackson State
+LOCATION:Chaifetz Arena\, 1 S Compton Ave\, St. Louis\, MO 63103
+DESCRIPTION:Saint Louis University men's basketball hosts Jackson State in
+  a Sunday afternoon nonconference game. Check ticket prices. Details: http
+ s://weekendscout.app/e/st-louis/slu-billikens-jackson-state/
+URL:https://weekendscout.app/e/st-louis/slu-billikens-jackson-state/
+END:VEVENT
+BEGIN:VEVENT
+UID:st-louis-ryan-davis-helium-fri-0@weekendscout.app
+DTSTAMP:20261214T090752Z
+DTSTART:20261219T010000Z
+DTEND:20261219T030000Z
+SUMMARY:Ryan Davis
+LOCATION:Helium Comedy Club\, 1151 St Louis Galleria St\, St. Louis\, MO 6
+ 3117
+DESCRIPTION:Charlotte comedian Ryan Davis\, seen on All Def Comedy and Cur
+ b Your Enthusiasm\, headlines five shows. Helium is an 18+ venue with a tw
+ o-item minimum. Check ticket prices. Details: https://weekendscout.app/e/s
+ t-louis/ryan-davis-helium/
+URL:https://weekendscout.app/e/st-louis/ryan-davis-helium/
+END:VEVENT
+BEGIN:VEVENT
+UID:st-louis-ryan-davis-helium-fri-1@weekendscout.app
+DTSTAMP:20261214T090752Z
+DTSTART:20261219T031500Z
+DTEND:20261219T051500Z
+SUMMARY:Ryan Davis
+LOCATION:Helium Comedy Club\, 1151 St Louis Galleria St\, St. Louis\, MO 6
+ 3117
+DESCRIPTION:Charlotte comedian Ryan Davis\, seen on All Def Comedy and Cur
+ b Your Enthusiasm\, headlines five shows. Helium is an 18+ venue with a tw
+ o-item minimum. Check ticket prices. Details: https://weekendscout.app/e/s
+ t-louis/ryan-davis-helium/
+URL:https://weekendscout.app/e/st-louis/ryan-davis-helium/
+END:VEVENT
+BEGIN:VEVENT
+UID:st-louis-ryan-davis-helium-sat-0@weekendscout.app
+DTSTAMP:20261214T090752Z
+DTSTART:20261220T010000Z
+DTEND:20261220T030000Z
+SUMMARY:Ryan Davis
+LOCATION:Helium Comedy Club\, 1151 St Louis Galleria St\, St. Louis\, MO 6
+ 3117
+DESCRIPTION:Charlotte comedian Ryan Davis\, seen on All Def Comedy and Cur
+ b Your Enthusiasm\, headlines five shows. Helium is an 18+ venue with a tw
+ o-item minimum. Check ticket prices. Details: https://weekendscout.app/e/s
+ t-louis/ryan-davis-helium/
+URL:https://weekendscout.app/e/st-louis/ryan-davis-helium/
+END:VEVENT
+BEGIN:VEVENT
+UID:st-louis-ryan-davis-helium-sat-1@weekendscout.app
+DTSTAMP:20261214T090752Z
+DTSTART:20261220T033000Z
+DTEND:20261220T053000Z
+SUMMARY:Ryan Davis
+LOCATION:Helium Comedy Club\, 1151 St Louis Galleria St\, St. Louis\, MO 6
+ 3117
+DESCRIPTION:Charlotte comedian Ryan Davis\, seen on All Def Comedy and Cur
+ b Your Enthusiasm\, headlines five shows. Helium is an 18+ venue with a tw
+ o-item minimum. Check ticket prices. Details: https://weekendscout.app/e/s
+ t-louis/ryan-davis-helium/
+URL:https://weekendscout.app/e/st-louis/ryan-davis-helium/
+END:VEVENT
+BEGIN:VEVENT
+UID:st-louis-ryan-davis-helium-sun-0@weekendscout.app
+DTSTAMP:20261214T090752Z
+DTSTART:20261221T010000Z
+DTEND:20261221T030000Z
+SUMMARY:Ryan Davis
+LOCATION:Helium Comedy Club\, 1151 St Louis Galleria St\, St. Louis\, MO 6
+ 3117
+DESCRIPTION:Charlotte comedian Ryan Davis\, seen on All Def Comedy and Cur
+ b Your Enthusiasm\, headlines five shows. Helium is an 18+ venue with a tw
+ o-item minimum. Check ticket prices. Details: https://weekendscout.app/e/s
+ t-louis/ryan-davis-helium/
+URL:https://weekendscout.app/e/st-louis/ryan-davis-helium/
+END:VEVENT
+BEGIN:VEVENT
+UID:st-louis-el-monstero-pageant-fri-0@weekendscout.app
+DTSTAMP:20261214T090752Z
+DTSTART:20261219T020000Z
+DTEND:20261219T040000Z
+SUMMARY:El Monstero: A Tribute to Pink Floyd
+LOCATION:The Pageant\, 6161 Delmar Blvd\, St. Louis\, MO 63112
+DESCRIPTION:The Pink Floyd tribute El Monstero plays two nights at The Pag
+ eant in the Delmar Loop. Tickets. Details: https://weekendscout.app/e/st-l
+ ouis/el-monstero-pageant/
+URL:https://weekendscout.app/e/st-louis/el-monstero-pageant/
+END:VEVENT
+BEGIN:VEVENT
+UID:st-louis-el-monstero-pageant-sat-0@weekendscout.app
+DTSTAMP:20261214T090752Z
+DTSTART:20261220T020000Z
+DTEND:20261220T040000Z
+SUMMARY:El Monstero: A Tribute to Pink Floyd
+LOCATION:The Pageant\, 6161 Delmar Blvd\, St. Louis\, MO 63112
+DESCRIPTION:The Pink Floyd tribute El Monstero plays two nights at The Pag
+ eant in the Delmar Loop. Tickets. Details: https://weekendscout.app/e/st-l
+ ouis/el-monstero-pageant/
+URL:https://weekendscout.app/e/st-louis/el-monstero-pageant/
 END:VEVENT
 END:VCALENDAR

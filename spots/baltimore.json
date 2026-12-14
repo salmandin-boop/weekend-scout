@@ -1,7 +1,7 @@
 {
  "city": "baltimore",
- "updated": "2026-12-07",
- "source": "Baltimore Magazine Best Restaurants 2026 and Visit Baltimore (baltimore.org) guides; coordinates from baltimore.org listing/event Google Maps links, lexingtonmarket.com map link, and Wikipedia coordinates for the National Aquarium, Fort McHenry and AVAM.",
+ "updated": "2026-12-14",
+ "source": "Baltimore Magazine Best Restaurants 2026 and Visit Baltimore (baltimore.org) guides; coordinates from baltimore.org listing/event Google Maps links, lexingtonmarket.com map link, and Wikipedia coordinates for the National Aquarium, Fort McHenry and AVAM. Dec 2026: Towson Tavern from OpenTable's best lunch restaurants in Towson list, coordinates from its OpenTable listing.",
  "spots": [
   {
    "name": "The Prime Rib",
@@ -74,6 +74,14 @@
    "area": "Downtown",
    "lat": 39.2910717,
    "lon": -76.6216858
+  },
+  {
+   "name": "Towson Tavern",
+   "kind": "lunch",
+   "cuisine": "American",
+   "area": "Towson",
+   "lat": 39.401137,
+   "lon": -76.6017998
   },
   {
    "name": "B&O Railroad Museum",

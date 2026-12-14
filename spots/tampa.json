@@ -1,7 +1,7 @@
 {
  "city": "tampa",
- "updated": "2026-12-07",
- "source": "New dinner, lunch and drinks picks from the MICHELIN Guide Tampa listings via Visit Tampa Bay's MICHELIN page (Nov 2026), coordinates from each MICHELIN Guide page's map; Columbia and Armature Works coordinates from latitude.to and Mapcarta (OpenStreetMap); sights from Mapcarta, latitude.to and arenasmap",
+ "updated": "2026-12-14",
+ "source": "New dinner, lunch and drinks picks from the MICHELIN Guide Tampa listings via Visit Tampa Bay's MICHELIN page (Nov 2026), coordinates from each MICHELIN Guide page's map; Columbia and Armature Works coordinates from latitude.to and Mapcarta (OpenStreetMap); sights from Mapcarta, latitude.to and arenasmap; Tantō (Tampa Magazine Buzz List 2026, OpenTable) and Soul de Cuba Cafe (OpenTable) added Dec 2026 with coordinates from their OpenTable pages",
  "spots": [
   {
    "name": "Columbia Restaurant",
@@ -82,6 +82,22 @@
    "area": "South Tampa",
    "lat": 27.936286,
    "lon": -82.502576
+  },
+  {
+   "name": "Tantō",
+   "kind": "drinks",
+   "cuisine": "Japanese cocktail bar",
+   "area": "Tampa Heights",
+   "lat": 27.9624333,
+   "lon": -82.4641615
+  },
+  {
+   "name": "Soul de Cuba Cafe",
+   "kind": "lunch",
+   "cuisine": "Cuban",
+   "area": "Seminole Heights",
+   "lat": 28.0061861,
+   "lon": -82.4596841
   },
   {
    "name": "The Florida Aquarium",

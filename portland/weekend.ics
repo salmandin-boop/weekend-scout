@@ -8,277 +8,110 @@ X-WR-CALDESC:Hand-checked weekend picks in Portland, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:portland-portland-public-menorah-fri-0@weekendscout.app
-DTSTAMP:20261214T083729Z
-DTSTART:20261212T000000Z
-DTEND:20261212T023000Z
-SUMMARY:Portland's Public Menorah at The Square
-LOCATION:Pioneer Courthouse Square\, 701 SW 6th Ave\, Portland\, OR 97204
-DESCRIPTION:Chabad Center for Jewish Life lights Portland's Public Menorah
-  at Pioneer Courthouse Square for the final nights of Chanukah\, Friday an
- d Saturday. Free. Details: https://weekendscout.app/e/portland/portland-pu
- blic-menorah/
-URL:https://weekendscout.app/e/portland/portland-public-menorah/
-END:VEVENT
-BEGIN:VEVENT
-UID:portland-portland-public-menorah-sat-0@weekendscout.app
-DTSTAMP:20261214T083729Z
-DTSTART:20261213T000000Z
-DTEND:20261213T023000Z
-SUMMARY:Portland's Public Menorah at The Square
-LOCATION:Pioneer Courthouse Square\, 701 SW 6th Ave\, Portland\, OR 97204
-DESCRIPTION:Chabad Center for Jewish Life lights Portland's Public Menorah
-  at Pioneer Courthouse Square for the final nights of Chanukah\, Friday an
- d Saturday. Free. Details: https://weekendscout.app/e/portland/portland-pu
- blic-menorah/
-URL:https://weekendscout.app/e/portland/portland-public-menorah/
-END:VEVENT
-BEGIN:VEVENT
-UID:portland-portland-holiday-brew-fest-2026-fri-0@weekendscout.app
-DTSTAMP:20261214T083729Z
-DTSTART:20261212T013000Z
-DTEND:20261212T060000Z
-SUMMARY:Portland Holiday Brew Fest
-LOCATION:Pioneer Courthouse Square\, 701 SW 6th Ave\, Portland\, OR 97204
-DESCRIPTION:Holiday beer festival under the Square's 75-foot tree\, pourin
- g 40-plus winter regional beers and ciders. Check ticket prices. Details: 
- https://weekendscout.app/e/portland/portland-holiday-brew-fest-2026/
-URL:https://weekendscout.app/e/portland/portland-holiday-brew-fest-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:portland-portland-holiday-brew-fest-2026-sat-0@weekendscout.app
-DTSTAMP:20261214T083729Z
-DTSTART:20261212T200000Z
-DTEND:20261213T060000Z
-SUMMARY:Portland Holiday Brew Fest
-LOCATION:Pioneer Courthouse Square\, 701 SW 6th Ave\, Portland\, OR 97204
-DESCRIPTION:Holiday beer festival under the Square's 75-foot tree\, pourin
- g 40-plus winter regional beers and ciders. Check ticket prices. Details: 
- https://weekendscout.app/e/portland/portland-holiday-brew-fest-2026/
-URL:https://weekendscout.app/e/portland/portland-holiday-brew-fest-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:portland-christmas-ships-willamette-glow-stick-night-fri-0@weekendscout.app
-DTSTAMP:20261214T083729Z
-DTSTART:20261212T030000Z
-DTEND:20261212T053000Z
-SUMMARY:Christmas Ships Parade: Willamette Glow Stick Night
+UID:portland-christmas-ships-parade-dec-18-20-2026-fri-0@weekendscout.app
+DTSTAMP:20261214T090752Z
+DTSTART:20261219T030000Z
+DTEND:20261219T050000Z
+SUMMARY:Christmas Ships Parade
 LOCATION:Riverplace Marina\, 315 SW Montgomery St\, Portland\, OR 97201
-DESCRIPTION:The Willamette fleet of lit-up boats sails from Riverplace Mar
- ina toward Milwaukie on Glow Stick Night\; bring a glow stick and watch fr
- om the riverbank. Free to watch. Details: https://weekendscout.app/e/portl
- and/christmas-ships-willamette-glow-stick-night/
-URL:https://weekendscout.app/e/portland/christmas-ships-willamette-glow-stick-night/
+DESCRIPTION:Lit-up boats sail from Riverplace Marina three nights running:
+  the Willamette fleet Friday\, then the combined fleet to Lake Oswego Satu
+ rday and to the St. Johns Bridge Sunday. The fleet also docks for free Mee
+ t the Fleet sessions at Riverplace on Saturday night and Sunday afternoon.
+  Free to watch. Details: https://weekendscout.app/e/portland/christmas-shi
+ ps-parade-dec-18-20-2026/
+URL:https://weekendscout.app/e/portland/christmas-ships-parade-dec-18-20-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:portland-winterhawks-hitmen-thunderbirds-sat-0@weekendscout.app
-DTSTAMP:20261214T083729Z
-DTSTART:20261213T020000Z
-DTEND:20261213T040000Z
-SUMMARY:Winterhawks vs. Calgary Hitmen & Seattle Thunderbirds
+UID:portland-christmas-ships-parade-dec-18-20-2026-sat-0@weekendscout.app
+DTSTAMP:20261214T090752Z
+DTSTART:20261220T003000Z
+DTEND:20261220T040000Z
+SUMMARY:Christmas Ships Parade
+LOCATION:Riverplace Marina\, 315 SW Montgomery St\, Portland\, OR 97201
+DESCRIPTION:Lit-up boats sail from Riverplace Marina three nights running:
+  the Willamette fleet Friday\, then the combined fleet to Lake Oswego Satu
+ rday and to the St. Johns Bridge Sunday. The fleet also docks for free Mee
+ t the Fleet sessions at Riverplace on Saturday night and Sunday afternoon.
+  Free to watch. Details: https://weekendscout.app/e/portland/christmas-shi
+ ps-parade-dec-18-20-2026/
+URL:https://weekendscout.app/e/portland/christmas-ships-parade-dec-18-20-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:portland-christmas-ships-parade-dec-18-20-2026-sun-0@weekendscout.app
+DTSTAMP:20261214T090752Z
+DTSTART:20261221T010000Z
+DTEND:20261221T030000Z
+SUMMARY:Christmas Ships Parade
+LOCATION:Riverplace Marina\, 315 SW Montgomery St\, Portland\, OR 97201
+DESCRIPTION:Lit-up boats sail from Riverplace Marina three nights running:
+  the Willamette fleet Friday\, then the combined fleet to Lake Oswego Satu
+ rday and to the St. Johns Bridge Sunday. The fleet also docks for free Mee
+ t the Fleet sessions at Riverplace on Saturday night and Sunday afternoon.
+  Free to watch. Details: https://weekendscout.app/e/portland/christmas-shi
+ ps-parade-dec-18-20-2026/
+URL:https://weekendscout.app/e/portland/christmas-ships-parade-dec-18-20-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:portland-winterhawks-tri-city-2026-12-18-fri-0@weekendscout.app
+DTSTAMP:20261214T090752Z
+DTSTART:20261219T030000Z
+DTEND:20261219T050000Z
+SUMMARY:Winterhawks vs. Tri-City Americans
 LOCATION:Veterans Memorial Coliseum\, 300 N Winning Way\, Portland\, OR 97
  227
-DESCRIPTION:Portland's WHL junior hockey team plays two home games at the 
- Coliseum: Calgary on Saturday night and Seattle on Sunday afternoon. Check
-  ticket prices. Details: https://weekendscout.app/e/portland/winterhawks-h
- itmen-thunderbirds/
-URL:https://weekendscout.app/e/portland/winterhawks-hitmen-thunderbirds/
+DESCRIPTION:Portland's WHL junior hockey team hosts the Tri-City Americans
+  at the Coliseum on Friday night. Check ticket prices. Details: https://we
+ ekendscout.app/e/portland/winterhawks-tri-city-2026-12-18/
+URL:https://weekendscout.app/e/portland/winterhawks-tri-city-2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
-UID:portland-winterhawks-hitmen-thunderbirds-sun-0@weekendscout.app
-DTSTAMP:20261214T083729Z
-DTSTART:20261214T000000Z
-DTEND:20261214T020000Z
-SUMMARY:Winterhawks vs. Calgary Hitmen & Seattle Thunderbirds
-LOCATION:Veterans Memorial Coliseum\, 300 N Winning Way\, Portland\, OR 97
- 227
-DESCRIPTION:Portland's WHL junior hockey team plays two home games at the 
- Coliseum: Calgary on Saturday night and Seattle on Sunday afternoon. Check
-  ticket prices. Details: https://weekendscout.app/e/portland/winterhawks-h
- itmen-thunderbirds/
-URL:https://weekendscout.app/e/portland/winterhawks-hitmen-thunderbirds/
+UID:portland-oregon-symphony-home-alone-in-concert-2026-sat-0@weekendscout.app
+DTSTAMP:20261214T090752Z
+DTSTART:20261219T220000Z
+DTEND:20261220T000000Z
+SUMMARY:Oregon Symphony: Home Alone in Concert
+LOCATION:Arlene Schnitzer Concert Hall\, 1037 SW Broadway\, Portland\, OR 
+ 97205
+DESCRIPTION:The Oregon Symphony plays John Williams' score live while Home
+  Alone screens overhead\, about 2 hours 15 minutes with one intermission. 
+ Tickets. Details: https://weekendscout.app/e/portland/oregon-symphony-home
+ -alone-in-concert-2026/
+URL:https://weekendscout.app/e/portland/oregon-symphony-home-alone-in-concert-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:portland-blazers-hawks-2026-12-12-sat-0@weekendscout.app
-DTSTAMP:20261214T083729Z
-DTSTART:20261213T030000Z
-DTEND:20261213T050000Z
-SUMMARY:Trail Blazers vs. Atlanta Hawks
-LOCATION:Moda Center\, 1 N Center Ct St\, Portland\, OR 97227
-DESCRIPTION:The Trail Blazers host the Atlanta Hawks at the Moda Center on
-  Saturday night. Tickets. Details: https://weekendscout.app/e/portland/bla
- zers-hawks-2026-12-12/
-URL:https://weekendscout.app/e/portland/blazers-hawks-2026-12-12/
+UID:portland-oregon-symphony-home-alone-in-concert-2026-sat-1@weekendscout.app
+DTSTAMP:20261214T090752Z
+DTSTART:20261220T033000Z
+DTEND:20261220T053000Z
+SUMMARY:Oregon Symphony: Home Alone in Concert
+LOCATION:Arlene Schnitzer Concert Hall\, 1037 SW Broadway\, Portland\, OR 
+ 97205
+DESCRIPTION:The Oregon Symphony plays John Williams' score live while Home
+  Alone screens overhead\, about 2 hours 15 minutes with one intermission. 
+ Tickets. Details: https://weekendscout.app/e/portland/oregon-symphony-home
+ -alone-in-concert-2026/
+URL:https://weekendscout.app/e/portland/oregon-symphony-home-alone-in-concert-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:portland-oregon-zoo-zoolights-fri-0@weekendscout.app
-DTSTAMP:20261214T083729Z
-DTSTART:20261212T003000Z
-DTEND:20261212T063000Z
-SUMMARY:ZooLights
-LOCATION:Oregon Zoo\, 4001 SW Canyon Rd\, Portland\, OR 97221
-DESCRIPTION:The Oregon Zoo's walk-through holiday light display\, with a h
- eated\, covered area at the Wildlife Pavilion. Tickets include TriMet ride
- s to and from the zoo that day. From $13. Details: https://weekendscout.ap
- p/e/portland/oregon-zoo-zoolights/
-URL:https://weekendscout.app/e/portland/oregon-zoo-zoolights/
-END:VEVENT
-BEGIN:VEVENT
-UID:portland-oregon-zoo-zoolights-sat-0@weekendscout.app
-DTSTAMP:20261214T083729Z
-DTSTART:20261213T003000Z
-DTEND:20261213T063000Z
-SUMMARY:ZooLights
-LOCATION:Oregon Zoo\, 4001 SW Canyon Rd\, Portland\, OR 97221
-DESCRIPTION:The Oregon Zoo's walk-through holiday light display\, with a h
- eated\, covered area at the Wildlife Pavilion. Tickets include TriMet ride
- s to and from the zoo that day. From $13. Details: https://weekendscout.ap
- p/e/portland/oregon-zoo-zoolights/
-URL:https://weekendscout.app/e/portland/oregon-zoo-zoolights/
-END:VEVENT
-BEGIN:VEVENT
-UID:portland-oregon-zoo-zoolights-sun-0@weekendscout.app
-DTSTAMP:20261214T083729Z
-DTSTART:20261214T003000Z
-DTEND:20261214T060000Z
-SUMMARY:ZooLights
-LOCATION:Oregon Zoo\, 4001 SW Canyon Rd\, Portland\, OR 97221
-DESCRIPTION:The Oregon Zoo's walk-through holiday light display\, with a h
- eated\, covered area at the Wildlife Pavilion. Tickets include TriMet ride
- s to and from the zoo that day. From $13. Details: https://weekendscout.ap
- p/e/portland/oregon-zoo-zoolights/
-URL:https://weekendscout.app/e/portland/oregon-zoo-zoolights/
-END:VEVENT
-BEGIN:VEVENT
-UID:portland-grotto-christmas-festival-of-lights-fri-0@weekendscout.app
-DTSTAMP:20261214T083729Z
-DTSTART:20261212T010000Z
-DTEND:20261212T053000Z
-SUMMARY:Christmas Festival of Lights
-LOCATION:The Grotto\, 8840 NE Skidmore St\, Portland\, OR 97220
-DESCRIPTION:The Grotto's holiday light festival\, with a puppet show at th
- e top of each hour\, carolers at the bottom of each hour and choirs in the
-  Chapel of Mary. Online tickets are $17.95 for ages 12+ and $8.95 for ages
-  3–11\; 2 and under free. From $8.95. Details: https://weekendscout.app/
- e/portland/grotto-christmas-festival-of-lights/
-URL:https://weekendscout.app/e/portland/grotto-christmas-festival-of-lights/
-END:VEVENT
-BEGIN:VEVENT
-UID:portland-grotto-christmas-festival-of-lights-sat-0@weekendscout.app
-DTSTAMP:20261214T083729Z
-DTSTART:20261213T010000Z
-DTEND:20261213T053000Z
-SUMMARY:Christmas Festival of Lights
-LOCATION:The Grotto\, 8840 NE Skidmore St\, Portland\, OR 97220
-DESCRIPTION:The Grotto's holiday light festival\, with a puppet show at th
- e top of each hour\, carolers at the bottom of each hour and choirs in the
-  Chapel of Mary. Online tickets are $17.95 for ages 12+ and $8.95 for ages
-  3–11\; 2 and under free. From $8.95. Details: https://weekendscout.app/
- e/portland/grotto-christmas-festival-of-lights/
-URL:https://weekendscout.app/e/portland/grotto-christmas-festival-of-lights/
-END:VEVENT
-BEGIN:VEVENT
-UID:portland-grotto-christmas-festival-of-lights-sun-0@weekendscout.app
-DTSTAMP:20261214T083729Z
-DTSTART:20261214T010000Z
-DTEND:20261214T053000Z
-SUMMARY:Christmas Festival of Lights
-LOCATION:The Grotto\, 8840 NE Skidmore St\, Portland\, OR 97220
-DESCRIPTION:The Grotto's holiday light festival\, with a puppet show at th
- e top of each hour\, carolers at the bottom of each hour and choirs in the
-  Chapel of Mary. Online tickets are $17.95 for ages 12+ and $8.95 for ages
-  3–11\; 2 and under free. From $8.95. Details: https://weekendscout.app/
- e/portland/grotto-christmas-festival-of-lights/
-URL:https://weekendscout.app/e/portland/grotto-christmas-festival-of-lights/
-END:VEVENT
-BEGIN:VEVENT
-UID:portland-pcs-little-shop-of-horrors-fri-0@weekendscout.app
-DTSTAMP:20261214T083729Z
-DTSTART:20261212T033000Z
-DTEND:20261212T053000Z
-SUMMARY:Little Shop of Horrors
-LOCATION:Portland Center Stage at The Armory\, 128 NW 11th Ave\, Portland\
- , OR 97209
-DESCRIPTION:Portland Center Stage's production of the cult musical about a
-  florist and a hungry plant\, running through Dec. 24. Recommended for mid
- dle schoolers and up. Tickets. Details: https://weekendscout.app/e/portlan
- d/pcs-little-shop-of-horrors/
-URL:https://weekendscout.app/e/portland/pcs-little-shop-of-horrors/
-END:VEVENT
-BEGIN:VEVENT
-UID:portland-pcs-little-shop-of-horrors-sat-0@weekendscout.app
-DTSTAMP:20261214T083729Z
-DTSTART:20261212T220000Z
-DTEND:20261213T000000Z
-SUMMARY:Little Shop of Horrors
-LOCATION:Portland Center Stage at The Armory\, 128 NW 11th Ave\, Portland\
- , OR 97209
-DESCRIPTION:Portland Center Stage's production of the cult musical about a
-  florist and a hungry plant\, running through Dec. 24. Recommended for mid
- dle schoolers and up. Tickets. Details: https://weekendscout.app/e/portlan
- d/pcs-little-shop-of-horrors/
-URL:https://weekendscout.app/e/portland/pcs-little-shop-of-horrors/
-END:VEVENT
-BEGIN:VEVENT
-UID:portland-pcs-little-shop-of-horrors-sat-1@weekendscout.app
-DTSTAMP:20261214T083729Z
-DTSTART:20261213T033000Z
-DTEND:20261213T053000Z
-SUMMARY:Little Shop of Horrors
-LOCATION:Portland Center Stage at The Armory\, 128 NW 11th Ave\, Portland\
- , OR 97209
-DESCRIPTION:Portland Center Stage's production of the cult musical about a
-  florist and a hungry plant\, running through Dec. 24. Recommended for mid
- dle schoolers and up. Tickets. Details: https://weekendscout.app/e/portlan
- d/pcs-little-shop-of-horrors/
-URL:https://weekendscout.app/e/portland/pcs-little-shop-of-horrors/
-END:VEVENT
-BEGIN:VEVENT
-UID:portland-pcs-little-shop-of-horrors-sun-0@weekendscout.app
-DTSTAMP:20261214T083729Z
-DTSTART:20261213T220000Z
-DTEND:20261214T000000Z
-SUMMARY:Little Shop of Horrors
-LOCATION:Portland Center Stage at The Armory\, 128 NW 11th Ave\, Portland\
- , OR 97209
-DESCRIPTION:Portland Center Stage's production of the cult musical about a
-  florist and a hungry plant\, running through Dec. 24. Recommended for mid
- dle schoolers and up. Tickets. Details: https://weekendscout.app/e/portlan
- d/pcs-little-shop-of-horrors/
-URL:https://weekendscout.app/e/portland/pcs-little-shop-of-horrors/
-END:VEVENT
-BEGIN:VEVENT
-UID:portland-pcs-little-shop-of-horrors-sun-1@weekendscout.app
-DTSTAMP:20261214T083729Z
-DTSTART:20261214T033000Z
-DTEND:20261214T053000Z
-SUMMARY:Little Shop of Horrors
-LOCATION:Portland Center Stage at The Armory\, 128 NW 11th Ave\, Portland\
- , OR 97209
-DESCRIPTION:Portland Center Stage's production of the cult musical about a
-  florist and a hungry plant\, running through Dec. 24. Recommended for mid
- dle schoolers and up. Tickets. Details: https://weekendscout.app/e/portlan
- d/pcs-little-shop-of-horrors/
-URL:https://weekendscout.app/e/portland/pcs-little-shop-of-horrors/
-END:VEVENT
-BEGIN:VEVENT
-UID:portland-obt-nutcracker-2026-fri-0@weekendscout.app
-DTSTAMP:20261214T083729Z
-DTSTART:20261212T033000Z
-DTEND:20261212T053000Z
-SUMMARY:Oregon Ballet Theatre: George Balanchine's The Nutcracker
-LOCATION:Keller Auditorium\, 222 SW Clay St\, Portland\, OR 97201
-DESCRIPTION:Oregon Ballet Theatre's holiday staging of Balanchine's Nutcra
- cker with live music\, about two hours with one intermission. Runs through
-  Dec. 24. Tickets. Details: https://weekendscout.app/e/portland/obt-nutcra
- cker-2026/
-URL:https://weekendscout.app/e/portland/obt-nutcracker-2026/
+UID:portland-oregon-symphony-home-alone-in-concert-2026-sun-0@weekendscout.app
+DTSTAMP:20261214T090752Z
+DTSTART:20261220T220000Z
+DTEND:20261221T000000Z
+SUMMARY:Oregon Symphony: Home Alone in Concert
+LOCATION:Arlene Schnitzer Concert Hall\, 1037 SW Broadway\, Portland\, OR 
+ 97205
+DESCRIPTION:The Oregon Symphony plays John Williams' score live while Home
+  Alone screens overhead\, about 2 hours 15 minutes with one intermission. 
+ Tickets. Details: https://weekendscout.app/e/portland/oregon-symphony-home
+ -alone-in-concert-2026/
+URL:https://weekendscout.app/e/portland/oregon-symphony-home-alone-in-concert-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:portland-obt-nutcracker-2026-sat-0@weekendscout.app
-DTSTAMP:20261214T083729Z
-DTSTART:20261212T220000Z
-DTEND:20261213T000000Z
+DTSTAMP:20261214T090752Z
+DTSTART:20261219T220000Z
+DTEND:20261220T000000Z
 SUMMARY:Oregon Ballet Theatre: George Balanchine's The Nutcracker
 LOCATION:Keller Auditorium\, 222 SW Clay St\, Portland\, OR 97201
 DESCRIPTION:Oregon Ballet Theatre's holiday staging of Balanchine's Nutcra
@@ -289,9 +122,9 @@ URL:https://weekendscout.app/e/portland/obt-nutcracker-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:portland-obt-nutcracker-2026-sat-1@weekendscout.app
-DTSTAMP:20261214T083729Z
-DTSTART:20261213T033000Z
-DTEND:20261213T053000Z
+DTSTAMP:20261214T090752Z
+DTSTART:20261220T033000Z
+DTEND:20261220T053000Z
 SUMMARY:Oregon Ballet Theatre: George Balanchine's The Nutcracker
 LOCATION:Keller Auditorium\, 222 SW Clay St\, Portland\, OR 97201
 DESCRIPTION:Oregon Ballet Theatre's holiday staging of Balanchine's Nutcra
@@ -302,9 +135,9 @@ URL:https://weekendscout.app/e/portland/obt-nutcracker-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:portland-obt-nutcracker-2026-sun-0@weekendscout.app
-DTSTAMP:20261214T083729Z
-DTSTART:20261213T220000Z
-DTEND:20261214T000000Z
+DTSTAMP:20261214T090752Z
+DTSTART:20261220T220000Z
+DTEND:20261221T000000Z
 SUMMARY:Oregon Ballet Theatre: George Balanchine's The Nutcracker
 LOCATION:Keller Auditorium\, 222 SW Clay St\, Portland\, OR 97201
 DESCRIPTION:Oregon Ballet Theatre's holiday staging of Balanchine's Nutcra
@@ -314,94 +147,93 @@ DESCRIPTION:Oregon Ballet Theatre's holiday staging of Balanchine's Nutcra
 URL:https://weekendscout.app/e/portland/obt-nutcracker-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:portland-oregon-symphony-holiday-pops-2026-sat-0@weekendscout.app
-DTSTAMP:20261214T083729Z
-DTSTART:20261212T220000Z
-DTEND:20261213T000000Z
-SUMMARY:Oregon Symphony: Holiday Pops Spectacular
-LOCATION:Arlene Schnitzer Concert Hall\, 1037 SW Broadway\, Portland\, OR 
- 97205
-DESCRIPTION:Upbeat holiday music with conductor Sean O'Loughlin\, aerial v
- iolinist Janice Martin and the Oregon Chorale\, plus sing-alongs and a vis
- it from Santa. Tickets. Details: https://weekendscout.app/e/portland/orego
- n-symphony-holiday-pops-2026/
-URL:https://weekendscout.app/e/portland/oregon-symphony-holiday-pops-2026/
+UID:portland-obt-nutcracker-2026-sun-1@weekendscout.app
+DTSTAMP:20261214T090752Z
+DTSTART:20261221T033000Z
+DTEND:20261221T053000Z
+SUMMARY:Oregon Ballet Theatre: George Balanchine's The Nutcracker
+LOCATION:Keller Auditorium\, 222 SW Clay St\, Portland\, OR 97201
+DESCRIPTION:Oregon Ballet Theatre's holiday staging of Balanchine's Nutcra
+ cker with live music\, about two hours with one intermission. Runs through
+  Dec. 24. Tickets. Details: https://weekendscout.app/e/portland/obt-nutcra
+ cker-2026/
+URL:https://weekendscout.app/e/portland/obt-nutcracker-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:portland-oregon-symphony-holiday-pops-2026-sat-1@weekendscout.app
-DTSTAMP:20261214T083729Z
-DTSTART:20261213T033000Z
-DTEND:20261213T053000Z
-SUMMARY:Oregon Symphony: Holiday Pops Spectacular
-LOCATION:Arlene Schnitzer Concert Hall\, 1037 SW Broadway\, Portland\, OR 
- 97205
-DESCRIPTION:Upbeat holiday music with conductor Sean O'Loughlin\, aerial v
- iolinist Janice Martin and the Oregon Chorale\, plus sing-alongs and a vis
- it from Santa. Tickets. Details: https://weekendscout.app/e/portland/orego
- n-symphony-holiday-pops-2026/
-URL:https://weekendscout.app/e/portland/oregon-symphony-holiday-pops-2026/
+UID:portland-pcs-little-shop-of-horrors-fri-0@weekendscout.app
+DTSTAMP:20261214T090752Z
+DTSTART:20261219T033000Z
+DTEND:20261219T053000Z
+SUMMARY:Little Shop of Horrors
+LOCATION:Portland Center Stage at The Armory\, 128 NW 11th Ave\, Portland\
+ , OR 97209
+DESCRIPTION:Portland Center Stage's production of the cult musical about a
+  florist and a hungry plant\, in its final week (through Dec. 24). Recomme
+ nded for middle schoolers and up. Tickets. Details: https://weekendscout.a
+ pp/e/portland/pcs-little-shop-of-horrors/
+URL:https://weekendscout.app/e/portland/pcs-little-shop-of-horrors/
 END:VEVENT
 BEGIN:VEVENT
-UID:portland-oregon-symphony-holiday-pops-2026-sun-0@weekendscout.app
-DTSTAMP:20261214T083729Z
-DTSTART:20261213T220000Z
-DTEND:20261214T000000Z
-SUMMARY:Oregon Symphony: Holiday Pops Spectacular
-LOCATION:Arlene Schnitzer Concert Hall\, 1037 SW Broadway\, Portland\, OR 
- 97205
-DESCRIPTION:Upbeat holiday music with conductor Sean O'Loughlin\, aerial v
- iolinist Janice Martin and the Oregon Chorale\, plus sing-alongs and a vis
- it from Santa. Tickets. Details: https://weekendscout.app/e/portland/orego
- n-symphony-holiday-pops-2026/
-URL:https://weekendscout.app/e/portland/oregon-symphony-holiday-pops-2026/
+UID:portland-pcs-little-shop-of-horrors-sat-0@weekendscout.app
+DTSTAMP:20261214T090752Z
+DTSTART:20261219T220000Z
+DTEND:20261220T000000Z
+SUMMARY:Little Shop of Horrors
+LOCATION:Portland Center Stage at The Armory\, 128 NW 11th Ave\, Portland\
+ , OR 97209
+DESCRIPTION:Portland Center Stage's production of the cult musical about a
+  florist and a hungry plant\, in its final week (through Dec. 24). Recomme
+ nded for middle schoolers and up. Tickets. Details: https://weekendscout.a
+ pp/e/portland/pcs-little-shop-of-horrors/
+URL:https://weekendscout.app/e/portland/pcs-little-shop-of-horrors/
 END:VEVENT
 BEGIN:VEVENT
-UID:portland-dave-attell-helium-2026-fri-0@weekendscout.app
-DTSTAMP:20261214T083729Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-TRANSP:TRANSPARENT
-SUMMARY:Dave Attell
-LOCATION:Helium Comedy Club\, 1510 SE 9th Ave\, Portland\, OR 97214
-DESCRIPTION:Veteran stand-up Dave Attell headlines a four-night run at Hel
- ium (Dec. 10–13). 21+ with a two-item minimum\; check the club for show 
- times and availability. Tickets. Details: https://weekendscout.app/e/portl
- and/dave-attell-helium-2026/
-URL:https://weekendscout.app/e/portland/dave-attell-helium-2026/
+UID:portland-pcs-little-shop-of-horrors-sat-1@weekendscout.app
+DTSTAMP:20261214T090752Z
+DTSTART:20261220T033000Z
+DTEND:20261220T053000Z
+SUMMARY:Little Shop of Horrors
+LOCATION:Portland Center Stage at The Armory\, 128 NW 11th Ave\, Portland\
+ , OR 97209
+DESCRIPTION:Portland Center Stage's production of the cult musical about a
+  florist and a hungry plant\, in its final week (through Dec. 24). Recomme
+ nded for middle schoolers and up. Tickets. Details: https://weekendscout.a
+ pp/e/portland/pcs-little-shop-of-horrors/
+URL:https://weekendscout.app/e/portland/pcs-little-shop-of-horrors/
 END:VEVENT
 BEGIN:VEVENT
-UID:portland-dave-attell-helium-2026-sat-0@weekendscout.app
-DTSTAMP:20261214T083729Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-TRANSP:TRANSPARENT
-SUMMARY:Dave Attell
-LOCATION:Helium Comedy Club\, 1510 SE 9th Ave\, Portland\, OR 97214
-DESCRIPTION:Veteran stand-up Dave Attell headlines a four-night run at Hel
- ium (Dec. 10–13). 21+ with a two-item minimum\; check the club for show 
- times and availability. Tickets. Details: https://weekendscout.app/e/portl
- and/dave-attell-helium-2026/
-URL:https://weekendscout.app/e/portland/dave-attell-helium-2026/
+UID:portland-pcs-little-shop-of-horrors-sun-0@weekendscout.app
+DTSTAMP:20261214T090752Z
+DTSTART:20261220T220000Z
+DTEND:20261221T000000Z
+SUMMARY:Little Shop of Horrors
+LOCATION:Portland Center Stage at The Armory\, 128 NW 11th Ave\, Portland\
+ , OR 97209
+DESCRIPTION:Portland Center Stage's production of the cult musical about a
+  florist and a hungry plant\, in its final week (through Dec. 24). Recomme
+ nded for middle schoolers and up. Tickets. Details: https://weekendscout.a
+ pp/e/portland/pcs-little-shop-of-horrors/
+URL:https://weekendscout.app/e/portland/pcs-little-shop-of-horrors/
 END:VEVENT
 BEGIN:VEVENT
-UID:portland-dave-attell-helium-2026-sun-0@weekendscout.app
-DTSTAMP:20261214T083729Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-TRANSP:TRANSPARENT
-SUMMARY:Dave Attell
-LOCATION:Helium Comedy Club\, 1510 SE 9th Ave\, Portland\, OR 97214
-DESCRIPTION:Veteran stand-up Dave Attell headlines a four-night run at Hel
- ium (Dec. 10–13). 21+ with a two-item minimum\; check the club for show 
- times and availability. Tickets. Details: https://weekendscout.app/e/portl
- and/dave-attell-helium-2026/
-URL:https://weekendscout.app/e/portland/dave-attell-helium-2026/
+UID:portland-pcs-little-shop-of-horrors-sun-1@weekendscout.app
+DTSTAMP:20261214T090752Z
+DTSTART:20261221T033000Z
+DTEND:20261221T053000Z
+SUMMARY:Little Shop of Horrors
+LOCATION:Portland Center Stage at The Armory\, 128 NW 11th Ave\, Portland\
+ , OR 97209
+DESCRIPTION:Portland Center Stage's production of the cult musical about a
+  florist and a hungry plant\, in its final week (through Dec. 24). Recomme
+ nded for middle schoolers and up. Tickets. Details: https://weekendscout.a
+ pp/e/portland/pcs-little-shop-of-horrors/
+URL:https://weekendscout.app/e/portland/pcs-little-shop-of-horrors/
 END:VEVENT
 BEGIN:VEVENT
 UID:portland-pittock-home-for-the-holidays-fri-0@weekendscout.app
-DTSTAMP:20261214T083729Z
-DTSTART:20261211T170000Z
-DTEND:20261212T000000Z
+DTSTAMP:20261214T090752Z
+DTSTART:20261218T170000Z
+DTEND:20261219T000000Z
 SUMMARY:Pittock Mansion: Home for the Holidays
 LOCATION:Pittock Mansion\, 3229 NW Pittock Dr\, Portland\, OR 97210
 DESCRIPTION:Eighteen rooms of the hilltop mansion and Gate Lodge are decor
@@ -413,9 +245,9 @@ URL:https://weekendscout.app/e/portland/pittock-home-for-the-holidays/
 END:VEVENT
 BEGIN:VEVENT
 UID:portland-pittock-home-for-the-holidays-sat-0@weekendscout.app
-DTSTAMP:20261214T083729Z
-DTSTART:20261212T170000Z
-DTEND:20261213T000000Z
+DTSTAMP:20261214T090752Z
+DTSTART:20261219T170000Z
+DTEND:20261220T000000Z
 SUMMARY:Pittock Mansion: Home for the Holidays
 LOCATION:Pittock Mansion\, 3229 NW Pittock Dr\, Portland\, OR 97210
 DESCRIPTION:Eighteen rooms of the hilltop mansion and Gate Lodge are decor
@@ -427,9 +259,9 @@ URL:https://weekendscout.app/e/portland/pittock-home-for-the-holidays/
 END:VEVENT
 BEGIN:VEVENT
 UID:portland-pittock-home-for-the-holidays-sun-0@weekendscout.app
-DTSTAMP:20261214T083729Z
-DTSTART:20261213T170000Z
-DTEND:20261214T000000Z
+DTSTAMP:20261214T090752Z
+DTSTART:20261220T170000Z
+DTEND:20261221T000000Z
 SUMMARY:Pittock Mansion: Home for the Holidays
 LOCATION:Pittock Mansion\, 3229 NW Pittock Dr\, Portland\, OR 97210
 DESCRIPTION:Eighteen rooms of the hilltop mansion and Gate Lodge are decor

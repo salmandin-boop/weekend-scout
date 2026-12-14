@@ -1,7 +1,7 @@
 {
  "city": "charlotte",
- "updated": "2026-12-07",
- "source": "Dinner and lunch picks from the 2026 MICHELIN Guide American South Charlotte-area listings (via VisitNC and Axios Charlotte, Oct 2026); sights from official sites; carried over from the Nov 24 update.",
+ "updated": "2026-12-14",
+ "source": "Dinner and lunch picks from the 2026 MICHELIN Guide American South Charlotte-area listings (via VisitNC and Axios Charlotte, Oct 2026); sights from official sites; carried over from the Nov 24 update. Dec 14 additions (Fin & Fino, Menya Daruma, Mama Ricotta's, The Crunkleton) from Axios Charlotte's 30 best restaurants (Aug 2026) and Charlotte's Got a Lot cocktail bar list.",
  "spots": [
   {
    "name": "Supperland",
@@ -42,6 +42,38 @@
    "area": "East Charlotte",
    "lat": 35.2265,
    "lon": -80.78
+  },
+  {
+   "name": "Fin & Fino",
+   "kind": "dinner",
+   "cuisine": "Seafood small plates",
+   "area": "Uptown",
+   "lat": 35.2249,
+   "lon": -80.8486
+  },
+  {
+   "name": "Menya Daruma",
+   "kind": "dinner",
+   "cuisine": "Japanese noodles",
+   "area": "Elizabeth",
+   "lat": 35.2133,
+   "lon": -80.8182
+  },
+  {
+   "name": "The Crunkleton",
+   "kind": "drinks",
+   "cuisine": "Cocktail bar",
+   "area": "Elizabeth",
+   "lat": 35.2126,
+   "lon": -80.8179
+  },
+  {
+   "name": "Mama Ricotta's",
+   "kind": "lunch",
+   "cuisine": "Italian-American",
+   "area": "Midtown",
+   "lat": 35.2099,
+   "lon": -80.8357
   },
   {
    "name": "Discovery Place Science",
