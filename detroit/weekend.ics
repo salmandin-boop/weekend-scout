@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:detroit-pistons-vs-cavaliers-fri-0@weekendscout.app
-DTSTAMP:20261214T111354Z
+DTSTAMP:20261214T200324Z
 DTSTART:20261219T003000Z
 DTEND:20261219T023000Z
 SUMMARY:Pistons vs. Cleveland Cavaliers
@@ -21,7 +21,7 @@ URL:https://weekendscout.app/e/detroit/pistons-vs-cavaliers/
 END:VEVENT
 BEGIN:VEVENT
 UID:detroit-red-wings-vs-lightning-sun-0@weekendscout.app
-DTSTAMP:20261214T111354Z
+DTSTAMP:20261214T200324Z
 DTSTART:20261220T220000Z
 DTEND:20261221T000000Z
 SUMMARY:Red Wings vs. Tampa Bay Lightning
@@ -33,7 +33,7 @@ URL:https://weekendscout.app/e/detroit/red-wings-vs-lightning/
 END:VEVENT
 BEGIN:VEVENT
 UID:detroit-temptations-fisher-fri-0@weekendscout.app
-DTSTAMP:20261214T111354Z
+DTSTAMP:20261214T200324Z
 DTSTART:20261219T000000Z
 DTEND:20261219T020000Z
 SUMMARY:The Temptations
@@ -45,7 +45,7 @@ URL:https://weekendscout.app/e/detroit/temptations-fisher/
 END:VEVENT
 BEGIN:VEVENT
 UID:detroit-rocky-in-concert-fisher-sat-0@weekendscout.app
-DTSTAMP:20261214T111354Z
+DTSTAMP:20261214T200324Z
 DTSTART:20261220T000000Z
 DTEND:20261220T020000Z
 SUMMARY:Rocky in Concert
@@ -58,7 +58,7 @@ URL:https://weekendscout.app/e/detroit/rocky-in-concert-fisher/
 END:VEVENT
 BEGIN:VEVENT
 UID:detroit-hip-hop-nutcracker-fisher-sun-0@weekendscout.app
-DTSTAMP:20261214T111354Z
+DTSTAMP:20261214T200324Z
 DTSTART:20261220T200000Z
 DTEND:20261220T220000Z
 SUMMARY:The Hip Hop Nutcracker
@@ -70,7 +70,7 @@ URL:https://weekendscout.app/e/detroit/hip-hop-nutcracker-fisher/
 END:VEVENT
 BEGIN:VEVENT
 UID:detroit-twas-the-night-before-cirque-fox-fri-0@weekendscout.app
-DTSTAMP:20261214T111354Z
+DTSTAMP:20261214T200324Z
 DTSTART:20261219T003000Z
 DTEND:20261219T023000Z
 SUMMARY:'Twas The Night Before… by Cirque du Soleil
@@ -83,7 +83,7 @@ URL:https://weekendscout.app/e/detroit/twas-the-night-before-cirque-fox/
 END:VEVENT
 BEGIN:VEVENT
 UID:detroit-twas-the-night-before-cirque-fox-sat-0@weekendscout.app
-DTSTAMP:20261214T111354Z
+DTSTAMP:20261214T200324Z
 DTSTART:20261219T180000Z
 DTEND:20261219T200000Z
 SUMMARY:'Twas The Night Before… by Cirque du Soleil
@@ -96,7 +96,7 @@ URL:https://weekendscout.app/e/detroit/twas-the-night-before-cirque-fox/
 END:VEVENT
 BEGIN:VEVENT
 UID:detroit-twas-the-night-before-cirque-fox-sat-1@weekendscout.app
-DTSTAMP:20261214T111354Z
+DTSTAMP:20261214T200324Z
 DTSTART:20261219T210000Z
 DTEND:20261219T230000Z
 SUMMARY:'Twas The Night Before… by Cirque du Soleil
@@ -109,7 +109,7 @@ URL:https://weekendscout.app/e/detroit/twas-the-night-before-cirque-fox/
 END:VEVENT
 BEGIN:VEVENT
 UID:detroit-twas-the-night-before-cirque-fox-sat-2@weekendscout.app
-DTSTAMP:20261214T111354Z
+DTSTAMP:20261214T200324Z
 DTSTART:20261220T003000Z
 DTEND:20261220T023000Z
 SUMMARY:'Twas The Night Before… by Cirque du Soleil
@@ -122,7 +122,7 @@ URL:https://weekendscout.app/e/detroit/twas-the-night-before-cirque-fox/
 END:VEVENT
 BEGIN:VEVENT
 UID:detroit-twas-the-night-before-cirque-fox-sun-0@weekendscout.app
-DTSTAMP:20261214T111354Z
+DTSTAMP:20261214T200324Z
 DTSTART:20261220T170000Z
 DTEND:20261220T190000Z
 SUMMARY:'Twas The Night Before… by Cirque du Soleil
@@ -135,7 +135,7 @@ URL:https://weekendscout.app/e/detroit/twas-the-night-before-cirque-fox/
 END:VEVENT
 BEGIN:VEVENT
 UID:detroit-twas-the-night-before-cirque-fox-sun-1@weekendscout.app
-DTSTAMP:20261214T111354Z
+DTSTAMP:20261214T200324Z
 DTSTART:20261220T200000Z
 DTEND:20261220T220000Z
 SUMMARY:'Twas The Night Before… by Cirque du Soleil
@@ -148,7 +148,7 @@ URL:https://weekendscout.app/e/detroit/twas-the-night-before-cirque-fox/
 END:VEVENT
 BEGIN:VEVENT
 UID:detroit-twas-the-night-before-cirque-fox-sun-2@weekendscout.app
-DTSTAMP:20261214T111354Z
+DTSTAMP:20261214T200324Z
 DTSTART:20261220T230000Z
 DTEND:20261221T010000Z
 SUMMARY:'Twas The Night Before… by Cirque du Soleil
@@ -161,7 +161,7 @@ URL:https://weekendscout.app/e/detroit/twas-the-night-before-cirque-fox/
 END:VEVENT
 BEGIN:VEVENT
 UID:detroit-sam-tallent-comedy-castle-fri-0@weekendscout.app
-DTSTAMP:20261214T111354Z
+DTSTAMP:20261214T200324Z
 DTSTART:20261219T001500Z
 DTEND:20261219T021500Z
 SUMMARY:Sam Tallent
@@ -174,7 +174,7 @@ URL:https://weekendscout.app/e/detroit/sam-tallent-comedy-castle/
 END:VEVENT
 BEGIN:VEVENT
 UID:detroit-sam-tallent-comedy-castle-fri-1@weekendscout.app
-DTSTAMP:20261214T111354Z
+DTSTAMP:20261214T200324Z
 DTSTART:20261219T024500Z
 DTEND:20261219T044500Z
 SUMMARY:Sam Tallent
@@ -187,7 +187,7 @@ URL:https://weekendscout.app/e/detroit/sam-tallent-comedy-castle/
 END:VEVENT
 BEGIN:VEVENT
 UID:detroit-sam-tallent-comedy-castle-sat-0@weekendscout.app
-DTSTAMP:20261214T111354Z
+DTSTAMP:20261214T200324Z
 DTSTART:20261220T000000Z
 DTEND:20261220T020000Z
 SUMMARY:Sam Tallent
@@ -200,7 +200,7 @@ URL:https://weekendscout.app/e/detroit/sam-tallent-comedy-castle/
 END:VEVENT
 BEGIN:VEVENT
 UID:detroit-sam-tallent-comedy-castle-sat-1@weekendscout.app
-DTSTAMP:20261214T111354Z
+DTSTAMP:20261214T200324Z
 DTSTART:20261220T023000Z
 DTEND:20261220T043000Z
 SUMMARY:Sam Tallent
@@ -213,7 +213,7 @@ URL:https://weekendscout.app/e/detroit/sam-tallent-comedy-castle/
 END:VEVENT
 BEGIN:VEVENT
 UID:detroit-wild-lights-detroit-zoo-fri-0@weekendscout.app
-DTSTAMP:20261214T111354Z
+DTSTAMP:20261214T200324Z
 DTSTART:20261218T220000Z
 DTEND:20261219T033000Z
 SUMMARY:Wild Lights at the Detroit Zoo
@@ -226,7 +226,7 @@ URL:https://weekendscout.app/e/detroit/wild-lights-detroit-zoo/
 END:VEVENT
 BEGIN:VEVENT
 UID:detroit-wild-lights-detroit-zoo-sat-0@weekendscout.app
-DTSTAMP:20261214T111354Z
+DTSTAMP:20261214T200324Z
 DTSTART:20261219T220000Z
 DTEND:20261220T033000Z
 SUMMARY:Wild Lights at the Detroit Zoo
@@ -239,7 +239,7 @@ URL:https://weekendscout.app/e/detroit/wild-lights-detroit-zoo/
 END:VEVENT
 BEGIN:VEVENT
 UID:detroit-wild-lights-detroit-zoo-sun-0@weekendscout.app
-DTSTAMP:20261214T111354Z
+DTSTAMP:20261214T200324Z
 DTSTART:20261220T220000Z
 DTEND:20261221T020000Z
 SUMMARY:Wild Lights at the Detroit Zoo
@@ -252,7 +252,7 @@ URL:https://weekendscout.app/e/detroit/wild-lights-detroit-zoo/
 END:VEVENT
 BEGIN:VEVENT
 UID:detroit-downtown-detroit-markets-fri-0@weekendscout.app
-DTSTAMP:20261214T111354Z
+DTSTAMP:20261214T200324Z
 DTSTART:20261218T160000Z
 DTEND:20261219T030000Z
 SUMMARY:Downtown Detroit Markets
@@ -264,7 +264,7 @@ URL:https://weekendscout.app/e/detroit/downtown-detroit-markets/
 END:VEVENT
 BEGIN:VEVENT
 UID:detroit-downtown-detroit-markets-sat-0@weekendscout.app
-DTSTAMP:20261214T111354Z
+DTSTAMP:20261214T200324Z
 DTSTART:20261219T160000Z
 DTEND:20261220T030000Z
 SUMMARY:Downtown Detroit Markets
@@ -276,7 +276,7 @@ URL:https://weekendscout.app/e/detroit/downtown-detroit-markets/
 END:VEVENT
 BEGIN:VEVENT
 UID:detroit-downtown-detroit-markets-sun-0@weekendscout.app
-DTSTAMP:20261214T111354Z
+DTSTAMP:20261214T200324Z
 DTSTART:20261220T160000Z
 DTEND:20261221T000000Z
 SUMMARY:Downtown Detroit Markets
@@ -288,7 +288,7 @@ URL:https://weekendscout.app/e/detroit/downtown-detroit-markets/
 END:VEVENT
 BEGIN:VEVENT
 UID:detroit-eastern-market-holiday-market-sun-0@weekendscout.app
-DTSTAMP:20261214T111354Z
+DTSTAMP:20261214T200324Z
 DTSTART:20261220T150000Z
 DTEND:20261220T210000Z
 SUMMARY:Eastern Market Holiday Market
@@ -301,7 +301,7 @@ URL:https://weekendscout.app/e/detroit/eastern-market-holiday-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:detroit-rink-campus-martius-fri-0@weekendscout.app
-DTSTAMP:20261214T111354Z
+DTSTAMP:20261214T200324Z
 DTSTART:20261218T160000Z
 DTEND:20261218T180000Z
 SUMMARY:The Rink at Campus Martius Park
@@ -313,7 +313,7 @@ URL:https://weekendscout.app/e/detroit/rink-campus-martius/
 END:VEVENT
 BEGIN:VEVENT
 UID:detroit-rink-campus-martius-sat-0@weekendscout.app
-DTSTAMP:20261214T111354Z
+DTSTAMP:20261214T200324Z
 DTSTART:20261219T160000Z
 DTEND:20261219T180000Z
 SUMMARY:The Rink at Campus Martius Park
@@ -325,7 +325,7 @@ URL:https://weekendscout.app/e/detroit/rink-campus-martius/
 END:VEVENT
 BEGIN:VEVENT
 UID:detroit-rink-campus-martius-sun-0@weekendscout.app
-DTSTAMP:20261214T111354Z
+DTSTAMP:20261214T200324Z
 DTSTART:20261220T160000Z
 DTEND:20261221T030000Z
 SUMMARY:The Rink at Campus Martius Park

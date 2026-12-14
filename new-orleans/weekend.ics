@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:new-orleans-celebration-in-the-oaks-fri-0@weekendscout.app
-DTSTAMP:20261214T111355Z
+DTSTAMP:20261214T200325Z
 DTSTART:20261218T230000Z
 DTEND:20261219T040000Z
 SUMMARY:Celebration in the Oaks
@@ -23,7 +23,7 @@ URL:https://weekendscout.app/e/new-orleans/celebration-in-the-oaks/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-celebration-in-the-oaks-sat-0@weekendscout.app
-DTSTAMP:20261214T111355Z
+DTSTAMP:20261214T200325Z
 DTSTART:20261219T230000Z
 DTEND:20261220T040000Z
 SUMMARY:Celebration in the Oaks
@@ -37,7 +37,7 @@ URL:https://weekendscout.app/e/new-orleans/celebration-in-the-oaks/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-celebration-in-the-oaks-sun-0@weekendscout.app
-DTSTAMP:20261214T111355Z
+DTSTAMP:20261214T200325Z
 DTSTART:20261220T230000Z
 DTEND:20261221T030000Z
 SUMMARY:Celebration in the Oaks
@@ -51,7 +51,7 @@ URL:https://weekendscout.app/e/new-orleans/celebration-in-the-oaks/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-preservation-hall-concerts-fri-0@weekendscout.app
-DTSTAMP:20261214T111355Z
+DTSTAMP:20261214T200325Z
 DTSTART:20261218T230000Z
 DTEND:20261219T010000Z
 SUMMARY:Preservation Hall Concerts
@@ -64,7 +64,7 @@ URL:https://weekendscout.app/e/new-orleans/preservation-hall-concerts/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-preservation-hall-concerts-fri-1@weekendscout.app
-DTSTAMP:20261214T111355Z
+DTSTAMP:20261214T200325Z
 DTSTART:20261219T001500Z
 DTEND:20261219T021500Z
 SUMMARY:Preservation Hall Concerts
@@ -77,7 +77,7 @@ URL:https://weekendscout.app/e/new-orleans/preservation-hall-concerts/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-preservation-hall-concerts-fri-2@weekendscout.app
-DTSTAMP:20261214T111355Z
+DTSTAMP:20261214T200325Z
 DTSTART:20261219T013000Z
 DTEND:20261219T033000Z
 SUMMARY:Preservation Hall Concerts
@@ -90,7 +90,7 @@ URL:https://weekendscout.app/e/new-orleans/preservation-hall-concerts/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-preservation-hall-concerts-fri-3@weekendscout.app
-DTSTAMP:20261214T111355Z
+DTSTAMP:20261214T200325Z
 DTSTART:20261219T024500Z
 DTEND:20261219T044500Z
 SUMMARY:Preservation Hall Concerts
@@ -103,7 +103,7 @@ URL:https://weekendscout.app/e/new-orleans/preservation-hall-concerts/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-preservation-hall-concerts-sat-0@weekendscout.app
-DTSTAMP:20261214T111355Z
+DTSTAMP:20261214T200325Z
 DTSTART:20261219T230000Z
 DTEND:20261220T010000Z
 SUMMARY:Preservation Hall Concerts
@@ -116,7 +116,7 @@ URL:https://weekendscout.app/e/new-orleans/preservation-hall-concerts/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-preservation-hall-concerts-sat-1@weekendscout.app
-DTSTAMP:20261214T111355Z
+DTSTAMP:20261214T200325Z
 DTSTART:20261220T001500Z
 DTEND:20261220T021500Z
 SUMMARY:Preservation Hall Concerts
@@ -129,7 +129,7 @@ URL:https://weekendscout.app/e/new-orleans/preservation-hall-concerts/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-preservation-hall-concerts-sat-2@weekendscout.app
-DTSTAMP:20261214T111355Z
+DTSTAMP:20261214T200325Z
 DTSTART:20261220T013000Z
 DTEND:20261220T033000Z
 SUMMARY:Preservation Hall Concerts
@@ -142,7 +142,7 @@ URL:https://weekendscout.app/e/new-orleans/preservation-hall-concerts/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-preservation-hall-concerts-sat-3@weekendscout.app
-DTSTAMP:20261214T111355Z
+DTSTAMP:20261214T200325Z
 DTSTART:20261220T024500Z
 DTEND:20261220T044500Z
 SUMMARY:Preservation Hall Concerts
@@ -155,7 +155,7 @@ URL:https://weekendscout.app/e/new-orleans/preservation-hall-concerts/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-preservation-hall-concerts-sun-0@weekendscout.app
-DTSTAMP:20261214T111355Z
+DTSTAMP:20261214T200325Z
 DTSTART:20261220T230000Z
 DTEND:20261221T010000Z
 SUMMARY:Preservation Hall Concerts
@@ -168,7 +168,7 @@ URL:https://weekendscout.app/e/new-orleans/preservation-hall-concerts/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-preservation-hall-concerts-sun-1@weekendscout.app
-DTSTAMP:20261214T111355Z
+DTSTAMP:20261214T200325Z
 DTSTART:20261221T001500Z
 DTEND:20261221T021500Z
 SUMMARY:Preservation Hall Concerts
@@ -181,7 +181,7 @@ URL:https://weekendscout.app/e/new-orleans/preservation-hall-concerts/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-preservation-hall-concerts-sun-2@weekendscout.app
-DTSTAMP:20261214T111355Z
+DTSTAMP:20261214T200325Z
 DTSTART:20261221T013000Z
 DTEND:20261221T033000Z
 SUMMARY:Preservation Hall Concerts
@@ -194,7 +194,7 @@ URL:https://weekendscout.app/e/new-orleans/preservation-hall-concerts/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-preservation-hall-concerts-sun-3@weekendscout.app
-DTSTAMP:20261214T111355Z
+DTSTAMP:20261214T200325Z
 DTSTART:20261221T024500Z
 DTEND:20261221T044500Z
 SUMMARY:Preservation Hall Concerts
@@ -207,7 +207,7 @@ URL:https://weekendscout.app/e/new-orleans/preservation-hall-concerts/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-preservation-hall-creole-christmas-sat-0@weekendscout.app
-DTSTAMP:20261214T111355Z
+DTSTAMP:20261214T200325Z
 DTSTART:20261219T203000Z
 DTEND:20261219T223000Z
 SUMMARY:Creole Christmas: Leroy Jones and The Preservation Jazz Masters
@@ -219,7 +219,7 @@ URL:https://weekendscout.app/e/new-orleans/preservation-hall-creole-christmas/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-preservation-hall-creole-christmas-sat-1@weekendscout.app
-DTSTAMP:20261214T111355Z
+DTSTAMP:20261214T200325Z
 DTSTART:20261219T214500Z
 DTEND:20261219T234500Z
 SUMMARY:Creole Christmas: Leroy Jones and The Preservation Jazz Masters
@@ -231,7 +231,7 @@ URL:https://weekendscout.app/e/new-orleans/preservation-hall-creole-christmas/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-grinch-musical-saenger-fri-0@weekendscout.app
-DTSTAMP:20261214T111355Z
+DTSTAMP:20261214T200325Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 TRANSP:TRANSPARENT
@@ -245,7 +245,7 @@ URL:https://weekendscout.app/e/new-orleans/grinch-musical-saenger/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-grinch-musical-saenger-sat-0@weekendscout.app
-DTSTAMP:20261214T111355Z
+DTSTAMP:20261214T200325Z
 DTSTART:20261219T210000Z
 DTEND:20261219T230000Z
 SUMMARY:Dr. Seuss' How The Grinch Stole Christmas! The Musical
@@ -258,7 +258,7 @@ URL:https://weekendscout.app/e/new-orleans/grinch-musical-saenger/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-grinch-musical-saenger-sat-1@weekendscout.app
-DTSTAMP:20261214T111355Z
+DTSTAMP:20261214T200325Z
 DTSTART:20261220T013000Z
 DTEND:20261220T033000Z
 SUMMARY:Dr. Seuss' How The Grinch Stole Christmas! The Musical
@@ -271,7 +271,7 @@ URL:https://weekendscout.app/e/new-orleans/grinch-musical-saenger/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-grinch-musical-saenger-sun-0@weekendscout.app
-DTSTAMP:20261214T111355Z
+DTSTAMP:20261214T200325Z
 DTSTART:20261220T190000Z
 DTEND:20261220T210000Z
 SUMMARY:Dr. Seuss' How The Grinch Stole Christmas! The Musical
@@ -284,7 +284,7 @@ URL:https://weekendscout.app/e/new-orleans/grinch-musical-saenger/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-second-line-in-the-sky-fri-0@weekendscout.app
-DTSTAMP:20261214T111355Z
+DTSTAMP:20261214T200325Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 TRANSP:TRANSPARENT
@@ -298,7 +298,7 @@ URL:https://weekendscout.app/e/new-orleans/second-line-in-the-sky/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-second-line-in-the-sky-sat-0@weekendscout.app
-DTSTAMP:20261214T111355Z
+DTSTAMP:20261214T200325Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 TRANSP:TRANSPARENT
@@ -312,7 +312,7 @@ URL:https://weekendscout.app/e/new-orleans/second-line-in-the-sky/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-second-line-in-the-sky-sun-0@weekendscout.app
-DTSTAMP:20261214T111355Z
+DTSTAMP:20261214T200325Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 TRANSP:TRANSPARENT
@@ -326,7 +326,7 @@ URL:https://weekendscout.app/e/new-orleans/second-line-in-the-sky/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-caroling-in-jackson-square-sun-0@weekendscout.app
-DTSTAMP:20261214T111355Z
+DTSTAMP:20261214T200325Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 TRANSP:TRANSPARENT
@@ -340,7 +340,7 @@ URL:https://weekendscout.app/e/new-orleans/caroling-in-jackson-square/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-st-louis-cathedral-christmas-concert-sun-0@weekendscout.app
-DTSTAMP:20261214T111355Z
+DTSTAMP:20261214T200325Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 TRANSP:TRANSPARENT
@@ -355,7 +355,7 @@ URL:https://weekendscout.app/e/new-orleans/st-louis-cathedral-christmas-concert/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-reveillon-dinners-fri-0@weekendscout.app
-DTSTAMP:20261214T111355Z
+DTSTAMP:20261214T200325Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 TRANSP:TRANSPARENT
@@ -369,7 +369,7 @@ URL:https://weekendscout.app/e/new-orleans/reveillon-dinners/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-reveillon-dinners-sat-0@weekendscout.app
-DTSTAMP:20261214T111355Z
+DTSTAMP:20261214T200325Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 TRANSP:TRANSPARENT
@@ -383,7 +383,7 @@ URL:https://weekendscout.app/e/new-orleans/reveillon-dinners/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-reveillon-dinners-sun-0@weekendscout.app
-DTSTAMP:20261214T111355Z
+DTSTAMP:20261214T200325Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 TRANSP:TRANSPARENT

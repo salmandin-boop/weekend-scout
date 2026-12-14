@@ -1,6 +1,6 @@
 {
  "city": "san-diego",
- "updated": "2026-12-07",
+ "updated": "2026-12-14",
  "source": "Visit San Diego (Oct 22, 2026); New Year's Eve: organizers' official pages (Dec 2026)",
  "guides": [
   {
@@ -61,49 +61,6 @@
      "kids": true,
      "lat": 32.9705,
      "lon": -117.263
-    }
-   ]
-  },
-  {
-   "slug": "holiday-markets",
-   "title": "Holiday markets",
-   "icon": "🛍️",
-   "until": "2026-12-12",
-   "updated": "2026-12-07",
-   "intro": "Where to shop local for the holidays in San Diego: Christmas markets, makers fairs and holiday villages running this season.",
-   "items": [
-    {
-     "name": "Holiday in the Village",
-     "dates": "Sat Dec 12",
-     "venue": "La Mesa Village",
-     "area": "La Mesa (20 min)",
-     "addr": "La Mesa Blvd, La Mesa, CA 91942",
-     "price": "free",
-     "priceLabel": "Free",
-     "start": "2026-12-12",
-     "url": "https://www.sandiego.org/events-festivals/holiday-in-the-village/a272ff2ac0fb11f1a7f2",
-     "blurb": "Dozens of local craft stands, artisan food, fire pits and caroling.",
-     "blurbEs": "Decenas de puestos de artesanías, comida artesanal, fogatas y villancicos.",
-     "kids": true,
-     "lat": 32.765,
-     "lon": -117.0206
-    },
-    {
-     "name": "Christmas in the Park",
-     "dates": "Dec 11–12",
-     "venue": "Old Poway Park",
-     "area": "Poway (30 min)",
-     "addr": "14134 Midland Rd, Poway, CA 92064",
-     "price": "free",
-     "priceLabel": "Free",
-     "start": "2026-12-11",
-     "end": "2026-12-12",
-     "url": "https://www.sandiego.org/events-festivals/christmas-in-the-park/cc1d341bce4711f1a7f2",
-     "blurb": "A tree lighting, Santa, train rides, live music and crafts.",
-     "blurbEs": "Encendido del árbol, Santa, paseos en tren, música en vivo y artesanías.",
-     "kids": true,
-     "lat": 32.9697,
-     "lon": -117.0364
     }
    ]
   },

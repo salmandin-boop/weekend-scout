@@ -1,7 +1,7 @@
 {
  "city": "dallas",
- "updated": "2026-11-24",
- "source": "resident.com DFW Nov 2026; Dallas Arboretum",
+ "updated": "2026-12-14",
+ "source": "resident.com DFW Nov 2026; Dallas Arboretum; New Year's Eve: organizers' official pages (Dec 2026)",
  "guides": [
   {
    "slug": "christmas-lights",
@@ -110,6 +110,49 @@
      "kids": true,
      "lat": 32.7357,
      "lon": -97.3666
+    }
+   ]
+  },
+  {
+   "slug": "new-years-eve",
+   "title": "New Year's Eve",
+   "icon": "🎆",
+   "until": "2027-01-01",
+   "updated": "2026-12-14",
+   "intro": "Where to ring in 2027 in Dallas: a symphony countdown concert and a family noon-year party on Dec 31, each checked on the organizer's page.",
+   "items": [
+    {
+     "name": "New Year's Eve with the DSO",
+     "dates": "Thu Dec 31, 7:30 PM",
+     "venue": "Morton H. Meyerson Symphony Center",
+     "area": "Dallas Arts District",
+     "addr": "2301 Flora St, Dallas, TX 75201",
+     "price": "paid",
+     "priceLabel": "From $75",
+     "start": "2026-12-31T19:30",
+     "url": "https://www.dallassymphony.org/productions/new-years-eve-2026/",
+     "blurb": "The Dallas Symphony Orchestra, conducted by Shira Samuels-Shragg, plays a New Year's Eve program of Mozart, Tchaikovsky, Strauss waltzes and polkas, and Márquez's Danzón No. 2. Tickets start at $75 before fees.",
+     "blurbEs": "La Orquesta Sinfónica de Dallas, dirigida por Shira Samuels-Shragg, ofrece un programa de Nochevieja con Mozart, Tchaikovsky, valses y polcas de Strauss y el Danzón No. 2 de Márquez. Los boletos empiezan en $75 más cargos.",
+     "kids": false,
+     "lat": 32.78977,
+     "lon": -96.79864
+    },
+    {
+     "name": "Noon Year's Eve at the Dallas Arboretum",
+     "dates": "Thu Dec 31, 10 AM–2 PM; ball drop at noon",
+     "venue": "Dallas Arboretum – Children's Adventure Garden",
+     "area": "East Dallas (White Rock Lake)",
+     "addr": "8525 Garland Rd, Dallas, TX 75218",
+     "price": "check",
+     "priceLabel": "Check site",
+     "start": "2026-12-31T10:00",
+     "end": "2026-12-31T14:00",
+     "url": "https://www.dallasarboretum.org/event/noon-years-eve/",
+     "blurb": "Families can ring in the new year without staying up until midnight, with a bubble dance party and winter STEM activities in the Children's Adventure Garden. The countdown and ball drop happen at noon in the Exploration Center Plaza.",
+     "blurbEs": "Las familias pueden recibir el Año Nuevo sin desvelarse hasta la medianoche, con una fiesta de baile con burbujas y actividades STEM de invierno en el Children's Adventure Garden. La cuenta regresiva y la bajada de la bola son al mediodía en la Exploration Center Plaza.",
+     "kids": true,
+     "lat": 32.82311,
+     "lon": -96.71734
     }
    ]
   }
