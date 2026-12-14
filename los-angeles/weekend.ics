@@ -8,372 +8,416 @@ X-WR-CALDESC:Hand-checked weekend picks in Los Angeles, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:los-angeles-la-kings-canucks-elf-night-sat-0@weekendscout.app
-DTSTAMP:20261210T091903Z
-DTSTART:20261213T030000Z
-DTEND:20261213T050000Z
-SUMMARY:LA Kings vs. Vancouver Canucks (ELF Night)
-LOCATION:Crypto.com Arena\, 1111 S Figueroa St\, Los Angeles\, CA 90015
-DESCRIPTION:The Kings host the Canucks on ELF Night\, and fans in the aren
- a get an Elf hat. Ticket packs can add a Buddy the Elf plushie. Tickets. D
- etails: https://weekendscout.app/e/los-angeles/la-kings-canucks-elf-night/
-URL:https://weekendscout.app/e/los-angeles/la-kings-canucks-elf-night/
+UID:los-angeles-la-phil-holiday-sing-along-2026-sat-0@weekendscout.app
+DTSTAMP:20261214T081821Z
+DTSTART:20261219T193000Z
+DTEND:20261219T213000Z
+SUMMARY:LA Phil Holiday Sing-Along
+LOCATION:Walt Disney Concert Hall\, 111 S Grand Ave\, Los Angeles\, CA 900
+ 12
+DESCRIPTION:A family holiday sing-along with a jazz combo\, the voices/LA 
+ choir and the hall's pipe organ\, hosted by Melissa Peterman. Children age
+ s 2 and up are welcome. From $39. Details: https://weekendscout.app/e/los-
+ angeles/la-phil-holiday-sing-along-2026/
+URL:https://weekendscout.app/e/los-angeles/la-phil-holiday-sing-along-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:los-angeles-la-phil-holiday-sing-along-2026-sat-1@weekendscout.app
+DTSTAMP:20261214T081821Z
+DTSTART:20261219T223000Z
+DTEND:20261220T003000Z
+SUMMARY:LA Phil Holiday Sing-Along
+LOCATION:Walt Disney Concert Hall\, 111 S Grand Ave\, Los Angeles\, CA 900
+ 12
+DESCRIPTION:A family holiday sing-along with a jazz combo\, the voices/LA 
+ choir and the hall's pipe organ\, hosted by Melissa Peterman. Children age
+ s 2 and up are welcome. From $39. Details: https://weekendscout.app/e/los-
+ angeles/la-phil-holiday-sing-along-2026/
+URL:https://weekendscout.app/e/los-angeles/la-phil-holiday-sing-along-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:los-angeles-la-ballet-nutcracker-dolby-2026-fri-0@weekendscout.app
+DTSTAMP:20261214T081821Z
+DTSTART:20261219T033000Z
+DTEND:20261219T053000Z
+SUMMARY:Los Angeles Ballet: The Nutcracker
+LOCATION:Dolby Theatre\, 6801 Hollywood Blvd\, Los Angeles\, CA 90028
+DESCRIPTION:Los Angeles Ballet's holiday Nutcracker moves to the Dolby The
+ atre in Hollywood\, with matinee and evening shows through Dec. 27. Ticket
+ s. Details: https://weekendscout.app/e/los-angeles/la-ballet-nutcracker-do
+ lby-2026/
+URL:https://weekendscout.app/e/los-angeles/la-ballet-nutcracker-dolby-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:los-angeles-la-ballet-nutcracker-dolby-2026-sat-0@weekendscout.app
+DTSTAMP:20261214T081821Z
+DTSTART:20261219T220000Z
+DTEND:20261220T000000Z
+SUMMARY:Los Angeles Ballet: The Nutcracker
+LOCATION:Dolby Theatre\, 6801 Hollywood Blvd\, Los Angeles\, CA 90028
+DESCRIPTION:Los Angeles Ballet's holiday Nutcracker moves to the Dolby The
+ atre in Hollywood\, with matinee and evening shows through Dec. 27. Ticket
+ s. Details: https://weekendscout.app/e/los-angeles/la-ballet-nutcracker-do
+ lby-2026/
+URL:https://weekendscout.app/e/los-angeles/la-ballet-nutcracker-dolby-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:los-angeles-la-ballet-nutcracker-dolby-2026-sat-1@weekendscout.app
+DTSTAMP:20261214T081821Z
+DTSTART:20261220T033000Z
+DTEND:20261220T053000Z
+SUMMARY:Los Angeles Ballet: The Nutcracker
+LOCATION:Dolby Theatre\, 6801 Hollywood Blvd\, Los Angeles\, CA 90028
+DESCRIPTION:Los Angeles Ballet's holiday Nutcracker moves to the Dolby The
+ atre in Hollywood\, with matinee and evening shows through Dec. 27. Ticket
+ s. Details: https://weekendscout.app/e/los-angeles/la-ballet-nutcracker-do
+ lby-2026/
+URL:https://weekendscout.app/e/los-angeles/la-ballet-nutcracker-dolby-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:los-angeles-la-ballet-nutcracker-dolby-2026-sun-0@weekendscout.app
+DTSTAMP:20261214T081821Z
+DTSTART:20261220T220000Z
+DTEND:20261221T000000Z
+SUMMARY:Los Angeles Ballet: The Nutcracker
+LOCATION:Dolby Theatre\, 6801 Hollywood Blvd\, Los Angeles\, CA 90028
+DESCRIPTION:Los Angeles Ballet's holiday Nutcracker moves to the Dolby The
+ atre in Hollywood\, with matinee and evening shows through Dec. 27. Ticket
+ s. Details: https://weekendscout.app/e/los-angeles/la-ballet-nutcracker-do
+ lby-2026/
+URL:https://weekendscout.app/e/los-angeles/la-ballet-nutcracker-dolby-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:los-angeles-la-ballet-nutcracker-dolby-2026-sun-1@weekendscout.app
+DTSTAMP:20261214T081821Z
+DTSTART:20261221T033000Z
+DTEND:20261221T053000Z
+SUMMARY:Los Angeles Ballet: The Nutcracker
+LOCATION:Dolby Theatre\, 6801 Hollywood Blvd\, Los Angeles\, CA 90028
+DESCRIPTION:Los Angeles Ballet's holiday Nutcracker moves to the Dolby The
+ atre in Hollywood\, with matinee and evening shows through Dec. 27. Ticket
+ s. Details: https://weekendscout.app/e/los-angeles/la-ballet-nutcracker-do
+ lby-2026/
+URL:https://weekendscout.app/e/los-angeles/la-ballet-nutcracker-dolby-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:los-angeles-lion-king-pantages-2026-fri-0@weekendscout.app
+DTSTAMP:20261214T081821Z
+DTSTART:20261219T033000Z
+DTEND:20261219T053000Z
+SUMMARY:Disney's The Lion King
+LOCATION:Hollywood Pantages Theatre\, 6233 Hollywood Blvd\, Los Angeles\, 
+ CA 90028
+DESCRIPTION:The Broadway musical opens its Hollywood run this week and pla
+ ys through Feb. 13. Most shows this weekend have limited availability. Che
+ ck ticket prices. Details: https://weekendscout.app/e/los-angeles/lion-kin
+ g-pantages-2026/
+URL:https://weekendscout.app/e/los-angeles/lion-king-pantages-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:los-angeles-lion-king-pantages-2026-sat-0@weekendscout.app
+DTSTAMP:20261214T081821Z
+DTSTART:20261219T210000Z
+DTEND:20261219T230000Z
+SUMMARY:Disney's The Lion King
+LOCATION:Hollywood Pantages Theatre\, 6233 Hollywood Blvd\, Los Angeles\, 
+ CA 90028
+DESCRIPTION:The Broadway musical opens its Hollywood run this week and pla
+ ys through Feb. 13. Most shows this weekend have limited availability. Che
+ ck ticket prices. Details: https://weekendscout.app/e/los-angeles/lion-kin
+ g-pantages-2026/
+URL:https://weekendscout.app/e/los-angeles/lion-king-pantages-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:los-angeles-lion-king-pantages-2026-sat-1@weekendscout.app
+DTSTAMP:20261214T081821Z
+DTSTART:20261220T033000Z
+DTEND:20261220T053000Z
+SUMMARY:Disney's The Lion King
+LOCATION:Hollywood Pantages Theatre\, 6233 Hollywood Blvd\, Los Angeles\, 
+ CA 90028
+DESCRIPTION:The Broadway musical opens its Hollywood run this week and pla
+ ys through Feb. 13. Most shows this weekend have limited availability. Che
+ ck ticket prices. Details: https://weekendscout.app/e/los-angeles/lion-kin
+ g-pantages-2026/
+URL:https://weekendscout.app/e/los-angeles/lion-king-pantages-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:los-angeles-lion-king-pantages-2026-sun-0@weekendscout.app
+DTSTAMP:20261214T081821Z
+DTSTART:20261220T210000Z
+DTEND:20261220T230000Z
+SUMMARY:Disney's The Lion King
+LOCATION:Hollywood Pantages Theatre\, 6233 Hollywood Blvd\, Los Angeles\, 
+ CA 90028
+DESCRIPTION:The Broadway musical opens its Hollywood run this week and pla
+ ys through Feb. 13. Most shows this weekend have limited availability. Che
+ ck ticket prices. Details: https://weekendscout.app/e/los-angeles/lion-kin
+ g-pantages-2026/
+URL:https://weekendscout.app/e/los-angeles/lion-king-pantages-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:los-angeles-lion-king-pantages-2026-sun-1@weekendscout.app
+DTSTAMP:20261214T081821Z
+DTSTART:20261221T023000Z
+DTEND:20261221T043000Z
+SUMMARY:Disney's The Lion King
+LOCATION:Hollywood Pantages Theatre\, 6233 Hollywood Blvd\, Los Angeles\, 
+ CA 90028
+DESCRIPTION:The Broadway musical opens its Hollywood run this week and pla
+ ys through Feb. 13. Most shows this weekend have limited availability. Che
+ ck ticket prices. Details: https://weekendscout.app/e/los-angeles/lion-kin
+ g-pantages-2026/
+URL:https://weekendscout.app/e/los-angeles/lion-king-pantages-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:los-angeles-rams-vs-cowboys-2026-sun-0@weekendscout.app
+DTSTAMP:20261214T081821Z
+DTSTART:20261220T212500Z
+DTEND:20261220T232500Z
+SUMMARY:Rams vs. Dallas Cowboys
+LOCATION:SoFi Stadium\, 1001 S Stadium Dr\, Inglewood\, CA 90301
+DESCRIPTION:The Rams host the Cowboys at SoFi Stadium in Week 15. Kickoff 
+ is at 1:25 pm. Tickets. Details: https://weekendscout.app/e/los-angeles/ra
+ ms-vs-cowboys-2026/
+URL:https://weekendscout.app/e/los-angeles/rams-vs-cowboys-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:los-angeles-clippers-vs-pacers-2026-12-20-sun-0@weekendscout.app
+DTSTAMP:20261214T081821Z
+DTSTART:20261221T030000Z
+DTEND:20261221T050000Z
+SUMMARY:Clippers vs. Indiana Pacers
+LOCATION:Intuit Dome\, 3930 W Century Blvd\, Inglewood\, CA 90303
+DESCRIPTION:The Clippers host the Pacers on Darius Garland bobblehead nigh
+ t. Doors open at 5:30 pm and tip-off is at 7 pm. Tickets. Details: https:/
+ /weekendscout.app/e/los-angeles/clippers-vs-pacers-2026-12-20/
+URL:https://weekendscout.app/e/los-angeles/clippers-vs-pacers-2026-12-20/
+END:VEVENT
+BEGIN:VEVENT
+UID:los-angeles-la-county-holiday-celebration-2026-sun-0@weekendscout.app
+DTSTAMP:20261214T081821Z
+DTSTART:20261220T190000Z
+DTEND:20261220T210000Z
+SUMMARY:67th L.A. County Holiday Celebration
+LOCATION:Dorothy Chandler Pavilion\, 135 N Grand Ave\, Los Angeles\, CA 90
+ 012
+DESCRIPTION:A free holiday variety show with 12 local music groups\, choir
+ s and dance companies\, hosted by Cristela Alonzo. Advance tickets are gon
+ e\, so seats go to a first-come standby line. It is recommended for ages 6
+  and up. Free (standby line only). Details: https://weekendscout.app/e/los
+ -angeles/la-county-holiday-celebration-2026/
+URL:https://weekendscout.app/e/los-angeles/la-county-holiday-celebration-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:los-angeles-la-county-holiday-celebration-2026-sun-1@weekendscout.app
+DTSTAMP:20261214T081821Z
+DTSTART:20261220T230000Z
+DTEND:20261221T010000Z
+SUMMARY:67th L.A. County Holiday Celebration
+LOCATION:Dorothy Chandler Pavilion\, 135 N Grand Ave\, Los Angeles\, CA 90
+ 012
+DESCRIPTION:A free holiday variety show with 12 local music groups\, choir
+ s and dance companies\, hosted by Cristela Alonzo. Advance tickets are gon
+ e\, so seats go to a first-come standby line. It is recommended for ages 6
+  and up. Free (standby line only). Details: https://weekendscout.app/e/los
+ -angeles/la-county-holiday-celebration-2026/
+URL:https://weekendscout.app/e/los-angeles/la-county-holiday-celebration-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:los-angeles-las-posadas-olvera-street-2026-fri-0@weekendscout.app
+DTSTAMP:20261214T081821Z
+DTSTART:20261219T020000Z
+DTEND:20261219T040000Z
+SUMMARY:Las Posadas on Olvera Street
+LOCATION:El Pueblo de Los Ángeles Historical Monument\, 125 Paseo de la P
+ laza\, Los Angeles\, CA 90012
+DESCRIPTION:A nightly candlelit procession re-enacting Mary and Joseph's s
+ earch for shelter\, with traditional songs and music. It starts at 6 pm ea
+ ch night through Dec. 24\, and everyone is welcome. Free. Details: https:/
+ /weekendscout.app/e/los-angeles/las-posadas-olvera-street-2026/
+URL:https://weekendscout.app/e/los-angeles/las-posadas-olvera-street-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:los-angeles-las-posadas-olvera-street-2026-sat-0@weekendscout.app
+DTSTAMP:20261214T081821Z
+DTSTART:20261220T020000Z
+DTEND:20261220T040000Z
+SUMMARY:Las Posadas on Olvera Street
+LOCATION:El Pueblo de Los Ángeles Historical Monument\, 125 Paseo de la P
+ laza\, Los Angeles\, CA 90012
+DESCRIPTION:A nightly candlelit procession re-enacting Mary and Joseph's s
+ earch for shelter\, with traditional songs and music. It starts at 6 pm ea
+ ch night through Dec. 24\, and everyone is welcome. Free. Details: https:/
+ /weekendscout.app/e/los-angeles/las-posadas-olvera-street-2026/
+URL:https://weekendscout.app/e/los-angeles/las-posadas-olvera-street-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:los-angeles-las-posadas-olvera-street-2026-sun-0@weekendscout.app
+DTSTAMP:20261214T081821Z
+DTSTART:20261221T020000Z
+DTEND:20261221T040000Z
+SUMMARY:Las Posadas on Olvera Street
+LOCATION:El Pueblo de Los Ángeles Historical Monument\, 125 Paseo de la P
+ laza\, Los Angeles\, CA 90012
+DESCRIPTION:A nightly candlelit procession re-enacting Mary and Joseph's s
+ earch for shelter\, with traditional songs and music. It starts at 6 pm ea
+ ch night through Dec. 24\, and everyone is welcome. Free. Details: https:/
+ /weekendscout.app/e/los-angeles/las-posadas-olvera-street-2026/
+URL:https://weekendscout.app/e/los-angeles/las-posadas-olvera-street-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:los-angeles-griffith-public-star-party-2026-12-19-sat-0@weekendscout.app
+DTSTAMP:20261214T081821Z
+DTSTART:20261219T220000Z
+DTEND:20261220T054500Z
+SUMMARY:Public Star Party at Griffith Observatory
+LOCATION:Griffith Observatory\, 2800 E Observatory Rd\, Los Angeles\, CA 9
+ 0027
+DESCRIPTION:Amateur astronomers set up telescopes on the lawn so you can l
+ ook at the Sun\, Moon and planets. Viewing runs 2 to 9:45 pm\, and parking
+  closest to the building is paid. Free. Details: https://weekendscout.app/
+ e/los-angeles/griffith-public-star-party-2026-12-19/
+URL:https://weekendscout.app/e/los-angeles/griffith-public-star-party-2026-12-19/
+END:VEVENT
+BEGIN:VEVENT
+UID:los-angeles-nhm-nighttales-dj-night-2026-sat-0@weekendscout.app
+DTSTAMP:20261214T081821Z
+DTSTART:20261220T020000Z
+DTEND:20261220T050000Z
+SUMMARY:NightTales at the Natural History Museum (DJ Night)
+LOCATION:Natural History Museum of Los Angeles County\, 900 Exposition Blv
+ d\, Los Angeles\, CA 90007
+DESCRIPTION:The museum's winter lights experience gets a DJ on Saturday ni
+ ght. Entry times are 6\, 6:45 and 7:30 pm\, and kids 2 and under are free.
+  From $25 (kids)\, $30 adults. Details: https://weekendscout.app/e/los-ang
+ eles/nhm-nighttales-dj-night-2026/
+URL:https://weekendscout.app/e/los-angeles/nhm-nighttales-dj-night-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:los-angeles-la-zoo-lights-2026-fri-0@weekendscout.app
-DTSTAMP:20261210T091903Z
-DTSTART:20261212T020000Z
-DTEND:20261212T060000Z
+DTSTAMP:20261214T081821Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+TRANSP:TRANSPARENT
 SUMMARY:L.A. Zoo Lights: Animals Aglow
 LOCATION:Los Angeles Zoo\, 5333 Zoo Dr\, Los Angeles\, CA 90027
-DESCRIPTION:A walk through the zoo at night with glowing animal lanterns a
- nd holiday light displays. It runs 6 to 10 pm on select nights through Jan
- . 10. From $19. Details: https://weekendscout.app/e/los-angeles/la-zoo-lig
- hts-2026/
+DESCRIPTION:An evening walk through the zoo with glowing animal lanterns a
+ nd holiday light displays. It is open all three nights this weekend and ru
+ ns through Jan. 10. From $19. Details: https://weekendscout.app/e/los-ange
+ les/la-zoo-lights-2026/
 URL:https://weekendscout.app/e/los-angeles/la-zoo-lights-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:los-angeles-la-zoo-lights-2026-sat-0@weekendscout.app
-DTSTAMP:20261210T091903Z
-DTSTART:20261213T020000Z
-DTEND:20261213T060000Z
+DTSTAMP:20261214T081821Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+TRANSP:TRANSPARENT
 SUMMARY:L.A. Zoo Lights: Animals Aglow
 LOCATION:Los Angeles Zoo\, 5333 Zoo Dr\, Los Angeles\, CA 90027
-DESCRIPTION:A walk through the zoo at night with glowing animal lanterns a
- nd holiday light displays. It runs 6 to 10 pm on select nights through Jan
- . 10. From $19. Details: https://weekendscout.app/e/los-angeles/la-zoo-lig
- hts-2026/
+DESCRIPTION:An evening walk through the zoo with glowing animal lanterns a
+ nd holiday light displays. It is open all three nights this weekend and ru
+ ns through Jan. 10. From $19. Details: https://weekendscout.app/e/los-ange
+ les/la-zoo-lights-2026/
 URL:https://weekendscout.app/e/los-angeles/la-zoo-lights-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:los-angeles-la-zoo-lights-2026-sun-0@weekendscout.app
-DTSTAMP:20261210T091903Z
-DTSTART:20261214T020000Z
-DTEND:20261214T060000Z
+DTSTAMP:20261214T081821Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
 SUMMARY:L.A. Zoo Lights: Animals Aglow
 LOCATION:Los Angeles Zoo\, 5333 Zoo Dr\, Los Angeles\, CA 90027
-DESCRIPTION:A walk through the zoo at night with glowing animal lanterns a
- nd holiday light displays. It runs 6 to 10 pm on select nights through Jan
- . 10. From $19. Details: https://weekendscout.app/e/los-angeles/la-zoo-lig
- hts-2026/
+DESCRIPTION:An evening walk through the zoo with glowing animal lanterns a
+ nd holiday light displays. It is open all three nights this weekend and ru
+ ns through Jan. 10. From $19. Details: https://weekendscout.app/e/los-ange
+ les/la-zoo-lights-2026/
 URL:https://weekendscout.app/e/los-angeles/la-zoo-lights-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:los-angeles-descanso-enchanted-forest-of-light-2026-fri-0@weekendscout.app
-DTSTAMP:20261210T091903Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
+DTSTAMP:20261214T081821Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
 TRANSP:TRANSPARENT
 SUMMARY:Enchanted: Forest of Light
 LOCATION:Descanso Gardens\, 1418 Descanso Dr\, La Cañada Flintridge\, CA 
  91011
 DESCRIPTION:An evening walk through Descanso Gardens lit up with light ins
- tallations. The season runs Nov. 22 to Jan. 9\, and tickets are for timed 
- entry. From $19 (kids)\, $29 adults. Details: https://weekendscout.app/e/l
- os-angeles/descanso-enchanted-forest-of-light-2026/
+ tallations. The season runs through Jan. 9\, and tickets are for timed ent
+ ry. From $19 (kids)\, $29 adults. Details: https://weekendscout.app/e/los-
+ angeles/descanso-enchanted-forest-of-light-2026/
 URL:https://weekendscout.app/e/los-angeles/descanso-enchanted-forest-of-light-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:los-angeles-descanso-enchanted-forest-of-light-2026-sat-0@weekendscout.app
-DTSTAMP:20261210T091903Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
+DTSTAMP:20261214T081821Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
 TRANSP:TRANSPARENT
 SUMMARY:Enchanted: Forest of Light
 LOCATION:Descanso Gardens\, 1418 Descanso Dr\, La Cañada Flintridge\, CA 
  91011
 DESCRIPTION:An evening walk through Descanso Gardens lit up with light ins
- tallations. The season runs Nov. 22 to Jan. 9\, and tickets are for timed 
- entry. From $19 (kids)\, $29 adults. Details: https://weekendscout.app/e/l
- os-angeles/descanso-enchanted-forest-of-light-2026/
+ tallations. The season runs through Jan. 9\, and tickets are for timed ent
+ ry. From $19 (kids)\, $29 adults. Details: https://weekendscout.app/e/los-
+ angeles/descanso-enchanted-forest-of-light-2026/
 URL:https://weekendscout.app/e/los-angeles/descanso-enchanted-forest-of-light-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:los-angeles-descanso-enchanted-forest-of-light-2026-sun-0@weekendscout.app
-DTSTAMP:20261210T091903Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTAMP:20261214T081821Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
 TRANSP:TRANSPARENT
 SUMMARY:Enchanted: Forest of Light
 LOCATION:Descanso Gardens\, 1418 Descanso Dr\, La Cañada Flintridge\, CA 
  91011
 DESCRIPTION:An evening walk through Descanso Gardens lit up with light ins
- tallations. The season runs Nov. 22 to Jan. 9\, and tickets are for timed 
- entry. From $19 (kids)\, $29 adults. Details: https://weekendscout.app/e/l
- os-angeles/descanso-enchanted-forest-of-light-2026/
+ tallations. The season runs through Jan. 9\, and tickets are for timed ent
+ ry. From $19 (kids)\, $29 adults. Details: https://weekendscout.app/e/los-
+ angeles/descanso-enchanted-forest-of-light-2026/
 URL:https://weekendscout.app/e/los-angeles/descanso-enchanted-forest-of-light-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:los-angeles-elf-the-musical-pantages-2026-fri-0@weekendscout.app
-DTSTAMP:20261210T091903Z
-DTSTART:20261212T033000Z
-DTEND:20261212T053000Z
-SUMMARY:Elf The Musical
-LOCATION:Hollywood Pantages Theatre\, 6233 Hollywood Blvd\, Los Angeles\, 
- CA 90028
-DESCRIPTION:The stage musical of Buddy the Elf's trip to New York. This we
- ekend is its last in Hollywood\, and the run ends Sunday. Check ticket pri
- ces. Details: https://weekendscout.app/e/los-angeles/elf-the-musical-panta
- ges-2026/
-URL:https://weekendscout.app/e/los-angeles/elf-the-musical-pantages-2026/
+UID:los-angeles-the-broad-free-fri-0@weekendscout.app
+DTSTAMP:20261214T081821Z
+DTSTART:20261218T190000Z
+DTEND:20261219T010000Z
+SUMMARY:The Broad
+LOCATION:The Broad\, 221 S Grand Ave\, Los Angeles\, CA 90012
+DESCRIPTION:Free general admission to this contemporary art museum downtow
+ n. Hours are 11 am to 5 pm Friday and 10 am to 6 pm on the weekend\, and s
+ ome exhibitions cost extra. Free (timed reservation recommended). Details:
+  https://weekendscout.app/e/los-angeles/the-broad-free/
+URL:https://weekendscout.app/e/los-angeles/the-broad-free/
 END:VEVENT
 BEGIN:VEVENT
-UID:los-angeles-elf-the-musical-pantages-2026-sat-0@weekendscout.app
-DTSTAMP:20261210T091903Z
-DTSTART:20261212T210000Z
-DTEND:20261212T230000Z
-SUMMARY:Elf The Musical
-LOCATION:Hollywood Pantages Theatre\, 6233 Hollywood Blvd\, Los Angeles\, 
- CA 90028
-DESCRIPTION:The stage musical of Buddy the Elf's trip to New York. This we
- ekend is its last in Hollywood\, and the run ends Sunday. Check ticket pri
- ces. Details: https://weekendscout.app/e/los-angeles/elf-the-musical-panta
- ges-2026/
-URL:https://weekendscout.app/e/los-angeles/elf-the-musical-pantages-2026/
+UID:los-angeles-the-broad-free-sat-0@weekendscout.app
+DTSTAMP:20261214T081821Z
+DTSTART:20261219T180000Z
+DTEND:20261220T020000Z
+SUMMARY:The Broad
+LOCATION:The Broad\, 221 S Grand Ave\, Los Angeles\, CA 90012
+DESCRIPTION:Free general admission to this contemporary art museum downtow
+ n. Hours are 11 am to 5 pm Friday and 10 am to 6 pm on the weekend\, and s
+ ome exhibitions cost extra. Free (timed reservation recommended). Details:
+  https://weekendscout.app/e/los-angeles/the-broad-free/
+URL:https://weekendscout.app/e/los-angeles/the-broad-free/
 END:VEVENT
 BEGIN:VEVENT
-UID:los-angeles-elf-the-musical-pantages-2026-sat-1@weekendscout.app
-DTSTAMP:20261210T091903Z
-DTSTART:20261213T033000Z
-DTEND:20261213T053000Z
-SUMMARY:Elf The Musical
-LOCATION:Hollywood Pantages Theatre\, 6233 Hollywood Blvd\, Los Angeles\, 
- CA 90028
-DESCRIPTION:The stage musical of Buddy the Elf's trip to New York. This we
- ekend is its last in Hollywood\, and the run ends Sunday. Check ticket pri
- ces. Details: https://weekendscout.app/e/los-angeles/elf-the-musical-panta
- ges-2026/
-URL:https://weekendscout.app/e/los-angeles/elf-the-musical-pantages-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:los-angeles-elf-the-musical-pantages-2026-sun-0@weekendscout.app
-DTSTAMP:20261210T091903Z
-DTSTART:20261213T210000Z
-DTEND:20261213T230000Z
-SUMMARY:Elf The Musical
-LOCATION:Hollywood Pantages Theatre\, 6233 Hollywood Blvd\, Los Angeles\, 
- CA 90028
-DESCRIPTION:The stage musical of Buddy the Elf's trip to New York. This we
- ekend is its last in Hollywood\, and the run ends Sunday. Check ticket pri
- ces. Details: https://weekendscout.app/e/los-angeles/elf-the-musical-panta
- ges-2026/
-URL:https://weekendscout.app/e/los-angeles/elf-the-musical-pantages-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:los-angeles-elf-the-musical-pantages-2026-sun-1@weekendscout.app
-DTSTAMP:20261210T091903Z
-DTSTART:20261214T023000Z
-DTEND:20261214T043000Z
-SUMMARY:Elf The Musical
-LOCATION:Hollywood Pantages Theatre\, 6233 Hollywood Blvd\, Los Angeles\, 
- CA 90028
-DESCRIPTION:The stage musical of Buddy the Elf's trip to New York. This we
- ekend is its last in Hollywood\, and the run ends Sunday. Check ticket pri
- ces. Details: https://weekendscout.app/e/los-angeles/elf-the-musical-panta
- ges-2026/
-URL:https://weekendscout.app/e/los-angeles/elf-the-musical-pantages-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:los-angeles-la-ballet-nutcracker-royce-hall-fri-0@weekendscout.app
-DTSTAMP:20261210T091903Z
-DTSTART:20261212T033000Z
-DTEND:20261212T053000Z
-SUMMARY:Los Angeles Ballet: The Nutcracker
-LOCATION:Royce Hall\, UCLA\, 340 Royce Dr\, Los Angeles\, CA 90095
-DESCRIPTION:Los Angeles Ballet performs its holiday Nutcracker at Royce Ha
- ll on the UCLA campus. Tickets. Details: https://weekendscout.app/e/los-an
- geles/la-ballet-nutcracker-royce-hall/
-URL:https://weekendscout.app/e/los-angeles/la-ballet-nutcracker-royce-hall/
-END:VEVENT
-BEGIN:VEVENT
-UID:los-angeles-la-ballet-nutcracker-royce-hall-sat-0@weekendscout.app
-DTSTAMP:20261210T091903Z
-DTSTART:20261212T220000Z
-DTEND:20261213T000000Z
-SUMMARY:Los Angeles Ballet: The Nutcracker
-LOCATION:Royce Hall\, UCLA\, 340 Royce Dr\, Los Angeles\, CA 90095
-DESCRIPTION:Los Angeles Ballet performs its holiday Nutcracker at Royce Ha
- ll on the UCLA campus. Tickets. Details: https://weekendscout.app/e/los-an
- geles/la-ballet-nutcracker-royce-hall/
-URL:https://weekendscout.app/e/los-angeles/la-ballet-nutcracker-royce-hall/
-END:VEVENT
-BEGIN:VEVENT
-UID:los-angeles-la-ballet-nutcracker-royce-hall-sat-1@weekendscout.app
-DTSTAMP:20261210T091903Z
-DTSTART:20261213T033000Z
-DTEND:20261213T053000Z
-SUMMARY:Los Angeles Ballet: The Nutcracker
-LOCATION:Royce Hall\, UCLA\, 340 Royce Dr\, Los Angeles\, CA 90095
-DESCRIPTION:Los Angeles Ballet performs its holiday Nutcracker at Royce Ha
- ll on the UCLA campus. Tickets. Details: https://weekendscout.app/e/los-an
- geles/la-ballet-nutcracker-royce-hall/
-URL:https://weekendscout.app/e/los-angeles/la-ballet-nutcracker-royce-hall/
-END:VEVENT
-BEGIN:VEVENT
-UID:los-angeles-la-ballet-nutcracker-royce-hall-sun-0@weekendscout.app
-DTSTAMP:20261210T091903Z
-DTSTART:20261213T220000Z
-DTEND:20261214T000000Z
-SUMMARY:Los Angeles Ballet: The Nutcracker
-LOCATION:Royce Hall\, UCLA\, 340 Royce Dr\, Los Angeles\, CA 90095
-DESCRIPTION:Los Angeles Ballet performs its holiday Nutcracker at Royce Ha
- ll on the UCLA campus. Tickets. Details: https://weekendscout.app/e/los-an
- geles/la-ballet-nutcracker-royce-hall/
-URL:https://weekendscout.app/e/los-angeles/la-ballet-nutcracker-royce-hall/
-END:VEVENT
-BEGIN:VEVENT
-UID:los-angeles-kroq-almost-acoustic-christmas-2026-sat-0@weekendscout.app
-DTSTAMP:20261210T091903Z
-DTSTART:20261213T013000Z
-DTEND:20261213T033000Z
-SUMMARY:KROQ Almost Acoustic Christmas
-LOCATION:Kia Forum\, 3900 W Manchester Blvd\, Inglewood\, CA 90305
-DESCRIPTION:KROQ's annual holiday rock show with Foo Fighters\, Weezer\, S
- ublime\, Interpol\, Joyce Manor\, Julia Wolf and almost monday. Tickets. D
- etails: https://weekendscout.app/e/los-angeles/kroq-almost-acoustic-christ
- mas-2026/
-URL:https://weekendscout.app/e/los-angeles/kroq-almost-acoustic-christmas-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:los-angeles-marina-del-rey-holiday-boat-parade-2026-sat-0@weekendscout.app
-DTSTAMP:20261210T091903Z
-DTSTART:20261213T000000Z
-DTEND:20261213T020000Z
-SUMMARY:Marina del Rey Holiday Boat Parade
-LOCATION:Burton Chace Park\, 13650 Mindanao Way\, Marina del Rey\, CA 9029
- 2
-DESCRIPTION:Boats decked out in holiday lights parade through the marina. 
- Festivities start at 4 pm\, a drone show is at 5:45 pm and the parade star
- ts at 6 pm. Nearby lots charge about $7 to $10. Free. Details: https://wee
- kendscout.app/e/los-angeles/marina-del-rey-holiday-boat-parade-2026/
-URL:https://weekendscout.app/e/los-angeles/marina-del-rey-holiday-boat-parade-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:los-angeles-la-phil-simply-beethoven-dudamel-sat-0@weekendscout.app
-DTSTAMP:20261210T091903Z
-DTSTART:20261213T040000Z
-DTEND:20261213T060000Z
-SUMMARY:LA Phil: Dudamel Conducts Beethoven's Fifth and Piano Concerto No.
-  4
-LOCATION:Walt Disney Concert Hall\, 111 S Grand Ave\, Los Angeles\, CA 900
- 12
-DESCRIPTION:Gustavo Dudamel leads the LA Phil in Beethoven's Fifth Symphon
- y\, with Rudolf Buchbinder as soloist in the Fourth Piano Concerto. It is 
- part of the Simply Beethoven Festival. From $107. Details: https://weekend
- scout.app/e/los-angeles/la-phil-simply-beethoven-dudamel/
-URL:https://weekendscout.app/e/los-angeles/la-phil-simply-beethoven-dudamel/
-END:VEVENT
-BEGIN:VEVENT
-UID:los-angeles-la-phil-simply-beethoven-dudamel-sun-0@weekendscout.app
-DTSTAMP:20261210T091903Z
-DTSTART:20261213T220000Z
-DTEND:20261214T000000Z
-SUMMARY:LA Phil: Dudamel Conducts Beethoven's Fifth and Piano Concerto No.
-  4
-LOCATION:Walt Disney Concert Hall\, 111 S Grand Ave\, Los Angeles\, CA 900
- 12
-DESCRIPTION:Gustavo Dudamel leads the LA Phil in Beethoven's Fifth Symphon
- y\, with Rudolf Buchbinder as soloist in the Fourth Piano Concerto. It is 
- part of the Simply Beethoven Festival. From $107. Details: https://weekend
- scout.app/e/los-angeles/la-phil-simply-beethoven-dudamel/
-URL:https://weekendscout.app/e/los-angeles/la-phil-simply-beethoven-dudamel/
-END:VEVENT
-BEGIN:VEVENT
-UID:los-angeles-la-phil-holiday-brass-2026-sat-0@weekendscout.app
-DTSTAMP:20261210T091903Z
-DTSTART:20261212T220000Z
-DTEND:20261213T000000Z
-SUMMARY:Holiday Brass (LA Phil chamber music)
-LOCATION:Walt Disney Concert Hall\, 111 S Grand Ave\, Los Angeles\, CA 900
- 12
-DESCRIPTION:LA Phil brass players perform a holiday chamber concert. It wa
- s moved to this date after a flood watch\, and earlier tickets are still v
- alid. From $20. Details: https://weekendscout.app/e/los-angeles/la-phil-ho
- liday-brass-2026/
-URL:https://weekendscout.app/e/los-angeles/la-phil-holiday-brass-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:los-angeles-griffith-observatory-free-fri-0@weekendscout.app
-DTSTAMP:20261210T091903Z
-DTSTART:20261211T200000Z
-DTEND:20261212T060000Z
-SUMMARY:Griffith Observatory
-LOCATION:Griffith Observatory\, 2800 E Observatory Rd\, Los Angeles\, CA 9
- 0027
-DESCRIPTION:Free admission to the exhibits\, telescopes and city views. Ho
- urs are noon to 10 pm Friday and 10 am to 10 pm on the weekend. Parking cl
- osest to the building is paid. Free. Details: https://weekendscout.app/e/l
- os-angeles/griffith-observatory-free/
-URL:https://weekendscout.app/e/los-angeles/griffith-observatory-free/
-END:VEVENT
-BEGIN:VEVENT
-UID:los-angeles-griffith-observatory-free-sat-0@weekendscout.app
-DTSTAMP:20261210T091903Z
-DTSTART:20261212T180000Z
-DTEND:20261213T060000Z
-SUMMARY:Griffith Observatory
-LOCATION:Griffith Observatory\, 2800 E Observatory Rd\, Los Angeles\, CA 9
- 0027
-DESCRIPTION:Free admission to the exhibits\, telescopes and city views. Ho
- urs are noon to 10 pm Friday and 10 am to 10 pm on the weekend. Parking cl
- osest to the building is paid. Free. Details: https://weekendscout.app/e/l
- os-angeles/griffith-observatory-free/
-URL:https://weekendscout.app/e/los-angeles/griffith-observatory-free/
-END:VEVENT
-BEGIN:VEVENT
-UID:los-angeles-griffith-observatory-free-sun-0@weekendscout.app
-DTSTAMP:20261210T091903Z
-DTSTART:20261213T180000Z
-DTEND:20261214T060000Z
-SUMMARY:Griffith Observatory
-LOCATION:Griffith Observatory\, 2800 E Observatory Rd\, Los Angeles\, CA 9
- 0027
-DESCRIPTION:Free admission to the exhibits\, telescopes and city views. Ho
- urs are noon to 10 pm Friday and 10 am to 10 pm on the weekend. Parking cl
- osest to the building is paid. Free. Details: https://weekendscout.app/e/l
- os-angeles/griffith-observatory-free/
-URL:https://weekendscout.app/e/los-angeles/griffith-observatory-free/
-END:VEVENT
-BEGIN:VEVENT
-UID:los-angeles-getty-center-free-fri-0@weekendscout.app
-DTSTAMP:20261210T091903Z
-DTSTART:20261211T180000Z
-DTEND:20261211T200000Z
-SUMMARY:The Getty Center
-LOCATION:Getty Center\, 1200 Getty Center Dr\, Los Angeles\, CA 90049
-DESCRIPTION:Free art museum and gardens with a timed-entry reservation. It
-  is open until 9 pm on Saturday\, and Saturday parking after 6 pm is free.
-  Some galleries are closed for renovation. Free (timed reservation\; parki
- ng $25). Details: https://weekendscout.app/e/los-angeles/getty-center-free
- /
-URL:https://weekendscout.app/e/los-angeles/getty-center-free/
-END:VEVENT
-BEGIN:VEVENT
-UID:los-angeles-getty-center-free-sat-0@weekendscout.app
-DTSTAMP:20261210T091903Z
-DTSTART:20261212T180000Z
-DTEND:20261213T050000Z
-SUMMARY:The Getty Center
-LOCATION:Getty Center\, 1200 Getty Center Dr\, Los Angeles\, CA 90049
-DESCRIPTION:Free art museum and gardens with a timed-entry reservation. It
-  is open until 9 pm on Saturday\, and Saturday parking after 6 pm is free.
-  Some galleries are closed for renovation. Free (timed reservation\; parki
- ng $25). Details: https://weekendscout.app/e/los-angeles/getty-center-free
- /
-URL:https://weekendscout.app/e/los-angeles/getty-center-free/
-END:VEVENT
-BEGIN:VEVENT
-UID:los-angeles-getty-center-free-sun-0@weekendscout.app
-DTSTAMP:20261210T091903Z
-DTSTART:20261213T180000Z
-DTEND:20261213T200000Z
-SUMMARY:The Getty Center
-LOCATION:Getty Center\, 1200 Getty Center Dr\, Los Angeles\, CA 90049
-DESCRIPTION:Free art museum and gardens with a timed-entry reservation. It
-  is open until 9 pm on Saturday\, and Saturday parking after 6 pm is free.
-  Some galleries are closed for renovation. Free (timed reservation\; parki
- ng $25). Details: https://weekendscout.app/e/los-angeles/getty-center-free
- /
-URL:https://weekendscout.app/e/los-angeles/getty-center-free/
+UID:los-angeles-the-broad-free-sun-0@weekendscout.app
+DTSTAMP:20261214T081821Z
+DTSTART:20261220T180000Z
+DTEND:20261221T020000Z
+SUMMARY:The Broad
+LOCATION:The Broad\, 221 S Grand Ave\, Los Angeles\, CA 90012
+DESCRIPTION:Free general admission to this contemporary art museum downtow
+ n. Hours are 11 am to 5 pm Friday and 10 am to 6 pm on the weekend\, and s
+ ome exhibitions cost extra. Free (timed reservation recommended). Details:
+  https://weekendscout.app/e/los-angeles/the-broad-free/
+URL:https://weekendscout.app/e/los-angeles/the-broad-free/
 END:VEVENT
 END:VCALENDAR

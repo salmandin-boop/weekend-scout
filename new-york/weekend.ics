@@ -8,49 +8,87 @@ X-WR-CALDESC:Hand-checked weekend picks in New York, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:new-york-z100-jingle-ball-msg-fri-0@weekendscout.app
-DTSTAMP:20261210T091903Z
-DTSTART:20261212T000000Z
-DTEND:20261212T020000Z
-SUMMARY:Z100's Jingle Ball
-LOCATION:Madison Square Garden\, 4 Pennsylvania Plaza\, New York\, NY 1000
- 1
-DESCRIPTION:iHeartRadio's big holiday pop show with SOMBR\, Alex Warren\, 
- Charlie Puth\, Hilary Duff\, Teddy Swims and more. Doors open at 6 pm\, an
- d the show starts at 7. Tickets. Details: https://weekendscout.app/e/new-y
- ork/z100-jingle-ball-msg/
-URL:https://weekendscout.app/e/new-york/z100-jingle-ball-msg/
-END:VEVENT
-BEGIN:VEVENT
-UID:new-york-rangers-vs-blue-jackets-sun-0@weekendscout.app
-DTSTAMP:20261210T091903Z
-DTSTART:20261213T230000Z
-DTEND:20261214T010000Z
-SUMMARY:New York Rangers vs. Columbus Blue Jackets
-LOCATION:Madison Square Garden\, 4 Pennsylvania Plaza\, New York\, NY 1000
- 1
-DESCRIPTION:The Rangers host Columbus at the Garden on Sunday evening. It'
- s an easy group night out in Midtown. Tickets. Details: https://weekendsco
- ut.app/e/new-york/rangers-vs-blue-jackets/
-URL:https://weekendscout.app/e/new-york/rangers-vs-blue-jackets/
-END:VEVENT
-BEGIN:VEVENT
-UID:new-york-nets-vs-celtics-sun-0@weekendscout.app
-DTSTAMP:20261210T091903Z
-DTSTART:20261213T200000Z
-DTEND:20261213T220000Z
-SUMMARY:Brooklyn Nets vs. Boston Celtics
+UID:new-york-nets-vs-magic-fri-0@weekendscout.app
+DTSTAMP:20261214T081821Z
+DTSTART:20261219T003000Z
+DTEND:20261219T023000Z
+SUMMARY:Brooklyn Nets vs. Orlando Magic
 LOCATION:Barclays Center\, 620 Atlantic Ave\, Brooklyn\, NY 11217
-DESCRIPTION:The Nets host their Atlantic Division rivals\, the Celtics\, f
- or a Sunday afternoon tip-off in Brooklyn. Tickets. Details: https://weeke
- ndscout.app/e/new-york/nets-vs-celtics/
-URL:https://weekendscout.app/e/new-york/nets-vs-celtics/
+DESCRIPTION:The Nets host the Orlando Magic for a Friday night tip-off at 
+ 7:30 pm in Brooklyn. Tickets. Details: https://weekendscout.app/e/new-york
+ /nets-vs-magic/
+URL:https://weekendscout.app/e/new-york/nets-vs-magic/
+END:VEVENT
+BEGIN:VEVENT
+UID:new-york-rangers-vs-predators-fri-0@weekendscout.app
+DTSTAMP:20261214T081821Z
+DTSTART:20261219T000000Z
+DTEND:20261219T020000Z
+SUMMARY:New York Rangers vs. Nashville Predators
+LOCATION:Madison Square Garden\, 4 Pennsylvania Plaza\, New York\, NY 1000
+ 1
+DESCRIPTION:The Rangers host Nashville at the Garden on Friday at 7 pm. It
+ 's a classic Midtown night out with friends. Tickets. Details: https://wee
+ kendscout.app/e/new-york/rangers-vs-predators/
+URL:https://weekendscout.app/e/new-york/rangers-vs-predators/
+END:VEVENT
+BEGIN:VEVENT
+UID:new-york-cbs-sports-classic-sat-0@weekendscout.app
+DTSTAMP:20261214T081821Z
+DTSTART:20261219T170000Z
+DTEND:20261219T190000Z
+SUMMARY:CBS Sports Classic: Kansas vs. Ohio State & North Carolina vs. Ken
+ tucky
+LOCATION:Madison Square Garden\, 4 Pennsylvania Plaza\, New York\, NY 1000
+ 1
+DESCRIPTION:A college basketball doubleheader at the Garden: Kansas vs. Oh
+ io State at noon\, then North Carolina vs. Kentucky at 2:30 pm. Tickets. D
+ etails: https://weekendscout.app/e/new-york/cbs-sports-classic/
+URL:https://weekendscout.app/e/new-york/cbs-sports-classic/
+END:VEVENT
+BEGIN:VEVENT
+UID:new-york-nets-vs-wizards-sun-0@weekendscout.app
+DTSTAMP:20261214T081821Z
+DTSTART:20261220T200000Z
+DTEND:20261220T220000Z
+SUMMARY:Brooklyn Nets vs. Washington Wizards
+LOCATION:Barclays Center\, 620 Atlantic Ave\, Brooklyn\, NY 11217
+DESCRIPTION:The Nets host the Wizards for a Sunday afternoon game in Brook
+ lyn\, with tip-off at 3 pm. Tickets. Details: https://weekendscout.app/e/n
+ ew-york/nets-vs-wizards/
+URL:https://weekendscout.app/e/new-york/nets-vs-wizards/
+END:VEVENT
+BEGIN:VEVENT
+UID:new-york-ny-pops-sleigh-bells-ring-fri-0@weekendscout.app
+DTSTAMP:20261214T081821Z
+DTSTART:20261219T010000Z
+DTEND:20261219T030000Z
+SUMMARY:The New York Pops: Sleigh Bells Ring
+LOCATION:Carnegie Hall\, 881 7th Ave\, New York\, NY 10019
+DESCRIPTION:The New York Pops' holiday concert with conductor Steven Reine
+ ke and Broadway stars Derek Klena and Lindsay Mendez\, plus Essential Voic
+ es USA. Tickets. Details: https://weekendscout.app/e/new-york/ny-pops-slei
+ gh-bells-ring/
+URL:https://weekendscout.app/e/new-york/ny-pops-sleigh-bells-ring/
+END:VEVENT
+BEGIN:VEVENT
+UID:new-york-ny-pops-sleigh-bells-ring-sat-0@weekendscout.app
+DTSTAMP:20261214T081821Z
+DTSTART:20261220T010000Z
+DTEND:20261220T030000Z
+SUMMARY:The New York Pops: Sleigh Bells Ring
+LOCATION:Carnegie Hall\, 881 7th Ave\, New York\, NY 10019
+DESCRIPTION:The New York Pops' holiday concert with conductor Steven Reine
+ ke and Broadway stars Derek Klena and Lindsay Mendez\, plus Essential Voic
+ es USA. Tickets. Details: https://weekendscout.app/e/new-york/ny-pops-slei
+ gh-bells-ring/
+URL:https://weekendscout.app/e/new-york/ny-pops-sleigh-bells-ring/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-york-radio-city-christmas-spectacular-fri-0@weekendscout.app
-DTSTAMP:20261210T091903Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
+DTSTAMP:20261214T081821Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
 TRANSP:TRANSPARENT
 SUMMARY:Christmas Spectacular Starring the Radio City Rockettes
 LOCATION:Radio City Music Hall\, 1260 6th Ave\, New York\, NY 10020
@@ -61,9 +99,9 @@ URL:https://weekendscout.app/e/new-york/radio-city-christmas-spectacular/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-york-radio-city-christmas-spectacular-sat-0@weekendscout.app
-DTSTAMP:20261210T091903Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
+DTSTAMP:20261214T081821Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
 TRANSP:TRANSPARENT
 SUMMARY:Christmas Spectacular Starring the Radio City Rockettes
 LOCATION:Radio City Music Hall\, 1260 6th Ave\, New York\, NY 10020
@@ -74,9 +112,9 @@ URL:https://weekendscout.app/e/new-york/radio-city-christmas-spectacular/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-york-radio-city-christmas-spectacular-sun-0@weekendscout.app
-DTSTAMP:20261210T091903Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTAMP:20261214T081821Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
 TRANSP:TRANSPARENT
 SUMMARY:Christmas Spectacular Starring the Radio City Rockettes
 LOCATION:Radio City Music Hall\, 1260 6th Ave\, New York\, NY 10020
@@ -87,9 +125,9 @@ URL:https://weekendscout.app/e/new-york/radio-city-christmas-spectacular/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-york-nycb-nutcracker-fri-0@weekendscout.app
-DTSTAMP:20261210T091903Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
+DTSTAMP:20261214T081821Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
 TRANSP:TRANSPARENT
 SUMMARY:George Balanchine's The Nutcracker
 LOCATION:David H. Koch Theater\, Lincoln Center\, 20 Lincoln Center Plaza\
@@ -101,9 +139,9 @@ URL:https://weekendscout.app/e/new-york/nycb-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-york-nycb-nutcracker-sat-0@weekendscout.app
-DTSTAMP:20261210T091903Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
+DTSTAMP:20261214T081821Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
 TRANSP:TRANSPARENT
 SUMMARY:George Balanchine's The Nutcracker
 LOCATION:David H. Koch Theater\, Lincoln Center\, 20 Lincoln Center Plaza\
@@ -115,9 +153,9 @@ URL:https://weekendscout.app/e/new-york/nycb-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-york-nycb-nutcracker-sun-0@weekendscout.app
-DTSTAMP:20261210T091903Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTAMP:20261214T081821Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
 TRANSP:TRANSPARENT
 SUMMARY:George Balanchine's The Nutcracker
 LOCATION:David H. Koch Theater\, Lincoln Center\, 20 Lincoln Center Plaza\
@@ -129,152 +167,132 @@ URL:https://weekendscout.app/e/new-york/nycb-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-york-nybg-holiday-train-show-fri-0@weekendscout.app
-DTSTAMP:20261210T091903Z
-DTSTART:20261211T150000Z
-DTEND:20261212T010000Z
+DTSTAMP:20261214T081821Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+TRANSP:TRANSPARENT
 SUMMARY:Holiday Train Show at NYBG
 LOCATION:New York Botanical Garden\, 2900 Southern Blvd\, Bronx\, NY 10458
 DESCRIPTION:Model trains wind past more than a hundred New York landmarks 
- made from bark\, leaves and other plant parts. On Friday and Saturday the 
- show has extended evening hours until 8 pm. Tickets. Details: https://week
- endscout.app/e/new-york/nybg-holiday-train-show/
+ made from bark\, leaves and other plant parts. All three days have extende
+ d evening hours until 8 pm\, with last entry at 7:15. Tickets. Details: ht
+ tps://weekendscout.app/e/new-york/nybg-holiday-train-show/
 URL:https://weekendscout.app/e/new-york/nybg-holiday-train-show/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-york-nybg-holiday-train-show-sat-0@weekendscout.app
-DTSTAMP:20261210T091903Z
-DTSTART:20261212T150000Z
-DTEND:20261213T010000Z
+DTSTAMP:20261214T081821Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+TRANSP:TRANSPARENT
 SUMMARY:Holiday Train Show at NYBG
 LOCATION:New York Botanical Garden\, 2900 Southern Blvd\, Bronx\, NY 10458
 DESCRIPTION:Model trains wind past more than a hundred New York landmarks 
- made from bark\, leaves and other plant parts. On Friday and Saturday the 
- show has extended evening hours until 8 pm. Tickets. Details: https://week
- endscout.app/e/new-york/nybg-holiday-train-show/
+ made from bark\, leaves and other plant parts. All three days have extende
+ d evening hours until 8 pm\, with last entry at 7:15. Tickets. Details: ht
+ tps://weekendscout.app/e/new-york/nybg-holiday-train-show/
 URL:https://weekendscout.app/e/new-york/nybg-holiday-train-show/
 END:VEVENT
 BEGIN:VEVENT
-UID:new-york-bronx-zoo-holiday-lights-fri-0@weekendscout.app
-DTSTAMP:20261210T091903Z
-DTSTART:20261211T213000Z
-DTEND:20261211T233000Z
-SUMMARY:Bronx Zoo Holiday Lights
-LOCATION:Bronx Zoo\, 2300 Southern Blvd\, Bronx\, NY 10460
-DESCRIPTION:Lantern trails and millions of lights fill the zoo on select n
- ights\, including Dec 10–13. The lights turn on at 4:30 pm\, and you mus
- t reserve tickets ahead. Tickets. Details: https://weekendscout.app/e/new-
- york/bronx-zoo-holiday-lights/
-URL:https://weekendscout.app/e/new-york/bronx-zoo-holiday-lights/
-END:VEVENT
-BEGIN:VEVENT
-UID:new-york-bronx-zoo-holiday-lights-sat-0@weekendscout.app
-DTSTAMP:20261210T091903Z
-DTSTART:20261212T213000Z
-DTEND:20261212T233000Z
-SUMMARY:Bronx Zoo Holiday Lights
-LOCATION:Bronx Zoo\, 2300 Southern Blvd\, Bronx\, NY 10460
-DESCRIPTION:Lantern trails and millions of lights fill the zoo on select n
- ights\, including Dec 10–13. The lights turn on at 4:30 pm\, and you mus
- t reserve tickets ahead. Tickets. Details: https://weekendscout.app/e/new-
- york/bronx-zoo-holiday-lights/
-URL:https://weekendscout.app/e/new-york/bronx-zoo-holiday-lights/
-END:VEVENT
-BEGIN:VEVENT
-UID:new-york-bronx-zoo-holiday-lights-sun-0@weekendscout.app
-DTSTAMP:20261210T091903Z
-DTSTART:20261213T213000Z
-DTEND:20261213T233000Z
-SUMMARY:Bronx Zoo Holiday Lights
-LOCATION:Bronx Zoo\, 2300 Southern Blvd\, Bronx\, NY 10460
-DESCRIPTION:Lantern trails and millions of lights fill the zoo on select n
- ights\, including Dec 10–13. The lights turn on at 4:30 pm\, and you mus
- t reserve tickets ahead. Tickets. Details: https://weekendscout.app/e/new-
- york/bronx-zoo-holiday-lights/
-URL:https://weekendscout.app/e/new-york/bronx-zoo-holiday-lights/
+UID:new-york-nybg-holiday-train-show-sun-0@weekendscout.app
+DTSTAMP:20261214T081821Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
+SUMMARY:Holiday Train Show at NYBG
+LOCATION:New York Botanical Garden\, 2900 Southern Blvd\, Bronx\, NY 10458
+DESCRIPTION:Model trains wind past more than a hundred New York landmarks 
+ made from bark\, leaves and other plant parts. All three days have extende
+ d evening hours until 8 pm\, with last entry at 7:15. Tickets. Details: ht
+ tps://weekendscout.app/e/new-york/nybg-holiday-train-show/
+URL:https://weekendscout.app/e/new-york/nybg-holiday-train-show/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-york-rockefeller-center-tree-fri-0@weekendscout.app
-DTSTAMP:20261210T091903Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
+DTSTAMP:20261214T081821Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
 TRANSP:TRANSPARENT
 SUMMARY:Rockefeller Center Christmas Tree
 LOCATION:Rockefeller Center\, 30 Rockefeller Plaza\, New York\, NY 10112
-DESCRIPTION:The famous tree is lit every day from 5 am to midnight. Seeing
-  it is free\, and the rink and Saks window displays are right nearby. Free
- . Details: https://weekendscout.app/e/new-york/rockefeller-center-tree/
+DESCRIPTION:The famous tree is lit every day from 5 am to 1 am. Seeing it 
+ from the plaza is free\, and the rink and Fifth Avenue windows are steps a
+ way. Free. Details: https://weekendscout.app/e/new-york/rockefeller-center
+ -tree/
 URL:https://weekendscout.app/e/new-york/rockefeller-center-tree/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-york-rockefeller-center-tree-sat-0@weekendscout.app
-DTSTAMP:20261210T091903Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
+DTSTAMP:20261214T081821Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
 TRANSP:TRANSPARENT
 SUMMARY:Rockefeller Center Christmas Tree
 LOCATION:Rockefeller Center\, 30 Rockefeller Plaza\, New York\, NY 10112
-DESCRIPTION:The famous tree is lit every day from 5 am to midnight. Seeing
-  it is free\, and the rink and Saks window displays are right nearby. Free
- . Details: https://weekendscout.app/e/new-york/rockefeller-center-tree/
+DESCRIPTION:The famous tree is lit every day from 5 am to 1 am. Seeing it 
+ from the plaza is free\, and the rink and Fifth Avenue windows are steps a
+ way. Free. Details: https://weekendscout.app/e/new-york/rockefeller-center
+ -tree/
 URL:https://weekendscout.app/e/new-york/rockefeller-center-tree/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-york-rockefeller-center-tree-sun-0@weekendscout.app
-DTSTAMP:20261210T091903Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTAMP:20261214T081821Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
 TRANSP:TRANSPARENT
 SUMMARY:Rockefeller Center Christmas Tree
 LOCATION:Rockefeller Center\, 30 Rockefeller Plaza\, New York\, NY 10112
-DESCRIPTION:The famous tree is lit every day from 5 am to midnight. Seeing
-  it is free\, and the rink and Saks window displays are right nearby. Free
- . Details: https://weekendscout.app/e/new-york/rockefeller-center-tree/
+DESCRIPTION:The famous tree is lit every day from 5 am to 1 am. Seeing it 
+ from the plaza is free\, and the rink and Fifth Avenue windows are steps a
+ way. Free. Details: https://weekendscout.app/e/new-york/rockefeller-center
+ -tree/
 URL:https://weekendscout.app/e/new-york/rockefeller-center-tree/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-york-bryant-park-winter-village-fri-0@weekendscout.app
-DTSTAMP:20261210T091903Z
-DTSTART:20261211T130000Z
-DTEND:20261211T150000Z
+DTSTAMP:20261214T081821Z
+DTSTART:20261218T130000Z
+DTEND:20261218T150000Z
 SUMMARY:Bank of America Winter Village at Bryant Park
 LOCATION:Bryant Park\, 6th Ave & W 42nd St\, New York\, NY 10018
-DESCRIPTION:Free entry to the rink\, which is open until midnight this tim
- e of year\, plus holiday shops open 10 am–8 pm on weekends. Skate rental
- s start around $19. Free entry. Details: https://weekendscout.app/e/new-yo
- rk/bryant-park-winter-village/
+DESCRIPTION:Free skating on the rink from 8 am to midnight\, plus the Holi
+ day Shops (11 am–8 pm Friday\, 10 am–8 pm on the weekend). Skate renta
+ ls start around $19. Free entry. Details: https://weekendscout.app/e/new-y
+ ork/bryant-park-winter-village/
 URL:https://weekendscout.app/e/new-york/bryant-park-winter-village/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-york-bryant-park-winter-village-sat-0@weekendscout.app
-DTSTAMP:20261210T091903Z
-DTSTART:20261212T130000Z
-DTEND:20261212T150000Z
+DTSTAMP:20261214T081821Z
+DTSTART:20261219T130000Z
+DTEND:20261219T150000Z
 SUMMARY:Bank of America Winter Village at Bryant Park
 LOCATION:Bryant Park\, 6th Ave & W 42nd St\, New York\, NY 10018
-DESCRIPTION:Free entry to the rink\, which is open until midnight this tim
- e of year\, plus holiday shops open 10 am–8 pm on weekends. Skate rental
- s start around $19. Free entry. Details: https://weekendscout.app/e/new-yo
- rk/bryant-park-winter-village/
+DESCRIPTION:Free skating on the rink from 8 am to midnight\, plus the Holi
+ day Shops (11 am–8 pm Friday\, 10 am–8 pm on the weekend). Skate renta
+ ls start around $19. Free entry. Details: https://weekendscout.app/e/new-y
+ ork/bryant-park-winter-village/
 URL:https://weekendscout.app/e/new-york/bryant-park-winter-village/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-york-bryant-park-winter-village-sun-0@weekendscout.app
-DTSTAMP:20261210T091903Z
-DTSTART:20261213T130000Z
-DTEND:20261213T150000Z
+DTSTAMP:20261214T081821Z
+DTSTART:20261220T130000Z
+DTEND:20261220T150000Z
 SUMMARY:Bank of America Winter Village at Bryant Park
 LOCATION:Bryant Park\, 6th Ave & W 42nd St\, New York\, NY 10018
-DESCRIPTION:Free entry to the rink\, which is open until midnight this tim
- e of year\, plus holiday shops open 10 am–8 pm on weekends. Skate rental
- s start around $19. Free entry. Details: https://weekendscout.app/e/new-yo
- rk/bryant-park-winter-village/
+DESCRIPTION:Free skating on the rink from 8 am to midnight\, plus the Holi
+ day Shops (11 am–8 pm Friday\, 10 am–8 pm on the weekend). Skate renta
+ ls start around $19. Free entry. Details: https://weekendscout.app/e/new-y
+ ork/bryant-park-winter-village/
 URL:https://weekendscout.app/e/new-york/bryant-park-winter-village/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-york-union-square-holiday-market-fri-0@weekendscout.app
-DTSTAMP:20261210T091903Z
-DTSTART:20261211T160000Z
-DTEND:20261212T020000Z
+DTSTAMP:20261214T081821Z
+DTSTART:20261218T160000Z
+DTEND:20261219T020000Z
 SUMMARY:Union Square Holiday Market
 LOCATION:Union Square Park\, Union Square Park\, New York\, NY 10003
 DESCRIPTION:Rows of red-and-white stalls selling local gifts\, crafts and 
@@ -285,9 +303,9 @@ URL:https://weekendscout.app/e/new-york/union-square-holiday-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-york-union-square-holiday-market-sat-0@weekendscout.app
-DTSTAMP:20261210T091903Z
-DTSTART:20261212T150000Z
-DTEND:20261213T020000Z
+DTSTAMP:20261214T081821Z
+DTSTART:20261219T150000Z
+DTEND:20261220T020000Z
 SUMMARY:Union Square Holiday Market
 LOCATION:Union Square Park\, Union Square Park\, New York\, NY 10003
 DESCRIPTION:Rows of red-and-white stalls selling local gifts\, crafts and 
@@ -298,9 +316,9 @@ URL:https://weekendscout.app/e/new-york/union-square-holiday-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-york-union-square-holiday-market-sun-0@weekendscout.app
-DTSTAMP:20261210T091903Z
-DTSTART:20261213T160000Z
-DTEND:20261214T010000Z
+DTSTAMP:20261214T081821Z
+DTSTART:20261220T160000Z
+DTEND:20261221T010000Z
 SUMMARY:Union Square Holiday Market
 LOCATION:Union Square Park\, Union Square Park\, New York\, NY 10003
 DESCRIPTION:Rows of red-and-white stalls selling local gifts\, crafts and 
@@ -311,44 +329,44 @@ URL:https://weekendscout.app/e/new-york/union-square-holiday-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-york-dyker-heights-lights-fri-0@weekendscout.app
-DTSTAMP:20261210T091903Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-TRANSP:TRANSPARENT
+DTSTAMP:20261214T081821Z
+DTSTART:20261218T213000Z
+DTEND:20261218T233000Z
 SUMMARY:Dyker Heights Christmas Lights
 LOCATION:Dyker Heights\, Brooklyn\, 11th–13th Aves & 83rd–86th Sts\, B
  rooklyn\, NY 11228
 DESCRIPTION:Whole blocks of homes covered in huge light displays. Walking 
- around is free\, and the lights come on at dusk. Free. Details: https://we
- ekendscout.app/e/new-york/dyker-heights-lights/
+ around is free\, and the lights come on around 4:30 pm and mostly stay on 
+ until 9 or 10 pm. Free. Details: https://weekendscout.app/e/new-york/dyker
+ -heights-lights/
 URL:https://weekendscout.app/e/new-york/dyker-heights-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-york-dyker-heights-lights-sat-0@weekendscout.app
-DTSTAMP:20261210T091903Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-TRANSP:TRANSPARENT
+DTSTAMP:20261214T081821Z
+DTSTART:20261219T213000Z
+DTEND:20261219T233000Z
 SUMMARY:Dyker Heights Christmas Lights
 LOCATION:Dyker Heights\, Brooklyn\, 11th–13th Aves & 83rd–86th Sts\, B
  rooklyn\, NY 11228
 DESCRIPTION:Whole blocks of homes covered in huge light displays. Walking 
- around is free\, and the lights come on at dusk. Free. Details: https://we
- ekendscout.app/e/new-york/dyker-heights-lights/
+ around is free\, and the lights come on around 4:30 pm and mostly stay on 
+ until 9 or 10 pm. Free. Details: https://weekendscout.app/e/new-york/dyker
+ -heights-lights/
 URL:https://weekendscout.app/e/new-york/dyker-heights-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-york-dyker-heights-lights-sun-0@weekendscout.app
-DTSTAMP:20261210T091903Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-TRANSP:TRANSPARENT
+DTSTAMP:20261214T081821Z
+DTSTART:20261220T213000Z
+DTEND:20261220T233000Z
 SUMMARY:Dyker Heights Christmas Lights
 LOCATION:Dyker Heights\, Brooklyn\, 11th–13th Aves & 83rd–86th Sts\, B
  rooklyn\, NY 11228
 DESCRIPTION:Whole blocks of homes covered in huge light displays. Walking 
- around is free\, and the lights come on at dusk. Free. Details: https://we
- ekendscout.app/e/new-york/dyker-heights-lights/
+ around is free\, and the lights come on around 4:30 pm and mostly stay on 
+ until 9 or 10 pm. Free. Details: https://weekendscout.app/e/new-york/dyker
+ -heights-lights/
 URL:https://weekendscout.app/e/new-york/dyker-heights-lights/
 END:VEVENT
 END:VCALENDAR
