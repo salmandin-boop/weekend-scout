@@ -8,88 +8,10 @@ X-WR-CALDESC:Hand-checked weekend picks in Atlanta, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:atlanta-twas-the-night-before-cirque-fri-0@weekendscout.app
-DTSTAMP:20261214T082826Z
-DTSTART:20261212T003000Z
-DTEND:20261212T023000Z
-SUMMARY:'Twas the Night Before… by Cirque du Soleil
-LOCATION:Fox Theatre\, 660 Peachtree St NE\, Atlanta\, GA 30308
-DESCRIPTION:Cirque du Soleil's holiday show spins the classic Christmas po
- em into acrobatics and music. Its two-week run at the Fox ends Sunday. Tic
- kets. Details: https://weekendscout.app/e/atlanta/twas-the-night-before-ci
- rque/
-URL:https://weekendscout.app/e/atlanta/twas-the-night-before-cirque/
-END:VEVENT
-BEGIN:VEVENT
-UID:atlanta-twas-the-night-before-cirque-sat-0@weekendscout.app
-DTSTAMP:20261214T082826Z
-DTSTART:20261212T170000Z
-DTEND:20261212T190000Z
-SUMMARY:'Twas the Night Before… by Cirque du Soleil
-LOCATION:Fox Theatre\, 660 Peachtree St NE\, Atlanta\, GA 30308
-DESCRIPTION:Cirque du Soleil's holiday show spins the classic Christmas po
- em into acrobatics and music. Its two-week run at the Fox ends Sunday. Tic
- kets. Details: https://weekendscout.app/e/atlanta/twas-the-night-before-ci
- rque/
-URL:https://weekendscout.app/e/atlanta/twas-the-night-before-cirque/
-END:VEVENT
-BEGIN:VEVENT
-UID:atlanta-twas-the-night-before-cirque-sat-1@weekendscout.app
-DTSTAMP:20261214T082826Z
-DTSTART:20261212T210000Z
-DTEND:20261212T230000Z
-SUMMARY:'Twas the Night Before… by Cirque du Soleil
-LOCATION:Fox Theatre\, 660 Peachtree St NE\, Atlanta\, GA 30308
-DESCRIPTION:Cirque du Soleil's holiday show spins the classic Christmas po
- em into acrobatics and music. Its two-week run at the Fox ends Sunday. Tic
- kets. Details: https://weekendscout.app/e/atlanta/twas-the-night-before-ci
- rque/
-URL:https://weekendscout.app/e/atlanta/twas-the-night-before-cirque/
-END:VEVENT
-BEGIN:VEVENT
-UID:atlanta-twas-the-night-before-cirque-sat-2@weekendscout.app
-DTSTAMP:20261214T082826Z
-DTSTART:20261213T003000Z
-DTEND:20261213T023000Z
-SUMMARY:'Twas the Night Before… by Cirque du Soleil
-LOCATION:Fox Theatre\, 660 Peachtree St NE\, Atlanta\, GA 30308
-DESCRIPTION:Cirque du Soleil's holiday show spins the classic Christmas po
- em into acrobatics and music. Its two-week run at the Fox ends Sunday. Tic
- kets. Details: https://weekendscout.app/e/atlanta/twas-the-night-before-ci
- rque/
-URL:https://weekendscout.app/e/atlanta/twas-the-night-before-cirque/
-END:VEVENT
-BEGIN:VEVENT
-UID:atlanta-twas-the-night-before-cirque-sun-0@weekendscout.app
-DTSTAMP:20261214T082826Z
-DTSTART:20261213T180000Z
-DTEND:20261213T200000Z
-SUMMARY:'Twas the Night Before… by Cirque du Soleil
-LOCATION:Fox Theatre\, 660 Peachtree St NE\, Atlanta\, GA 30308
-DESCRIPTION:Cirque du Soleil's holiday show spins the classic Christmas po
- em into acrobatics and music. Its two-week run at the Fox ends Sunday. Tic
- kets. Details: https://weekendscout.app/e/atlanta/twas-the-night-before-ci
- rque/
-URL:https://weekendscout.app/e/atlanta/twas-the-night-before-cirque/
-END:VEVENT
-BEGIN:VEVENT
-UID:atlanta-twas-the-night-before-cirque-sun-1@weekendscout.app
-DTSTAMP:20261214T082826Z
-DTSTART:20261213T220000Z
-DTEND:20261214T000000Z
-SUMMARY:'Twas the Night Before… by Cirque du Soleil
-LOCATION:Fox Theatre\, 660 Peachtree St NE\, Atlanta\, GA 30308
-DESCRIPTION:Cirque du Soleil's holiday show spins the classic Christmas po
- em into acrobatics and music. Its two-week run at the Fox ends Sunday. Tic
- kets. Details: https://weekendscout.app/e/atlanta/twas-the-night-before-ci
- rque/
-URL:https://weekendscout.app/e/atlanta/twas-the-night-before-cirque/
-END:VEVENT
-BEGIN:VEVENT
 UID:atlanta-atlanta-ballet-nutcracker-fri-0@weekendscout.app
-DTSTAMP:20261214T082826Z
-DTSTART:20261212T003000Z
-DTEND:20261212T023000Z
+DTSTAMP:20261214T083427Z
+DTSTART:20261219T003000Z
+DTEND:20261219T023000Z
 SUMMARY:Atlanta Ballet's The Nutcracker
 LOCATION:Cobb Energy Performing Arts Centre\, 2800 Cobb Galleria Pkwy\, At
  lanta\, GA 30339
@@ -100,9 +22,9 @@ URL:https://weekendscout.app/e/atlanta/atlanta-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:atlanta-atlanta-ballet-nutcracker-sat-0@weekendscout.app
-DTSTAMP:20261214T082826Z
-DTSTART:20261212T190000Z
-DTEND:20261212T210000Z
+DTSTAMP:20261214T083427Z
+DTSTART:20261219T190000Z
+DTEND:20261219T210000Z
 SUMMARY:Atlanta Ballet's The Nutcracker
 LOCATION:Cobb Energy Performing Arts Centre\, 2800 Cobb Galleria Pkwy\, At
  lanta\, GA 30339
@@ -113,9 +35,9 @@ URL:https://weekendscout.app/e/atlanta/atlanta-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:atlanta-atlanta-ballet-nutcracker-sat-1@weekendscout.app
-DTSTAMP:20261214T082826Z
-DTSTART:20261213T003000Z
-DTEND:20261213T023000Z
+DTSTAMP:20261214T083427Z
+DTSTART:20261220T003000Z
+DTEND:20261220T023000Z
 SUMMARY:Atlanta Ballet's The Nutcracker
 LOCATION:Cobb Energy Performing Arts Centre\, 2800 Cobb Galleria Pkwy\, At
  lanta\, GA 30339
@@ -126,9 +48,9 @@ URL:https://weekendscout.app/e/atlanta/atlanta-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:atlanta-atlanta-ballet-nutcracker-sun-0@weekendscout.app
-DTSTAMP:20261214T082826Z
-DTSTART:20261213T190000Z
-DTEND:20261213T210000Z
+DTSTAMP:20261214T083427Z
+DTSTART:20261220T190000Z
+DTEND:20261220T210000Z
 SUMMARY:Atlanta Ballet's The Nutcracker
 LOCATION:Cobb Energy Performing Arts Centre\, 2800 Cobb Galleria Pkwy\, At
  lanta\, GA 30339
@@ -139,9 +61,9 @@ URL:https://weekendscout.app/e/atlanta/atlanta-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:atlanta-atlanta-ballet-nutcracker-sun-1@weekendscout.app
-DTSTAMP:20261214T082826Z
-DTSTART:20261214T003000Z
-DTEND:20261214T023000Z
+DTSTAMP:20261214T083427Z
+DTSTART:20261221T003000Z
+DTEND:20261221T023000Z
 SUMMARY:Atlanta Ballet's The Nutcracker
 LOCATION:Cobb Energy Performing Arts Centre\, 2800 Cobb Galleria Pkwy\, At
  lanta\, GA 30339
@@ -151,127 +73,199 @@ DESCRIPTION:Atlanta Ballet's holiday Nutcracker\, with five performances t
 URL:https://weekendscout.app/e/atlanta/atlanta-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
-UID:atlanta-christmas-with-the-aso-2026-sat-0@weekendscout.app
-DTSTAMP:20261214T082826Z
-DTSTART:20261212T200000Z
-DTEND:20261212T220000Z
-SUMMARY:Christmas with the ASO
-LOCATION:Atlanta Symphony Hall\, 1280 Peachtree St NE\, Atlanta\, GA 30309
-DESCRIPTION:The Atlanta Symphony Orchestra's annual Christmas concert at S
- ymphony Hall\, with three performances Saturday and Sunday. Tickets. Detai
- ls: https://weekendscout.app/e/atlanta/christmas-with-the-aso-2026/
-URL:https://weekendscout.app/e/atlanta/christmas-with-the-aso-2026/
+UID:atlanta-mrs-doubtfire-fox-2026-fri-0@weekendscout.app
+DTSTAMP:20261214T083427Z
+DTSTART:20261219T003000Z
+DTEND:20261219T023000Z
+SUMMARY:Mrs. Doubtfire
+LOCATION:Fox Theatre\, 660 Peachtree St NE\, Atlanta\, GA 30308
+DESCRIPTION:The Broadway musical comedy based on the Robin Williams film\,
+  on tour at the Fox. Its one-week Atlanta run ends Sunday. Tickets. Detail
+ s: https://weekendscout.app/e/atlanta/mrs-doubtfire-fox-2026/
+URL:https://weekendscout.app/e/atlanta/mrs-doubtfire-fox-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:atlanta-christmas-with-the-aso-2026-sat-1@weekendscout.app
-DTSTAMP:20261214T082826Z
-DTSTART:20261213T010000Z
-DTEND:20261213T030000Z
-SUMMARY:Christmas with the ASO
-LOCATION:Atlanta Symphony Hall\, 1280 Peachtree St NE\, Atlanta\, GA 30309
-DESCRIPTION:The Atlanta Symphony Orchestra's annual Christmas concert at S
- ymphony Hall\, with three performances Saturday and Sunday. Tickets. Detai
- ls: https://weekendscout.app/e/atlanta/christmas-with-the-aso-2026/
-URL:https://weekendscout.app/e/atlanta/christmas-with-the-aso-2026/
+UID:atlanta-mrs-doubtfire-fox-2026-sat-0@weekendscout.app
+DTSTAMP:20261214T083427Z
+DTSTART:20261219T190000Z
+DTEND:20261219T210000Z
+SUMMARY:Mrs. Doubtfire
+LOCATION:Fox Theatre\, 660 Peachtree St NE\, Atlanta\, GA 30308
+DESCRIPTION:The Broadway musical comedy based on the Robin Williams film\,
+  on tour at the Fox. Its one-week Atlanta run ends Sunday. Tickets. Detail
+ s: https://weekendscout.app/e/atlanta/mrs-doubtfire-fox-2026/
+URL:https://weekendscout.app/e/atlanta/mrs-doubtfire-fox-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:atlanta-christmas-with-the-aso-2026-sun-0@weekendscout.app
-DTSTAMP:20261214T082826Z
-DTSTART:20261213T200000Z
-DTEND:20261213T220000Z
-SUMMARY:Christmas with the ASO
+UID:atlanta-mrs-doubtfire-fox-2026-sat-1@weekendscout.app
+DTSTAMP:20261214T083427Z
+DTSTART:20261220T003000Z
+DTEND:20261220T023000Z
+SUMMARY:Mrs. Doubtfire
+LOCATION:Fox Theatre\, 660 Peachtree St NE\, Atlanta\, GA 30308
+DESCRIPTION:The Broadway musical comedy based on the Robin Williams film\,
+  on tour at the Fox. Its one-week Atlanta run ends Sunday. Tickets. Detail
+ s: https://weekendscout.app/e/atlanta/mrs-doubtfire-fox-2026/
+URL:https://weekendscout.app/e/atlanta/mrs-doubtfire-fox-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:atlanta-mrs-doubtfire-fox-2026-sun-0@weekendscout.app
+DTSTAMP:20261214T083427Z
+DTSTART:20261220T180000Z
+DTEND:20261220T200000Z
+SUMMARY:Mrs. Doubtfire
+LOCATION:Fox Theatre\, 660 Peachtree St NE\, Atlanta\, GA 30308
+DESCRIPTION:The Broadway musical comedy based on the Robin Williams film\,
+  on tour at the Fox. Its one-week Atlanta run ends Sunday. Tickets. Detail
+ s: https://weekendscout.app/e/atlanta/mrs-doubtfire-fox-2026/
+URL:https://weekendscout.app/e/atlanta/mrs-doubtfire-fox-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:atlanta-mrs-doubtfire-fox-2026-sun-1@weekendscout.app
+DTSTAMP:20261214T083427Z
+DTSTART:20261220T233000Z
+DTEND:20261221T013000Z
+SUMMARY:Mrs. Doubtfire
+LOCATION:Fox Theatre\, 660 Peachtree St NE\, Atlanta\, GA 30308
+DESCRIPTION:The Broadway musical comedy based on the Robin Williams film\,
+  on tour at the Fox. Its one-week Atlanta run ends Sunday. Tickets. Detail
+ s: https://weekendscout.app/e/atlanta/mrs-doubtfire-fox-2026/
+URL:https://weekendscout.app/e/atlanta/mrs-doubtfire-fox-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:atlanta-celtic-woman-aso-2026-sat-0@weekendscout.app
+DTSTAMP:20261214T083427Z
+DTSTART:20261220T010000Z
+DTEND:20261220T030000Z
+SUMMARY:Celtic Woman
 LOCATION:Atlanta Symphony Hall\, 1280 Peachtree St NE\, Atlanta\, GA 30309
-DESCRIPTION:The Atlanta Symphony Orchestra's annual Christmas concert at S
- ymphony Hall\, with three performances Saturday and Sunday. Tickets. Detai
- ls: https://weekendscout.app/e/atlanta/christmas-with-the-aso-2026/
-URL:https://weekendscout.app/e/atlanta/christmas-with-the-aso-2026/
+DESCRIPTION:Celtic Woman brings its Irish holiday concert to Symphony Hall
+  for two performances\, Saturday night and Sunday afternoon. Tickets. Deta
+ ils: https://weekendscout.app/e/atlanta/celtic-woman-aso-2026/
+URL:https://weekendscout.app/e/atlanta/celtic-woman-aso-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:atlanta-celtic-woman-aso-2026-sun-0@weekendscout.app
+DTSTAMP:20261214T083427Z
+DTSTART:20261220T200000Z
+DTEND:20261220T220000Z
+SUMMARY:Celtic Woman
+LOCATION:Atlanta Symphony Hall\, 1280 Peachtree St NE\, Atlanta\, GA 30309
+DESCRIPTION:Celtic Woman brings its Irish holiday concert to Symphony Hall
+  for two performances\, Saturday night and Sunday afternoon. Tickets. Deta
+ ils: https://weekendscout.app/e/atlanta/celtic-woman-aso-2026/
+URL:https://weekendscout.app/e/atlanta/celtic-woman-aso-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:atlanta-hawks-magic-2026-12-19-sat-0@weekendscout.app
+DTSTAMP:20261214T083427Z
+DTSTART:20261220T000000Z
+DTEND:20261220T020000Z
+SUMMARY:Atlanta Hawks vs. Orlando Magic
+LOCATION:State Farm Arena\, 1 State Farm Dr\, Atlanta\, GA 30303
+DESCRIPTION:The Hawks host division rival Orlando on Saturday night downto
+ wn. Tickets. Details: https://weekendscout.app/e/atlanta/hawks-magic-2026-
+ 12-19/
+URL:https://weekendscout.app/e/atlanta/hawks-magic-2026-12-19/
+END:VEVENT
+BEGIN:VEVENT
+UID:atlanta-hawks-thunder-2026-12-20-sun-0@weekendscout.app
+DTSTAMP:20261214T083427Z
+DTSTART:20261221T000000Z
+DTEND:20261221T020000Z
+SUMMARY:Atlanta Hawks vs. Oklahoma City Thunder
+LOCATION:State Farm Arena\, 1 State Farm Dr\, Atlanta\, GA 30303
+DESCRIPTION:The Hawks take on the Oklahoma City Thunder in a Sunday night 
+ home game. Tickets. Details: https://weekendscout.app/e/atlanta/hawks-thun
+ der-2026-12-20/
+URL:https://weekendscout.app/e/atlanta/hawks-thunder-2026-12-20/
 END:VEVENT
 BEGIN:VEVENT
 UID:atlanta-garden-lights-holiday-nights-fri-0@weekendscout.app
-DTSTAMP:20261214T082826Z
-DTSTART:20261211T220000Z
-DTEND:20261212T000000Z
+DTSTAMP:20261214T083427Z
+DTSTART:20261218T220000Z
+DTEND:20261219T000000Z
 SUMMARY:Garden Lights\, Holiday Nights
 LOCATION:Atlanta Botanical Garden\, 1345 Piedmont Ave NE\, Atlanta\, GA 30
  309
 DESCRIPTION:The Garden's big holiday light show\, open nightly from 5 p.m.
-  through Jan. 10. Timed-entry tickets are required and nights sell out. Fr
- om $19.95. Details: https://weekendscout.app/e/atlanta/garden-lights-holid
- ay-nights/
+  through Jan. 10. Timed-entry tickets are required\; lower-priced Night Li
+ ght tickets cover entry after 9:30 p.m. Night Light tickets from $19.95. D
+ etails: https://weekendscout.app/e/atlanta/garden-lights-holiday-nights/
 URL:https://weekendscout.app/e/atlanta/garden-lights-holiday-nights/
 END:VEVENT
 BEGIN:VEVENT
 UID:atlanta-garden-lights-holiday-nights-sat-0@weekendscout.app
-DTSTAMP:20261214T082826Z
-DTSTART:20261212T220000Z
-DTEND:20261213T000000Z
+DTSTAMP:20261214T083427Z
+DTSTART:20261219T220000Z
+DTEND:20261220T000000Z
 SUMMARY:Garden Lights\, Holiday Nights
 LOCATION:Atlanta Botanical Garden\, 1345 Piedmont Ave NE\, Atlanta\, GA 30
  309
 DESCRIPTION:The Garden's big holiday light show\, open nightly from 5 p.m.
-  through Jan. 10. Timed-entry tickets are required and nights sell out. Fr
- om $19.95. Details: https://weekendscout.app/e/atlanta/garden-lights-holid
- ay-nights/
+  through Jan. 10. Timed-entry tickets are required\; lower-priced Night Li
+ ght tickets cover entry after 9:30 p.m. Night Light tickets from $19.95. D
+ etails: https://weekendscout.app/e/atlanta/garden-lights-holiday-nights/
 URL:https://weekendscout.app/e/atlanta/garden-lights-holiday-nights/
 END:VEVENT
 BEGIN:VEVENT
 UID:atlanta-garden-lights-holiday-nights-sun-0@weekendscout.app
-DTSTAMP:20261214T082826Z
-DTSTART:20261213T220000Z
-DTEND:20261214T000000Z
+DTSTAMP:20261214T083427Z
+DTSTART:20261220T220000Z
+DTEND:20261221T000000Z
 SUMMARY:Garden Lights\, Holiday Nights
 LOCATION:Atlanta Botanical Garden\, 1345 Piedmont Ave NE\, Atlanta\, GA 30
  309
 DESCRIPTION:The Garden's big holiday light show\, open nightly from 5 p.m.
-  through Jan. 10. Timed-entry tickets are required and nights sell out. Fr
- om $19.95. Details: https://weekendscout.app/e/atlanta/garden-lights-holid
- ay-nights/
+  through Jan. 10. Timed-entry tickets are required\; lower-priced Night Li
+ ght tickets cover entry after 9:30 p.m. Night Light tickets from $19.95. D
+ etails: https://weekendscout.app/e/atlanta/garden-lights-holiday-nights/
 URL:https://weekendscout.app/e/atlanta/garden-lights-holiday-nights/
 END:VEVENT
 BEGIN:VEVENT
 UID:atlanta-lights-on-the-loop-fri-0@weekendscout.app
-DTSTAMP:20261214T082826Z
-DTSTART:20261211T220000Z
-DTEND:20261212T040000Z
+DTSTAMP:20261214T083427Z
+DTSTART:20261218T223000Z
+DTEND:20261219T040000Z
 SUMMARY:Lights on the Loop
 LOCATION:Alpha Loop\, Alpha Loop\, Alpharetta\, GA 30009
-DESCRIPTION:Alpharetta's holiday light display along the Alpha Loop trail 
- between Old Milton Parkway and Northwinds Parkway\, lit nightly through Ja
- n. 4. Free\; Eventbrite registration is encouraged. Free. Details: https:/
- /weekendscout.app/e/atlanta/lights-on-the-loop/
+DESCRIPTION:Alpharetta's free holiday light display along the Alpha Loop t
+ rail\, lit nightly through Jan. 4. This is Pet-Friendly Weekend (Fri–Sat
+ )\, and leashed pets are welcome. Free. Details: https://weekendscout.app/
+ e/atlanta/lights-on-the-loop/
 URL:https://weekendscout.app/e/atlanta/lights-on-the-loop/
 END:VEVENT
 BEGIN:VEVENT
 UID:atlanta-lights-on-the-loop-sat-0@weekendscout.app
-DTSTAMP:20261214T082826Z
-DTSTART:20261212T220000Z
-DTEND:20261213T040000Z
+DTSTAMP:20261214T083427Z
+DTSTART:20261219T223000Z
+DTEND:20261220T040000Z
 SUMMARY:Lights on the Loop
 LOCATION:Alpha Loop\, Alpha Loop\, Alpharetta\, GA 30009
-DESCRIPTION:Alpharetta's holiday light display along the Alpha Loop trail 
- between Old Milton Parkway and Northwinds Parkway\, lit nightly through Ja
- n. 4. Free\; Eventbrite registration is encouraged. Free. Details: https:/
- /weekendscout.app/e/atlanta/lights-on-the-loop/
+DESCRIPTION:Alpharetta's free holiday light display along the Alpha Loop t
+ rail\, lit nightly through Jan. 4. This is Pet-Friendly Weekend (Fri–Sat
+ )\, and leashed pets are welcome. Free. Details: https://weekendscout.app/
+ e/atlanta/lights-on-the-loop/
 URL:https://weekendscout.app/e/atlanta/lights-on-the-loop/
 END:VEVENT
 BEGIN:VEVENT
 UID:atlanta-lights-on-the-loop-sun-0@weekendscout.app
-DTSTAMP:20261214T082826Z
-DTSTART:20261213T220000Z
-DTEND:20261214T040000Z
+DTSTAMP:20261214T083427Z
+DTSTART:20261220T223000Z
+DTEND:20261221T040000Z
 SUMMARY:Lights on the Loop
 LOCATION:Alpha Loop\, Alpha Loop\, Alpharetta\, GA 30009
-DESCRIPTION:Alpharetta's holiday light display along the Alpha Loop trail 
- between Old Milton Parkway and Northwinds Parkway\, lit nightly through Ja
- n. 4. Free\; Eventbrite registration is encouraged. Free. Details: https:/
- /weekendscout.app/e/atlanta/lights-on-the-loop/
+DESCRIPTION:Alpharetta's free holiday light display along the Alpha Loop t
+ rail\, lit nightly through Jan. 4. This is Pet-Friendly Weekend (Fri–Sat
+ )\, and leashed pets are welcome. Free. Details: https://weekendscout.app/
+ e/atlanta/lights-on-the-loop/
 URL:https://weekendscout.app/e/atlanta/lights-on-the-loop/
 END:VEVENT
 BEGIN:VEVENT
 UID:atlanta-puppetry-rudolph-fri-0@weekendscout.app
-DTSTAMP:20261214T082826Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
+DTSTAMP:20261214T083427Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
 TRANSP:TRANSPARENT
 SUMMARY:Rudolph the Red-Nosed Reindeer
 LOCATION:Center for Puppetry Arts\, 1404 Spring St NW\, Atlanta\, GA 30309
@@ -282,9 +276,9 @@ URL:https://weekendscout.app/e/atlanta/puppetry-rudolph/
 END:VEVENT
 BEGIN:VEVENT
 UID:atlanta-puppetry-rudolph-sat-0@weekendscout.app
-DTSTAMP:20261214T082826Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
+DTSTAMP:20261214T083427Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
 TRANSP:TRANSPARENT
 SUMMARY:Rudolph the Red-Nosed Reindeer
 LOCATION:Center for Puppetry Arts\, 1404 Spring St NW\, Atlanta\, GA 30309
@@ -295,9 +289,9 @@ URL:https://weekendscout.app/e/atlanta/puppetry-rudolph/
 END:VEVENT
 BEGIN:VEVENT
 UID:atlanta-puppetry-rudolph-sun-0@weekendscout.app
-DTSTAMP:20261214T082826Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTAMP:20261214T083427Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
 TRANSP:TRANSPARENT
 SUMMARY:Rudolph the Red-Nosed Reindeer
 LOCATION:Center for Puppetry Arts\, 1404 Spring St NW\, Atlanta\, GA 30309
@@ -305,72 +299,5 @@ DESCRIPTION:The holiday classic told with puppets\, running through Dec. 2
  7. Tickets include the museum and a Create-a-Puppet Workshop. From $18. De
  tails: https://weekendscout.app/e/atlanta/puppetry-rudolph/
 URL:https://weekendscout.app/e/atlanta/puppetry-rudolph/
-END:VEVENT
-BEGIN:VEVENT
-UID:atlanta-pj-morton-aso-2026-12-11-fri-0@weekendscout.app
-DTSTAMP:20261214T082826Z
-DTSTART:20261212T010000Z
-DTEND:20261212T030000Z
-SUMMARY:PJ Morton: Saturday Night Sunday Morning with the ASO
-LOCATION:Atlanta Symphony Hall\, 1280 Peachtree St NE\, Atlanta\, GA 30309
-DESCRIPTION:R&B and gospel star PJ Morton performs songs from his double a
- lbum Saturday Night\, Sunday Morning with the Atlanta Symphony Orchestra\,
-  conducted by Jacomo Bairos. Doors at 7 p.m. Tickets. Details: https://wee
- kendscout.app/e/atlanta/pj-morton-aso-2026-12-11/
-URL:https://weekendscout.app/e/atlanta/pj-morton-aso-2026-12-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:atlanta-underoath-roxy-2026-12-13-sun-0@weekendscout.app
-DTSTAMP:20261214T082826Z
-DTSTART:20261213T233000Z
-DTEND:20261214T013000Z
-SUMMARY:Underoath with August Burns Red\, Atreyu & Emery
-LOCATION:Coca-Cola Roxy\, 800 Battery Ave SE\, Atlanta\, GA 30339
-DESCRIPTION:A loaded metalcore bill at The Battery: Underoath headlines wi
- th August Burns Red\, Atreyu and Emery. $62–$98.50. Details: https://wee
- kendscout.app/e/atlanta/underoath-roxy-2026-12-13/
-URL:https://weekendscout.app/e/atlanta/underoath-roxy-2026-12-13/
-END:VEVENT
-BEGIN:VEVENT
-UID:atlanta-virginia-highland-winterfest-2026-sat-0@weekendscout.app
-DTSTAMP:20261214T082826Z
-DTSTART:20261212T153000Z
-DTEND:20261212T213000Z
-SUMMARY:Virginia-Highland Winterfest
-LOCATION:Virginia-Highland\, Virginia-Highland\, Atlanta\, GA 30306
-DESCRIPTION:The neighborhood's holiday festival: a gift market with about 
- 100 local vendors and a Kids Corner on Saturday\, plus a ticketed self-gui
- ded Tour of Homes Saturday and Sunday. The Jingle Jog 5K starts at 8 a.m. 
- Saturday. Free (Tour of Homes ticketed). Details: https://weekendscout.app
- /e/atlanta/virginia-highland-winterfest-2026/
-URL:https://weekendscout.app/e/atlanta/virginia-highland-winterfest-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:atlanta-virginia-highland-winterfest-2026-sun-0@weekendscout.app
-DTSTAMP:20261214T082826Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-TRANSP:TRANSPARENT
-SUMMARY:Virginia-Highland Winterfest
-LOCATION:Virginia-Highland\, Virginia-Highland\, Atlanta\, GA 30306
-DESCRIPTION:The neighborhood's holiday festival: a gift market with about 
- 100 local vendors and a Kids Corner on Saturday\, plus a ticketed self-gui
- ded Tour of Homes Saturday and Sunday. The Jingle Jog 5K starts at 8 a.m. 
- Saturday. Free (Tour of Homes ticketed). Details: https://weekendscout.app
- /e/atlanta/virginia-highland-winterfest-2026/
-URL:https://weekendscout.app/e/atlanta/virginia-highland-winterfest-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:atlanta-alpharetta-winter-parade-2026-sat-0@weekendscout.app
-DTSTAMP:20261214T082826Z
-DTSTART:20261212T223000Z
-DTEND:20261213T000000Z
-SUMMARY:Alpharetta Winter Parade
-LOCATION:Canton Street\, Downtown Alpharetta\, Canton St\, Alpharetta\, GA
-  30009
-DESCRIPTION:Downtown Alpharetta's holiday parade rolls along Canton Street
-  on Saturday evening. Free. Free. Details: https://weekendscout.app/e/atla
- nta/alpharetta-winter-parade-2026/
-URL:https://weekendscout.app/e/atlanta/alpharetta-winter-parade-2026/
 END:VEVENT
 END:VCALENDAR

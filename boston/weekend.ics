@@ -8,98 +8,111 @@ X-WR-CALDESC:Hand-checked weekend picks in Boston, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:boston-bruins-devils-dec12-sat-0@weekendscout.app
-DTSTAMP:20261214T082826Z
-DTSTART:20261212T230000Z
-DTEND:20261213T010000Z
-SUMMARY:Bruins vs. Devils
+UID:boston-celtics-jazz-dec18-fri-0@weekendscout.app
+DTSTAMP:20261214T083427Z
+DTSTART:20261219T003000Z
+DTEND:20261219T023000Z
+SUMMARY:Celtics vs. Jazz
 LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA 02114
-DESCRIPTION:The Bruins host the New Jersey Devils in a Saturday night home
-  game. Tickets. Details: https://weekendscout.app/e/boston/bruins-devils-d
- ec12/
-URL:https://weekendscout.app/e/boston/bruins-devils-dec12/
+DESCRIPTION:The Celtics host the Utah Jazz in a Friday night home game at 
+ TD Garden. Tickets. Details: https://weekendscout.app/e/boston/celtics-jaz
+ z-dec18/
+URL:https://weekendscout.app/e/boston/celtics-jazz-dec18/
 END:VEVENT
 BEGIN:VEVENT
-UID:boston-kiss108-jingle-ball-2026-sun-0@weekendscout.app
-DTSTAMP:20261214T082826Z
-DTSTART:20261213T230000Z
-DTEND:20261214T010000Z
-SUMMARY:KISS 108's Jingle Ball
+UID:boston-bruins-flyers-dec20-sun-0@weekendscout.app
+DTSTAMP:20261214T083427Z
+DTSTART:20261220T180000Z
+DTEND:20261220T200000Z
+SUMMARY:Bruins vs. Flyers
 LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA 02114
-DESCRIPTION:The radio station's annual holiday pop show\, with Nickelback\
- , Hilary Duff\, sombr\, TOMORROW X TOGETHER & YEONJUN\, The Beaches and mo
- re. Tickets. Details: https://weekendscout.app/e/boston/kiss108-jingle-bal
- l-2026/
-URL:https://weekendscout.app/e/boston/kiss108-jingle-ball-2026/
+DESCRIPTION:The Bruins host the Philadelphia Flyers in a Sunday afternoon 
+ home game. Tickets. Details: https://weekendscout.app/e/boston/bruins-flye
+ rs-dec20/
+URL:https://weekendscout.app/e/boston/bruins-flyers-dec20/
 END:VEVENT
 BEGIN:VEVENT
-UID:boston-frostival-drone-show-common-sat-0@weekendscout.app
-DTSTAMP:20261214T082826Z
-DTSTART:20261212T230000Z
-DTEND:20261212T231500Z
+UID:boston-celtics-pistons-dec20-sun-0@weekendscout.app
+DTSTAMP:20261214T083427Z
+DTSTART:20261221T010000Z
+DTEND:20261221T030000Z
+SUMMARY:Celtics vs. Pistons
+LOCATION:TD Garden\, 100 Legends Way\, Boston\, MA 02114
+DESCRIPTION:The Celtics close the weekend at home against the Detroit Pist
+ ons with a Sunday night tip-off. Tickets. Details: https://weekendscout.ap
+ p/e/boston/celtics-pistons-dec20/
+URL:https://weekendscout.app/e/boston/celtics-pistons-dec20/
+END:VEVENT
+BEGIN:VEVENT
+UID:boston-frostival-drone-show-common-dec19-sat-0@weekendscout.app
+DTSTAMP:20261214T083427Z
+DTSTART:20261219T230000Z
+DTEND:20261219T231500Z
 SUMMARY:Holiday Drone Show on Boston Common
 LOCATION:Boston Common\, 139 Tremont St\, Boston\, MA 02111
-DESCRIPTION:Part of Boston Frostival: two 15-minute holiday drone shows li
- ght up the sky over the Common at 6 and 8 pm. Free to watch. Details: http
- s://weekendscout.app/e/boston/frostival-drone-show-common/
-URL:https://weekendscout.app/e/boston/frostival-drone-show-common/
+DESCRIPTION:The last of this season's Boston Frostival drone shows: two 15
+ -minute holiday shows light up the sky over the Common at 6 and 8 pm. Free
+  to watch. Details: https://weekendscout.app/e/boston/frostival-drone-show
+ -common-dec19/
+URL:https://weekendscout.app/e/boston/frostival-drone-show-common-dec19/
 END:VEVENT
 BEGIN:VEVENT
-UID:boston-frostival-drone-show-common-sat-1@weekendscout.app
-DTSTAMP:20261214T082826Z
-DTSTART:20261213T010000Z
-DTEND:20261213T011500Z
+UID:boston-frostival-drone-show-common-dec19-sat-1@weekendscout.app
+DTSTAMP:20261214T083427Z
+DTSTART:20261220T010000Z
+DTEND:20261220T011500Z
 SUMMARY:Holiday Drone Show on Boston Common
 LOCATION:Boston Common\, 139 Tremont St\, Boston\, MA 02111
-DESCRIPTION:Part of Boston Frostival: two 15-minute holiday drone shows li
- ght up the sky over the Common at 6 and 8 pm. Free to watch. Details: http
- s://weekendscout.app/e/boston/frostival-drone-show-common/
-URL:https://weekendscout.app/e/boston/frostival-drone-show-common/
+DESCRIPTION:The last of this season's Boston Frostival drone shows: two 15
+ -minute holiday shows light up the sky over the Common at 6 and 8 pm. Free
+  to watch. Details: https://weekendscout.app/e/boston/frostival-drone-show
+ -common-dec19/
+URL:https://weekendscout.app/e/boston/frostival-drone-show-common-dec19/
 END:VEVENT
 BEGIN:VEVENT
 UID:boston-snowport-holiday-market-fri-0@weekendscout.app
-DTSTAMP:20261214T082826Z
-DTSTART:20261211T160000Z
-DTEND:20261212T020000Z
+DTSTAMP:20261214T083427Z
+DTSTART:20261218T160000Z
+DTEND:20261219T020000Z
 SUMMARY:Snowport Holiday Market
 LOCATION:Snowport\, 100 Seaport Blvd\, Boston\, MA 02210
 DESCRIPTION:The Seaport's big holiday market with local vendors\, food and
-  drinks. Free entry\; optional $15 timed-entry passes on weekends (kids 5 
- and under free). Free. Details: https://weekendscout.app/e/boston/snowport
- -holiday-market/
+  drinks\, open through Dec 27. Free entry\; optional $15 timed-entry passe
+ s on weekends (ages 6–17 $7\, 5 and under free). Free. Details: https://
+ weekendscout.app/e/boston/snowport-holiday-market/
 URL:https://weekendscout.app/e/boston/snowport-holiday-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:boston-snowport-holiday-market-sat-0@weekendscout.app
-DTSTAMP:20261214T082826Z
-DTSTART:20261212T150000Z
-DTEND:20261213T020000Z
+DTSTAMP:20261214T083427Z
+DTSTART:20261219T150000Z
+DTEND:20261220T020000Z
 SUMMARY:Snowport Holiday Market
 LOCATION:Snowport\, 100 Seaport Blvd\, Boston\, MA 02210
 DESCRIPTION:The Seaport's big holiday market with local vendors\, food and
-  drinks. Free entry\; optional $15 timed-entry passes on weekends (kids 5 
- and under free). Free. Details: https://weekendscout.app/e/boston/snowport
- -holiday-market/
+  drinks\, open through Dec 27. Free entry\; optional $15 timed-entry passe
+ s on weekends (ages 6–17 $7\, 5 and under free). Free. Details: https://
+ weekendscout.app/e/boston/snowport-holiday-market/
 URL:https://weekendscout.app/e/boston/snowport-holiday-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:boston-snowport-holiday-market-sun-0@weekendscout.app
-DTSTAMP:20261214T082826Z
-DTSTART:20261213T150000Z
-DTEND:20261214T010000Z
+DTSTAMP:20261214T083427Z
+DTSTART:20261220T150000Z
+DTEND:20261221T010000Z
 SUMMARY:Snowport Holiday Market
 LOCATION:Snowport\, 100 Seaport Blvd\, Boston\, MA 02210
 DESCRIPTION:The Seaport's big holiday market with local vendors\, food and
-  drinks. Free entry\; optional $15 timed-entry passes on weekends (kids 5 
- and under free). Free. Details: https://weekendscout.app/e/boston/snowport
- -holiday-market/
+  drinks\, open through Dec 27. Free entry\; optional $15 timed-entry passe
+ s on weekends (ages 6–17 $7\, 5 and under free). Free. Details: https://
+ weekendscout.app/e/boston/snowport-holiday-market/
 URL:https://weekendscout.app/e/boston/snowport-holiday-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:boston-sowa-christmas-market-fri-0@weekendscout.app
-DTSTAMP:20261214T082826Z
-DTSTART:20261211T210000Z
-DTEND:20261212T030000Z
+DTSTAMP:20261214T083427Z
+DTSTART:20261218T210000Z
+DTEND:20261219T030000Z
 SUMMARY:SoWa Christmas Market
 LOCATION:SoWa Power Station\, 550 Harrison Ave\, Boston\, MA 02118
 DESCRIPTION:An indoor holiday market in the South End's SoWa Power Station
@@ -110,9 +123,9 @@ URL:https://weekendscout.app/e/boston/sowa-christmas-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:boston-sowa-christmas-market-sat-0@weekendscout.app
-DTSTAMP:20261214T082826Z
-DTSTART:20261212T150000Z
-DTEND:20261213T030000Z
+DTSTAMP:20261214T083427Z
+DTSTART:20261219T150000Z
+DTEND:20261220T030000Z
 SUMMARY:SoWa Christmas Market
 LOCATION:SoWa Power Station\, 550 Harrison Ave\, Boston\, MA 02118
 DESCRIPTION:An indoor holiday market in the South End's SoWa Power Station
@@ -123,9 +136,9 @@ URL:https://weekendscout.app/e/boston/sowa-christmas-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:boston-sowa-christmas-market-sun-0@weekendscout.app
-DTSTAMP:20261214T082826Z
-DTSTART:20261213T150000Z
-DTEND:20261214T000000Z
+DTSTAMP:20261214T083427Z
+DTSTART:20261220T150000Z
+DTEND:20261221T000000Z
 SUMMARY:SoWa Christmas Market
 LOCATION:SoWa Power Station\, 550 Harrison Ave\, Boston\, MA 02118
 DESCRIPTION:An indoor holiday market in the South End's SoWa Power Station
@@ -136,168 +149,108 @@ URL:https://weekendscout.app/e/boston/sowa-christmas-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:boston-boston-ballet-nutcracker-fri-0@weekendscout.app
-DTSTAMP:20261214T082826Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
+DTSTAMP:20261214T083427Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
 TRANSP:TRANSPARENT
 SUMMARY:Boston Ballet: The Nutcracker
 LOCATION:Citizens Bank Opera House\, 539 Washington St\, Boston\, MA 02111
-DESCRIPTION:Boston Ballet's holiday classic runs through Dec 31. About two
-  hours with one intermission\; check the ballet's site for showtimes. Tick
- ets. Details: https://weekendscout.app/e/boston/boston-ballet-nutcracker/
+DESCRIPTION:Boston Ballet's holiday classic runs through Dec 31\, includin
+ g a Saturday 1:30 pm matinee. About two hours with one intermission\; chec
+ k the ballet's site for all showtimes. Tickets. Details: https://weekendsc
+ out.app/e/boston/boston-ballet-nutcracker/
 URL:https://weekendscout.app/e/boston/boston-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:boston-boston-ballet-nutcracker-sat-0@weekendscout.app
-DTSTAMP:20261214T082826Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-TRANSP:TRANSPARENT
+DTSTAMP:20261214T083427Z
+DTSTART:20261219T183000Z
+DTEND:20261219T203000Z
 SUMMARY:Boston Ballet: The Nutcracker
 LOCATION:Citizens Bank Opera House\, 539 Washington St\, Boston\, MA 02111
-DESCRIPTION:Boston Ballet's holiday classic runs through Dec 31. About two
-  hours with one intermission\; check the ballet's site for showtimes. Tick
- ets. Details: https://weekendscout.app/e/boston/boston-ballet-nutcracker/
+DESCRIPTION:Boston Ballet's holiday classic runs through Dec 31\, includin
+ g a Saturday 1:30 pm matinee. About two hours with one intermission\; chec
+ k the ballet's site for all showtimes. Tickets. Details: https://weekendsc
+ out.app/e/boston/boston-ballet-nutcracker/
 URL:https://weekendscout.app/e/boston/boston-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:boston-boston-ballet-nutcracker-sun-0@weekendscout.app
-DTSTAMP:20261214T082826Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTAMP:20261214T083427Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
 TRANSP:TRANSPARENT
 SUMMARY:Boston Ballet: The Nutcracker
 LOCATION:Citizens Bank Opera House\, 539 Washington St\, Boston\, MA 02111
-DESCRIPTION:Boston Ballet's holiday classic runs through Dec 31. About two
-  hours with one intermission\; check the ballet's site for showtimes. Tick
- ets. Details: https://weekendscout.app/e/boston/boston-ballet-nutcracker/
+DESCRIPTION:Boston Ballet's holiday classic runs through Dec 31\, includin
+ g a Saturday 1:30 pm matinee. About two hours with one intermission\; chec
+ k the ballet's site for all showtimes. Tickets. Details: https://weekendsc
+ out.app/e/boston/boston-ballet-nutcracker/
 URL:https://weekendscout.app/e/boston/boston-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:boston-zoolights-stone-zoo-fri-0@weekendscout.app
-DTSTAMP:20261214T082826Z
-DTSTART:20261211T210000Z
-DTEND:20261212T023000Z
+DTSTAMP:20261214T083427Z
+DTSTART:20261218T210000Z
+DTEND:20261219T023000Z
 SUMMARY:ZooLights at Stone Zoo
 LOCATION:Stone Zoo\, 149 Pond St\, Stoneham\, MA 02180
-DESCRIPTION:Evening walk through the zoo lit up for the holidays. Buy onli
- ne ahead for the best price\; last entry 8:30 pm. Tickets. Details: https:
- //weekendscout.app/e/boston/zoolights-stone-zoo/
+DESCRIPTION:Evening walk through the zoo lit up for the holidays\, running
+  through Jan 3. Prices change daily and are lowest online\; kids under 2 f
+ ree\, last entry 8:30 pm. Tickets. Details: https://weekendscout.app/e/bos
+ ton/zoolights-stone-zoo/
 URL:https://weekendscout.app/e/boston/zoolights-stone-zoo/
 END:VEVENT
 BEGIN:VEVENT
 UID:boston-zoolights-stone-zoo-sat-0@weekendscout.app
-DTSTAMP:20261214T082826Z
-DTSTART:20261212T210000Z
-DTEND:20261213T023000Z
+DTSTAMP:20261214T083427Z
+DTSTART:20261219T210000Z
+DTEND:20261220T023000Z
 SUMMARY:ZooLights at Stone Zoo
 LOCATION:Stone Zoo\, 149 Pond St\, Stoneham\, MA 02180
-DESCRIPTION:Evening walk through the zoo lit up for the holidays. Buy onli
- ne ahead for the best price\; last entry 8:30 pm. Tickets. Details: https:
- //weekendscout.app/e/boston/zoolights-stone-zoo/
+DESCRIPTION:Evening walk through the zoo lit up for the holidays\, running
+  through Jan 3. Prices change daily and are lowest online\; kids under 2 f
+ ree\, last entry 8:30 pm. Tickets. Details: https://weekendscout.app/e/bos
+ ton/zoolights-stone-zoo/
 URL:https://weekendscout.app/e/boston/zoolights-stone-zoo/
 END:VEVENT
 BEGIN:VEVENT
 UID:boston-zoolights-stone-zoo-sun-0@weekendscout.app
-DTSTAMP:20261214T082826Z
-DTSTART:20261213T210000Z
-DTEND:20261214T023000Z
+DTSTAMP:20261214T083427Z
+DTSTART:20261220T210000Z
+DTEND:20261221T023000Z
 SUMMARY:ZooLights at Stone Zoo
 LOCATION:Stone Zoo\, 149 Pond St\, Stoneham\, MA 02180
-DESCRIPTION:Evening walk through the zoo lit up for the holidays. Buy onli
- ne ahead for the best price\; last entry 8:30 pm. Tickets. Details: https:
- //weekendscout.app/e/boston/zoolights-stone-zoo/
+DESCRIPTION:Evening walk through the zoo lit up for the holidays\, running
+  through Jan 3. Prices change daily and are lowest online\; kids under 2 f
+ ree\, last entry 8:30 pm. Tickets. Details: https://weekendscout.app/e/bos
+ ton/zoolights-stone-zoo/
 URL:https://weekendscout.app/e/boston/zoolights-stone-zoo/
 END:VEVENT
 BEGIN:VEVENT
-UID:boston-holiday-pops-2026-fri-0@weekendscout.app
-DTSTAMP:20261214T082826Z
-DTSTART:20261211T200000Z
-DTEND:20261211T220000Z
-SUMMARY:Holiday Pops
-LOCATION:Symphony Hall\, 301 Massachusetts Ave\, Boston\, MA 02115
-DESCRIPTION:Keith Lockhart and the Boston Pops' annual holiday concerts at
-  Symphony Hall\, with Santa making an appearance. Children under 4 aren't 
- allowed at evening shows. Tickets. Details: https://weekendscout.app/e/bos
- ton/holiday-pops-2026/
-URL:https://weekendscout.app/e/boston/holiday-pops-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:boston-holiday-pops-2026-fri-1@weekendscout.app
-DTSTAMP:20261214T082826Z
-DTSTART:20261212T003000Z
-DTEND:20261212T023000Z
-SUMMARY:Holiday Pops
-LOCATION:Symphony Hall\, 301 Massachusetts Ave\, Boston\, MA 02115
-DESCRIPTION:Keith Lockhart and the Boston Pops' annual holiday concerts at
-  Symphony Hall\, with Santa making an appearance. Children under 4 aren't 
- allowed at evening shows. Tickets. Details: https://weekendscout.app/e/bos
- ton/holiday-pops-2026/
-URL:https://weekendscout.app/e/boston/holiday-pops-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:boston-holiday-pops-2026-sat-0@weekendscout.app
-DTSTAMP:20261214T082826Z
-DTSTART:20261212T200000Z
-DTEND:20261212T220000Z
-SUMMARY:Holiday Pops
-LOCATION:Symphony Hall\, 301 Massachusetts Ave\, Boston\, MA 02115
-DESCRIPTION:Keith Lockhart and the Boston Pops' annual holiday concerts at
-  Symphony Hall\, with Santa making an appearance. Children under 4 aren't 
- allowed at evening shows. Tickets. Details: https://weekendscout.app/e/bos
- ton/holiday-pops-2026/
-URL:https://weekendscout.app/e/boston/holiday-pops-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:boston-holiday-pops-2026-sat-1@weekendscout.app
-DTSTAMP:20261214T082826Z
-DTSTART:20261213T003000Z
-DTEND:20261213T023000Z
-SUMMARY:Holiday Pops
-LOCATION:Symphony Hall\, 301 Massachusetts Ave\, Boston\, MA 02115
-DESCRIPTION:Keith Lockhart and the Boston Pops' annual holiday concerts at
-  Symphony Hall\, with Santa making an appearance. Children under 4 aren't 
- allowed at evening shows. Tickets. Details: https://weekendscout.app/e/bos
- ton/holiday-pops-2026/
-URL:https://weekendscout.app/e/boston/holiday-pops-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:boston-holiday-pops-2026-sun-0@weekendscout.app
-DTSTAMP:20261214T082826Z
-DTSTART:20261213T200000Z
-DTEND:20261213T220000Z
-SUMMARY:Holiday Pops
-LOCATION:Symphony Hall\, 301 Massachusetts Ave\, Boston\, MA 02115
-DESCRIPTION:Keith Lockhart and the Boston Pops' annual holiday concerts at
-  Symphony Hall\, with Santa making an appearance. Children under 4 aren't 
- allowed at evening shows. Tickets. Details: https://weekendscout.app/e/bos
- ton/holiday-pops-2026/
-URL:https://weekendscout.app/e/boston/holiday-pops-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:boston-holiday-pops-kids-matinee-2026-sat-0@weekendscout.app
-DTSTAMP:20261214T082826Z
-DTSTART:20261212T160000Z
-DTEND:20261212T180000Z
+UID:boston-holiday-pops-kids-matinee-dec19-20-sat-0@weekendscout.app
+DTSTAMP:20261214T083427Z
+DTSTART:20261219T160000Z
+DTEND:20261219T180000Z
 SUMMARY:Holiday Pops Kids' Matinee
 LOCATION:Symphony Hall\, 301 Massachusetts Ave\, Boston\, MA 02115
 DESCRIPTION:A one-hour Holiday Pops concert for young audiences with no in
  termission\, and Santa stops by after the show. Everyone needs a ticket\; 
  under-2 tickets are free by phone. Tickets. Details: https://weekendscout.
- app/e/boston/holiday-pops-kids-matinee-2026/
-URL:https://weekendscout.app/e/boston/holiday-pops-kids-matinee-2026/
+ app/e/boston/holiday-pops-kids-matinee-dec19-20/
+URL:https://weekendscout.app/e/boston/holiday-pops-kids-matinee-dec19-20/
 END:VEVENT
 BEGIN:VEVENT
-UID:boston-holiday-pops-kids-matinee-2026-sun-0@weekendscout.app
-DTSTAMP:20261214T082826Z
-DTSTART:20261213T160000Z
-DTEND:20261213T180000Z
+UID:boston-holiday-pops-kids-matinee-dec19-20-sun-0@weekendscout.app
+DTSTAMP:20261214T083427Z
+DTSTART:20261220T160000Z
+DTEND:20261220T180000Z
 SUMMARY:Holiday Pops Kids' Matinee
 LOCATION:Symphony Hall\, 301 Massachusetts Ave\, Boston\, MA 02115
 DESCRIPTION:A one-hour Holiday Pops concert for young audiences with no in
  termission\, and Santa stops by after the show. Everyone needs a ticket\; 
  under-2 tickets are free by phone. Tickets. Details: https://weekendscout.
- app/e/boston/holiday-pops-kids-matinee-2026/
-URL:https://weekendscout.app/e/boston/holiday-pops-kids-matinee-2026/
+ app/e/boston/holiday-pops-kids-matinee-dec19-20/
+URL:https://weekendscout.app/e/boston/holiday-pops-kids-matinee-dec19-20/
 END:VEVENT
 END:VCALENDAR
