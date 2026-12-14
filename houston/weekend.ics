@@ -9,358 +9,430 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:houston-houston-ballet-nutcracker-fri-0@weekendscout.app
-DTSTAMP:20261214T081821Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-TRANSP:TRANSPARENT
+DTSTAMP:20261214T082826Z
+DTSTART:20261218T190000Z
+DTEND:20261218T210000Z
 SUMMARY:Houston Ballet: The Nutcracker
 LOCATION:Wortham Theater Center\, 501 Texas Ave\, Houston\, TX 77002
-DESCRIPTION:Houston Ballet's Nutcracker\, choreographed by Stanton Welch\,
-  is in its 10th year at the Wortham\, with performances through Dec. 28. T
- ickets. Details: https://weekendscout.app/e/houston/houston-ballet-nutcrac
- ker/
+DESCRIPTION:Stanton Welch's Nutcracker marks its 10th year at the Wortham\
+ , running through Dec. 28. Friday at 1 pm is a sensory-friendly performanc
+ e with a relaxed setting. Tickets. Details: https://weekendscout.app/e/hou
+ ston/houston-ballet-nutcracker/
 URL:https://weekendscout.app/e/houston/houston-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:houston-houston-ballet-nutcracker-sat-0@weekendscout.app
-DTSTAMP:20261214T081821Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
+DTSTAMP:20261214T082826Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
 TRANSP:TRANSPARENT
 SUMMARY:Houston Ballet: The Nutcracker
 LOCATION:Wortham Theater Center\, 501 Texas Ave\, Houston\, TX 77002
-DESCRIPTION:Houston Ballet's Nutcracker\, choreographed by Stanton Welch\,
-  is in its 10th year at the Wortham\, with performances through Dec. 28. T
- ickets. Details: https://weekendscout.app/e/houston/houston-ballet-nutcrac
- ker/
+DESCRIPTION:Stanton Welch's Nutcracker marks its 10th year at the Wortham\
+ , running through Dec. 28. Friday at 1 pm is a sensory-friendly performanc
+ e with a relaxed setting. Tickets. Details: https://weekendscout.app/e/hou
+ ston/houston-ballet-nutcracker/
 URL:https://weekendscout.app/e/houston/houston-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:houston-houston-ballet-nutcracker-sun-0@weekendscout.app
-DTSTAMP:20261214T081821Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTAMP:20261214T082826Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
 TRANSP:TRANSPARENT
 SUMMARY:Houston Ballet: The Nutcracker
 LOCATION:Wortham Theater Center\, 501 Texas Ave\, Houston\, TX 77002
-DESCRIPTION:Houston Ballet's Nutcracker\, choreographed by Stanton Welch\,
-  is in its 10th year at the Wortham\, with performances through Dec. 28. T
- ickets. Details: https://weekendscout.app/e/houston/houston-ballet-nutcrac
- ker/
+DESCRIPTION:Stanton Welch's Nutcracker marks its 10th year at the Wortham\
+ , running through Dec. 28. Friday at 1 pm is a sensory-friendly performanc
+ e with a relaxed setting. Tickets. Details: https://weekendscout.app/e/hou
+ ston/houston-ballet-nutcracker/
 URL:https://weekendscout.app/e/houston/houston-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
-UID:houston-houston-zoo-lights-fri-0@weekendscout.app
-DTSTAMP:20261214T081821Z
-DTSTART:20261211T233000Z
-DTEND:20261212T043000Z
-SUMMARY:Zoo Lights
-LOCATION:Houston Zoo\, 6200 Hermann Park Dr\, Houston\, TX 77030
-DESCRIPTION:Walk through the zoo after dark among holiday light displays. 
- Open 5:30 to 10:30 pm\, last entry 9:30. Kids 2 and under are free. Use th
- e main entrance. Tickets. Details: https://weekendscout.app/e/houston/hous
- ton-zoo-lights/
-URL:https://weekendscout.app/e/houston/houston-zoo-lights/
-END:VEVENT
-BEGIN:VEVENT
-UID:houston-houston-zoo-lights-sat-0@weekendscout.app
-DTSTAMP:20261214T081821Z
-DTSTART:20261212T233000Z
-DTEND:20261213T043000Z
-SUMMARY:Zoo Lights
-LOCATION:Houston Zoo\, 6200 Hermann Park Dr\, Houston\, TX 77030
-DESCRIPTION:Walk through the zoo after dark among holiday light displays. 
- Open 5:30 to 10:30 pm\, last entry 9:30. Kids 2 and under are free. Use th
- e main entrance. Tickets. Details: https://weekendscout.app/e/houston/hous
- ton-zoo-lights/
-URL:https://weekendscout.app/e/houston/houston-zoo-lights/
-END:VEVENT
-BEGIN:VEVENT
-UID:houston-houston-zoo-lights-sun-0@weekendscout.app
-DTSTAMP:20261214T081821Z
-DTSTART:20261213T233000Z
-DTEND:20261214T043000Z
-SUMMARY:Zoo Lights
-LOCATION:Houston Zoo\, 6200 Hermann Park Dr\, Houston\, TX 77030
-DESCRIPTION:Walk through the zoo after dark among holiday light displays. 
- Open 5:30 to 10:30 pm\, last entry 9:30. Kids 2 and under are free. Use th
- e main entrance. Tickets. Details: https://weekendscout.app/e/houston/hous
- ton-zoo-lights/
-URL:https://weekendscout.app/e/houston/houston-zoo-lights/
-END:VEVENT
-BEGIN:VEVENT
-UID:houston-houston-botanic-garden-radiant-nature-fri-0@weekendscout.app
-DTSTAMP:20261214T081821Z
-DTSTART:20261212T000000Z
-DTEND:20261212T020000Z
-SUMMARY:Radiant Nature
-LOCATION:Houston Botanic Garden\, 1 Botanic Ln\, Houston\, TX 77017
-DESCRIPTION:A Chinese lantern festival along the garden's walking trails. 
- Timed entry every 30 minutes from 6 to 9 pm. Adults $26.50\, ages 3–15 $
- 24.50\, 2 and under free. From $24.50. Details: https://weekendscout.app/e
- /houston/houston-botanic-garden-radiant-nature/
-URL:https://weekendscout.app/e/houston/houston-botanic-garden-radiant-nature/
-END:VEVENT
-BEGIN:VEVENT
-UID:houston-houston-botanic-garden-radiant-nature-sat-0@weekendscout.app
-DTSTAMP:20261214T081821Z
-DTSTART:20261213T000000Z
-DTEND:20261213T020000Z
-SUMMARY:Radiant Nature
-LOCATION:Houston Botanic Garden\, 1 Botanic Ln\, Houston\, TX 77017
-DESCRIPTION:A Chinese lantern festival along the garden's walking trails. 
- Timed entry every 30 minutes from 6 to 9 pm. Adults $26.50\, ages 3–15 $
- 24.50\, 2 and under free. From $24.50. Details: https://weekendscout.app/e
- /houston/houston-botanic-garden-radiant-nature/
-URL:https://weekendscout.app/e/houston/houston-botanic-garden-radiant-nature/
-END:VEVENT
-BEGIN:VEVENT
-UID:houston-houston-botanic-garden-radiant-nature-sun-0@weekendscout.app
-DTSTAMP:20261214T081821Z
-DTSTART:20261214T000000Z
-DTEND:20261214T020000Z
-SUMMARY:Radiant Nature
-LOCATION:Houston Botanic Garden\, 1 Botanic Ln\, Houston\, TX 77017
-DESCRIPTION:A Chinese lantern festival along the garden's walking trails. 
- Timed entry every 30 minutes from 6 to 9 pm. Adults $26.50\, ages 3–15 $
- 24.50\, 2 and under free. From $24.50. Details: https://weekendscout.app/e
- /houston/houston-botanic-garden-radiant-nature/
-URL:https://weekendscout.app/e/houston/houston-botanic-garden-radiant-nature/
-END:VEVENT
-BEGIN:VEVENT
-UID:houston-ice-at-discovery-green-fri-0@weekendscout.app
-DTSTAMP:20261214T081821Z
-DTSTART:20261211T230000Z
-DTEND:20261212T050000Z
-SUMMARY:Ice at Discovery Green
-LOCATION:Discovery Green\, 1500 McKinney St\, Houston\, TX 77010
-DESCRIPTION:Downtown's outdoor ice rink is open Friday 5–11 pm\, Saturda
- y 11 am–11 pm and Sunday 11 am–8 pm. Buy tickets online ahead of time.
-  Tickets. Details: https://weekendscout.app/e/houston/ice-at-discovery-gre
- en/
-URL:https://weekendscout.app/e/houston/ice-at-discovery-green/
-END:VEVENT
-BEGIN:VEVENT
-UID:houston-ice-at-discovery-green-sat-0@weekendscout.app
-DTSTAMP:20261214T081821Z
-DTSTART:20261212T170000Z
-DTEND:20261213T050000Z
-SUMMARY:Ice at Discovery Green
-LOCATION:Discovery Green\, 1500 McKinney St\, Houston\, TX 77010
-DESCRIPTION:Downtown's outdoor ice rink is open Friday 5–11 pm\, Saturda
- y 11 am–11 pm and Sunday 11 am–8 pm. Buy tickets online ahead of time.
-  Tickets. Details: https://weekendscout.app/e/houston/ice-at-discovery-gre
- en/
-URL:https://weekendscout.app/e/houston/ice-at-discovery-green/
-END:VEVENT
-BEGIN:VEVENT
-UID:houston-ice-at-discovery-green-sun-0@weekendscout.app
-DTSTAMP:20261214T081821Z
-DTSTART:20261213T170000Z
-DTEND:20261214T020000Z
-SUMMARY:Ice at Discovery Green
-LOCATION:Discovery Green\, 1500 McKinney St\, Houston\, TX 77010
-DESCRIPTION:Downtown's outdoor ice rink is open Friday 5–11 pm\, Saturda
- y 11 am–11 pm and Sunday 11 am–8 pm. Buy tickets online ahead of time.
-  Tickets. Details: https://weekendscout.app/e/houston/ice-at-discovery-gre
- en/
-URL:https://weekendscout.app/e/houston/ice-at-discovery-green/
-END:VEVENT
-BEGIN:VEVENT
-UID:houston-astros-light-up-the-park-fri-0@weekendscout.app
-DTSTAMP:20261214T081821Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-TRANSP:TRANSPARENT
-SUMMARY:Astros Light Up the Park
-LOCATION:Daikin Park\, 501 Crawford St\, Houston\, TX 77002
-DESCRIPTION:The Astros' ballpark is decorated with holiday lights and Sant
- a photos\, and has a sledding hill in center field. Runs through Jan. 3. K
- ids 2 and under are free. Tickets. Details: https://weekendscout.app/e/hou
- ston/astros-light-up-the-park/
-URL:https://weekendscout.app/e/houston/astros-light-up-the-park/
-END:VEVENT
-BEGIN:VEVENT
-UID:houston-astros-light-up-the-park-sat-0@weekendscout.app
-DTSTAMP:20261214T081821Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-TRANSP:TRANSPARENT
-SUMMARY:Astros Light Up the Park
-LOCATION:Daikin Park\, 501 Crawford St\, Houston\, TX 77002
-DESCRIPTION:The Astros' ballpark is decorated with holiday lights and Sant
- a photos\, and has a sledding hill in center field. Runs through Jan. 3. K
- ids 2 and under are free. Tickets. Details: https://weekendscout.app/e/hou
- ston/astros-light-up-the-park/
-URL:https://weekendscout.app/e/houston/astros-light-up-the-park/
-END:VEVENT
-BEGIN:VEVENT
-UID:houston-astros-light-up-the-park-sun-0@weekendscout.app
-DTSTAMP:20261214T081821Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-TRANSP:TRANSPARENT
-SUMMARY:Astros Light Up the Park
-LOCATION:Daikin Park\, 501 Crawford St\, Houston\, TX 77002
-DESCRIPTION:The Astros' ballpark is decorated with holiday lights and Sant
- a photos\, and has a sledding hill in center field. Runs through Jan. 3. K
- ids 2 and under are free. Tickets. Details: https://weekendscout.app/e/hou
- ston/astros-light-up-the-park/
-URL:https://weekendscout.app/e/houston/astros-light-up-the-park/
-END:VEVENT
-BEGIN:VEVENT
-UID:houston-downtown-city-lights-fri-0@weekendscout.app
-DTSTAMP:20261214T081821Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-TRANSP:TRANSPARENT
-SUMMARY:City Lights holiday villages downtown
-LOCATION:Downtown Houston\, Downtown Houston\, TX 77002
-DESCRIPTION:Downtown has holiday villages through Dec. 31\, including a ne
- arly 60-foot tree at Avenida Houston\, Tinsel Town at Market Square Park a
- nd free music on Main Street. Most are free\, and hours vary by spot. Free
- . Details: https://weekendscout.app/e/houston/downtown-city-lights/
-URL:https://weekendscout.app/e/houston/downtown-city-lights/
-END:VEVENT
-BEGIN:VEVENT
-UID:houston-downtown-city-lights-sat-0@weekendscout.app
-DTSTAMP:20261214T081821Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-TRANSP:TRANSPARENT
-SUMMARY:City Lights holiday villages downtown
-LOCATION:Downtown Houston\, Downtown Houston\, TX 77002
-DESCRIPTION:Downtown has holiday villages through Dec. 31\, including a ne
- arly 60-foot tree at Avenida Houston\, Tinsel Town at Market Square Park a
- nd free music on Main Street. Most are free\, and hours vary by spot. Free
- . Details: https://weekendscout.app/e/houston/downtown-city-lights/
-URL:https://weekendscout.app/e/houston/downtown-city-lights/
-END:VEVENT
-BEGIN:VEVENT
-UID:houston-downtown-city-lights-sun-0@weekendscout.app
-DTSTAMP:20261214T081821Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-TRANSP:TRANSPARENT
-SUMMARY:City Lights holiday villages downtown
-LOCATION:Downtown Houston\, Downtown Houston\, TX 77002
-DESCRIPTION:Downtown has holiday villages through Dec. 31\, including a ne
- arly 60-foot tree at Avenida Houston\, Tinsel Town at Market Square Park a
- nd free music on Main Street. Most are free\, and hours vary by spot. Free
- . Details: https://weekendscout.app/e/houston/downtown-city-lights/
-URL:https://weekendscout.app/e/houston/downtown-city-lights/
-END:VEVENT
-BEGIN:VEVENT
-UID:houston-trans-siberian-orchestra-toyota-center-fri-0@weekendscout.app
-DTSTAMP:20261214T081821Z
-DTSTART:20261211T210000Z
-DTEND:20261211T230000Z
-SUMMARY:Trans-Siberian Orchestra: The Ghosts of Christmas Eve
-LOCATION:Toyota Center\, 1510 Polk St\, Houston\, TX 77002
-DESCRIPTION:Trans-Siberian Orchestra brings its holiday rock show\, with b
- ig lights and lasers\, to Toyota Center for two shows on Friday. Tickets. 
- Details: https://weekendscout.app/e/houston/trans-siberian-orchestra-toyot
- a-center/
-URL:https://weekendscout.app/e/houston/trans-siberian-orchestra-toyota-center/
-END:VEVENT
-BEGIN:VEVENT
-UID:houston-trans-siberian-orchestra-toyota-center-fri-1@weekendscout.app
-DTSTAMP:20261214T081821Z
-DTSTART:20261212T013000Z
-DTEND:20261212T033000Z
-SUMMARY:Trans-Siberian Orchestra: The Ghosts of Christmas Eve
-LOCATION:Toyota Center\, 1510 Polk St\, Houston\, TX 77002
-DESCRIPTION:Trans-Siberian Orchestra brings its holiday rock show\, with b
- ig lights and lasers\, to Toyota Center for two shows on Friday. Tickets. 
- Details: https://weekendscout.app/e/houston/trans-siberian-orchestra-toyot
- a-center/
-URL:https://weekendscout.app/e/houston/trans-siberian-orchestra-toyota-center/
-END:VEVENT
-BEGIN:VEVENT
-UID:houston-houston-symphony-very-merry-pops-sat-0@weekendscout.app
-DTSTAMP:20261214T081821Z
-DTSTART:20261213T013000Z
-DTEND:20261213T033000Z
-SUMMARY:Houston Symphony: Very Merry Pops
+UID:houston-houston-symphony-messiah-fri-0@weekendscout.app
+DTSTAMP:20261214T082826Z
+DTSTART:20261219T013000Z
+DTEND:20261219T033000Z
+SUMMARY:Houston Symphony: Handel's Messiah
 LOCATION:Jones Hall for the Performing Arts\, 615 Louisiana St\, Houston\,
   TX 77002
-DESCRIPTION:Steven Reineke leads the Houston Symphony and Chorus in holida
- y favorites and sing-alongs with vocalist Mikaela Bennett\, and Santa stop
- s by. Runs about two hours\; recommended for ages 6 and up. From $66. Deta
- ils: https://weekendscout.app/e/houston/houston-symphony-very-merry-pops/
-URL:https://weekendscout.app/e/houston/houston-symphony-very-merry-pops/
+DESCRIPTION:Ken-David Masur conducts the Houston Symphony in Handel's Mess
+ iah\, Hallelujah Chorus included. Recommended for ages 6 and up. From $58.
+  Details: https://weekendscout.app/e/houston/houston-symphony-messiah/
+URL:https://weekendscout.app/e/houston/houston-symphony-messiah/
 END:VEVENT
 BEGIN:VEVENT
-UID:houston-houston-symphony-very-merry-pops-sun-0@weekendscout.app
-DTSTAMP:20261214T081821Z
-DTSTART:20261213T200000Z
-DTEND:20261213T220000Z
-SUMMARY:Houston Symphony: Very Merry Pops
+UID:houston-houston-symphony-messiah-sat-0@weekendscout.app
+DTSTAMP:20261214T082826Z
+DTSTART:20261220T013000Z
+DTEND:20261220T033000Z
+SUMMARY:Houston Symphony: Handel's Messiah
 LOCATION:Jones Hall for the Performing Arts\, 615 Louisiana St\, Houston\,
   TX 77002
-DESCRIPTION:Steven Reineke leads the Houston Symphony and Chorus in holida
- y favorites and sing-alongs with vocalist Mikaela Bennett\, and Santa stop
- s by. Runs about two hours\; recommended for ages 6 and up. From $66. Deta
- ils: https://weekendscout.app/e/houston/houston-symphony-very-merry-pops/
-URL:https://weekendscout.app/e/houston/houston-symphony-very-merry-pops/
+DESCRIPTION:Ken-David Masur conducts the Houston Symphony in Handel's Mess
+ iah\, Hallelujah Chorus included. Recommended for ages 6 and up. From $58.
+  Details: https://weekendscout.app/e/houston/houston-symphony-messiah/
+URL:https://weekendscout.app/e/houston/houston-symphony-messiah/
 END:VEVENT
 BEGIN:VEVENT
-UID:houston-houston-symphony-very-merry-pops-sun-1@weekendscout.app
-DTSTAMP:20261214T081821Z
-DTSTART:20261214T013000Z
-DTEND:20261214T033000Z
-SUMMARY:Houston Symphony: Very Merry Pops
+UID:houston-houston-symphony-messiah-sun-0@weekendscout.app
+DTSTAMP:20261214T082826Z
+DTSTART:20261220T200000Z
+DTEND:20261220T220000Z
+SUMMARY:Houston Symphony: Handel's Messiah
 LOCATION:Jones Hall for the Performing Arts\, 615 Louisiana St\, Houston\,
   TX 77002
-DESCRIPTION:Steven Reineke leads the Houston Symphony and Chorus in holida
- y favorites and sing-alongs with vocalist Mikaela Bennett\, and Santa stop
- s by. Runs about two hours\; recommended for ages 6 and up. From $66. Deta
- ils: https://weekendscout.app/e/houston/houston-symphony-very-merry-pops/
-URL:https://weekendscout.app/e/houston/houston-symphony-very-merry-pops/
+DESCRIPTION:Ken-David Masur conducts the Houston Symphony in Handel's Mess
+ iah\, Hallelujah Chorus included. Recommended for ages 6 and up. From $58.
+  Details: https://weekendscout.app/e/houston/houston-symphony-messiah/
+URL:https://weekendscout.app/e/houston/houston-symphony-messiah/
+END:VEVENT
+BEGIN:VEVENT
+UID:houston-houston-symphony-joyful-fanfares-sat-0@weekendscout.app
+DTSTAMP:20261214T082826Z
+DTSTART:20261219T200000Z
+DTEND:20261219T220000Z
+SUMMARY:Joyful Fanfares: Holiday Brass Spectacular
+LOCATION:Jones Hall for the Performing Arts\, 615 Louisiana St\, Houston\,
+  TX 77002
+DESCRIPTION:The Houston Symphony's brass section mixes classical pieces wi
+ th holiday favorites. Recommended for ages 6 and up\; doors open an hour e
+ arly. From $58. Details: https://weekendscout.app/e/houston/houston-sympho
+ ny-joyful-fanfares/
+URL:https://weekendscout.app/e/houston/houston-symphony-joyful-fanfares/
+END:VEVENT
+BEGIN:VEVENT
+UID:houston-houston-symphony-joyful-fanfares-sun-0@weekendscout.app
+DTSTAMP:20261214T082826Z
+DTSTART:20261221T003000Z
+DTEND:20261221T023000Z
+SUMMARY:Joyful Fanfares: Holiday Brass Spectacular
+LOCATION:Jones Hall for the Performing Arts\, 615 Louisiana St\, Houston\,
+  TX 77002
+DESCRIPTION:The Houston Symphony's brass section mixes classical pieces wi
+ th holiday favorites. Recommended for ages 6 and up\; doors open an hour e
+ arly. From $58. Details: https://weekendscout.app/e/houston/houston-sympho
+ ny-joyful-fanfares/
+URL:https://weekendscout.app/e/houston/houston-symphony-joyful-fanfares/
 END:VEVENT
 BEGIN:VEVENT
 UID:houston-alley-theatre-a-christmas-carol-fri-0@weekendscout.app
-DTSTAMP:20261214T081821Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-TRANSP:TRANSPARENT
+DTSTAMP:20261214T082826Z
+DTSTART:20261219T010000Z
+DTEND:20261219T030000Z
 SUMMARY:A Christmas Carol
 LOCATION:Alley Theatre (Hubbard Stage)\, 615 Texas Ave\, Houston\, TX 7700
  2
 DESCRIPTION:The Alley Theatre's yearly staging of Dickens' ghost story run
- s through Dec. 27. Children under 6 are not admitted\, and the show uses s
- trobe lights. Tickets. Details: https://weekendscout.app/e/houston/alley-t
- heatre-a-christmas-carol/
+ s through Dec. 27\; Friday's 7 pm show has simultaneous Spanish translatio
+ n. No children under 6\, and the show uses strobe lights. Tickets. Details
+ : https://weekendscout.app/e/houston/alley-theatre-a-christmas-carol/
 URL:https://weekendscout.app/e/houston/alley-theatre-a-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:houston-alley-theatre-a-christmas-carol-sat-0@weekendscout.app
-DTSTAMP:20261214T081821Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
+DTSTAMP:20261214T082826Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
 TRANSP:TRANSPARENT
 SUMMARY:A Christmas Carol
 LOCATION:Alley Theatre (Hubbard Stage)\, 615 Texas Ave\, Houston\, TX 7700
  2
 DESCRIPTION:The Alley Theatre's yearly staging of Dickens' ghost story run
- s through Dec. 27. Children under 6 are not admitted\, and the show uses s
- trobe lights. Tickets. Details: https://weekendscout.app/e/houston/alley-t
- heatre-a-christmas-carol/
+ s through Dec. 27\; Friday's 7 pm show has simultaneous Spanish translatio
+ n. No children under 6\, and the show uses strobe lights. Tickets. Details
+ : https://weekendscout.app/e/houston/alley-theatre-a-christmas-carol/
 URL:https://weekendscout.app/e/houston/alley-theatre-a-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:houston-alley-theatre-a-christmas-carol-sun-0@weekendscout.app
-DTSTAMP:20261214T081821Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTAMP:20261214T082826Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
 TRANSP:TRANSPARENT
 SUMMARY:A Christmas Carol
 LOCATION:Alley Theatre (Hubbard Stage)\, 615 Texas Ave\, Houston\, TX 7700
  2
 DESCRIPTION:The Alley Theatre's yearly staging of Dickens' ghost story run
- s through Dec. 27. Children under 6 are not admitted\, and the show uses s
- trobe lights. Tickets. Details: https://weekendscout.app/e/houston/alley-t
- heatre-a-christmas-carol/
+ s through Dec. 27\; Friday's 7 pm show has simultaneous Spanish translatio
+ n. No children under 6\, and the show uses strobe lights. Tickets. Details
+ : https://weekendscout.app/e/houston/alley-theatre-a-christmas-carol/
 URL:https://weekendscout.app/e/houston/alley-theatre-a-christmas-carol/
+END:VEVENT
+BEGIN:VEVENT
+UID:houston-texans-vs-jaguars-sun-0@weekendscout.app
+DTSTAMP:20261214T082826Z
+DTSTART:20261220T180000Z
+DTEND:20261220T200000Z
+SUMMARY:Texans vs. Jacksonville Jaguars
+LOCATION:Reliant Stadium\, Two NRG Park\, Houston\, TX 77054
+DESCRIPTION:The Texans host the Jaguars in an AFC South matchup\, with a n
+ oon kickoff on CBS. Tickets. Details: https://weekendscout.app/e/houston/t
+ exans-vs-jaguars/
+URL:https://weekendscout.app/e/houston/texans-vs-jaguars/
+END:VEVENT
+BEGIN:VEVENT
+UID:houston-deray-davis-houston-improv-fri-0@weekendscout.app
+DTSTAMP:20261214T082826Z
+DTSTART:20261219T013000Z
+DTEND:20261219T033000Z
+SUMMARY:DeRay Davis
+LOCATION:Houston Improv\, 7620 Katy Fwy\, Houston\, TX 77024
+DESCRIPTION:Comedian and actor DeRay Davis headlines five shows at the Hou
+ ston Improv. Ages 18 and up\, with a two-item minimum. Tickets. Details: h
+ ttps://weekendscout.app/e/houston/deray-davis-houston-improv/
+URL:https://weekendscout.app/e/houston/deray-davis-houston-improv/
+END:VEVENT
+BEGIN:VEVENT
+UID:houston-deray-davis-houston-improv-fri-1@weekendscout.app
+DTSTAMP:20261214T082826Z
+DTSTART:20261219T034500Z
+DTEND:20261219T054500Z
+SUMMARY:DeRay Davis
+LOCATION:Houston Improv\, 7620 Katy Fwy\, Houston\, TX 77024
+DESCRIPTION:Comedian and actor DeRay Davis headlines five shows at the Hou
+ ston Improv. Ages 18 and up\, with a two-item minimum. Tickets. Details: h
+ ttps://weekendscout.app/e/houston/deray-davis-houston-improv/
+URL:https://weekendscout.app/e/houston/deray-davis-houston-improv/
+END:VEVENT
+BEGIN:VEVENT
+UID:houston-deray-davis-houston-improv-sat-0@weekendscout.app
+DTSTAMP:20261214T082826Z
+DTSTART:20261220T010000Z
+DTEND:20261220T030000Z
+SUMMARY:DeRay Davis
+LOCATION:Houston Improv\, 7620 Katy Fwy\, Houston\, TX 77024
+DESCRIPTION:Comedian and actor DeRay Davis headlines five shows at the Hou
+ ston Improv. Ages 18 and up\, with a two-item minimum. Tickets. Details: h
+ ttps://weekendscout.app/e/houston/deray-davis-houston-improv/
+URL:https://weekendscout.app/e/houston/deray-davis-houston-improv/
+END:VEVENT
+BEGIN:VEVENT
+UID:houston-deray-davis-houston-improv-sat-1@weekendscout.app
+DTSTAMP:20261214T082826Z
+DTSTART:20261220T033000Z
+DTEND:20261220T053000Z
+SUMMARY:DeRay Davis
+LOCATION:Houston Improv\, 7620 Katy Fwy\, Houston\, TX 77024
+DESCRIPTION:Comedian and actor DeRay Davis headlines five shows at the Hou
+ ston Improv. Ages 18 and up\, with a two-item minimum. Tickets. Details: h
+ ttps://weekendscout.app/e/houston/deray-davis-houston-improv/
+URL:https://weekendscout.app/e/houston/deray-davis-houston-improv/
+END:VEVENT
+BEGIN:VEVENT
+UID:houston-deray-davis-houston-improv-sun-0@weekendscout.app
+DTSTAMP:20261214T082826Z
+DTSTART:20261221T000000Z
+DTEND:20261221T020000Z
+SUMMARY:DeRay Davis
+LOCATION:Houston Improv\, 7620 Katy Fwy\, Houston\, TX 77024
+DESCRIPTION:Comedian and actor DeRay Davis headlines five shows at the Hou
+ ston Improv. Ages 18 and up\, with a two-item minimum. Tickets. Details: h
+ ttps://weekendscout.app/e/houston/deray-davis-houston-improv/
+URL:https://weekendscout.app/e/houston/deray-davis-houston-improv/
+END:VEVENT
+BEGIN:VEVENT
+UID:houston-houston-zoo-lights-fri-0@weekendscout.app
+DTSTAMP:20261214T082826Z
+DTSTART:20261218T233000Z
+DTEND:20261219T043000Z
+SUMMARY:Zoo Lights
+LOCATION:Houston Zoo\, 6200 Hermann Park Dr\, Houston\, TX 77030
+DESCRIPTION:Walk through the zoo after dark among holiday light displays\,
+  open 5:30 to 10:30 pm with last entry at 9:30. Kids 2 and under are free.
+  Tickets. Details: https://weekendscout.app/e/houston/houston-zoo-lights/
+URL:https://weekendscout.app/e/houston/houston-zoo-lights/
+END:VEVENT
+BEGIN:VEVENT
+UID:houston-houston-zoo-lights-sat-0@weekendscout.app
+DTSTAMP:20261214T082826Z
+DTSTART:20261219T233000Z
+DTEND:20261220T043000Z
+SUMMARY:Zoo Lights
+LOCATION:Houston Zoo\, 6200 Hermann Park Dr\, Houston\, TX 77030
+DESCRIPTION:Walk through the zoo after dark among holiday light displays\,
+  open 5:30 to 10:30 pm with last entry at 9:30. Kids 2 and under are free.
+  Tickets. Details: https://weekendscout.app/e/houston/houston-zoo-lights/
+URL:https://weekendscout.app/e/houston/houston-zoo-lights/
+END:VEVENT
+BEGIN:VEVENT
+UID:houston-houston-zoo-lights-sun-0@weekendscout.app
+DTSTAMP:20261214T082826Z
+DTSTART:20261220T233000Z
+DTEND:20261221T043000Z
+SUMMARY:Zoo Lights
+LOCATION:Houston Zoo\, 6200 Hermann Park Dr\, Houston\, TX 77030
+DESCRIPTION:Walk through the zoo after dark among holiday light displays\,
+  open 5:30 to 10:30 pm with last entry at 9:30. Kids 2 and under are free.
+  Tickets. Details: https://weekendscout.app/e/houston/houston-zoo-lights/
+URL:https://weekendscout.app/e/houston/houston-zoo-lights/
+END:VEVENT
+BEGIN:VEVENT
+UID:houston-houston-botanic-garden-radiant-nature-fri-0@weekendscout.app
+DTSTAMP:20261214T082826Z
+DTSTART:20261219T000000Z
+DTEND:20261219T040000Z
+SUMMARY:Radiant Nature
+LOCATION:Houston Botanic Garden\, 1 Botanic Ln\, Houston\, TX 77017
+DESCRIPTION:A lantern festival along the garden's trails\, with timed entr
+ y every 30 minutes from 6 to 9 pm. Kids 3–15 are $24.50 and 2 and under 
+ are free. From $24.50. Details: https://weekendscout.app/e/houston/houston
+ -botanic-garden-radiant-nature/
+URL:https://weekendscout.app/e/houston/houston-botanic-garden-radiant-nature/
+END:VEVENT
+BEGIN:VEVENT
+UID:houston-houston-botanic-garden-radiant-nature-sat-0@weekendscout.app
+DTSTAMP:20261214T082826Z
+DTSTART:20261220T000000Z
+DTEND:20261220T040000Z
+SUMMARY:Radiant Nature
+LOCATION:Houston Botanic Garden\, 1 Botanic Ln\, Houston\, TX 77017
+DESCRIPTION:A lantern festival along the garden's trails\, with timed entr
+ y every 30 minutes from 6 to 9 pm. Kids 3–15 are $24.50 and 2 and under 
+ are free. From $24.50. Details: https://weekendscout.app/e/houston/houston
+ -botanic-garden-radiant-nature/
+URL:https://weekendscout.app/e/houston/houston-botanic-garden-radiant-nature/
+END:VEVENT
+BEGIN:VEVENT
+UID:houston-houston-botanic-garden-radiant-nature-sun-0@weekendscout.app
+DTSTAMP:20261214T082826Z
+DTSTART:20261221T000000Z
+DTEND:20261221T040000Z
+SUMMARY:Radiant Nature
+LOCATION:Houston Botanic Garden\, 1 Botanic Ln\, Houston\, TX 77017
+DESCRIPTION:A lantern festival along the garden's trails\, with timed entr
+ y every 30 minutes from 6 to 9 pm. Kids 3–15 are $24.50 and 2 and under 
+ are free. From $24.50. Details: https://weekendscout.app/e/houston/houston
+ -botanic-garden-radiant-nature/
+URL:https://weekendscout.app/e/houston/houston-botanic-garden-radiant-nature/
+END:VEVENT
+BEGIN:VEVENT
+UID:houston-ice-at-discovery-green-fri-0@weekendscout.app
+DTSTAMP:20261214T082826Z
+DTSTART:20261218T230000Z
+DTEND:20261219T050000Z
+SUMMARY:Ice at Discovery Green
+LOCATION:Discovery Green\, 1500 McKinney St\, Houston\, TX 77010
+DESCRIPTION:Downtown's outdoor rink is open Friday 5–11 pm\, Saturday 11
+  am–11 pm and Sunday 11 am–8 pm\, with Skating with Santa Friday 6–7
+  pm and Sunday 4–5 pm. Skates are included\; buy tickets online ahead. T
+ ickets. Details: https://weekendscout.app/e/houston/ice-at-discovery-green
+ /
+URL:https://weekendscout.app/e/houston/ice-at-discovery-green/
+END:VEVENT
+BEGIN:VEVENT
+UID:houston-ice-at-discovery-green-sat-0@weekendscout.app
+DTSTAMP:20261214T082826Z
+DTSTART:20261219T170000Z
+DTEND:20261220T050000Z
+SUMMARY:Ice at Discovery Green
+LOCATION:Discovery Green\, 1500 McKinney St\, Houston\, TX 77010
+DESCRIPTION:Downtown's outdoor rink is open Friday 5–11 pm\, Saturday 11
+  am–11 pm and Sunday 11 am–8 pm\, with Skating with Santa Friday 6–7
+  pm and Sunday 4–5 pm. Skates are included\; buy tickets online ahead. T
+ ickets. Details: https://weekendscout.app/e/houston/ice-at-discovery-green
+ /
+URL:https://weekendscout.app/e/houston/ice-at-discovery-green/
+END:VEVENT
+BEGIN:VEVENT
+UID:houston-ice-at-discovery-green-sun-0@weekendscout.app
+DTSTAMP:20261214T082826Z
+DTSTART:20261220T170000Z
+DTEND:20261221T020000Z
+SUMMARY:Ice at Discovery Green
+LOCATION:Discovery Green\, 1500 McKinney St\, Houston\, TX 77010
+DESCRIPTION:Downtown's outdoor rink is open Friday 5–11 pm\, Saturday 11
+  am–11 pm and Sunday 11 am–8 pm\, with Skating with Santa Friday 6–7
+  pm and Sunday 4–5 pm. Skates are included\; buy tickets online ahead. T
+ ickets. Details: https://weekendscout.app/e/houston/ice-at-discovery-green
+ /
+URL:https://weekendscout.app/e/houston/ice-at-discovery-green/
+END:VEVENT
+BEGIN:VEVENT
+UID:houston-astros-light-up-the-park-fri-0@weekendscout.app
+DTSTAMP:20261214T082826Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+TRANSP:TRANSPARENT
+SUMMARY:Astros Light Up the Park
+LOCATION:Daikin Park\, 501 Crawford St\, Houston\, TX 77002
+DESCRIPTION:The Astros' ballpark glows with holiday lights through Jan. 3.
+  Friday is Ugly Sweater Night (6–7 pm) and Dec. 20 brings Orbit's Holida
+ y Party (add-on ticket)\; kids 2 and under are free. Tickets. Details: htt
+ ps://weekendscout.app/e/houston/astros-light-up-the-park/
+URL:https://weekendscout.app/e/houston/astros-light-up-the-park/
+END:VEVENT
+BEGIN:VEVENT
+UID:houston-astros-light-up-the-park-sat-0@weekendscout.app
+DTSTAMP:20261214T082826Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+TRANSP:TRANSPARENT
+SUMMARY:Astros Light Up the Park
+LOCATION:Daikin Park\, 501 Crawford St\, Houston\, TX 77002
+DESCRIPTION:The Astros' ballpark glows with holiday lights through Jan. 3.
+  Friday is Ugly Sweater Night (6–7 pm) and Dec. 20 brings Orbit's Holida
+ y Party (add-on ticket)\; kids 2 and under are free. Tickets. Details: htt
+ ps://weekendscout.app/e/houston/astros-light-up-the-park/
+URL:https://weekendscout.app/e/houston/astros-light-up-the-park/
+END:VEVENT
+BEGIN:VEVENT
+UID:houston-astros-light-up-the-park-sun-0@weekendscout.app
+DTSTAMP:20261214T082826Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
+SUMMARY:Astros Light Up the Park
+LOCATION:Daikin Park\, 501 Crawford St\, Houston\, TX 77002
+DESCRIPTION:The Astros' ballpark glows with holiday lights through Jan. 3.
+  Friday is Ugly Sweater Night (6–7 pm) and Dec. 20 brings Orbit's Holida
+ y Party (add-on ticket)\; kids 2 and under are free. Tickets. Details: htt
+ ps://weekendscout.app/e/houston/astros-light-up-the-park/
+URL:https://weekendscout.app/e/houston/astros-light-up-the-park/
+END:VEVENT
+BEGIN:VEVENT
+UID:houston-downtown-city-lights-fri-0@weekendscout.app
+DTSTAMP:20261214T082826Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+TRANSP:TRANSPARENT
+SUMMARY:City Lights holiday villages downtown
+LOCATION:Downtown Houston\, Downtown Houston\, TX 77002
+DESCRIPTION:Free holiday villages fill downtown through Dec. 31\, includin
+ g Tinsel Town at Market Square Park\, Jingle Town at Lynn Wyatt Square\, C
+ hristmas on Main and Peppermint Plaza at Avenida Houston. Hours vary by sp
+ ot. Free. Details: https://weekendscout.app/e/houston/downtown-city-lights
+ /
+URL:https://weekendscout.app/e/houston/downtown-city-lights/
+END:VEVENT
+BEGIN:VEVENT
+UID:houston-downtown-city-lights-sat-0@weekendscout.app
+DTSTAMP:20261214T082826Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+TRANSP:TRANSPARENT
+SUMMARY:City Lights holiday villages downtown
+LOCATION:Downtown Houston\, Downtown Houston\, TX 77002
+DESCRIPTION:Free holiday villages fill downtown through Dec. 31\, includin
+ g Tinsel Town at Market Square Park\, Jingle Town at Lynn Wyatt Square\, C
+ hristmas on Main and Peppermint Plaza at Avenida Houston. Hours vary by sp
+ ot. Free. Details: https://weekendscout.app/e/houston/downtown-city-lights
+ /
+URL:https://weekendscout.app/e/houston/downtown-city-lights/
+END:VEVENT
+BEGIN:VEVENT
+UID:houston-downtown-city-lights-sun-0@weekendscout.app
+DTSTAMP:20261214T082826Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
+SUMMARY:City Lights holiday villages downtown
+LOCATION:Downtown Houston\, Downtown Houston\, TX 77002
+DESCRIPTION:Free holiday villages fill downtown through Dec. 31\, includin
+ g Tinsel Town at Market Square Park\, Jingle Town at Lynn Wyatt Square\, C
+ hristmas on Main and Peppermint Plaza at Avenida Houston. Hours vary by sp
+ ot. Free. Details: https://weekendscout.app/e/houston/downtown-city-lights
+ /
+URL:https://weekendscout.app/e/houston/downtown-city-lights/
 END:VEVENT
 END:VCALENDAR
