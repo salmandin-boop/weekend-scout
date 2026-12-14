@@ -9,9 +9,9 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:new-orleans-celebration-in-the-oaks-fri-0@weekendscout.app
-DTSTAMP:20261214T090752Z
-DTSTART:20261211T230000Z
-DTEND:20261212T040000Z
+DTSTAMP:20261214T091258Z
+DTSTART:20261218T230000Z
+DTEND:20261219T040000Z
 SUMMARY:Celebration in the Oaks
 LOCATION:New Orleans City Park\, 7 Victory Ave\, New Orleans\, LA 70124
 DESCRIPTION:City Park's holiday light show\, with a walking tour through t
@@ -23,9 +23,9 @@ URL:https://weekendscout.app/e/new-orleans/celebration-in-the-oaks/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-celebration-in-the-oaks-sat-0@weekendscout.app
-DTSTAMP:20261214T090752Z
-DTSTART:20261212T230000Z
-DTEND:20261213T040000Z
+DTSTAMP:20261214T091258Z
+DTSTART:20261219T230000Z
+DTEND:20261220T040000Z
 SUMMARY:Celebration in the Oaks
 LOCATION:New Orleans City Park\, 7 Victory Ave\, New Orleans\, LA 70124
 DESCRIPTION:City Park's holiday light show\, with a walking tour through t
@@ -37,9 +37,9 @@ URL:https://weekendscout.app/e/new-orleans/celebration-in-the-oaks/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-celebration-in-the-oaks-sun-0@weekendscout.app
-DTSTAMP:20261214T090752Z
-DTSTART:20261213T230000Z
-DTEND:20261214T030000Z
+DTSTAMP:20261214T091258Z
+DTSTART:20261220T230000Z
+DTEND:20261221T030000Z
 SUMMARY:Celebration in the Oaks
 LOCATION:New Orleans City Park\, 7 Victory Ave\, New Orleans\, LA 70124
 DESCRIPTION:City Park's holiday light show\, with a walking tour through t
@@ -50,62 +50,10 @@ DESCRIPTION:City Park's holiday light show\, with a walking tour through t
 URL:https://weekendscout.app/e/new-orleans/celebration-in-the-oaks/
 END:VEVENT
 BEGIN:VEVENT
-UID:new-orleans-holiday-art-market-city-park-sat-0@weekendscout.app
-DTSTAMP:20261214T090752Z
-DTSTART:20261212T160000Z
-DTEND:20261212T220000Z
-SUMMARY:Arts Council New Orleans Holiday Art Market
-LOCATION:New Orleans City Park\, 7 Victory Ave\, New Orleans\, LA 70124
-DESCRIPTION:Local artists sell their work at City Park's Popp Bandstand\, 
- a good stop for handmade holiday gifts. Saturday and Sunday from 10 a.m. t
- o 4 p.m. Free. Details: https://weekendscout.app/e/new-orleans/holiday-art
- -market-city-park/
-URL:https://weekendscout.app/e/new-orleans/holiday-art-market-city-park/
-END:VEVENT
-BEGIN:VEVENT
-UID:new-orleans-holiday-art-market-city-park-sun-0@weekendscout.app
-DTSTAMP:20261214T090752Z
-DTSTART:20261213T160000Z
-DTEND:20261213T220000Z
-SUMMARY:Arts Council New Orleans Holiday Art Market
-LOCATION:New Orleans City Park\, 7 Victory Ave\, New Orleans\, LA 70124
-DESCRIPTION:Local artists sell their work at City Park's Popp Bandstand\, 
- a good stop for handmade holiday gifts. Saturday and Sunday from 10 a.m. t
- o 4 p.m. Free. Details: https://weekendscout.app/e/new-orleans/holiday-art
- -market-city-park/
-URL:https://weekendscout.app/e/new-orleans/holiday-art-market-city-park/
-END:VEVENT
-BEGIN:VEVENT
-UID:new-orleans-nutcracker-new-orleans-school-of-ballet-sat-0@weekendscout.app
-DTSTAMP:20261214T090752Z
-DTSTART:20261212T200000Z
-DTEND:20261212T220000Z
-SUMMARY:The Nutcracker in New Orleans
-LOCATION:Ursuline Academy\, 2635 State St\, New Orleans\, LA 70118
-DESCRIPTION:The New Orleans School of Ballet stages its Nutcracker with a 
- cast of young local dancers. Two matinees only\, Saturday and Sunday at 2 
- p.m. Tickets. Details: https://weekendscout.app/e/new-orleans/nutcracker-n
- ew-orleans-school-of-ballet/
-URL:https://weekendscout.app/e/new-orleans/nutcracker-new-orleans-school-of-ballet/
-END:VEVENT
-BEGIN:VEVENT
-UID:new-orleans-nutcracker-new-orleans-school-of-ballet-sun-0@weekendscout.app
-DTSTAMP:20261214T090752Z
-DTSTART:20261213T200000Z
-DTEND:20261213T220000Z
-SUMMARY:The Nutcracker in New Orleans
-LOCATION:Ursuline Academy\, 2635 State St\, New Orleans\, LA 70118
-DESCRIPTION:The New Orleans School of Ballet stages its Nutcracker with a 
- cast of young local dancers. Two matinees only\, Saturday and Sunday at 2 
- p.m. Tickets. Details: https://weekendscout.app/e/new-orleans/nutcracker-n
- ew-orleans-school-of-ballet/
-URL:https://weekendscout.app/e/new-orleans/nutcracker-new-orleans-school-of-ballet/
-END:VEVENT
-BEGIN:VEVENT
 UID:new-orleans-preservation-hall-concerts-fri-0@weekendscout.app
-DTSTAMP:20261214T090752Z
-DTSTART:20261211T230000Z
-DTEND:20261212T010000Z
+DTSTAMP:20261214T091258Z
+DTSTART:20261218T230000Z
+DTEND:20261219T010000Z
 SUMMARY:Preservation Hall Concerts
 LOCATION:Preservation Hall\, 726 St Peter St\, New Orleans\, LA 70116
 DESCRIPTION:Short traditional jazz sets in the intimate French Quarter hal
@@ -116,9 +64,9 @@ URL:https://weekendscout.app/e/new-orleans/preservation-hall-concerts/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-preservation-hall-concerts-fri-1@weekendscout.app
-DTSTAMP:20261214T090752Z
-DTSTART:20261212T001500Z
-DTEND:20261212T021500Z
+DTSTAMP:20261214T091258Z
+DTSTART:20261219T001500Z
+DTEND:20261219T021500Z
 SUMMARY:Preservation Hall Concerts
 LOCATION:Preservation Hall\, 726 St Peter St\, New Orleans\, LA 70116
 DESCRIPTION:Short traditional jazz sets in the intimate French Quarter hal
@@ -129,9 +77,9 @@ URL:https://weekendscout.app/e/new-orleans/preservation-hall-concerts/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-preservation-hall-concerts-fri-2@weekendscout.app
-DTSTAMP:20261214T090752Z
-DTSTART:20261212T013000Z
-DTEND:20261212T033000Z
+DTSTAMP:20261214T091258Z
+DTSTART:20261219T013000Z
+DTEND:20261219T033000Z
 SUMMARY:Preservation Hall Concerts
 LOCATION:Preservation Hall\, 726 St Peter St\, New Orleans\, LA 70116
 DESCRIPTION:Short traditional jazz sets in the intimate French Quarter hal
@@ -142,9 +90,9 @@ URL:https://weekendscout.app/e/new-orleans/preservation-hall-concerts/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-preservation-hall-concerts-fri-3@weekendscout.app
-DTSTAMP:20261214T090752Z
-DTSTART:20261212T024500Z
-DTEND:20261212T044500Z
+DTSTAMP:20261214T091258Z
+DTSTART:20261219T024500Z
+DTEND:20261219T044500Z
 SUMMARY:Preservation Hall Concerts
 LOCATION:Preservation Hall\, 726 St Peter St\, New Orleans\, LA 70116
 DESCRIPTION:Short traditional jazz sets in the intimate French Quarter hal
@@ -155,9 +103,9 @@ URL:https://weekendscout.app/e/new-orleans/preservation-hall-concerts/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-preservation-hall-concerts-sat-0@weekendscout.app
-DTSTAMP:20261214T090752Z
-DTSTART:20261212T230000Z
-DTEND:20261213T010000Z
+DTSTAMP:20261214T091258Z
+DTSTART:20261219T230000Z
+DTEND:20261220T010000Z
 SUMMARY:Preservation Hall Concerts
 LOCATION:Preservation Hall\, 726 St Peter St\, New Orleans\, LA 70116
 DESCRIPTION:Short traditional jazz sets in the intimate French Quarter hal
@@ -168,9 +116,9 @@ URL:https://weekendscout.app/e/new-orleans/preservation-hall-concerts/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-preservation-hall-concerts-sat-1@weekendscout.app
-DTSTAMP:20261214T090752Z
-DTSTART:20261213T001500Z
-DTEND:20261213T021500Z
+DTSTAMP:20261214T091258Z
+DTSTART:20261220T001500Z
+DTEND:20261220T021500Z
 SUMMARY:Preservation Hall Concerts
 LOCATION:Preservation Hall\, 726 St Peter St\, New Orleans\, LA 70116
 DESCRIPTION:Short traditional jazz sets in the intimate French Quarter hal
@@ -181,9 +129,9 @@ URL:https://weekendscout.app/e/new-orleans/preservation-hall-concerts/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-preservation-hall-concerts-sat-2@weekendscout.app
-DTSTAMP:20261214T090752Z
-DTSTART:20261213T013000Z
-DTEND:20261213T033000Z
+DTSTAMP:20261214T091258Z
+DTSTART:20261220T013000Z
+DTEND:20261220T033000Z
 SUMMARY:Preservation Hall Concerts
 LOCATION:Preservation Hall\, 726 St Peter St\, New Orleans\, LA 70116
 DESCRIPTION:Short traditional jazz sets in the intimate French Quarter hal
@@ -194,9 +142,9 @@ URL:https://weekendscout.app/e/new-orleans/preservation-hall-concerts/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-preservation-hall-concerts-sat-3@weekendscout.app
-DTSTAMP:20261214T090752Z
-DTSTART:20261213T024500Z
-DTEND:20261213T044500Z
+DTSTAMP:20261214T091258Z
+DTSTART:20261220T024500Z
+DTEND:20261220T044500Z
 SUMMARY:Preservation Hall Concerts
 LOCATION:Preservation Hall\, 726 St Peter St\, New Orleans\, LA 70116
 DESCRIPTION:Short traditional jazz sets in the intimate French Quarter hal
@@ -207,9 +155,9 @@ URL:https://weekendscout.app/e/new-orleans/preservation-hall-concerts/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-preservation-hall-concerts-sun-0@weekendscout.app
-DTSTAMP:20261214T090752Z
-DTSTART:20261213T230000Z
-DTEND:20261214T010000Z
+DTSTAMP:20261214T091258Z
+DTSTART:20261220T230000Z
+DTEND:20261221T010000Z
 SUMMARY:Preservation Hall Concerts
 LOCATION:Preservation Hall\, 726 St Peter St\, New Orleans\, LA 70116
 DESCRIPTION:Short traditional jazz sets in the intimate French Quarter hal
@@ -220,9 +168,9 @@ URL:https://weekendscout.app/e/new-orleans/preservation-hall-concerts/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-preservation-hall-concerts-sun-1@weekendscout.app
-DTSTAMP:20261214T090752Z
-DTSTART:20261214T001500Z
-DTEND:20261214T021500Z
+DTSTAMP:20261214T091258Z
+DTSTART:20261221T001500Z
+DTEND:20261221T021500Z
 SUMMARY:Preservation Hall Concerts
 LOCATION:Preservation Hall\, 726 St Peter St\, New Orleans\, LA 70116
 DESCRIPTION:Short traditional jazz sets in the intimate French Quarter hal
@@ -233,9 +181,9 @@ URL:https://weekendscout.app/e/new-orleans/preservation-hall-concerts/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-preservation-hall-concerts-sun-2@weekendscout.app
-DTSTAMP:20261214T090752Z
-DTSTART:20261214T013000Z
-DTEND:20261214T033000Z
+DTSTAMP:20261214T091258Z
+DTSTART:20261221T013000Z
+DTEND:20261221T033000Z
 SUMMARY:Preservation Hall Concerts
 LOCATION:Preservation Hall\, 726 St Peter St\, New Orleans\, LA 70116
 DESCRIPTION:Short traditional jazz sets in the intimate French Quarter hal
@@ -246,9 +194,9 @@ URL:https://weekendscout.app/e/new-orleans/preservation-hall-concerts/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-preservation-hall-concerts-sun-3@weekendscout.app
-DTSTAMP:20261214T090752Z
-DTSTART:20261214T024500Z
-DTEND:20261214T044500Z
+DTSTAMP:20261214T091258Z
+DTSTART:20261221T024500Z
+DTEND:20261221T044500Z
 SUMMARY:Preservation Hall Concerts
 LOCATION:Preservation Hall\, 726 St Peter St\, New Orleans\, LA 70116
 DESCRIPTION:Short traditional jazz sets in the intimate French Quarter hal
@@ -259,103 +207,86 @@ URL:https://weekendscout.app/e/new-orleans/preservation-hall-concerts/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-preservation-hall-creole-christmas-sat-0@weekendscout.app
-DTSTAMP:20261214T090752Z
-DTSTART:20261212T203000Z
-DTEND:20261212T223000Z
+DTSTAMP:20261214T091258Z
+DTSTART:20261219T203000Z
+DTEND:20261219T223000Z
 SUMMARY:Creole Christmas: Leroy Jones and The Preservation Jazz Masters
 LOCATION:Preservation Hall\, 726 St Peter St\, New Orleans\, LA 70116
 DESCRIPTION:Trumpeter Leroy Jones leads holiday-season afternoon sets at P
- reservation Hall\, with two shows each on Saturday and Sunday. Tickets. De
- tails: https://weekendscout.app/e/new-orleans/preservation-hall-creole-chr
- istmas/
+ reservation Hall\, with two shows on Saturday. Tickets. Details: https://w
+ eekendscout.app/e/new-orleans/preservation-hall-creole-christmas/
 URL:https://weekendscout.app/e/new-orleans/preservation-hall-creole-christmas/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-preservation-hall-creole-christmas-sat-1@weekendscout.app
-DTSTAMP:20261214T090752Z
-DTSTART:20261212T214500Z
-DTEND:20261212T234500Z
+DTSTAMP:20261214T091258Z
+DTSTART:20261219T214500Z
+DTEND:20261219T234500Z
 SUMMARY:Creole Christmas: Leroy Jones and The Preservation Jazz Masters
 LOCATION:Preservation Hall\, 726 St Peter St\, New Orleans\, LA 70116
 DESCRIPTION:Trumpeter Leroy Jones leads holiday-season afternoon sets at P
- reservation Hall\, with two shows each on Saturday and Sunday. Tickets. De
- tails: https://weekendscout.app/e/new-orleans/preservation-hall-creole-chr
- istmas/
+ reservation Hall\, with two shows on Saturday. Tickets. Details: https://w
+ eekendscout.app/e/new-orleans/preservation-hall-creole-christmas/
 URL:https://weekendscout.app/e/new-orleans/preservation-hall-creole-christmas/
 END:VEVENT
 BEGIN:VEVENT
-UID:new-orleans-preservation-hall-creole-christmas-sun-0@weekendscout.app
-DTSTAMP:20261214T090752Z
-DTSTART:20261213T203000Z
-DTEND:20261213T223000Z
-SUMMARY:Creole Christmas: Leroy Jones and The Preservation Jazz Masters
-LOCATION:Preservation Hall\, 726 St Peter St\, New Orleans\, LA 70116
-DESCRIPTION:Trumpeter Leroy Jones leads holiday-season afternoon sets at P
- reservation Hall\, with two shows each on Saturday and Sunday. Tickets. De
- tails: https://weekendscout.app/e/new-orleans/preservation-hall-creole-chr
- istmas/
-URL:https://weekendscout.app/e/new-orleans/preservation-hall-creole-christmas/
-END:VEVENT
-BEGIN:VEVENT
-UID:new-orleans-preservation-hall-creole-christmas-sun-1@weekendscout.app
-DTSTAMP:20261214T090752Z
-DTSTART:20261213T214500Z
-DTEND:20261213T234500Z
-SUMMARY:Creole Christmas: Leroy Jones and The Preservation Jazz Masters
-LOCATION:Preservation Hall\, 726 St Peter St\, New Orleans\, LA 70116
-DESCRIPTION:Trumpeter Leroy Jones leads holiday-season afternoon sets at P
- reservation Hall\, with two shows each on Saturday and Sunday. Tickets. De
- tails: https://weekendscout.app/e/new-orleans/preservation-hall-creole-chr
- istmas/
-URL:https://weekendscout.app/e/new-orleans/preservation-hall-creole-christmas/
-END:VEVENT
-BEGIN:VEVENT
-UID:new-orleans-buena-vista-social-club-saenger-fri-0@weekendscout.app
-DTSTAMP:20261214T090752Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
+UID:new-orleans-grinch-musical-saenger-fri-0@weekendscout.app
+DTSTAMP:20261214T091258Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
 TRANSP:TRANSPARENT
-SUMMARY:Buena Vista Social Club
+SUMMARY:Dr. Seuss' How The Grinch Stole Christmas! The Musical
 LOCATION:Saenger Theatre\, 1111 Canal St\, New Orleans\, LA 70112
-DESCRIPTION:The Broadway musical about the Cuban musicians behind the famo
- us album closes its Saenger run on Sunday. It runs 2 hours 10 minutes with
-  an intermission and is recommended for ages 4 and up. Tickets. Details: h
- ttps://weekendscout.app/e/new-orleans/buena-vista-social-club-saenger/
-URL:https://weekendscout.app/e/new-orleans/buena-vista-social-club-saenger/
+DESCRIPTION:The touring stage version of the Dr. Seuss holiday story plays
+  the Saenger all weekend\, narrated by Max the dog. Saturday has 3 p.m. an
+ d 7:30 p.m. shows and Sunday a 1 p.m. matinee. Tickets. Details: https://w
+ eekendscout.app/e/new-orleans/grinch-musical-saenger/
+URL:https://weekendscout.app/e/new-orleans/grinch-musical-saenger/
 END:VEVENT
 BEGIN:VEVENT
-UID:new-orleans-buena-vista-social-club-saenger-sat-0@weekendscout.app
-DTSTAMP:20261214T090752Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-TRANSP:TRANSPARENT
-SUMMARY:Buena Vista Social Club
+UID:new-orleans-grinch-musical-saenger-sat-0@weekendscout.app
+DTSTAMP:20261214T091258Z
+DTSTART:20261219T210000Z
+DTEND:20261219T230000Z
+SUMMARY:Dr. Seuss' How The Grinch Stole Christmas! The Musical
 LOCATION:Saenger Theatre\, 1111 Canal St\, New Orleans\, LA 70112
-DESCRIPTION:The Broadway musical about the Cuban musicians behind the famo
- us album closes its Saenger run on Sunday. It runs 2 hours 10 minutes with
-  an intermission and is recommended for ages 4 and up. Tickets. Details: h
- ttps://weekendscout.app/e/new-orleans/buena-vista-social-club-saenger/
-URL:https://weekendscout.app/e/new-orleans/buena-vista-social-club-saenger/
+DESCRIPTION:The touring stage version of the Dr. Seuss holiday story plays
+  the Saenger all weekend\, narrated by Max the dog. Saturday has 3 p.m. an
+ d 7:30 p.m. shows and Sunday a 1 p.m. matinee. Tickets. Details: https://w
+ eekendscout.app/e/new-orleans/grinch-musical-saenger/
+URL:https://weekendscout.app/e/new-orleans/grinch-musical-saenger/
 END:VEVENT
 BEGIN:VEVENT
-UID:new-orleans-buena-vista-social-club-saenger-sun-0@weekendscout.app
-DTSTAMP:20261214T090752Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-TRANSP:TRANSPARENT
-SUMMARY:Buena Vista Social Club
+UID:new-orleans-grinch-musical-saenger-sat-1@weekendscout.app
+DTSTAMP:20261214T091258Z
+DTSTART:20261220T013000Z
+DTEND:20261220T033000Z
+SUMMARY:Dr. Seuss' How The Grinch Stole Christmas! The Musical
 LOCATION:Saenger Theatre\, 1111 Canal St\, New Orleans\, LA 70112
-DESCRIPTION:The Broadway musical about the Cuban musicians behind the famo
- us album closes its Saenger run on Sunday. It runs 2 hours 10 minutes with
-  an intermission and is recommended for ages 4 and up. Tickets. Details: h
- ttps://weekendscout.app/e/new-orleans/buena-vista-social-club-saenger/
-URL:https://weekendscout.app/e/new-orleans/buena-vista-social-club-saenger/
+DESCRIPTION:The touring stage version of the Dr. Seuss holiday story plays
+  the Saenger all weekend\, narrated by Max the dog. Saturday has 3 p.m. an
+ d 7:30 p.m. shows and Sunday a 1 p.m. matinee. Tickets. Details: https://w
+ eekendscout.app/e/new-orleans/grinch-musical-saenger/
+URL:https://weekendscout.app/e/new-orleans/grinch-musical-saenger/
+END:VEVENT
+BEGIN:VEVENT
+UID:new-orleans-grinch-musical-saenger-sun-0@weekendscout.app
+DTSTAMP:20261214T091258Z
+DTSTART:20261220T190000Z
+DTEND:20261220T210000Z
+SUMMARY:Dr. Seuss' How The Grinch Stole Christmas! The Musical
+LOCATION:Saenger Theatre\, 1111 Canal St\, New Orleans\, LA 70112
+DESCRIPTION:The touring stage version of the Dr. Seuss holiday story plays
+  the Saenger all weekend\, narrated by Max the dog. Saturday has 3 p.m. an
+ d 7:30 p.m. shows and Sunday a 1 p.m. matinee. Tickets. Details: https://w
+ eekendscout.app/e/new-orleans/grinch-musical-saenger/
+URL:https://weekendscout.app/e/new-orleans/grinch-musical-saenger/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-second-line-in-the-sky-fri-0@weekendscout.app
-DTSTAMP:20261214T090752Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
+DTSTAMP:20261214T091258Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
 TRANSP:TRANSPARENT
 SUMMARY:Second Line in the Sky
 LOCATION:Bourbon Street\, Bourbon St\, New Orleans\, LA
@@ -367,9 +298,9 @@ URL:https://weekendscout.app/e/new-orleans/second-line-in-the-sky/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-second-line-in-the-sky-sat-0@weekendscout.app
-DTSTAMP:20261214T090752Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
+DTSTAMP:20261214T091258Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
 TRANSP:TRANSPARENT
 SUMMARY:Second Line in the Sky
 LOCATION:Bourbon Street\, Bourbon St\, New Orleans\, LA
@@ -381,9 +312,9 @@ URL:https://weekendscout.app/e/new-orleans/second-line-in-the-sky/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-second-line-in-the-sky-sun-0@weekendscout.app
-DTSTAMP:20261214T090752Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTAMP:20261214T091258Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
 TRANSP:TRANSPARENT
 SUMMARY:Second Line in the Sky
 LOCATION:Bourbon Street\, Bourbon St\, New Orleans\, LA
@@ -394,10 +325,39 @@ DESCRIPTION:A holiday light display inspired by second line traditions\, s
 URL:https://weekendscout.app/e/new-orleans/second-line-in-the-sky/
 END:VEVENT
 BEGIN:VEVENT
+UID:new-orleans-caroling-in-jackson-square-sun-0@weekendscout.app
+DTSTAMP:20261214T091258Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
+SUMMARY:Caroling in Jackson Square
+LOCATION:Jackson Square\, Jackson Square\, New Orleans\, LA 70116
+DESCRIPTION:A long-running New Orleans tradition where thousands gather in
+  Jackson Square to sing Christmas carols by candlelight in front of St. Lo
+ uis Cathedral. Free. Details: https://weekendscout.app/e/new-orleans/carol
+ ing-in-jackson-square/
+URL:https://weekendscout.app/e/new-orleans/caroling-in-jackson-square/
+END:VEVENT
+BEGIN:VEVENT
+UID:new-orleans-st-louis-cathedral-christmas-concert-sun-0@weekendscout.app
+DTSTAMP:20261214T091258Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
+SUMMARY:St. Louis Cathedral Annual Christmas Concert
+LOCATION:St. Louis Cathedral\, 615 Pere Antoine Alley\, New Orleans\, LA 7
+ 0116
+DESCRIPTION:The French Quarter cathedral hosts its annual Christmas concer
+ t on Sunday\, part of the Quarter's holiday season events. Check details. 
+ Details: https://weekendscout.app/e/new-orleans/st-louis-cathedral-christm
+ as-concert/
+URL:https://weekendscout.app/e/new-orleans/st-louis-cathedral-christmas-concert/
+END:VEVENT
+BEGIN:VEVENT
 UID:new-orleans-reveillon-dinners-fri-0@weekendscout.app
-DTSTAMP:20261214T090752Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
+DTSTAMP:20261214T091258Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
 TRANSP:TRANSPARENT
 SUMMARY:Réveillon Dinners
 LOCATION:Restaurants citywide\, Citywide\, New Orleans\, LA
@@ -409,9 +369,9 @@ URL:https://weekendscout.app/e/new-orleans/reveillon-dinners/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-reveillon-dinners-sat-0@weekendscout.app
-DTSTAMP:20261214T090752Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
+DTSTAMP:20261214T091258Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
 TRANSP:TRANSPARENT
 SUMMARY:Réveillon Dinners
 LOCATION:Restaurants citywide\, Citywide\, New Orleans\, LA
@@ -423,9 +383,9 @@ URL:https://weekendscout.app/e/new-orleans/reveillon-dinners/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-reveillon-dinners-sun-0@weekendscout.app
-DTSTAMP:20261214T090752Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTAMP:20261214T091258Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
 TRANSP:TRANSPARENT
 SUMMARY:Réveillon Dinners
 LOCATION:Restaurants citywide\, Citywide\, New Orleans\, LA
