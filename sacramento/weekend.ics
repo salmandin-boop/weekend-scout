@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:sacramento-theatre-of-lights-fri-0@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261219T023000Z
 DTEND:20261219T043000Z
 SUMMARY:Theatre of Lights
@@ -24,7 +24,7 @@ URL:https://weekendscout.app/e/sacramento/theatre-of-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:sacramento-theatre-of-lights-fri-1@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261219T033000Z
 DTEND:20261219T053000Z
 SUMMARY:Theatre of Lights
@@ -39,7 +39,7 @@ URL:https://weekendscout.app/e/sacramento/theatre-of-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:sacramento-theatre-of-lights-sat-0@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261220T023000Z
 DTEND:20261220T043000Z
 SUMMARY:Theatre of Lights
@@ -54,7 +54,7 @@ URL:https://weekendscout.app/e/sacramento/theatre-of-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:sacramento-theatre-of-lights-sat-1@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261220T033000Z
 DTEND:20261220T053000Z
 SUMMARY:Theatre of Lights
@@ -69,7 +69,7 @@ URL:https://weekendscout.app/e/sacramento/theatre-of-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:sacramento-theatre-of-lights-sun-0@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261221T023000Z
 DTEND:20261221T043000Z
 SUMMARY:Theatre of Lights
@@ -84,7 +84,7 @@ URL:https://weekendscout.app/e/sacramento/theatre-of-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:sacramento-holidays-on-k-sat-0@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261219T200000Z
 DTEND:20261220T003000Z
 SUMMARY:Holidays on K Street
@@ -97,7 +97,7 @@ URL:https://weekendscout.app/e/sacramento/holidays-on-k/
 END:VEVENT
 BEGIN:VEVENT
 UID:sacramento-holidays-on-k-sun-0@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261220T200000Z
 DTEND:20261221T003000Z
 SUMMARY:Holidays on K Street
@@ -110,7 +110,7 @@ URL:https://weekendscout.app/e/sacramento/holidays-on-k/
 END:VEVENT
 BEGIN:VEVENT
 UID:sacramento-holiday-cheer-sacramento-history-museum-sat-0@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261219T230000Z
 DTEND:20261220T020000Z
 SUMMARY:Holiday Cheer at the Sacramento History Museum
@@ -122,7 +122,7 @@ URL:https://weekendscout.app/e/sacramento/holiday-cheer-sacramento-history-museu
 END:VEVENT
 BEGIN:VEVENT
 UID:sacramento-polar-express-train-ride-fri-0@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261218T233000Z
 DTEND:20261219T013000Z
 SUMMARY:THE POLAR EXPRESS Train Ride
@@ -136,7 +136,7 @@ URL:https://weekendscout.app/e/sacramento/polar-express-train-ride/
 END:VEVENT
 BEGIN:VEVENT
 UID:sacramento-polar-express-train-ride-fri-1@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261219T010000Z
 DTEND:20261219T030000Z
 SUMMARY:THE POLAR EXPRESS Train Ride
@@ -150,7 +150,7 @@ URL:https://weekendscout.app/e/sacramento/polar-express-train-ride/
 END:VEVENT
 BEGIN:VEVENT
 UID:sacramento-polar-express-train-ride-fri-2@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261219T023000Z
 DTEND:20261219T043000Z
 SUMMARY:THE POLAR EXPRESS Train Ride
@@ -164,7 +164,7 @@ URL:https://weekendscout.app/e/sacramento/polar-express-train-ride/
 END:VEVENT
 BEGIN:VEVENT
 UID:sacramento-polar-express-train-ride-fri-3@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261219T040000Z
 DTEND:20261219T060000Z
 SUMMARY:THE POLAR EXPRESS Train Ride
@@ -178,7 +178,7 @@ URL:https://weekendscout.app/e/sacramento/polar-express-train-ride/
 END:VEVENT
 BEGIN:VEVENT
 UID:sacramento-polar-express-train-ride-sat-0@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261219T233000Z
 DTEND:20261220T013000Z
 SUMMARY:THE POLAR EXPRESS Train Ride
@@ -192,7 +192,7 @@ URL:https://weekendscout.app/e/sacramento/polar-express-train-ride/
 END:VEVENT
 BEGIN:VEVENT
 UID:sacramento-polar-express-train-ride-sat-1@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261220T010000Z
 DTEND:20261220T030000Z
 SUMMARY:THE POLAR EXPRESS Train Ride
@@ -206,7 +206,7 @@ URL:https://weekendscout.app/e/sacramento/polar-express-train-ride/
 END:VEVENT
 BEGIN:VEVENT
 UID:sacramento-polar-express-train-ride-sat-2@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261220T023000Z
 DTEND:20261220T043000Z
 SUMMARY:THE POLAR EXPRESS Train Ride
@@ -220,7 +220,7 @@ URL:https://weekendscout.app/e/sacramento/polar-express-train-ride/
 END:VEVENT
 BEGIN:VEVENT
 UID:sacramento-polar-express-train-ride-sat-3@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261220T040000Z
 DTEND:20261220T060000Z
 SUMMARY:THE POLAR EXPRESS Train Ride
@@ -234,7 +234,7 @@ URL:https://weekendscout.app/e/sacramento/polar-express-train-ride/
 END:VEVENT
 BEGIN:VEVENT
 UID:sacramento-polar-express-train-ride-sun-0@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261220T233000Z
 DTEND:20261221T013000Z
 SUMMARY:THE POLAR EXPRESS Train Ride
@@ -248,7 +248,7 @@ URL:https://weekendscout.app/e/sacramento/polar-express-train-ride/
 END:VEVENT
 BEGIN:VEVENT
 UID:sacramento-polar-express-train-ride-sun-1@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261221T010000Z
 DTEND:20261221T030000Z
 SUMMARY:THE POLAR EXPRESS Train Ride
@@ -262,7 +262,7 @@ URL:https://weekendscout.app/e/sacramento/polar-express-train-ride/
 END:VEVENT
 BEGIN:VEVENT
 UID:sacramento-polar-express-train-ride-sun-2@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261221T023000Z
 DTEND:20261221T043000Z
 SUMMARY:THE POLAR EXPRESS Train Ride
@@ -276,7 +276,7 @@ URL:https://weekendscout.app/e/sacramento/polar-express-train-ride/
 END:VEVENT
 BEGIN:VEVENT
 UID:sacramento-polar-express-train-ride-sun-3@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261221T040000Z
 DTEND:20261221T060000Z
 SUMMARY:THE POLAR EXPRESS Train Ride
@@ -290,7 +290,7 @@ URL:https://weekendscout.app/e/sacramento/polar-express-train-ride/
 END:VEVENT
 BEGIN:VEVENT
 UID:sacramento-sacramento-ballet-nutcracker-fri-0@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261219T030000Z
 DTEND:20261219T050000Z
 SUMMARY:Sacramento Ballet: Nutcracker
@@ -305,7 +305,7 @@ URL:https://weekendscout.app/e/sacramento/sacramento-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:sacramento-sacramento-ballet-nutcracker-sat-0@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261219T220000Z
 DTEND:20261220T000000Z
 SUMMARY:Sacramento Ballet: Nutcracker
@@ -320,7 +320,7 @@ URL:https://weekendscout.app/e/sacramento/sacramento-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:sacramento-sacramento-ballet-nutcracker-sat-1@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261220T030000Z
 DTEND:20261220T050000Z
 SUMMARY:Sacramento Ballet: Nutcracker
@@ -335,7 +335,7 @@ URL:https://weekendscout.app/e/sacramento/sacramento-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:sacramento-sacramento-ballet-nutcracker-sun-0@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261220T220000Z
 DTEND:20261221T000000Z
 SUMMARY:Sacramento Ballet: Nutcracker
@@ -350,7 +350,7 @@ URL:https://weekendscout.app/e/sacramento/sacramento-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:sacramento-a-christmas-carol-broadway-sacramento-fri-0@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261219T033000Z
 DTEND:20261219T053000Z
 SUMMARY:A Christmas Carol
@@ -363,7 +363,7 @@ URL:https://weekendscout.app/e/sacramento/a-christmas-carol-broadway-sacramento/
 END:VEVENT
 BEGIN:VEVENT
 UID:sacramento-a-christmas-carol-broadway-sacramento-sat-0@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261219T213000Z
 DTEND:20261219T233000Z
 SUMMARY:A Christmas Carol
@@ -376,7 +376,7 @@ URL:https://weekendscout.app/e/sacramento/a-christmas-carol-broadway-sacramento/
 END:VEVENT
 BEGIN:VEVENT
 UID:sacramento-a-christmas-carol-broadway-sacramento-sat-1@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261220T033000Z
 DTEND:20261220T053000Z
 SUMMARY:A Christmas Carol
@@ -389,7 +389,7 @@ URL:https://weekendscout.app/e/sacramento/a-christmas-carol-broadway-sacramento/
 END:VEVENT
 BEGIN:VEVENT
 UID:sacramento-a-christmas-carol-broadway-sacramento-sun-0@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261220T213000Z
 DTEND:20261220T233000Z
 SUMMARY:A Christmas Carol
@@ -402,7 +402,7 @@ URL:https://weekendscout.app/e/sacramento/a-christmas-carol-broadway-sacramento/
 END:VEVENT
 BEGIN:VEVENT
 UID:sacramento-downtown-sacramento-ice-rink-fri-0@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261218T180000Z
 DTEND:20261219T060000Z
 SUMMARY:Downtown Sacramento Ice Rink
@@ -417,7 +417,7 @@ URL:https://weekendscout.app/e/sacramento/downtown-sacramento-ice-rink/
 END:VEVENT
 BEGIN:VEVENT
 UID:sacramento-downtown-sacramento-ice-rink-sat-0@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261219T180000Z
 DTEND:20261220T060000Z
 SUMMARY:Downtown Sacramento Ice Rink
@@ -432,7 +432,7 @@ URL:https://weekendscout.app/e/sacramento/downtown-sacramento-ice-rink/
 END:VEVENT
 BEGIN:VEVENT
 UID:sacramento-downtown-sacramento-ice-rink-sun-0@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261220T180000Z
 DTEND:20261221T060000Z
 SUMMARY:Downtown Sacramento Ice Rink
@@ -447,7 +447,7 @@ URL:https://weekendscout.app/e/sacramento/downtown-sacramento-ice-rink/
 END:VEVENT
 BEGIN:VEVENT
 UID:sacramento-christmas-with-cece-winans-fri-0@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261219T030000Z
 DTEND:20261219T050000Z
 SUMMARY:Christmas with CeCe Winans
@@ -461,7 +461,7 @@ URL:https://weekendscout.app/e/sacramento/christmas-with-cece-winans/
 END:VEVENT
 BEGIN:VEVENT
 UID:sacramento-candlelight-christmas-carols-guild-theater-sat-0@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261220T010000Z
 DTEND:20261220T030000Z
 SUMMARY:Candlelight: Christmas Carols on Strings
@@ -474,7 +474,7 @@ URL:https://weekendscout.app/e/sacramento/candlelight-christmas-carols-guild-the
 END:VEVENT
 BEGIN:VEVENT
 UID:sacramento-candlelight-christmas-carols-guild-theater-sat-1@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261220T030000Z
 DTEND:20261220T050000Z
 SUMMARY:Candlelight: Christmas Carols on Strings
@@ -487,7 +487,7 @@ URL:https://weekendscout.app/e/sacramento/candlelight-christmas-carols-guild-the
 END:VEVENT
 BEGIN:VEVENT
 UID:sacramento-justin-rivera-laughs-unlimited-fri-0@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261219T053000Z
 DTEND:20261219T073000Z
 SUMMARY:Justin Rivera
@@ -501,7 +501,7 @@ URL:https://weekendscout.app/e/sacramento/justin-rivera-laughs-unlimited/
 END:VEVENT
 BEGIN:VEVENT
 UID:sacramento-justin-rivera-laughs-unlimited-sat-0@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261220T030000Z
 DTEND:20261220T050000Z
 SUMMARY:Justin Rivera
@@ -515,7 +515,7 @@ URL:https://weekendscout.app/e/sacramento/justin-rivera-laughs-unlimited/
 END:VEVENT
 BEGIN:VEVENT
 UID:sacramento-justin-rivera-laughs-unlimited-sat-1@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261220T053000Z
 DTEND:20261220T073000Z
 SUMMARY:Justin Rivera
@@ -529,7 +529,7 @@ URL:https://weekendscout.app/e/sacramento/justin-rivera-laughs-unlimited/
 END:VEVENT
 BEGIN:VEVENT
 UID:sacramento-justin-rivera-all-ages-comedy-magic-fri-0@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261219T030000Z
 DTEND:20261219T050000Z
 SUMMARY:ALL AGES Comedy & Magic with Justin Rivera
@@ -543,7 +543,7 @@ URL:https://weekendscout.app/e/sacramento/justin-rivera-all-ages-comedy-magic/
 END:VEVENT
 BEGIN:VEVENT
 UID:sacramento-justin-rivera-all-ages-comedy-magic-sat-0@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261219T220000Z
 DTEND:20261220T000000Z
 SUMMARY:ALL AGES Comedy & Magic with Justin Rivera
@@ -557,7 +557,7 @@ URL:https://weekendscout.app/e/sacramento/justin-rivera-all-ages-comedy-magic/
 END:VEVENT
 BEGIN:VEVENT
 UID:sacramento-justin-rivera-all-ages-comedy-magic-sat-1@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261220T000000Z
 DTEND:20261220T020000Z
 SUMMARY:ALL AGES Comedy & Magic with Justin Rivera
@@ -571,7 +571,7 @@ URL:https://weekendscout.app/e/sacramento/justin-rivera-all-ages-comedy-magic/
 END:VEVENT
 BEGIN:VEVENT
 UID:sacramento-justin-rivera-all-ages-comedy-magic-sun-0@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261220T210000Z
 DTEND:20261220T230000Z
 SUMMARY:ALL AGES Comedy & Magic with Justin Rivera
@@ -585,7 +585,7 @@ URL:https://weekendscout.app/e/sacramento/justin-rivera-all-ages-comedy-magic/
 END:VEVENT
 BEGIN:VEVENT
 UID:sacramento-justin-rivera-all-ages-comedy-magic-sun-1@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261220T230000Z
 DTEND:20261221T010000Z
 SUMMARY:ALL AGES Comedy & Magic with Justin Rivera
@@ -599,7 +599,7 @@ URL:https://weekendscout.app/e/sacramento/justin-rivera-all-ages-comedy-magic/
 END:VEVENT
 BEGIN:VEVENT
 UID:sacramento-sacramento-central-farmers-market-sun-0@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261220T160000Z
 DTEND:20261220T200000Z
 SUMMARY:Sacramento Central Farmers Market

@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:kansas-city-kc-ballet-nutcracker-fri-0@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261219T013000Z
 DTEND:20261219T033000Z
 SUMMARY:The Nutcracker
@@ -23,7 +23,7 @@ URL:https://weekendscout.app/e/kansas-city/kc-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:kansas-city-kc-ballet-nutcracker-sat-0@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261219T200000Z
 DTEND:20261219T220000Z
 SUMMARY:The Nutcracker
@@ -37,7 +37,7 @@ URL:https://weekendscout.app/e/kansas-city/kc-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:kansas-city-kc-ballet-nutcracker-sat-1@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261220T013000Z
 DTEND:20261220T033000Z
 SUMMARY:The Nutcracker
@@ -51,7 +51,7 @@ URL:https://weekendscout.app/e/kansas-city/kc-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:kansas-city-kc-ballet-nutcracker-sun-0@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261220T190000Z
 DTEND:20261220T210000Z
 SUMMARY:The Nutcracker
@@ -65,7 +65,7 @@ URL:https://weekendscout.app/e/kansas-city/kc-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:kansas-city-kc-ballet-nutcracker-sun-1@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261220T233000Z
 DTEND:20261221T013000Z
 SUMMARY:The Nutcracker
@@ -79,7 +79,7 @@ URL:https://weekendscout.app/e/kansas-city/kc-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:kansas-city-kc-symphony-christmas-festival-fri-0@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261219T010000Z
 DTEND:20261219T030000Z
 SUMMARY:Christmas Festival
@@ -93,7 +93,7 @@ URL:https://weekendscout.app/e/kansas-city/kc-symphony-christmas-festival/
 END:VEVENT
 BEGIN:VEVENT
 UID:kansas-city-kc-symphony-christmas-festival-sat-0@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261219T190000Z
 DTEND:20261219T210000Z
 SUMMARY:Christmas Festival
@@ -107,7 +107,7 @@ URL:https://weekendscout.app/e/kansas-city/kc-symphony-christmas-festival/
 END:VEVENT
 BEGIN:VEVENT
 UID:kansas-city-kc-symphony-christmas-festival-sat-1@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261220T010000Z
 DTEND:20261220T030000Z
 SUMMARY:Christmas Festival
@@ -121,7 +121,7 @@ URL:https://weekendscout.app/e/kansas-city/kc-symphony-christmas-festival/
 END:VEVENT
 BEGIN:VEVENT
 UID:kansas-city-kc-symphony-christmas-festival-sun-0@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261220T200000Z
 DTEND:20261220T220000Z
 SUMMARY:Christmas Festival
@@ -135,7 +135,7 @@ URL:https://weekendscout.app/e/kansas-city/kc-symphony-christmas-festival/
 END:VEVENT
 BEGIN:VEVENT
 UID:kansas-city-kc-symphony-christmas-festival-sun-1@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261221T010000Z
 DTEND:20261221T030000Z
 SUMMARY:Christmas Festival
@@ -149,7 +149,7 @@ URL:https://weekendscout.app/e/kansas-city/kc-symphony-christmas-festival/
 END:VEVENT
 BEGIN:VEVENT
 UID:kansas-city-kc-rep-a-christmas-carol-fri-0@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261219T020000Z
 DTEND:20261219T040000Z
 SUMMARY:A Christmas Carol
@@ -162,7 +162,7 @@ URL:https://weekendscout.app/e/kansas-city/kc-rep-a-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:kansas-city-kc-rep-a-christmas-carol-sat-0@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261219T200000Z
 DTEND:20261219T220000Z
 SUMMARY:A Christmas Carol
@@ -175,7 +175,7 @@ URL:https://weekendscout.app/e/kansas-city/kc-rep-a-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:kansas-city-kc-rep-a-christmas-carol-sat-1@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261220T020000Z
 DTEND:20261220T040000Z
 SUMMARY:A Christmas Carol
@@ -188,7 +188,7 @@ URL:https://weekendscout.app/e/kansas-city/kc-rep-a-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:kansas-city-kc-rep-a-christmas-carol-sun-0@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261220T190000Z
 DTEND:20261220T210000Z
 SUMMARY:A Christmas Carol
@@ -201,7 +201,7 @@ URL:https://weekendscout.app/e/kansas-city/kc-rep-a-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:kansas-city-kc-rep-a-christmas-carol-sun-1@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261221T000000Z
 DTEND:20261221T020000Z
 SUMMARY:A Christmas Carol
@@ -214,7 +214,7 @@ URL:https://weekendscout.app/e/kansas-city/kc-rep-a-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:kansas-city-tinsel-tinis-union-station-fri-0@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261219T023000Z
 DTEND:20261219T053000Z
 SUMMARY:Tinsel & 'Tinis
@@ -228,7 +228,7 @@ URL:https://weekendscout.app/e/kansas-city/tinsel-tinis-union-station/
 END:VEVENT
 BEGIN:VEVENT
 UID:kansas-city-tinsel-tinis-union-station-sat-0@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261220T023000Z
 DTEND:20261220T053000Z
 SUMMARY:Tinsel & 'Tinis
@@ -242,7 +242,7 @@ URL:https://weekendscout.app/e/kansas-city/tinsel-tinis-union-station/
 END:VEVENT
 BEGIN:VEVENT
 UID:kansas-city-for-king-and-country-t-mobile-center-sat-0@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261220T010000Z
 DTEND:20261220T030000Z
 SUMMARY:For King & Country
@@ -254,7 +254,7 @@ URL:https://weekendscout.app/e/kansas-city/for-king-and-country-t-mobile-center/
 END:VEVENT
 BEGIN:VEVENT
 UID:kansas-city-basketball-hall-of-fame-classic-fri-0@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261219T000000Z
 DTEND:20261219T020000Z
 SUMMARY:Basketball Hall of Fame Classic
@@ -267,7 +267,7 @@ URL:https://weekendscout.app/e/kansas-city/basketball-hall-of-fame-classic/
 END:VEVENT
 BEGIN:VEVENT
 UID:kansas-city-kc-mavericks-idaho-steelheads-fri-0@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261219T010500Z
 DTEND:20261219T030500Z
 SUMMARY:KC Mavericks vs. Idaho Steelheads
@@ -281,7 +281,7 @@ URL:https://weekendscout.app/e/kansas-city/kc-mavericks-idaho-steelheads/
 END:VEVENT
 BEGIN:VEVENT
 UID:kansas-city-kc-mavericks-idaho-steelheads-sat-0@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261220T000500Z
 DTEND:20261220T020500Z
 SUMMARY:KC Mavericks vs. Idaho Steelheads
@@ -295,7 +295,7 @@ URL:https://weekendscout.app/e/kansas-city/kc-mavericks-idaho-steelheads/
 END:VEVENT
 BEGIN:VEVENT
 UID:kansas-city-light-up-the-pitch-fri-0@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261218T220000Z
 DTEND:20261219T040000Z
 SUMMARY:Light Up The Pitch
@@ -308,7 +308,7 @@ URL:https://weekendscout.app/e/kansas-city/light-up-the-pitch/
 END:VEVENT
 BEGIN:VEVENT
 UID:kansas-city-light-up-the-pitch-sat-0@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261219T220000Z
 DTEND:20261220T040000Z
 SUMMARY:Light Up The Pitch
@@ -321,7 +321,7 @@ URL:https://weekendscout.app/e/kansas-city/light-up-the-pitch/
 END:VEVENT
 BEGIN:VEVENT
 UID:kansas-city-light-up-the-pitch-sun-0@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261220T220000Z
 DTEND:20261221T040000Z
 SUMMARY:Light Up The Pitch
@@ -334,7 +334,7 @@ URL:https://weekendscout.app/e/kansas-city/light-up-the-pitch/
 END:VEVENT
 BEGIN:VEVENT
 UID:kansas-city-hallmark-christmas-experience-fri-0@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 TRANSP:TRANSPARENT
@@ -349,7 +349,7 @@ URL:https://weekendscout.app/e/kansas-city/hallmark-christmas-experience/
 END:VEVENT
 BEGIN:VEVENT
 UID:kansas-city-hallmark-christmas-experience-sat-0@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 TRANSP:TRANSPARENT
@@ -364,7 +364,7 @@ URL:https://weekendscout.app/e/kansas-city/hallmark-christmas-experience/
 END:VEVENT
 BEGIN:VEVENT
 UID:kansas-city-hallmark-christmas-experience-sun-0@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 TRANSP:TRANSPARENT
@@ -379,7 +379,7 @@ URL:https://weekendscout.app/e/kansas-city/hallmark-christmas-experience/
 END:VEVENT
 BEGIN:VEVENT
 UID:kansas-city-santa-destination-north-pole-crown-center-fri-0@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261218T160000Z
 DTEND:20261219T020000Z
 SUMMARY:Santa Visits at Destination North Pole
@@ -392,7 +392,7 @@ URL:https://weekendscout.app/e/kansas-city/santa-destination-north-pole-crown-ce
 END:VEVENT
 BEGIN:VEVENT
 UID:kansas-city-santa-destination-north-pole-crown-center-sat-0@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261219T160000Z
 DTEND:20261220T020000Z
 SUMMARY:Santa Visits at Destination North Pole
@@ -405,7 +405,7 @@ URL:https://weekendscout.app/e/kansas-city/santa-destination-north-pole-crown-ce
 END:VEVENT
 BEGIN:VEVENT
 UID:kansas-city-santa-destination-north-pole-crown-center-sun-0@weekendscout.app
-DTSTAMP:20261214T101357Z
+DTSTAMP:20261214T102418Z
 DTSTART:20261220T180000Z
 DTEND:20261221T000000Z
 SUMMARY:Santa Visits at Destination North Pole

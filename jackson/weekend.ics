@@ -8,178 +8,150 @@ X-WR-CALDESC:Hand-checked weekend picks in Jackson, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:jackson-a-christmas-carol-new-stage-2026-12-11-fri-0@weekendscout.app
-DTSTAMP:20261214T101357Z
-DTSTART:20261212T010000Z
-DTEND:20261212T030000Z
+UID:jackson-mannheim-steamroller-christmas-2026-12-18-fri-0@weekendscout.app
+DTSTAMP:20261214T102418Z
+DTSTART:20261219T013000Z
+DTEND:20261219T033000Z
+SUMMARY:Broadway in Jackson: Mannheim Steamroller Christmas
+LOCATION:Thalia Mara Hall\, 255 E Pascagoula St\, Jackson\, MS 39201
+DESCRIPTION:Chip Davis's Mannheim Steamroller brings its long-running Chri
+ stmas concert to Thalia Mara Hall for one night as part of the Broadway in
+  Jackson series. Tickets. Details: https://weekendscout.app/e/jackson/mann
+ heim-steamroller-christmas-2026-12-18/
+URL:https://weekendscout.app/e/jackson/mannheim-steamroller-christmas-2026-12-18/
+END:VEVENT
+BEGIN:VEVENT
+UID:jackson-mustache-the-band-duling-hall-2026-12-18-fri-0@weekendscout.app
+DTSTAMP:20261214T102418Z
+DTSTART:20261219T020000Z
+DTEND:20261219T040000Z
+SUMMARY:Mustache The Band
+LOCATION:Duling Hall\, 622 Duling Ave\, Jackson\, MS 39216
+DESCRIPTION:Mustache The Band plays a Friday night show at Duling Hall in 
+ Fondren. Tickets. Details: https://weekendscout.app/e/jackson/mustache-the
+ -band-duling-hall-2026-12-18/
+URL:https://weekendscout.app/e/jackson/mustache-the-band-duling-hall-2026-12-18/
+END:VEVENT
+BEGIN:VEVENT
+UID:jackson-ole-miss-nc-state-76-southeast-classic-2026-12-19-sat-0@weekendscout.app
+DTSTAMP:20261214T102418Z
+DTSTART:20261220T000000Z
+DTEND:20261220T020000Z
+SUMMARY:76 Southeast Classic: Ole Miss vs. NC State
+LOCATION:Mississippi Coliseum\, 1207 Mississippi St\, Jackson\, MS 39202
+DESCRIPTION:Ole Miss men's basketball meets NC State in the first 76 South
+ east Classic\, televised on ESPNU. Everyone 18 months and older needs a ti
+ cket. Tickets. Details: https://weekendscout.app/e/jackson/ole-miss-nc-sta
+ te-76-southeast-classic-2026-12-19/
+URL:https://weekendscout.app/e/jackson/ole-miss-nc-state-76-southeast-classic-2026-12-19/
+END:VEVENT
+BEGIN:VEVENT
+UID:jackson-ballet-magnificat-a-christmas-dream-2026-12-19-sat-0@weekendscout.app
+DTSTAMP:20261214T102418Z
+DTSTART:20261219T200000Z
+DTEND:20261219T220000Z
+SUMMARY:Ballet Magnificat!: A Christmas Dream
+LOCATION:Jackson Preparatory School\, 3100 Lakeland Dr\, Flowood\, MS 3923
+ 2
+DESCRIPTION:Jackson's Christian ballet company presents its holiday show A
+  Christmas Dream in a single Saturday matinee at Jackson Prep. Tickets. De
+ tails: https://weekendscout.app/e/jackson/ballet-magnificat-a-christmas-dr
+ eam-2026-12-19/
+URL:https://weekendscout.app/e/jackson/ballet-magnificat-a-christmas-dream-2026-12-19/
+END:VEVENT
+BEGIN:VEVENT
+UID:jackson-a-christmas-carol-new-stage-2026-12-18-fri-0@weekendscout.app
+DTSTAMP:20261214T102418Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+TRANSP:TRANSPARENT
 SUMMARY:A Christmas Carol
 LOCATION:New Stage Theatre\, 1100 Carlisle St\, Jackson\, MS 39202
-DESCRIPTION:New Stage Theatre's holiday staging of Dickens\, adapted by Iv
- an Rider and directed by Xerron X. Mingo\, follows Scrooge from his ghostl
- y visits to a joyful Christmas morning. Tickets. Details: https://weekends
- cout.app/e/jackson/a-christmas-carol-new-stage-2026-12-11/
-URL:https://weekendscout.app/e/jackson/a-christmas-carol-new-stage-2026-12-11/
+DESCRIPTION:The last weekend of New Stage Theatre's holiday staging of Dic
+ kens\, adapted by Ivan Rider and directed by Xerron X. Mingo\; the run clo
+ ses Sunday. Check the theater for performance times. Tickets. Details: htt
+ ps://weekendscout.app/e/jackson/a-christmas-carol-new-stage-2026-12-18/
+URL:https://weekendscout.app/e/jackson/a-christmas-carol-new-stage-2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
-UID:jackson-a-christmas-carol-new-stage-2026-12-11-sat-0@weekendscout.app
-DTSTAMP:20261214T101357Z
-DTSTART:20261213T010000Z
-DTEND:20261213T030000Z
+UID:jackson-a-christmas-carol-new-stage-2026-12-18-sat-0@weekendscout.app
+DTSTAMP:20261214T102418Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+TRANSP:TRANSPARENT
 SUMMARY:A Christmas Carol
 LOCATION:New Stage Theatre\, 1100 Carlisle St\, Jackson\, MS 39202
-DESCRIPTION:New Stage Theatre's holiday staging of Dickens\, adapted by Iv
- an Rider and directed by Xerron X. Mingo\, follows Scrooge from his ghostl
- y visits to a joyful Christmas morning. Tickets. Details: https://weekends
- cout.app/e/jackson/a-christmas-carol-new-stage-2026-12-11/
-URL:https://weekendscout.app/e/jackson/a-christmas-carol-new-stage-2026-12-11/
+DESCRIPTION:The last weekend of New Stage Theatre's holiday staging of Dic
+ kens\, adapted by Ivan Rider and directed by Xerron X. Mingo\; the run clo
+ ses Sunday. Check the theater for performance times. Tickets. Details: htt
+ ps://weekendscout.app/e/jackson/a-christmas-carol-new-stage-2026-12-18/
+URL:https://weekendscout.app/e/jackson/a-christmas-carol-new-stage-2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
-UID:jackson-a-christmas-carol-new-stage-2026-12-11-sun-0@weekendscout.app
-DTSTAMP:20261214T101357Z
-DTSTART:20261213T200000Z
-DTEND:20261213T220000Z
+UID:jackson-a-christmas-carol-new-stage-2026-12-18-sun-0@weekendscout.app
+DTSTAMP:20261214T102418Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
 SUMMARY:A Christmas Carol
 LOCATION:New Stage Theatre\, 1100 Carlisle St\, Jackson\, MS 39202
-DESCRIPTION:New Stage Theatre's holiday staging of Dickens\, adapted by Iv
- an Rider and directed by Xerron X. Mingo\, follows Scrooge from his ghostl
- y visits to a joyful Christmas morning. Tickets. Details: https://weekends
- cout.app/e/jackson/a-christmas-carol-new-stage-2026-12-11/
-URL:https://weekendscout.app/e/jackson/a-christmas-carol-new-stage-2026-12-11/
+DESCRIPTION:The last weekend of New Stage Theatre's holiday staging of Dic
+ kens\, adapted by Ivan Rider and directed by Xerron X. Mingo\; the run clo
+ ses Sunday. Check the theater for performance times. Tickets. Details: htt
+ ps://weekendscout.app/e/jackson/a-christmas-carol-new-stage-2026-12-18/
+URL:https://weekendscout.app/e/jackson/a-christmas-carol-new-stage-2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
-UID:jackson-deck-the-district-2026-12-11-fri-0@weekendscout.app
-DTSTAMP:20261214T101357Z
-DTSTART:20261211T230000Z
-DTEND:20261212T040000Z
-SUMMARY:Deck the District
-LOCATION:The District at Eastover\, 1250 Eastover Dr\, Jackson\, MS 39211
-DESCRIPTION:Two days of holiday lights and snow\, carriage rides\, live mu
- sic from The B-Sides and photos with Santa and Mrs. Claus. Movies on the G
- reen include Christmas Vacation Friday at 7:30 p.m. and Elf Saturday at 1 
- and 7:30 p.m. Free. Details: https://weekendscout.app/e/jackson/deck-the-d
- istrict-2026-12-11/
-URL:https://weekendscout.app/e/jackson/deck-the-district-2026-12-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:jackson-deck-the-district-2026-12-11-sat-0@weekendscout.app
-DTSTAMP:20261214T101357Z
-DTSTART:20261212T160000Z
-DTEND:20261213T040000Z
-SUMMARY:Deck the District
-LOCATION:The District at Eastover\, 1250 Eastover Dr\, Jackson\, MS 39211
-DESCRIPTION:Two days of holiday lights and snow\, carriage rides\, live mu
- sic from The B-Sides and photos with Santa and Mrs. Claus. Movies on the G
- reen include Christmas Vacation Friday at 7:30 p.m. and Elf Saturday at 1 
- and 7:30 p.m. Free. Details: https://weekendscout.app/e/jackson/deck-the-d
- istrict-2026-12-11/
-URL:https://weekendscout.app/e/jackson/deck-the-district-2026-12-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:jackson-homestead-for-the-holidays-2026-12-11-fri-0@weekendscout.app
-DTSTAMP:20261214T101357Z
-DTSTART:20261211T230000Z
-DTEND:20261212T020000Z
-SUMMARY:Homestead for the Holidays
-LOCATION:Mississippi Agriculture and Forestry Museum\, 1150 Lakeland Dr\, 
- Jackson\, MS 39216
-DESCRIPTION:An evening on the museum's 1800s farmstead and Small Town with
-  Santa and Rudolph photos\, Mrs. Claus storytime\, carousel\, train and wa
- gon rides\, and a breakfast-for-supper sampler. $10\, ages 3 and up. Detai
- ls: https://weekendscout.app/e/jackson/homestead-for-the-holidays-2026-12-
- 11/
-URL:https://weekendscout.app/e/jackson/homestead-for-the-holidays-2026-12-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:jackson-christmas-at-the-grand-old-opera-2026-12-11-fri-0@weekendscout.app
-DTSTAMP:20261214T101357Z
-DTSTART:20261212T010000Z
-DTEND:20261212T034500Z
-SUMMARY:Christmas at the Grand Old Opera
-LOCATION:Mississippi Agriculture and Forestry Museum\, 1150 Lakeland Dr\, 
- Jackson\, MS 39216
-DESCRIPTION:Opera Mississippi's concert of holiday classics in the Ag Muse
- um's Sparkman Auditorium. Doors open at 6 p.m. $40 general admission. Deta
- ils: https://weekendscout.app/e/jackson/christmas-at-the-grand-old-opera-2
- 026-12-11/
-URL:https://weekendscout.app/e/jackson/christmas-at-the-grand-old-opera-2026-12-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:jackson-priced-to-move-2026-12-12-sat-0@weekendscout.app
-DTSTAMP:20261214T101357Z
-DTSTART:20261212T230000Z
-DTEND:20261213T040000Z
-SUMMARY:Priced To Move
-LOCATION:Hal & Mal's\, 200 Commerce St\, Jackson\, MS 39201
-DESCRIPTION:A local art market in Hal & Mal's Big Room where Jackson artis
- ts sell work priced under $100. Saturday brings DJs and live sets from The
-  Akashic 45s and brik A brak\; Sunday has DJs from 11 a.m. Free admission.
-  Details: https://weekendscout.app/e/jackson/priced-to-move-2026-12-12/
-URL:https://weekendscout.app/e/jackson/priced-to-move-2026-12-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:jackson-priced-to-move-2026-12-12-sun-0@weekendscout.app
-DTSTAMP:20261214T101357Z
-DTSTART:20261213T170000Z
-DTEND:20261213T190000Z
-SUMMARY:Priced To Move
-LOCATION:Hal & Mal's\, 200 Commerce St\, Jackson\, MS 39201
-DESCRIPTION:A local art market in Hal & Mal's Big Room where Jackson artis
- ts sell work priced under $100. Saturday brings DJs and live sets from The
-  Akashic 45s and brik A brak\; Sunday has DJs from 11 a.m. Free admission.
-  Details: https://weekendscout.app/e/jackson/priced-to-move-2026-12-12/
-URL:https://weekendscout.app/e/jackson/priced-to-move-2026-12-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:jackson-journey-to-the-north-pole-santa-2026-12-12-sat-0@weekendscout.app
-DTSTAMP:20261214T101357Z
-DTSTART:20261212T160000Z
-DTEND:20261212T200000Z
+UID:jackson-journey-to-the-north-pole-santa-2026-12-20-sun-0@weekendscout.app
+DTSTAMP:20261214T102418Z
+DTSTART:20261220T170000Z
+DTEND:20261220T210000Z
 SUMMARY:Santa at Journey to the North Pole
 LOCATION:Mississippi Children's Museum\, 2145 Museum Blvd\, Jackson\, MS 3
  9202
 DESCRIPTION:The museum's holiday winter village is open through January 3\
- , and Santa visits Saturday from 10 a.m. to 2 p.m. $13\, members free. Det
- ails: https://weekendscout.app/e/jackson/journey-to-the-north-pole-santa-2
- 026-12-12/
-URL:https://weekendscout.app/e/jackson/journey-to-the-north-pole-santa-2026-12-12/
+ , and Santa visits Sunday from 11 a.m. to 3 p.m. (the museum notes times m
+ ay change). $13\, members free. Details: https://weekendscout.app/e/jackso
+ n/journey-to-the-north-pole-santa-2026-12-20/
+URL:https://weekendscout.app/e/jackson/journey-to-the-north-pole-santa-2026-12-20/
 END:VEVENT
 BEGIN:VEVENT
-UID:jackson-two-mississippi-museums-2026-12-11-fri-0@weekendscout.app
-DTSTAMP:20261214T101357Z
-DTSTART:20261211T150000Z
-DTEND:20261211T230000Z
+UID:jackson-two-mississippi-museums-2026-12-18-fri-0@weekendscout.app
+DTSTAMP:20261214T102418Z
+DTSTART:20261218T150000Z
+DTEND:20261218T230000Z
 SUMMARY:Two Mississippi Museums (free on Sunday)
 LOCATION:Two Mississippi Museums\, 222 North St\, Jackson\, MS 39201
 DESCRIPTION:The Museum of Mississippi History and the Mississippi Civil Ri
  ghts Museum share one downtown building\; admission is free every Sunday. 
  $15 adults\, $8 ages 4–22\; free on Sunday. Details: https://weekendscou
- t.app/e/jackson/two-mississippi-museums-2026-12-11/
-URL:https://weekendscout.app/e/jackson/two-mississippi-museums-2026-12-11/
+ t.app/e/jackson/two-mississippi-museums-2026-12-18/
+URL:https://weekendscout.app/e/jackson/two-mississippi-museums-2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
-UID:jackson-two-mississippi-museums-2026-12-11-sat-0@weekendscout.app
-DTSTAMP:20261214T101357Z
-DTSTART:20261212T150000Z
-DTEND:20261212T230000Z
+UID:jackson-two-mississippi-museums-2026-12-18-sat-0@weekendscout.app
+DTSTAMP:20261214T102418Z
+DTSTART:20261219T150000Z
+DTEND:20261219T230000Z
 SUMMARY:Two Mississippi Museums (free on Sunday)
 LOCATION:Two Mississippi Museums\, 222 North St\, Jackson\, MS 39201
 DESCRIPTION:The Museum of Mississippi History and the Mississippi Civil Ri
  ghts Museum share one downtown building\; admission is free every Sunday. 
  $15 adults\, $8 ages 4–22\; free on Sunday. Details: https://weekendscou
- t.app/e/jackson/two-mississippi-museums-2026-12-11/
-URL:https://weekendscout.app/e/jackson/two-mississippi-museums-2026-12-11/
+ t.app/e/jackson/two-mississippi-museums-2026-12-18/
+URL:https://weekendscout.app/e/jackson/two-mississippi-museums-2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
-UID:jackson-two-mississippi-museums-2026-12-11-sun-0@weekendscout.app
-DTSTAMP:20261214T101357Z
-DTSTART:20261213T170000Z
-DTEND:20261213T230000Z
+UID:jackson-two-mississippi-museums-2026-12-18-sun-0@weekendscout.app
+DTSTAMP:20261214T102418Z
+DTSTART:20261220T170000Z
+DTEND:20261220T230000Z
 SUMMARY:Two Mississippi Museums (free on Sunday)
 LOCATION:Two Mississippi Museums\, 222 North St\, Jackson\, MS 39201
 DESCRIPTION:The Museum of Mississippi History and the Mississippi Civil Ri
  ghts Museum share one downtown building\; admission is free every Sunday. 
  $15 adults\, $8 ages 4–22\; free on Sunday. Details: https://weekendscou
- t.app/e/jackson/two-mississippi-museums-2026-12-11/
-URL:https://weekendscout.app/e/jackson/two-mississippi-museums-2026-12-11/
+ t.app/e/jackson/two-mississippi-museums-2026-12-18/
+URL:https://weekendscout.app/e/jackson/two-mississippi-museums-2026-12-18/
 END:VEVENT
 END:VCALENDAR

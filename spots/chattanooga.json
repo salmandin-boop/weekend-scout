@@ -1,7 +1,7 @@
 {
  "city": "chattanooga",
- "updated": "2026-11-25",
- "source": "Evergreen picks checked on official sites (huntermuseum.org, chattzoo.org, seerockcity.com), Nov 2026; dinner, lunch and drinks picks to be added in a later weekly update",
+ "updated": "2026-12-14",
+ "source": "Evergreen picks checked on official sites (huntermuseum.org, chattzoo.org, seerockcity.com), Nov 2026; dinner, lunch and drinks picks to be added in a later weekly update; Dec 2026: dinner and drinks picks checked on OpenTable listings (Public House, Elsie's Daughter, Unknown Caller)",
  "spots": [
   {
    "name": "Hunter Museum of American Art",
@@ -57,6 +57,30 @@
    "price": "free",
    "blurb": "The restored Terminal Station, now a hotel and entertainment campus with shops and gardens.",
    "blurbEs": "La antigua Terminal Station, restaurada y convertida en hotel y centro de entretenimiento con tiendas y jardines."
+  },
+  {
+   "name": "Public House",
+   "kind": "dinner",
+   "cuisine": "Contemporary Southern",
+   "area": "Southside / Warehouse Row",
+   "lat": 35.0422748,
+   "lon": -85.3087072
+  },
+  {
+   "name": "Elsie's Daughter",
+   "kind": "dinner",
+   "cuisine": "Contemporary American bistro",
+   "area": "Southside",
+   "lat": 35.0367678,
+   "lon": -85.3051639
+  },
+  {
+   "name": "Unknown Caller",
+   "kind": "drinks",
+   "cuisine": "Cocktail bar (speakeasy)",
+   "area": "Downtown",
+   "lat": 35.0478411,
+   "lon": -85.3086738
   }
  ]
 }

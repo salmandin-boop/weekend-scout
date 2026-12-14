@@ -1,0 +1,126 @@
+{
+  "city": "spokane",
+  "updated": "2026-12-14",
+  "source": "Picked from OpenTable's Spokane date-night list and Visit Spokane's directory (Dec 2026); coordinates from Visit Spokane map links, city and Wikipedia pages",
+  "spots": [
+    {
+      "name": "Churchill's Steakhouse",
+      "kind": "dinner",
+      "cuisine": "Steakhouse",
+      "area": "Downtown",
+      "lat": 47.655221,
+      "lon": -117.423254
+    },
+    {
+      "name": "Palm Court Grill",
+      "kind": "dinner",
+      "cuisine": "Steaks & seafood",
+      "area": "Davenport Hotel, Downtown",
+      "lat": 47.656879,
+      "lon": -117.424462
+    },
+    {
+      "name": "Gilded Unicorn",
+      "kind": "dinner",
+      "cuisine": "American & craft cocktails",
+      "area": "Downtown",
+      "lat": 47.656318,
+      "lon": -117.426556
+    },
+    {
+      "name": "Anthony's at Spokane Falls",
+      "kind": "dinner",
+      "cuisine": "Seafood",
+      "area": "Riverfront, Downtown",
+      "lat": 47.662645,
+      "lon": -117.425022
+    },
+    {
+      "name": "Steam Plant Restaurant & Brew Pub",
+      "kind": "lunch",
+      "cuisine": "Pub fare, family friendly",
+      "area": "Downtown",
+      "lat": 47.655047,
+      "lon": -117.424552
+    },
+    {
+      "name": "Frank's Diner North",
+      "kind": "lunch",
+      "cuisine": "Diner in a historic railcar",
+      "area": "North Spokane",
+      "lat": 47.75771,
+      "lon": -117.394741
+    },
+    {
+      "name": "Hogwash Whiskey Den",
+      "kind": "drinks",
+      "cuisine": "Whiskey cocktails",
+      "area": "Downtown",
+      "lat": 47.655323,
+      "lon": -117.416848
+    },
+    {
+      "name": "Nectar Wine and Beer",
+      "kind": "drinks",
+      "cuisine": "Wine & craft beer",
+      "area": "Kendall Yards",
+      "lat": 47.661793,
+      "lon": -117.432629
+    },
+    {
+      "name": "Riverfront Park",
+      "kind": "always",
+      "cuisine": "",
+      "area": "Downtown",
+      "lat": 47.661,
+      "lon": -117.421,
+      "price": "Free",
+      "blurb": "Riverside park by Spokane Falls with the Looff Carrousel, SkyRide and winter ice ribbon",
+      "blurbEs": "Parque junto a las cataratas de Spokane con el Looff Carrousel, el SkyRide y la pista de hielo en invierno"
+    },
+    {
+      "name": "Manito Park & Gaiser Conservatory",
+      "kind": "always",
+      "cuisine": "",
+      "area": "South Hill",
+      "lat": 47.6397293,
+      "lon": -117.4077435,
+      "price": "Free",
+      "blurb": "Historic park with gardens and a free tropical conservatory (closed Wednesdays)",
+      "blurbEs": "Parque histórico con jardines y un invernadero tropical gratuito (cerrado los miércoles)"
+    },
+    {
+      "name": "Northwest Museum of Arts & Culture (MAC)",
+      "kind": "always",
+      "cuisine": "",
+      "area": "Browne's Addition",
+      "lat": 47.65707,
+      "lon": -117.44554,
+      "price": "$15 adults, $9 ages 6–17",
+      "blurb": "Regional art, history and American Indian collections, plus the historic Campbell House",
+      "blurbEs": "Colecciones regionales de arte, historia y culturas indígenas, además de la histórica Campbell House"
+    },
+    {
+      "name": "Mobius Discovery Center",
+      "kind": "always",
+      "cuisine": "",
+      "area": "Downtown",
+      "lat": 47.660557,
+      "lon": -117.42352,
+      "price": "Tickets",
+      "blurb": "Hands-on children's museum and science center (closed Mondays)",
+      "blurbEs": "Museo infantil y centro de ciencias interactivo (cerrado los lunes)"
+    },
+    {
+      "name": "Kendall Yards",
+      "kind": "always",
+      "cuisine": "",
+      "area": "Kendall Yards",
+      "lat": 47.66158,
+      "lon": -117.43205,
+      "price": "Free",
+      "blurb": "Walkable riverside neighborhood with shops, restaurants and the Centennial Trail overlooking downtown",
+      "blurbEs": "Barrio caminable junto al río con tiendas, restaurantes y el Centennial Trail con vista al centro"
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "city": "harrisburg",
+  "updated": "2026-12-14",
+  "source": "OpenTable listings and Visit Hershey & Harrisburg guides, plus official venue sites (Dec 2026)",
+  "spots": [
+    {
+      "name": "1700° Steakhouse",
+      "kind": "dinner",
+      "cuisine": "Steakhouse",
+      "area": "Downtown (Market Square)",
+      "lat": 40.260357,
+      "lon": -76.8819147
+    },
+    {
+      "name": "Café Fresco",
+      "kind": "dinner",
+      "cuisine": "Fusion",
+      "area": "Downtown",
+      "lat": 40.2615014,
+      "lon": -76.8841891
+    },
+    {
+      "name": "Devon Seafood + Steak",
+      "kind": "dinner",
+      "cuisine": "Seafood & steak",
+      "area": "Hershey",
+      "lat": 40.2909292,
+      "lon": -76.6500702
+    },
+    {
+      "name": "The Melting Pot",
+      "kind": "dinner",
+      "cuisine": "Fondue",
+      "area": "Paxton Street",
+      "lat": 40.2547041,
+      "lon": -76.8314622
+    },
+    {
+      "name": "The Millworks",
+      "kind": "lunch",
+      "cuisine": "American, family friendly",
+      "area": "Midtown",
+      "lat": 40.2707376,
+      "lon": -76.8874916
+    },
+    {
+      "name": "The Chocolatier Restaurant + Bar",
+      "kind": "lunch",
+      "cuisine": "American, family friendly",
+      "area": "Hersheypark",
+      "lat": 40.2884305,
+      "lon": -76.6549467
+    },
+    {
+      "name": "Ad Lib Craft Kitchen & Bar",
+      "kind": "drinks",
+      "cuisine": "Cocktails & small plates",
+      "area": "Downtown (Hilton Harrisburg)",
+      "lat": 40.260357,
+      "lon": -76.8819147
+    },
+    {
+      "name": "Iberian Lounge",
+      "kind": "drinks",
+      "cuisine": "Chocolate cocktails & wine",
+      "area": "The Hotel Hershey",
+      "lat": 40.2998,
+      "lon": -76.6596
+    },
+    {
+      "name": "Pennsylvania State Capitol",
+      "kind": "always",
+      "cuisine": "",
+      "area": "Capitol Complex",
+      "lat": 40.2645,
+      "lon": -76.8835,
+      "price": "Free",
+      "blurb": "Ornate domed Capitol with free guided tours, weekends included",
+      "blurbEs": "Capitolio ornamentado con cúpula y visitas guiadas gratis, también los fines de semana"
+    },
+    {
+      "name": "Broad Street Market",
+      "kind": "always",
+      "cuisine": "",
+      "area": "Midtown",
+      "lat": 40.2701,
+      "lon": -76.8877,
+      "price": "Free entry",
+      "blurb": "Historic Midtown market with local food vendors, open Wednesday to Saturday",
+      "blurbEs": "Mercado histórico de Midtown con puestos de comida local, abierto de miércoles a sábado"
+    },
+    {
+      "name": "National Civil War Museum",
+      "kind": "always",
+      "cuisine": "",
+      "area": "Reservoir Park",
+      "lat": 40.27202,
+      "lon": -76.85539,
+      "price": "Tickets",
+      "blurb": "Civil War history museum in Reservoir Park, open daily",
+      "blurbEs": "Museo de historia de la Guerra Civil en Reservoir Park, abierto todos los días"
+    },
+    {
+      "name": "Whitaker Center",
+      "kind": "always",
+      "cuisine": "",
+      "area": "Downtown",
+      "lat": 40.2604,
+      "lon": -76.8807,
+      "price": "Tickets",
+      "blurb": "Hands-on science center and theater, science center open Friday to Monday",
+      "blurbEs": "Centro de ciencias interactivo y teatro; el centro de ciencias abre de viernes a lunes"
+    },
+    {
+      "name": "Fort Hunter Mansion & Park",
+      "kind": "always",
+      "cuisine": "",
+      "area": "Fort Hunter",
+      "lat": 40.2936,
+      "lon": -76.906,
+      "price": "Free park",
+      "blurb": "Riverside park with a historic mansion and seasonal events",
+      "blurbEs": "Parque junto al río con una mansión histórica y eventos de temporada"
+    }
+  ]
+}
