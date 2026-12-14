@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:minneapolis-timberwolves-vs-lakers-fri-0@weekendscout.app
-DTSTAMP:20261214T110947Z
+DTSTAMP:20261214T111354Z
 DTSTART:20261219T010000Z
 DTEND:20261219T030000Z
 SUMMARY:Timberwolves vs. Los Angeles Lakers
@@ -22,7 +22,7 @@ URL:https://weekendscout.app/e/minneapolis/timberwolves-vs-lakers/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-wild-vs-ducks-fri-0@weekendscout.app
-DTSTAMP:20261214T110947Z
+DTSTAMP:20261214T111354Z
 DTSTART:20261219T010000Z
 DTEND:20261219T030000Z
 SUMMARY:Minnesota Wild vs. Anaheim Ducks
@@ -34,7 +34,7 @@ URL:https://weekendscout.app/e/minneapolis/wild-vs-ducks/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-wild-vs-canadiens-sat-0@weekendscout.app
-DTSTAMP:20261214T110947Z
+DTSTAMP:20261214T111354Z
 DTSTART:20261220T000000Z
 DTEND:20261220T020000Z
 SUMMARY:Minnesota Wild vs. Montreal Canadiens
@@ -46,7 +46,7 @@ URL:https://weekendscout.app/e/minneapolis/wild-vs-canadiens/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-acme-kermet-apio-fri-0@weekendscout.app
-DTSTAMP:20261214T110947Z
+DTSTAMP:20261214T111354Z
 DTSTART:20261219T010000Z
 DTEND:20261219T030000Z
 SUMMARY:Kermet Apio
@@ -58,7 +58,7 @@ URL:https://weekendscout.app/e/minneapolis/acme-kermet-apio/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-acme-kermet-apio-fri-1@weekendscout.app
-DTSTAMP:20261214T110947Z
+DTSTAMP:20261214T111354Z
 DTSTART:20261219T033000Z
 DTEND:20261219T053000Z
 SUMMARY:Kermet Apio
@@ -70,7 +70,7 @@ URL:https://weekendscout.app/e/minneapolis/acme-kermet-apio/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-acme-kermet-apio-sat-0@weekendscout.app
-DTSTAMP:20261214T110947Z
+DTSTAMP:20261214T111354Z
 DTSTART:20261220T010000Z
 DTEND:20261220T030000Z
 SUMMARY:Kermet Apio
@@ -82,7 +82,7 @@ URL:https://weekendscout.app/e/minneapolis/acme-kermet-apio/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-acme-kermet-apio-sat-1@weekendscout.app
-DTSTAMP:20261214T110947Z
+DTSTAMP:20261214T111354Z
 DTSTART:20261220T033000Z
 DTEND:20261220T053000Z
 SUMMARY:Kermet Apio
@@ -94,7 +94,7 @@ URL:https://weekendscout.app/e/minneapolis/acme-kermet-apio/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-loyce-houlton-nutcracker-fantasy-sat-0@weekendscout.app
-DTSTAMP:20261214T110947Z
+DTSTAMP:20261214T111354Z
 DTSTART:20261219T200000Z
 DTEND:20261219T220000Z
 SUMMARY:Loyce Houlton's Nutcracker Fantasy
@@ -107,7 +107,7 @@ URL:https://weekendscout.app/e/minneapolis/loyce-houlton-nutcracker-fantasy/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-loyce-houlton-nutcracker-fantasy-sat-1@weekendscout.app
-DTSTAMP:20261214T110947Z
+DTSTAMP:20261214T111354Z
 DTSTART:20261220T010000Z
 DTEND:20261220T030000Z
 SUMMARY:Loyce Houlton's Nutcracker Fantasy
@@ -120,7 +120,7 @@ URL:https://weekendscout.app/e/minneapolis/loyce-houlton-nutcracker-fantasy/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-loyce-houlton-nutcracker-fantasy-sun-0@weekendscout.app
-DTSTAMP:20261214T110947Z
+DTSTAMP:20261214T111354Z
 DTSTART:20261220T210000Z
 DTEND:20261220T230000Z
 SUMMARY:Loyce Houlton's Nutcracker Fantasy
@@ -133,7 +133,7 @@ URL:https://weekendscout.app/e/minneapolis/loyce-houlton-nutcracker-fantasy/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-twin-cities-ballet-minnesota-nutcracker-sat-0@weekendscout.app
-DTSTAMP:20261214T110947Z
+DTSTAMP:20261214T111354Z
 DTSTART:20261219T193000Z
 DTEND:20261219T213000Z
 SUMMARY:Twin Cities Ballet: A Minnesota Nutcracker
@@ -147,7 +147,7 @@ URL:https://weekendscout.app/e/minneapolis/twin-cities-ballet-minnesota-nutcrack
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-twin-cities-ballet-minnesota-nutcracker-sat-1@weekendscout.app
-DTSTAMP:20261214T110947Z
+DTSTAMP:20261214T111354Z
 DTSTART:20261220T000000Z
 DTEND:20261220T020000Z
 SUMMARY:Twin Cities Ballet: A Minnesota Nutcracker
@@ -161,7 +161,7 @@ URL:https://weekendscout.app/e/minneapolis/twin-cities-ballet-minnesota-nutcrack
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-twin-cities-ballet-minnesota-nutcracker-sun-0@weekendscout.app
-DTSTAMP:20261214T110947Z
+DTSTAMP:20261214T111354Z
 DTSTART:20261220T200000Z
 DTEND:20261220T220000Z
 SUMMARY:Twin Cities Ballet: A Minnesota Nutcracker
@@ -175,7 +175,7 @@ URL:https://weekendscout.app/e/minneapolis/twin-cities-ballet-minnesota-nutcrack
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-ctc-grinch-sat-0@weekendscout.app
-DTSTAMP:20261214T110947Z
+DTSTAMP:20261214T111354Z
 DTSTART:20261219T170000Z
 DTEND:20261219T190000Z
 SUMMARY:Dr. Seuss's How the Grinch Stole Christmas
@@ -189,7 +189,7 @@ URL:https://weekendscout.app/e/minneapolis/ctc-grinch/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-european-christmas-market-fri-0@weekendscout.app
-DTSTAMP:20261214T110947Z
+DTSTAMP:20261214T111354Z
 DTSTART:20261218T210000Z
 DTEND:20261219T030000Z
 SUMMARY:European Christmas Market
@@ -202,7 +202,7 @@ URL:https://weekendscout.app/e/minneapolis/european-christmas-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-european-christmas-market-sat-0@weekendscout.app
-DTSTAMP:20261214T110947Z
+DTSTAMP:20261214T111354Z
 DTSTART:20261219T170000Z
 DTEND:20261220T030000Z
 SUMMARY:European Christmas Market
@@ -215,7 +215,7 @@ URL:https://weekendscout.app/e/minneapolis/european-christmas-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-european-christmas-market-sun-0@weekendscout.app
-DTSTAMP:20261214T110947Z
+DTSTAMP:20261214T111354Z
 DTSTART:20261220T170000Z
 DTEND:20261221T000000Z
 SUMMARY:European Christmas Market
@@ -228,7 +228,7 @@ URL:https://weekendscout.app/e/minneapolis/european-christmas-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-minneapolis-christkindl-market-fri-0@weekendscout.app
-DTSTAMP:20261214T110947Z
+DTSTAMP:20261214T111354Z
 DTSTART:20261218T220000Z
 DTEND:20261219T030000Z
 SUMMARY:Minneapolis Christkindl Market
@@ -240,7 +240,7 @@ URL:https://weekendscout.app/e/minneapolis/minneapolis-christkindl-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-minneapolis-christkindl-market-sat-0@weekendscout.app
-DTSTAMP:20261214T110947Z
+DTSTAMP:20261214T111354Z
 DTSTART:20261219T170000Z
 DTEND:20261220T030000Z
 SUMMARY:Minneapolis Christkindl Market
@@ -252,7 +252,7 @@ URL:https://weekendscout.app/e/minneapolis/minneapolis-christkindl-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-minneapolis-christkindl-market-sun-0@weekendscout.app
-DTSTAMP:20261214T110947Z
+DTSTAMP:20261214T111354Z
 DTSTART:20261220T170000Z
 DTEND:20261221T010000Z
 SUMMARY:Minneapolis Christkindl Market
@@ -264,7 +264,7 @@ URL:https://weekendscout.app/e/minneapolis/minneapolis-christkindl-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-arboretum-northern-lights-fri-0@weekendscout.app
-DTSTAMP:20261214T110947Z
+DTSTAMP:20261214T111354Z
 DTSTART:20261218T223000Z
 DTEND:20261219T033000Z
 SUMMARY:Northern Lights at the Arboretum
@@ -279,7 +279,7 @@ URL:https://weekendscout.app/e/minneapolis/arboretum-northern-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-arboretum-northern-lights-sat-0@weekendscout.app
-DTSTAMP:20261214T110947Z
+DTSTAMP:20261214T111354Z
 DTSTART:20261219T223000Z
 DTEND:20261220T033000Z
 SUMMARY:Northern Lights at the Arboretum
@@ -294,7 +294,7 @@ URL:https://weekendscout.app/e/minneapolis/arboretum-northern-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-arboretum-northern-lights-sun-0@weekendscout.app
-DTSTAMP:20261214T110947Z
+DTSTAMP:20261214T111354Z
 DTSTART:20261220T223000Z
 DTEND:20261221T033000Z
 SUMMARY:Northern Lights at the Arboretum
@@ -309,7 +309,7 @@ URL:https://weekendscout.app/e/minneapolis/arboretum-northern-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-norway-house-gingerbread-wonderland-fri-0@weekendscout.app
-DTSTAMP:20261214T110947Z
+DTSTAMP:20261214T111354Z
 DTSTART:20261218T160000Z
 DTEND:20261218T230000Z
 SUMMARY:Gingerbread Wonderland
@@ -322,7 +322,7 @@ URL:https://weekendscout.app/e/minneapolis/norway-house-gingerbread-wonderland/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-norway-house-gingerbread-wonderland-sat-0@weekendscout.app
-DTSTAMP:20261214T110947Z
+DTSTAMP:20261214T111354Z
 DTSTART:20261219T160000Z
 DTEND:20261219T230000Z
 SUMMARY:Gingerbread Wonderland
@@ -335,7 +335,7 @@ URL:https://weekendscout.app/e/minneapolis/norway-house-gingerbread-wonderland/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-norway-house-gingerbread-wonderland-sun-0@weekendscout.app
-DTSTAMP:20261214T110947Z
+DTSTAMP:20261214T111354Z
 DTSTART:20261220T180000Z
 DTEND:20261220T230000Z
 SUMMARY:Gingerbread Wonderland
