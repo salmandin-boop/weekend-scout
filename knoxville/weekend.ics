@@ -8,181 +8,275 @@ X-WR-CALDESC:Hand-checked weekend picks in Knoxville, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:knoxville-holidays-on-ice-2026-12-11-fri-0@weekendscout.app
-DTSTAMP:20261214T091945Z
-DTSTART:20261211T170000Z
-DTEND:20261212T030000Z
-SUMMARY:Holidays on Ice
-LOCATION:Market Square\, 17 Market Square\, Knoxville\, TN 37902
-DESCRIPTION:Skate in Market Square with DJ skate parties Friday and Saturd
- ay. Sunday brings a free ice cream sundae for skaters from 2 to 4 p.m. and
-  photos with Santa from 3 to 5 p.m.\; admission includes skate rental. $12
-  adults · $9 kids. Details: https://weekendscout.app/e/knoxville/holidays
- -on-ice-2026-12-11/
-URL:https://weekendscout.app/e/knoxville/holidays-on-ice-2026-12-11/
+UID:knoxville-kso-clayton-holiday-concert-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261214T094324Z
+DTSTART:20261219T003000Z
+DTEND:20261219T023000Z
+SUMMARY:KSO: 40th Annual Clayton Holiday Concert
+LOCATION:Knoxville Civic Auditorium\, 500 Howard Baker Jr Ave\, Knoxville\
+ , TN 37915
+DESCRIPTION:The Knoxville Symphony's 40th annual holiday show\, with music
+  from The Nutcracker\, the Hallelujah Chorus\, Sleigh Ride\, choirs\, danc
+ ers\, bagpipes and a visit from Santa. Check ticket prices. Details: https
+ ://weekendscout.app/e/knoxville/kso-clayton-holiday-concert-2026-12/
+URL:https://weekendscout.app/e/knoxville/kso-clayton-holiday-concert-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:knoxville-holidays-on-ice-2026-12-11-sat-0@weekendscout.app
-DTSTAMP:20261214T091945Z
-DTSTART:20261212T150000Z
-DTEND:20261213T030000Z
-SUMMARY:Holidays on Ice
-LOCATION:Market Square\, 17 Market Square\, Knoxville\, TN 37902
-DESCRIPTION:Skate in Market Square with DJ skate parties Friday and Saturd
- ay. Sunday brings a free ice cream sundae for skaters from 2 to 4 p.m. and
-  photos with Santa from 3 to 5 p.m.\; admission includes skate rental. $12
-  adults · $9 kids. Details: https://weekendscout.app/e/knoxville/holidays
- -on-ice-2026-12-11/
-URL:https://weekendscout.app/e/knoxville/holidays-on-ice-2026-12-11/
+UID:knoxville-kso-clayton-holiday-concert-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261214T094324Z
+DTSTART:20261219T200000Z
+DTEND:20261219T220000Z
+SUMMARY:KSO: 40th Annual Clayton Holiday Concert
+LOCATION:Knoxville Civic Auditorium\, 500 Howard Baker Jr Ave\, Knoxville\
+ , TN 37915
+DESCRIPTION:The Knoxville Symphony's 40th annual holiday show\, with music
+  from The Nutcracker\, the Hallelujah Chorus\, Sleigh Ride\, choirs\, danc
+ ers\, bagpipes and a visit from Santa. Check ticket prices. Details: https
+ ://weekendscout.app/e/knoxville/kso-clayton-holiday-concert-2026-12/
+URL:https://weekendscout.app/e/knoxville/kso-clayton-holiday-concert-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:knoxville-holidays-on-ice-2026-12-11-sun-0@weekendscout.app
-DTSTAMP:20261214T091945Z
-DTSTART:20261213T180000Z
-DTEND:20261214T020000Z
-SUMMARY:Holidays on Ice
-LOCATION:Market Square\, 17 Market Square\, Knoxville\, TN 37902
-DESCRIPTION:Skate in Market Square with DJ skate parties Friday and Saturd
- ay. Sunday brings a free ice cream sundae for skaters from 2 to 4 p.m. and
-  photos with Santa from 3 to 5 p.m.\; admission includes skate rental. $12
-  adults · $9 kids. Details: https://weekendscout.app/e/knoxville/holidays
- -on-ice-2026-12-11/
-URL:https://weekendscout.app/e/knoxville/holidays-on-ice-2026-12-11/
+UID:knoxville-kso-clayton-holiday-concert-2026-12-sat-1@weekendscout.app
+DTSTAMP:20261214T094324Z
+DTSTART:20261220T003000Z
+DTEND:20261220T023000Z
+SUMMARY:KSO: 40th Annual Clayton Holiday Concert
+LOCATION:Knoxville Civic Auditorium\, 500 Howard Baker Jr Ave\, Knoxville\
+ , TN 37915
+DESCRIPTION:The Knoxville Symphony's 40th annual holiday show\, with music
+  from The Nutcracker\, the Hallelujah Chorus\, Sleigh Ride\, choirs\, danc
+ ers\, bagpipes and a visit from Santa. Check ticket prices. Details: https
+ ://weekendscout.app/e/knoxville/kso-clayton-holiday-concert-2026-12/
+URL:https://weekendscout.app/e/knoxville/kso-clayton-holiday-concert-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:knoxville-kjo-swingin-christmas-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261214T091945Z
-DTSTART:20261212T010000Z
-DTEND:20261212T030000Z
-SUMMARY:Knoxville Jazz Orchestra: A Swingin' Christmas with Patrick Bartle
- y
+UID:knoxville-kso-clayton-holiday-concert-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261214T094324Z
+DTSTART:20261220T200000Z
+DTEND:20261220T220000Z
+SUMMARY:KSO: 40th Annual Clayton Holiday Concert
+LOCATION:Knoxville Civic Auditorium\, 500 Howard Baker Jr Ave\, Knoxville\
+ , TN 37915
+DESCRIPTION:The Knoxville Symphony's 40th annual holiday show\, with music
+  from The Nutcracker\, the Hallelujah Chorus\, Sleigh Ride\, choirs\, danc
+ ers\, bagpipes and a visit from Santa. Check ticket prices. Details: https
+ ://weekendscout.app/e/knoxville/kso-clayton-holiday-concert-2026-12/
+URL:https://weekendscout.app/e/knoxville/kso-clayton-holiday-concert-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:knoxville-the-great-gatsby-tennessee-theatre-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261214T094324Z
+DTSTART:20261219T010000Z
+DTEND:20261219T030000Z
+SUMMARY:The Great Gatsby
 LOCATION:Tennessee Theatre\, 604 S Gay St\, Knoxville\, TN 37902
-DESCRIPTION:The Knoxville Jazz Orchestra swings through holiday favorites 
- with saxophonist Patrick Bartley and other special guests. Free parking in
-  the State Street Garage on weekday evenings after 6 p.m. $59. Details: ht
- tps://weekendscout.app/e/knoxville/kjo-swingin-christmas-2026-12/
-URL:https://weekendscout.app/e/knoxville/kjo-swingin-christmas-2026-12/
+DESCRIPTION:The touring Broadway musical of Fitzgerald's Jazz Age classic 
+ plays its final weekend at the Tennessee Theatre. Check ticket prices. Det
+ ails: https://weekendscout.app/e/knoxville/the-great-gatsby-tennessee-thea
+ tre-2026-12/
+URL:https://weekendscout.app/e/knoxville/the-great-gatsby-tennessee-theatre-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:knoxville-a-very-dave-barnes-christmas-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261214T091945Z
-DTSTART:20261212T003000Z
-DTEND:20261212T023000Z
-SUMMARY:A Very Dave Barnes Christmas 2026
-LOCATION:Bijou Theatre\, 803 S Gay St\, Knoxville\, TN 37902
-DESCRIPTION:The Nashville singer-songwriter's annual holiday show comes to
-  the 1909 Bijou. Doors open at 6:30 p.m. From $30. Details: https://weeken
- dscout.app/e/knoxville/a-very-dave-barnes-christmas-2026-12/
-URL:https://weekendscout.app/e/knoxville/a-very-dave-barnes-christmas-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:knoxville-a-christmas-carol-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261214T091945Z
-DTSTART:20261212T003000Z
-DTEND:20261212T023000Z
-SUMMARY:A Christmas Carol
-LOCATION:Clarence Brown Theatre\, 1714 Andy Holt Ave\, Knoxville\, TN 3799
- 6
-DESCRIPTION:UT's professional theater stages the Dickens classic\, running
-  through December 19. Recommended for ages 4 and up\; children under 4 are
-  not admitted. Tickets. Details: https://weekendscout.app/e/knoxville/a-ch
- ristmas-carol-2026-12/
-URL:https://weekendscout.app/e/knoxville/a-christmas-carol-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:knoxville-a-christmas-carol-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261214T091945Z
-DTSTART:20261213T003000Z
-DTEND:20261213T023000Z
-SUMMARY:A Christmas Carol
-LOCATION:Clarence Brown Theatre\, 1714 Andy Holt Ave\, Knoxville\, TN 3799
- 6
-DESCRIPTION:UT's professional theater stages the Dickens classic\, running
-  through December 19. Recommended for ages 4 and up\; children under 4 are
-  not admitted. Tickets. Details: https://weekendscout.app/e/knoxville/a-ch
- ristmas-carol-2026-12/
-URL:https://weekendscout.app/e/knoxville/a-christmas-carol-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:knoxville-a-christmas-carol-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261214T091945Z
-DTSTART:20261213T190000Z
-DTEND:20261213T210000Z
-SUMMARY:A Christmas Carol
-LOCATION:Clarence Brown Theatre\, 1714 Andy Holt Ave\, Knoxville\, TN 3799
- 6
-DESCRIPTION:UT's professional theater stages the Dickens classic\, running
-  through December 19. Recommended for ages 4 and up\; children under 4 are
-  not admitted. Tickets. Details: https://weekendscout.app/e/knoxville/a-ch
- ristmas-carol-2026-12/
-URL:https://weekendscout.app/e/knoxville/a-christmas-carol-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:knoxville-holiday-movie-magic-christmas-vacation-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261214T091945Z
-DTSTART:20261213T010000Z
-DTEND:20261213T030000Z
-SUMMARY:Holiday Movie Magic: National Lampoon's Christmas Vacation
+UID:knoxville-the-great-gatsby-tennessee-theatre-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261214T094324Z
+DTSTART:20261219T190000Z
+DTEND:20261219T210000Z
+SUMMARY:The Great Gatsby
 LOCATION:Tennessee Theatre\, 604 S Gay St\, Knoxville\, TN 37902
-DESCRIPTION:The Griswolds' holiday disaster on the big screen\, with the M
- ighty Wurlitzer organ playing before the film. Check ticket prices. Detail
- s: https://weekendscout.app/e/knoxville/holiday-movie-magic-christmas-vaca
- tion-2026-12/
-URL:https://weekendscout.app/e/knoxville/holiday-movie-magic-christmas-vacation-2026-12/
+DESCRIPTION:The touring Broadway musical of Fitzgerald's Jazz Age classic 
+ plays its final weekend at the Tennessee Theatre. Check ticket prices. Det
+ ails: https://weekendscout.app/e/knoxville/the-great-gatsby-tennessee-thea
+ tre-2026-12/
+URL:https://weekendscout.app/e/knoxville/the-great-gatsby-tennessee-theatre-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:knoxville-girl-named-tom-holidays-in-harmony-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261214T091945Z
-DTSTART:20261213T010000Z
-DTEND:20261213T030000Z
-SUMMARY:Girl Named Tom: Holidays in Harmony Tour
+UID:knoxville-the-great-gatsby-tennessee-theatre-2026-12-sat-1@weekendscout.app
+DTSTAMP:20261214T094324Z
+DTSTART:20261220T010000Z
+DTEND:20261220T030000Z
+SUMMARY:The Great Gatsby
+LOCATION:Tennessee Theatre\, 604 S Gay St\, Knoxville\, TN 37902
+DESCRIPTION:The touring Broadway musical of Fitzgerald's Jazz Age classic 
+ plays its final weekend at the Tennessee Theatre. Check ticket prices. Det
+ ails: https://weekendscout.app/e/knoxville/the-great-gatsby-tennessee-thea
+ tre-2026-12/
+URL:https://weekendscout.app/e/knoxville/the-great-gatsby-tennessee-theatre-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:knoxville-the-great-gatsby-tennessee-theatre-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261214T094324Z
+DTSTART:20261220T183000Z
+DTEND:20261220T203000Z
+SUMMARY:The Great Gatsby
+LOCATION:Tennessee Theatre\, 604 S Gay St\, Knoxville\, TN 37902
+DESCRIPTION:The touring Broadway musical of Fitzgerald's Jazz Age classic 
+ plays its final weekend at the Tennessee Theatre. Check ticket prices. Det
+ ails: https://weekendscout.app/e/knoxville/the-great-gatsby-tennessee-thea
+ tre-2026-12/
+URL:https://weekendscout.app/e/knoxville/the-great-gatsby-tennessee-theatre-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:knoxville-the-great-gatsby-tennessee-theatre-2026-12-sun-1@weekendscout.app
+DTSTAMP:20261214T094324Z
+DTSTART:20261221T000000Z
+DTEND:20261221T020000Z
+SUMMARY:The Great Gatsby
+LOCATION:Tennessee Theatre\, 604 S Gay St\, Knoxville\, TN 37902
+DESCRIPTION:The touring Broadway musical of Fitzgerald's Jazz Age classic 
+ plays its final weekend at the Tennessee Theatre. Check ticket prices. Det
+ ails: https://weekendscout.app/e/knoxville/the-great-gatsby-tennessee-thea
+ tre-2026-12/
+URL:https://weekendscout.app/e/knoxville/the-great-gatsby-tennessee-theatre-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:knoxville-holidays-on-ice-2026-12-18-fri-0@weekendscout.app
+DTSTAMP:20261214T094324Z
+DTSTART:20261218T170000Z
+DTEND:20261219T030000Z
+SUMMARY:Holidays on Ice
+LOCATION:Market Square\, 17 Market Square\, Knoxville\, TN 37902
+DESCRIPTION:Skate in Market Square with DJ skate parties Friday and Saturd
+ ay. Sunday is Sundae Funday\, with a free ice cream sundae for skaters fro
+ m 2 to 4 p.m. and Santa photos from 3 to 5 p.m.\; admission includes skate
+  rental. $12 adults · $9 kids. Details: https://weekendscout.app/e/knoxvi
+ lle/holidays-on-ice-2026-12-18/
+URL:https://weekendscout.app/e/knoxville/holidays-on-ice-2026-12-18/
+END:VEVENT
+BEGIN:VEVENT
+UID:knoxville-holidays-on-ice-2026-12-18-sat-0@weekendscout.app
+DTSTAMP:20261214T094324Z
+DTSTART:20261219T150000Z
+DTEND:20261220T030000Z
+SUMMARY:Holidays on Ice
+LOCATION:Market Square\, 17 Market Square\, Knoxville\, TN 37902
+DESCRIPTION:Skate in Market Square with DJ skate parties Friday and Saturd
+ ay. Sunday is Sundae Funday\, with a free ice cream sundae for skaters fro
+ m 2 to 4 p.m. and Santa photos from 3 to 5 p.m.\; admission includes skate
+  rental. $12 adults · $9 kids. Details: https://weekendscout.app/e/knoxvi
+ lle/holidays-on-ice-2026-12-18/
+URL:https://weekendscout.app/e/knoxville/holidays-on-ice-2026-12-18/
+END:VEVENT
+BEGIN:VEVENT
+UID:knoxville-holidays-on-ice-2026-12-18-sun-0@weekendscout.app
+DTSTAMP:20261214T094324Z
+DTSTART:20261220T180000Z
+DTEND:20261221T020000Z
+SUMMARY:Holidays on Ice
+LOCATION:Market Square\, 17 Market Square\, Knoxville\, TN 37902
+DESCRIPTION:Skate in Market Square with DJ skate parties Friday and Saturd
+ ay. Sunday is Sundae Funday\, with a free ice cream sundae for skaters fro
+ m 2 to 4 p.m. and Santa photos from 3 to 5 p.m.\; admission includes skate
+  rental. $12 adults · $9 kids. Details: https://weekendscout.app/e/knoxvi
+ lle/holidays-on-ice-2026-12-18/
+URL:https://weekendscout.app/e/knoxville/holidays-on-ice-2026-12-18/
+END:VEVENT
+BEGIN:VEVENT
+UID:knoxville-ice-bears-roanoke-peanuts-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261214T094324Z
+DTSTART:20261220T200000Z
+DTEND:20261220T220000Z
+SUMMARY:Knoxville Ice Bears vs. Roanoke Rail Yard Dawgs (Peanuts – A Chr
+ istmas Celebration)
+LOCATION:Knoxville Civic Coliseum\, 500 Howard Baker Jr Ave\, Knoxville\, 
+ TN 37915
+DESCRIPTION:The Ice Bears wear Peanuts Christmas jerseys\, with photos wit
+ h Santa\, a holiday skating show between periods\, and a chance to bring s
+ kates and skate with the team after the game. Check ticket prices. Details
+ : https://weekendscout.app/e/knoxville/ice-bears-roanoke-peanuts-2026-12/
+URL:https://weekendscout.app/e/knoxville/ice-bears-roanoke-peanuts-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:knoxville-a-christmas-carol-cbt-final-2026-12-fri-0@weekendscout.app
+DTSTAMP:20261214T094324Z
+DTSTART:20261219T003000Z
+DTEND:20261219T023000Z
+SUMMARY:A Christmas Carol
+LOCATION:Clarence Brown Theatre\, 1714 Andy Holt Ave\, Knoxville\, TN 3799
+ 6
+DESCRIPTION:The last performance of UT's professional staging of the Dicke
+ ns classic. Recommended for ages 4 and up\; children under 4 are not admit
+ ted. Check ticket prices. Details: https://weekendscout.app/e/knoxville/a-
+ christmas-carol-cbt-final-2026-12/
+URL:https://weekendscout.app/e/knoxville/a-christmas-carol-cbt-final-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:knoxville-appalachian-equality-chorus-sleighover-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261214T094324Z
+DTSTART:20261219T200000Z
+DTEND:20261219T220000Z
+SUMMARY:Appalachian Equality Chorus: SLEIGHOVER! Sleighs\, Gays & Delays!
 LOCATION:Bijou Theatre\, 803 S Gay St\, Knoxville\, TN 37902
-DESCRIPTION:The sibling trio's Holidays in Harmony tour stops at the Bijou
- \, with Andrew Pauls opening. Doors open at 7 p.m. From $20. Details: http
- s://weekendscout.app/e/knoxville/girl-named-tom-holidays-in-harmony-2026-1
- 2/
-URL:https://weekendscout.app/e/knoxville/girl-named-tom-holidays-in-harmony-2026-12/
+DESCRIPTION:East Tennessee's LGBTQ+ chorus brings its holiday show to the 
+ 1909 Bijou\, with a matinee and an evening performance. Check ticket price
+ s. Details: https://weekendscout.app/e/knoxville/appalachian-equality-chor
+ us-sleighover-2026-12/
+URL:https://weekendscout.app/e/knoxville/appalachian-equality-chorus-sleighover-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:knoxville-knoxville-museum-of-art-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261214T091945Z
-DTSTART:20261211T150000Z
-DTEND:20261211T220000Z
+UID:knoxville-appalachian-equality-chorus-sleighover-2026-12-sat-1@weekendscout.app
+DTSTAMP:20261214T094324Z
+DTSTART:20261220T010000Z
+DTEND:20261220T030000Z
+SUMMARY:Appalachian Equality Chorus: SLEIGHOVER! Sleighs\, Gays & Delays!
+LOCATION:Bijou Theatre\, 803 S Gay St\, Knoxville\, TN 37902
+DESCRIPTION:East Tennessee's LGBTQ+ chorus brings its holiday show to the 
+ 1909 Bijou\, with a matinee and an evening performance. Check ticket price
+ s. Details: https://weekendscout.app/e/knoxville/appalachian-equality-chor
+ us-sleighover-2026-12/
+URL:https://weekendscout.app/e/knoxville/appalachian-equality-chorus-sleighover-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:knoxville-mike-mcgill-christmas-spectacular-2026-12-sun-0@weekendscout.app
+DTSTAMP:20261214T094324Z
+DTSTART:20261221T000000Z
+DTEND:20261221T020000Z
+SUMMARY:Mike McGill's 14th Annual Christmas Spectacular
+LOCATION:Bijou Theatre\, 803 S Gay St\, Knoxville\, TN 37902
+DESCRIPTION:The Knoxville singer's yearly holiday variety show returns to 
+ the Bijou for its 14th edition. Check ticket prices. Details: https://week
+ endscout.app/e/knoxville/mike-mcgill-christmas-spectacular-2026-12/
+URL:https://weekendscout.app/e/knoxville/mike-mcgill-christmas-spectacular-2026-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:knoxville-knoxville-museum-of-art-2026-12-18-fri-0@weekendscout.app
+DTSTAMP:20261214T094324Z
+DTSTART:20261218T150000Z
+DTEND:20261218T220000Z
 SUMMARY:Knoxville Museum of Art
 LOCATION:Knoxville Museum of Art\, 1050 World's Fair Park Dr\, Knoxville\,
   TN 37916
 DESCRIPTION:Free galleries of East Tennessee art at the edge of World's Fa
  ir Park\, a short walk from the Sunsphere. Open 10 to 5 Friday and Saturda
  y and 1 to 5 Sunday. Free. Details: https://weekendscout.app/e/knoxville/k
- noxville-museum-of-art-2026-12/
-URL:https://weekendscout.app/e/knoxville/knoxville-museum-of-art-2026-12/
+ noxville-museum-of-art-2026-12-18/
+URL:https://weekendscout.app/e/knoxville/knoxville-museum-of-art-2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
-UID:knoxville-knoxville-museum-of-art-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261214T091945Z
-DTSTART:20261212T150000Z
-DTEND:20261212T220000Z
+UID:knoxville-knoxville-museum-of-art-2026-12-18-sat-0@weekendscout.app
+DTSTAMP:20261214T094324Z
+DTSTART:20261219T150000Z
+DTEND:20261219T220000Z
 SUMMARY:Knoxville Museum of Art
 LOCATION:Knoxville Museum of Art\, 1050 World's Fair Park Dr\, Knoxville\,
   TN 37916
 DESCRIPTION:Free galleries of East Tennessee art at the edge of World's Fa
  ir Park\, a short walk from the Sunsphere. Open 10 to 5 Friday and Saturda
  y and 1 to 5 Sunday. Free. Details: https://weekendscout.app/e/knoxville/k
- noxville-museum-of-art-2026-12/
-URL:https://weekendscout.app/e/knoxville/knoxville-museum-of-art-2026-12/
+ noxville-museum-of-art-2026-12-18/
+URL:https://weekendscout.app/e/knoxville/knoxville-museum-of-art-2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
-UID:knoxville-knoxville-museum-of-art-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261214T091945Z
-DTSTART:20261213T180000Z
-DTEND:20261213T220000Z
+UID:knoxville-knoxville-museum-of-art-2026-12-18-sun-0@weekendscout.app
+DTSTAMP:20261214T094324Z
+DTSTART:20261220T180000Z
+DTEND:20261220T220000Z
 SUMMARY:Knoxville Museum of Art
 LOCATION:Knoxville Museum of Art\, 1050 World's Fair Park Dr\, Knoxville\,
   TN 37916
 DESCRIPTION:Free galleries of East Tennessee art at the edge of World's Fa
  ir Park\, a short walk from the Sunsphere. Open 10 to 5 Friday and Saturda
  y and 1 to 5 Sunday. Free. Details: https://weekendscout.app/e/knoxville/k
- noxville-museum-of-art-2026-12/
-URL:https://weekendscout.app/e/knoxville/knoxville-museum-of-art-2026-12/
+ noxville-museum-of-art-2026-12-18/
+URL:https://weekendscout.app/e/knoxville/knoxville-museum-of-art-2026-12-18/
 END:VEVENT
 END:VCALENDAR
