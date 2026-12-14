@@ -8,368 +8,320 @@ X-WR-CALDESC:Hand-checked weekend picks in Philadelphia, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:philadelphia-eagles-vs-colts-dec-13-sun-0@weekendscout.app
-DTSTAMP:20261214T083456Z
-DTSTART:20261213T180000Z
-DTEND:20261213T200000Z
-SUMMARY:Eagles vs. Indianapolis Colts
+UID:philadelphia-eagles-vs-seahawks-dec-19-sat-0@weekendscout.app
+DTSTAMP:20261214T083729Z
+DTSTART:20261219T220000Z
+DTEND:20261220T000000Z
+SUMMARY:Eagles vs. Seattle Seahawks
 LOCATION:Lincoln Financial Field\, 1020 Pattison Ave\, Philadelphia\, PA 1
  9148
-DESCRIPTION:The Eagles host the Colts at the Linc in a Sunday afternoon ga
- me on FOX. Check ticket prices. Details: https://weekendscout.app/e/philad
- elphia/eagles-vs-colts-dec-13/
-URL:https://weekendscout.app/e/philadelphia/eagles-vs-colts-dec-13/
+DESCRIPTION:The Eagles host the Seahawks at the Linc in a Saturday evening
+  game. Check ticket prices. Details: https://weekendscout.app/e/philadelph
+ ia/eagles-vs-seahawks-dec-19/
+URL:https://weekendscout.app/e/philadelphia/eagles-vs-seahawks-dec-19/
 END:VEVENT
 BEGIN:VEVENT
-UID:philadelphia-sixers-vs-magic-dec-12-sat-0@weekendscout.app
-DTSTAMP:20261214T083456Z
-DTSTART:20261213T003000Z
-DTEND:20261213T023000Z
-SUMMARY:76ers vs. Orlando Magic
+UID:philadelphia-flyers-vs-red-wings-dec-18-fri-0@weekendscout.app
+DTSTAMP:20261214T083729Z
+DTSTART:20261219T000000Z
+DTEND:20261219T020000Z
+SUMMARY:Flyers vs. Detroit Red Wings
 LOCATION:Xfinity Mobile Arena\, 3601 S Broad St\, Philadelphia\, PA 19148
-DESCRIPTION:The Sixers host the Magic on Saturday night in South Philly. C
- heck ticket prices. Details: https://weekendscout.app/e/philadelphia/sixer
- s-vs-magic-dec-12/
-URL:https://weekendscout.app/e/philadelphia/sixers-vs-magic-dec-12/
+DESCRIPTION:The Flyers host the Detroit Red Wings in South Philly on Frida
+ y night. Check ticket prices. Details: https://weekendscout.app/e/philadel
+ phia/flyers-vs-red-wings-dec-18/
+URL:https://weekendscout.app/e/philadelphia/flyers-vs-red-wings-dec-18/
 END:VEVENT
 BEGIN:VEVENT
-UID:philadelphia-flyers-vs-flames-dec-11-fri-0@weekendscout.app
-DTSTAMP:20261214T083456Z
-DTSTART:20261212T000000Z
-DTEND:20261212T020000Z
-SUMMARY:Flyers vs. Calgary Flames
-LOCATION:Xfinity Mobile Arena\, 3601 S Broad St\, Philadelphia\, PA 19148
-DESCRIPTION:The Flyers take on the Flames in a Friday night home game. Che
- ck ticket prices. Details: https://weekendscout.app/e/philadelphia/flyers-
- vs-flames-dec-11/
-URL:https://weekendscout.app/e/philadelphia/flyers-vs-flames-dec-11/
+UID:philadelphia-philadelphia-orchestra-glorious-sound-of-christmas-fri-0@weekendscout.app
+DTSTAMP:20261214T083729Z
+DTSTART:20261219T000000Z
+DTEND:20261219T020000Z
+SUMMARY:The Philadelphia Orchestra: The Glorious Sound of Christmas
+LOCATION:Marian Anderson Hall\, Kimmel Center\, 300 S Broad St\, Philadelp
+ hia\, PA 19102
+DESCRIPTION:The orchestra's annual holiday concert with the Mendelssohn Ch
+ orus\, conductor Anthony Parnther and narrator Charlotte Blake Alston\, fe
+ aturing Polar Express and Home Alone music plus a sing-along. Tickets. Det
+ ails: https://weekendscout.app/e/philadelphia/philadelphia-orchestra-glori
+ ous-sound-of-christmas/
+URL:https://weekendscout.app/e/philadelphia/philadelphia-orchestra-glorious-sound-of-christmas/
+END:VEVENT
+BEGIN:VEVENT
+UID:philadelphia-philadelphia-orchestra-glorious-sound-of-christmas-sat-0@weekendscout.app
+DTSTAMP:20261214T083729Z
+DTSTART:20261220T000000Z
+DTEND:20261220T020000Z
+SUMMARY:The Philadelphia Orchestra: The Glorious Sound of Christmas
+LOCATION:Marian Anderson Hall\, Kimmel Center\, 300 S Broad St\, Philadelp
+ hia\, PA 19102
+DESCRIPTION:The orchestra's annual holiday concert with the Mendelssohn Ch
+ orus\, conductor Anthony Parnther and narrator Charlotte Blake Alston\, fe
+ aturing Polar Express and Home Alone music plus a sing-along. Tickets. Det
+ ails: https://weekendscout.app/e/philadelphia/philadelphia-orchestra-glori
+ ous-sound-of-christmas/
+URL:https://weekendscout.app/e/philadelphia/philadelphia-orchestra-glorious-sound-of-christmas/
+END:VEVENT
+BEGIN:VEVENT
+UID:philadelphia-philadelphia-orchestra-glorious-sound-of-christmas-sun-0@weekendscout.app
+DTSTAMP:20261214T083729Z
+DTSTART:20261220T190000Z
+DTEND:20261220T210000Z
+SUMMARY:The Philadelphia Orchestra: The Glorious Sound of Christmas
+LOCATION:Marian Anderson Hall\, Kimmel Center\, 300 S Broad St\, Philadelp
+ hia\, PA 19102
+DESCRIPTION:The orchestra's annual holiday concert with the Mendelssohn Ch
+ orus\, conductor Anthony Parnther and narrator Charlotte Blake Alston\, fe
+ aturing Polar Express and Home Alone music plus a sing-along. Tickets. Det
+ ails: https://weekendscout.app/e/philadelphia/philadelphia-orchestra-glori
+ ous-sound-of-christmas/
+URL:https://weekendscout.app/e/philadelphia/philadelphia-orchestra-glorious-sound-of-christmas/
+END:VEVENT
+BEGIN:VEVENT
+UID:philadelphia-tuba-christmas-kimmel-sun-0@weekendscout.app
+DTSTAMP:20261214T083729Z
+DTSTART:20261220T170000Z
+DTEND:20261220T190000Z
+SUMMARY:Tuba Christmas
+LOCATION:Commonwealth Plaza\, Kimmel Center\, 300 S Broad St\, Philadelphi
+ a\, PA 19102
+DESCRIPTION:A crowd of tubas and euphoniums plays holiday carols in two fr
+ ee performances inside the Kimmel Center. Free. Details: https://weekendsc
+ out.app/e/philadelphia/tuba-christmas-kimmel/
+URL:https://weekendscout.app/e/philadelphia/tuba-christmas-kimmel/
+END:VEVENT
+BEGIN:VEVENT
+UID:philadelphia-tuba-christmas-kimmel-sun-1@weekendscout.app
+DTSTAMP:20261214T083729Z
+DTSTART:20261220T230000Z
+DTEND:20261221T010000Z
+SUMMARY:Tuba Christmas
+LOCATION:Commonwealth Plaza\, Kimmel Center\, 300 S Broad St\, Philadelphi
+ a\, PA 19102
+DESCRIPTION:A crowd of tubas and euphoniums plays holiday carols in two fr
+ ee performances inside the Kimmel Center. Free. Details: https://weekendsc
+ out.app/e/philadelphia/tuba-christmas-kimmel/
+URL:https://weekendscout.app/e/philadelphia/tuba-christmas-kimmel/
 END:VEVENT
 BEGIN:VEVENT
 UID:philadelphia-philadelphia-ballet-nutcracker-fri-0@weekendscout.app
-DTSTAMP:20261214T083456Z
-DTSTART:20261212T000000Z
-DTEND:20261212T020000Z
+DTSTAMP:20261214T083729Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+TRANSP:TRANSPARENT
 SUMMARY:George Balanchine's The Nutcracker
 LOCATION:Academy of Music\, 240 S Broad St\, Philadelphia\, PA 19102
-DESCRIPTION:Philadelphia Ballet's holiday classic\, with Tchaikovsky's sco
- re and the growing Christmas tree\, at the historic Academy of Music. Tick
- ets. Details: https://weekendscout.app/e/philadelphia/philadelphia-ballet-
- nutcracker/
+DESCRIPTION:Philadelphia Ballet's holiday classic with Tchaikovsky's score
+ \, running through Dec 31 at the Academy of Music. Tickets. Details: https
+ ://weekendscout.app/e/philadelphia/philadelphia-ballet-nutcracker/
 URL:https://weekendscout.app/e/philadelphia/philadelphia-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:philadelphia-philadelphia-ballet-nutcracker-sat-0@weekendscout.app
-DTSTAMP:20261214T083456Z
-DTSTART:20261212T170000Z
-DTEND:20261212T190000Z
+DTSTAMP:20261214T083729Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+TRANSP:TRANSPARENT
 SUMMARY:George Balanchine's The Nutcracker
 LOCATION:Academy of Music\, 240 S Broad St\, Philadelphia\, PA 19102
-DESCRIPTION:Philadelphia Ballet's holiday classic\, with Tchaikovsky's sco
- re and the growing Christmas tree\, at the historic Academy of Music. Tick
- ets. Details: https://weekendscout.app/e/philadelphia/philadelphia-ballet-
- nutcracker/
-URL:https://weekendscout.app/e/philadelphia/philadelphia-ballet-nutcracker/
-END:VEVENT
-BEGIN:VEVENT
-UID:philadelphia-philadelphia-ballet-nutcracker-sat-1@weekendscout.app
-DTSTAMP:20261214T083456Z
-DTSTART:20261212T220000Z
-DTEND:20261213T000000Z
-SUMMARY:George Balanchine's The Nutcracker
-LOCATION:Academy of Music\, 240 S Broad St\, Philadelphia\, PA 19102
-DESCRIPTION:Philadelphia Ballet's holiday classic\, with Tchaikovsky's sco
- re and the growing Christmas tree\, at the historic Academy of Music. Tick
- ets. Details: https://weekendscout.app/e/philadelphia/philadelphia-ballet-
- nutcracker/
+DESCRIPTION:Philadelphia Ballet's holiday classic with Tchaikovsky's score
+ \, running through Dec 31 at the Academy of Music. Tickets. Details: https
+ ://weekendscout.app/e/philadelphia/philadelphia-ballet-nutcracker/
 URL:https://weekendscout.app/e/philadelphia/philadelphia-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:philadelphia-philadelphia-ballet-nutcracker-sun-0@weekendscout.app
-DTSTAMP:20261214T083456Z
-DTSTART:20261213T170000Z
-DTEND:20261213T190000Z
+DTSTAMP:20261214T083729Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
 SUMMARY:George Balanchine's The Nutcracker
 LOCATION:Academy of Music\, 240 S Broad St\, Philadelphia\, PA 19102
-DESCRIPTION:Philadelphia Ballet's holiday classic\, with Tchaikovsky's sco
- re and the growing Christmas tree\, at the historic Academy of Music. Tick
- ets. Details: https://weekendscout.app/e/philadelphia/philadelphia-ballet-
- nutcracker/
+DESCRIPTION:Philadelphia Ballet's holiday classic with Tchaikovsky's score
+ \, running through Dec 31 at the Academy of Music. Tickets. Details: https
+ ://weekendscout.app/e/philadelphia/philadelphia-ballet-nutcracker/
 URL:https://weekendscout.app/e/philadelphia/philadelphia-ballet-nutcracker/
-END:VEVENT
-BEGIN:VEVENT
-UID:philadelphia-philadelphia-ballet-nutcracker-sun-1@weekendscout.app
-DTSTAMP:20261214T083456Z
-DTSTART:20261213T220000Z
-DTEND:20261214T000000Z
-SUMMARY:George Balanchine's The Nutcracker
-LOCATION:Academy of Music\, 240 S Broad St\, Philadelphia\, PA 19102
-DESCRIPTION:Philadelphia Ballet's holiday classic\, with Tchaikovsky's sco
- re and the growing Christmas tree\, at the historic Academy of Music. Tick
- ets. Details: https://weekendscout.app/e/philadelphia/philadelphia-ballet-
- nutcracker/
-URL:https://weekendscout.app/e/philadelphia/philadelphia-ballet-nutcracker/
-END:VEVENT
-BEGIN:VEVENT
-UID:philadelphia-philly-holiday-spectacular-fri-0@weekendscout.app
-DTSTAMP:20261214T083456Z
-DTSTART:20261212T003000Z
-DTEND:20261212T023000Z
-SUMMARY:Philly POPS: A Philly Holiday Spectacular
-LOCATION:Marian Anderson Hall\, Kimmel Center\, 300 S Broad St\, Philadelp
- hia\, PA 19102
-DESCRIPTION:The Philly POPS' annual holiday show of seasonal favorites\, a
- bout two hours with an intermission. Tickets. Details: https://weekendscou
- t.app/e/philadelphia/philly-holiday-spectacular/
-URL:https://weekendscout.app/e/philadelphia/philly-holiday-spectacular/
-END:VEVENT
-BEGIN:VEVENT
-UID:philadelphia-philly-holiday-spectacular-sat-0@weekendscout.app
-DTSTAMP:20261214T083456Z
-DTSTART:20261212T190000Z
-DTEND:20261212T210000Z
-SUMMARY:Philly POPS: A Philly Holiday Spectacular
-LOCATION:Marian Anderson Hall\, Kimmel Center\, 300 S Broad St\, Philadelp
- hia\, PA 19102
-DESCRIPTION:The Philly POPS' annual holiday show of seasonal favorites\, a
- bout two hours with an intermission. Tickets. Details: https://weekendscou
- t.app/e/philadelphia/philly-holiday-spectacular/
-URL:https://weekendscout.app/e/philadelphia/philly-holiday-spectacular/
-END:VEVENT
-BEGIN:VEVENT
-UID:philadelphia-philly-holiday-spectacular-sun-0@weekendscout.app
-DTSTAMP:20261214T083456Z
-DTSTART:20261214T000000Z
-DTEND:20261214T020000Z
-SUMMARY:Philly POPS: A Philly Holiday Spectacular
-LOCATION:Marian Anderson Hall\, Kimmel Center\, 300 S Broad St\, Philadelp
- hia\, PA 19102
-DESCRIPTION:The Philly POPS' annual holiday show of seasonal favorites\, a
- bout two hours with an intermission. Tickets. Details: https://weekendscou
- t.app/e/philadelphia/philly-holiday-spectacular/
-URL:https://weekendscout.app/e/philadelphia/philly-holiday-spectacular/
-END:VEVENT
-BEGIN:VEVENT
-UID:philadelphia-wrti-silent-night-sing-in-fri-0@weekendscout.app
-DTSTAMP:20261214T083456Z
-DTSTART:20261211T221000Z
-DTEND:20261211T234500Z
-SUMMARY:WRTI Silent Night Sing-In & Swing-In
-LOCATION:Commonwealth Plaza\, Kimmel Center\, 300 S Broad St\, Philadelphi
- a\, PA 19102
-DESCRIPTION:A free group sing-along of "Silent Night" followed by a jazz s
- wing party with Josh Lee and Extended Family. Arrive by 4:45 p.m.\; regist
- ering ahead helps organizers plan. Free (registration encouraged). Details
- : https://weekendscout.app/e/philadelphia/wrti-silent-night-sing-in/
-URL:https://weekendscout.app/e/philadelphia/wrti-silent-night-sing-in/
 END:VEVENT
 BEGIN:VEVENT
 UID:philadelphia-christmas-village-love-park-fri-0@weekendscout.app
-DTSTAMP:20261214T083456Z
-DTSTART:20261211T170000Z
-DTEND:20261212T020000Z
+DTSTAMP:20261214T083729Z
+DTSTART:20261218T170000Z
+DTEND:20261219T020000Z
 SUMMARY:Christmas Village in Philadelphia
 LOCATION:LOVE Park & City Hall\, 1500 Arch St\, Philadelphia\, PA 19102
-DESCRIPTION:A German-style outdoor holiday market with vendor huts\, mulle
- d wine\, food and a carousel next to City Hall. Free. Details: https://wee
- kendscout.app/e/philadelphia/christmas-village-love-park/
+DESCRIPTION:A German-style Christmas market with European food\, mulled dr
+ inks\, gifts and a two-tier carousel in the City Hall courtyard. Free. Det
+ ails: https://weekendscout.app/e/philadelphia/christmas-village-love-park/
 URL:https://weekendscout.app/e/philadelphia/christmas-village-love-park/
 END:VEVENT
 BEGIN:VEVENT
 UID:philadelphia-christmas-village-love-park-sat-0@weekendscout.app
-DTSTAMP:20261214T083456Z
-DTSTART:20261212T170000Z
-DTEND:20261213T020000Z
+DTSTAMP:20261214T083729Z
+DTSTART:20261219T170000Z
+DTEND:20261220T020000Z
 SUMMARY:Christmas Village in Philadelphia
 LOCATION:LOVE Park & City Hall\, 1500 Arch St\, Philadelphia\, PA 19102
-DESCRIPTION:A German-style outdoor holiday market with vendor huts\, mulle
- d wine\, food and a carousel next to City Hall. Free. Details: https://wee
- kendscout.app/e/philadelphia/christmas-village-love-park/
+DESCRIPTION:A German-style Christmas market with European food\, mulled dr
+ inks\, gifts and a two-tier carousel in the City Hall courtyard. Free. Det
+ ails: https://weekendscout.app/e/philadelphia/christmas-village-love-park/
 URL:https://weekendscout.app/e/philadelphia/christmas-village-love-park/
 END:VEVENT
 BEGIN:VEVENT
 UID:philadelphia-christmas-village-love-park-sun-0@weekendscout.app
-DTSTAMP:20261214T083456Z
-DTSTART:20261213T170000Z
-DTEND:20261214T010000Z
+DTSTAMP:20261214T083729Z
+DTSTART:20261220T170000Z
+DTEND:20261221T010000Z
 SUMMARY:Christmas Village in Philadelphia
 LOCATION:LOVE Park & City Hall\, 1500 Arch St\, Philadelphia\, PA 19102
-DESCRIPTION:A German-style outdoor holiday market with vendor huts\, mulle
- d wine\, food and a carousel next to City Hall. Free. Details: https://wee
- kendscout.app/e/philadelphia/christmas-village-love-park/
+DESCRIPTION:A German-style Christmas market with European food\, mulled dr
+ inks\, gifts and a two-tier carousel in the City Hall courtyard. Free. Det
+ ails: https://weekendscout.app/e/philadelphia/christmas-village-love-park/
 URL:https://weekendscout.app/e/philadelphia/christmas-village-love-park/
 END:VEVENT
 BEGIN:VEVENT
 UID:philadelphia-franklin-square-electrical-spectacle-fri-0@weekendscout.app
-DTSTAMP:20261214T083456Z
-DTSTART:20261211T220000Z
-DTEND:20261212T020000Z
+DTSTAMP:20261214T083729Z
+DTSTART:20261218T220000Z
+DTEND:20261219T020000Z
 SUMMARY:Holidays in Franklin Square & Electrical Spectacle Light Show
 LOCATION:Franklin Square\, 200 N 6th St\, Philadelphia\, PA 19106
-DESCRIPTION:A free light show set to music runs every 30 minutes from 5 pm
- \, with fire pits\, seasonal drinks\, mini golf and carousel rides (ticket
- s for those). Free. Details: https://weekendscout.app/e/philadelphia/frank
- lin-square-electrical-spectacle/
+DESCRIPTION:Free fountain light shows run every 30 minutes from 5 p.m. in 
+ a festive park with pay-as-you-go treats and attractions. Free. Details: h
+ ttps://weekendscout.app/e/philadelphia/franklin-square-electrical-spectacl
+ e/
 URL:https://weekendscout.app/e/philadelphia/franklin-square-electrical-spectacle/
 END:VEVENT
 BEGIN:VEVENT
 UID:philadelphia-franklin-square-electrical-spectacle-sat-0@weekendscout.app
-DTSTAMP:20261214T083456Z
-DTSTART:20261212T220000Z
-DTEND:20261213T020000Z
+DTSTAMP:20261214T083729Z
+DTSTART:20261219T220000Z
+DTEND:20261220T020000Z
 SUMMARY:Holidays in Franklin Square & Electrical Spectacle Light Show
 LOCATION:Franklin Square\, 200 N 6th St\, Philadelphia\, PA 19106
-DESCRIPTION:A free light show set to music runs every 30 minutes from 5 pm
- \, with fire pits\, seasonal drinks\, mini golf and carousel rides (ticket
- s for those). Free. Details: https://weekendscout.app/e/philadelphia/frank
- lin-square-electrical-spectacle/
+DESCRIPTION:Free fountain light shows run every 30 minutes from 5 p.m. in 
+ a festive park with pay-as-you-go treats and attractions. Free. Details: h
+ ttps://weekendscout.app/e/philadelphia/franklin-square-electrical-spectacl
+ e/
 URL:https://weekendscout.app/e/philadelphia/franklin-square-electrical-spectacle/
 END:VEVENT
 BEGIN:VEVENT
 UID:philadelphia-franklin-square-electrical-spectacle-sun-0@weekendscout.app
-DTSTAMP:20261214T083456Z
-DTSTART:20261213T220000Z
-DTEND:20261214T020000Z
+DTSTAMP:20261214T083729Z
+DTSTART:20261220T220000Z
+DTEND:20261221T020000Z
 SUMMARY:Holidays in Franklin Square & Electrical Spectacle Light Show
 LOCATION:Franklin Square\, 200 N 6th St\, Philadelphia\, PA 19106
-DESCRIPTION:A free light show set to music runs every 30 minutes from 5 pm
- \, with fire pits\, seasonal drinks\, mini golf and carousel rides (ticket
- s for those). Free. Details: https://weekendscout.app/e/philadelphia/frank
- lin-square-electrical-spectacle/
+DESCRIPTION:Free fountain light shows run every 30 minutes from 5 p.m. in 
+ a festive park with pay-as-you-go treats and attractions. Free. Details: h
+ ttps://weekendscout.app/e/philadelphia/franklin-square-electrical-spectacl
+ e/
 URL:https://weekendscout.app/e/philadelphia/franklin-square-electrical-spectacle/
 END:VEVENT
 BEGIN:VEVENT
 UID:philadelphia-blue-cross-riverrink-winterfest-fri-0@weekendscout.app
-DTSTAMP:20261214T083456Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
+DTSTAMP:20261214T083729Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
 TRANSP:TRANSPARENT
 SUMMARY:Blue Cross RiverRink Winterfest
 LOCATION:Penn's Landing\, 101 S Columbus Blvd\, Philadelphia\, PA 19106
-DESCRIPTION:Outdoor skating on the Delaware waterfront with a winter villa
- ge of lodges and food. Entry is free\; skating is $5 per session plus $12 
- skate rental. Free entry\; skating $5. Details: https://weekendscout.app/e
- /philadelphia/blue-cross-riverrink-winterfest/
+DESCRIPTION:Free-to-enter winter village on the Delaware waterfront\; time
+ d skate sessions are $5 and rentals $12\, so book ahead. Free entry\; skat
+ ing $5. Details: https://weekendscout.app/e/philadelphia/blue-cross-riverr
+ ink-winterfest/
 URL:https://weekendscout.app/e/philadelphia/blue-cross-riverrink-winterfest/
 END:VEVENT
 BEGIN:VEVENT
 UID:philadelphia-blue-cross-riverrink-winterfest-sat-0@weekendscout.app
-DTSTAMP:20261214T083456Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
+DTSTAMP:20261214T083729Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
 TRANSP:TRANSPARENT
 SUMMARY:Blue Cross RiverRink Winterfest
 LOCATION:Penn's Landing\, 101 S Columbus Blvd\, Philadelphia\, PA 19106
-DESCRIPTION:Outdoor skating on the Delaware waterfront with a winter villa
- ge of lodges and food. Entry is free\; skating is $5 per session plus $12 
- skate rental. Free entry\; skating $5. Details: https://weekendscout.app/e
- /philadelphia/blue-cross-riverrink-winterfest/
+DESCRIPTION:Free-to-enter winter village on the Delaware waterfront\; time
+ d skate sessions are $5 and rentals $12\, so book ahead. Free entry\; skat
+ ing $5. Details: https://weekendscout.app/e/philadelphia/blue-cross-riverr
+ ink-winterfest/
 URL:https://weekendscout.app/e/philadelphia/blue-cross-riverrink-winterfest/
 END:VEVENT
 BEGIN:VEVENT
 UID:philadelphia-blue-cross-riverrink-winterfest-sun-0@weekendscout.app
-DTSTAMP:20261214T083456Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTAMP:20261214T083729Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
 TRANSP:TRANSPARENT
 SUMMARY:Blue Cross RiverRink Winterfest
 LOCATION:Penn's Landing\, 101 S Columbus Blvd\, Philadelphia\, PA 19106
-DESCRIPTION:Outdoor skating on the Delaware waterfront with a winter villa
- ge of lodges and food. Entry is free\; skating is $5 per session plus $12 
- skate rental. Free entry\; skating $5. Details: https://weekendscout.app/e
- /philadelphia/blue-cross-riverrink-winterfest/
+DESCRIPTION:Free-to-enter winter village on the Delaware waterfront\; time
+ d skate sessions are $5 and rentals $12\, so book ahead. Free entry\; skat
+ ing $5. Details: https://weekendscout.app/e/philadelphia/blue-cross-riverr
+ ink-winterfest/
 URL:https://weekendscout.app/e/philadelphia/blue-cross-riverrink-winterfest/
 END:VEVENT
 BEGIN:VEVENT
 UID:philadelphia-wanamaker-while-we-wait-fri-0@weekendscout.app
-DTSTAMP:20261214T083456Z
-DTSTART:20261211T220000Z
-DTEND:20261212T010000Z
+DTSTAMP:20261214T083729Z
+DTSTART:20261218T220000Z
+DTEND:20261219T010000Z
 SUMMARY:Wanamaker "While We Wait" Holiday Experience
 LOCATION:Independence Visitor Center\, 599 Market St\, Philadelphia\, PA 1
  9106
-DESCRIPTION:The Wanamaker Light Show is on break until 2028. Instead\, the
-  Independence Visitor Center runs free screenings every half hour from 5 t
- o 8 pm\, first come\, first served. Free. Details: https://weekendscout.ap
- p/e/philadelphia/wanamaker-while-we-wait/
+DESCRIPTION:With the Wanamaker Light Show on pause\, this free screening e
+ xperience brings it back every half hour through Dec 23. Free. Details: ht
+ tps://weekendscout.app/e/philadelphia/wanamaker-while-we-wait/
 URL:https://weekendscout.app/e/philadelphia/wanamaker-while-we-wait/
 END:VEVENT
 BEGIN:VEVENT
 UID:philadelphia-wanamaker-while-we-wait-sat-0@weekendscout.app
-DTSTAMP:20261214T083456Z
-DTSTART:20261212T220000Z
-DTEND:20261213T010000Z
+DTSTAMP:20261214T083729Z
+DTSTART:20261219T220000Z
+DTEND:20261220T010000Z
 SUMMARY:Wanamaker "While We Wait" Holiday Experience
 LOCATION:Independence Visitor Center\, 599 Market St\, Philadelphia\, PA 1
  9106
-DESCRIPTION:The Wanamaker Light Show is on break until 2028. Instead\, the
-  Independence Visitor Center runs free screenings every half hour from 5 t
- o 8 pm\, first come\, first served. Free. Details: https://weekendscout.ap
- p/e/philadelphia/wanamaker-while-we-wait/
+DESCRIPTION:With the Wanamaker Light Show on pause\, this free screening e
+ xperience brings it back every half hour through Dec 23. Free. Details: ht
+ tps://weekendscout.app/e/philadelphia/wanamaker-while-we-wait/
 URL:https://weekendscout.app/e/philadelphia/wanamaker-while-we-wait/
 END:VEVENT
 BEGIN:VEVENT
 UID:philadelphia-wanamaker-while-we-wait-sun-0@weekendscout.app
-DTSTAMP:20261214T083456Z
-DTSTART:20261213T220000Z
-DTEND:20261214T010000Z
+DTSTAMP:20261214T083729Z
+DTSTART:20261220T220000Z
+DTEND:20261221T010000Z
 SUMMARY:Wanamaker "While We Wait" Holiday Experience
 LOCATION:Independence Visitor Center\, 599 Market St\, Philadelphia\, PA 1
  9106
-DESCRIPTION:The Wanamaker Light Show is on break until 2028. Instead\, the
-  Independence Visitor Center runs free screenings every half hour from 5 t
- o 8 pm\, first come\, first served. Free. Details: https://weekendscout.ap
- p/e/philadelphia/wanamaker-while-we-wait/
+DESCRIPTION:With the Wanamaker Light Show on pause\, this free screening e
+ xperience brings it back every half hour through Dec 23. Free. Details: ht
+ tps://weekendscout.app/e/philadelphia/wanamaker-while-we-wait/
 URL:https://weekendscout.app/e/philadelphia/wanamaker-while-we-wait/
 END:VEVENT
 BEGIN:VEVENT
-UID:philadelphia-helium-sophie-buddle-sun-0@weekendscout.app
-DTSTAMP:20261214T083456Z
-DTSTART:20261214T000000Z
-DTEND:20261214T020000Z
-SUMMARY:Sophie Buddle at Helium Comedy Club
-LOCATION:Helium Comedy Club\, 2031 Sansom St\, Philadelphia\, PA 19103
-DESCRIPTION:Stand-up from comedian Sophie Buddle on Sunday night in Ritten
- house. Sam Tallent also headlines Helium Dec 10–12. Tickets. Details: ht
- tps://weekendscout.app/e/philadelphia/helium-sophie-buddle/
-URL:https://weekendscout.app/e/philadelphia/helium-sophie-buddle/
+UID:philadelphia-vladimir-caamano-punch-line-fri-0@weekendscout.app
+DTSTAMP:20261214T083729Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+TRANSP:TRANSPARENT
+SUMMARY:Vladimir Caamaño at Punch Line Philly
+LOCATION:Punch Line Philly\, 33 E Laurel St\, Philadelphia\, PA 19123
+DESCRIPTION:Comedian Vladimir Caamaño plays Punch Line Philly on Friday a
+ nd two shows Saturday. Tickets. Details: https://weekendscout.app/e/philad
+ elphia/vladimir-caamano-punch-line/
+URL:https://weekendscout.app/e/philadelphia/vladimir-caamano-punch-line/
 END:VEVENT
 BEGIN:VEVENT
-UID:philadelphia-longwood-christmas-fri-0@weekendscout.app
-DTSTAMP:20261214T083456Z
-DTSTART:20261211T150000Z
-DTEND:20261212T040000Z
-SUMMARY:A Longwood Christmas
-LOCATION:Longwood Gardens\, 1001 Longwood Rd\, Kennett Square\, PA 19348
-DESCRIPTION:Longwood's indoor and outdoor gardens are decorated with holid
- ay lights and displays. Open daily 10 am–11 pm with timed tickets\, abou
- t 30 miles west of Center City. Timed tickets. Details: https://weekendsco
- ut.app/e/philadelphia/longwood-christmas/
-URL:https://weekendscout.app/e/philadelphia/longwood-christmas/
-END:VEVENT
-BEGIN:VEVENT
-UID:philadelphia-longwood-christmas-sat-0@weekendscout.app
-DTSTAMP:20261214T083456Z
-DTSTART:20261212T150000Z
-DTEND:20261213T040000Z
-SUMMARY:A Longwood Christmas
-LOCATION:Longwood Gardens\, 1001 Longwood Rd\, Kennett Square\, PA 19348
-DESCRIPTION:Longwood's indoor and outdoor gardens are decorated with holid
- ay lights and displays. Open daily 10 am–11 pm with timed tickets\, abou
- t 30 miles west of Center City. Timed tickets. Details: https://weekendsco
- ut.app/e/philadelphia/longwood-christmas/
-URL:https://weekendscout.app/e/philadelphia/longwood-christmas/
-END:VEVENT
-BEGIN:VEVENT
-UID:philadelphia-longwood-christmas-sun-0@weekendscout.app
-DTSTAMP:20261214T083456Z
-DTSTART:20261213T150000Z
-DTEND:20261214T040000Z
-SUMMARY:A Longwood Christmas
-LOCATION:Longwood Gardens\, 1001 Longwood Rd\, Kennett Square\, PA 19348
-DESCRIPTION:Longwood's indoor and outdoor gardens are decorated with holid
- ay lights and displays. Open daily 10 am–11 pm with timed tickets\, abou
- t 30 miles west of Center City. Timed tickets. Details: https://weekendsco
- ut.app/e/philadelphia/longwood-christmas/
-URL:https://weekendscout.app/e/philadelphia/longwood-christmas/
+UID:philadelphia-vladimir-caamano-punch-line-sat-0@weekendscout.app
+DTSTAMP:20261214T083729Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+TRANSP:TRANSPARENT
+SUMMARY:Vladimir Caamaño at Punch Line Philly
+LOCATION:Punch Line Philly\, 33 E Laurel St\, Philadelphia\, PA 19123
+DESCRIPTION:Comedian Vladimir Caamaño plays Punch Line Philly on Friday a
+ nd two shows Saturday. Tickets. Details: https://weekendscout.app/e/philad
+ elphia/vladimir-caamano-punch-line/
+URL:https://weekendscout.app/e/philadelphia/vladimir-caamano-punch-line/
 END:VEVENT
 END:VCALENDAR
