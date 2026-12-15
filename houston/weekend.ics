@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:houston-houston-ballet-nutcracker-fri-0@weekendscout.app
-DTSTAMP:20261214T200324Z
+DTSTAMP:20261215T083910Z
 DTSTART:20261218T190000Z
 DTEND:20261218T210000Z
 SUMMARY:Houston Ballet: The Nutcracker
@@ -22,7 +22,7 @@ URL:https://weekendscout.app/e/houston/houston-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:houston-houston-ballet-nutcracker-sat-0@weekendscout.app
-DTSTAMP:20261214T200324Z
+DTSTAMP:20261215T083910Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 TRANSP:TRANSPARENT
@@ -36,7 +36,7 @@ URL:https://weekendscout.app/e/houston/houston-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:houston-houston-ballet-nutcracker-sun-0@weekendscout.app
-DTSTAMP:20261214T200324Z
+DTSTAMP:20261215T083910Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 TRANSP:TRANSPARENT
@@ -50,7 +50,7 @@ URL:https://weekendscout.app/e/houston/houston-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:houston-houston-symphony-messiah-fri-0@weekendscout.app
-DTSTAMP:20261214T200324Z
+DTSTAMP:20261215T083910Z
 DTSTART:20261219T013000Z
 DTEND:20261219T033000Z
 SUMMARY:Houston Symphony: Handel's Messiah
@@ -63,7 +63,7 @@ URL:https://weekendscout.app/e/houston/houston-symphony-messiah/
 END:VEVENT
 BEGIN:VEVENT
 UID:houston-houston-symphony-messiah-sat-0@weekendscout.app
-DTSTAMP:20261214T200324Z
+DTSTAMP:20261215T083910Z
 DTSTART:20261220T013000Z
 DTEND:20261220T033000Z
 SUMMARY:Houston Symphony: Handel's Messiah
@@ -76,7 +76,7 @@ URL:https://weekendscout.app/e/houston/houston-symphony-messiah/
 END:VEVENT
 BEGIN:VEVENT
 UID:houston-houston-symphony-messiah-sun-0@weekendscout.app
-DTSTAMP:20261214T200324Z
+DTSTAMP:20261215T083910Z
 DTSTART:20261220T200000Z
 DTEND:20261220T220000Z
 SUMMARY:Houston Symphony: Handel's Messiah
@@ -89,7 +89,7 @@ URL:https://weekendscout.app/e/houston/houston-symphony-messiah/
 END:VEVENT
 BEGIN:VEVENT
 UID:houston-houston-symphony-joyful-fanfares-sat-0@weekendscout.app
-DTSTAMP:20261214T200324Z
+DTSTAMP:20261215T083910Z
 DTSTART:20261219T200000Z
 DTEND:20261219T220000Z
 SUMMARY:Joyful Fanfares: Holiday Brass Spectacular
@@ -103,7 +103,7 @@ URL:https://weekendscout.app/e/houston/houston-symphony-joyful-fanfares/
 END:VEVENT
 BEGIN:VEVENT
 UID:houston-houston-symphony-joyful-fanfares-sun-0@weekendscout.app
-DTSTAMP:20261214T200324Z
+DTSTAMP:20261215T083910Z
 DTSTART:20261221T003000Z
 DTEND:20261221T023000Z
 SUMMARY:Joyful Fanfares: Holiday Brass Spectacular
@@ -117,7 +117,7 @@ URL:https://weekendscout.app/e/houston/houston-symphony-joyful-fanfares/
 END:VEVENT
 BEGIN:VEVENT
 UID:houston-alley-theatre-a-christmas-carol-fri-0@weekendscout.app
-DTSTAMP:20261214T200324Z
+DTSTAMP:20261215T083910Z
 DTSTART:20261219T010000Z
 DTEND:20261219T030000Z
 SUMMARY:A Christmas Carol
@@ -131,7 +131,7 @@ URL:https://weekendscout.app/e/houston/alley-theatre-a-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:houston-alley-theatre-a-christmas-carol-sat-0@weekendscout.app
-DTSTAMP:20261214T200324Z
+DTSTAMP:20261215T083910Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 TRANSP:TRANSPARENT
@@ -146,7 +146,7 @@ URL:https://weekendscout.app/e/houston/alley-theatre-a-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:houston-alley-theatre-a-christmas-carol-sun-0@weekendscout.app
-DTSTAMP:20261214T200324Z
+DTSTAMP:20261215T083910Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 TRANSP:TRANSPARENT
@@ -161,7 +161,7 @@ URL:https://weekendscout.app/e/houston/alley-theatre-a-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:houston-texans-vs-jaguars-sun-0@weekendscout.app
-DTSTAMP:20261214T200324Z
+DTSTAMP:20261215T083910Z
 DTSTART:20261220T180000Z
 DTEND:20261220T200000Z
 SUMMARY:Texans vs. Jacksonville Jaguars
@@ -173,7 +173,7 @@ URL:https://weekendscout.app/e/houston/texans-vs-jaguars/
 END:VEVENT
 BEGIN:VEVENT
 UID:houston-deray-davis-houston-improv-fri-0@weekendscout.app
-DTSTAMP:20261214T200324Z
+DTSTAMP:20261215T083910Z
 DTSTART:20261219T013000Z
 DTEND:20261219T033000Z
 SUMMARY:DeRay Davis
@@ -185,7 +185,7 @@ URL:https://weekendscout.app/e/houston/deray-davis-houston-improv/
 END:VEVENT
 BEGIN:VEVENT
 UID:houston-deray-davis-houston-improv-fri-1@weekendscout.app
-DTSTAMP:20261214T200324Z
+DTSTAMP:20261215T083910Z
 DTSTART:20261219T034500Z
 DTEND:20261219T054500Z
 SUMMARY:DeRay Davis
@@ -197,7 +197,7 @@ URL:https://weekendscout.app/e/houston/deray-davis-houston-improv/
 END:VEVENT
 BEGIN:VEVENT
 UID:houston-deray-davis-houston-improv-sat-0@weekendscout.app
-DTSTAMP:20261214T200324Z
+DTSTAMP:20261215T083910Z
 DTSTART:20261220T010000Z
 DTEND:20261220T030000Z
 SUMMARY:DeRay Davis
@@ -209,7 +209,7 @@ URL:https://weekendscout.app/e/houston/deray-davis-houston-improv/
 END:VEVENT
 BEGIN:VEVENT
 UID:houston-deray-davis-houston-improv-sat-1@weekendscout.app
-DTSTAMP:20261214T200324Z
+DTSTAMP:20261215T083910Z
 DTSTART:20261220T033000Z
 DTEND:20261220T053000Z
 SUMMARY:DeRay Davis
@@ -221,7 +221,7 @@ URL:https://weekendscout.app/e/houston/deray-davis-houston-improv/
 END:VEVENT
 BEGIN:VEVENT
 UID:houston-deray-davis-houston-improv-sun-0@weekendscout.app
-DTSTAMP:20261214T200324Z
+DTSTAMP:20261215T083910Z
 DTSTART:20261221T000000Z
 DTEND:20261221T020000Z
 SUMMARY:DeRay Davis
@@ -233,7 +233,7 @@ URL:https://weekendscout.app/e/houston/deray-davis-houston-improv/
 END:VEVENT
 BEGIN:VEVENT
 UID:houston-houston-zoo-lights-fri-0@weekendscout.app
-DTSTAMP:20261214T200324Z
+DTSTAMP:20261215T083910Z
 DTSTART:20261218T233000Z
 DTEND:20261219T043000Z
 SUMMARY:Zoo Lights
@@ -245,7 +245,7 @@ URL:https://weekendscout.app/e/houston/houston-zoo-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:houston-houston-zoo-lights-sat-0@weekendscout.app
-DTSTAMP:20261214T200324Z
+DTSTAMP:20261215T083910Z
 DTSTART:20261219T233000Z
 DTEND:20261220T043000Z
 SUMMARY:Zoo Lights
@@ -257,7 +257,7 @@ URL:https://weekendscout.app/e/houston/houston-zoo-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:houston-houston-zoo-lights-sun-0@weekendscout.app
-DTSTAMP:20261214T200324Z
+DTSTAMP:20261215T083910Z
 DTSTART:20261220T233000Z
 DTEND:20261221T043000Z
 SUMMARY:Zoo Lights
@@ -269,7 +269,7 @@ URL:https://weekendscout.app/e/houston/houston-zoo-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:houston-houston-botanic-garden-radiant-nature-fri-0@weekendscout.app
-DTSTAMP:20261214T200324Z
+DTSTAMP:20261215T083910Z
 DTSTART:20261219T000000Z
 DTEND:20261219T040000Z
 SUMMARY:Radiant Nature
@@ -282,7 +282,7 @@ URL:https://weekendscout.app/e/houston/houston-botanic-garden-radiant-nature/
 END:VEVENT
 BEGIN:VEVENT
 UID:houston-houston-botanic-garden-radiant-nature-sat-0@weekendscout.app
-DTSTAMP:20261214T200324Z
+DTSTAMP:20261215T083910Z
 DTSTART:20261220T000000Z
 DTEND:20261220T040000Z
 SUMMARY:Radiant Nature
@@ -295,7 +295,7 @@ URL:https://weekendscout.app/e/houston/houston-botanic-garden-radiant-nature/
 END:VEVENT
 BEGIN:VEVENT
 UID:houston-houston-botanic-garden-radiant-nature-sun-0@weekendscout.app
-DTSTAMP:20261214T200324Z
+DTSTAMP:20261215T083910Z
 DTSTART:20261221T000000Z
 DTEND:20261221T040000Z
 SUMMARY:Radiant Nature
@@ -308,7 +308,7 @@ URL:https://weekendscout.app/e/houston/houston-botanic-garden-radiant-nature/
 END:VEVENT
 BEGIN:VEVENT
 UID:houston-ice-at-discovery-green-fri-0@weekendscout.app
-DTSTAMP:20261214T200324Z
+DTSTAMP:20261215T083910Z
 DTSTART:20261218T230000Z
 DTEND:20261219T050000Z
 SUMMARY:Ice at Discovery Green
@@ -322,7 +322,7 @@ URL:https://weekendscout.app/e/houston/ice-at-discovery-green/
 END:VEVENT
 BEGIN:VEVENT
 UID:houston-ice-at-discovery-green-sat-0@weekendscout.app
-DTSTAMP:20261214T200324Z
+DTSTAMP:20261215T083910Z
 DTSTART:20261219T170000Z
 DTEND:20261220T050000Z
 SUMMARY:Ice at Discovery Green
@@ -336,7 +336,7 @@ URL:https://weekendscout.app/e/houston/ice-at-discovery-green/
 END:VEVENT
 BEGIN:VEVENT
 UID:houston-ice-at-discovery-green-sun-0@weekendscout.app
-DTSTAMP:20261214T200324Z
+DTSTAMP:20261215T083910Z
 DTSTART:20261220T170000Z
 DTEND:20261221T020000Z
 SUMMARY:Ice at Discovery Green
@@ -350,7 +350,7 @@ URL:https://weekendscout.app/e/houston/ice-at-discovery-green/
 END:VEVENT
 BEGIN:VEVENT
 UID:houston-astros-light-up-the-park-fri-0@weekendscout.app
-DTSTAMP:20261214T200324Z
+DTSTAMP:20261215T083910Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 TRANSP:TRANSPARENT
@@ -364,7 +364,7 @@ URL:https://weekendscout.app/e/houston/astros-light-up-the-park/
 END:VEVENT
 BEGIN:VEVENT
 UID:houston-astros-light-up-the-park-sat-0@weekendscout.app
-DTSTAMP:20261214T200324Z
+DTSTAMP:20261215T083910Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 TRANSP:TRANSPARENT
@@ -378,7 +378,7 @@ URL:https://weekendscout.app/e/houston/astros-light-up-the-park/
 END:VEVENT
 BEGIN:VEVENT
 UID:houston-astros-light-up-the-park-sun-0@weekendscout.app
-DTSTAMP:20261214T200324Z
+DTSTAMP:20261215T083910Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 TRANSP:TRANSPARENT
@@ -392,7 +392,7 @@ URL:https://weekendscout.app/e/houston/astros-light-up-the-park/
 END:VEVENT
 BEGIN:VEVENT
 UID:houston-downtown-city-lights-fri-0@weekendscout.app
-DTSTAMP:20261214T200324Z
+DTSTAMP:20261215T083910Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 TRANSP:TRANSPARENT
@@ -407,7 +407,7 @@ URL:https://weekendscout.app/e/houston/downtown-city-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:houston-downtown-city-lights-sat-0@weekendscout.app
-DTSTAMP:20261214T200324Z
+DTSTAMP:20261215T083910Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 TRANSP:TRANSPARENT
@@ -422,7 +422,7 @@ URL:https://weekendscout.app/e/houston/downtown-city-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:houston-downtown-city-lights-sun-0@weekendscout.app
-DTSTAMP:20261214T200324Z
+DTSTAMP:20261215T083910Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 TRANSP:TRANSPARENT
