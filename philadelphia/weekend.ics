@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:philadelphia-eagles-vs-seahawks-dec-19-sat-0@weekendscout.app
-DTSTAMP:20261215T083910Z
+DTSTAMP:20261217T064810Z
 DTSTART:20261219T220000Z
 DTEND:20261220T000000Z
 SUMMARY:Eagles vs. Seattle Seahawks
@@ -22,7 +22,7 @@ URL:https://weekendscout.app/e/philadelphia/eagles-vs-seahawks-dec-19/
 END:VEVENT
 BEGIN:VEVENT
 UID:philadelphia-flyers-vs-red-wings-dec-18-fri-0@weekendscout.app
-DTSTAMP:20261215T083910Z
+DTSTAMP:20261217T064810Z
 DTSTART:20261219T000000Z
 DTEND:20261219T020000Z
 SUMMARY:Flyers vs. Detroit Red Wings
@@ -34,7 +34,7 @@ URL:https://weekendscout.app/e/philadelphia/flyers-vs-red-wings-dec-18/
 END:VEVENT
 BEGIN:VEVENT
 UID:philadelphia-philadelphia-orchestra-glorious-sound-of-christmas-fri-0@weekendscout.app
-DTSTAMP:20261215T083910Z
+DTSTAMP:20261217T064810Z
 DTSTART:20261219T000000Z
 DTEND:20261219T020000Z
 SUMMARY:The Philadelphia Orchestra: The Glorious Sound of Christmas
@@ -49,7 +49,7 @@ URL:https://weekendscout.app/e/philadelphia/philadelphia-orchestra-glorious-soun
 END:VEVENT
 BEGIN:VEVENT
 UID:philadelphia-philadelphia-orchestra-glorious-sound-of-christmas-sat-0@weekendscout.app
-DTSTAMP:20261215T083910Z
+DTSTAMP:20261217T064810Z
 DTSTART:20261220T000000Z
 DTEND:20261220T020000Z
 SUMMARY:The Philadelphia Orchestra: The Glorious Sound of Christmas
@@ -64,7 +64,7 @@ URL:https://weekendscout.app/e/philadelphia/philadelphia-orchestra-glorious-soun
 END:VEVENT
 BEGIN:VEVENT
 UID:philadelphia-philadelphia-orchestra-glorious-sound-of-christmas-sun-0@weekendscout.app
-DTSTAMP:20261215T083910Z
+DTSTAMP:20261217T064810Z
 DTSTART:20261220T190000Z
 DTEND:20261220T210000Z
 SUMMARY:The Philadelphia Orchestra: The Glorious Sound of Christmas
@@ -79,7 +79,7 @@ URL:https://weekendscout.app/e/philadelphia/philadelphia-orchestra-glorious-soun
 END:VEVENT
 BEGIN:VEVENT
 UID:philadelphia-tuba-christmas-kimmel-sun-0@weekendscout.app
-DTSTAMP:20261215T083910Z
+DTSTAMP:20261217T064810Z
 DTSTART:20261220T170000Z
 DTEND:20261220T190000Z
 SUMMARY:Tuba Christmas
@@ -92,7 +92,7 @@ URL:https://weekendscout.app/e/philadelphia/tuba-christmas-kimmel/
 END:VEVENT
 BEGIN:VEVENT
 UID:philadelphia-tuba-christmas-kimmel-sun-1@weekendscout.app
-DTSTAMP:20261215T083910Z
+DTSTAMP:20261217T064810Z
 DTSTART:20261220T230000Z
 DTEND:20261221T010000Z
 SUMMARY:Tuba Christmas
@@ -105,7 +105,7 @@ URL:https://weekendscout.app/e/philadelphia/tuba-christmas-kimmel/
 END:VEVENT
 BEGIN:VEVENT
 UID:philadelphia-philadelphia-ballet-nutcracker-fri-0@weekendscout.app
-DTSTAMP:20261215T083910Z
+DTSTAMP:20261217T064810Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 TRANSP:TRANSPARENT
@@ -118,7 +118,7 @@ URL:https://weekendscout.app/e/philadelphia/philadelphia-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:philadelphia-philadelphia-ballet-nutcracker-sat-0@weekendscout.app
-DTSTAMP:20261215T083910Z
+DTSTAMP:20261217T064810Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 TRANSP:TRANSPARENT
@@ -131,7 +131,7 @@ URL:https://weekendscout.app/e/philadelphia/philadelphia-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:philadelphia-philadelphia-ballet-nutcracker-sun-0@weekendscout.app
-DTSTAMP:20261215T083910Z
+DTSTAMP:20261217T064810Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 TRANSP:TRANSPARENT
@@ -144,7 +144,7 @@ URL:https://weekendscout.app/e/philadelphia/philadelphia-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:philadelphia-christmas-village-love-park-fri-0@weekendscout.app
-DTSTAMP:20261215T083910Z
+DTSTAMP:20261217T064810Z
 DTSTART:20261218T170000Z
 DTEND:20261219T020000Z
 SUMMARY:Christmas Village in Philadelphia
@@ -156,7 +156,7 @@ URL:https://weekendscout.app/e/philadelphia/christmas-village-love-park/
 END:VEVENT
 BEGIN:VEVENT
 UID:philadelphia-christmas-village-love-park-sat-0@weekendscout.app
-DTSTAMP:20261215T083910Z
+DTSTAMP:20261217T064810Z
 DTSTART:20261219T170000Z
 DTEND:20261220T020000Z
 SUMMARY:Christmas Village in Philadelphia
@@ -168,7 +168,7 @@ URL:https://weekendscout.app/e/philadelphia/christmas-village-love-park/
 END:VEVENT
 BEGIN:VEVENT
 UID:philadelphia-christmas-village-love-park-sun-0@weekendscout.app
-DTSTAMP:20261215T083910Z
+DTSTAMP:20261217T064810Z
 DTSTART:20261220T170000Z
 DTEND:20261221T010000Z
 SUMMARY:Christmas Village in Philadelphia
@@ -180,7 +180,7 @@ URL:https://weekendscout.app/e/philadelphia/christmas-village-love-park/
 END:VEVENT
 BEGIN:VEVENT
 UID:philadelphia-franklin-square-electrical-spectacle-fri-0@weekendscout.app
-DTSTAMP:20261215T083910Z
+DTSTAMP:20261217T064810Z
 DTSTART:20261218T220000Z
 DTEND:20261219T020000Z
 SUMMARY:Holidays in Franklin Square & Electrical Spectacle Light Show
@@ -193,7 +193,7 @@ URL:https://weekendscout.app/e/philadelphia/franklin-square-electrical-spectacle
 END:VEVENT
 BEGIN:VEVENT
 UID:philadelphia-franklin-square-electrical-spectacle-sat-0@weekendscout.app
-DTSTAMP:20261215T083910Z
+DTSTAMP:20261217T064810Z
 DTSTART:20261219T220000Z
 DTEND:20261220T020000Z
 SUMMARY:Holidays in Franklin Square & Electrical Spectacle Light Show
@@ -206,7 +206,7 @@ URL:https://weekendscout.app/e/philadelphia/franklin-square-electrical-spectacle
 END:VEVENT
 BEGIN:VEVENT
 UID:philadelphia-franklin-square-electrical-spectacle-sun-0@weekendscout.app
-DTSTAMP:20261215T083910Z
+DTSTAMP:20261217T064810Z
 DTSTART:20261220T220000Z
 DTEND:20261221T020000Z
 SUMMARY:Holidays in Franklin Square & Electrical Spectacle Light Show
@@ -219,7 +219,7 @@ URL:https://weekendscout.app/e/philadelphia/franklin-square-electrical-spectacle
 END:VEVENT
 BEGIN:VEVENT
 UID:philadelphia-blue-cross-riverrink-winterfest-fri-0@weekendscout.app
-DTSTAMP:20261215T083910Z
+DTSTAMP:20261217T064810Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 TRANSP:TRANSPARENT
@@ -233,7 +233,7 @@ URL:https://weekendscout.app/e/philadelphia/blue-cross-riverrink-winterfest/
 END:VEVENT
 BEGIN:VEVENT
 UID:philadelphia-blue-cross-riverrink-winterfest-sat-0@weekendscout.app
-DTSTAMP:20261215T083910Z
+DTSTAMP:20261217T064810Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 TRANSP:TRANSPARENT
@@ -247,7 +247,7 @@ URL:https://weekendscout.app/e/philadelphia/blue-cross-riverrink-winterfest/
 END:VEVENT
 BEGIN:VEVENT
 UID:philadelphia-blue-cross-riverrink-winterfest-sun-0@weekendscout.app
-DTSTAMP:20261215T083910Z
+DTSTAMP:20261217T064810Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 TRANSP:TRANSPARENT
@@ -261,7 +261,7 @@ URL:https://weekendscout.app/e/philadelphia/blue-cross-riverrink-winterfest/
 END:VEVENT
 BEGIN:VEVENT
 UID:philadelphia-wanamaker-while-we-wait-fri-0@weekendscout.app
-DTSTAMP:20261215T083910Z
+DTSTAMP:20261217T064810Z
 DTSTART:20261218T220000Z
 DTEND:20261219T010000Z
 SUMMARY:Wanamaker "While We Wait" Holiday Experience
@@ -274,7 +274,7 @@ URL:https://weekendscout.app/e/philadelphia/wanamaker-while-we-wait/
 END:VEVENT
 BEGIN:VEVENT
 UID:philadelphia-wanamaker-while-we-wait-sat-0@weekendscout.app
-DTSTAMP:20261215T083910Z
+DTSTAMP:20261217T064810Z
 DTSTART:20261219T220000Z
 DTEND:20261220T010000Z
 SUMMARY:Wanamaker "While We Wait" Holiday Experience
@@ -287,7 +287,7 @@ URL:https://weekendscout.app/e/philadelphia/wanamaker-while-we-wait/
 END:VEVENT
 BEGIN:VEVENT
 UID:philadelphia-wanamaker-while-we-wait-sun-0@weekendscout.app
-DTSTAMP:20261215T083910Z
+DTSTAMP:20261217T064810Z
 DTSTART:20261220T220000Z
 DTEND:20261221T010000Z
 SUMMARY:Wanamaker "While We Wait" Holiday Experience
@@ -300,7 +300,7 @@ URL:https://weekendscout.app/e/philadelphia/wanamaker-while-we-wait/
 END:VEVENT
 BEGIN:VEVENT
 UID:philadelphia-vladimir-caamano-punch-line-fri-0@weekendscout.app
-DTSTAMP:20261215T083910Z
+DTSTAMP:20261217T064810Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 TRANSP:TRANSPARENT
@@ -313,7 +313,7 @@ URL:https://weekendscout.app/e/philadelphia/vladimir-caamano-punch-line/
 END:VEVENT
 BEGIN:VEVENT
 UID:philadelphia-vladimir-caamano-punch-line-sat-0@weekendscout.app
-DTSTAMP:20261215T083910Z
+DTSTAMP:20261217T064810Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 TRANSP:TRANSPARENT
