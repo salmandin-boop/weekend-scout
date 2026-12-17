@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:dallas-holidays-with-the-dso-2026-fri-0@weekendscout.app
-DTSTAMP:20261217T080116Z
+DTSTAMP:20261217T091849Z
 DTSTART:20261219T013000Z
 DTEND:20261219T033000Z
 SUMMARY:Holidays with the DSO
@@ -22,7 +22,7 @@ URL:https://weekendscout.app/e/dallas/holidays-with-the-dso-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-holidays-with-the-dso-2026-sat-0@weekendscout.app
-DTSTAMP:20261217T080116Z
+DTSTAMP:20261217T091849Z
 DTSTART:20261219T200000Z
 DTEND:20261219T220000Z
 SUMMARY:Holidays with the DSO
@@ -35,7 +35,7 @@ URL:https://weekendscout.app/e/dallas/holidays-with-the-dso-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-holidays-with-the-dso-2026-sat-1@weekendscout.app
-DTSTAMP:20261217T080116Z
+DTSTAMP:20261217T091849Z
 DTSTART:20261220T013000Z
 DTEND:20261220T033000Z
 SUMMARY:Holidays with the DSO
@@ -48,7 +48,7 @@ URL:https://weekendscout.app/e/dallas/holidays-with-the-dso-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-holidays-with-the-dso-2026-sun-0@weekendscout.app
-DTSTAMP:20261217T080116Z
+DTSTAMP:20261217T091849Z
 DTSTART:20261220T200000Z
 DTEND:20261220T220000Z
 SUMMARY:Holidays with the DSO
@@ -61,7 +61,7 @@ URL:https://weekendscout.app/e/dallas/holidays-with-the-dso-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-ballet-north-texas-nutcracker-2026-fri-0@weekendscout.app
-DTSTAMP:20261217T080116Z
+DTSTAMP:20261217T091849Z
 DTSTART:20261219T020000Z
 DTEND:20261219T040000Z
 SUMMARY:The Nutcracker
@@ -74,7 +74,7 @@ URL:https://weekendscout.app/e/dallas/ballet-north-texas-nutcracker-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-ballet-north-texas-nutcracker-2026-sat-0@weekendscout.app
-DTSTAMP:20261217T080116Z
+DTSTAMP:20261217T091849Z
 DTSTART:20261219T200000Z
 DTEND:20261219T220000Z
 SUMMARY:The Nutcracker
@@ -87,7 +87,7 @@ URL:https://weekendscout.app/e/dallas/ballet-north-texas-nutcracker-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-ballet-north-texas-nutcracker-2026-sat-1@weekendscout.app
-DTSTAMP:20261217T080116Z
+DTSTAMP:20261217T091849Z
 DTSTART:20261220T020000Z
 DTEND:20261220T040000Z
 SUMMARY:The Nutcracker
@@ -100,7 +100,7 @@ URL:https://weekendscout.app/e/dallas/ballet-north-texas-nutcracker-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-ballet-north-texas-nutcracker-2026-sun-0@weekendscout.app
-DTSTAMP:20261217T080116Z
+DTSTAMP:20261217T091849Z
 DTSTART:20261220T190000Z
 DTEND:20261220T210000Z
 SUMMARY:The Nutcracker
@@ -113,7 +113,7 @@ URL:https://weekendscout.app/e/dallas/ballet-north-texas-nutcracker-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-ballet-north-texas-nutcracker-2026-sun-1@weekendscout.app
-DTSTAMP:20261217T080116Z
+DTSTAMP:20261217T091849Z
 DTSTART:20261220T230000Z
 DTEND:20261221T010000Z
 SUMMARY:The Nutcracker
@@ -126,7 +126,7 @@ URL:https://weekendscout.app/e/dallas/ballet-north-texas-nutcracker-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-dtc-christmas-carol-2026-fri-0@weekendscout.app
-DTSTAMP:20261217T080116Z
+DTSTAMP:20261217T091849Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 TRANSP:TRANSPARENT
@@ -139,7 +139,7 @@ URL:https://weekendscout.app/e/dallas/dtc-christmas-carol-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-dtc-christmas-carol-2026-sat-0@weekendscout.app
-DTSTAMP:20261217T080116Z
+DTSTAMP:20261217T091849Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 TRANSP:TRANSPARENT
@@ -152,7 +152,7 @@ URL:https://weekendscout.app/e/dallas/dtc-christmas-carol-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-dtc-christmas-carol-2026-sun-0@weekendscout.app
-DTSTAMP:20261217T080116Z
+DTSTAMP:20261217T091849Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 TRANSP:TRANSPARENT
@@ -165,7 +165,7 @@ URL:https://weekendscout.app/e/dallas/dtc-christmas-carol-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-mavericks-bulls-2026-12-19-sat-0@weekendscout.app
-DTSTAMP:20261217T080116Z
+DTSTAMP:20261217T091849Z
 DTSTART:20261220T010000Z
 DTEND:20261220T030000Z
 SUMMARY:Dallas Mavericks vs. Chicago Bulls
@@ -177,7 +177,7 @@ URL:https://weekendscout.app/e/dallas/mavericks-bulls-2026-12-19/
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-arboretum-holiday-fri-0@weekendscout.app
-DTSTAMP:20261217T080116Z
+DTSTAMP:20261217T091849Z
 DTSTART:20261218T150000Z
 DTEND:20261219T040000Z
 SUMMARY:Holiday at the Arboretum
@@ -190,7 +190,7 @@ URL:https://weekendscout.app/e/dallas/arboretum-holiday/
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-arboretum-holiday-sat-0@weekendscout.app
-DTSTAMP:20261217T080116Z
+DTSTAMP:20261217T091849Z
 DTSTART:20261219T150000Z
 DTEND:20261220T040000Z
 SUMMARY:Holiday at the Arboretum
@@ -203,7 +203,7 @@ URL:https://weekendscout.app/e/dallas/arboretum-holiday/
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-arboretum-holiday-sun-0@weekendscout.app
-DTSTAMP:20261217T080116Z
+DTSTAMP:20261217T091849Z
 DTSTART:20261220T150000Z
 DTEND:20261221T040000Z
 SUMMARY:Holiday at the Arboretum
@@ -216,7 +216,7 @@ URL:https://weekendscout.app/e/dallas/arboretum-holiday/
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-klyde-warren-dsa-shea-ferrara-2026-12-18-fri-0@weekendscout.app
-DTSTAMP:20261217T080116Z
+DTSTAMP:20261217T091849Z
 DTSTART:20261219T000000Z
 DTEND:20261219T020000Z
 SUMMARY:Dallas Sounds Amplified: Shea Ferrara
@@ -229,7 +229,7 @@ URL:https://weekendscout.app/e/dallas/klyde-warren-dsa-shea-ferrara-2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-klyde-warren-santa-saturday-2026-12-19-sat-0@weekendscout.app
-DTSTAMP:20261217T080116Z
+DTSTAMP:20261217T091849Z
 DTSTART:20261219T190000Z
 DTEND:20261219T220000Z
 SUMMARY:Santa Saturday
@@ -241,7 +241,7 @@ URL:https://weekendscout.app/e/dallas/klyde-warren-santa-saturday-2026-12-19/
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-klyde-warren-villancicos-flamenco-2026-12-19-sat-0@weekendscout.app
-DTSTAMP:20261217T080116Z
+DTSTAMP:20261217T091849Z
 DTSTART:20261219T180000Z
 DTEND:20261219T200000Z
 SUMMARY:Christmas Villancicos with Flamenco Fever
@@ -253,7 +253,7 @@ URL:https://weekendscout.app/e/dallas/klyde-warren-villancicos-flamenco-2026-12-
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-texas-christkindl-market-fri-0@weekendscout.app
-DTSTAMP:20261217T080116Z
+DTSTAMP:20261217T091849Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 TRANSP:TRANSPARENT
@@ -267,7 +267,7 @@ URL:https://weekendscout.app/e/dallas/texas-christkindl-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-texas-christkindl-market-sat-0@weekendscout.app
-DTSTAMP:20261217T080116Z
+DTSTAMP:20261217T091849Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 TRANSP:TRANSPARENT
@@ -281,7 +281,7 @@ URL:https://weekendscout.app/e/dallas/texas-christkindl-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:dallas-texas-christkindl-market-sun-0@weekendscout.app
-DTSTAMP:20261217T080116Z
+DTSTAMP:20261217T091849Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 TRANSP:TRANSPARENT

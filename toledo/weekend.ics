@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:toledo-its-a-wonderful-life-valentine-2026-12-18-fri-0@weekendscout.app
-DTSTAMP:20261217T080116Z
+DTSTAMP:20261217T091849Z
 DTSTART:20261219T003000Z
 DTEND:20261219T023000Z
 SUMMARY:It's a Wonderful Life (Silver Screen Classics)
@@ -22,7 +22,7 @@ URL:https://weekendscout.app/e/toledo/its-a-wonderful-life-valentine-2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
 UID:toledo-its-a-wonderful-life-valentine-2026-12-18-sun-0@weekendscout.app
-DTSTAMP:20261217T080116Z
+DTSTAMP:20261217T091849Z
 DTSTART:20261220T190000Z
 DTEND:20261220T210000Z
 SUMMARY:It's a Wonderful Life (Silver Screen Classics)
@@ -35,7 +35,7 @@ URL:https://weekendscout.app/e/toledo/its-a-wonderful-life-valentine-2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
 UID:toledo-toledo-walleye-vs-bloomington-bison-2026-12-19-sat-0@weekendscout.app
-DTSTAMP:20261217T080116Z
+DTSTAMP:20261217T091849Z
 DTSTART:20261220T001500Z
 DTEND:20261220T021500Z
 SUMMARY:Toledo Walleye vs. Bloomington Bison
@@ -48,7 +48,7 @@ URL:https://weekendscout.app/e/toledo/toledo-walleye-vs-bloomington-bison-2026-1
 END:VEVENT
 BEGIN:VEVENT
 UID:toledo-toledo-walleye-vs-bloomington-bison-2026-12-19-sun-0@weekendscout.app
-DTSTAMP:20261217T080116Z
+DTSTAMP:20261217T091849Z
 DTSTART:20261220T221500Z
 DTEND:20261221T001500Z
 SUMMARY:Toledo Walleye vs. Bloomington Bison
@@ -61,75 +61,78 @@ URL:https://weekendscout.app/e/toledo/toledo-walleye-vs-bloomington-bison-2026-1
 END:VEVENT
 BEGIN:VEVENT
 UID:toledo-candlelight-christmas-carols-summit-2026-12-19-sat-0@weekendscout.app
-DTSTAMP:20261217T080116Z
+DTSTAMP:20261217T091849Z
 DTSTART:20261220T014500Z
 DTEND:20261220T024500Z
 SUMMARY:Candlelight: Christmas Carols on Strings
 LOCATION:The Summit\, 23 N Summit St\, Toledo\, OH 43604
 DESCRIPTION:A string quartet plays Christmas carols by candlelight in an h
- our-long show downtown. On Sunday at the same hour\, the series returns wi
- th a Tribute to British Rock Legends. Tickets. Details: https://weekendsco
- ut.app/e/toledo/candlelight-christmas-carols-summit-2026-12-19/
+ our-long show downtown. Doors open 45 minutes before and there is no late 
+ entry\; check the ticket page for Sunday’s time. From $34.50. Details: h
+ ttps://weekendscout.app/e/toledo/candlelight-christmas-carols-summit-2026-
+ 12-19/
 URL:https://weekendscout.app/e/toledo/candlelight-christmas-carols-summit-2026-12-19/
 END:VEVENT
 BEGIN:VEVENT
 UID:toledo-candlelight-christmas-carols-summit-2026-12-19-sun-0@weekendscout.app
-DTSTAMP:20261217T080116Z
-DTSTART:20261221T014500Z
-DTEND:20261221T024500Z
+DTSTAMP:20261217T091849Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
 SUMMARY:Candlelight: Christmas Carols on Strings
 LOCATION:The Summit\, 23 N Summit St\, Toledo\, OH 43604
 DESCRIPTION:A string quartet plays Christmas carols by candlelight in an h
- our-long show downtown. On Sunday at the same hour\, the series returns wi
- th a Tribute to British Rock Legends. Tickets. Details: https://weekendsco
- ut.app/e/toledo/candlelight-christmas-carols-summit-2026-12-19/
+ our-long show downtown. Doors open 45 minutes before and there is no late 
+ entry\; check the ticket page for Sunday’s time. From $34.50. Details: h
+ ttps://weekendscout.app/e/toledo/candlelight-christmas-carols-summit-2026-
+ 12-19/
 URL:https://weekendscout.app/e/toledo/candlelight-christmas-carols-summit-2026-12-19/
 END:VEVENT
 BEGIN:VEVENT
 UID:toledo-lights-before-christmas-2026-12-18-fri-0@weekendscout.app
-DTSTAMP:20261217T080116Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-TRANSP:TRANSPARENT
+DTSTAMP:20261217T091849Z
+DTSTART:20261218T200000Z
+DTEND:20261219T020000Z
 SUMMARY:Lights Before Christmas
 LOCATION:Toledo Zoo & Aquarium\, 2 Hippo Way\, Toledo\, OH 43609
-DESCRIPTION:The zoo's beloved holiday lights glow every evening of the sea
- son. Reservations are required\; check the zoo's site for this weekend's h
- ours and prices. Tickets. Details: https://weekendscout.app/e/toledo/light
- s-before-christmas-2026-12-18/
+DESCRIPTION:The zoo's beloved holiday lights glow every evening through De
+ cember 31. Come in between 3 and 9 p.m. this weekend\; the zoo closes at 1
+ 0. Reservations are required. $32 adults\, $29 kids 2–11 & seniors\; und
+ er 2 free. Details: https://weekendscout.app/e/toledo/lights-before-christ
+ mas-2026-12-18/
 URL:https://weekendscout.app/e/toledo/lights-before-christmas-2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
 UID:toledo-lights-before-christmas-2026-12-18-sat-0@weekendscout.app
-DTSTAMP:20261217T080116Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-TRANSP:TRANSPARENT
+DTSTAMP:20261217T091849Z
+DTSTART:20261219T200000Z
+DTEND:20261220T020000Z
 SUMMARY:Lights Before Christmas
 LOCATION:Toledo Zoo & Aquarium\, 2 Hippo Way\, Toledo\, OH 43609
-DESCRIPTION:The zoo's beloved holiday lights glow every evening of the sea
- son. Reservations are required\; check the zoo's site for this weekend's h
- ours and prices. Tickets. Details: https://weekendscout.app/e/toledo/light
- s-before-christmas-2026-12-18/
+DESCRIPTION:The zoo's beloved holiday lights glow every evening through De
+ cember 31. Come in between 3 and 9 p.m. this weekend\; the zoo closes at 1
+ 0. Reservations are required. $32 adults\, $29 kids 2–11 & seniors\; und
+ er 2 free. Details: https://weekendscout.app/e/toledo/lights-before-christ
+ mas-2026-12-18/
 URL:https://weekendscout.app/e/toledo/lights-before-christmas-2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
 UID:toledo-lights-before-christmas-2026-12-18-sun-0@weekendscout.app
-DTSTAMP:20261217T080116Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-TRANSP:TRANSPARENT
+DTSTAMP:20261217T091849Z
+DTSTART:20261220T200000Z
+DTEND:20261221T020000Z
 SUMMARY:Lights Before Christmas
 LOCATION:Toledo Zoo & Aquarium\, 2 Hippo Way\, Toledo\, OH 43609
-DESCRIPTION:The zoo's beloved holiday lights glow every evening of the sea
- son. Reservations are required\; check the zoo's site for this weekend's h
- ours and prices. Tickets. Details: https://weekendscout.app/e/toledo/light
- s-before-christmas-2026-12-18/
+DESCRIPTION:The zoo's beloved holiday lights glow every evening through De
+ cember 31. Come in between 3 and 9 p.m. this weekend\; the zoo closes at 1
+ 0. Reservations are required. $32 adults\, $29 kids 2–11 & seniors\; und
+ er 2 free. Details: https://weekendscout.app/e/toledo/lights-before-christ
+ mas-2026-12-18/
 URL:https://weekendscout.app/e/toledo/lights-before-christmas-2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
 UID:toledo-toledo-museum-of-art-2026-12-18-fri-0@weekendscout.app
-DTSTAMP:20261217T080116Z
+DTSTAMP:20261217T091849Z
 DTSTART:20261218T160000Z
 DTEND:20261219T010000Z
 SUMMARY:Toledo Museum of Art
@@ -142,7 +145,7 @@ URL:https://weekendscout.app/e/toledo/toledo-museum-of-art-2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
 UID:toledo-toledo-museum-of-art-2026-12-18-sat-0@weekendscout.app
-DTSTAMP:20261217T080116Z
+DTSTAMP:20261217T091849Z
 DTSTART:20261219T160000Z
 DTEND:20261220T010000Z
 SUMMARY:Toledo Museum of Art
@@ -155,7 +158,7 @@ URL:https://weekendscout.app/e/toledo/toledo-museum-of-art-2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
 UID:toledo-toledo-museum-of-art-2026-12-18-sun-0@weekendscout.app
-DTSTAMP:20261217T080116Z
+DTSTAMP:20261217T091849Z
 DTSTART:20261220T160000Z
 DTEND:20261220T220000Z
 SUMMARY:Toledo Museum of Art
