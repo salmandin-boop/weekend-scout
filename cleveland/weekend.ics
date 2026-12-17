@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:cleveland-wild-winter-lights-fri-0@weekendscout.app
-DTSTAMP:20261217T064810Z
+DTSTAMP:20261217T080116Z
 DTSTART:20261218T220000Z
 DTEND:20261219T020000Z
 SUMMARY:Wild Winter Lights
@@ -23,7 +23,7 @@ URL:https://weekendscout.app/e/cleveland/wild-winter-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:cleveland-wild-winter-lights-sat-0@weekendscout.app
-DTSTAMP:20261217T064810Z
+DTSTAMP:20261217T080116Z
 DTSTART:20261219T220000Z
 DTEND:20261220T020000Z
 SUMMARY:Wild Winter Lights
@@ -37,7 +37,7 @@ URL:https://weekendscout.app/e/cleveland/wild-winter-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:cleveland-wild-winter-lights-sun-0@weekendscout.app
-DTSTAMP:20261217T064810Z
+DTSTAMP:20261217T080116Z
 DTSTART:20261220T220000Z
 DTEND:20261221T020000Z
 SUMMARY:Wild Winter Lights
@@ -51,7 +51,7 @@ URL:https://weekendscout.app/e/cleveland/wild-winter-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:cleveland-great-lakes-christmas-carol-fri-0@weekendscout.app
-DTSTAMP:20261217T064810Z
+DTSTAMP:20261217T080116Z
 DTSTART:20261219T003000Z
 DTEND:20261219T023000Z
 SUMMARY:A Christmas Carol
@@ -64,7 +64,7 @@ URL:https://weekendscout.app/e/cleveland/great-lakes-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:cleveland-great-lakes-christmas-carol-sat-0@weekendscout.app
-DTSTAMP:20261217T064810Z
+DTSTAMP:20261217T080116Z
 DTSTART:20261219T183000Z
 DTEND:20261219T203000Z
 SUMMARY:A Christmas Carol
@@ -77,7 +77,7 @@ URL:https://weekendscout.app/e/cleveland/great-lakes-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:cleveland-great-lakes-christmas-carol-sat-1@weekendscout.app
-DTSTAMP:20261217T064810Z
+DTSTAMP:20261217T080116Z
 DTSTART:20261220T003000Z
 DTEND:20261220T023000Z
 SUMMARY:A Christmas Carol
@@ -90,7 +90,7 @@ URL:https://weekendscout.app/e/cleveland/great-lakes-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:cleveland-great-lakes-christmas-carol-sun-0@weekendscout.app
-DTSTAMP:20261217T064810Z
+DTSTAMP:20261217T080116Z
 DTSTART:20261220T200000Z
 DTEND:20261220T220000Z
 SUMMARY:A Christmas Carol
@@ -103,7 +103,7 @@ URL:https://weekendscout.app/e/cleveland/great-lakes-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:cleveland-annie-cleveland-play-house-fri-0@weekendscout.app
-DTSTAMP:20261217T064810Z
+DTSTAMP:20261217T080116Z
 DTSTART:20261219T003000Z
 DTEND:20261219T023000Z
 SUMMARY:Annie
@@ -116,7 +116,7 @@ URL:https://weekendscout.app/e/cleveland/annie-cleveland-play-house/
 END:VEVENT
 BEGIN:VEVENT
 UID:cleveland-annie-cleveland-play-house-sat-0@weekendscout.app
-DTSTAMP:20261217T064810Z
+DTSTAMP:20261217T080116Z
 DTSTART:20261219T190000Z
 DTEND:20261219T210000Z
 SUMMARY:Annie
@@ -129,7 +129,7 @@ URL:https://weekendscout.app/e/cleveland/annie-cleveland-play-house/
 END:VEVENT
 BEGIN:VEVENT
 UID:cleveland-annie-cleveland-play-house-sat-1@weekendscout.app
-DTSTAMP:20261217T064810Z
+DTSTAMP:20261217T080116Z
 DTSTART:20261220T003000Z
 DTEND:20261220T023000Z
 SUMMARY:Annie
@@ -142,7 +142,7 @@ URL:https://weekendscout.app/e/cleveland/annie-cleveland-play-house/
 END:VEVENT
 BEGIN:VEVENT
 UID:cleveland-annie-cleveland-play-house-sun-0@weekendscout.app
-DTSTAMP:20261217T064810Z
+DTSTAMP:20261217T080116Z
 DTSTART:20261220T190000Z
 DTEND:20261220T210000Z
 SUMMARY:Annie
@@ -155,7 +155,7 @@ URL:https://weekendscout.app/e/cleveland/annie-cleveland-play-house/
 END:VEVENT
 BEGIN:VEVENT
 UID:cleveland-annie-cleveland-play-house-sun-1@weekendscout.app
-DTSTAMP:20261217T064810Z
+DTSTAMP:20261217T080116Z
 DTSTART:20261221T003000Z
 DTEND:20261221T023000Z
 SUMMARY:Annie
@@ -168,7 +168,7 @@ URL:https://weekendscout.app/e/cleveland/annie-cleveland-play-house/
 END:VEVENT
 BEGIN:VEVENT
 UID:cleveland-cleveland-ballet-nutcracker-fri-0@weekendscout.app
-DTSTAMP:20261217T064810Z
+DTSTAMP:20261217T080116Z
 DTSTART:20261219T000000Z
 DTEND:20261219T020000Z
 SUMMARY:The Nutcracker
@@ -181,7 +181,7 @@ URL:https://weekendscout.app/e/cleveland/cleveland-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:cleveland-cleveland-ballet-nutcracker-sat-0@weekendscout.app
-DTSTAMP:20261217T064810Z
+DTSTAMP:20261217T080116Z
 DTSTART:20261219T180000Z
 DTEND:20261219T200000Z
 SUMMARY:The Nutcracker
@@ -194,7 +194,7 @@ URL:https://weekendscout.app/e/cleveland/cleveland-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:cleveland-cleveland-ballet-nutcracker-sat-1@weekendscout.app
-DTSTAMP:20261217T064810Z
+DTSTAMP:20261217T080116Z
 DTSTART:20261220T000000Z
 DTEND:20261220T020000Z
 SUMMARY:The Nutcracker
@@ -207,7 +207,7 @@ URL:https://weekendscout.app/e/cleveland/cleveland-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:cleveland-cleveland-ballet-nutcracker-sun-0@weekendscout.app
-DTSTAMP:20261217T064810Z
+DTSTAMP:20261217T080116Z
 DTSTART:20261220T180000Z
 DTEND:20261220T200000Z
 SUMMARY:The Nutcracker
@@ -220,7 +220,7 @@ URL:https://weekendscout.app/e/cleveland/cleveland-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:cleveland-cleveland-ballet-nutcracker-sun-1@weekendscout.app
-DTSTAMP:20261217T064810Z
+DTSTAMP:20261217T080116Z
 DTSTART:20261220T230000Z
 DTEND:20261221T010000Z
 SUMMARY:The Nutcracker
@@ -233,7 +233,7 @@ URL:https://weekendscout.app/e/cleveland/cleveland-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:cleveland-cleveland-orchestra-holiday-concerts-fri-0@weekendscout.app
-DTSTAMP:20261217T064810Z
+DTSTAMP:20261217T080116Z
 DTSTART:20261219T003000Z
 DTEND:20261219T023000Z
 SUMMARY:The Cleveland Orchestra: Holiday Concerts
@@ -246,7 +246,7 @@ URL:https://weekendscout.app/e/cleveland/cleveland-orchestra-holiday-concerts/
 END:VEVENT
 BEGIN:VEVENT
 UID:cleveland-cleveland-orchestra-holiday-concerts-sat-0@weekendscout.app
-DTSTAMP:20261217T064810Z
+DTSTAMP:20261217T080116Z
 DTSTART:20261219T193000Z
 DTEND:20261219T213000Z
 SUMMARY:The Cleveland Orchestra: Holiday Concerts
@@ -259,7 +259,7 @@ URL:https://weekendscout.app/e/cleveland/cleveland-orchestra-holiday-concerts/
 END:VEVENT
 BEGIN:VEVENT
 UID:cleveland-cleveland-orchestra-holiday-concerts-sat-1@weekendscout.app
-DTSTAMP:20261217T064810Z
+DTSTAMP:20261217T080116Z
 DTSTART:20261220T003000Z
 DTEND:20261220T023000Z
 SUMMARY:The Cleveland Orchestra: Holiday Concerts
@@ -272,7 +272,7 @@ URL:https://weekendscout.app/e/cleveland/cleveland-orchestra-holiday-concerts/
 END:VEVENT
 BEGIN:VEVENT
 UID:cleveland-cleveland-orchestra-holiday-concerts-sun-0@weekendscout.app
-DTSTAMP:20261217T064810Z
+DTSTAMP:20261217T080116Z
 DTSTART:20261220T193000Z
 DTEND:20261220T213000Z
 SUMMARY:The Cleveland Orchestra: Holiday Concerts
@@ -285,7 +285,7 @@ URL:https://weekendscout.app/e/cleveland/cleveland-orchestra-holiday-concerts/
 END:VEVENT
 BEGIN:VEVENT
 UID:cleveland-cleveland-orchestra-holiday-concerts-sun-1@weekendscout.app
-DTSTAMP:20261217T064810Z
+DTSTAMP:20261217T080116Z
 DTSTART:20261221T003000Z
 DTEND:20261221T023000Z
 SUMMARY:The Cleveland Orchestra: Holiday Concerts
@@ -298,7 +298,7 @@ URL:https://weekendscout.app/e/cleveland/cleveland-orchestra-holiday-concerts/
 END:VEVENT
 BEGIN:VEVENT
 UID:cleveland-cma-cleveland-harp-circle-fri-0@weekendscout.app
-DTSTAMP:20261217T064810Z
+DTSTAMP:20261217T080116Z
 DTSTART:20261218T230000Z
 DTEND:20261219T000000Z
 SUMMARY:Chamber Music in the Atrium: The Cleveland Harp Circle
@@ -311,7 +311,7 @@ URL:https://weekendscout.app/e/cleveland/cma-cleveland-harp-circle/
 END:VEVENT
 BEGIN:VEVENT
 UID:cleveland-cma-open-studio-sun-0@weekendscout.app
-DTSTAMP:20261217T064810Z
+DTSTAMP:20261217T080116Z
 DTSTART:20261220T150000Z
 DTEND:20261220T190000Z
 SUMMARY:Open Studio
@@ -323,7 +323,7 @@ URL:https://weekendscout.app/e/cleveland/cma-open-studio/
 END:VEVENT
 BEGIN:VEVENT
 UID:cleveland-winterland-ice-skating-fri-0@weekendscout.app
-DTSTAMP:20261217T064810Z
+DTSTAMP:20261217T080116Z
 DTSTART:20261218T220000Z
 DTEND:20261219T030000Z
 SUMMARY:WinterLand Ice Skating on Public Square
@@ -336,7 +336,7 @@ URL:https://weekendscout.app/e/cleveland/winterland-ice-skating/
 END:VEVENT
 BEGIN:VEVENT
 UID:cleveland-winterland-ice-skating-sat-0@weekendscout.app
-DTSTAMP:20261217T064810Z
+DTSTAMP:20261217T080116Z
 DTSTART:20261219T170000Z
 DTEND:20261220T030000Z
 SUMMARY:WinterLand Ice Skating on Public Square
@@ -349,7 +349,7 @@ URL:https://weekendscout.app/e/cleveland/winterland-ice-skating/
 END:VEVENT
 BEGIN:VEVENT
 UID:cleveland-winterland-ice-skating-sun-0@weekendscout.app
-DTSTAMP:20261217T064810Z
+DTSTAMP:20261217T080116Z
 DTSTART:20261220T170000Z
 DTEND:20261221T010000Z
 SUMMARY:WinterLand Ice Skating on Public Square
@@ -362,7 +362,7 @@ URL:https://weekendscout.app/e/cleveland/winterland-ice-skating/
 END:VEVENT
 BEGIN:VEVENT
 UID:cleveland-winterland-street-curling-fri-0@weekendscout.app
-DTSTAMP:20261217T064810Z
+DTSTAMP:20261217T080116Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 TRANSP:TRANSPARENT
@@ -376,7 +376,7 @@ URL:https://weekendscout.app/e/cleveland/winterland-street-curling/
 END:VEVENT
 BEGIN:VEVENT
 UID:cleveland-winterland-street-curling-sat-0@weekendscout.app
-DTSTAMP:20261217T064810Z
+DTSTAMP:20261217T080116Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 TRANSP:TRANSPARENT
@@ -390,7 +390,7 @@ URL:https://weekendscout.app/e/cleveland/winterland-street-curling/
 END:VEVENT
 BEGIN:VEVENT
 UID:cleveland-winterland-street-curling-sun-0@weekendscout.app
-DTSTAMP:20261217T064810Z
+DTSTAMP:20261217T080116Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 TRANSP:TRANSPARENT
@@ -404,7 +404,7 @@ URL:https://weekendscout.app/e/cleveland/winterland-street-curling/
 END:VEVENT
 BEGIN:VEVENT
 UID:cleveland-monsters-vs-crunch-fri-0@weekendscout.app
-DTSTAMP:20261217T064810Z
+DTSTAMP:20261217T080116Z
 DTSTART:20261219T000000Z
 DTEND:20261219T020000Z
 SUMMARY:Cleveland Monsters vs. Syracuse Crunch
@@ -416,7 +416,7 @@ URL:https://weekendscout.app/e/cleveland/monsters-vs-crunch/
 END:VEVENT
 BEGIN:VEVENT
 UID:cleveland-monsters-vs-crunch-sat-0@weekendscout.app
-DTSTAMP:20261217T064810Z
+DTSTAMP:20261217T080116Z
 DTSTART:20261220T000000Z
 DTEND:20261220T020000Z
 SUMMARY:Cleveland Monsters vs. Syracuse Crunch
@@ -428,7 +428,7 @@ URL:https://weekendscout.app/e/cleveland/monsters-vs-crunch/
 END:VEVENT
 BEGIN:VEVENT
 UID:cleveland-cavaliers-vs-jazz-sun-0@weekendscout.app
-DTSTAMP:20261217T064810Z
+DTSTAMP:20261217T080116Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 TRANSP:TRANSPARENT
@@ -441,7 +441,7 @@ URL:https://weekendscout.app/e/cleveland/cavaliers-vs-jazz/
 END:VEVENT
 BEGIN:VEVENT
 UID:cleveland-josh-wolf-hilarities-fri-0@weekendscout.app
-DTSTAMP:20261217T064810Z
+DTSTAMP:20261217T080116Z
 DTSTART:20261219T000000Z
 DTEND:20261219T020000Z
 SUMMARY:Josh Wolf: Touring Hard
@@ -454,7 +454,7 @@ URL:https://weekendscout.app/e/cleveland/josh-wolf-hilarities/
 END:VEVENT
 BEGIN:VEVENT
 UID:cleveland-josh-wolf-hilarities-sat-0@weekendscout.app
-DTSTAMP:20261217T064810Z
+DTSTAMP:20261217T080116Z
 DTSTART:20261220T000000Z
 DTEND:20261220T020000Z
 SUMMARY:Josh Wolf: Touring Hard
@@ -467,7 +467,7 @@ URL:https://weekendscout.app/e/cleveland/josh-wolf-hilarities/
 END:VEVENT
 BEGIN:VEVENT
 UID:cleveland-josh-wolf-hilarities-sat-1@weekendscout.app
-DTSTAMP:20261217T064810Z
+DTSTAMP:20261217T080116Z
 DTSTART:20261220T024500Z
 DTEND:20261220T044500Z
 SUMMARY:Josh Wolf: Touring Hard

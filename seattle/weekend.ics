@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:seattle-pnb-nutcracker-fri-0@weekendscout.app
-DTSTAMP:20261217T064810Z
+DTSTAMP:20261217T080116Z
 DTSTART:20261219T033000Z
 DTEND:20261219T053000Z
 SUMMARY:George Balanchine's The Nutcracker
@@ -22,7 +22,7 @@ URL:https://weekendscout.app/e/seattle/pnb-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-pnb-nutcracker-sat-0@weekendscout.app
-DTSTAMP:20261217T064810Z
+DTSTAMP:20261217T080116Z
 DTSTART:20261219T220000Z
 DTEND:20261220T000000Z
 SUMMARY:George Balanchine's The Nutcracker
@@ -35,7 +35,7 @@ URL:https://weekendscout.app/e/seattle/pnb-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-pnb-nutcracker-sat-1@weekendscout.app
-DTSTAMP:20261217T064810Z
+DTSTAMP:20261217T080116Z
 DTSTART:20261220T033000Z
 DTEND:20261220T053000Z
 SUMMARY:George Balanchine's The Nutcracker
@@ -48,7 +48,7 @@ URL:https://weekendscout.app/e/seattle/pnb-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-pnb-nutcracker-sun-0@weekendscout.app
-DTSTAMP:20261217T064810Z
+DTSTAMP:20261217T080116Z
 DTSTART:20261220T203000Z
 DTEND:20261220T223000Z
 SUMMARY:George Balanchine's The Nutcracker
@@ -61,7 +61,7 @@ URL:https://weekendscout.app/e/seattle/pnb-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-pnb-nutcracker-sun-1@weekendscout.app
-DTSTAMP:20261217T064810Z
+DTSTAMP:20261217T080116Z
 DTSTART:20261221T013000Z
 DTEND:20261221T033000Z
 SUMMARY:George Balanchine's The Nutcracker
@@ -74,7 +74,7 @@ URL:https://weekendscout.app/e/seattle/pnb-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-craig-conant-emerald-city-fri-0@weekendscout.app
-DTSTAMP:20261217T064810Z
+DTSTAMP:20261217T080116Z
 DTSTART:20261219T030000Z
 DTEND:20261219T050000Z
 SUMMARY:Craig Conant
@@ -87,7 +87,7 @@ URL:https://weekendscout.app/e/seattle/craig-conant-emerald-city/
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-craig-conant-emerald-city-fri-1@weekendscout.app
-DTSTAMP:20261217T064810Z
+DTSTAMP:20261217T080116Z
 DTSTART:20261219T053000Z
 DTEND:20261219T073000Z
 SUMMARY:Craig Conant
@@ -100,7 +100,7 @@ URL:https://weekendscout.app/e/seattle/craig-conant-emerald-city/
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-craig-conant-emerald-city-sat-0@weekendscout.app
-DTSTAMP:20261217T064810Z
+DTSTAMP:20261217T080116Z
 DTSTART:20261220T030000Z
 DTEND:20261220T050000Z
 SUMMARY:Craig Conant
@@ -113,7 +113,7 @@ URL:https://weekendscout.app/e/seattle/craig-conant-emerald-city/
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-craig-conant-emerald-city-sat-1@weekendscout.app
-DTSTAMP:20261217T064810Z
+DTSTAMP:20261217T080116Z
 DTSTART:20261220T053000Z
 DTEND:20261220T073000Z
 SUMMARY:Craig Conant
@@ -126,7 +126,7 @@ URL:https://weekendscout.app/e/seattle/craig-conant-emerald-city/
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-seattle-symphony-messiah-sat-0@weekendscout.app
-DTSTAMP:20261217T064810Z
+DTSTAMP:20261217T080116Z
 DTSTART:20261220T040000Z
 DTEND:20261220T060000Z
 SUMMARY:Handel's Messiah with the Seattle Symphony
@@ -138,7 +138,7 @@ URL:https://weekendscout.app/e/seattle/seattle-symphony-messiah/
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-seattle-symphony-messiah-sun-0@weekendscout.app
-DTSTAMP:20261217T064810Z
+DTSTAMP:20261217T080116Z
 DTSTART:20261220T220000Z
 DTEND:20261221T000000Z
 SUMMARY:Handel's Messiah with the Seattle Symphony
@@ -150,7 +150,7 @@ URL:https://weekendscout.app/e/seattle/seattle-symphony-messiah/
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-seattle-mens-chorus-prance-be-merry-fri-0@weekendscout.app
-DTSTAMP:20261217T064810Z
+DTSTAMP:20261217T080116Z
 DTSTART:20261219T033000Z
 DTEND:20261219T053000Z
 SUMMARY:Seattle Men's Chorus: Prance & Be Merry
@@ -162,7 +162,7 @@ URL:https://weekendscout.app/e/seattle/seattle-mens-chorus-prance-be-merry/
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-seattle-mens-chorus-prance-be-merry-sat-0@weekendscout.app
-DTSTAMP:20261217T064810Z
+DTSTAMP:20261217T080116Z
 DTSTART:20261219T220000Z
 DTEND:20261220T000000Z
 SUMMARY:Seattle Men's Chorus: Prance & Be Merry
@@ -174,7 +174,7 @@ URL:https://weekendscout.app/e/seattle/seattle-mens-chorus-prance-be-merry/
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-seattle-mens-chorus-kids-show-sat-0@weekendscout.app
-DTSTAMP:20261217T064810Z
+DTSTAMP:20261217T080116Z
 DTSTART:20261219T190000Z
 DTEND:20261219T200000Z
 SUMMARY:Prance & Be Merry Holiday Kids' Show
@@ -187,7 +187,7 @@ URL:https://weekendscout.app/e/seattle/seattle-mens-chorus-kids-show/
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wildlanterns-woodland-park-zoo-sat-0@weekendscout.app
-DTSTAMP:20261217T064810Z
+DTSTAMP:20261217T080116Z
 DTSTART:20261220T000000Z
 DTEND:20261220T050000Z
 SUMMARY:WildLanterns
@@ -200,7 +200,7 @@ URL:https://weekendscout.app/e/seattle/wildlanterns-woodland-park-zoo/
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wildlanterns-woodland-park-zoo-sun-0@weekendscout.app
-DTSTAMP:20261217T064810Z
+DTSTAMP:20261217T080116Z
 DTSTART:20261221T000000Z
 DTEND:20261221T050000Z
 SUMMARY:WildLanterns
@@ -213,7 +213,7 @@ URL:https://weekendscout.app/e/seattle/wildlanterns-woodland-park-zoo/
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-seattle-christmas-market-fri-0@weekendscout.app
-DTSTAMP:20261217T064810Z
+DTSTAMP:20261217T080116Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 TRANSP:TRANSPARENT
@@ -229,7 +229,7 @@ URL:https://weekendscout.app/e/seattle/seattle-christmas-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-seattle-christmas-market-sat-0@weekendscout.app
-DTSTAMP:20261217T064810Z
+DTSTAMP:20261217T080116Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 TRANSP:TRANSPARENT
@@ -245,7 +245,7 @@ URL:https://weekendscout.app/e/seattle/seattle-christmas-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-seattle-christmas-market-sun-0@weekendscout.app
-DTSTAMP:20261217T064810Z
+DTSTAMP:20261217T080116Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 TRANSP:TRANSPARENT
@@ -261,7 +261,7 @@ URL:https://weekendscout.app/e/seattle/seattle-christmas-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-winterfest-train-village-fri-0@weekendscout.app
-DTSTAMP:20261217T064810Z
+DTSTAMP:20261217T080116Z
 DTSTART:20261218T180000Z
 DTEND:20261219T020000Z
 SUMMARY:Winterfest Train & Village
@@ -274,7 +274,7 @@ URL:https://weekendscout.app/e/seattle/winterfest-train-village/
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-winterfest-train-village-sat-0@weekendscout.app
-DTSTAMP:20261217T064810Z
+DTSTAMP:20261217T080116Z
 DTSTART:20261219T180000Z
 DTEND:20261220T020000Z
 SUMMARY:Winterfest Train & Village
@@ -287,7 +287,7 @@ URL:https://weekendscout.app/e/seattle/winterfest-train-village/
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-winterfest-train-village-sun-0@weekendscout.app
-DTSTAMP:20261217T064810Z
+DTSTAMP:20261217T080116Z
 DTSTART:20261220T180000Z
 DTEND:20261221T020000Z
 SUMMARY:Winterfest Train & Village
@@ -300,7 +300,7 @@ URL:https://weekendscout.app/e/seattle/winterfest-train-village/
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-winterfest-ice-sculpting-sat-0@weekendscout.app
-DTSTAMP:20261217T064810Z
+DTSTAMP:20261217T080116Z
 DTSTART:20261219T200000Z
 DTEND:20261219T220000Z
 SUMMARY:Winterfest Ice Sculpting
@@ -313,7 +313,7 @@ URL:https://weekendscout.app/e/seattle/winterfest-ice-sculpting/
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-snowflake-lane-bellevue-fri-0@weekendscout.app
-DTSTAMP:20261217T064810Z
+DTSTAMP:20261217T080116Z
 DTSTART:20261219T030000Z
 DTEND:20261219T050000Z
 SUMMARY:Snowflake Lane
@@ -327,7 +327,7 @@ URL:https://weekendscout.app/e/seattle/snowflake-lane-bellevue/
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-snowflake-lane-bellevue-sat-0@weekendscout.app
-DTSTAMP:20261217T064810Z
+DTSTAMP:20261217T080116Z
 DTSTART:20261220T030000Z
 DTEND:20261220T050000Z
 SUMMARY:Snowflake Lane
@@ -341,7 +341,7 @@ URL:https://weekendscout.app/e/seattle/snowflake-lane-bellevue/
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-snowflake-lane-bellevue-sun-0@weekendscout.app
-DTSTAMP:20261217T064810Z
+DTSTAMP:20261217T080116Z
 DTSTART:20261221T030000Z
 DTEND:20261221T050000Z
 SUMMARY:Snowflake Lane
@@ -355,7 +355,7 @@ URL:https://weekendscout.app/e/seattle/snowflake-lane-bellevue/
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-garden-dlights-fri-0@weekendscout.app
-DTSTAMP:20261217T064810Z
+DTSTAMP:20261217T080116Z
 DTSTART:20261219T003000Z
 DTEND:20261219T053000Z
 SUMMARY:Garden d'Lights
@@ -368,7 +368,7 @@ URL:https://weekendscout.app/e/seattle/garden-dlights/
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-garden-dlights-sat-0@weekendscout.app
-DTSTAMP:20261217T064810Z
+DTSTAMP:20261217T080116Z
 DTSTART:20261220T003000Z
 DTEND:20261220T053000Z
 SUMMARY:Garden d'Lights
@@ -381,7 +381,7 @@ URL:https://weekendscout.app/e/seattle/garden-dlights/
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-garden-dlights-sun-0@weekendscout.app
-DTSTAMP:20261217T064810Z
+DTSTAMP:20261217T080116Z
 DTSTART:20261221T003000Z
 DTEND:20261221T053000Z
 SUMMARY:Garden d'Lights
