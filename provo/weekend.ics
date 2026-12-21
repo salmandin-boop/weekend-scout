@@ -8,160 +8,90 @@ X-WR-CALDESC:Hand-checked weekend picks in Provo, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:provo-a-christmas-story-musical-scera-fri-0@weekendscout.app
-DTSTAMP:20261221T100600Z
-DTSTART:20261219T023000Z
-DTEND:20261219T043000Z
-SUMMARY:A Christmas Story: The Musical
-LOCATION:SCERA Center for the Arts\, 745 S State St\, Orem\, UT 84058
-DESCRIPTION:Ralphie's quest for a Red Ryder BB gun comes to the SCERA stag
- e in this holiday musical. The last two performances are Friday and Saturd
- ay night. $12–$16. Details: https://weekendscout.app/e/provo/a-christmas
- -story-musical-scera/
-URL:https://weekendscout.app/e/provo/a-christmas-story-musical-scera/
-END:VEVENT
-BEGIN:VEVENT
-UID:provo-a-christmas-story-musical-scera-sat-0@weekendscout.app
-DTSTAMP:20261221T100600Z
-DTSTART:20261220T023000Z
-DTEND:20261220T043000Z
-SUMMARY:A Christmas Story: The Musical
-LOCATION:SCERA Center for the Arts\, 745 S State St\, Orem\, UT 84058
-DESCRIPTION:Ralphie's quest for a Red Ryder BB gun comes to the SCERA stag
- e in this holiday musical. The last two performances are Friday and Saturd
- ay night. $12–$16. Details: https://weekendscout.app/e/provo/a-christmas
- -story-musical-scera/
-URL:https://weekendscout.app/e/provo/a-christmas-story-musical-scera/
-END:VEVENT
-BEGIN:VEVENT
-UID:provo-utah-metropolitan-ballet-nutcracker-fri-0@weekendscout.app
-DTSTAMP:20261221T100600Z
-DTSTART:20261219T020000Z
-DTEND:20261219T040000Z
-SUMMARY:Utah Metropolitan Ballet: The Nutcracker
-LOCATION:Covey Center for the Arts\, 425 W Center St\, Provo\, UT 84601
-DESCRIPTION:Utah Metropolitan Ballet dances Tchaikovsky's holiday classic 
- at the Covey Center in downtown Provo. Shows Friday night and Saturday aft
- ernoon and evening. Tickets. Details: https://weekendscout.app/e/provo/uta
- h-metropolitan-ballet-nutcracker/
-URL:https://weekendscout.app/e/provo/utah-metropolitan-ballet-nutcracker/
-END:VEVENT
-BEGIN:VEVENT
-UID:provo-utah-metropolitan-ballet-nutcracker-sat-0@weekendscout.app
-DTSTAMP:20261221T100600Z
-DTSTART:20261219T210000Z
-DTEND:20261219T230000Z
-SUMMARY:Utah Metropolitan Ballet: The Nutcracker
-LOCATION:Covey Center for the Arts\, 425 W Center St\, Provo\, UT 84601
-DESCRIPTION:Utah Metropolitan Ballet dances Tchaikovsky's holiday classic 
- at the Covey Center in downtown Provo. Shows Friday night and Saturday aft
- ernoon and evening. Tickets. Details: https://weekendscout.app/e/provo/uta
- h-metropolitan-ballet-nutcracker/
-URL:https://weekendscout.app/e/provo/utah-metropolitan-ballet-nutcracker/
-END:VEVENT
-BEGIN:VEVENT
-UID:provo-utah-metropolitan-ballet-nutcracker-sat-1@weekendscout.app
-DTSTAMP:20261221T100600Z
-DTSTART:20261220T020000Z
-DTEND:20261220T040000Z
-SUMMARY:Utah Metropolitan Ballet: The Nutcracker
-LOCATION:Covey Center for the Arts\, 425 W Center St\, Provo\, UT 84601
-DESCRIPTION:Utah Metropolitan Ballet dances Tchaikovsky's holiday classic 
- at the Covey Center in downtown Provo. Shows Friday night and Saturday aft
- ernoon and evening. Tickets. Details: https://weekendscout.app/e/provo/uta
- h-metropolitan-ballet-nutcracker/
-URL:https://weekendscout.app/e/provo/utah-metropolitan-ballet-nutcracker/
-END:VEVENT
-BEGIN:VEVENT
-UID:provo-luminaria-thanksgiving-point-fri-0@weekendscout.app
-DTSTAMP:20261221T100600Z
-DTSTART:20261218T230000Z
-DTEND:20261219T010000Z
+UID:provo-luminaria-thanksgiving-point-2026-12-26-sat-0@weekendscout.app
+DTSTAMP:20261221T102305Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
 SUMMARY:Luminaria
 LOCATION:Ashton Gardens at Thanksgiving Point\, 3900 N Garden Dr\, Lehi\, 
  UT 84048
-DESCRIPTION:Millions of holiday lights fill Ashton Gardens on a timed-entr
- y walking route. Open Friday and Saturday from 4 p.m. (closed Sundays)\; k
- ids under 3 are free. $17–$31. Details: https://weekendscout.app/e/provo
- /luminaria-thanksgiving-point/
-URL:https://weekendscout.app/e/provo/luminaria-thanksgiving-point/
+DESCRIPTION:A walk through 10 million lights in Ashton Gardens\, back open
+  Saturday after closing for Christmas Eve and Christmas Day. Closed Sunday
+ s\; it runs through Jan. 9. Choose an entry time when you book. $17–$31.
+  Details: https://weekendscout.app/e/provo/luminaria-thanksgiving-point-20
+ 26-12-26/
+URL:https://weekendscout.app/e/provo/luminaria-thanksgiving-point-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
-UID:provo-luminaria-thanksgiving-point-sat-0@weekendscout.app
-DTSTAMP:20261221T100600Z
-DTSTART:20261219T230000Z
-DTEND:20261220T010000Z
-SUMMARY:Luminaria
-LOCATION:Ashton Gardens at Thanksgiving Point\, 3900 N Garden Dr\, Lehi\, 
- UT 84048
-DESCRIPTION:Millions of holiday lights fill Ashton Gardens on a timed-entr
- y walking route. Open Friday and Saturday from 4 p.m. (closed Sundays)\; k
- ids under 3 are free. $17–$31. Details: https://weekendscout.app/e/provo
- /luminaria-thanksgiving-point/
-URL:https://weekendscout.app/e/provo/luminaria-thanksgiving-point/
+UID:provo-spanish-fork-festival-of-lights-2026-12-25-fri-0@weekendscout.app
+DTSTAMP:20261221T102305Z
+DTSTART:20261226T010000Z
+DTEND:20261226T050000Z
+SUMMARY:Spanish Fork Festival of Lights
+LOCATION:Canyon View Park\, 3300 E Powerhouse Rd\, Spanish Fork\, UT
+DESCRIPTION:A drive-through holiday light display in Canyon View Park. The
+  city says it runs nightly from 6 to 10 p.m.\, Sundays included\, through 
+ Jan. 1\; buy online ahead for the lower price. $10 per car online\, $20 at
+  the gate. Details: https://weekendscout.app/e/provo/spanish-fork-festival
+ -of-lights-2026-12-25/
+URL:https://weekendscout.app/e/provo/spanish-fork-festival-of-lights-2026-12-25/
 END:VEVENT
 BEGIN:VEVENT
-UID:provo-wasatch-chorale-sing-we-now-of-christmas-sat-0@weekendscout.app
-DTSTAMP:20261221T100600Z
-DTSTART:20261220T020000Z
-DTEND:20261220T040000Z
-SUMMARY:Sing We Now of Christmas
-LOCATION:Orem Library Hall\, 58 N State St\, Orem\, UT 84057
-DESCRIPTION:The Wasatch Chorale's Christmas concert at Orem Library Hall. 
- One Saturday-evening performance in Utah Valley. Tickets. Details: https:/
- /weekendscout.app/e/provo/wasatch-chorale-sing-we-now-of-christmas/
-URL:https://weekendscout.app/e/provo/wasatch-chorale-sing-we-now-of-christmas/
+UID:provo-spanish-fork-festival-of-lights-2026-12-25-sat-0@weekendscout.app
+DTSTAMP:20261221T102305Z
+DTSTART:20261227T010000Z
+DTEND:20261227T050000Z
+SUMMARY:Spanish Fork Festival of Lights
+LOCATION:Canyon View Park\, 3300 E Powerhouse Rd\, Spanish Fork\, UT
+DESCRIPTION:A drive-through holiday light display in Canyon View Park. The
+  city says it runs nightly from 6 to 10 p.m.\, Sundays included\, through 
+ Jan. 1\; buy online ahead for the lower price. $10 per car online\, $20 at
+  the gate. Details: https://weekendscout.app/e/provo/spanish-fork-festival
+ -of-lights-2026-12-25/
+URL:https://weekendscout.app/e/provo/spanish-fork-festival-of-lights-2026-12-25/
 END:VEVENT
 BEGIN:VEVENT
-UID:provo-provo-farmers-winter-market-sat-0@weekendscout.app
-DTSTAMP:20261221T100600Z
-DTSTART:20261219T170000Z
-DTEND:20261219T220000Z
-SUMMARY:Provo Farmers Winter Market
-LOCATION:Provo Towne Centre\, 1200 Towne Centre Blvd\, Provo\, UT 84601
-DESCRIPTION:The Provo Farmers Market moves indoors for winter\, with local
-  food\, baked goods and gifts. The first winter market of the season is Sa
- turday. Free entry. Details: https://weekendscout.app/e/provo/provo-farmer
- s-winter-market/
-URL:https://weekendscout.app/e/provo/provo-farmers-winter-market/
+UID:provo-spanish-fork-festival-of-lights-2026-12-25-sun-0@weekendscout.app
+DTSTAMP:20261221T102305Z
+DTSTART:20261228T010000Z
+DTEND:20261228T050000Z
+SUMMARY:Spanish Fork Festival of Lights
+LOCATION:Canyon View Park\, 3300 E Powerhouse Rd\, Spanish Fork\, UT
+DESCRIPTION:A drive-through holiday light display in Canyon View Park. The
+  city says it runs nightly from 6 to 10 p.m.\, Sundays included\, through 
+ Jan. 1\; buy online ahead for the lower price. $10 per car online\, $20 at
+  the gate. Details: https://weekendscout.app/e/provo/spanish-fork-festival
+ -of-lights-2026-12-25/
+URL:https://weekendscout.app/e/provo/spanish-fork-festival-of-lights-2026-12-25/
 END:VEVENT
 BEGIN:VEVENT
-UID:provo-uvu-wrestling-vs-wisconsin-sat-0@weekendscout.app
-DTSTAMP:20261221T100600Z
-DTSTART:20261220T020000Z
-DTEND:20261220T040000Z
-SUMMARY:UVU Wrestling vs. Wisconsin
-LOCATION:Lockhart Arena (UVU)\, Utah Valley University\, 800 W University 
- Pkwy\, Orem\, UT 84058
-DESCRIPTION:Utah Valley's wrestlers host the Big Ten's Wisconsin Badgers i
- n a Saturday-night dual. A loud\, fun night out with friends. Tickets. Det
- ails: https://weekendscout.app/e/provo/uvu-wrestling-vs-wisconsin/
-URL:https://weekendscout.app/e/provo/uvu-wrestling-vs-wisconsin/
+UID:provo-museum-of-natural-curiosity-2026-12-26-sat-0@weekendscout.app
+DTSTAMP:20261221T102305Z
+DTSTART:20261226T160000Z
+DTEND:20261227T004500Z
+SUMMARY:Museum of Natural Curiosity
+LOCATION:Museum of Natural Curiosity at Thanksgiving Point\, 3605 Garden D
+ r\, Lehi\, UT 84048
+DESCRIPTION:Thanksgiving Point's hands-on kids' museum is open 9 a.m. to 5
+ :45 p.m. Saturday\, with Canopy Tours from 11:30 a.m. for an extra fee. Cl
+ osed Christmas Day and Sunday\; ages 2 and under are free. $24 adults\, $1
+ 7 kids online. Details: https://weekendscout.app/e/provo/museum-of-natural
+ -curiosity-2026-12-26/
+URL:https://weekendscout.app/e/provo/museum-of-natural-curiosity-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
-UID:provo-byu-museum-of-art-free-fri-0@weekendscout.app
-DTSTAMP:20261221T100600Z
-DTSTART:20261218T170000Z
-DTEND:20261219T010000Z
-SUMMARY:BYU Museum of Art (free)
-LOCATION:BYU Museum of Art\, North Campus Dr\, Provo\, UT 84602
-DESCRIPTION:Admission to BYU's art museum and its current exhibitions is a
- lways free. Holiday hours are 10 a.m. to 6 p.m. Friday and Saturday\; clos
- ed Sunday. Free. Details: https://weekendscout.app/e/provo/byu-museum-of-a
- rt-free/
-URL:https://weekendscout.app/e/provo/byu-museum-of-art-free/
-END:VEVENT
-BEGIN:VEVENT
-UID:provo-byu-museum-of-art-free-sat-0@weekendscout.app
-DTSTAMP:20261221T100600Z
-DTSTART:20261219T170000Z
-DTEND:20261220T010000Z
-SUMMARY:BYU Museum of Art (free)
-LOCATION:BYU Museum of Art\, North Campus Dr\, Provo\, UT 84602
-DESCRIPTION:Admission to BYU's art museum and its current exhibitions is a
- lways free. Holiday hours are 10 a.m. to 6 p.m. Friday and Saturday\; clos
- ed Sunday. Free. Details: https://weekendscout.app/e/provo/byu-museum-of-a
- rt-free/
-URL:https://weekendscout.app/e/provo/byu-museum-of-art-free/
+UID:provo-a-christmas-carol-the-ruth-2026-12-26-sat-0@weekendscout.app
+DTSTAMP:20261221T102305Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
+SUMMARY:A Christmas Carol
+LOCATION:The Ruth\, The Ruth\, Pleasant Grove\, UT
+DESCRIPTION:The Ruth's staging of the Dickens classic in Pleasant Grove fi
+ nishes its run on Saturday\, Dec. 26. See the listing for showtimes. Ticke
+ ts. Details: https://weekendscout.app/e/provo/a-christmas-carol-the-ruth-2
+ 026-12-26/
+URL:https://weekendscout.app/e/provo/a-christmas-carol-the-ruth-2026-12-26/
 END:VEVENT
 END:VCALENDAR

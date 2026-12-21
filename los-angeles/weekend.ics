@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:los-angeles-lakers-vs-76ers-christmas-2026-fri-0@weekendscout.app
-DTSTAMP:20261221T100600Z
+DTSTAMP:20261221T102305Z
 DTSTART:20261225T220000Z
 DTEND:20261226T000000Z
 SUMMARY:Los Angeles Lakers vs. Philadelphia 76ers (Christmas Day)
@@ -21,7 +21,7 @@ URL:https://weekendscout.app/e/los-angeles/lakers-vs-76ers-christmas-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:los-angeles-la-ballet-nutcracker-dolby-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T100600Z
+DTSTAMP:20261221T102305Z
 DTSTART:20261226T220000Z
 DTEND:20261227T000000Z
 SUMMARY:Los Angeles Ballet: The Nutcracker
@@ -33,7 +33,7 @@ URL:https://weekendscout.app/e/los-angeles/la-ballet-nutcracker-dolby-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:los-angeles-la-ballet-nutcracker-dolby-2026-sat-1@weekendscout.app
-DTSTAMP:20261221T100600Z
+DTSTAMP:20261221T102305Z
 DTSTART:20261227T033000Z
 DTEND:20261227T053000Z
 SUMMARY:Los Angeles Ballet: The Nutcracker
@@ -45,7 +45,7 @@ URL:https://weekendscout.app/e/los-angeles/la-ballet-nutcracker-dolby-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:los-angeles-la-ballet-nutcracker-dolby-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T100600Z
+DTSTAMP:20261221T102305Z
 DTSTART:20261227T220000Z
 DTEND:20261228T000000Z
 SUMMARY:Los Angeles Ballet: The Nutcracker
@@ -57,7 +57,7 @@ URL:https://weekendscout.app/e/los-angeles/la-ballet-nutcracker-dolby-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:los-angeles-lion-king-pantages-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T100600Z
+DTSTAMP:20261221T102305Z
 DTSTART:20261226T210000Z
 DTEND:20261226T230000Z
 SUMMARY:Disney's The Lion King
@@ -71,7 +71,7 @@ URL:https://weekendscout.app/e/los-angeles/lion-king-pantages-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:los-angeles-lion-king-pantages-2026-sat-1@weekendscout.app
-DTSTAMP:20261221T100600Z
+DTSTAMP:20261221T102305Z
 DTSTART:20261227T033000Z
 DTEND:20261227T053000Z
 SUMMARY:Disney's The Lion King
@@ -85,7 +85,7 @@ URL:https://weekendscout.app/e/los-angeles/lion-king-pantages-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:los-angeles-lion-king-pantages-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T100600Z
+DTSTAMP:20261221T102305Z
 DTSTART:20261227T210000Z
 DTEND:20261227T230000Z
 SUMMARY:Disney's The Lion King
@@ -99,7 +99,7 @@ URL:https://weekendscout.app/e/los-angeles/lion-king-pantages-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:los-angeles-lion-king-pantages-2026-sun-1@weekendscout.app
-DTSTAMP:20261221T100600Z
+DTSTAMP:20261221T102305Z
 DTSTART:20261228T023000Z
 DTEND:20261228T043000Z
 SUMMARY:Disney's The Lion King
@@ -113,7 +113,7 @@ URL:https://weekendscout.app/e/los-angeles/lion-king-pantages-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:los-angeles-clippers-vs-76ers-2026-12-27-sun-0@weekendscout.app
-DTSTAMP:20261221T100600Z
+DTSTAMP:20261221T102305Z
 DTSTART:20261228T020000Z
 DTEND:20261228T040000Z
 SUMMARY:Clippers vs. Philadelphia 76ers
@@ -125,7 +125,7 @@ URL:https://weekendscout.app/e/los-angeles/clippers-vs-76ers-2026-12-27/
 END:VEVENT
 BEGIN:VEVENT
 UID:los-angeles-la-zoo-lights-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T100600Z
+DTSTAMP:20261221T102305Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -138,7 +138,7 @@ URL:https://weekendscout.app/e/los-angeles/la-zoo-lights-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:los-angeles-la-zoo-lights-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T100600Z
+DTSTAMP:20261221T102305Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -151,7 +151,7 @@ URL:https://weekendscout.app/e/los-angeles/la-zoo-lights-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:los-angeles-descanso-enchanted-forest-of-light-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T100600Z
+DTSTAMP:20261221T102305Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -166,7 +166,7 @@ URL:https://weekendscout.app/e/los-angeles/descanso-enchanted-forest-of-light-20
 END:VEVENT
 BEGIN:VEVENT
 UID:los-angeles-descanso-enchanted-forest-of-light-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T100600Z
+DTSTAMP:20261221T102305Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -181,7 +181,7 @@ URL:https://weekendscout.app/e/los-angeles/descanso-enchanted-forest-of-light-20
 END:VEVENT
 BEGIN:VEVENT
 UID:los-angeles-la-kings-holiday-ice-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T100600Z
+DTSTAMP:20261221T102305Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -195,7 +195,7 @@ URL:https://weekendscout.app/e/los-angeles/la-kings-holiday-ice-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:los-angeles-la-kings-holiday-ice-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T100600Z
+DTSTAMP:20261221T102305Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -209,7 +209,7 @@ URL:https://weekendscout.app/e/los-angeles/la-kings-holiday-ice-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:los-angeles-enchant-los-angeles-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T100600Z
+DTSTAMP:20261221T102305Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -222,7 +222,7 @@ URL:https://weekendscout.app/e/los-angeles/enchant-los-angeles-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:los-angeles-enchant-los-angeles-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T100600Z
+DTSTAMP:20261221T102305Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -235,7 +235,7 @@ URL:https://weekendscout.app/e/los-angeles/enchant-los-angeles-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:los-angeles-the-broad-free-sat-0@weekendscout.app
-DTSTAMP:20261221T100600Z
+DTSTAMP:20261221T102305Z
 DTSTART:20261226T180000Z
 DTEND:20261227T020000Z
 SUMMARY:The Broad
@@ -248,7 +248,7 @@ URL:https://weekendscout.app/e/los-angeles/the-broad-free/
 END:VEVENT
 BEGIN:VEVENT
 UID:los-angeles-the-broad-free-sun-0@weekendscout.app
-DTSTAMP:20261221T100600Z
+DTSTAMP:20261221T102305Z
 DTSTART:20261227T180000Z
 DTEND:20261228T020000Z
 SUMMARY:The Broad

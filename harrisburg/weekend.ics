@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:harrisburg-hersheypark-christmas-candylane-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T100600Z
+DTSTAMP:20261221T102305Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -24,7 +24,7 @@ URL:https://weekendscout.app/e/harrisburg/hersheypark-christmas-candylane-2026-1
 END:VEVENT
 BEGIN:VEVENT
 UID:harrisburg-hersheypark-christmas-candylane-2026-12-26-sun-0@weekendscout.app
-DTSTAMP:20261221T100600Z
+DTSTAMP:20261221T102305Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -39,7 +39,7 @@ URL:https://weekendscout.app/e/harrisburg/hersheypark-christmas-candylane-2026-1
 END:VEVENT
 BEGIN:VEVENT
 UID:harrisburg-free-pennsylvania-state-capitol-tours-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T100600Z
+DTSTAMP:20261221T102305Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -53,7 +53,7 @@ URL:https://weekendscout.app/e/harrisburg/free-pennsylvania-state-capitol-tours-
 END:VEVENT
 BEGIN:VEVENT
 UID:harrisburg-free-pennsylvania-state-capitol-tours-2026-12-26-sun-0@weekendscout.app
-DTSTAMP:20261221T100600Z
+DTSTAMP:20261221T102305Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT

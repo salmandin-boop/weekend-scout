@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:washington-dc-washington-ballet-nutcracker-sat-0@weekendscout.app
-DTSTAMP:20261221T100600Z
+DTSTAMP:20261221T102305Z
 DTSTART:20261226T190000Z
 DTEND:20261226T210000Z
 SUMMARY:The Washington Ballet's The Nutcracker
@@ -22,7 +22,7 @@ URL:https://weekendscout.app/e/washington-dc/washington-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:washington-dc-washington-ballet-nutcracker-sat-1@weekendscout.app
-DTSTAMP:20261221T100600Z
+DTSTAMP:20261221T102305Z
 DTSTART:20261227T000000Z
 DTEND:20261227T020000Z
 SUMMARY:The Washington Ballet's The Nutcracker
@@ -35,7 +35,7 @@ URL:https://weekendscout.app/e/washington-dc/washington-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:washington-dc-washington-ballet-nutcracker-sun-0@weekendscout.app
-DTSTAMP:20261221T100600Z
+DTSTAMP:20261221T102305Z
 DTSTART:20261227T180000Z
 DTEND:20261227T200000Z
 SUMMARY:The Washington Ballet's The Nutcracker
@@ -48,7 +48,7 @@ URL:https://weekendscout.app/e/washington-dc/washington-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:washington-dc-washington-ballet-nutcracker-sun-1@weekendscout.app
-DTSTAMP:20261221T100600Z
+DTSTAMP:20261221T102305Z
 DTSTART:20261227T230000Z
 DTEND:20261228T010000Z
 SUMMARY:The Washington Ballet's The Nutcracker
@@ -61,7 +61,7 @@ URL:https://weekendscout.app/e/washington-dc/washington-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:washington-dc-wizards-blazers-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T100600Z
+DTSTAMP:20261221T102305Z
 DTSTART:20261226T180000Z
 DTEND:20261226T200000Z
 SUMMARY:Wizards vs. Trail Blazers
@@ -73,7 +73,7 @@ URL:https://weekendscout.app/e/washington-dc/wizards-blazers-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:washington-dc-capitals-blue-jackets-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T100600Z
+DTSTAMP:20261221T102305Z
 DTSTART:20261227T010000Z
 DTEND:20261227T030000Z
 SUMMARY:Capitals vs. Blue Jackets
@@ -85,7 +85,7 @@ URL:https://weekendscout.app/e/washington-dc/capitals-blue-jackets-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:washington-dc-tso-dc-2026-12-27-sun-0@weekendscout.app
-DTSTAMP:20261221T100600Z
+DTSTAMP:20261221T102305Z
 DTSTART:20261227T200000Z
 DTEND:20261227T220000Z
 SUMMARY:Trans-Siberian Orchestra: The Ghosts of Christmas Eve
@@ -97,7 +97,7 @@ URL:https://weekendscout.app/e/washington-dc/tso-dc-2026-12-27/
 END:VEVENT
 BEGIN:VEVENT
 UID:washington-dc-red-grant-dc-improv-sat-0@weekendscout.app
-DTSTAMP:20261221T100600Z
+DTSTAMP:20261221T102305Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -111,7 +111,7 @@ URL:https://weekendscout.app/e/washington-dc/red-grant-dc-improv/
 END:VEVENT
 BEGIN:VEVENT
 UID:washington-dc-red-grant-dc-improv-sun-0@weekendscout.app
-DTSTAMP:20261221T100600Z
+DTSTAMP:20261221T102305Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -125,7 +125,7 @@ URL:https://weekendscout.app/e/washington-dc/red-grant-dc-improv/
 END:VEVENT
 BEGIN:VEVENT
 UID:washington-dc-fords-christmas-carol-sat-0@weekendscout.app
-DTSTAMP:20261221T100600Z
+DTSTAMP:20261221T102305Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -139,7 +139,7 @@ URL:https://weekendscout.app/e/washington-dc/fords-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:washington-dc-fords-christmas-carol-sun-0@weekendscout.app
-DTSTAMP:20261221T100600Z
+DTSTAMP:20261221T102305Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -153,7 +153,7 @@ URL:https://weekendscout.app/e/washington-dc/fords-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:washington-dc-zoolights-national-zoo-sat-0@weekendscout.app
-DTSTAMP:20261221T100600Z
+DTSTAMP:20261221T102305Z
 DTSTART:20261226T220000Z
 DTEND:20261227T020000Z
 SUMMARY:ZooLights
@@ -167,7 +167,7 @@ URL:https://weekendscout.app/e/washington-dc/zoolights-national-zoo/
 END:VEVENT
 BEGIN:VEVENT
 UID:washington-dc-usbg-seasons-greenings-sat-0@weekendscout.app
-DTSTAMP:20261221T100600Z
+DTSTAMP:20261221T102305Z
 DTSTART:20261226T150000Z
 DTEND:20261226T220000Z
 SUMMARY:Season's Greenings: National Parks and Historic Places
@@ -180,7 +180,7 @@ URL:https://weekendscout.app/e/washington-dc/usbg-seasons-greenings/
 END:VEVENT
 BEGIN:VEVENT
 UID:washington-dc-usbg-seasons-greenings-sun-0@weekendscout.app
-DTSTAMP:20261221T100600Z
+DTSTAMP:20261221T102305Z
 DTSTART:20261227T150000Z
 DTEND:20261227T220000Z
 SUMMARY:Season's Greenings: National Parks and Historic Places
@@ -193,7 +193,7 @@ URL:https://weekendscout.app/e/washington-dc/usbg-seasons-greenings/
 END:VEVENT
 BEGIN:VEVENT
 UID:washington-dc-enchant-nationals-park-sat-0@weekendscout.app
-DTSTAMP:20261221T100600Z
+DTSTAMP:20261221T102305Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -207,7 +207,7 @@ URL:https://weekendscout.app/e/washington-dc/enchant-nationals-park/
 END:VEVENT
 BEGIN:VEVENT
 UID:washington-dc-enchant-nationals-park-sun-0@weekendscout.app
-DTSTAMP:20261221T100600Z
+DTSTAMP:20261221T102305Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -221,7 +221,7 @@ URL:https://weekendscout.app/e/washington-dc/enchant-nationals-park/
 END:VEVENT
 BEGIN:VEVENT
 UID:washington-dc-national-gallery-of-art-free-sat-0@weekendscout.app
-DTSTAMP:20261221T100600Z
+DTSTAMP:20261221T102305Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -236,7 +236,7 @@ URL:https://weekendscout.app/e/washington-dc/national-gallery-of-art-free/
 END:VEVENT
 BEGIN:VEVENT
 UID:washington-dc-national-gallery-of-art-free-sun-0@weekendscout.app
-DTSTAMP:20261221T100600Z
+DTSTAMP:20261221T102305Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT

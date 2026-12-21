@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:portland-zoolights-oregon-zoo-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T100600Z
+DTSTAMP:20261221T102305Z
 DTSTART:20261227T003000Z
 DTEND:20261227T063000Z
 SUMMARY:ZooLights
@@ -22,7 +22,7 @@ URL:https://weekendscout.app/e/portland/zoolights-oregon-zoo-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:portland-zoolights-oregon-zoo-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T100600Z
+DTSTAMP:20261221T102305Z
 DTSTART:20261228T003000Z
 DTEND:20261228T063000Z
 SUMMARY:ZooLights
@@ -35,7 +35,7 @@ URL:https://weekendscout.app/e/portland/zoolights-oregon-zoo-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:portland-winterhawks-tri-city-2026-12-27-sun-0@weekendscout.app
-DTSTAMP:20261221T100600Z
+DTSTAMP:20261221T102305Z
 DTSTART:20261228T000000Z
 DTEND:20261228T020000Z
 SUMMARY:Winterhawks vs. Tri-City Americans
@@ -48,7 +48,7 @@ URL:https://weekendscout.app/e/portland/winterhawks-tri-city-2026-12-27/
 END:VEVENT
 BEGIN:VEVENT
 UID:portland-pittock-home-for-the-holidays-sat-0@weekendscout.app
-DTSTAMP:20261221T100600Z
+DTSTAMP:20261221T102305Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -62,7 +62,7 @@ URL:https://weekendscout.app/e/portland/pittock-home-for-the-holidays/
 END:VEVENT
 BEGIN:VEVENT
 UID:portland-pittock-home-for-the-holidays-sun-0@weekendscout.app
-DTSTAMP:20261221T100600Z
+DTSTAMP:20261221T102305Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
