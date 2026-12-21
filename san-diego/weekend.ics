@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:san-diego-world-ballet-nutcracker-balboa-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T105253Z
+DTSTAMP:20261221T105322Z
 DTSTART:20261226T230000Z
 DTEND:20261227T010000Z
 SUMMARY:World Ballet Company: The Nutcracker
@@ -22,7 +22,7 @@ URL:https://weekendscout.app/e/san-diego/world-ballet-nutcracker-balboa-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-diego-world-ballet-nutcracker-balboa-2026-sat-1@weekendscout.app
-DTSTAMP:20261221T105253Z
+DTSTAMP:20261221T105322Z
 DTSTART:20261227T030000Z
 DTEND:20261227T050000Z
 SUMMARY:World Ballet Company: The Nutcracker
@@ -35,7 +35,7 @@ URL:https://weekendscout.app/e/san-diego/world-ballet-nutcracker-balboa-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-diego-old-globe-grinch-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T105253Z
+DTSTAMP:20261221T105322Z
 DTSTART:20261226T183000Z
 DTEND:20261226T203000Z
 SUMMARY:Dr. Seuss's How the Grinch Stole Christmas!
@@ -48,7 +48,7 @@ URL:https://weekendscout.app/e/san-diego/old-globe-grinch-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-diego-old-globe-grinch-2026-sat-1@weekendscout.app
-DTSTAMP:20261221T105253Z
+DTSTAMP:20261221T105322Z
 DTSTART:20261226T220000Z
 DTEND:20261227T000000Z
 SUMMARY:Dr. Seuss's How the Grinch Stole Christmas!
@@ -61,7 +61,7 @@ URL:https://weekendscout.app/e/san-diego/old-globe-grinch-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-diego-old-globe-grinch-2026-sat-2@weekendscout.app
-DTSTAMP:20261221T105253Z
+DTSTAMP:20261221T105322Z
 DTSTART:20261227T010000Z
 DTEND:20261227T030000Z
 SUMMARY:Dr. Seuss's How the Grinch Stole Christmas!
@@ -74,7 +74,7 @@ URL:https://weekendscout.app/e/san-diego/old-globe-grinch-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-diego-old-globe-grinch-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T105253Z
+DTSTAMP:20261221T105322Z
 DTSTART:20261227T183000Z
 DTEND:20261227T203000Z
 SUMMARY:Dr. Seuss's How the Grinch Stole Christmas!
@@ -87,7 +87,7 @@ URL:https://weekendscout.app/e/san-diego/old-globe-grinch-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-diego-old-globe-grinch-2026-sun-1@weekendscout.app
-DTSTAMP:20261221T105253Z
+DTSTAMP:20261221T105322Z
 DTSTART:20261227T220000Z
 DTEND:20261228T000000Z
 SUMMARY:Dr. Seuss's How the Grinch Stole Christmas!
@@ -100,7 +100,7 @@ URL:https://weekendscout.app/e/san-diego/old-globe-grinch-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-diego-old-globe-grinch-2026-sun-2@weekendscout.app
-DTSTAMP:20261221T105253Z
+DTSTAMP:20261221T105322Z
 DTSTART:20261228T010000Z
 DTEND:20261228T030000Z
 SUMMARY:Dr. Seuss's How the Grinch Stole Christmas!
@@ -113,7 +113,7 @@ URL:https://weekendscout.app/e/san-diego/old-globe-grinch-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-diego-swiss-winter-village-sd-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T105253Z
+DTSTAMP:20261221T105322Z
 DTSTART:20261226T190000Z
 DTEND:20261227T060000Z
 SUMMARY:Swiss Winter Village
@@ -126,7 +126,7 @@ URL:https://weekendscout.app/e/san-diego/swiss-winter-village-sd-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-diego-swiss-winter-village-sd-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T105253Z
+DTSTAMP:20261221T105322Z
 DTSTART:20261227T190000Z
 DTEND:20261228T050000Z
 SUMMARY:Swiss Winter Village
@@ -139,7 +139,7 @@ URL:https://weekendscout.app/e/san-diego/swiss-winter-village-sd-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-diego-skating-by-the-sea-2026-fri-0@weekendscout.app
-DTSTAMP:20261221T105253Z
+DTSTAMP:20261221T105322Z
 DTSTART:20261225T180000Z
 DTEND:20261226T060000Z
 SUMMARY:Skating by the Sea
@@ -151,7 +151,7 @@ URL:https://weekendscout.app/e/san-diego/skating-by-the-sea-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-diego-skating-by-the-sea-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T105253Z
+DTSTAMP:20261221T105322Z
 DTSTART:20261226T180000Z
 DTEND:20261227T060000Z
 SUMMARY:Skating by the Sea
@@ -163,7 +163,7 @@ URL:https://weekendscout.app/e/san-diego/skating-by-the-sea-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-diego-skating-by-the-sea-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T105253Z
+DTSTAMP:20261221T105322Z
 DTSTART:20261227T180000Z
 DTEND:20261228T060000Z
 SUMMARY:Skating by the Sea
@@ -175,7 +175,7 @@ URL:https://weekendscout.app/e/san-diego/skating-by-the-sea-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-diego-jungle-bells-sd-zoo-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T105253Z
+DTSTAMP:20261221T105322Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -189,7 +189,7 @@ URL:https://weekendscout.app/e/san-diego/jungle-bells-sd-zoo-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-diego-jungle-bells-sd-zoo-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T105253Z
+DTSTAMP:20261221T105322Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -203,7 +203,7 @@ URL:https://weekendscout.app/e/san-diego/jungle-bells-sd-zoo-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-diego-sdbg-lightscape-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T105253Z
+DTSTAMP:20261221T105322Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -218,7 +218,7 @@ URL:https://weekendscout.app/e/san-diego/sdbg-lightscape-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-diego-sdbg-lightscape-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T105253Z
+DTSTAMP:20261221T105322Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -233,7 +233,7 @@ URL:https://weekendscout.app/e/san-diego/sdbg-lightscape-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-diego-midway-jingle-jets-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T105253Z
+DTSTAMP:20261221T105322Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -246,7 +246,7 @@ URL:https://weekendscout.app/e/san-diego/midway-jingle-jets-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-diego-midway-jingle-jets-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T105253Z
+DTSTAMP:20261221T105322Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -259,7 +259,7 @@ URL:https://weekendscout.app/e/san-diego/midway-jingle-jets-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-diego-fiesta-of-lights-old-town-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T105253Z
+DTSTAMP:20261221T105322Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -273,7 +273,7 @@ URL:https://weekendscout.app/e/san-diego/fiesta-of-lights-old-town-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-diego-fiesta-of-lights-old-town-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T105253Z
+DTSTAMP:20261221T105322Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -287,7 +287,7 @@ URL:https://weekendscout.app/e/san-diego/fiesta-of-lights-old-town-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-diego-coastal-christmas-del-mar-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T105253Z
+DTSTAMP:20261221T105322Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -301,7 +301,7 @@ URL:https://weekendscout.app/e/san-diego/coastal-christmas-del-mar-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-diego-sockers-strykers-2026-12-27-sun-0@weekendscout.app
-DTSTAMP:20261221T105253Z
+DTSTAMP:20261221T105322Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT

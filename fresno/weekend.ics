@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:fresno-zoolights-fresno-chaffee-zoo-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T105253Z
+DTSTAMP:20261221T105322Z
 DTSTART:20261227T010000Z
 DTEND:20261227T050000Z
 SUMMARY:ZooLights at Fresno Chaffee Zoo
@@ -22,7 +22,7 @@ URL:https://weekendscout.app/e/fresno/zoolights-fresno-chaffee-zoo-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:fresno-zoolights-fresno-chaffee-zoo-2026-12-26-sun-0@weekendscout.app
-DTSTAMP:20261221T105253Z
+DTSTAMP:20261221T105322Z
 DTSTART:20261228T010000Z
 DTEND:20261228T050000Z
 SUMMARY:ZooLights at Fresno Chaffee Zoo
@@ -35,7 +35,7 @@ URL:https://weekendscout.app/e/fresno/zoolights-fresno-chaffee-zoo-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:fresno-christmas-tree-lane-2026-12-25-fri-0@weekendscout.app
-DTSTAMP:20261221T105253Z
+DTSTAMP:20261221T105322Z
 DTSTART:20261226T020000Z
 DTEND:20261226T070000Z
 SUMMARY:Christmas Tree Lane
@@ -50,7 +50,7 @@ URL:https://weekendscout.app/e/fresno/christmas-tree-lane-2026-12-25/
 END:VEVENT
 BEGIN:VEVENT
 UID:fresno-mariposa-winter-village-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T105253Z
+DTSTAMP:20261221T105322Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -64,7 +64,7 @@ URL:https://weekendscout.app/e/fresno/mariposa-winter-village-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:fresno-shrek-the-musical-roger-rockas-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T105253Z
+DTSTAMP:20261221T105322Z
 DTSTART:20261227T040000Z
 DTEND:20261227T060000Z
 SUMMARY:Shrek the Musical

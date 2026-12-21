@@ -8,254 +8,131 @@ X-WR-CALDESC:Hand-checked weekend picks in Buffalo, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:buffalo-sabres-canadiens-2026-12-18-fri-0@weekendscout.app
-DTSTAMP:20261221T105253Z
-DTSTART:20261219T003000Z
-DTEND:20261219T023000Z
-SUMMARY:Sabres vs. Canadiens
+UID:buffalo-sabres-devils-2026-12-26-sat-0@weekendscout.app
+DTSTAMP:20261221T105322Z
+DTSTART:20261227T000000Z
+DTEND:20261227T020000Z
+SUMMARY:Sabres vs. Devils
 LOCATION:KeyBank Center\, 1 Seymour H. Knox III Plaza\, Buffalo\, NY 14203
-DESCRIPTION:Friday night NHL hockey as the Sabres host Montreal downtown. 
- Puck drop moved to 7:30 p.m. Tickets. Details: https://weekendscout.app/e/
- buffalo/sabres-canadiens-2026-12-18/
-URL:https://weekendscout.app/e/buffalo/sabres-canadiens-2026-12-18/
+DESCRIPTION:The Sabres are back home against New Jersey the night after Ch
+ ristmas. Tickets. Details: https://weekendscout.app/e/buffalo/sabres-devil
+ s-2026-12-26/
+URL:https://weekendscout.app/e/buffalo/sabres-devils-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
-UID:buffalo-bills-bears-2026-12-19-sat-0@weekendscout.app
-DTSTAMP:20261221T105253Z
-DTSTART:20261220T012000Z
-DTEND:20261220T032000Z
-SUMMARY:Bills vs. Bears
-LOCATION:Highmark Stadium\, Highmark Stadium\, Orchard Park\, NY 14127
-DESCRIPTION:Saturday night NFL football in Orchard Park as the Bills host 
- Chicago at the new Highmark Stadium. Kickoff is 8:20 p.m. on CBS. Tickets.
-  Details: https://weekendscout.app/e/buffalo/bills-bears-2026-12-19/
-URL:https://weekendscout.app/e/buffalo/bills-bears-2026-12-19/
+UID:buffalo-bandits-rock-2026-12-27-sun-0@weekendscout.app
+DTSTAMP:20261221T105322Z
+DTSTART:20261227T230000Z
+DTEND:20261228T010000Z
+SUMMARY:Bandits vs. Toronto Rock
+LOCATION:KeyBank Center\, 1 Seymour H. Knox III Plaza\, Buffalo\, NY 14203
+DESCRIPTION:Pro box lacrosse downtown as the Bandits host their Ontario ri
+ vals. Tickets. Details: https://weekendscout.app/e/buffalo/bandits-rock-20
+ 26-12-27/
+URL:https://weekendscout.app/e/buffalo/bandits-rock-2026-12-27/
 END:VEVENT
 BEGIN:VEVENT
-UID:buffalo-bpo-holiday-pops-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T105253Z
-DTSTART:20261220T003000Z
-DTEND:20261220T023000Z
-SUMMARY:Holiday Pops
-LOCATION:Kleinhans Music Hall\, 3 Symphony Circle\, Buffalo\, NY 14201
-DESCRIPTION:Ron Spigelman leads the Buffalo Philharmonic and Chorus in hol
- iday favorites\, a few surprises and sing-along carols. Tickets. Details: 
- https://weekendscout.app/e/buffalo/bpo-holiday-pops-2026/
-URL:https://weekendscout.app/e/buffalo/bpo-holiday-pops-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:buffalo-bpo-holiday-pops-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T105253Z
-DTSTART:20261220T193000Z
-DTEND:20261220T213000Z
-SUMMARY:Holiday Pops
-LOCATION:Kleinhans Music Hall\, 3 Symphony Circle\, Buffalo\, NY 14201
-DESCRIPTION:Ron Spigelman leads the Buffalo Philharmonic and Chorus in hol
- iday favorites\, a few surprises and sing-along carols. Tickets. Details: 
- https://weekendscout.app/e/buffalo/bpo-holiday-pops-2026/
-URL:https://weekendscout.app/e/buffalo/bpo-holiday-pops-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:buffalo-frozen-sheas-710-2026-fri-0@weekendscout.app
-DTSTAMP:20261221T105253Z
-DTSTART:20261219T003000Z
-DTEND:20261219T023000Z
-SUMMARY:Disney's Frozen
-LOCATION:Shea's 710 Theatre\, 710 Main St\, Buffalo\, NY 14202
-DESCRIPTION:MusicalFare's production of the Broadway musical plays its fin
- al weekend\, closing with Sunday's 2 p.m. matinee. Tickets. Details: https
- ://weekendscout.app/e/buffalo/frozen-sheas-710-2026/
-URL:https://weekendscout.app/e/buffalo/frozen-sheas-710-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:buffalo-frozen-sheas-710-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T105253Z
-DTSTART:20261219T193000Z
-DTEND:20261219T213000Z
-SUMMARY:Disney's Frozen
-LOCATION:Shea's 710 Theatre\, 710 Main St\, Buffalo\, NY 14202
-DESCRIPTION:MusicalFare's production of the Broadway musical plays its fin
- al weekend\, closing with Sunday's 2 p.m. matinee. Tickets. Details: https
- ://weekendscout.app/e/buffalo/frozen-sheas-710-2026/
-URL:https://weekendscout.app/e/buffalo/frozen-sheas-710-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:buffalo-frozen-sheas-710-2026-sat-1@weekendscout.app
-DTSTAMP:20261221T105253Z
-DTSTART:20261220T003000Z
-DTEND:20261220T023000Z
-SUMMARY:Disney's Frozen
-LOCATION:Shea's 710 Theatre\, 710 Main St\, Buffalo\, NY 14202
-DESCRIPTION:MusicalFare's production of the Broadway musical plays its fin
- al weekend\, closing with Sunday's 2 p.m. matinee. Tickets. Details: https
- ://weekendscout.app/e/buffalo/frozen-sheas-710-2026/
-URL:https://weekendscout.app/e/buffalo/frozen-sheas-710-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:buffalo-frozen-sheas-710-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T105253Z
-DTSTART:20261220T190000Z
-DTEND:20261220T210000Z
-SUMMARY:Disney's Frozen
-LOCATION:Shea's 710 Theatre\, 710 Main St\, Buffalo\, NY 14202
-DESCRIPTION:MusicalFare's production of the Broadway musical plays its fin
- al weekend\, closing with Sunday's 2 p.m. matinee. Tickets. Details: https
- ://weekendscout.app/e/buffalo/frozen-sheas-710-2026/
-URL:https://weekendscout.app/e/buffalo/frozen-sheas-710-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:buffalo-trevor-wallace-helium-2026-fri-0@weekendscout.app
-DTSTAMP:20261221T105253Z
-DTSTART:20261219T000000Z
-DTEND:20261219T020000Z
-SUMMARY:Trevor Wallace
+UID:buffalo-carlos-mencia-helium-2026-sat-0@weekendscout.app
+DTSTAMP:20261221T105322Z
+DTSTART:20261227T000000Z
+DTEND:20261227T020000Z
+SUMMARY:Carlos Mencia
 LOCATION:Helium Comedy Club\, 30 Mississippi St\, Buffalo\, NY 14203
-DESCRIPTION:The comedian closes his three-night run with two shows Friday 
- and two Saturday. 18+\; two-item minimum. Tickets. Details: https://weeken
- dscout.app/e/buffalo/trevor-wallace-helium-2026/
-URL:https://weekendscout.app/e/buffalo/trevor-wallace-helium-2026/
+DESCRIPTION:The stand-up comic and former Mind of Mencia host plays three 
+ shows downtown. Tickets. Details: https://weekendscout.app/e/buffalo/carlo
+ s-mencia-helium-2026/
+URL:https://weekendscout.app/e/buffalo/carlos-mencia-helium-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:buffalo-trevor-wallace-helium-2026-fri-1@weekendscout.app
-DTSTAMP:20261221T105253Z
-DTSTART:20261219T021500Z
-DTEND:20261219T041500Z
-SUMMARY:Trevor Wallace
+UID:buffalo-carlos-mencia-helium-2026-sat-1@weekendscout.app
+DTSTAMP:20261221T105322Z
+DTSTART:20261227T023000Z
+DTEND:20261227T043000Z
+SUMMARY:Carlos Mencia
 LOCATION:Helium Comedy Club\, 30 Mississippi St\, Buffalo\, NY 14203
-DESCRIPTION:The comedian closes his three-night run with two shows Friday 
- and two Saturday. 18+\; two-item minimum. Tickets. Details: https://weeken
- dscout.app/e/buffalo/trevor-wallace-helium-2026/
-URL:https://weekendscout.app/e/buffalo/trevor-wallace-helium-2026/
+DESCRIPTION:The stand-up comic and former Mind of Mencia host plays three 
+ shows downtown. Tickets. Details: https://weekendscout.app/e/buffalo/carlo
+ s-mencia-helium-2026/
+URL:https://weekendscout.app/e/buffalo/carlos-mencia-helium-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:buffalo-trevor-wallace-helium-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T105253Z
-DTSTART:20261220T000000Z
-DTEND:20261220T020000Z
-SUMMARY:Trevor Wallace
+UID:buffalo-carlos-mencia-helium-2026-sun-0@weekendscout.app
+DTSTAMP:20261221T105322Z
+DTSTART:20261228T000000Z
+DTEND:20261228T020000Z
+SUMMARY:Carlos Mencia
 LOCATION:Helium Comedy Club\, 30 Mississippi St\, Buffalo\, NY 14203
-DESCRIPTION:The comedian closes his three-night run with two shows Friday 
- and two Saturday. 18+\; two-item minimum. Tickets. Details: https://weeken
- dscout.app/e/buffalo/trevor-wallace-helium-2026/
-URL:https://weekendscout.app/e/buffalo/trevor-wallace-helium-2026/
+DESCRIPTION:The stand-up comic and former Mind of Mencia host plays three 
+ shows downtown. Tickets. Details: https://weekendscout.app/e/buffalo/carlo
+ s-mencia-helium-2026/
+URL:https://weekendscout.app/e/buffalo/carlos-mencia-helium-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:buffalo-trevor-wallace-helium-2026-sat-1@weekendscout.app
-DTSTAMP:20261221T105253Z
-DTSTART:20261220T023000Z
-DTEND:20261220T043000Z
-SUMMARY:Trevor Wallace
-LOCATION:Helium Comedy Club\, 30 Mississippi St\, Buffalo\, NY 14203
-DESCRIPTION:The comedian closes his three-night run with two shows Friday 
- and two Saturday. 18+\; two-item minimum. Tickets. Details: https://weeken
- dscout.app/e/buffalo/trevor-wallace-helium-2026/
-URL:https://weekendscout.app/e/buffalo/trevor-wallace-helium-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:buffalo-darren-fleet-helium-2026-12-20-sun-0@weekendscout.app
-DTSTAMP:20261221T105253Z
-DTSTART:20261221T000000Z
-DTEND:20261221T020000Z
-SUMMARY:Darren Fleet
-LOCATION:Helium Comedy Club\, 30 Mississippi St\, Buffalo\, NY 14203
-DESCRIPTION:The touring stand-up\, who has opened for Rickey Smiley and th
- e Wild 'N Out cast\, plays a Sunday night show. 18+. Tickets. Details: htt
- ps://weekendscout.app/e/buffalo/darren-fleet-helium-2026-12-20/
-URL:https://weekendscout.app/e/buffalo/darren-fleet-helium-2026-12-20/
-END:VEVENT
-BEGIN:VEVENT
-UID:buffalo-poinsettias-after-dark-2026-12-18-fri-0@weekendscout.app
-DTSTAMP:20261221T105253Z
-DTSTART:20261218T220000Z
-DTEND:20261219T020000Z
-SUMMARY:Poinsettias After Dark
-LOCATION:Buffalo Botanical Gardens\, 2655 South Park Ave\, Buffalo\, NY 14
- 218
-DESCRIPTION:The poinsettia-filled greenhouses lit up at night for an eveni
- ng stroll. Seniors and students $18\; members half off. $20 adults\, kids 
- 12 and under free. Details: https://weekendscout.app/e/buffalo/poinsettias
- -after-dark-2026-12-18/
-URL:https://weekendscout.app/e/buffalo/poinsettias-after-dark-2026-12-18/
-END:VEVENT
-BEGIN:VEVENT
-UID:buffalo-buffalo-winter-holiday-market-2026-fri-0@weekendscout.app
-DTSTAMP:20261221T105253Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-TRANSP:TRANSPARENT
-SUMMARY:Buffalo Winter Holiday Market
-LOCATION:Front Park\, 121 Porter Ave\, Buffalo\, NY 14201
-DESCRIPTION:A European-style outdoor Christmas market with local makers\, 
- gifts and holiday food\, open daily through Dec. 23. Skate rental ($5) and
-  igloo rentals cost extra\; hours vary\, so check before you go. Free. Det
- ails: https://weekendscout.app/e/buffalo/buffalo-winter-holiday-market-202
- 6/
-URL:https://weekendscout.app/e/buffalo/buffalo-winter-holiday-market-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:buffalo-buffalo-winter-holiday-market-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T105253Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-TRANSP:TRANSPARENT
-SUMMARY:Buffalo Winter Holiday Market
-LOCATION:Front Park\, 121 Porter Ave\, Buffalo\, NY 14201
-DESCRIPTION:A European-style outdoor Christmas market with local makers\, 
- gifts and holiday food\, open daily through Dec. 23. Skate rental ($5) and
-  igloo rentals cost extra\; hours vary\, so check before you go. Free. Det
- ails: https://weekendscout.app/e/buffalo/buffalo-winter-holiday-market-202
- 6/
-URL:https://weekendscout.app/e/buffalo/buffalo-winter-holiday-market-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:buffalo-buffalo-winter-holiday-market-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T105253Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-TRANSP:TRANSPARENT
-SUMMARY:Buffalo Winter Holiday Market
-LOCATION:Front Park\, 121 Porter Ave\, Buffalo\, NY 14201
-DESCRIPTION:A European-style outdoor Christmas market with local makers\, 
- gifts and holiday food\, open daily through Dec. 23. Skate rental ($5) and
-  igloo rentals cost extra\; hours vary\, so check before you go. Free. Det
- ails: https://weekendscout.app/e/buffalo/buffalo-winter-holiday-market-202
- 6/
-URL:https://weekendscout.app/e/buffalo/buffalo-winter-holiday-market-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:buffalo-ice-at-canalside-2026-fri-0@weekendscout.app
-DTSTAMP:20261221T105253Z
-DTSTART:20261218T180000Z
-DTEND:20261219T020000Z
-SUMMARY:Skating at Ice at Canalside
-LOCATION:Ice at Canalside\, 44 Prime St\, Buffalo\, NY 14202
-DESCRIPTION:Outdoor skating on the waterfront\, with ice bumper cars on we
- ekends. Ages 5 and under skate free\; rentals are $6. $8 adults\, $5 kids 
- 6–12. Details: https://weekendscout.app/e/buffalo/ice-at-canalside-2026/
-URL:https://weekendscout.app/e/buffalo/ice-at-canalside-2026/
+UID:buffalo-dmb-tribute-town-ballroom-2026-sat-0@weekendscout.app
+DTSTAMP:20261221T105322Z
+DTSTART:20261227T000000Z
+DTEND:20261227T020000Z
+SUMMARY:Dave Matthews Tribute Band
+LOCATION:Town Ballroom\, 681 Main St\, Buffalo\, NY 14203
+DESCRIPTION:A night of Dave Matthews Band songs in the Theatre District. T
+ ickets. Details: https://weekendscout.app/e/buffalo/dmb-tribute-town-ballr
+ oom-2026/
+URL:https://weekendscout.app/e/buffalo/dmb-tribute-town-ballroom-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:buffalo-ice-at-canalside-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T105253Z
-DTSTART:20261219T160000Z
-DTEND:20261220T020000Z
+DTSTAMP:20261221T105322Z
+DTSTART:20261226T160000Z
+DTEND:20261227T020000Z
 SUMMARY:Skating at Ice at Canalside
 LOCATION:Ice at Canalside\, 44 Prime St\, Buffalo\, NY 14202
-DESCRIPTION:Outdoor skating on the waterfront\, with ice bumper cars on we
- ekends. Ages 5 and under skate free\; rentals are $6. $8 adults\, $5 kids 
- 6–12. Details: https://weekendscout.app/e/buffalo/ice-at-canalside-2026/
+DESCRIPTION:Outdoor skating on the waterfront. Ages 5 and under skate free
+ . Check the Canalside site for holiday and weather changes. $8 adults\, $5
+  kids 6–12. Details: https://weekendscout.app/e/buffalo/ice-at-canalside
+ -2026/
 URL:https://weekendscout.app/e/buffalo/ice-at-canalside-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:buffalo-ice-at-canalside-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T105253Z
-DTSTART:20261220T160000Z
-DTEND:20261221T010000Z
+DTSTAMP:20261221T105322Z
+DTSTART:20261227T160000Z
+DTEND:20261228T010000Z
 SUMMARY:Skating at Ice at Canalside
 LOCATION:Ice at Canalside\, 44 Prime St\, Buffalo\, NY 14202
-DESCRIPTION:Outdoor skating on the waterfront\, with ice bumper cars on we
- ekends. Ages 5 and under skate free\; rentals are $6. $8 adults\, $5 kids 
- 6–12. Details: https://weekendscout.app/e/buffalo/ice-at-canalside-2026/
+DESCRIPTION:Outdoor skating on the waterfront. Ages 5 and under skate free
+ . Check the Canalside site for holiday and weather changes. $8 adults\, $5
+  kids 6–12. Details: https://weekendscout.app/e/buffalo/ice-at-canalside
+ -2026/
 URL:https://weekendscout.app/e/buffalo/ice-at-canalside-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:buffalo-niagara-falls-state-park-winter-sat-0@weekendscout.app
+DTSTAMP:20261221T105322Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
+SUMMARY:Niagara Falls State Park
+LOCATION:Niagara Falls State Park\, Niagara Falls State Park\, Niagara Fal
+ ls\, NY 14303
+DESCRIPTION:See the falls in winter for free\, about 30 minutes from downt
+ own Buffalo. Dress warm: the mist freezes. Free to enter\; parking extra. 
+ Details: https://weekendscout.app/e/buffalo/niagara-falls-state-park-winte
+ r/
+URL:https://weekendscout.app/e/buffalo/niagara-falls-state-park-winter/
+END:VEVENT
+BEGIN:VEVENT
+UID:buffalo-niagara-falls-state-park-winter-sun-0@weekendscout.app
+DTSTAMP:20261221T105322Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:Niagara Falls State Park
+LOCATION:Niagara Falls State Park\, Niagara Falls State Park\, Niagara Fal
+ ls\, NY 14303
+DESCRIPTION:See the falls in winter for free\, about 30 minutes from downt
+ own Buffalo. Dress warm: the mist freezes. Free to enter\; parking extra. 
+ Details: https://weekendscout.app/e/buffalo/niagara-falls-state-park-winte
+ r/
+URL:https://weekendscout.app/e/buffalo/niagara-falls-state-park-winter/
 END:VEVENT
 END:VCALENDAR

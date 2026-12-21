@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:burlington-shelburne-winter-lights-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T105253Z
+DTSTAMP:20261221T105322Z
 DTSTART:20261226T213000Z
 DTEND:20261227T010000Z
 SUMMARY:Winter Lights at Shelburne Museum
@@ -23,7 +23,7 @@ URL:https://weekendscout.app/e/burlington/shelburne-winter-lights-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:burlington-shelburne-winter-lights-2026-12-26-sun-0@weekendscout.app
-DTSTAMP:20261221T105253Z
+DTSTAMP:20261221T105322Z
 DTSTART:20261227T213000Z
 DTEND:20261228T010000Z
 SUMMARY:Winter Lights at Shelburne Museum
@@ -37,7 +37,7 @@ URL:https://weekendscout.app/e/burlington/shelburne-winter-lights-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:burlington-church-street-marketplace-2026-12-25-fri-0@weekendscout.app
-DTSTAMP:20261221T105253Z
+DTSTAMP:20261221T105322Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 TRANSP:TRANSPARENT
@@ -51,7 +51,7 @@ URL:https://weekendscout.app/e/burlington/church-street-marketplace-2026-12-25/
 END:VEVENT
 BEGIN:VEVENT
 UID:burlington-church-street-marketplace-2026-12-25-sat-0@weekendscout.app
-DTSTAMP:20261221T105253Z
+DTSTAMP:20261221T105322Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -65,7 +65,7 @@ URL:https://weekendscout.app/e/burlington/church-street-marketplace-2026-12-25/
 END:VEVENT
 BEGIN:VEVENT
 UID:burlington-church-street-marketplace-2026-12-25-sun-0@weekendscout.app
-DTSTAMP:20261221T105253Z
+DTSTAMP:20261221T105322Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -79,7 +79,7 @@ URL:https://weekendscout.app/e/burlington/church-street-marketplace-2026-12-25/
 END:VEVENT
 BEGIN:VEVENT
 UID:burlington-battery-park-burlington-2026-12-25-fri-0@weekendscout.app
-DTSTAMP:20261221T105253Z
+DTSTAMP:20261221T105322Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 TRANSP:TRANSPARENT
@@ -93,7 +93,7 @@ URL:https://weekendscout.app/e/burlington/battery-park-burlington-2026-12-25/
 END:VEVENT
 BEGIN:VEVENT
 UID:burlington-battery-park-burlington-2026-12-25-sat-0@weekendscout.app
-DTSTAMP:20261221T105253Z
+DTSTAMP:20261221T105322Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -107,7 +107,7 @@ URL:https://weekendscout.app/e/burlington/battery-park-burlington-2026-12-25/
 END:VEVENT
 BEGIN:VEVENT
 UID:burlington-battery-park-burlington-2026-12-25-sun-0@weekendscout.app
-DTSTAMP:20261221T105253Z
+DTSTAMP:20261221T105322Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT

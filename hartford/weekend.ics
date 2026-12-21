@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:hartford-winterfest-hartford-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T105253Z
+DTSTAMP:20261221T105322Z
 DTSTART:20261226T160000Z
 DTEND:20261227T010000Z
 SUMMARY:Winterfest Hartford
@@ -23,7 +23,7 @@ URL:https://weekendscout.app/e/hartford/winterfest-hartford-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:hartford-winterfest-hartford-2026-12-26-sun-0@weekendscout.app
-DTSTAMP:20261221T105253Z
+DTSTAMP:20261221T105322Z
 DTSTART:20261227T160000Z
 DTEND:20261228T010000Z
 SUMMARY:Winterfest Hartford
@@ -37,7 +37,7 @@ URL:https://weekendscout.app/e/hartford/winterfest-hartford-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:hartford-a-christmas-carol-hartford-stage-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T105253Z
+DTSTAMP:20261221T105322Z
 DTSTART:20261226T190000Z
 DTEND:20261226T210000Z
 SUMMARY:A Christmas Carol: A Ghost Story of Christmas
@@ -50,7 +50,7 @@ URL:https://weekendscout.app/e/hartford/a-christmas-carol-hartford-stage-2026-12
 END:VEVENT
 BEGIN:VEVENT
 UID:hartford-a-christmas-carol-hartford-stage-2026-12-26-sat-1@weekendscout.app
-DTSTAMP:20261221T105253Z
+DTSTAMP:20261221T105322Z
 DTSTART:20261227T003000Z
 DTEND:20261227T023000Z
 SUMMARY:A Christmas Carol: A Ghost Story of Christmas
@@ -63,7 +63,7 @@ URL:https://weekendscout.app/e/hartford/a-christmas-carol-hartford-stage-2026-12
 END:VEVENT
 BEGIN:VEVENT
 UID:hartford-a-christmas-carol-hartford-stage-2026-12-26-sun-0@weekendscout.app
-DTSTAMP:20261221T105253Z
+DTSTAMP:20261221T105322Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -77,7 +77,7 @@ URL:https://weekendscout.app/e/hartford/a-christmas-carol-hartford-stage-2026-12
 END:VEVENT
 BEGIN:VEVENT
 UID:hartford-joe-devito-funny-bone-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T105253Z
+DTSTAMP:20261221T105322Z
 DTSTART:20261226T233000Z
 DTEND:20261227T013000Z
 SUMMARY:After-Christmas stand-up: Joe DeVito
@@ -90,7 +90,7 @@ URL:https://weekendscout.app/e/hartford/joe-devito-funny-bone-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:hartford-joe-devito-funny-bone-2026-12-26-sat-1@weekendscout.app
-DTSTAMP:20261221T105253Z
+DTSTAMP:20261221T105322Z
 DTSTART:20261227T020000Z
 DTEND:20261227T040000Z
 SUMMARY:After-Christmas stand-up: Joe DeVito
@@ -103,7 +103,7 @@ URL:https://weekendscout.app/e/hartford/joe-devito-funny-bone-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:hartford-joe-devito-funny-bone-2026-12-26-sun-0@weekendscout.app
-DTSTAMP:20261221T105253Z
+DTSTAMP:20261221T105322Z
 DTSTART:20261227T233000Z
 DTEND:20261228T013000Z
 SUMMARY:After-Christmas stand-up: Joe DeVito

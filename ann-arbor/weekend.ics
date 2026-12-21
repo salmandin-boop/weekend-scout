@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:ann-arbor-candlelight-michael-jackson-ann-arbor-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T105253Z
+DTSTAMP:20261221T105322Z
 DTSTART:20261226T233000Z
 DTEND:20261227T013000Z
 SUMMARY:Candlelight: Tribute to Michael Jackson
@@ -22,7 +22,7 @@ URL:https://weekendscout.app/e/ann-arbor/candlelight-michael-jackson-ann-arbor-2
 END:VEVENT
 BEGIN:VEVENT
 UID:ann-arbor-candlelight-christmas-classics-ann-arbor-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T105253Z
+DTSTAMP:20261221T105322Z
 DTSTART:20261227T014500Z
 DTEND:20261227T024500Z
 SUMMARY:Candlelight: Christmas Classics
@@ -36,7 +36,7 @@ URL:https://weekendscout.app/e/ann-arbor/candlelight-christmas-classics-ann-arbo
 END:VEVENT
 BEGIN:VEVENT
 UID:ann-arbor-hands-on-holidays-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T105253Z
+DTSTAMP:20261221T105322Z
 DTSTART:20261226T160000Z
 DTEND:20261226T210000Z
 SUMMARY:Hands-On Holidays
@@ -50,7 +50,7 @@ URL:https://weekendscout.app/e/ann-arbor/hands-on-holidays-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:ann-arbor-hands-on-holidays-2026-12-26-sun-0@weekendscout.app
-DTSTAMP:20261221T105253Z
+DTSTAMP:20261221T105322Z
 DTSTART:20261227T160000Z
 DTEND:20261227T210000Z
 SUMMARY:Hands-On Holidays
@@ -64,7 +64,7 @@ URL:https://weekendscout.app/e/ann-arbor/hands-on-holidays-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:ann-arbor-grumpelstiltskin-theatre-nova-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T105253Z
+DTSTAMP:20261221T105322Z
 DTSTART:20261226T200000Z
 DTEND:20261226T220000Z
 SUMMARY:Grumpelstiltskin: A Holiday Panto
@@ -76,7 +76,7 @@ URL:https://weekendscout.app/e/ann-arbor/grumpelstiltskin-theatre-nova-2026-12-2
 END:VEVENT
 BEGIN:VEVENT
 UID:ann-arbor-grumpelstiltskin-theatre-nova-2026-12-26-sat-1@weekendscout.app
-DTSTAMP:20261221T105253Z
+DTSTAMP:20261221T105322Z
 DTSTART:20261227T000000Z
 DTEND:20261227T020000Z
 SUMMARY:Grumpelstiltskin: A Holiday Panto
@@ -88,7 +88,7 @@ URL:https://weekendscout.app/e/ann-arbor/grumpelstiltskin-theatre-nova-2026-12-2
 END:VEVENT
 BEGIN:VEVENT
 UID:ann-arbor-grumpelstiltskin-theatre-nova-2026-12-26-sun-0@weekendscout.app
-DTSTAMP:20261221T105253Z
+DTSTAMP:20261221T105322Z
 DTSTART:20261227T190000Z
 DTEND:20261227T210000Z
 SUMMARY:Grumpelstiltskin: A Holiday Panto
@@ -100,7 +100,7 @@ URL:https://weekendscout.app/e/ann-arbor/grumpelstiltskin-theatre-nova-2026-12-2
 END:VEVENT
 BEGIN:VEVENT
 UID:ann-arbor-holiday-inn-encore-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T105253Z
+DTSTAMP:20261221T105322Z
 DTSTART:20261226T190000Z
 DTEND:20261226T210000Z
 SUMMARY:Irving Berlin's Holiday Inn
@@ -112,7 +112,7 @@ URL:https://weekendscout.app/e/ann-arbor/holiday-inn-encore-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:ann-arbor-holiday-inn-encore-2026-12-26-sat-1@weekendscout.app
-DTSTAMP:20261221T105253Z
+DTSTAMP:20261221T105322Z
 DTSTART:20261227T000000Z
 DTEND:20261227T020000Z
 SUMMARY:Irving Berlin's Holiday Inn
@@ -124,7 +124,7 @@ URL:https://weekendscout.app/e/ann-arbor/holiday-inn-encore-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:ann-arbor-holiday-inn-encore-2026-12-26-sun-0@weekendscout.app
-DTSTAMP:20261221T105253Z
+DTSTAMP:20261221T105322Z
 DTSTART:20261227T190000Z
 DTEND:20261227T210000Z
 SUMMARY:Irving Berlin's Holiday Inn
@@ -136,7 +136,7 @@ URL:https://weekendscout.app/e/ann-arbor/holiday-inn-encore-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:ann-arbor-lego-movie-michigan-theater-2026-12-27-sun-0@weekendscout.app
-DTSTAMP:20261221T105253Z
+DTSTAMP:20261221T105322Z
 DTSTART:20261227T160000Z
 DTEND:20261227T180000Z
 SUMMARY:Family-Friendly Film Series: The LEGO Movie
@@ -149,7 +149,7 @@ URL:https://weekendscout.app/e/ann-arbor/lego-movie-michigan-theater-2026-12-27/
 END:VEVENT
 BEGIN:VEVENT
 UID:ann-arbor-ann-arbor-farmers-market-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T105253Z
+DTSTAMP:20261221T105322Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT

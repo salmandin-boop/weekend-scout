@@ -8,340 +8,223 @@ X-WR-CALDESC:Hand-checked weekend picks in Rochester, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:rochester-rpo-gala-holiday-pops-2026-fri-0@weekendscout.app
-DTSTAMP:20261221T105253Z
-DTSTART:20261219T003000Z
-DTEND:20261219T020000Z
-SUMMARY:Jeff Tyzik's Gala Holiday Pops!
-LOCATION:Kodak Hall at Eastman Theatre\, 60 Gibbs St\, Rochester\, NY 1460
- 4
-DESCRIPTION:The Rochester Philharmonic's long-running holiday pops show wi
- th Jeff Tyzik\, joined by the Festival High School Chorale. Four performan
- ces Friday through Sunday. Tickets. Details: https://weekendscout.app/e/ro
- chester/rpo-gala-holiday-pops-2026/
-URL:https://weekendscout.app/e/rochester/rpo-gala-holiday-pops-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:rochester-rpo-gala-holiday-pops-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T105253Z
-DTSTART:20261219T190000Z
-DTEND:20261219T210000Z
-SUMMARY:Jeff Tyzik's Gala Holiday Pops!
-LOCATION:Kodak Hall at Eastman Theatre\, 60 Gibbs St\, Rochester\, NY 1460
- 4
-DESCRIPTION:The Rochester Philharmonic's long-running holiday pops show wi
- th Jeff Tyzik\, joined by the Festival High School Chorale. Four performan
- ces Friday through Sunday. Tickets. Details: https://weekendscout.app/e/ro
- chester/rpo-gala-holiday-pops-2026/
-URL:https://weekendscout.app/e/rochester/rpo-gala-holiday-pops-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:rochester-rpo-gala-holiday-pops-2026-sat-1@weekendscout.app
-DTSTAMP:20261221T105253Z
-DTSTART:20261220T003000Z
-DTEND:20261220T023000Z
-SUMMARY:Jeff Tyzik's Gala Holiday Pops!
-LOCATION:Kodak Hall at Eastman Theatre\, 60 Gibbs St\, Rochester\, NY 1460
- 4
-DESCRIPTION:The Rochester Philharmonic's long-running holiday pops show wi
- th Jeff Tyzik\, joined by the Festival High School Chorale. Four performan
- ces Friday through Sunday. Tickets. Details: https://weekendscout.app/e/ro
- chester/rpo-gala-holiday-pops-2026/
-URL:https://weekendscout.app/e/rochester/rpo-gala-holiday-pops-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:rochester-rpo-gala-holiday-pops-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T105253Z
-DTSTART:20261220T190000Z
-DTEND:20261220T210000Z
-SUMMARY:Jeff Tyzik's Gala Holiday Pops!
-LOCATION:Kodak Hall at Eastman Theatre\, 60 Gibbs St\, Rochester\, NY 1460
- 4
-DESCRIPTION:The Rochester Philharmonic's long-running holiday pops show wi
- th Jeff Tyzik\, joined by the Festival High School Chorale. Four performan
- ces Friday through Sunday. Tickets. Details: https://weekendscout.app/e/ro
- chester/rpo-gala-holiday-pops-2026/
-URL:https://weekendscout.app/e/rochester/rpo-gala-holiday-pops-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:rochester-amerks-marlies-2026-12-18-fri-0@weekendscout.app
-DTSTAMP:20261221T105253Z
-DTSTART:20261219T000500Z
-DTEND:20261219T020500Z
-SUMMARY:Rochester Americans vs. Toronto Marlies
-LOCATION:Blue Cross Arena\, 1 War Memorial Square\, Rochester\, NY 14614
-DESCRIPTION:AHL hockey downtown on a Friday night\, with a pregame happy h
- our of $5 Genesee cans and an $18 best-available Friday ticket deal. Ticke
- ts. Details: https://weekendscout.app/e/rochester/amerks-marlies-2026-12-1
- 8/
-URL:https://weekendscout.app/e/rochester/amerks-marlies-2026-12-18/
-END:VEVENT
-BEGIN:VEVENT
-UID:rochester-amerks-hammers-2026-12-19-sat-0@weekendscout.app
-DTSTAMP:20261221T105253Z
-DTSTART:20261219T200500Z
-DTEND:20261219T220500Z
-SUMMARY:Rochester Americans vs. Hamilton Hammers
-LOCATION:Blue Cross Arena\, 1 War Memorial Square\, Rochester\, NY 14614
-DESCRIPTION:A Saturday-afternoon Amerks game with "585 Saturdays" deals: $
- 5 popcorn\, $5 pretzels and $8 drafts\, plus a family 4-pack with hot dogs
-  and sodas. Tickets. Details: https://weekendscout.app/e/rochester/amerks-
- hammers-2026-12-19/
-URL:https://weekendscout.app/e/rochester/amerks-hammers-2026-12-19/
-END:VEVENT
-BEGIN:VEVENT
-UID:rochester-geva-christmas-carol-2026-fri-0@weekendscout.app
-DTSTAMP:20261221T105253Z
-DTSTART:20261219T003000Z
-DTEND:20261219T023000Z
-SUMMARY:A Christmas Carol
-LOCATION:Geva Theatre\, 75 Woodbury Blvd\, Rochester\, NY 14607
-DESCRIPTION:Geva's yearly staging of Dickens on the Wilson Stage\, running
-  through Dec 27. Kids' tickets (ages 5–12) are $24. From $32. Details: h
- ttps://weekendscout.app/e/rochester/geva-christmas-carol-2026/
-URL:https://weekendscout.app/e/rochester/geva-christmas-carol-2026/
-END:VEVENT
-BEGIN:VEVENT
 UID:rochester-geva-christmas-carol-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T105253Z
-DTSTART:20261219T190000Z
-DTEND:20261219T210000Z
+DTSTAMP:20261221T105322Z
+DTSTART:20261226T190000Z
+DTEND:20261226T210000Z
 SUMMARY:A Christmas Carol
 LOCATION:Geva Theatre\, 75 Woodbury Blvd\, Rochester\, NY 14607
-DESCRIPTION:Geva's yearly staging of Dickens on the Wilson Stage\, running
-  through Dec 27. Kids' tickets (ages 5–12) are $24. From $32. Details: h
- ttps://weekendscout.app/e/rochester/geva-christmas-carol-2026/
+DESCRIPTION:The final three performances of Geva's yearly Dickens staging.
+  Kids' tickets (ages 5–12) are $24\; recommended for ages 10 and up. Fro
+ m $32. Details: https://weekendscout.app/e/rochester/geva-christmas-carol-
+ 2026/
 URL:https://weekendscout.app/e/rochester/geva-christmas-carol-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:rochester-geva-christmas-carol-2026-sat-1@weekendscout.app
-DTSTAMP:20261221T105253Z
-DTSTART:20261220T003000Z
-DTEND:20261220T023000Z
+DTSTAMP:20261221T105322Z
+DTSTART:20261227T003000Z
+DTEND:20261227T023000Z
 SUMMARY:A Christmas Carol
 LOCATION:Geva Theatre\, 75 Woodbury Blvd\, Rochester\, NY 14607
-DESCRIPTION:Geva's yearly staging of Dickens on the Wilson Stage\, running
-  through Dec 27. Kids' tickets (ages 5–12) are $24. From $32. Details: h
- ttps://weekendscout.app/e/rochester/geva-christmas-carol-2026/
+DESCRIPTION:The final three performances of Geva's yearly Dickens staging.
+  Kids' tickets (ages 5–12) are $24\; recommended for ages 10 and up. Fro
+ m $32. Details: https://weekendscout.app/e/rochester/geva-christmas-carol-
+ 2026/
 URL:https://weekendscout.app/e/rochester/geva-christmas-carol-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:rochester-geva-christmas-carol-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T105253Z
-DTSTART:20261220T170000Z
-DTEND:20261220T190000Z
+DTSTAMP:20261221T105322Z
+DTSTART:20261227T190000Z
+DTEND:20261227T210000Z
 SUMMARY:A Christmas Carol
 LOCATION:Geva Theatre\, 75 Woodbury Blvd\, Rochester\, NY 14607
-DESCRIPTION:Geva's yearly staging of Dickens on the Wilson Stage\, running
-  through Dec 27. Kids' tickets (ages 5–12) are $24. From $32. Details: h
- ttps://weekendscout.app/e/rochester/geva-christmas-carol-2026/
+DESCRIPTION:The final three performances of Geva's yearly Dickens staging.
+  Kids' tickets (ages 5–12) are $24\; recommended for ages 10 and up. Fro
+ m $32. Details: https://weekendscout.app/e/rochester/geva-christmas-carol-
+ 2026/
 URL:https://weekendscout.app/e/rochester/geva-christmas-carol-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:rochester-geva-christmas-carol-2026-sun-1@weekendscout.app
-DTSTAMP:20261221T105253Z
-DTSTART:20261220T220000Z
-DTEND:20261221T000000Z
-SUMMARY:A Christmas Carol
-LOCATION:Geva Theatre\, 75 Woodbury Blvd\, Rochester\, NY 14607
-DESCRIPTION:Geva's yearly staging of Dickens on the Wilson Stage\, running
-  through Dec 27. Kids' tickets (ages 5–12) are $24. From $32. Details: h
- ttps://weekendscout.app/e/rochester/geva-christmas-carol-2026/
-URL:https://weekendscout.app/e/rochester/geva-christmas-carol-2026/
+UID:rochester-amerks-crunch-2026-12-27-sun-0@weekendscout.app
+DTSTAMP:20261221T105322Z
+DTSTART:20261227T200500Z
+DTEND:20261227T220500Z
+SUMMARY:Rochester Americans vs. Syracuse Crunch
+LOCATION:Blue Cross Arena\, 1 War Memorial Square\, Rochester\, NY 14614
+DESCRIPTION:A Sunday afternoon Thruway rivalry game downtown. Tickets. Det
+ ails: https://weekendscout.app/e/rochester/amerks-crunch-2026-12-27/
+URL:https://weekendscout.app/e/rochester/amerks-crunch-2026-12-27/
 END:VEVENT
 BEGIN:VEVENT
-UID:rochester-roc-holiday-village-2026-fri-0@weekendscout.app
-DTSTAMP:20261221T105253Z
-DTSTART:20261218T210000Z
-DTEND:20261219T040000Z
-SUMMARY:ROC Holiday Village: Final Weekend
-LOCATION:MLK Jr. Memorial Park\, 353 Court St\, Rochester\, NY 14607
-DESCRIPTION:Last weekend of the free downtown holiday village\, with free 
- skating Saturday and Sunday\, a shopping village and food court. Sunday br
- ings Santa's Workshop and a Christmas Celebration. Free. Details: https://
- weekendscout.app/e/rochester/roc-holiday-village-2026/
-URL:https://weekendscout.app/e/rochester/roc-holiday-village-2026/
+UID:rochester-christmas-story-ofc-2026-sat-0@weekendscout.app
+DTSTAMP:20261221T105322Z
+DTSTART:20261226T190000Z
+DTEND:20261226T210000Z
+SUMMARY:A Christmas Story: The Musical
+LOCATION:OFC Creations Theatre Center\, 3450 Winton Pl\, Rochester\, NY 14
+ 623
+DESCRIPTION:Ralphie\, the leg lamp and the Red Ryder BB gun\, set to music
+ . Runs through Jan 3. Tickets. Details: https://weekendscout.app/e/rochest
+ er/christmas-story-ofc-2026/
+URL:https://weekendscout.app/e/rochester/christmas-story-ofc-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:rochester-roc-holiday-village-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T105253Z
-DTSTART:20261219T150000Z
-DTEND:20261220T040000Z
-SUMMARY:ROC Holiday Village: Final Weekend
-LOCATION:MLK Jr. Memorial Park\, 353 Court St\, Rochester\, NY 14607
-DESCRIPTION:Last weekend of the free downtown holiday village\, with free 
- skating Saturday and Sunday\, a shopping village and food court. Sunday br
- ings Santa's Workshop and a Christmas Celebration. Free. Details: https://
- weekendscout.app/e/rochester/roc-holiday-village-2026/
-URL:https://weekendscout.app/e/rochester/roc-holiday-village-2026/
+UID:rochester-christmas-story-ofc-2026-sat-1@weekendscout.app
+DTSTAMP:20261221T105322Z
+DTSTART:20261227T003000Z
+DTEND:20261227T023000Z
+SUMMARY:A Christmas Story: The Musical
+LOCATION:OFC Creations Theatre Center\, 3450 Winton Pl\, Rochester\, NY 14
+ 623
+DESCRIPTION:Ralphie\, the leg lamp and the Red Ryder BB gun\, set to music
+ . Runs through Jan 3. Tickets. Details: https://weekendscout.app/e/rochest
+ er/christmas-story-ofc-2026/
+URL:https://weekendscout.app/e/rochester/christmas-story-ofc-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:rochester-roc-holiday-village-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T105253Z
-DTSTART:20261220T150000Z
-DTEND:20261221T000000Z
-SUMMARY:ROC Holiday Village: Final Weekend
-LOCATION:MLK Jr. Memorial Park\, 353 Court St\, Rochester\, NY 14607
-DESCRIPTION:Last weekend of the free downtown holiday village\, with free 
- skating Saturday and Sunday\, a shopping village and food court. Sunday br
- ings Santa's Workshop and a Christmas Celebration. Free. Details: https://
- weekendscout.app/e/rochester/roc-holiday-village-2026/
-URL:https://weekendscout.app/e/rochester/roc-holiday-village-2026/
+UID:rochester-christmas-story-ofc-2026-sun-0@weekendscout.app
+DTSTAMP:20261221T105322Z
+DTSTART:20261227T190000Z
+DTEND:20261227T210000Z
+SUMMARY:A Christmas Story: The Musical
+LOCATION:OFC Creations Theatre Center\, 3450 Winton Pl\, Rochester\, NY 14
+ 623
+DESCRIPTION:Ralphie\, the leg lamp and the Red Ryder BB gun\, set to music
+ . Runs through Jan 3. Tickets. Details: https://weekendscout.app/e/rochest
+ er/christmas-story-ofc-2026/
+URL:https://weekendscout.app/e/rochester/christmas-story-ofc-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:rochester-holiday-laser-rmsc-2026-fri-0@weekendscout.app
-DTSTAMP:20261221T105253Z
-DTSTART:20261218T201500Z
-DTEND:20261218T221500Z
-SUMMARY:Holiday Laser at the Planetarium
-LOCATION:Strasenburgh Planetarium\, 657 East Ave\, Rochester\, NY 14607
-DESCRIPTION:A laser light show set to holiday music on the planetarium dom
- e\, with showings all weekend. Saturday night adds Laser ABBA at 9:15. Tic
- kets. Details: https://weekendscout.app/e/rochester/holiday-laser-rmsc-202
- 6/
-URL:https://weekendscout.app/e/rochester/holiday-laser-rmsc-2026/
+UID:rochester-christmas-story-ofc-2026-sun-1@weekendscout.app
+DTSTAMP:20261221T105322Z
+DTSTART:20261227T230000Z
+DTEND:20261228T010000Z
+SUMMARY:A Christmas Story: The Musical
+LOCATION:OFC Creations Theatre Center\, 3450 Winton Pl\, Rochester\, NY 14
+ 623
+DESCRIPTION:Ralphie\, the leg lamp and the Red Ryder BB gun\, set to music
+ . Runs through Jan 3. Tickets. Details: https://weekendscout.app/e/rochest
+ er/christmas-story-ofc-2026/
+URL:https://weekendscout.app/e/rochester/christmas-story-ofc-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:rochester-uncle-louie-carlson-2026-12-26-sat-0@weekendscout.app
+DTSTAMP:20261221T105322Z
+DTSTART:20261226T230000Z
+DTEND:20261227T010000Z
+SUMMARY:The Uncle Louie Variety Show
+LOCATION:Comedy at The Carlson\, 50 Carlson Rd\, Rochester\, NY 14610
+DESCRIPTION:Italian-American family comedy\, live in the main showroom. Ti
+ ckets. Details: https://weekendscout.app/e/rochester/uncle-louie-carlson-2
+ 026-12-26/
+URL:https://weekendscout.app/e/rochester/uncle-louie-carlson-2026-12-26/
+END:VEVENT
+BEGIN:VEVENT
+UID:rochester-seneca-park-zoo-holiday-magic-2026-sat-0@weekendscout.app
+DTSTAMP:20261221T105322Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
+SUMMARY:Holiday Magic Tours at Seneca Park Zoo
+LOCATION:Seneca Park Zoo\, 2222 St Paul St\, Rochester\, NY 14621
+DESCRIPTION:A 90-minute holiday cart tour of the zoo\, offered Dec 26–30
+  and Jan 2–3. Check the zoo for tour times. Tickets. Details: https://we
+ ekendscout.app/e/rochester/seneca-park-zoo-holiday-magic-2026/
+URL:https://weekendscout.app/e/rochester/seneca-park-zoo-holiday-magic-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:rochester-seneca-park-zoo-holiday-magic-2026-sun-0@weekendscout.app
+DTSTAMP:20261221T105322Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:Holiday Magic Tours at Seneca Park Zoo
+LOCATION:Seneca Park Zoo\, 2222 St Paul St\, Rochester\, NY 14621
+DESCRIPTION:A 90-minute holiday cart tour of the zoo\, offered Dec 26–30
+  and Jan 2–3. Check the zoo for tour times. Tickets. Details: https://we
+ ekendscout.app/e/rochester/seneca-park-zoo-holiday-magic-2026/
+URL:https://weekendscout.app/e/rochester/seneca-park-zoo-holiday-magic-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:rochester-strong-winter-family-festival-2026-sat-0@weekendscout.app
+DTSTAMP:20261221T105322Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
+SUMMARY:Winter Family Festival: School Break
+LOCATION:The Strong National Museum of Play\, 1 Manhattan Square Dr\, Roch
+ ester\, NY 14607
+DESCRIPTION:School-break fun at the play museum\, running through Jan 1. M
+ useum admission. Details: https://weekendscout.app/e/rochester/strong-wint
+ er-family-festival-2026/
+URL:https://weekendscout.app/e/rochester/strong-winter-family-festival-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:rochester-strong-winter-family-festival-2026-sun-0@weekendscout.app
+DTSTAMP:20261221T105322Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:Winter Family Festival: School Break
+LOCATION:The Strong National Museum of Play\, 1 Manhattan Square Dr\, Roch
+ ester\, NY 14607
+DESCRIPTION:School-break fun at the play museum\, running through Jan 1. M
+ useum admission. Details: https://weekendscout.app/e/rochester/strong-wint
+ er-family-festival-2026/
+URL:https://weekendscout.app/e/rochester/strong-winter-family-festival-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:rochester-holiday-laser-rmsc-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T105253Z
-DTSTART:20261219T160000Z
-DTEND:20261219T180000Z
+DTSTAMP:20261221T105322Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
 SUMMARY:Holiday Laser at the Planetarium
 LOCATION:Strasenburgh Planetarium\, 657 East Ave\, Rochester\, NY 14607
 DESCRIPTION:A laser light show set to holiday music on the planetarium dom
- e\, with showings all weekend. Saturday night adds Laser ABBA at 9:15. Tic
- kets. Details: https://weekendscout.app/e/rochester/holiday-laser-rmsc-202
- 6/
-URL:https://weekendscout.app/e/rochester/holiday-laser-rmsc-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:rochester-holiday-laser-rmsc-2026-sat-1@weekendscout.app
-DTSTAMP:20261221T105253Z
-DTSTART:20261219T201500Z
-DTEND:20261219T221500Z
-SUMMARY:Holiday Laser at the Planetarium
-LOCATION:Strasenburgh Planetarium\, 657 East Ave\, Rochester\, NY 14607
-DESCRIPTION:A laser light show set to holiday music on the planetarium dom
- e\, with showings all weekend. Saturday night adds Laser ABBA at 9:15. Tic
- kets. Details: https://weekendscout.app/e/rochester/holiday-laser-rmsc-202
- 6/
-URL:https://weekendscout.app/e/rochester/holiday-laser-rmsc-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:rochester-holiday-laser-rmsc-2026-sat-2@weekendscout.app
-DTSTAMP:20261221T105253Z
-DTSTART:20261220T010000Z
-DTEND:20261220T030000Z
-SUMMARY:Holiday Laser at the Planetarium
-LOCATION:Strasenburgh Planetarium\, 657 East Ave\, Rochester\, NY 14607
-DESCRIPTION:A laser light show set to holiday music on the planetarium dom
- e\, with showings all weekend. Saturday night adds Laser ABBA at 9:15. Tic
- kets. Details: https://weekendscout.app/e/rochester/holiday-laser-rmsc-202
- 6/
+ e\, through Jan 3. Check the site for showtimes. Tickets. Details: https:/
+ /weekendscout.app/e/rochester/holiday-laser-rmsc-2026/
 URL:https://weekendscout.app/e/rochester/holiday-laser-rmsc-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:rochester-holiday-laser-rmsc-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T105253Z
-DTSTART:20261220T191500Z
-DTEND:20261220T211500Z
+DTSTAMP:20261221T105322Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
 SUMMARY:Holiday Laser at the Planetarium
 LOCATION:Strasenburgh Planetarium\, 657 East Ave\, Rochester\, NY 14607
 DESCRIPTION:A laser light show set to holiday music on the planetarium dom
- e\, with showings all weekend. Saturday night adds Laser ABBA at 9:15. Tic
- kets. Details: https://weekendscout.app/e/rochester/holiday-laser-rmsc-202
- 6/
+ e\, through Jan 3. Check the site for showtimes. Tickets. Details: https:/
+ /weekendscout.app/e/rochester/holiday-laser-rmsc-2026/
 URL:https://weekendscout.app/e/rochester/holiday-laser-rmsc-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:rochester-holiday-laser-rmsc-2026-sun-1@weekendscout.app
-DTSTAMP:20261221T105253Z
-DTSTART:20261220T201500Z
-DTEND:20261220T221500Z
-SUMMARY:Holiday Laser at the Planetarium
-LOCATION:Strasenburgh Planetarium\, 657 East Ave\, Rochester\, NY 14607
-DESCRIPTION:A laser light show set to holiday music on the planetarium dom
- e\, with showings all weekend. Saturday night adds Laser ABBA at 9:15. Tic
- kets. Details: https://weekendscout.app/e/rochester/holiday-laser-rmsc-202
- 6/
-URL:https://weekendscout.app/e/rochester/holiday-laser-rmsc-2026/
+UID:rochester-high-falls-winter-sat-0@weekendscout.app
+DTSTAMP:20261221T105322Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
+SUMMARY:High Falls in winter
+LOCATION:High Falls\, High Falls\, Rochester\, NY 14614
+DESCRIPTION:A 96-foot waterfall right downtown\, free to see from the over
+ look any time. Free. Details: https://weekendscout.app/e/rochester/high-fa
+ lls-winter/
+URL:https://weekendscout.app/e/rochester/high-falls-winter/
 END:VEVENT
 BEGIN:VEVENT
-UID:rochester-beetlejuice-rochester-2026-fri-0@weekendscout.app
-DTSTAMP:20261221T105253Z
-DTSTART:20261219T003000Z
-DTEND:20261219T023000Z
-SUMMARY:Beetlejuice – The Musical
-LOCATION:West Herr Auditorium Theatre\, 885 E Main St\, Rochester\, NY 146
- 05
-DESCRIPTION:The touring Broadway musical about the ghost with the most\, w
- ith five performances this weekend. Check ticket prices. Details: https://
- weekendscout.app/e/rochester/beetlejuice-rochester-2026/
-URL:https://weekendscout.app/e/rochester/beetlejuice-rochester-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:rochester-beetlejuice-rochester-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T105253Z
-DTSTART:20261219T190000Z
-DTEND:20261219T210000Z
-SUMMARY:Beetlejuice – The Musical
-LOCATION:West Herr Auditorium Theatre\, 885 E Main St\, Rochester\, NY 146
- 05
-DESCRIPTION:The touring Broadway musical about the ghost with the most\, w
- ith five performances this weekend. Check ticket prices. Details: https://
- weekendscout.app/e/rochester/beetlejuice-rochester-2026/
-URL:https://weekendscout.app/e/rochester/beetlejuice-rochester-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:rochester-beetlejuice-rochester-2026-sat-1@weekendscout.app
-DTSTAMP:20261221T105253Z
-DTSTART:20261220T003000Z
-DTEND:20261220T023000Z
-SUMMARY:Beetlejuice – The Musical
-LOCATION:West Herr Auditorium Theatre\, 885 E Main St\, Rochester\, NY 146
- 05
-DESCRIPTION:The touring Broadway musical about the ghost with the most\, w
- ith five performances this weekend. Check ticket prices. Details: https://
- weekendscout.app/e/rochester/beetlejuice-rochester-2026/
-URL:https://weekendscout.app/e/rochester/beetlejuice-rochester-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:rochester-beetlejuice-rochester-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T105253Z
-DTSTART:20261220T180000Z
-DTEND:20261220T200000Z
-SUMMARY:Beetlejuice – The Musical
-LOCATION:West Herr Auditorium Theatre\, 885 E Main St\, Rochester\, NY 146
- 05
-DESCRIPTION:The touring Broadway musical about the ghost with the most\, w
- ith five performances this weekend. Check ticket prices. Details: https://
- weekendscout.app/e/rochester/beetlejuice-rochester-2026/
-URL:https://weekendscout.app/e/rochester/beetlejuice-rochester-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:rochester-beetlejuice-rochester-2026-sun-1@weekendscout.app
-DTSTAMP:20261221T105253Z
-DTSTART:20261220T233000Z
-DTEND:20261221T013000Z
-SUMMARY:Beetlejuice – The Musical
-LOCATION:West Herr Auditorium Theatre\, 885 E Main St\, Rochester\, NY 146
- 05
-DESCRIPTION:The touring Broadway musical about the ghost with the most\, w
- ith five performances this weekend. Check ticket prices. Details: https://
- weekendscout.app/e/rochester/beetlejuice-rochester-2026/
-URL:https://weekendscout.app/e/rochester/beetlejuice-rochester-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:rochester-public-market-saturday-2026-12-19-sat-0@weekendscout.app
-DTSTAMP:20261221T105253Z
-DTSTART:20261219T110000Z
-DTEND:20261219T200000Z
-SUMMARY:Saturday at the Public Market
-LOCATION:Rochester Public Market\, 280 N Union St\, Rochester\, NY 14605
-DESCRIPTION:The city's year-round market the last Saturday before Christma
- s\, with local produce\, baked goods\, food stalls and holiday greens. Fre
- e. Details: https://weekendscout.app/e/rochester/public-market-saturday-20
- 26-12-19/
-URL:https://weekendscout.app/e/rochester/public-market-saturday-2026-12-19/
+UID:rochester-high-falls-winter-sun-0@weekendscout.app
+DTSTAMP:20261221T105322Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:High Falls in winter
+LOCATION:High Falls\, High Falls\, Rochester\, NY 14614
+DESCRIPTION:A 96-foot waterfall right downtown\, free to see from the over
+ look any time. Free. Details: https://weekendscout.app/e/rochester/high-fa
+ lls-winter/
+URL:https://weekendscout.app/e/rochester/high-falls-winter/
 END:VEVENT
 END:VCALENDAR
