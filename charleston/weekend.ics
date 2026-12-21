@@ -8,273 +8,86 @@ X-WR-CALDESC:Hand-checked weekend picks in Charleston, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:charleston-charleston-christmas-special-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261221T090437Z
-DTSTART:20261219T000000Z
-DTEND:20261219T020000Z
-SUMMARY:The Charleston Christmas Special
-LOCATION:Charleston Music Hall\, 37 John St\, Charleston\, SC 29403
-DESCRIPTION:Brad and Jennifer Moranz's holiday revue of singers\, dancers 
- and musicians plays its final weekend\, with a Saturday matinee and a Sund
- ay afternoon closer. Check ticket prices. Details: https://weekendscout.ap
- p/e/charleston/charleston-christmas-special-2026-12/
-URL:https://weekendscout.app/e/charleston/charleston-christmas-special-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:charleston-charleston-christmas-special-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261221T090437Z
-DTSTART:20261219T190000Z
-DTEND:20261219T210000Z
-SUMMARY:The Charleston Christmas Special
-LOCATION:Charleston Music Hall\, 37 John St\, Charleston\, SC 29403
-DESCRIPTION:Brad and Jennifer Moranz's holiday revue of singers\, dancers 
- and musicians plays its final weekend\, with a Saturday matinee and a Sund
- ay afternoon closer. Check ticket prices. Details: https://weekendscout.ap
- p/e/charleston/charleston-christmas-special-2026-12/
-URL:https://weekendscout.app/e/charleston/charleston-christmas-special-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:charleston-charleston-christmas-special-2026-12-sat-1@weekendscout.app
-DTSTAMP:20261221T090437Z
-DTSTART:20261220T000000Z
-DTEND:20261220T020000Z
-SUMMARY:The Charleston Christmas Special
-LOCATION:Charleston Music Hall\, 37 John St\, Charleston\, SC 29403
-DESCRIPTION:Brad and Jennifer Moranz's holiday revue of singers\, dancers 
- and musicians plays its final weekend\, with a Saturday matinee and a Sund
- ay afternoon closer. Check ticket prices. Details: https://weekendscout.ap
- p/e/charleston/charleston-christmas-special-2026-12/
-URL:https://weekendscout.app/e/charleston/charleston-christmas-special-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:charleston-charleston-christmas-special-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261221T090437Z
-DTSTART:20261220T200000Z
-DTEND:20261220T220000Z
-SUMMARY:The Charleston Christmas Special
-LOCATION:Charleston Music Hall\, 37 John St\, Charleston\, SC 29403
-DESCRIPTION:Brad and Jennifer Moranz's holiday revue of singers\, dancers 
- and musicians plays its final weekend\, with a Saturday matinee and a Sund
- ay afternoon closer. Check ticket prices. Details: https://weekendscout.ap
- p/e/charleston/charleston-christmas-special-2026-12/
-URL:https://weekendscout.app/e/charleston/charleston-christmas-special-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:charleston-cso-holiday-pops-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261221T090437Z
-DTSTART:20261219T003000Z
-DTEND:20261219T023000Z
-SUMMARY:Charleston Symphony: Holiday Pops
-LOCATION:Charleston Gaillard Center\, 95 Calhoun St\, Charleston\, SC 2940
- 1
-DESCRIPTION:The Charleston Symphony's festive Pops program at the Gaillard
- \, with evening shows Friday and Saturday plus a Saturday 1 p.m. matinee. 
- Check ticket prices. Details: https://weekendscout.app/e/charleston/cso-ho
- liday-pops-2026-12/
-URL:https://weekendscout.app/e/charleston/cso-holiday-pops-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:charleston-cso-holiday-pops-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261221T090437Z
-DTSTART:20261219T180000Z
-DTEND:20261219T200000Z
-SUMMARY:Charleston Symphony: Holiday Pops
-LOCATION:Charleston Gaillard Center\, 95 Calhoun St\, Charleston\, SC 2940
- 1
-DESCRIPTION:The Charleston Symphony's festive Pops program at the Gaillard
- \, with evening shows Friday and Saturday plus a Saturday 1 p.m. matinee. 
- Check ticket prices. Details: https://weekendscout.app/e/charleston/cso-ho
- liday-pops-2026-12/
-URL:https://weekendscout.app/e/charleston/cso-holiday-pops-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:charleston-cso-holiday-pops-2026-12-sat-1@weekendscout.app
-DTSTAMP:20261221T090437Z
-DTSTART:20261220T003000Z
-DTEND:20261220T023000Z
-SUMMARY:Charleston Symphony: Holiday Pops
-LOCATION:Charleston Gaillard Center\, 95 Calhoun St\, Charleston\, SC 2940
- 1
-DESCRIPTION:The Charleston Symphony's festive Pops program at the Gaillard
- \, with evening shows Friday and Saturday plus a Saturday 1 p.m. matinee. 
- Check ticket prices. Details: https://weekendscout.app/e/charleston/cso-ho
- liday-pops-2026-12/
-URL:https://weekendscout.app/e/charleston/cso-holiday-pops-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:charleston-leslie-odom-jr-gaillard-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261221T090437Z
-DTSTART:20261221T000000Z
-DTEND:20261221T020000Z
-SUMMARY:Leslie Odom Jr.
-LOCATION:Charleston Gaillard Center\, 95 Calhoun St\, Charleston\, SC 2940
- 1
-DESCRIPTION:The Tony- and Grammy-winning Hamilton star brings his holiday 
- concert to the Gaillard for one Sunday night show. Check ticket prices. De
- tails: https://weekendscout.app/e/charleston/leslie-odom-jr-gaillard-2026-
- 12/
-URL:https://weekendscout.app/e/charleston/leslie-odom-jr-gaillard-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:charleston-a-christmas-carol-charleston-stage-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261221T090437Z
-DTSTART:20261219T003000Z
-DTEND:20261219T023000Z
-SUMMARY:A Christmas Carol
-LOCATION:Dock Street Theatre\, 135 Church St\, Charleston\, SC 29401
-DESCRIPTION:Charleston Stage's holiday staging of Dickens' classic in the 
- historic Dock Street Theatre\, in its closing weekend. Best for ages 5 and
-  up. Check ticket prices. Details: https://weekendscout.app/e/charleston/a
- -christmas-carol-charleston-stage-2026-12/
-URL:https://weekendscout.app/e/charleston/a-christmas-carol-charleston-stage-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:charleston-a-christmas-carol-charleston-stage-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261221T090437Z
-DTSTART:20261220T003000Z
-DTEND:20261220T023000Z
-SUMMARY:A Christmas Carol
-LOCATION:Dock Street Theatre\, 135 Church St\, Charleston\, SC 29401
-DESCRIPTION:Charleston Stage's holiday staging of Dickens' classic in the 
- historic Dock Street Theatre\, in its closing weekend. Best for ages 5 and
-  up. Check ticket prices. Details: https://weekendscout.app/e/charleston/a
- -christmas-carol-charleston-stage-2026-12/
-URL:https://weekendscout.app/e/charleston/a-christmas-carol-charleston-stage-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:charleston-harlem-globetrotters-north-charleston-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261221T090437Z
-DTSTART:20261219T000000Z
-DTEND:20261219T020000Z
-SUMMARY:Harlem Globetrotters: Rivalry Tour
+UID:charleston-stingrays-peanuts-night-2026-12-26-sat-0@weekendscout.app
+DTSTAMP:20261221T093329Z
+DTSTART:20261226T230500Z
+DTEND:20261227T010500Z
+SUMMARY:SC Stingrays vs. Jacksonville Icemen (Peanuts Night)
 LOCATION:North Charleston Coliseum\, 5001 Coliseum Dr\, North Charleston\,
   SC 29418
-DESCRIPTION:The Globetrotters' trick shots\, dunks and comedy come to the 
- Coliseum for one Friday night show. Check ticket prices. Details: https://
- weekendscout.app/e/charleston/harlem-globetrotters-north-charleston-2026-1
- 2/
-URL:https://weekendscout.app/e/charleston/harlem-globetrotters-north-charleston-2026-12/
+DESCRIPTION:Peanuts Night at the Coliseum\, with character appearances\, s
+ pecialty jerseys and present giveaways as the Stingrays host Jacksonville.
+  Check ticket prices. Details: https://weekendscout.app/e/charleston/sting
+ rays-peanuts-night-2026-12-26/
+URL:https://weekendscout.app/e/charleston/stingrays-peanuts-night-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
-UID:charleston-cofc-mbb-northern-colorado-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261221T090437Z
-DTSTART:20261219T000000Z
-DTEND:20261219T020000Z
-SUMMARY:Charleston Cougars vs. Northern Colorado (men's basketball)
-LOCATION:TD Arena\, 301 Meeting St\, Charleston\, SC 29401
-DESCRIPTION:College of Charleston hosts Northern Colorado in a Friday nigh
- t nonconference game downtown at TD Arena. Check ticket prices. Details: h
- ttps://weekendscout.app/e/charleston/cofc-mbb-northern-colorado-2026-12/
-URL:https://weekendscout.app/e/charleston/cofc-mbb-northern-colorado-2026-12/
+UID:charleston-nutcracker-magical-christmas-ballet-2026-12-26-sat-0@weekendscout.app
+DTSTAMP:20261221T093329Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
+SUMMARY:NUTCRACKER! Magical Christmas Ballet
+LOCATION:North Charleston Performing Arts Center\, 5001 Coliseum Dr\, Nort
+ h Charleston\, SC 29418
+DESCRIPTION:The touring Nutcracker production stops in North Charleston th
+ e day after Christmas. Check the listing for the start time. Check ticket 
+ prices. Details: https://weekendscout.app/e/charleston/nutcracker-magical-
+ christmas-ballet-2026-12-26/
+URL:https://weekendscout.app/e/charleston/nutcracker-magical-christmas-ballet-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
-UID:charleston-holiday-festival-of-lights-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261221T090437Z
-DTSTART:20261218T223000Z
-DTEND:20261219T030000Z
+UID:charleston-holiday-festival-of-lights-2026-12-26-sat-0@weekendscout.app
+DTSTAMP:20261221T093329Z
+DTSTART:20261226T223000Z
+DTEND:20261227T030000Z
 SUMMARY:Holiday Festival of Lights
 LOCATION:James Island County Park\, 871 Riverland Dr\, Charleston\, SC 294
  12
-DESCRIPTION:Drive through millions of lights at James Island County Park n
- ightly through Dec. 31\, then park to ride the festival train or roast mar
- shmallows. Santa visits through Dec. 23\; buying online ahead saves up to 
- $15 per vehicle. Per car (save online). Details: https://weekendscout.app/
- e/charleston/holiday-festival-of-lights-2026-12/
-URL:https://weekendscout.app/e/charleston/holiday-festival-of-lights-2026-12/
+DESCRIPTION:Drive through millions of lights at James Island County Park t
+ hrough Dec. 31\, then park to ride the festival train or roast marshmallow
+ s. Buying online ahead saves up to $15 per vehicle. Per car (save online).
+  Details: https://weekendscout.app/e/charleston/holiday-festival-of-lights
+ -2026-12-26/
+URL:https://weekendscout.app/e/charleston/holiday-festival-of-lights-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
-UID:charleston-holiday-festival-of-lights-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261221T090437Z
-DTSTART:20261219T223000Z
-DTEND:20261220T030000Z
+UID:charleston-holiday-festival-of-lights-2026-12-26-sun-0@weekendscout.app
+DTSTAMP:20261221T093329Z
+DTSTART:20261227T223000Z
+DTEND:20261228T030000Z
 SUMMARY:Holiday Festival of Lights
 LOCATION:James Island County Park\, 871 Riverland Dr\, Charleston\, SC 294
  12
-DESCRIPTION:Drive through millions of lights at James Island County Park n
- ightly through Dec. 31\, then park to ride the festival train or roast mar
- shmallows. Santa visits through Dec. 23\; buying online ahead saves up to 
- $15 per vehicle. Per car (save online). Details: https://weekendscout.app/
- e/charleston/holiday-festival-of-lights-2026-12/
-URL:https://weekendscout.app/e/charleston/holiday-festival-of-lights-2026-12/
+DESCRIPTION:Drive through millions of lights at James Island County Park t
+ hrough Dec. 31\, then park to ride the festival train or roast marshmallow
+ s. Buying online ahead saves up to $15 per vehicle. Per car (save online).
+  Details: https://weekendscout.app/e/charleston/holiday-festival-of-lights
+ -2026-12-26/
+URL:https://weekendscout.app/e/charleston/holiday-festival-of-lights-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
-UID:charleston-holiday-festival-of-lights-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261221T090437Z
-DTSTART:20261220T223000Z
-DTEND:20261221T030000Z
-SUMMARY:Holiday Festival of Lights
-LOCATION:James Island County Park\, 871 Riverland Dr\, Charleston\, SC 294
- 12
-DESCRIPTION:Drive through millions of lights at James Island County Park n
- ightly through Dec. 31\, then park to ride the festival train or roast mar
- shmallows. Santa visits through Dec. 23\; buying online ahead saves up to 
- $15 per vehicle. Per car (save online). Details: https://weekendscout.app/
- e/charleston/holiday-festival-of-lights-2026-12/
-URL:https://weekendscout.app/e/charleston/holiday-festival-of-lights-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:charleston-charleston-city-market-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261221T090437Z
-DTSTART:20261218T143000Z
-DTEND:20261218T223000Z
+UID:charleston-charleston-city-market-2026-12-26-sat-0@weekendscout.app
+DTSTAMP:20261221T093329Z
+DTSTART:20261226T143000Z
+DTEND:20261226T223000Z
 SUMMARY:Charleston City Market
 LOCATION:Charleston City Market\, 188 Meeting St\, Charleston\, SC 29401
-DESCRIPTION:Local vendors and sweetgrass basket weavers fill the historic 
- market sheds daily\; the Night Market adds makers and food on Friday and S
- aturday evenings. Free to browse. Details: https://weekendscout.app/e/char
- leston/charleston-city-market-2026-12/
-URL:https://weekendscout.app/e/charleston/charleston-city-market-2026-12/
+DESCRIPTION:Local vendors and sweetgrass basket weavers fill four blocks o
+ f historic market sheds in the heart of downtown. Free to browse. Details:
+  https://weekendscout.app/e/charleston/charleston-city-market-2026-12-26/
+URL:https://weekendscout.app/e/charleston/charleston-city-market-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
-UID:charleston-charleston-city-market-2026-12-fri-1@weekendscout.app
-DTSTAMP:20261221T090437Z
-DTSTART:20261218T233000Z
-DTEND:20261219T033000Z
+UID:charleston-charleston-city-market-2026-12-26-sun-0@weekendscout.app
+DTSTAMP:20261221T093329Z
+DTSTART:20261227T143000Z
+DTEND:20261227T223000Z
 SUMMARY:Charleston City Market
 LOCATION:Charleston City Market\, 188 Meeting St\, Charleston\, SC 29401
-DESCRIPTION:Local vendors and sweetgrass basket weavers fill the historic 
- market sheds daily\; the Night Market adds makers and food on Friday and S
- aturday evenings. Free to browse. Details: https://weekendscout.app/e/char
- leston/charleston-city-market-2026-12/
-URL:https://weekendscout.app/e/charleston/charleston-city-market-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:charleston-charleston-city-market-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261221T090437Z
-DTSTART:20261219T143000Z
-DTEND:20261219T223000Z
-SUMMARY:Charleston City Market
-LOCATION:Charleston City Market\, 188 Meeting St\, Charleston\, SC 29401
-DESCRIPTION:Local vendors and sweetgrass basket weavers fill the historic 
- market sheds daily\; the Night Market adds makers and food on Friday and S
- aturday evenings. Free to browse. Details: https://weekendscout.app/e/char
- leston/charleston-city-market-2026-12/
-URL:https://weekendscout.app/e/charleston/charleston-city-market-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:charleston-charleston-city-market-2026-12-sat-1@weekendscout.app
-DTSTAMP:20261221T090437Z
-DTSTART:20261219T233000Z
-DTEND:20261220T033000Z
-SUMMARY:Charleston City Market
-LOCATION:Charleston City Market\, 188 Meeting St\, Charleston\, SC 29401
-DESCRIPTION:Local vendors and sweetgrass basket weavers fill the historic 
- market sheds daily\; the Night Market adds makers and food on Friday and S
- aturday evenings. Free to browse. Details: https://weekendscout.app/e/char
- leston/charleston-city-market-2026-12/
-URL:https://weekendscout.app/e/charleston/charleston-city-market-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:charleston-charleston-city-market-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261221T090437Z
-DTSTART:20261220T143000Z
-DTEND:20261220T223000Z
-SUMMARY:Charleston City Market
-LOCATION:Charleston City Market\, 188 Meeting St\, Charleston\, SC 29401
-DESCRIPTION:Local vendors and sweetgrass basket weavers fill the historic 
- market sheds daily\; the Night Market adds makers and food on Friday and S
- aturday evenings. Free to browse. Details: https://weekendscout.app/e/char
- leston/charleston-city-market-2026-12/
-URL:https://weekendscout.app/e/charleston/charleston-city-market-2026-12/
+DESCRIPTION:Local vendors and sweetgrass basket weavers fill four blocks o
+ f historic market sheds in the heart of downtown. Free to browse. Details:
+  https://weekendscout.app/e/charleston/charleston-city-market-2026-12-26/
+URL:https://weekendscout.app/e/charleston/charleston-city-market-2026-12-26/
 END:VEVENT
 END:VCALENDAR

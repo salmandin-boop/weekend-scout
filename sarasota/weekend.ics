@@ -8,149 +8,148 @@ X-WR-CALDESC:Hand-checked weekend picks in Sarasota, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:sarasota-sarasota-ballet-nutcracker-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261221T090437Z
-DTSTART:20261220T233000Z
-DTEND:20261221T013000Z
-SUMMARY:Sarasota Ballet: The Nutcracker
-LOCATION:Sarasota Opera House\, 61 N Pineapple Ave\, Sarasota\, FL 34236
-DESCRIPTION:The Sarasota Ballet opens its Nutcracker run at the historic O
- pera House on Sunday evening. About two hours with a 20-minute intermissio
- n\; more shows follow Dec. 21–22. $40–$95. Details: https://weekendsco
- ut.app/e/sarasota/sarasota-ballet-nutcracker-2026-12/
-URL:https://weekendscout.app/e/sarasota/sarasota-ballet-nutcracker-2026-12/
+UID:sarasota-wonderland-circus-2026-12-26-sat-0@weekendscout.app
+DTSTAMP:20261221T093329Z
+DTSTART:20261226T190000Z
+DTEND:20261226T210000Z
+SUMMARY:Wonderland Circus
+LOCATION:Wonderland Big Top\, 191 University Town Center Dr\, Sarasota\, F
+ L 34243
+DESCRIPTION:Circus under the big top at University Town Center\, with two 
+ shows a day on Saturday and Sunday. Check ticket prices. Details: https://
+ weekendscout.app/e/sarasota/wonderland-circus-2026-12-26/
+URL:https://weekendscout.app/e/sarasota/wonderland-circus-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
-UID:sarasota-cirque-musica-holiday-wonderland-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261221T090437Z
-DTSTART:20261220T230000Z
-DTEND:20261221T010000Z
-SUMMARY:Cirque Musica Holiday Wonderland
-LOCATION:Van Wezel Performing Arts Hall\, 777 N Tamiami Trail\, Sarasota\,
-  FL 34236
-DESCRIPTION:Circus acrobatics and aerial acts set to holiday music in an a
- ll-new production. Doors open an hour early\; prices include fees. $56–$
- 208. Details: https://weekendscout.app/e/sarasota/cirque-musica-holiday-wo
- nderland-2026-12/
-URL:https://weekendscout.app/e/sarasota/cirque-musica-holiday-wonderland-2026-12/
+UID:sarasota-wonderland-circus-2026-12-26-sat-1@weekendscout.app
+DTSTAMP:20261221T093329Z
+DTSTART:20261227T000000Z
+DTEND:20261227T020000Z
+SUMMARY:Wonderland Circus
+LOCATION:Wonderland Big Top\, 191 University Town Center Dr\, Sarasota\, F
+ L 34243
+DESCRIPTION:Circus under the big top at University Town Center\, with two 
+ shows a day on Saturday and Sunday. Check ticket prices. Details: https://
+ weekendscout.app/e/sarasota/wonderland-circus-2026-12-26/
+URL:https://weekendscout.app/e/sarasota/wonderland-circus-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
-UID:sarasota-a-motown-christmas-wbtt-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261221T090437Z
-DTSTART:20261219T003000Z
-DTEND:20261219T023000Z
+UID:sarasota-wonderland-circus-2026-12-26-sun-0@weekendscout.app
+DTSTAMP:20261221T093329Z
+DTSTART:20261227T180000Z
+DTEND:20261227T200000Z
+SUMMARY:Wonderland Circus
+LOCATION:Wonderland Big Top\, 191 University Town Center Dr\, Sarasota\, F
+ L 34243
+DESCRIPTION:Circus under the big top at University Town Center\, with two 
+ shows a day on Saturday and Sunday. Check ticket prices. Details: https://
+ weekendscout.app/e/sarasota/wonderland-circus-2026-12-26/
+URL:https://weekendscout.app/e/sarasota/wonderland-circus-2026-12-26/
+END:VEVENT
+BEGIN:VEVENT
+UID:sarasota-wonderland-circus-2026-12-26-sun-1@weekendscout.app
+DTSTAMP:20261221T093329Z
+DTSTART:20261227T220000Z
+DTEND:20261228T000000Z
+SUMMARY:Wonderland Circus
+LOCATION:Wonderland Big Top\, 191 University Town Center Dr\, Sarasota\, F
+ L 34243
+DESCRIPTION:Circus under the big top at University Town Center\, with two 
+ shows a day on Saturday and Sunday. Check ticket prices. Details: https://
+ weekendscout.app/e/sarasota/wonderland-circus-2026-12-26/
+URL:https://weekendscout.app/e/sarasota/wonderland-circus-2026-12-26/
+END:VEVENT
+BEGIN:VEVENT
+UID:sarasota-a-motown-christmas-wbtt-2026-12-26-sat-0@weekendscout.app
+DTSTAMP:20261221T093329Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
 SUMMARY:A Motown Christmas
 LOCATION:Westcoast Black Theatre Troupe\, 1012 N Orange Ave\, Sarasota\, F
  L 34236
 DESCRIPTION:WBTT’s holiday revue mixes Motown hits with Christmas classi
- cs in the Donelly Theatre\, running through Jan. 3. $60 · $25 students & 
- military. Details: https://weekendscout.app/e/sarasota/a-motown-christmas-
- wbtt-2026-12/
-URL:https://weekendscout.app/e/sarasota/a-motown-christmas-wbtt-2026-12/
+ cs in the Donelly Theatre\, running through Jan. 3. Check showtimes when b
+ ooking. $60 · $25 students & military. Details: https://weekendscout.app/
+ e/sarasota/a-motown-christmas-wbtt-2026-12-26/
+URL:https://weekendscout.app/e/sarasota/a-motown-christmas-wbtt-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
-UID:sarasota-a-motown-christmas-wbtt-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261221T090437Z
-DTSTART:20261219T190000Z
-DTEND:20261219T210000Z
+UID:sarasota-a-motown-christmas-wbtt-2026-12-26-sun-0@weekendscout.app
+DTSTAMP:20261221T093329Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
 SUMMARY:A Motown Christmas
 LOCATION:Westcoast Black Theatre Troupe\, 1012 N Orange Ave\, Sarasota\, F
  L 34236
 DESCRIPTION:WBTT’s holiday revue mixes Motown hits with Christmas classi
- cs in the Donelly Theatre\, running through Jan. 3. $60 · $25 students & 
- military. Details: https://weekendscout.app/e/sarasota/a-motown-christmas-
- wbtt-2026-12/
-URL:https://weekendscout.app/e/sarasota/a-motown-christmas-wbtt-2026-12/
+ cs in the Donelly Theatre\, running through Jan. 3. Check showtimes when b
+ ooking. $60 · $25 students & military. Details: https://weekendscout.app/
+ e/sarasota/a-motown-christmas-wbtt-2026-12-26/
+URL:https://weekendscout.app/e/sarasota/a-motown-christmas-wbtt-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
-UID:sarasota-a-motown-christmas-wbtt-2026-12-sat-1@weekendscout.app
-DTSTAMP:20261221T090437Z
-DTSTART:20261220T003000Z
-DTEND:20261220T023000Z
-SUMMARY:A Motown Christmas
-LOCATION:Westcoast Black Theatre Troupe\, 1012 N Orange Ave\, Sarasota\, F
- L 34236
-DESCRIPTION:WBTT’s holiday revue mixes Motown hits with Christmas classi
- cs in the Donelly Theatre\, running through Jan. 3. $60 · $25 students & 
- military. Details: https://weekendscout.app/e/sarasota/a-motown-christmas-
- wbtt-2026-12/
-URL:https://weekendscout.app/e/sarasota/a-motown-christmas-wbtt-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:sarasota-a-motown-christmas-wbtt-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261221T090437Z
-DTSTART:20261220T190000Z
-DTEND:20261220T210000Z
-SUMMARY:A Motown Christmas
-LOCATION:Westcoast Black Theatre Troupe\, 1012 N Orange Ave\, Sarasota\, F
- L 34236
-DESCRIPTION:WBTT’s holiday revue mixes Motown hits with Christmas classi
- cs in the Donelly Theatre\, running through Jan. 3. $60 · $25 students & 
- military. Details: https://weekendscout.app/e/sarasota/a-motown-christmas-
- wbtt-2026-12/
-URL:https://weekendscout.app/e/sarasota/a-motown-christmas-wbtt-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:sarasota-asolo-singin-in-the-rain-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261221T090437Z
-DTSTART:20261219T003000Z
-DTEND:20261219T023000Z
+UID:sarasota-asolo-singin-in-the-rain-2026-12-26-sat-0@weekendscout.app
+DTSTAMP:20261221T093329Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
 SUMMARY:Singin’ in the Rain
 LOCATION:Asolo Repertory Theatre (Mertz Theatre)\, 5555 N Tamiami Trail\, 
  Sarasota\, FL 34243
 DESCRIPTION:Asolo Rep’s holiday-season musical brings the classic film t
- o the Mertz Theatre stage\, rain and all. Runs through Jan. 2. Check ticke
- t prices. Details: https://weekendscout.app/e/sarasota/asolo-singin-in-the
- -rain-2026-12/
-URL:https://weekendscout.app/e/sarasota/asolo-singin-in-the-rain-2026-12/
+ o the Mertz Theatre stage\, rain and all. Runs through Jan. 2\; check show
+ times when booking. Check ticket prices. Details: https://weekendscout.app
+ /e/sarasota/asolo-singin-in-the-rain-2026-12-26/
+URL:https://weekendscout.app/e/sarasota/asolo-singin-in-the-rain-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
-UID:sarasota-asolo-singin-in-the-rain-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261221T090437Z
-DTSTART:20261219T183000Z
-DTEND:20261219T203000Z
+UID:sarasota-asolo-singin-in-the-rain-2026-12-26-sun-0@weekendscout.app
+DTSTAMP:20261221T093329Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
 SUMMARY:Singin’ in the Rain
 LOCATION:Asolo Repertory Theatre (Mertz Theatre)\, 5555 N Tamiami Trail\, 
  Sarasota\, FL 34243
 DESCRIPTION:Asolo Rep’s holiday-season musical brings the classic film t
- o the Mertz Theatre stage\, rain and all. Runs through Jan. 2. Check ticke
- t prices. Details: https://weekendscout.app/e/sarasota/asolo-singin-in-the
- -rain-2026-12/
-URL:https://weekendscout.app/e/sarasota/asolo-singin-in-the-rain-2026-12/
+ o the Mertz Theatre stage\, rain and all. Runs through Jan. 2\; check show
+ times when booking. Check ticket prices. Details: https://weekendscout.app
+ /e/sarasota/asolo-singin-in-the-rain-2026-12-26/
+URL:https://weekendscout.app/e/sarasota/asolo-singin-in-the-rain-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
-UID:sarasota-asolo-singin-in-the-rain-2026-12-sat-1@weekendscout.app
-DTSTAMP:20261221T090437Z
-DTSTART:20261220T003000Z
-DTEND:20261220T023000Z
-SUMMARY:Singin’ in the Rain
-LOCATION:Asolo Repertory Theatre (Mertz Theatre)\, 5555 N Tamiami Trail\, 
- Sarasota\, FL 34243
-DESCRIPTION:Asolo Rep’s holiday-season musical brings the classic film t
- o the Mertz Theatre stage\, rain and all. Runs through Jan. 2. Check ticke
- t prices. Details: https://weekendscout.app/e/sarasota/asolo-singin-in-the
- -rain-2026-12/
-URL:https://weekendscout.app/e/sarasota/asolo-singin-in-the-rain-2026-12/
+UID:sarasota-kimberly-akimbo-2026-12-26-sat-0@weekendscout.app
+DTSTAMP:20261221T093329Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
+SUMMARY:Kimberly Akimbo
+LOCATION:Florida Studio Theatre\, 1241 N Palm Ave\, Sarasota\, FL 34236
+DESCRIPTION:The Tony-winning musical about a New Jersey teen with a rare a
+ ging condition plays through Jan. 3. Check showtimes when booking. Tickets
+ . Details: https://weekendscout.app/e/sarasota/kimberly-akimbo-2026-12-26/
+URL:https://weekendscout.app/e/sarasota/kimberly-akimbo-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
-UID:sarasota-asolo-singin-in-the-rain-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261221T090437Z
-DTSTART:20261220T183000Z
-DTEND:20261220T203000Z
-SUMMARY:Singin’ in the Rain
-LOCATION:Asolo Repertory Theatre (Mertz Theatre)\, 5555 N Tamiami Trail\, 
- Sarasota\, FL 34243
-DESCRIPTION:Asolo Rep’s holiday-season musical brings the classic film t
- o the Mertz Theatre stage\, rain and all. Runs through Jan. 2. Check ticke
- t prices. Details: https://weekendscout.app/e/sarasota/asolo-singin-in-the
- -rain-2026-12/
-URL:https://weekendscout.app/e/sarasota/asolo-singin-in-the-rain-2026-12/
+UID:sarasota-kimberly-akimbo-2026-12-26-sun-0@weekendscout.app
+DTSTAMP:20261221T093329Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:Kimberly Akimbo
+LOCATION:Florida Studio Theatre\, 1241 N Palm Ave\, Sarasota\, FL 34236
+DESCRIPTION:The Tony-winning musical about a New Jersey teen with a rare a
+ ging condition plays through Jan. 3. Check showtimes when booking. Tickets
+ . Details: https://weekendscout.app/e/sarasota/kimberly-akimbo-2026-12-26/
+URL:https://weekendscout.app/e/sarasota/kimberly-akimbo-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
-UID:sarasota-lights-in-bloom-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261221T090437Z
-DTSTART:20261218T223000Z
-DTEND:20261219T020000Z
+UID:sarasota-lights-in-bloom-2026-12-26-sat-0@weekendscout.app
+DTSTAMP:20261221T093329Z
+DTSTART:20261226T223000Z
+DTEND:20261227T020000Z
 SUMMARY:Lights in Bloom
 LOCATION:Marie Selby Botanical Gardens\, Downtown Campus\, 1534 Mound St\,
   Sarasota\, FL 34236
@@ -158,14 +157,14 @@ DESCRIPTION:Selby Gardens’ bayfront campus glows with holiday lights nig
  htly through Jan. 2. Early entry at 5:30 p.m. costs more ($44 adults)\; ki
  ds 4 and under free\; last entry 8 p.m. Free parking and a trolley run fro
  m the Sarasota Art Museum. $34 adults · $19 ages 5–17 (6:30 p.m. entry)
- . Details: https://weekendscout.app/e/sarasota/lights-in-bloom-2026-12/
-URL:https://weekendscout.app/e/sarasota/lights-in-bloom-2026-12/
+ . Details: https://weekendscout.app/e/sarasota/lights-in-bloom-2026-12-26/
+URL:https://weekendscout.app/e/sarasota/lights-in-bloom-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
-UID:sarasota-lights-in-bloom-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261221T090437Z
-DTSTART:20261219T223000Z
-DTEND:20261220T020000Z
+UID:sarasota-lights-in-bloom-2026-12-26-sun-0@weekendscout.app
+DTSTAMP:20261221T093329Z
+DTSTART:20261227T223000Z
+DTEND:20261228T020000Z
 SUMMARY:Lights in Bloom
 LOCATION:Marie Selby Botanical Gardens\, Downtown Campus\, 1534 Mound St\,
   Sarasota\, FL 34236
@@ -173,49 +172,20 @@ DESCRIPTION:Selby Gardens’ bayfront campus glows with holiday lights nig
  htly through Jan. 2. Early entry at 5:30 p.m. costs more ($44 adults)\; ki
  ds 4 and under free\; last entry 8 p.m. Free parking and a trolley run fro
  m the Sarasota Art Museum. $34 adults · $19 ages 5–17 (6:30 p.m. entry)
- . Details: https://weekendscout.app/e/sarasota/lights-in-bloom-2026-12/
-URL:https://weekendscout.app/e/sarasota/lights-in-bloom-2026-12/
+ . Details: https://weekendscout.app/e/sarasota/lights-in-bloom-2026-12-26/
+URL:https://weekendscout.app/e/sarasota/lights-in-bloom-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
-UID:sarasota-lights-in-bloom-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261221T090437Z
-DTSTART:20261220T223000Z
-DTEND:20261221T020000Z
-SUMMARY:Lights in Bloom
-LOCATION:Marie Selby Botanical Gardens\, Downtown Campus\, 1534 Mound St\,
-  Sarasota\, FL 34236
-DESCRIPTION:Selby Gardens’ bayfront campus glows with holiday lights nig
- htly through Jan. 2. Early entry at 5:30 p.m. costs more ($44 adults)\; ki
- ds 4 and under free\; last entry 8 p.m. Free parking and a trolley run fro
- m the Sarasota Art Museum. $34 adults · $19 ages 5–17 (6:30 p.m. entry)
- . Details: https://weekendscout.app/e/sarasota/lights-in-bloom-2026-12/
-URL:https://weekendscout.app/e/sarasota/lights-in-bloom-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:sarasota-holiday-limelight-market-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261221T090437Z
-DTSTART:20261219T150000Z
-DTEND:20261219T200000Z
-SUMMARY:Holiday Limelight Market
-LOCATION:The Bazaar on Apricot & Lime\, 821 Apricot Ave\, Sarasota\, FL 34
- 237
-DESCRIPTION:The Bazaar’s third-Saturday indie market goes holiday\, with
-  50-plus local makers\, live music\, food trucks and rescue-puppy adoption
- s. Free. Details: https://weekendscout.app/e/sarasota/holiday-limelight-ma
- rket-2026-12/
-URL:https://weekendscout.app/e/sarasota/holiday-limelight-market-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:sarasota-sarasota-farmers-market-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261221T090437Z
-DTSTART:20261219T120000Z
-DTEND:20261219T180000Z
+UID:sarasota-sarasota-farmers-market-2026-12-26-sat-0@weekendscout.app
+DTSTAMP:20261221T093329Z
+DTSTART:20261226T120000Z
+DTEND:20261226T180000Z
 SUMMARY:Sarasota Farmers Market
 LOCATION:Downtown Sarasota\, Lemon Ave & Main St\, Sarasota\, FL 34236
 DESCRIPTION:The big year-round Saturday market along Lemon Avenue downtown
  : produce\, food stalls\, flowers and crafts. Go early for the best pick. 
  Free to browse. Details: https://weekendscout.app/e/sarasota/sarasota-farm
- ers-market-2026-12/
-URL:https://weekendscout.app/e/sarasota/sarasota-farmers-market-2026-12/
+ ers-market-2026-12-26/
+URL:https://weekendscout.app/e/sarasota/sarasota-farmers-market-2026-12-26/
 END:VEVENT
 END:VCALENDAR
