@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:chattanooga-asian-lantern-festival-chattanooga-zoo-2026-12-18-fri-0@weekendscout.app
-DTSTAMP:20261221T082416Z
+DTSTAMP:20261221T082622Z
 DTSTART:20261218T223000Z
 DTEND:20261219T023000Z
 SUMMARY:Asian Lantern Festival: Wildlife Wonderland
@@ -23,7 +23,7 @@ URL:https://weekendscout.app/e/chattanooga/asian-lantern-festival-chattanooga-zo
 END:VEVENT
 BEGIN:VEVENT
 UID:chattanooga-asian-lantern-festival-chattanooga-zoo-2026-12-18-sat-0@weekendscout.app
-DTSTAMP:20261221T082416Z
+DTSTAMP:20261221T082622Z
 DTSTART:20261219T223000Z
 DTEND:20261220T023000Z
 SUMMARY:Asian Lantern Festival: Wildlife Wonderland
@@ -37,7 +37,7 @@ URL:https://weekendscout.app/e/chattanooga/asian-lantern-festival-chattanooga-zo
 END:VEVENT
 BEGIN:VEVENT
 UID:chattanooga-asian-lantern-festival-chattanooga-zoo-2026-12-18-sun-0@weekendscout.app
-DTSTAMP:20261221T082416Z
+DTSTAMP:20261221T082622Z
 DTSTART:20261220T223000Z
 DTEND:20261221T023000Z
 SUMMARY:Asian Lantern Festival: Wildlife Wonderland
@@ -51,7 +51,7 @@ URL:https://weekendscout.app/e/chattanooga/asian-lantern-festival-chattanooga-zo
 END:VEVENT
 BEGIN:VEVENT
 UID:chattanooga-rock-city-enchanted-garden-of-lights-2026-12-18-fri-0@weekendscout.app
-DTSTAMP:20261221T082416Z
+DTSTAMP:20261221T082622Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 TRANSP:TRANSPARENT
@@ -67,7 +67,7 @@ URL:https://weekendscout.app/e/chattanooga/rock-city-enchanted-garden-of-lights-
 END:VEVENT
 BEGIN:VEVENT
 UID:chattanooga-rock-city-enchanted-garden-of-lights-2026-12-18-sat-0@weekendscout.app
-DTSTAMP:20261221T082416Z
+DTSTAMP:20261221T082622Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 TRANSP:TRANSPARENT
@@ -83,7 +83,7 @@ URL:https://weekendscout.app/e/chattanooga/rock-city-enchanted-garden-of-lights-
 END:VEVENT
 BEGIN:VEVENT
 UID:chattanooga-rock-city-enchanted-garden-of-lights-2026-12-18-sun-0@weekendscout.app
-DTSTAMP:20261221T082416Z
+DTSTAMP:20261221T082622Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 TRANSP:TRANSPARENT
@@ -99,7 +99,7 @@ URL:https://weekendscout.app/e/chattanooga/rock-city-enchanted-garden-of-lights-
 END:VEVENT
 BEGIN:VEVENT
 UID:chattanooga-cso-home-for-the-holidays-2026-12-19-sat-0@weekendscout.app
-DTSTAMP:20261221T082416Z
+DTSTAMP:20261221T082622Z
 DTSTART:20261220T003000Z
 DTEND:20261220T023000Z
 SUMMARY:Chattanooga Symphony: Home for the Holidays
@@ -113,7 +113,7 @@ URL:https://weekendscout.app/e/chattanooga/cso-home-for-the-holidays-2026-12-19/
 END:VEVENT
 BEGIN:VEVENT
 UID:chattanooga-cso-home-for-the-holidays-2026-12-19-sun-0@weekendscout.app
-DTSTAMP:20261221T082416Z
+DTSTAMP:20261221T082622Z
 DTSTART:20261220T200000Z
 DTEND:20261220T220000Z
 SUMMARY:Chattanooga Symphony: Home for the Holidays
@@ -127,7 +127,7 @@ URL:https://weekendscout.app/e/chattanooga/cso-home-for-the-holidays-2026-12-19/
 END:VEVENT
 BEGIN:VEVENT
 UID:chattanooga-greg-morton-comedy-catch-2026-12-18-fri-0@weekendscout.app
-DTSTAMP:20261221T082416Z
+DTSTAMP:20261221T082622Z
 DTSTART:20261219T000000Z
 DTEND:20261219T020000Z
 SUMMARY:Greg Morton
@@ -140,7 +140,7 @@ URL:https://weekendscout.app/e/chattanooga/greg-morton-comedy-catch-2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
 UID:chattanooga-greg-morton-comedy-catch-2026-12-18-fri-1@weekendscout.app
-DTSTAMP:20261221T082416Z
+DTSTAMP:20261221T082622Z
 DTSTART:20261219T021500Z
 DTEND:20261219T041500Z
 SUMMARY:Greg Morton
@@ -153,7 +153,7 @@ URL:https://weekendscout.app/e/chattanooga/greg-morton-comedy-catch-2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
 UID:chattanooga-greg-morton-comedy-catch-2026-12-18-sat-0@weekendscout.app
-DTSTAMP:20261221T082416Z
+DTSTAMP:20261221T082622Z
 DTSTART:20261220T000000Z
 DTEND:20261220T020000Z
 SUMMARY:Greg Morton
@@ -166,7 +166,7 @@ URL:https://weekendscout.app/e/chattanooga/greg-morton-comedy-catch-2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
 UID:chattanooga-greg-morton-comedy-catch-2026-12-18-sat-1@weekendscout.app
-DTSTAMP:20261221T082416Z
+DTSTAMP:20261221T082622Z
 DTSTART:20261220T021500Z
 DTEND:20261220T041500Z
 SUMMARY:Greg Morton
@@ -179,7 +179,7 @@ URL:https://weekendscout.app/e/chattanooga/greg-morton-comedy-catch-2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
 UID:chattanooga-karen-mills-home-for-the-holidays-2026-12-20-sun-0@weekendscout.app
-DTSTAMP:20261221T082416Z
+DTSTAMP:20261221T082622Z
 DTSTART:20261220T230000Z
 DTEND:20261221T010000Z
 SUMMARY:Home for the Holidays with Karen Mills
@@ -192,7 +192,7 @@ URL:https://weekendscout.app/e/chattanooga/karen-mills-home-for-the-holidays-202
 END:VEVENT
 BEGIN:VEVENT
 UID:chattanooga-samantha-fish-the-signal-2026-12-19-sat-0@weekendscout.app
-DTSTAMP:20261221T082416Z
+DTSTAMP:20261221T082622Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 TRANSP:TRANSPARENT
@@ -207,7 +207,7 @@ URL:https://weekendscout.app/e/chattanooga/samantha-fish-the-signal-2026-12-19/
 END:VEVENT
 BEGIN:VEVENT
 UID:chattanooga-mocs-mens-basketball-mercer-2026-12-19-sat-0@weekendscout.app
-DTSTAMP:20261221T082416Z
+DTSTAMP:20261221T082622Z
 DTSTART:20261219T190000Z
 DTEND:20261219T210000Z
 SUMMARY:Chattanooga Mocs vs. Mercer (Men's Basketball)
@@ -219,7 +219,7 @@ URL:https://weekendscout.app/e/chattanooga/mocs-mens-basketball-mercer-2026-12-1
 END:VEVENT
 BEGIN:VEVENT
 UID:chattanooga-chattanooga-holiday-market-2026-12-19-sat-0@weekendscout.app
-DTSTAMP:20261221T082416Z
+DTSTAMP:20261221T082622Z
 DTSTART:20261219T150000Z
 DTEND:20261219T220000Z
 SUMMARY:Chattanooga Holiday Market
@@ -233,7 +233,7 @@ URL:https://weekendscout.app/e/chattanooga/chattanooga-holiday-market-2026-12-19
 END:VEVENT
 BEGIN:VEVENT
 UID:chattanooga-chattanooga-holiday-market-2026-12-19-sun-0@weekendscout.app
-DTSTAMP:20261221T082416Z
+DTSTAMP:20261221T082622Z
 DTSTART:20261220T160000Z
 DTEND:20261220T220000Z
 SUMMARY:Chattanooga Holiday Market
@@ -247,7 +247,7 @@ URL:https://weekendscout.app/e/chattanooga/chattanooga-holiday-market-2026-12-19
 END:VEVENT
 BEGIN:VEVENT
 UID:chattanooga-holidays-at-ruby-falls-santa-2026-12-19-sat-0@weekendscout.app
-DTSTAMP:20261221T082416Z
+DTSTAMP:20261221T082622Z
 DTSTART:20261219T150000Z
 DTEND:20261219T230000Z
 SUMMARY:Holidays at Ruby Falls: Visit Santa
@@ -260,7 +260,7 @@ URL:https://weekendscout.app/e/chattanooga/holidays-at-ruby-falls-santa-2026-12-
 END:VEVENT
 BEGIN:VEVENT
 UID:chattanooga-holidays-at-ruby-falls-santa-2026-12-19-sun-0@weekendscout.app
-DTSTAMP:20261221T082416Z
+DTSTAMP:20261221T082622Z
 DTSTART:20261220T150000Z
 DTEND:20261220T230000Z
 SUMMARY:Holidays at Ruby Falls: Visit Santa

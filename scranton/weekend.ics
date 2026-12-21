@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:scranton-get-the-led-out-kirby-fri-0@weekendscout.app
-DTSTAMP:20261221T082416Z
+DTSTAMP:20261221T082622Z
 DTSTART:20261219T010000Z
 DTEND:20261219T030000Z
 SUMMARY:Get The Led Out
@@ -22,7 +22,7 @@ URL:https://weekendscout.app/e/scranton/get-the-led-out-kirby/
 END:VEVENT
 BEGIN:VEVENT
 UID:scranton-wbs-penguins-vs-hershey-dec18-fri-0@weekendscout.app
-DTSTAMP:20261221T082416Z
+DTSTAMP:20261221T082622Z
 DTSTART:20261219T000500Z
 DTEND:20261219T020500Z
 SUMMARY:Wilkes-Barre/Scranton Penguins vs. Hershey Bears
@@ -35,7 +35,7 @@ URL:https://weekendscout.app/e/scranton/wbs-penguins-vs-hershey-dec18/
 END:VEVENT
 BEGIN:VEVENT
 UID:scranton-muppet-christmas-carol-kirby-sun-0@weekendscout.app
-DTSTAMP:20261221T082416Z
+DTSTAMP:20261221T082622Z
 DTSTART:20261220T173000Z
 DTEND:20261220T193000Z
 SUMMARY:The Muppet Christmas Carol (Community Christmas)
@@ -49,7 +49,7 @@ URL:https://weekendscout.app/e/scranton/muppet-christmas-carol-kirby/
 END:VEVENT
 BEGIN:VEVENT
 UID:scranton-holiday-light-spectacular-nay-aug-fri-0@weekendscout.app
-DTSTAMP:20261221T082416Z
+DTSTAMP:20261221T082622Z
 DTSTART:20261218T220000Z
 DTEND:20261219T020000Z
 SUMMARY:Holiday Light Spectacular at Nay Aug Park
@@ -62,7 +62,7 @@ URL:https://weekendscout.app/e/scranton/holiday-light-spectacular-nay-aug/
 END:VEVENT
 BEGIN:VEVENT
 UID:scranton-holiday-light-spectacular-nay-aug-sat-0@weekendscout.app
-DTSTAMP:20261221T082416Z
+DTSTAMP:20261221T082622Z
 DTSTART:20261219T220000Z
 DTEND:20261220T020000Z
 SUMMARY:Holiday Light Spectacular at Nay Aug Park
@@ -75,7 +75,7 @@ URL:https://weekendscout.app/e/scranton/holiday-light-spectacular-nay-aug/
 END:VEVENT
 BEGIN:VEVENT
 UID:scranton-holiday-light-spectacular-nay-aug-sun-0@weekendscout.app
-DTSTAMP:20261221T082416Z
+DTSTAMP:20261221T082622Z
 DTSTART:20261220T220000Z
 DTEND:20261221T020000Z
 SUMMARY:Holiday Light Spectacular at Nay Aug Park
@@ -88,7 +88,7 @@ URL:https://weekendscout.app/e/scranton/holiday-light-spectacular-nay-aug/
 END:VEVENT
 BEGIN:VEVENT
 UID:scranton-santa-on-the-trolley-sat-0@weekendscout.app
-DTSTAMP:20261221T082416Z
+DTSTAMP:20261221T082622Z
 DTSTART:20261219T153000Z
 DTEND:20261219T173000Z
 SUMMARY:Santa on the Trolley
@@ -102,7 +102,7 @@ URL:https://weekendscout.app/e/scranton/santa-on-the-trolley/
 END:VEVENT
 BEGIN:VEVENT
 UID:scranton-santa-on-the-trolley-sat-1@weekendscout.app
-DTSTAMP:20261221T082416Z
+DTSTAMP:20261221T082622Z
 DTSTART:20261219T163000Z
 DTEND:20261219T183000Z
 SUMMARY:Santa on the Trolley
@@ -116,7 +116,7 @@ URL:https://weekendscout.app/e/scranton/santa-on-the-trolley/
 END:VEVENT
 BEGIN:VEVENT
 UID:scranton-santa-on-the-trolley-sat-2@weekendscout.app
-DTSTAMP:20261221T082416Z
+DTSTAMP:20261221T082622Z
 DTSTART:20261219T174500Z
 DTEND:20261219T194500Z
 SUMMARY:Santa on the Trolley
@@ -130,7 +130,7 @@ URL:https://weekendscout.app/e/scranton/santa-on-the-trolley/
 END:VEVENT
 BEGIN:VEVENT
 UID:scranton-santa-on-the-trolley-sat-3@weekendscout.app
-DTSTAMP:20261221T082416Z
+DTSTAMP:20261221T082622Z
 DTSTART:20261219T190000Z
 DTEND:20261219T210000Z
 SUMMARY:Santa on the Trolley
@@ -144,7 +144,7 @@ URL:https://weekendscout.app/e/scranton/santa-on-the-trolley/
 END:VEVENT
 BEGIN:VEVENT
 UID:scranton-santa-on-the-trolley-sat-4@weekendscout.app
-DTSTAMP:20261221T082416Z
+DTSTAMP:20261221T082622Z
 DTSTART:20261219T200000Z
 DTEND:20261219T220000Z
 SUMMARY:Santa on the Trolley
@@ -158,7 +158,7 @@ URL:https://weekendscout.app/e/scranton/santa-on-the-trolley/
 END:VEVENT
 BEGIN:VEVENT
 UID:scranton-santa-on-the-trolley-sun-0@weekendscout.app
-DTSTAMP:20261221T082416Z
+DTSTAMP:20261221T082622Z
 DTSTART:20261220T153000Z
 DTEND:20261220T173000Z
 SUMMARY:Santa on the Trolley
@@ -172,7 +172,7 @@ URL:https://weekendscout.app/e/scranton/santa-on-the-trolley/
 END:VEVENT
 BEGIN:VEVENT
 UID:scranton-santa-on-the-trolley-sun-1@weekendscout.app
-DTSTAMP:20261221T082416Z
+DTSTAMP:20261221T082622Z
 DTSTART:20261220T163000Z
 DTEND:20261220T183000Z
 SUMMARY:Santa on the Trolley
@@ -186,7 +186,7 @@ URL:https://weekendscout.app/e/scranton/santa-on-the-trolley/
 END:VEVENT
 BEGIN:VEVENT
 UID:scranton-santa-on-the-trolley-sun-2@weekendscout.app
-DTSTAMP:20261221T082416Z
+DTSTAMP:20261221T082622Z
 DTSTART:20261220T174500Z
 DTEND:20261220T194500Z
 SUMMARY:Santa on the Trolley
@@ -200,7 +200,7 @@ URL:https://weekendscout.app/e/scranton/santa-on-the-trolley/
 END:VEVENT
 BEGIN:VEVENT
 UID:scranton-santa-on-the-trolley-sun-3@weekendscout.app
-DTSTAMP:20261221T082416Z
+DTSTAMP:20261221T082622Z
 DTSTART:20261220T190000Z
 DTEND:20261220T210000Z
 SUMMARY:Santa on the Trolley
@@ -214,7 +214,7 @@ URL:https://weekendscout.app/e/scranton/santa-on-the-trolley/
 END:VEVENT
 BEGIN:VEVENT
 UID:scranton-santa-on-the-trolley-sun-4@weekendscout.app
-DTSTAMP:20261221T082416Z
+DTSTAMP:20261221T082622Z
 DTSTART:20261220T200000Z
 DTEND:20261220T220000Z
 SUMMARY:Santa on the Trolley
@@ -228,7 +228,7 @@ URL:https://weekendscout.app/e/scranton/santa-on-the-trolley/
 END:VEVENT
 BEGIN:VEVENT
 UID:scranton-steamtown-nhs-free-fri-0@weekendscout.app
-DTSTAMP:20261221T082416Z
+DTSTAMP:20261221T082622Z
 DTSTART:20261218T143000Z
 DTEND:20261218T210000Z
 SUMMARY:Steamtown National Historic Site (free)
@@ -242,7 +242,7 @@ URL:https://weekendscout.app/e/scranton/steamtown-nhs-free/
 END:VEVENT
 BEGIN:VEVENT
 UID:scranton-steamtown-nhs-free-sat-0@weekendscout.app
-DTSTAMP:20261221T082416Z
+DTSTAMP:20261221T082622Z
 DTSTART:20261219T143000Z
 DTEND:20261219T210000Z
 SUMMARY:Steamtown National Historic Site (free)
@@ -256,7 +256,7 @@ URL:https://weekendscout.app/e/scranton/steamtown-nhs-free/
 END:VEVENT
 BEGIN:VEVENT
 UID:scranton-steamtown-nhs-free-sun-0@weekendscout.app
-DTSTAMP:20261221T082416Z
+DTSTAMP:20261221T082622Z
 DTSTART:20261220T143000Z
 DTEND:20261220T210000Z
 SUMMARY:Steamtown National Historic Site (free)
