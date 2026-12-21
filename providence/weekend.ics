@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:providence-ballet-ri-nutcracker-dec18-fri-0@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261219T000000Z
 DTEND:20261219T020000Z
 SUMMARY:Ballet RI: The Nutcracker
@@ -22,7 +22,7 @@ URL:https://weekendscout.app/e/providence/ballet-ri-nutcracker-dec18/
 END:VEVENT
 BEGIN:VEVENT
 UID:providence-ballet-ri-nutcracker-dec18-sat-0@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261219T180000Z
 DTEND:20261219T200000Z
 SUMMARY:Ballet RI: The Nutcracker
@@ -35,7 +35,7 @@ URL:https://weekendscout.app/e/providence/ballet-ri-nutcracker-dec18/
 END:VEVENT
 BEGIN:VEVENT
 UID:providence-ballet-ri-nutcracker-dec18-sat-1@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261219T233000Z
 DTEND:20261220T013000Z
 SUMMARY:Ballet RI: The Nutcracker
@@ -48,7 +48,7 @@ URL:https://weekendscout.app/e/providence/ballet-ri-nutcracker-dec18/
 END:VEVENT
 BEGIN:VEVENT
 UID:providence-ballet-ri-nutcracker-dec18-sun-0@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261220T180000Z
 DTEND:20261220T200000Z
 SUMMARY:Ballet RI: The Nutcracker
@@ -61,7 +61,7 @@ URL:https://weekendscout.app/e/providence/ballet-ri-nutcracker-dec18/
 END:VEVENT
 BEGIN:VEVENT
 UID:providence-ballet-ri-nutcracker-dec18-sun-1@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261220T233000Z
 DTEND:20261221T013000Z
 SUMMARY:Ballet RI: The Nutcracker
@@ -74,7 +74,7 @@ URL:https://weekendscout.app/e/providence/ballet-ri-nutcracker-dec18/
 END:VEVENT
 BEGIN:VEVENT
 UID:providence-hells-kitchen-ppac-dec18-fri-0@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261219T003000Z
 DTEND:20261219T023000Z
 SUMMARY:Hell's Kitchen
@@ -88,7 +88,7 @@ URL:https://weekendscout.app/e/providence/hells-kitchen-ppac-dec18/
 END:VEVENT
 BEGIN:VEVENT
 UID:providence-hells-kitchen-ppac-dec18-sat-0@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261219T180000Z
 DTEND:20261219T200000Z
 SUMMARY:Hell's Kitchen
@@ -102,7 +102,7 @@ URL:https://weekendscout.app/e/providence/hells-kitchen-ppac-dec18/
 END:VEVENT
 BEGIN:VEVENT
 UID:providence-hells-kitchen-ppac-dec18-sat-1@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261220T003000Z
 DTEND:20261220T023000Z
 SUMMARY:Hell's Kitchen
@@ -116,7 +116,7 @@ URL:https://weekendscout.app/e/providence/hells-kitchen-ppac-dec18/
 END:VEVENT
 BEGIN:VEVENT
 UID:providence-hells-kitchen-ppac-dec18-sun-0@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261220T180000Z
 DTEND:20261220T200000Z
 SUMMARY:Hell's Kitchen
@@ -130,7 +130,7 @@ URL:https://weekendscout.app/e/providence/hells-kitchen-ppac-dec18/
 END:VEVENT
 BEGIN:VEVENT
 UID:providence-hells-kitchen-ppac-dec18-sun-1@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261220T233000Z
 DTEND:20261221T013000Z
 SUMMARY:Hell's Kitchen
@@ -144,7 +144,7 @@ URL:https://weekendscout.app/e/providence/hells-kitchen-ppac-dec18/
 END:VEVENT
 BEGIN:VEVENT
 UID:providence-providence-bruins-vs-hartford-dec19-sat-0@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261220T000500Z
 DTEND:20261220T020500Z
 SUMMARY:Providence Bruins vs. Hartford Wolf Pack
@@ -156,7 +156,7 @@ URL:https://weekendscout.app/e/providence/providence-bruins-vs-hartford-dec19/
 END:VEVENT
 BEGIN:VEVENT
 UID:providence-billy-gilman-home-for-the-holidays-dec18-fri-0@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261219T003000Z
 DTEND:20261219T023000Z
 SUMMARY:Billy Gilman: Home for the Holidays
@@ -169,7 +169,7 @@ URL:https://weekendscout.app/e/providence/billy-gilman-home-for-the-holidays-dec
 END:VEVENT
 BEGIN:VEVENT
 UID:providence-rwp-zoo-holiday-lights-spectacular-fri-0@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261218T220000Z
 DTEND:20261219T023000Z
 SUMMARY:Holiday Lights Spectacular
@@ -183,7 +183,7 @@ URL:https://weekendscout.app/e/providence/rwp-zoo-holiday-lights-spectacular/
 END:VEVENT
 BEGIN:VEVENT
 UID:providence-rwp-zoo-holiday-lights-spectacular-sat-0@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261219T220000Z
 DTEND:20261220T023000Z
 SUMMARY:Holiday Lights Spectacular
@@ -197,7 +197,7 @@ URL:https://weekendscout.app/e/providence/rwp-zoo-holiday-lights-spectacular/
 END:VEVENT
 BEGIN:VEVENT
 UID:providence-rwp-zoo-holiday-lights-spectacular-sun-0@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261220T220000Z
 DTEND:20261221T023000Z
 SUMMARY:Holiday Lights Spectacular
@@ -211,7 +211,7 @@ URL:https://weekendscout.app/e/providence/rwp-zoo-holiday-lights-spectacular/
 END:VEVENT
 BEGIN:VEVENT
 UID:providence-providence-rink-kennedy-plaza-fri-0@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261218T150000Z
 DTEND:20261219T030000Z
 SUMMARY:Ice Skating at The Providence Rink
@@ -225,7 +225,7 @@ URL:https://weekendscout.app/e/providence/providence-rink-kennedy-plaza/
 END:VEVENT
 BEGIN:VEVENT
 UID:providence-providence-rink-kennedy-plaza-sat-0@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261219T150000Z
 DTEND:20261220T030000Z
 SUMMARY:Ice Skating at The Providence Rink
@@ -239,7 +239,7 @@ URL:https://weekendscout.app/e/providence/providence-rink-kennedy-plaza/
 END:VEVENT
 BEGIN:VEVENT
 UID:providence-providence-rink-kennedy-plaza-sun-0@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261220T150000Z
 DTEND:20261221T030000Z
 SUMMARY:Ice Skating at The Providence Rink
@@ -253,7 +253,7 @@ URL:https://weekendscout.app/e/providence/providence-rink-kennedy-plaza/
 END:VEVENT
 BEGIN:VEVENT
 UID:providence-providence-flea-holiday-market-dec20-sun-0@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261220T160000Z
 DTEND:20261220T200000Z
 SUMMARY:Providence Flea Holiday Market

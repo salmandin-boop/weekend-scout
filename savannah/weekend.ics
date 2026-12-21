@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:savannah-ghost-pirates-vs-solar-bears-2026-12-18-fri-0@weekendscout.app
-DTSTAMP:20261221T082622Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261219T000000Z
 DTEND:20261219T020000Z
 SUMMARY:Savannah Ghost Pirates vs. Orlando Solar Bears: Teddy Bear Toss
@@ -22,7 +22,7 @@ URL:https://weekendscout.app/e/savannah/ghost-pirates-vs-solar-bears-2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
 UID:savannah-ghost-pirates-vs-solar-bears-2026-12-20-sun-0@weekendscout.app
-DTSTAMP:20261221T082622Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261220T200000Z
 DTEND:20261220T220000Z
 SUMMARY:Savannah Ghost Pirates vs. Orlando Solar Bears: Holiday Celebratio
@@ -36,7 +36,7 @@ URL:https://weekendscout.app/e/savannah/ghost-pirates-vs-solar-bears-2026-12-20/
 END:VEVENT
 BEGIN:VEVENT
 UID:savannah-ghosts-of-christmas-past-andrew-low-2026-12-20-sun-0@weekendscout.app
-DTSTAMP:20261221T082622Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261220T223000Z
 DTEND:20261220T231500Z
 SUMMARY:Ghosts of Christmas Past: Candlelight Tour
@@ -50,7 +50,7 @@ URL:https://weekendscout.app/e/savannah/ghosts-of-christmas-past-andrew-low-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:savannah-ghosts-of-christmas-past-andrew-low-2026-12-20-sun-1@weekendscout.app
-DTSTAMP:20261221T082622Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261220T233000Z
 DTEND:20261221T001500Z
 SUMMARY:Ghosts of Christmas Past: Candlelight Tour
@@ -64,7 +64,7 @@ URL:https://weekendscout.app/e/savannah/ghosts-of-christmas-past-andrew-low-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:savannah-low-country-christmas-skidaway-2026-12-20-sun-0@weekendscout.app
-DTSTAMP:20261221T082622Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261220T160000Z
 DTEND:20261220T190000Z
 SUMMARY:Low Country Christmas on Skidaway Island
@@ -78,7 +78,7 @@ URL:https://weekendscout.app/e/savannah/low-country-christmas-skidaway-2026-12-2
 END:VEVENT
 BEGIN:VEVENT
 UID:savannah-christmas-tradition-savannah-theatre-2026-12-18-fri-0@weekendscout.app
-DTSTAMP:20261221T082622Z
+DTSTAMP:20261221T082644Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 TRANSP:TRANSPARENT
@@ -92,7 +92,7 @@ URL:https://weekendscout.app/e/savannah/christmas-tradition-savannah-theatre-202
 END:VEVENT
 BEGIN:VEVENT
 UID:savannah-christmas-tradition-savannah-theatre-2026-12-18-sat-0@weekendscout.app
-DTSTAMP:20261221T082622Z
+DTSTAMP:20261221T082644Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 TRANSP:TRANSPARENT
@@ -106,7 +106,7 @@ URL:https://weekendscout.app/e/savannah/christmas-tradition-savannah-theatre-202
 END:VEVENT
 BEGIN:VEVENT
 UID:savannah-christmas-tradition-savannah-theatre-2026-12-18-sun-0@weekendscout.app
-DTSTAMP:20261221T082622Z
+DTSTAMP:20261221T082644Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 TRANSP:TRANSPARENT
@@ -120,7 +120,7 @@ URL:https://weekendscout.app/e/savannah/christmas-tradition-savannah-theatre-202
 END:VEVENT
 BEGIN:VEVENT
 UID:savannah-savannah-christmas-market-2026-12-18-fri-0@weekendscout.app
-DTSTAMP:20261221T082622Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261218T160000Z
 DTEND:20261219T020000Z
 SUMMARY:Savannah Christmas Market
@@ -133,7 +133,7 @@ URL:https://weekendscout.app/e/savannah/savannah-christmas-market-2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
 UID:savannah-savannah-christmas-market-2026-12-18-sat-0@weekendscout.app
-DTSTAMP:20261221T082622Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261219T160000Z
 DTEND:20261220T020000Z
 SUMMARY:Savannah Christmas Market
@@ -146,7 +146,7 @@ URL:https://weekendscout.app/e/savannah/savannah-christmas-market-2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
 UID:savannah-savannah-christmas-market-2026-12-18-sun-0@weekendscout.app
-DTSTAMP:20261221T082622Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261220T160000Z
 DTEND:20261221T020000Z
 SUMMARY:Savannah Christmas Market
@@ -159,7 +159,7 @@ URL:https://weekendscout.app/e/savannah/savannah-christmas-market-2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
 UID:savannah-forsyth-farmers-market-2026-12-19-sat-0@weekendscout.app
-DTSTAMP:20261221T082622Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261219T140000Z
 DTEND:20261219T180000Z
 SUMMARY:Forsyth Farmers' Market

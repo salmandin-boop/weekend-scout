@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:miami-heat-clippers-2026-12-18-fri-0@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261219T010000Z
 DTEND:20261219T030000Z
 SUMMARY:Miami Heat vs. LA Clippers
@@ -21,7 +21,7 @@ URL:https://weekendscout.app/e/miami/heat-clippers-2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
 UID:miami-heat-kings-2026-12-20-sun-0@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261220T230000Z
 DTEND:20261221T010000Z
 SUMMARY:Miami Heat vs. Sacramento Kings
@@ -33,7 +33,7 @@ URL:https://weekendscout.app/e/miami/heat-kings-2026-12-20/
 END:VEVENT
 BEGIN:VEVENT
 UID:miami-ryan-castro-kaseya-2026-12-19-sat-0@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261220T013000Z
 DTEND:20261220T033000Z
 SUMMARY:Ryan Castro: Los Chorros Con Richy Tour
@@ -45,7 +45,7 @@ URL:https://weekendscout.app/e/miami/ryan-castro-kaseya-2026-12-19/
 END:VEVENT
 BEGIN:VEVENT
 UID:miami-miami-city-ballet-nutcracker-2026-fri-0@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261219T000000Z
 DTEND:20261219T020000Z
 SUMMARY:George Balanchine's The Nutcracker (Miami City Ballet)
@@ -58,7 +58,7 @@ URL:https://weekendscout.app/e/miami/miami-city-ballet-nutcracker-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:miami-miami-city-ballet-nutcracker-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261219T190000Z
 DTEND:20261219T210000Z
 SUMMARY:George Balanchine's The Nutcracker (Miami City Ballet)
@@ -71,7 +71,7 @@ URL:https://weekendscout.app/e/miami/miami-city-ballet-nutcracker-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:miami-miami-city-ballet-nutcracker-2026-sat-1@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261220T000000Z
 DTEND:20261220T020000Z
 SUMMARY:George Balanchine's The Nutcracker (Miami City Ballet)
@@ -84,7 +84,7 @@ URL:https://weekendscout.app/e/miami/miami-city-ballet-nutcracker-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:miami-miami-city-ballet-nutcracker-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261220T170000Z
 DTEND:20261220T190000Z
 SUMMARY:George Balanchine's The Nutcracker (Miami City Ballet)
@@ -97,7 +97,7 @@ URL:https://weekendscout.app/e/miami/miami-city-ballet-nutcracker-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:miami-miami-city-ballet-nutcracker-2026-sun-1@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261220T220000Z
 DTEND:20261221T000000Z
 SUMMARY:George Balanchine's The Nutcracker (Miami City Ballet)
@@ -110,7 +110,7 @@ URL:https://weekendscout.app/e/miami/miami-city-ballet-nutcracker-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:miami-the-tenors-arsht-2026-12-20-sun-0@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261221T003000Z
 DTEND:20261221T023000Z
 SUMMARY:The Tenors: Season of Hope Tour
@@ -122,7 +122,7 @@ URL:https://weekendscout.app/e/miami/the-tenors-arsht-2026-12-20/
 END:VEVENT
 BEGIN:VEVENT
 UID:miami-nws-sounds-of-the-season-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261220T003000Z
 DTEND:20261220T023000Z
 SUMMARY:Sounds of the Season (New World Symphony)
@@ -134,7 +134,7 @@ URL:https://weekendscout.app/e/miami/nws-sounds-of-the-season-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:miami-nws-wallcast-sounds-of-the-season-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261220T003000Z
 DTEND:20261220T023000Z
 SUMMARY:WALLCAST Concert: Sounds of the Season
@@ -147,7 +147,7 @@ URL:https://weekendscout.app/e/miami/nws-wallcast-sounds-of-the-season-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:miami-mark-viera-miami-improv-fri-0@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261219T003000Z
 DTEND:20261219T023000Z
 SUMMARY:Mark Viera
@@ -159,7 +159,7 @@ URL:https://weekendscout.app/e/miami/mark-viera-miami-improv/
 END:VEVENT
 BEGIN:VEVENT
 UID:miami-mark-viera-miami-improv-fri-1@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261219T030000Z
 DTEND:20261219T050000Z
 SUMMARY:Mark Viera
@@ -171,7 +171,7 @@ URL:https://weekendscout.app/e/miami/mark-viera-miami-improv/
 END:VEVENT
 BEGIN:VEVENT
 UID:miami-mark-viera-miami-improv-sat-0@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261220T000000Z
 DTEND:20261220T020000Z
 SUMMARY:Mark Viera
@@ -183,7 +183,7 @@ URL:https://weekendscout.app/e/miami/mark-viera-miami-improv/
 END:VEVENT
 BEGIN:VEVENT
 UID:miami-mark-viera-miami-improv-sat-1@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261220T023000Z
 DTEND:20261220T043000Z
 SUMMARY:Mark Viera
@@ -195,7 +195,7 @@ URL:https://weekendscout.app/e/miami/mark-viera-miami-improv/
 END:VEVENT
 BEGIN:VEVENT
 UID:miami-miami-beach-holiday-festival-of-lights-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261219T230000Z
 DTEND:20261220T010000Z
 SUMMARY:Miami Beach Holiday Festival of Lights
@@ -209,7 +209,7 @@ URL:https://weekendscout.app/e/miami/miami-beach-holiday-festival-of-lights-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:miami-miami-beach-holiday-festival-of-lights-2026-sat-1@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261220T003000Z
 DTEND:20261220T023000Z
 SUMMARY:Miami Beach Holiday Festival of Lights
@@ -223,7 +223,7 @@ URL:https://weekendscout.app/e/miami/miami-beach-holiday-festival-of-lights-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:miami-miami-beach-holiday-festival-of-lights-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261220T230000Z
 DTEND:20261221T010000Z
 SUMMARY:Miami Beach Holiday Festival of Lights
@@ -237,7 +237,7 @@ URL:https://weekendscout.app/e/miami/miami-beach-holiday-festival-of-lights-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:miami-miami-beach-holiday-festival-of-lights-2026-sun-1@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261221T003000Z
 DTEND:20261221T023000Z
 SUMMARY:Miami Beach Holiday Festival of Lights
@@ -251,7 +251,7 @@ URL:https://weekendscout.app/e/miami/miami-beach-holiday-festival-of-lights-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:miami-zoo-lights-miami-fri-0@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261218T233000Z
 DTEND:20261219T030000Z
 SUMMARY:Zoo Lights Miami
@@ -264,7 +264,7 @@ URL:https://weekendscout.app/e/miami/zoo-lights-miami/
 END:VEVENT
 BEGIN:VEVENT
 UID:miami-zoo-lights-miami-sat-0@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261219T233000Z
 DTEND:20261220T030000Z
 SUMMARY:Zoo Lights Miami
@@ -277,7 +277,7 @@ URL:https://weekendscout.app/e/miami/zoo-lights-miami/
 END:VEVENT
 BEGIN:VEVENT
 UID:miami-zoo-lights-miami-sun-0@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261220T233000Z
 DTEND:20261221T030000Z
 SUMMARY:Zoo Lights Miami
@@ -290,7 +290,7 @@ URL:https://weekendscout.app/e/miami/zoo-lights-miami/
 END:VEVENT
 BEGIN:VEVENT
 UID:miami-luminosa-jungle-island-fri-0@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261218T223000Z
 DTEND:20261219T033000Z
 SUMMARY:Luminosa: A Festival of Lights
@@ -303,7 +303,7 @@ URL:https://weekendscout.app/e/miami/luminosa-jungle-island/
 END:VEVENT
 BEGIN:VEVENT
 UID:miami-luminosa-jungle-island-sat-0@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261219T223000Z
 DTEND:20261220T033000Z
 SUMMARY:Luminosa: A Festival of Lights
@@ -316,7 +316,7 @@ URL:https://weekendscout.app/e/miami/luminosa-jungle-island/
 END:VEVENT
 BEGIN:VEVENT
 UID:miami-luminosa-jungle-island-sun-0@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261220T223000Z
 DTEND:20261221T023000Z
 SUMMARY:Luminosa: A Festival of Lights
@@ -329,7 +329,7 @@ URL:https://weekendscout.app/e/miami/luminosa-jungle-island/
 END:VEVENT
 BEGIN:VEVENT
 UID:miami-christmas-wonderland-tropical-park-2026-fri-0@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261218T220000Z
 DTEND:20261219T000000Z
 SUMMARY:Christmas Wonderland
@@ -342,7 +342,7 @@ URL:https://weekendscout.app/e/miami/christmas-wonderland-tropical-park-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:miami-christmas-wonderland-tropical-park-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261219T220000Z
 DTEND:20261220T000000Z
 SUMMARY:Christmas Wonderland
@@ -355,7 +355,7 @@ URL:https://weekendscout.app/e/miami/christmas-wonderland-tropical-park-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:miami-christmas-wonderland-tropical-park-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261220T210000Z
 DTEND:20261221T030000Z
 SUMMARY:Christmas Wonderland

@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:salt-lake-city-ballet-west-nutcracker-fri-0@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261218T210000Z
 DTEND:20261218T230000Z
 SUMMARY:Ballet West: The Nutcracker
@@ -23,7 +23,7 @@ URL:https://weekendscout.app/e/salt-lake-city/ballet-west-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:salt-lake-city-ballet-west-nutcracker-fri-1@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261219T020000Z
 DTEND:20261219T040000Z
 SUMMARY:Ballet West: The Nutcracker
@@ -37,7 +37,7 @@ URL:https://weekendscout.app/e/salt-lake-city/ballet-west-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:salt-lake-city-ballet-west-nutcracker-sat-0@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261219T210000Z
 DTEND:20261219T230000Z
 SUMMARY:Ballet West: The Nutcracker
@@ -51,7 +51,7 @@ URL:https://weekendscout.app/e/salt-lake-city/ballet-west-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:salt-lake-city-ballet-west-nutcracker-sat-1@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261220T020000Z
 DTEND:20261220T040000Z
 SUMMARY:Ballet West: The Nutcracker
@@ -65,7 +65,7 @@ URL:https://weekendscout.app/e/salt-lake-city/ballet-west-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:salt-lake-city-ballet-west-nutcracker-sun-0@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261220T190000Z
 DTEND:20261220T210000Z
 SUMMARY:Ballet West: The Nutcracker
@@ -79,7 +79,7 @@ URL:https://weekendscout.app/e/salt-lake-city/ballet-west-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:salt-lake-city-ballet-west-nutcracker-sun-1@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261221T000000Z
 DTEND:20261221T020000Z
 SUMMARY:Ballet West: The Nutcracker
@@ -93,7 +93,7 @@ URL:https://weekendscout.app/e/salt-lake-city/ballet-west-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:salt-lake-city-utah-symphony-holiday-pops-fri-0@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261219T023000Z
 DTEND:20261219T043000Z
 SUMMARY:Utah Symphony: Holiday Pops Extravaganza
@@ -106,7 +106,7 @@ URL:https://weekendscout.app/e/salt-lake-city/utah-symphony-holiday-pops/
 END:VEVENT
 BEGIN:VEVENT
 UID:salt-lake-city-utah-symphony-holiday-pops-sat-0@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261220T023000Z
 DTEND:20261220T043000Z
 SUMMARY:Utah Symphony: Holiday Pops Extravaganza
@@ -119,7 +119,7 @@ URL:https://weekendscout.app/e/salt-lake-city/utah-symphony-holiday-pops/
 END:VEVENT
 BEGIN:VEVENT
 UID:salt-lake-city-utah-symphony-here-comes-santa-claus-sat-0@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261219T180000Z
 DTEND:20261219T200000Z
 SUMMARY:Utah Symphony: Here Comes Santa Claus!
@@ -133,7 +133,7 @@ URL:https://weekendscout.app/e/salt-lake-city/utah-symphony-here-comes-santa-cla
 END:VEVENT
 BEGIN:VEVENT
 UID:salt-lake-city-utah-symphony-here-comes-santa-claus-sat-1@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261219T193000Z
 DTEND:20261219T213000Z
 SUMMARY:Utah Symphony: Here Comes Santa Claus!
@@ -147,7 +147,7 @@ URL:https://weekendscout.app/e/salt-lake-city/utah-symphony-here-comes-santa-cla
 END:VEVENT
 BEGIN:VEVENT
 UID:salt-lake-city-tabernacle-choir-christmas-concert-2026-fri-0@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261219T030000Z
 DTEND:20261219T050000Z
 SUMMARY:Tabernacle Choir Christmas Concert
@@ -161,7 +161,7 @@ URL:https://weekendscout.app/e/salt-lake-city/tabernacle-choir-christmas-concert
 END:VEVENT
 BEGIN:VEVENT
 UID:salt-lake-city-tabernacle-choir-christmas-concert-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261220T030000Z
 DTEND:20261220T050000Z
 SUMMARY:Tabernacle Choir Christmas Concert
@@ -175,7 +175,7 @@ URL:https://weekendscout.app/e/salt-lake-city/tabernacle-choir-christmas-concert
 END:VEVENT
 BEGIN:VEVENT
 UID:salt-lake-city-beauty-and-the-beast-eccles-fri-0@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261219T023000Z
 DTEND:20261219T043000Z
 SUMMARY:Disney's Beauty and the Beast
@@ -188,7 +188,7 @@ URL:https://weekendscout.app/e/salt-lake-city/beauty-and-the-beast-eccles/
 END:VEVENT
 BEGIN:VEVENT
 UID:salt-lake-city-beauty-and-the-beast-eccles-sat-0@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261219T200000Z
 DTEND:20261219T220000Z
 SUMMARY:Disney's Beauty and the Beast
@@ -201,7 +201,7 @@ URL:https://weekendscout.app/e/salt-lake-city/beauty-and-the-beast-eccles/
 END:VEVENT
 BEGIN:VEVENT
 UID:salt-lake-city-patti-harrison-wiseguys-fri-0@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261219T010000Z
 DTEND:20261219T030000Z
 SUMMARY:Patti Harrison
@@ -215,7 +215,7 @@ URL:https://weekendscout.app/e/salt-lake-city/patti-harrison-wiseguys/
 END:VEVENT
 BEGIN:VEVENT
 UID:salt-lake-city-patti-harrison-wiseguys-fri-1@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261219T033000Z
 DTEND:20261219T053000Z
 SUMMARY:Patti Harrison
@@ -229,7 +229,7 @@ URL:https://weekendscout.app/e/salt-lake-city/patti-harrison-wiseguys/
 END:VEVENT
 BEGIN:VEVENT
 UID:salt-lake-city-patti-harrison-wiseguys-sat-0@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261220T010000Z
 DTEND:20261220T030000Z
 SUMMARY:Patti Harrison
@@ -243,7 +243,7 @@ URL:https://weekendscout.app/e/salt-lake-city/patti-harrison-wiseguys/
 END:VEVENT
 BEGIN:VEVENT
 UID:salt-lake-city-patti-harrison-wiseguys-sat-1@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261220T033000Z
 DTEND:20261220T053000Z
 SUMMARY:Patti Harrison
@@ -257,7 +257,7 @@ URL:https://weekendscout.app/e/salt-lake-city/patti-harrison-wiseguys/
 END:VEVENT
 BEGIN:VEVENT
 UID:salt-lake-city-utah-mbb-vs-sam-houston-sat-0@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261220T000000Z
 DTEND:20261220T020000Z
 SUMMARY:Utah Men's Basketball vs. Sam Houston
@@ -271,7 +271,7 @@ URL:https://weekendscout.app/e/salt-lake-city/utah-mbb-vs-sam-houston/
 END:VEVENT
 BEGIN:VEVENT
 UID:salt-lake-city-downtown-winter-farmers-market-sat-0@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261219T170000Z
 DTEND:20261219T210000Z
 SUMMARY:Downtown Winter Farmers Market
@@ -285,7 +285,7 @@ URL:https://weekendscout.app/e/salt-lake-city/downtown-winter-farmers-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:salt-lake-city-temple-square-christmas-lights-fri-0@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261218T233000Z
 DTEND:20261219T050000Z
 SUMMARY:Christmas Lights at Temple Square
@@ -298,7 +298,7 @@ URL:https://weekendscout.app/e/salt-lake-city/temple-square-christmas-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:salt-lake-city-temple-square-christmas-lights-sat-0@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261219T233000Z
 DTEND:20261220T050000Z
 SUMMARY:Christmas Lights at Temple Square
@@ -311,7 +311,7 @@ URL:https://weekendscout.app/e/salt-lake-city/temple-square-christmas-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:salt-lake-city-temple-square-christmas-lights-sun-0@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261220T233000Z
 DTEND:20261221T050000Z
 SUMMARY:Christmas Lights at Temple Square
@@ -324,7 +324,7 @@ URL:https://weekendscout.app/e/salt-lake-city/temple-square-christmas-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:salt-lake-city-hogle-zoolights-fri-0@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261219T003000Z
 DTEND:20261219T040000Z
 SUMMARY:Hogle Holidays: A ZooLights Experience
@@ -338,7 +338,7 @@ URL:https://weekendscout.app/e/salt-lake-city/hogle-zoolights/
 END:VEVENT
 BEGIN:VEVENT
 UID:salt-lake-city-hogle-zoolights-sat-0@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261220T003000Z
 DTEND:20261220T040000Z
 SUMMARY:Hogle Holidays: A ZooLights Experience
@@ -352,7 +352,7 @@ URL:https://weekendscout.app/e/salt-lake-city/hogle-zoolights/
 END:VEVENT
 BEGIN:VEVENT
 UID:salt-lake-city-hogle-zoolights-sun-0@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261221T003000Z
 DTEND:20261221T040000Z
 SUMMARY:Hogle Holidays: A ZooLights Experience
@@ -366,7 +366,7 @@ URL:https://weekendscout.app/e/salt-lake-city/hogle-zoolights/
 END:VEVENT
 BEGIN:VEVENT
 UID:salt-lake-city-tracy-aviary-lightwalk-fri-0@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261219T003000Z
 DTEND:20261219T040000Z
 SUMMARY:Lightwalk at Tracy Aviary
@@ -380,7 +380,7 @@ URL:https://weekendscout.app/e/salt-lake-city/tracy-aviary-lightwalk/
 END:VEVENT
 BEGIN:VEVENT
 UID:salt-lake-city-tracy-aviary-lightwalk-sat-0@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261220T003000Z
 DTEND:20261220T040000Z
 SUMMARY:Lightwalk at Tracy Aviary
@@ -394,7 +394,7 @@ URL:https://weekendscout.app/e/salt-lake-city/tracy-aviary-lightwalk/
 END:VEVENT
 BEGIN:VEVENT
 UID:salt-lake-city-tracy-aviary-lightwalk-sun-0@weekendscout.app
-DTSTAMP:20261221T082621Z
+DTSTAMP:20261221T082644Z
 DTSTART:20261221T003000Z
 DTEND:20261221T040000Z
 SUMMARY:Lightwalk at Tracy Aviary
