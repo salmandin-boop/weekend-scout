@@ -8,600 +8,95 @@ X-WR-CALDESC:Hand-checked weekend picks in Sacramento, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:sacramento-theatre-of-lights-fri-0@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261219T023000Z
-DTEND:20261219T043000Z
-SUMMARY:Theatre of Lights
-LOCATION:Old Sacramento Waterfront\, K Street\, Old Sacramento\, Sacrament
- o\, CA 95814
-DESCRIPTION:A free 20-minute live retelling of "'Twas the Night Before Chr
- istmas" on the balconies above K Street\, with Jack Frost and St. Nick lig
- hting the giant tree. This is the last regular weekend\; shows can vary wi
- th the weather. Free. Details: https://weekendscout.app/e/sacramento/theat
- re-of-lights/
-URL:https://weekendscout.app/e/sacramento/theatre-of-lights/
-END:VEVENT
-BEGIN:VEVENT
-UID:sacramento-theatre-of-lights-fri-1@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261219T033000Z
-DTEND:20261219T053000Z
-SUMMARY:Theatre of Lights
-LOCATION:Old Sacramento Waterfront\, K Street\, Old Sacramento\, Sacrament
- o\, CA 95814
-DESCRIPTION:A free 20-minute live retelling of "'Twas the Night Before Chr
- istmas" on the balconies above K Street\, with Jack Frost and St. Nick lig
- hting the giant tree. This is the last regular weekend\; shows can vary wi
- th the weather. Free. Details: https://weekendscout.app/e/sacramento/theat
- re-of-lights/
-URL:https://weekendscout.app/e/sacramento/theatre-of-lights/
-END:VEVENT
-BEGIN:VEVENT
-UID:sacramento-theatre-of-lights-sat-0@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261220T023000Z
-DTEND:20261220T043000Z
-SUMMARY:Theatre of Lights
-LOCATION:Old Sacramento Waterfront\, K Street\, Old Sacramento\, Sacrament
- o\, CA 95814
-DESCRIPTION:A free 20-minute live retelling of "'Twas the Night Before Chr
- istmas" on the balconies above K Street\, with Jack Frost and St. Nick lig
- hting the giant tree. This is the last regular weekend\; shows can vary wi
- th the weather. Free. Details: https://weekendscout.app/e/sacramento/theat
- re-of-lights/
-URL:https://weekendscout.app/e/sacramento/theatre-of-lights/
-END:VEVENT
-BEGIN:VEVENT
-UID:sacramento-theatre-of-lights-sat-1@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261220T033000Z
-DTEND:20261220T053000Z
-SUMMARY:Theatre of Lights
-LOCATION:Old Sacramento Waterfront\, K Street\, Old Sacramento\, Sacrament
- o\, CA 95814
-DESCRIPTION:A free 20-minute live retelling of "'Twas the Night Before Chr
- istmas" on the balconies above K Street\, with Jack Frost and St. Nick lig
- hting the giant tree. This is the last regular weekend\; shows can vary wi
- th the weather. Free. Details: https://weekendscout.app/e/sacramento/theat
- re-of-lights/
-URL:https://weekendscout.app/e/sacramento/theatre-of-lights/
-END:VEVENT
-BEGIN:VEVENT
-UID:sacramento-theatre-of-lights-sun-0@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261221T023000Z
-DTEND:20261221T043000Z
-SUMMARY:Theatre of Lights
-LOCATION:Old Sacramento Waterfront\, K Street\, Old Sacramento\, Sacrament
- o\, CA 95814
-DESCRIPTION:A free 20-minute live retelling of "'Twas the Night Before Chr
- istmas" on the balconies above K Street\, with Jack Frost and St. Nick lig
- hting the giant tree. This is the last regular weekend\; shows can vary wi
- th the weather. Free. Details: https://weekendscout.app/e/sacramento/theat
- re-of-lights/
-URL:https://weekendscout.app/e/sacramento/theatre-of-lights/
-END:VEVENT
-BEGIN:VEVENT
-UID:sacramento-holidays-on-k-sat-0@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261219T200000Z
-DTEND:20261220T003000Z
-SUMMARY:Holidays on K Street
-LOCATION:Old Sacramento Waterfront\, K Street\, Old Sacramento\, Sacrament
- o\, CA 95814
-DESCRIPTION:K Street turns into a pedestrian zone on weekend afternoons wi
- th live music\, games and events from local businesses. Check details. Det
- ails: https://weekendscout.app/e/sacramento/holidays-on-k/
-URL:https://weekendscout.app/e/sacramento/holidays-on-k/
-END:VEVENT
-BEGIN:VEVENT
-UID:sacramento-holidays-on-k-sun-0@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261220T200000Z
-DTEND:20261221T003000Z
-SUMMARY:Holidays on K Street
-LOCATION:Old Sacramento Waterfront\, K Street\, Old Sacramento\, Sacrament
- o\, CA 95814
-DESCRIPTION:K Street turns into a pedestrian zone on weekend afternoons wi
- th live music\, games and events from local businesses. Check details. Det
- ails: https://weekendscout.app/e/sacramento/holidays-on-k/
-URL:https://weekendscout.app/e/sacramento/holidays-on-k/
-END:VEVENT
-BEGIN:VEVENT
-UID:sacramento-holiday-cheer-sacramento-history-museum-sat-0@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261219T230000Z
-DTEND:20261220T020000Z
-SUMMARY:Holiday Cheer at the Sacramento History Museum
-LOCATION:Sacramento History Museum\, 1002 2nd St\, Sacramento\, CA 95814
-DESCRIPTION:Free mid-1800s holiday crafts and games in Old Sacramento\, wi
- th hot chocolate and mulled cider. Free. Details: https://weekendscout.app
- /e/sacramento/holiday-cheer-sacramento-history-museum/
-URL:https://weekendscout.app/e/sacramento/holiday-cheer-sacramento-history-museum/
-END:VEVENT
-BEGIN:VEVENT
-UID:sacramento-polar-express-train-ride-fri-0@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261218T233000Z
-DTEND:20261219T013000Z
-SUMMARY:THE POLAR EXPRESS Train Ride
-LOCATION:Central Pacific Passenger Station (California State Railroad Muse
- um)\, 930 Front St\, Sacramento\, CA 95814
-DESCRIPTION:A holiday train ride based on the classic book\, departing fro
- m the Old Sacramento waterfront. Coach seats are $80–85 and First Class 
- $100–110\; kids under 2 ride free on a lap. From $80. Details: https://w
- eekendscout.app/e/sacramento/polar-express-train-ride/
-URL:https://weekendscout.app/e/sacramento/polar-express-train-ride/
-END:VEVENT
-BEGIN:VEVENT
-UID:sacramento-polar-express-train-ride-fri-1@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261219T010000Z
-DTEND:20261219T030000Z
-SUMMARY:THE POLAR EXPRESS Train Ride
-LOCATION:Central Pacific Passenger Station (California State Railroad Muse
- um)\, 930 Front St\, Sacramento\, CA 95814
-DESCRIPTION:A holiday train ride based on the classic book\, departing fro
- m the Old Sacramento waterfront. Coach seats are $80–85 and First Class 
- $100–110\; kids under 2 ride free on a lap. From $80. Details: https://w
- eekendscout.app/e/sacramento/polar-express-train-ride/
-URL:https://weekendscout.app/e/sacramento/polar-express-train-ride/
-END:VEVENT
-BEGIN:VEVENT
-UID:sacramento-polar-express-train-ride-fri-2@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261219T023000Z
-DTEND:20261219T043000Z
-SUMMARY:THE POLAR EXPRESS Train Ride
-LOCATION:Central Pacific Passenger Station (California State Railroad Muse
- um)\, 930 Front St\, Sacramento\, CA 95814
-DESCRIPTION:A holiday train ride based on the classic book\, departing fro
- m the Old Sacramento waterfront. Coach seats are $80–85 and First Class 
- $100–110\; kids under 2 ride free on a lap. From $80. Details: https://w
- eekendscout.app/e/sacramento/polar-express-train-ride/
-URL:https://weekendscout.app/e/sacramento/polar-express-train-ride/
-END:VEVENT
-BEGIN:VEVENT
-UID:sacramento-polar-express-train-ride-fri-3@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261219T040000Z
-DTEND:20261219T060000Z
-SUMMARY:THE POLAR EXPRESS Train Ride
-LOCATION:Central Pacific Passenger Station (California State Railroad Muse
- um)\, 930 Front St\, Sacramento\, CA 95814
-DESCRIPTION:A holiday train ride based on the classic book\, departing fro
- m the Old Sacramento waterfront. Coach seats are $80–85 and First Class 
- $100–110\; kids under 2 ride free on a lap. From $80. Details: https://w
- eekendscout.app/e/sacramento/polar-express-train-ride/
-URL:https://weekendscout.app/e/sacramento/polar-express-train-ride/
-END:VEVENT
-BEGIN:VEVENT
-UID:sacramento-polar-express-train-ride-sat-0@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261219T233000Z
-DTEND:20261220T013000Z
-SUMMARY:THE POLAR EXPRESS Train Ride
-LOCATION:Central Pacific Passenger Station (California State Railroad Muse
- um)\, 930 Front St\, Sacramento\, CA 95814
-DESCRIPTION:A holiday train ride based on the classic book\, departing fro
- m the Old Sacramento waterfront. Coach seats are $80–85 and First Class 
- $100–110\; kids under 2 ride free on a lap. From $80. Details: https://w
- eekendscout.app/e/sacramento/polar-express-train-ride/
-URL:https://weekendscout.app/e/sacramento/polar-express-train-ride/
-END:VEVENT
-BEGIN:VEVENT
-UID:sacramento-polar-express-train-ride-sat-1@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261220T010000Z
-DTEND:20261220T030000Z
-SUMMARY:THE POLAR EXPRESS Train Ride
-LOCATION:Central Pacific Passenger Station (California State Railroad Muse
- um)\, 930 Front St\, Sacramento\, CA 95814
-DESCRIPTION:A holiday train ride based on the classic book\, departing fro
- m the Old Sacramento waterfront. Coach seats are $80–85 and First Class 
- $100–110\; kids under 2 ride free on a lap. From $80. Details: https://w
- eekendscout.app/e/sacramento/polar-express-train-ride/
-URL:https://weekendscout.app/e/sacramento/polar-express-train-ride/
-END:VEVENT
-BEGIN:VEVENT
-UID:sacramento-polar-express-train-ride-sat-2@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261220T023000Z
-DTEND:20261220T043000Z
-SUMMARY:THE POLAR EXPRESS Train Ride
-LOCATION:Central Pacific Passenger Station (California State Railroad Muse
- um)\, 930 Front St\, Sacramento\, CA 95814
-DESCRIPTION:A holiday train ride based on the classic book\, departing fro
- m the Old Sacramento waterfront. Coach seats are $80–85 and First Class 
- $100–110\; kids under 2 ride free on a lap. From $80. Details: https://w
- eekendscout.app/e/sacramento/polar-express-train-ride/
-URL:https://weekendscout.app/e/sacramento/polar-express-train-ride/
-END:VEVENT
-BEGIN:VEVENT
-UID:sacramento-polar-express-train-ride-sat-3@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261220T040000Z
-DTEND:20261220T060000Z
-SUMMARY:THE POLAR EXPRESS Train Ride
-LOCATION:Central Pacific Passenger Station (California State Railroad Muse
- um)\, 930 Front St\, Sacramento\, CA 95814
-DESCRIPTION:A holiday train ride based on the classic book\, departing fro
- m the Old Sacramento waterfront. Coach seats are $80–85 and First Class 
- $100–110\; kids under 2 ride free on a lap. From $80. Details: https://w
- eekendscout.app/e/sacramento/polar-express-train-ride/
-URL:https://weekendscout.app/e/sacramento/polar-express-train-ride/
-END:VEVENT
-BEGIN:VEVENT
-UID:sacramento-polar-express-train-ride-sun-0@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261220T233000Z
-DTEND:20261221T013000Z
-SUMMARY:THE POLAR EXPRESS Train Ride
-LOCATION:Central Pacific Passenger Station (California State Railroad Muse
- um)\, 930 Front St\, Sacramento\, CA 95814
-DESCRIPTION:A holiday train ride based on the classic book\, departing fro
- m the Old Sacramento waterfront. Coach seats are $80–85 and First Class 
- $100–110\; kids under 2 ride free on a lap. From $80. Details: https://w
- eekendscout.app/e/sacramento/polar-express-train-ride/
-URL:https://weekendscout.app/e/sacramento/polar-express-train-ride/
-END:VEVENT
-BEGIN:VEVENT
-UID:sacramento-polar-express-train-ride-sun-1@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261221T010000Z
-DTEND:20261221T030000Z
-SUMMARY:THE POLAR EXPRESS Train Ride
-LOCATION:Central Pacific Passenger Station (California State Railroad Muse
- um)\, 930 Front St\, Sacramento\, CA 95814
-DESCRIPTION:A holiday train ride based on the classic book\, departing fro
- m the Old Sacramento waterfront. Coach seats are $80–85 and First Class 
- $100–110\; kids under 2 ride free on a lap. From $80. Details: https://w
- eekendscout.app/e/sacramento/polar-express-train-ride/
-URL:https://weekendscout.app/e/sacramento/polar-express-train-ride/
-END:VEVENT
-BEGIN:VEVENT
-UID:sacramento-polar-express-train-ride-sun-2@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261221T023000Z
-DTEND:20261221T043000Z
-SUMMARY:THE POLAR EXPRESS Train Ride
-LOCATION:Central Pacific Passenger Station (California State Railroad Muse
- um)\, 930 Front St\, Sacramento\, CA 95814
-DESCRIPTION:A holiday train ride based on the classic book\, departing fro
- m the Old Sacramento waterfront. Coach seats are $80–85 and First Class 
- $100–110\; kids under 2 ride free on a lap. From $80. Details: https://w
- eekendscout.app/e/sacramento/polar-express-train-ride/
-URL:https://weekendscout.app/e/sacramento/polar-express-train-ride/
-END:VEVENT
-BEGIN:VEVENT
-UID:sacramento-polar-express-train-ride-sun-3@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261221T040000Z
-DTEND:20261221T060000Z
-SUMMARY:THE POLAR EXPRESS Train Ride
-LOCATION:Central Pacific Passenger Station (California State Railroad Muse
- um)\, 930 Front St\, Sacramento\, CA 95814
-DESCRIPTION:A holiday train ride based on the classic book\, departing fro
- m the Old Sacramento waterfront. Coach seats are $80–85 and First Class 
- $100–110\; kids under 2 ride free on a lap. From $80. Details: https://w
- eekendscout.app/e/sacramento/polar-express-train-ride/
-URL:https://weekendscout.app/e/sacramento/polar-express-train-ride/
-END:VEVENT
-BEGIN:VEVENT
-UID:sacramento-sacramento-ballet-nutcracker-fri-0@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261219T030000Z
-DTEND:20261219T050000Z
-SUMMARY:Sacramento Ballet: Nutcracker
-LOCATION:SAFE Credit Union Performing Arts Center\, 1301 L St\, Sacramento
- \, CA 95814
-DESCRIPTION:Sacramento Ballet's holiday Nutcracker\, with nearly 300 young
-  dancers in the cast. It runs about two hours with one intermission\; ther
- e's no venue parking\, only metered street parking and nearby garages. Tic
- kets. Details: https://weekendscout.app/e/sacramento/sacramento-ballet-nut
- cracker/
-URL:https://weekendscout.app/e/sacramento/sacramento-ballet-nutcracker/
-END:VEVENT
-BEGIN:VEVENT
-UID:sacramento-sacramento-ballet-nutcracker-sat-0@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261219T220000Z
-DTEND:20261220T000000Z
-SUMMARY:Sacramento Ballet: Nutcracker
-LOCATION:SAFE Credit Union Performing Arts Center\, 1301 L St\, Sacramento
- \, CA 95814
-DESCRIPTION:Sacramento Ballet's holiday Nutcracker\, with nearly 300 young
-  dancers in the cast. It runs about two hours with one intermission\; ther
- e's no venue parking\, only metered street parking and nearby garages. Tic
- kets. Details: https://weekendscout.app/e/sacramento/sacramento-ballet-nut
- cracker/
-URL:https://weekendscout.app/e/sacramento/sacramento-ballet-nutcracker/
-END:VEVENT
-BEGIN:VEVENT
-UID:sacramento-sacramento-ballet-nutcracker-sat-1@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261220T030000Z
-DTEND:20261220T050000Z
-SUMMARY:Sacramento Ballet: Nutcracker
-LOCATION:SAFE Credit Union Performing Arts Center\, 1301 L St\, Sacramento
- \, CA 95814
-DESCRIPTION:Sacramento Ballet's holiday Nutcracker\, with nearly 300 young
-  dancers in the cast. It runs about two hours with one intermission\; ther
- e's no venue parking\, only metered street parking and nearby garages. Tic
- kets. Details: https://weekendscout.app/e/sacramento/sacramento-ballet-nut
- cracker/
-URL:https://weekendscout.app/e/sacramento/sacramento-ballet-nutcracker/
-END:VEVENT
-BEGIN:VEVENT
-UID:sacramento-sacramento-ballet-nutcracker-sun-0@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261220T220000Z
-DTEND:20261221T000000Z
-SUMMARY:Sacramento Ballet: Nutcracker
-LOCATION:SAFE Credit Union Performing Arts Center\, 1301 L St\, Sacramento
- \, CA 95814
-DESCRIPTION:Sacramento Ballet's holiday Nutcracker\, with nearly 300 young
-  dancers in the cast. It runs about two hours with one intermission\; ther
- e's no venue parking\, only metered street parking and nearby garages. Tic
- kets. Details: https://weekendscout.app/e/sacramento/sacramento-ballet-nut
- cracker/
-URL:https://weekendscout.app/e/sacramento/sacramento-ballet-nutcracker/
-END:VEVENT
-BEGIN:VEVENT
-UID:sacramento-a-christmas-carol-broadway-sacramento-fri-0@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261219T033000Z
-DTEND:20261219T053000Z
-SUMMARY:A Christmas Carol
-LOCATION:UC Davis Health Pavilion\, 1419 H St\, Sacramento\, CA 95814
-DESCRIPTION:Broadway Sacramento's stage version of Dickens' holiday classi
- c. Saturday's matinee is audio described and Sunday's is sign interpreted\
- ; children under 4 are not admitted. Tickets. Details: https://weekendscou
- t.app/e/sacramento/a-christmas-carol-broadway-sacramento/
-URL:https://weekendscout.app/e/sacramento/a-christmas-carol-broadway-sacramento/
-END:VEVENT
-BEGIN:VEVENT
-UID:sacramento-a-christmas-carol-broadway-sacramento-sat-0@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261219T213000Z
-DTEND:20261219T233000Z
-SUMMARY:A Christmas Carol
-LOCATION:UC Davis Health Pavilion\, 1419 H St\, Sacramento\, CA 95814
-DESCRIPTION:Broadway Sacramento's stage version of Dickens' holiday classi
- c. Saturday's matinee is audio described and Sunday's is sign interpreted\
- ; children under 4 are not admitted. Tickets. Details: https://weekendscou
- t.app/e/sacramento/a-christmas-carol-broadway-sacramento/
-URL:https://weekendscout.app/e/sacramento/a-christmas-carol-broadway-sacramento/
-END:VEVENT
-BEGIN:VEVENT
-UID:sacramento-a-christmas-carol-broadway-sacramento-sat-1@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261220T033000Z
-DTEND:20261220T053000Z
-SUMMARY:A Christmas Carol
-LOCATION:UC Davis Health Pavilion\, 1419 H St\, Sacramento\, CA 95814
-DESCRIPTION:Broadway Sacramento's stage version of Dickens' holiday classi
- c. Saturday's matinee is audio described and Sunday's is sign interpreted\
- ; children under 4 are not admitted. Tickets. Details: https://weekendscou
- t.app/e/sacramento/a-christmas-carol-broadway-sacramento/
-URL:https://weekendscout.app/e/sacramento/a-christmas-carol-broadway-sacramento/
-END:VEVENT
-BEGIN:VEVENT
-UID:sacramento-a-christmas-carol-broadway-sacramento-sun-0@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261220T213000Z
-DTEND:20261220T233000Z
-SUMMARY:A Christmas Carol
-LOCATION:UC Davis Health Pavilion\, 1419 H St\, Sacramento\, CA 95814
-DESCRIPTION:Broadway Sacramento's stage version of Dickens' holiday classi
- c. Saturday's matinee is audio described and Sunday's is sign interpreted\
- ; children under 4 are not admitted. Tickets. Details: https://weekendscou
- t.app/e/sacramento/a-christmas-carol-broadway-sacramento/
-URL:https://weekendscout.app/e/sacramento/a-christmas-carol-broadway-sacramento/
+UID:sacramento-kings-vs-jazz-2026-12-27-sun-0@weekendscout.app
+DTSTAMP:20261221T090437Z
+DTSTART:20261227T230000Z
+DTEND:20261228T010000Z
+SUMMARY:Kings vs. Utah Jazz
+LOCATION:Golden 1 Center\, 500 David J Stern Walk\, Sacramento\, CA 95814
+DESCRIPTION:The Kings host the Utah Jazz on SpongeBob Night\, with a Kings
+  x SpongeBob cooler bag for the first 7\,000 fans. Doors open at 1:30 p.m.
+  Tickets. Details: https://weekendscout.app/e/sacramento/kings-vs-jazz-202
+ 6-12-27/
+URL:https://weekendscout.app/e/sacramento/kings-vs-jazz-2026-12-27/
 END:VEVENT
 BEGIN:VEVENT
 UID:sacramento-downtown-sacramento-ice-rink-fri-0@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261218T180000Z
-DTEND:20261219T060000Z
+DTSTAMP:20261221T090437Z
+DTSTART:20261225T200000Z
+DTEND:20261226T050000Z
 SUMMARY:Downtown Sacramento Ice Rink
 LOCATION:Downtown Sacramento Ice Rink (Ali Youssefi Square)\, 701 K St\, S
  acramento\, CA 95814
-DESCRIPTION:Outdoor skating downtown\, 10 a.m. to 10 p.m.\; $15 with skate
-  rental\, $8 for kids 6 and under. During Donation Week\, bring blankets\,
-  socks\, casual shoes or unopened hygiene items for First Step Communities
-  and get $5 off. $15 (skates included). Details: https://weekendscout.app/
- e/sacramento/downtown-sacramento-ice-rink/
+DESCRIPTION:Outdoor skating next to Golden 1 Center\, open on Christmas Da
+ y from noon to 9 p.m. and 10 a.m. to 10 p.m. the rest of the weekend. Chec
+ k the rink's rain line in bad weather. $15 adults\, $8 kids. Details: http
+ s://weekendscout.app/e/sacramento/downtown-sacramento-ice-rink/
 URL:https://weekendscout.app/e/sacramento/downtown-sacramento-ice-rink/
 END:VEVENT
 BEGIN:VEVENT
 UID:sacramento-downtown-sacramento-ice-rink-sat-0@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261219T180000Z
-DTEND:20261220T060000Z
+DTSTAMP:20261221T090437Z
+DTSTART:20261226T180000Z
+DTEND:20261227T060000Z
 SUMMARY:Downtown Sacramento Ice Rink
 LOCATION:Downtown Sacramento Ice Rink (Ali Youssefi Square)\, 701 K St\, S
  acramento\, CA 95814
-DESCRIPTION:Outdoor skating downtown\, 10 a.m. to 10 p.m.\; $15 with skate
-  rental\, $8 for kids 6 and under. During Donation Week\, bring blankets\,
-  socks\, casual shoes or unopened hygiene items for First Step Communities
-  and get $5 off. $15 (skates included). Details: https://weekendscout.app/
- e/sacramento/downtown-sacramento-ice-rink/
+DESCRIPTION:Outdoor skating next to Golden 1 Center\, open on Christmas Da
+ y from noon to 9 p.m. and 10 a.m. to 10 p.m. the rest of the weekend. Chec
+ k the rink's rain line in bad weather. $15 adults\, $8 kids. Details: http
+ s://weekendscout.app/e/sacramento/downtown-sacramento-ice-rink/
 URL:https://weekendscout.app/e/sacramento/downtown-sacramento-ice-rink/
 END:VEVENT
 BEGIN:VEVENT
 UID:sacramento-downtown-sacramento-ice-rink-sun-0@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261220T180000Z
-DTEND:20261221T060000Z
+DTSTAMP:20261221T090437Z
+DTSTART:20261227T180000Z
+DTEND:20261228T060000Z
 SUMMARY:Downtown Sacramento Ice Rink
 LOCATION:Downtown Sacramento Ice Rink (Ali Youssefi Square)\, 701 K St\, S
  acramento\, CA 95814
-DESCRIPTION:Outdoor skating downtown\, 10 a.m. to 10 p.m.\; $15 with skate
-  rental\, $8 for kids 6 and under. During Donation Week\, bring blankets\,
-  socks\, casual shoes or unopened hygiene items for First Step Communities
-  and get $5 off. $15 (skates included). Details: https://weekendscout.app/
- e/sacramento/downtown-sacramento-ice-rink/
+DESCRIPTION:Outdoor skating next to Golden 1 Center\, open on Christmas Da
+ y from noon to 9 p.m. and 10 a.m. to 10 p.m. the rest of the weekend. Chec
+ k the rink's rain line in bad weather. $15 adults\, $8 kids. Details: http
+ s://weekendscout.app/e/sacramento/downtown-sacramento-ice-rink/
 URL:https://weekendscout.app/e/sacramento/downtown-sacramento-ice-rink/
 END:VEVENT
 BEGIN:VEVENT
-UID:sacramento-christmas-with-cece-winans-fri-0@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261219T030000Z
-DTEND:20261219T050000Z
-SUMMARY:Christmas with CeCe Winans
-LOCATION:Sacramento Memorial Auditorium\, 1515 J St\, Sacramento\, CA 9581
- 4
-DESCRIPTION:Gospel star CeCe Winans brings her holiday tour to the histori
- c Memorial Auditorium\, featuring Angie Winans and Debbie Winans. Tickets.
-  Details: https://weekendscout.app/e/sacramento/christmas-with-cece-winans
- /
-URL:https://weekendscout.app/e/sacramento/christmas-with-cece-winans/
+UID:sacramento-crocker-between-earth-and-sky-sat-0@weekendscout.app
+DTSTAMP:20261221T090437Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
+SUMMARY:Between Earth and Sky: Contemporary Maya Paintings from Guatemala
+LOCATION:Crocker Art Museum\, 216 O St\, Sacramento\, CA 95814
+DESCRIPTION:An exhibition of contemporary paintings by Maya artists from G
+ uatemala\, on view through May 9\, 2027. Admission is $8 for ages 6–17 a
+ nd free for 5 and under\; check the museum's site for holiday hours. $15 a
+ dults. Details: https://weekendscout.app/e/sacramento/crocker-between-eart
+ h-and-sky/
+URL:https://weekendscout.app/e/sacramento/crocker-between-earth-and-sky/
 END:VEVENT
 BEGIN:VEVENT
-UID:sacramento-candlelight-christmas-carols-guild-theater-sat-0@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261220T010000Z
-DTEND:20261220T030000Z
-SUMMARY:Candlelight: Christmas Carols on Strings
-LOCATION:The Guild Theater\, 2828 35th St\, Sacramento\, CA 95817
-DESCRIPTION:A one-hour string performance of holiday carols in a candlelit
-  Oak Park theater. Ages 8 and up\; doors open 30 minutes early and late en
- try isn't allowed. From $58.86. Details: https://weekendscout.app/e/sacram
- ento/candlelight-christmas-carols-guild-theater/
-URL:https://weekendscout.app/e/sacramento/candlelight-christmas-carols-guild-theater/
-END:VEVENT
-BEGIN:VEVENT
-UID:sacramento-candlelight-christmas-carols-guild-theater-sat-1@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261220T030000Z
-DTEND:20261220T050000Z
-SUMMARY:Candlelight: Christmas Carols on Strings
-LOCATION:The Guild Theater\, 2828 35th St\, Sacramento\, CA 95817
-DESCRIPTION:A one-hour string performance of holiday carols in a candlelit
-  Oak Park theater. Ages 8 and up\; doors open 30 minutes early and late en
- try isn't allowed. From $58.86. Details: https://weekendscout.app/e/sacram
- ento/candlelight-christmas-carols-guild-theater/
-URL:https://weekendscout.app/e/sacramento/candlelight-christmas-carols-guild-theater/
-END:VEVENT
-BEGIN:VEVENT
-UID:sacramento-justin-rivera-laughs-unlimited-fri-0@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261219T053000Z
-DTEND:20261219T073000Z
-SUMMARY:Justin Rivera
-LOCATION:Laughs Unlimited Comedy Club & Lounge\, 1207 Front St\, Sacrament
- o\, CA 95814
-DESCRIPTION:Comedian and magician Justin Rivera\, seen on America's Got Ta
- lent\, mixes stand-up and audience-participation magic at Old Sacramento's
-  comedy club. Tickets (2-item minimum). Details: https://weekendscout.app/
- e/sacramento/justin-rivera-laughs-unlimited/
-URL:https://weekendscout.app/e/sacramento/justin-rivera-laughs-unlimited/
-END:VEVENT
-BEGIN:VEVENT
-UID:sacramento-justin-rivera-laughs-unlimited-sat-0@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261220T030000Z
-DTEND:20261220T050000Z
-SUMMARY:Justin Rivera
-LOCATION:Laughs Unlimited Comedy Club & Lounge\, 1207 Front St\, Sacrament
- o\, CA 95814
-DESCRIPTION:Comedian and magician Justin Rivera\, seen on America's Got Ta
- lent\, mixes stand-up and audience-participation magic at Old Sacramento's
-  comedy club. Tickets (2-item minimum). Details: https://weekendscout.app/
- e/sacramento/justin-rivera-laughs-unlimited/
-URL:https://weekendscout.app/e/sacramento/justin-rivera-laughs-unlimited/
-END:VEVENT
-BEGIN:VEVENT
-UID:sacramento-justin-rivera-laughs-unlimited-sat-1@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261220T053000Z
-DTEND:20261220T073000Z
-SUMMARY:Justin Rivera
-LOCATION:Laughs Unlimited Comedy Club & Lounge\, 1207 Front St\, Sacrament
- o\, CA 95814
-DESCRIPTION:Comedian and magician Justin Rivera\, seen on America's Got Ta
- lent\, mixes stand-up and audience-participation magic at Old Sacramento's
-  comedy club. Tickets (2-item minimum). Details: https://weekendscout.app/
- e/sacramento/justin-rivera-laughs-unlimited/
-URL:https://weekendscout.app/e/sacramento/justin-rivera-laughs-unlimited/
-END:VEVENT
-BEGIN:VEVENT
-UID:sacramento-justin-rivera-all-ages-comedy-magic-fri-0@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261219T030000Z
-DTEND:20261219T050000Z
-SUMMARY:ALL AGES Comedy & Magic with Justin Rivera
-LOCATION:Laughs Unlimited Comedy Club & Lounge\, 1207 Front St\, Sacrament
- o\, CA 95814
-DESCRIPTION:An all-ages comedy and magic show from the "Comedian's Magicia
- n\," built around audience participation. Check in 30 minutes before showt
- ime. Tickets (2-item minimum). Details: https://weekendscout.app/e/sacrame
- nto/justin-rivera-all-ages-comedy-magic/
-URL:https://weekendscout.app/e/sacramento/justin-rivera-all-ages-comedy-magic/
-END:VEVENT
-BEGIN:VEVENT
-UID:sacramento-justin-rivera-all-ages-comedy-magic-sat-0@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261219T220000Z
-DTEND:20261220T000000Z
-SUMMARY:ALL AGES Comedy & Magic with Justin Rivera
-LOCATION:Laughs Unlimited Comedy Club & Lounge\, 1207 Front St\, Sacrament
- o\, CA 95814
-DESCRIPTION:An all-ages comedy and magic show from the "Comedian's Magicia
- n\," built around audience participation. Check in 30 minutes before showt
- ime. Tickets (2-item minimum). Details: https://weekendscout.app/e/sacrame
- nto/justin-rivera-all-ages-comedy-magic/
-URL:https://weekendscout.app/e/sacramento/justin-rivera-all-ages-comedy-magic/
-END:VEVENT
-BEGIN:VEVENT
-UID:sacramento-justin-rivera-all-ages-comedy-magic-sat-1@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261220T000000Z
-DTEND:20261220T020000Z
-SUMMARY:ALL AGES Comedy & Magic with Justin Rivera
-LOCATION:Laughs Unlimited Comedy Club & Lounge\, 1207 Front St\, Sacrament
- o\, CA 95814
-DESCRIPTION:An all-ages comedy and magic show from the "Comedian's Magicia
- n\," built around audience participation. Check in 30 minutes before showt
- ime. Tickets (2-item minimum). Details: https://weekendscout.app/e/sacrame
- nto/justin-rivera-all-ages-comedy-magic/
-URL:https://weekendscout.app/e/sacramento/justin-rivera-all-ages-comedy-magic/
-END:VEVENT
-BEGIN:VEVENT
-UID:sacramento-justin-rivera-all-ages-comedy-magic-sun-0@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261220T210000Z
-DTEND:20261220T230000Z
-SUMMARY:ALL AGES Comedy & Magic with Justin Rivera
-LOCATION:Laughs Unlimited Comedy Club & Lounge\, 1207 Front St\, Sacrament
- o\, CA 95814
-DESCRIPTION:An all-ages comedy and magic show from the "Comedian's Magicia
- n\," built around audience participation. Check in 30 minutes before showt
- ime. Tickets (2-item minimum). Details: https://weekendscout.app/e/sacrame
- nto/justin-rivera-all-ages-comedy-magic/
-URL:https://weekendscout.app/e/sacramento/justin-rivera-all-ages-comedy-magic/
-END:VEVENT
-BEGIN:VEVENT
-UID:sacramento-justin-rivera-all-ages-comedy-magic-sun-1@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261220T230000Z
-DTEND:20261221T010000Z
-SUMMARY:ALL AGES Comedy & Magic with Justin Rivera
-LOCATION:Laughs Unlimited Comedy Club & Lounge\, 1207 Front St\, Sacrament
- o\, CA 95814
-DESCRIPTION:An all-ages comedy and magic show from the "Comedian's Magicia
- n\," built around audience participation. Check in 30 minutes before showt
- ime. Tickets (2-item minimum). Details: https://weekendscout.app/e/sacrame
- nto/justin-rivera-all-ages-comedy-magic/
-URL:https://weekendscout.app/e/sacramento/justin-rivera-all-ages-comedy-magic/
+UID:sacramento-crocker-between-earth-and-sky-sun-0@weekendscout.app
+DTSTAMP:20261221T090437Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:Between Earth and Sky: Contemporary Maya Paintings from Guatemala
+LOCATION:Crocker Art Museum\, 216 O St\, Sacramento\, CA 95814
+DESCRIPTION:An exhibition of contemporary paintings by Maya artists from G
+ uatemala\, on view through May 9\, 2027. Admission is $8 for ages 6–17 a
+ nd free for 5 and under\; check the museum's site for holiday hours. $15 a
+ dults. Details: https://weekendscout.app/e/sacramento/crocker-between-eart
+ h-and-sky/
+URL:https://weekendscout.app/e/sacramento/crocker-between-earth-and-sky/
 END:VEVENT
 BEGIN:VEVENT
 UID:sacramento-sacramento-central-farmers-market-sun-0@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261220T160000Z
-DTEND:20261220T200000Z
+DTSTAMP:20261221T090437Z
+DTSTART:20261227T160000Z
+DTEND:20261227T200000Z
 SUMMARY:Sacramento Central Farmers Market
 LOCATION:Sacramento Central Farmers Market (under Hwy 50)\, 750 W St\, Sac
  ramento\, CA 95818

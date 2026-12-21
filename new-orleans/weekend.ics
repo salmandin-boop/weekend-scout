@@ -8,285 +8,74 @@ X-WR-CALDESC:Hand-checked weekend picks in New Orleans, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:new-orleans-celebration-in-the-oaks-fri-0@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261218T230000Z
-DTEND:20261219T040000Z
-SUMMARY:Celebration in the Oaks
-LOCATION:New Orleans City Park\, 7 Victory Ave\, New Orleans\, LA 70124
-DESCRIPTION:City Park's holiday light show\, with a walking tour through t
- he old oaks and a separate drive-through route. Children 2 and under walk 
- in free\; last entry is 30 minutes before closing. Walking tour $35\; cars
-  $40. Details: https://weekendscout.app/e/new-orleans/celebration-in-the-o
- aks/
-URL:https://weekendscout.app/e/new-orleans/celebration-in-the-oaks/
+UID:new-orleans-saints-vs-cardinals-2026-12-27-sun-0@weekendscout.app
+DTSTAMP:20261221T090437Z
+DTSTART:20261227T180000Z
+DTEND:20261227T200000Z
+SUMMARY:New Orleans Saints vs. Arizona Cardinals
+LOCATION:Caesars Superdome\, 1500 Sugar Bowl Dr\, New Orleans\, LA 70112
+DESCRIPTION:The Saints host the Arizona Cardinals at noon in Week 16. Chec
+ k ticket prices. Details: https://weekendscout.app/e/new-orleans/saints-vs
+ -cardinals-2026-12-27/
+URL:https://weekendscout.app/e/new-orleans/saints-vs-cardinals-2026-12-27/
+END:VEVENT
+BEGIN:VEVENT
+UID:new-orleans-rebirth-brass-band-tipitinas-2026-12-27-sun-0@weekendscout.app
+DTSTAMP:20261221T090437Z
+DTSTART:20261228T023000Z
+DTEND:20261228T043000Z
+SUMMARY:Rebirth Brass Band
+LOCATION:Tipitina's\, 501 Napoleon Ave\, New Orleans\, LA 70115
+DESCRIPTION:One of the city's best-known brass bands plays the Uptown club
+  on Sunday night. Doors open at 7:30 p.m. Tickets. Details: https://weeken
+ dscout.app/e/new-orleans/rebirth-brass-band-tipitinas-2026-12-27/
+URL:https://weekendscout.app/e/new-orleans/rebirth-brass-band-tipitinas-2026-12-27/
+END:VEVENT
+BEGIN:VEVENT
+UID:new-orleans-gimme-gimme-disco-tipitinas-sat-0@weekendscout.app
+DTSTAMP:20261221T090437Z
+DTSTART:20261227T030000Z
+DTEND:20261227T050000Z
+SUMMARY:Gimme Gimme Disco
+LOCATION:Tipitina's\, 501 Napoleon Ave\, New Orleans\, LA 70115
+DESCRIPTION:A disco dance party inspired by ABBA takes over Tipitina's on 
+ Saturday night. Doors open at 8 p.m. Tickets. Details: https://weekendscou
+ t.app/e/new-orleans/gimme-gimme-disco-tipitinas/
+URL:https://weekendscout.app/e/new-orleans/gimme-gimme-disco-tipitinas/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-celebration-in-the-oaks-sat-0@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261219T230000Z
-DTEND:20261220T040000Z
+DTSTAMP:20261221T090437Z
+DTSTART:20261226T230000Z
+DTEND:20261227T040000Z
 SUMMARY:Celebration in the Oaks
 LOCATION:New Orleans City Park\, 7 Victory Ave\, New Orleans\, LA 70124
 DESCRIPTION:City Park's holiday light show\, with a walking tour through t
- he old oaks and a separate drive-through route. Children 2 and under walk 
- in free\; last entry is 30 minutes before closing. Walking tour $35\; cars
-  $40. Details: https://weekendscout.app/e/new-orleans/celebration-in-the-o
- aks/
+ he old oaks and a separate drive-through route\, on through Jan. 1. Childr
+ en 2 and under walk in free\; last entry is 30 minutes before closing. Wal
+ king tour $35\; cars $40. Details: https://weekendscout.app/e/new-orleans/
+ celebration-in-the-oaks/
 URL:https://weekendscout.app/e/new-orleans/celebration-in-the-oaks/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-celebration-in-the-oaks-sun-0@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261220T230000Z
-DTEND:20261221T030000Z
+DTSTAMP:20261221T090437Z
+DTSTART:20261227T230000Z
+DTEND:20261228T030000Z
 SUMMARY:Celebration in the Oaks
 LOCATION:New Orleans City Park\, 7 Victory Ave\, New Orleans\, LA 70124
 DESCRIPTION:City Park's holiday light show\, with a walking tour through t
- he old oaks and a separate drive-through route. Children 2 and under walk 
- in free\; last entry is 30 minutes before closing. Walking tour $35\; cars
-  $40. Details: https://weekendscout.app/e/new-orleans/celebration-in-the-o
- aks/
+ he old oaks and a separate drive-through route\, on through Jan. 1. Childr
+ en 2 and under walk in free\; last entry is 30 minutes before closing. Wal
+ king tour $35\; cars $40. Details: https://weekendscout.app/e/new-orleans/
+ celebration-in-the-oaks/
 URL:https://weekendscout.app/e/new-orleans/celebration-in-the-oaks/
 END:VEVENT
 BEGIN:VEVENT
-UID:new-orleans-preservation-hall-concerts-fri-0@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261218T230000Z
-DTEND:20261219T010000Z
-SUMMARY:Preservation Hall Concerts
-LOCATION:Preservation Hall\, 726 St Peter St\, New Orleans\, LA 70116
-DESCRIPTION:Short traditional jazz sets in the intimate French Quarter hal
- l: the All-Stars with Mark Braud on Friday and Shannon Powell on Saturday\
- , and the Legacy Band with Gregg Stafford on Sunday. Tickets. Details: htt
- ps://weekendscout.app/e/new-orleans/preservation-hall-concerts/
-URL:https://weekendscout.app/e/new-orleans/preservation-hall-concerts/
-END:VEVENT
-BEGIN:VEVENT
-UID:new-orleans-preservation-hall-concerts-fri-1@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261219T001500Z
-DTEND:20261219T021500Z
-SUMMARY:Preservation Hall Concerts
-LOCATION:Preservation Hall\, 726 St Peter St\, New Orleans\, LA 70116
-DESCRIPTION:Short traditional jazz sets in the intimate French Quarter hal
- l: the All-Stars with Mark Braud on Friday and Shannon Powell on Saturday\
- , and the Legacy Band with Gregg Stafford on Sunday. Tickets. Details: htt
- ps://weekendscout.app/e/new-orleans/preservation-hall-concerts/
-URL:https://weekendscout.app/e/new-orleans/preservation-hall-concerts/
-END:VEVENT
-BEGIN:VEVENT
-UID:new-orleans-preservation-hall-concerts-fri-2@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261219T013000Z
-DTEND:20261219T033000Z
-SUMMARY:Preservation Hall Concerts
-LOCATION:Preservation Hall\, 726 St Peter St\, New Orleans\, LA 70116
-DESCRIPTION:Short traditional jazz sets in the intimate French Quarter hal
- l: the All-Stars with Mark Braud on Friday and Shannon Powell on Saturday\
- , and the Legacy Band with Gregg Stafford on Sunday. Tickets. Details: htt
- ps://weekendscout.app/e/new-orleans/preservation-hall-concerts/
-URL:https://weekendscout.app/e/new-orleans/preservation-hall-concerts/
-END:VEVENT
-BEGIN:VEVENT
-UID:new-orleans-preservation-hall-concerts-fri-3@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261219T024500Z
-DTEND:20261219T044500Z
-SUMMARY:Preservation Hall Concerts
-LOCATION:Preservation Hall\, 726 St Peter St\, New Orleans\, LA 70116
-DESCRIPTION:Short traditional jazz sets in the intimate French Quarter hal
- l: the All-Stars with Mark Braud on Friday and Shannon Powell on Saturday\
- , and the Legacy Band with Gregg Stafford on Sunday. Tickets. Details: htt
- ps://weekendscout.app/e/new-orleans/preservation-hall-concerts/
-URL:https://weekendscout.app/e/new-orleans/preservation-hall-concerts/
-END:VEVENT
-BEGIN:VEVENT
-UID:new-orleans-preservation-hall-concerts-sat-0@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261219T230000Z
-DTEND:20261220T010000Z
-SUMMARY:Preservation Hall Concerts
-LOCATION:Preservation Hall\, 726 St Peter St\, New Orleans\, LA 70116
-DESCRIPTION:Short traditional jazz sets in the intimate French Quarter hal
- l: the All-Stars with Mark Braud on Friday and Shannon Powell on Saturday\
- , and the Legacy Band with Gregg Stafford on Sunday. Tickets. Details: htt
- ps://weekendscout.app/e/new-orleans/preservation-hall-concerts/
-URL:https://weekendscout.app/e/new-orleans/preservation-hall-concerts/
-END:VEVENT
-BEGIN:VEVENT
-UID:new-orleans-preservation-hall-concerts-sat-1@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261220T001500Z
-DTEND:20261220T021500Z
-SUMMARY:Preservation Hall Concerts
-LOCATION:Preservation Hall\, 726 St Peter St\, New Orleans\, LA 70116
-DESCRIPTION:Short traditional jazz sets in the intimate French Quarter hal
- l: the All-Stars with Mark Braud on Friday and Shannon Powell on Saturday\
- , and the Legacy Band with Gregg Stafford on Sunday. Tickets. Details: htt
- ps://weekendscout.app/e/new-orleans/preservation-hall-concerts/
-URL:https://weekendscout.app/e/new-orleans/preservation-hall-concerts/
-END:VEVENT
-BEGIN:VEVENT
-UID:new-orleans-preservation-hall-concerts-sat-2@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261220T013000Z
-DTEND:20261220T033000Z
-SUMMARY:Preservation Hall Concerts
-LOCATION:Preservation Hall\, 726 St Peter St\, New Orleans\, LA 70116
-DESCRIPTION:Short traditional jazz sets in the intimate French Quarter hal
- l: the All-Stars with Mark Braud on Friday and Shannon Powell on Saturday\
- , and the Legacy Band with Gregg Stafford on Sunday. Tickets. Details: htt
- ps://weekendscout.app/e/new-orleans/preservation-hall-concerts/
-URL:https://weekendscout.app/e/new-orleans/preservation-hall-concerts/
-END:VEVENT
-BEGIN:VEVENT
-UID:new-orleans-preservation-hall-concerts-sat-3@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261220T024500Z
-DTEND:20261220T044500Z
-SUMMARY:Preservation Hall Concerts
-LOCATION:Preservation Hall\, 726 St Peter St\, New Orleans\, LA 70116
-DESCRIPTION:Short traditional jazz sets in the intimate French Quarter hal
- l: the All-Stars with Mark Braud on Friday and Shannon Powell on Saturday\
- , and the Legacy Band with Gregg Stafford on Sunday. Tickets. Details: htt
- ps://weekendscout.app/e/new-orleans/preservation-hall-concerts/
-URL:https://weekendscout.app/e/new-orleans/preservation-hall-concerts/
-END:VEVENT
-BEGIN:VEVENT
-UID:new-orleans-preservation-hall-concerts-sun-0@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261220T230000Z
-DTEND:20261221T010000Z
-SUMMARY:Preservation Hall Concerts
-LOCATION:Preservation Hall\, 726 St Peter St\, New Orleans\, LA 70116
-DESCRIPTION:Short traditional jazz sets in the intimate French Quarter hal
- l: the All-Stars with Mark Braud on Friday and Shannon Powell on Saturday\
- , and the Legacy Band with Gregg Stafford on Sunday. Tickets. Details: htt
- ps://weekendscout.app/e/new-orleans/preservation-hall-concerts/
-URL:https://weekendscout.app/e/new-orleans/preservation-hall-concerts/
-END:VEVENT
-BEGIN:VEVENT
-UID:new-orleans-preservation-hall-concerts-sun-1@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261221T001500Z
-DTEND:20261221T021500Z
-SUMMARY:Preservation Hall Concerts
-LOCATION:Preservation Hall\, 726 St Peter St\, New Orleans\, LA 70116
-DESCRIPTION:Short traditional jazz sets in the intimate French Quarter hal
- l: the All-Stars with Mark Braud on Friday and Shannon Powell on Saturday\
- , and the Legacy Band with Gregg Stafford on Sunday. Tickets. Details: htt
- ps://weekendscout.app/e/new-orleans/preservation-hall-concerts/
-URL:https://weekendscout.app/e/new-orleans/preservation-hall-concerts/
-END:VEVENT
-BEGIN:VEVENT
-UID:new-orleans-preservation-hall-concerts-sun-2@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261221T013000Z
-DTEND:20261221T033000Z
-SUMMARY:Preservation Hall Concerts
-LOCATION:Preservation Hall\, 726 St Peter St\, New Orleans\, LA 70116
-DESCRIPTION:Short traditional jazz sets in the intimate French Quarter hal
- l: the All-Stars with Mark Braud on Friday and Shannon Powell on Saturday\
- , and the Legacy Band with Gregg Stafford on Sunday. Tickets. Details: htt
- ps://weekendscout.app/e/new-orleans/preservation-hall-concerts/
-URL:https://weekendscout.app/e/new-orleans/preservation-hall-concerts/
-END:VEVENT
-BEGIN:VEVENT
-UID:new-orleans-preservation-hall-concerts-sun-3@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261221T024500Z
-DTEND:20261221T044500Z
-SUMMARY:Preservation Hall Concerts
-LOCATION:Preservation Hall\, 726 St Peter St\, New Orleans\, LA 70116
-DESCRIPTION:Short traditional jazz sets in the intimate French Quarter hal
- l: the All-Stars with Mark Braud on Friday and Shannon Powell on Saturday\
- , and the Legacy Band with Gregg Stafford on Sunday. Tickets. Details: htt
- ps://weekendscout.app/e/new-orleans/preservation-hall-concerts/
-URL:https://weekendscout.app/e/new-orleans/preservation-hall-concerts/
-END:VEVENT
-BEGIN:VEVENT
-UID:new-orleans-preservation-hall-creole-christmas-sat-0@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261219T203000Z
-DTEND:20261219T223000Z
-SUMMARY:Creole Christmas: Leroy Jones and The Preservation Jazz Masters
-LOCATION:Preservation Hall\, 726 St Peter St\, New Orleans\, LA 70116
-DESCRIPTION:Trumpeter Leroy Jones leads holiday-season afternoon sets at P
- reservation Hall\, with two shows on Saturday. Tickets. Details: https://w
- eekendscout.app/e/new-orleans/preservation-hall-creole-christmas/
-URL:https://weekendscout.app/e/new-orleans/preservation-hall-creole-christmas/
-END:VEVENT
-BEGIN:VEVENT
-UID:new-orleans-preservation-hall-creole-christmas-sat-1@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261219T214500Z
-DTEND:20261219T234500Z
-SUMMARY:Creole Christmas: Leroy Jones and The Preservation Jazz Masters
-LOCATION:Preservation Hall\, 726 St Peter St\, New Orleans\, LA 70116
-DESCRIPTION:Trumpeter Leroy Jones leads holiday-season afternoon sets at P
- reservation Hall\, with two shows on Saturday. Tickets. Details: https://w
- eekendscout.app/e/new-orleans/preservation-hall-creole-christmas/
-URL:https://weekendscout.app/e/new-orleans/preservation-hall-creole-christmas/
-END:VEVENT
-BEGIN:VEVENT
-UID:new-orleans-grinch-musical-saenger-fri-0@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-TRANSP:TRANSPARENT
-SUMMARY:Dr. Seuss' How The Grinch Stole Christmas! The Musical
-LOCATION:Saenger Theatre\, 1111 Canal St\, New Orleans\, LA 70112
-DESCRIPTION:The touring stage version of the Dr. Seuss holiday story plays
-  the Saenger all weekend\, narrated by Max the dog. Saturday has 3 p.m. an
- d 7:30 p.m. shows and Sunday a 1 p.m. matinee. Tickets. Details: https://w
- eekendscout.app/e/new-orleans/grinch-musical-saenger/
-URL:https://weekendscout.app/e/new-orleans/grinch-musical-saenger/
-END:VEVENT
-BEGIN:VEVENT
-UID:new-orleans-grinch-musical-saenger-sat-0@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261219T210000Z
-DTEND:20261219T230000Z
-SUMMARY:Dr. Seuss' How The Grinch Stole Christmas! The Musical
-LOCATION:Saenger Theatre\, 1111 Canal St\, New Orleans\, LA 70112
-DESCRIPTION:The touring stage version of the Dr. Seuss holiday story plays
-  the Saenger all weekend\, narrated by Max the dog. Saturday has 3 p.m. an
- d 7:30 p.m. shows and Sunday a 1 p.m. matinee. Tickets. Details: https://w
- eekendscout.app/e/new-orleans/grinch-musical-saenger/
-URL:https://weekendscout.app/e/new-orleans/grinch-musical-saenger/
-END:VEVENT
-BEGIN:VEVENT
-UID:new-orleans-grinch-musical-saenger-sat-1@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261220T013000Z
-DTEND:20261220T033000Z
-SUMMARY:Dr. Seuss' How The Grinch Stole Christmas! The Musical
-LOCATION:Saenger Theatre\, 1111 Canal St\, New Orleans\, LA 70112
-DESCRIPTION:The touring stage version of the Dr. Seuss holiday story plays
-  the Saenger all weekend\, narrated by Max the dog. Saturday has 3 p.m. an
- d 7:30 p.m. shows and Sunday a 1 p.m. matinee. Tickets. Details: https://w
- eekendscout.app/e/new-orleans/grinch-musical-saenger/
-URL:https://weekendscout.app/e/new-orleans/grinch-musical-saenger/
-END:VEVENT
-BEGIN:VEVENT
-UID:new-orleans-grinch-musical-saenger-sun-0@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261220T190000Z
-DTEND:20261220T210000Z
-SUMMARY:Dr. Seuss' How The Grinch Stole Christmas! The Musical
-LOCATION:Saenger Theatre\, 1111 Canal St\, New Orleans\, LA 70112
-DESCRIPTION:The touring stage version of the Dr. Seuss holiday story plays
-  the Saenger all weekend\, narrated by Max the dog. Saturday has 3 p.m. an
- d 7:30 p.m. shows and Sunday a 1 p.m. matinee. Tickets. Details: https://w
- eekendscout.app/e/new-orleans/grinch-musical-saenger/
-URL:https://weekendscout.app/e/new-orleans/grinch-musical-saenger/
-END:VEVENT
-BEGIN:VEVENT
 UID:new-orleans-second-line-in-the-sky-fri-0@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
+DTSTAMP:20261221T090437Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
 TRANSP:TRANSPARENT
 SUMMARY:Second Line in the Sky
 LOCATION:Bourbon Street\, Bourbon St\, New Orleans\, LA
@@ -298,9 +87,9 @@ URL:https://weekendscout.app/e/new-orleans/second-line-in-the-sky/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-second-line-in-the-sky-sat-0@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
+DTSTAMP:20261221T090437Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
 SUMMARY:Second Line in the Sky
 LOCATION:Bourbon Street\, Bourbon St\, New Orleans\, LA
@@ -312,9 +101,9 @@ URL:https://weekendscout.app/e/new-orleans/second-line-in-the-sky/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-second-line-in-the-sky-sun-0@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
+DTSTAMP:20261221T090437Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
 SUMMARY:Second Line in the Sky
 LOCATION:Bourbon Street\, Bourbon St\, New Orleans\, LA
@@ -325,74 +114,31 @@ DESCRIPTION:A holiday light display inspired by second line traditions\, s
 URL:https://weekendscout.app/e/new-orleans/second-line-in-the-sky/
 END:VEVENT
 BEGIN:VEVENT
-UID:new-orleans-caroling-in-jackson-square-sun-0@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-TRANSP:TRANSPARENT
-SUMMARY:Caroling in Jackson Square
-LOCATION:Jackson Square\, Jackson Square\, New Orleans\, LA 70116
-DESCRIPTION:A long-running New Orleans tradition where thousands gather in
-  Jackson Square to sing Christmas carols by candlelight in front of St. Lo
- uis Cathedral. Free. Details: https://weekendscout.app/e/new-orleans/carol
- ing-in-jackson-square/
-URL:https://weekendscout.app/e/new-orleans/caroling-in-jackson-square/
-END:VEVENT
-BEGIN:VEVENT
-UID:new-orleans-st-louis-cathedral-christmas-concert-sun-0@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-TRANSP:TRANSPARENT
-SUMMARY:St. Louis Cathedral Annual Christmas Concert
-LOCATION:St. Louis Cathedral\, 615 Pere Antoine Alley\, New Orleans\, LA 7
- 0116
-DESCRIPTION:The French Quarter cathedral hosts its annual Christmas concer
- t on Sunday\, part of the Quarter's holiday season events. Check details. 
- Details: https://weekendscout.app/e/new-orleans/st-louis-cathedral-christm
- as-concert/
-URL:https://weekendscout.app/e/new-orleans/st-louis-cathedral-christmas-concert/
-END:VEVENT
-BEGIN:VEVENT
-UID:new-orleans-reveillon-dinners-fri-0@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-TRANSP:TRANSPARENT
-SUMMARY:Réveillon Dinners
-LOCATION:Restaurants citywide\, Citywide\, New Orleans\, LA
-DESCRIPTION:Throughout December\, restaurants around the city serve Révei
- llon menus\, a New Orleans holiday tradition of multi-course Creole feasts
- . Book ahead with the restaurant. Check prices. Details: https://weekendsc
- out.app/e/new-orleans/reveillon-dinners/
-URL:https://weekendscout.app/e/new-orleans/reveillon-dinners/
-END:VEVENT
-BEGIN:VEVENT
 UID:new-orleans-reveillon-dinners-sat-0@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
+DTSTAMP:20261221T090437Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
 SUMMARY:Réveillon Dinners
 LOCATION:Restaurants citywide\, Citywide\, New Orleans\, LA
 DESCRIPTION:Throughout December\, restaurants around the city serve Révei
  llon menus\, a New Orleans holiday tradition of multi-course Creole feasts
- . Book ahead with the restaurant. Check prices. Details: https://weekendsc
- out.app/e/new-orleans/reveillon-dinners/
+ . Book ahead and ask which nights the restaurant is open. Check prices. De
+ tails: https://weekendscout.app/e/new-orleans/reveillon-dinners/
 URL:https://weekendscout.app/e/new-orleans/reveillon-dinners/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-reveillon-dinners-sun-0@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
+DTSTAMP:20261221T090437Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
 SUMMARY:Réveillon Dinners
 LOCATION:Restaurants citywide\, Citywide\, New Orleans\, LA
 DESCRIPTION:Throughout December\, restaurants around the city serve Révei
  llon menus\, a New Orleans holiday tradition of multi-course Creole feasts
- . Book ahead with the restaurant. Check prices. Details: https://weekendsc
- out.app/e/new-orleans/reveillon-dinners/
+ . Book ahead and ask which nights the restaurant is open. Check prices. De
+ tails: https://weekendscout.app/e/new-orleans/reveillon-dinners/
 URL:https://weekendscout.app/e/new-orleans/reveillon-dinners/
 END:VEVENT
 END:VCALENDAR

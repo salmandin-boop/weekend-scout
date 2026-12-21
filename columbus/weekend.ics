@@ -8,341 +8,157 @@ X-WR-CALDESC:Hand-checked weekend picks in Columbus, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:columbus-balletmet-nutcracker-2026-fri-0@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261219T003000Z
-DTEND:20261219T023000Z
-SUMMARY:BalletMet: The Nutcracker
-LOCATION:Ohio Theatre\, 39 E State St\, Columbus\, OH 43215
-DESCRIPTION:BalletMet's holiday Nutcracker at the Ohio Theatre\, about 1 h
- our 50 minutes with an intermission. Friday is Ugly Sweater Night and the 
- Sunday noon show is Columbus Zoo Day\; the run continues through Dec. 27. 
- Tickets. Details: https://weekendscout.app/e/columbus/balletmet-nutcracker
- -2026/
-URL:https://weekendscout.app/e/columbus/balletmet-nutcracker-2026/
-END:VEVENT
-BEGIN:VEVENT
 UID:columbus-balletmet-nutcracker-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261219T190000Z
-DTEND:20261219T210000Z
+DTSTAMP:20261221T090437Z
+DTSTART:20261226T190000Z
+DTEND:20261226T210000Z
 SUMMARY:BalletMet: The Nutcracker
 LOCATION:Ohio Theatre\, 39 E State St\, Columbus\, OH 43215
-DESCRIPTION:BalletMet's holiday Nutcracker at the Ohio Theatre\, about 1 h
- our 50 minutes with an intermission. Friday is Ugly Sweater Night and the 
- Sunday noon show is Columbus Zoo Day\; the run continues through Dec. 27. 
- Tickets. Details: https://weekendscout.app/e/columbus/balletmet-nutcracker
- -2026/
+DESCRIPTION:BalletMet's holiday Nutcracker closes at the Ohio Theatre with
+  two shows Saturday and a noon finale Sunday. It runs about 1 hour 50 minu
+ tes with an intermission. Tickets. Details: https://weekendscout.app/e/col
+ umbus/balletmet-nutcracker-2026/
 URL:https://weekendscout.app/e/columbus/balletmet-nutcracker-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:columbus-balletmet-nutcracker-2026-sat-1@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261220T003000Z
-DTEND:20261220T023000Z
+DTSTAMP:20261221T090437Z
+DTSTART:20261227T003000Z
+DTEND:20261227T023000Z
 SUMMARY:BalletMet: The Nutcracker
 LOCATION:Ohio Theatre\, 39 E State St\, Columbus\, OH 43215
-DESCRIPTION:BalletMet's holiday Nutcracker at the Ohio Theatre\, about 1 h
- our 50 minutes with an intermission. Friday is Ugly Sweater Night and the 
- Sunday noon show is Columbus Zoo Day\; the run continues through Dec. 27. 
- Tickets. Details: https://weekendscout.app/e/columbus/balletmet-nutcracker
- -2026/
+DESCRIPTION:BalletMet's holiday Nutcracker closes at the Ohio Theatre with
+  two shows Saturday and a noon finale Sunday. It runs about 1 hour 50 minu
+ tes with an intermission. Tickets. Details: https://weekendscout.app/e/col
+ umbus/balletmet-nutcracker-2026/
 URL:https://weekendscout.app/e/columbus/balletmet-nutcracker-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:columbus-balletmet-nutcracker-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261220T170000Z
-DTEND:20261220T190000Z
+DTSTAMP:20261221T090437Z
+DTSTART:20261227T170000Z
+DTEND:20261227T190000Z
 SUMMARY:BalletMet: The Nutcracker
 LOCATION:Ohio Theatre\, 39 E State St\, Columbus\, OH 43215
-DESCRIPTION:BalletMet's holiday Nutcracker at the Ohio Theatre\, about 1 h
- our 50 minutes with an intermission. Friday is Ugly Sweater Night and the 
- Sunday noon show is Columbus Zoo Day\; the run continues through Dec. 27. 
- Tickets. Details: https://weekendscout.app/e/columbus/balletmet-nutcracker
- -2026/
+DESCRIPTION:BalletMet's holiday Nutcracker closes at the Ohio Theatre with
+  two shows Saturday and a noon finale Sunday. It runs about 1 hour 50 minu
+ tes with an intermission. Tickets. Details: https://weekendscout.app/e/col
+ umbus/balletmet-nutcracker-2026/
 URL:https://weekendscout.app/e/columbus/balletmet-nutcracker-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:columbus-balletmet-nutcracker-2026-sun-1@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261220T223000Z
-DTEND:20261221T003000Z
-SUMMARY:BalletMet: The Nutcracker
-LOCATION:Ohio Theatre\, 39 E State St\, Columbus\, OH 43215
-DESCRIPTION:BalletMet's holiday Nutcracker at the Ohio Theatre\, about 1 h
- our 50 minutes with an intermission. Friday is Ugly Sweater Night and the 
- Sunday noon show is Columbus Zoo Day\; the run continues through Dec. 27. 
- Tickets. Details: https://weekendscout.app/e/columbus/balletmet-nutcracker
- -2026/
-URL:https://weekendscout.app/e/columbus/balletmet-nutcracker-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:columbus-hip-hop-nutcracker-2026-fri-0@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261219T003000Z
-DTEND:20261219T023000Z
-SUMMARY:The Hip Hop Nutcracker
-LOCATION:Palace Theatre\, 34 W Broad St\, Columbus\, OH 43215
-DESCRIPTION:A one-night hip-hop dance remix of the Nutcracker story\, bill
- ed by CAPA as a holiday show for the whole family. Tickets. Details: https
- ://weekendscout.app/e/columbus/hip-hop-nutcracker-2026/
-URL:https://weekendscout.app/e/columbus/hip-hop-nutcracker-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:columbus-wanderlights-wander-nights-fri-0@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261218T220000Z
-DTEND:20261219T030000Z
-SUMMARY:Wanderlights & Wander Nights
+UID:columbus-wanderlights-columbus-commons-fri-0@weekendscout.app
+DTSTAMP:20261221T090437Z
+DTSTART:20261225T220000Z
+DTEND:20261226T030000Z
+SUMMARY:Wanderlights
 LOCATION:Columbus Commons\, 160 S High St\, Columbus\, OH 43215
 DESCRIPTION:Free downtown light displays at Columbus Commons and Bicentenn
- ial Park\, lit 5–10 p.m. nightly through Feb. 14. Friday and Saturday 5
- –9 p.m.\, Wander Nights add free hot chocolate\, carousel rides\, live m
- usic\, food trucks\, fire pits\, Santa at the Lazarus Building\, free wrea
- th-making and a holiday market at 65 E. State St.\, and a free trolley. Fr
- ee. Details: https://weekendscout.app/e/columbus/wanderlights-wander-night
- s/
-URL:https://weekendscout.app/e/columbus/wanderlights-wander-nights/
+ ial Park\, lit 5 to 10 p.m. nightly through Feb. 14. Free. Details: https:
+ //weekendscout.app/e/columbus/wanderlights-columbus-commons/
+URL:https://weekendscout.app/e/columbus/wanderlights-columbus-commons/
 END:VEVENT
 BEGIN:VEVENT
-UID:columbus-wanderlights-wander-nights-sat-0@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261219T220000Z
-DTEND:20261220T030000Z
-SUMMARY:Wanderlights & Wander Nights
+UID:columbus-wanderlights-columbus-commons-sat-0@weekendscout.app
+DTSTAMP:20261221T090437Z
+DTSTART:20261226T220000Z
+DTEND:20261227T030000Z
+SUMMARY:Wanderlights
 LOCATION:Columbus Commons\, 160 S High St\, Columbus\, OH 43215
 DESCRIPTION:Free downtown light displays at Columbus Commons and Bicentenn
- ial Park\, lit 5–10 p.m. nightly through Feb. 14. Friday and Saturday 5
- –9 p.m.\, Wander Nights add free hot chocolate\, carousel rides\, live m
- usic\, food trucks\, fire pits\, Santa at the Lazarus Building\, free wrea
- th-making and a holiday market at 65 E. State St.\, and a free trolley. Fr
- ee. Details: https://weekendscout.app/e/columbus/wanderlights-wander-night
- s/
-URL:https://weekendscout.app/e/columbus/wanderlights-wander-nights/
+ ial Park\, lit 5 to 10 p.m. nightly through Feb. 14. Free. Details: https:
+ //weekendscout.app/e/columbus/wanderlights-columbus-commons/
+URL:https://weekendscout.app/e/columbus/wanderlights-columbus-commons/
 END:VEVENT
 BEGIN:VEVENT
-UID:columbus-wanderlights-wander-nights-sun-0@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261220T220000Z
-DTEND:20261221T030000Z
-SUMMARY:Wanderlights & Wander Nights
+UID:columbus-wanderlights-columbus-commons-sun-0@weekendscout.app
+DTSTAMP:20261221T090437Z
+DTSTART:20261227T220000Z
+DTEND:20261228T030000Z
+SUMMARY:Wanderlights
 LOCATION:Columbus Commons\, 160 S High St\, Columbus\, OH 43215
 DESCRIPTION:Free downtown light displays at Columbus Commons and Bicentenn
- ial Park\, lit 5–10 p.m. nightly through Feb. 14. Friday and Saturday 5
- –9 p.m.\, Wander Nights add free hot chocolate\, carousel rides\, live m
- usic\, food trucks\, fire pits\, Santa at the Lazarus Building\, free wrea
- th-making and a holiday market at 65 E. State St.\, and a free trolley. Fr
- ee. Details: https://weekendscout.app/e/columbus/wanderlights-wander-night
- s/
-URL:https://weekendscout.app/e/columbus/wanderlights-wander-nights/
-END:VEVENT
-BEGIN:VEVENT
-UID:columbus-columbus-zoo-wildlights-fri-0@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261218T220000Z
-DTEND:20261219T030000Z
-SUMMARY:Wildlights
-LOCATION:Columbus Zoo and Aquarium\, 4850 W Powell Rd\, Powell\, OH 43065
-DESCRIPTION:The zoo's holiday lights festival\, included with regular zoo 
- admission or membership\; the zoo itself is open noon–5 p.m. Wildlights 
- runs nightly through Jan. 3. Included with zoo admission. Details: https:/
- /weekendscout.app/e/columbus/columbus-zoo-wildlights/
-URL:https://weekendscout.app/e/columbus/columbus-zoo-wildlights/
+ ial Park\, lit 5 to 10 p.m. nightly through Feb. 14. Free. Details: https:
+ //weekendscout.app/e/columbus/wanderlights-columbus-commons/
+URL:https://weekendscout.app/e/columbus/wanderlights-columbus-commons/
 END:VEVENT
 BEGIN:VEVENT
 UID:columbus-columbus-zoo-wildlights-sat-0@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261219T220000Z
-DTEND:20261220T030000Z
+DTSTAMP:20261221T090437Z
+DTSTART:20261226T220000Z
+DTEND:20261227T030000Z
 SUMMARY:Wildlights
 LOCATION:Columbus Zoo and Aquarium\, 4850 W Powell Rd\, Powell\, OH 43065
 DESCRIPTION:The zoo's holiday lights festival\, included with regular zoo 
- admission or membership\; the zoo itself is open noon–5 p.m. Wildlights 
- runs nightly through Jan. 3. Included with zoo admission. Details: https:/
- /weekendscout.app/e/columbus/columbus-zoo-wildlights/
+ admission or membership\, runs through Jan. 3. Included with zoo admission
+ . Details: https://weekendscout.app/e/columbus/columbus-zoo-wildlights/
 URL:https://weekendscout.app/e/columbus/columbus-zoo-wildlights/
 END:VEVENT
 BEGIN:VEVENT
 UID:columbus-columbus-zoo-wildlights-sun-0@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261220T220000Z
-DTEND:20261221T020000Z
+DTSTAMP:20261221T090437Z
+DTSTART:20261227T220000Z
+DTEND:20261228T020000Z
 SUMMARY:Wildlights
 LOCATION:Columbus Zoo and Aquarium\, 4850 W Powell Rd\, Powell\, OH 43065
 DESCRIPTION:The zoo's holiday lights festival\, included with regular zoo 
- admission or membership\; the zoo itself is open noon–5 p.m. Wildlights 
- runs nightly through Jan. 3. Included with zoo admission. Details: https:/
- /weekendscout.app/e/columbus/columbus-zoo-wildlights/
+ admission or membership\, runs through Jan. 3. Included with zoo admission
+ . Details: https://weekendscout.app/e/columbus/columbus-zoo-wildlights/
 URL:https://weekendscout.app/e/columbus/columbus-zoo-wildlights/
 END:VEVENT
 BEGIN:VEVENT
-UID:columbus-conservatory-aglow-fri-0@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261218T220000Z
-DTEND:20261219T030000Z
-SUMMARY:Conservatory Aglow
-LOCATION:Franklin Park Conservatory\, 1777 E Broad St\, Columbus\, OH 4320
- 3
-DESCRIPTION:Evening holiday lights at Franklin Park Conservatory through J
- an. 3\, with food trucks each night and a holiday glass ornament and gift 
- sale on select evenings. The Grove City Chamber Singers carol Sunday at 6 
- p.m.\; booking ahead is strongly recommended. Tickets. Details: https://we
- ekendscout.app/e/columbus/conservatory-aglow/
-URL:https://weekendscout.app/e/columbus/conservatory-aglow/
-END:VEVENT
-BEGIN:VEVENT
 UID:columbus-conservatory-aglow-sat-0@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261219T220000Z
-DTEND:20261220T030000Z
+DTSTAMP:20261221T090437Z
+DTSTART:20261226T220000Z
+DTEND:20261227T030000Z
 SUMMARY:Conservatory Aglow
 LOCATION:Franklin Park Conservatory\, 1777 E Broad St\, Columbus\, OH 4320
  3
-DESCRIPTION:Evening holiday lights at Franklin Park Conservatory through J
- an. 3\, with food trucks each night and a holiday glass ornament and gift 
- sale on select evenings. The Grove City Chamber Singers carol Sunday at 6 
- p.m.\; booking ahead is strongly recommended. Tickets. Details: https://we
- ekendscout.app/e/columbus/conservatory-aglow/
+DESCRIPTION:Evening holiday lights in and around Franklin Park Conservator
+ y through Jan. 3. Booking ahead is strongly recommended. Tickets. Details:
+  https://weekendscout.app/e/columbus/conservatory-aglow/
 URL:https://weekendscout.app/e/columbus/conservatory-aglow/
 END:VEVENT
 BEGIN:VEVENT
 UID:columbus-conservatory-aglow-sun-0@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261220T220000Z
-DTEND:20261221T020000Z
+DTSTAMP:20261221T090437Z
+DTSTART:20261227T220000Z
+DTEND:20261228T020000Z
 SUMMARY:Conservatory Aglow
 LOCATION:Franklin Park Conservatory\, 1777 E Broad St\, Columbus\, OH 4320
  3
-DESCRIPTION:Evening holiday lights at Franklin Park Conservatory through J
- an. 3\, with food trucks each night and a holiday glass ornament and gift 
- sale on select evenings. The Grove City Chamber Singers carol Sunday at 6 
- p.m.\; booking ahead is strongly recommended. Tickets. Details: https://we
- ekendscout.app/e/columbus/conservatory-aglow/
+DESCRIPTION:Evening holiday lights in and around Franklin Park Conservator
+ y through Jan. 3. Booking ahead is strongly recommended. Tickets. Details:
+  https://weekendscout.app/e/columbus/conservatory-aglow/
 URL:https://weekendscout.app/e/columbus/conservatory-aglow/
 END:VEVENT
 BEGIN:VEVENT
-UID:columbus-christkindlmarkt-dublin-fri-0@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
+UID:columbus-marlon-wayans-funny-bone-2026-12-sat-0@weekendscout.app
+DTSTAMP:20261221T090437Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
-SUMMARY:Christkindlmarkt Dublin
-LOCATION:Riverside Crossing Park\, 6625 Riverside Dr\, Dublin\, OH 43017
-DESCRIPTION:A free European-style holiday market at Riverside Crossing Par
- k\, at the base of the Dublin Link\, in its final stretch: it's open daily
-  Dec. 20–24. The riverfront skating rink costs extra\; check the market'
- s site for daily hours. Free. Details: https://weekendscout.app/e/columbus
- /christkindlmarkt-dublin/
-URL:https://weekendscout.app/e/columbus/christkindlmarkt-dublin/
+SUMMARY:Marlon Wayans
+LOCATION:Columbus Funny Bone\, 145 Easton Town Center\, Columbus\, OH 4321
+ 9
+DESCRIPTION:Actor and comedian Marlon Wayans (White Chicks\, Scary Movie) 
+ plays the Funny Bone at Easton. Check the club's site for Saturday's showt
+ imes. $60–$70. Details: https://weekendscout.app/e/columbus/marlon-wayan
+ s-funny-bone-2026-12/
+URL:https://weekendscout.app/e/columbus/marlon-wayans-funny-bone-2026-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:columbus-christkindlmarkt-dublin-sat-0@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
+UID:columbus-blue-jackets-vs-oilers-2026-12-27-sun-0@weekendscout.app
+DTSTAMP:20261221T090437Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
-SUMMARY:Christkindlmarkt Dublin
-LOCATION:Riverside Crossing Park\, 6625 Riverside Dr\, Dublin\, OH 43017
-DESCRIPTION:A free European-style holiday market at Riverside Crossing Par
- k\, at the base of the Dublin Link\, in its final stretch: it's open daily
-  Dec. 20–24. The riverfront skating rink costs extra\; check the market'
- s site for daily hours. Free. Details: https://weekendscout.app/e/columbus
- /christkindlmarkt-dublin/
-URL:https://weekendscout.app/e/columbus/christkindlmarkt-dublin/
-END:VEVENT
-BEGIN:VEVENT
-UID:columbus-christkindlmarkt-dublin-sun-0@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-TRANSP:TRANSPARENT
-SUMMARY:Christkindlmarkt Dublin
-LOCATION:Riverside Crossing Park\, 6625 Riverside Dr\, Dublin\, OH 43017
-DESCRIPTION:A free European-style holiday market at Riverside Crossing Par
- k\, at the base of the Dublin Link\, in its final stretch: it's open daily
-  Dec. 20–24. The riverfront skating rink costs extra\; check the market'
- s site for daily hours. Free. Details: https://weekendscout.app/e/columbus
- /christkindlmarkt-dublin/
-URL:https://weekendscout.app/e/columbus/christkindlmarkt-dublin/
-END:VEVENT
-BEGIN:VEVENT
-UID:columbus-blue-jackets-vs-kings-2026-12-19-sat-0@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-TRANSP:TRANSPARENT
-SUMMARY:Blue Jackets vs. Los Angeles Kings
+SUMMARY:Blue Jackets vs. Edmonton Oilers
 LOCATION:Nationwide Arena\, 200 W Nationwide Blvd\, Columbus\, OH 43215
-DESCRIPTION:The Blue Jackets host the Los Angeles Kings on Saturday at Nat
- ionwide Arena. Check the team site for the exact puck-drop time. Tickets. 
- Details: https://weekendscout.app/e/columbus/blue-jackets-vs-kings-2026-12
- -19/
-URL:https://weekendscout.app/e/columbus/blue-jackets-vs-kings-2026-12-19/
-END:VEVENT
-BEGIN:VEVENT
-UID:columbus-al-jackson-funny-bone-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261219T000000Z
-DTEND:20261219T020000Z
-SUMMARY:Al Jackson
-LOCATION:Columbus Funny Bone\, 145 Easton Town Center\, Columbus\, OH 4321
- 9
-DESCRIPTION:Stand-up comedian Al Jackson plays four shows over Friday and 
- Saturday at the Funny Bone at Easton. $22. Details: https://weekendscout.a
- pp/e/columbus/al-jackson-funny-bone-2026-12/
-URL:https://weekendscout.app/e/columbus/al-jackson-funny-bone-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:columbus-al-jackson-funny-bone-2026-12-fri-1@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261219T024500Z
-DTEND:20261219T044500Z
-SUMMARY:Al Jackson
-LOCATION:Columbus Funny Bone\, 145 Easton Town Center\, Columbus\, OH 4321
- 9
-DESCRIPTION:Stand-up comedian Al Jackson plays four shows over Friday and 
- Saturday at the Funny Bone at Easton. $22. Details: https://weekendscout.a
- pp/e/columbus/al-jackson-funny-bone-2026-12/
-URL:https://weekendscout.app/e/columbus/al-jackson-funny-bone-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:columbus-al-jackson-funny-bone-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261219T233000Z
-DTEND:20261220T013000Z
-SUMMARY:Al Jackson
-LOCATION:Columbus Funny Bone\, 145 Easton Town Center\, Columbus\, OH 4321
- 9
-DESCRIPTION:Stand-up comedian Al Jackson plays four shows over Friday and 
- Saturday at the Funny Bone at Easton. $22. Details: https://weekendscout.a
- pp/e/columbus/al-jackson-funny-bone-2026-12/
-URL:https://weekendscout.app/e/columbus/al-jackson-funny-bone-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:columbus-al-jackson-funny-bone-2026-12-sat-1@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261220T021500Z
-DTEND:20261220T041500Z
-SUMMARY:Al Jackson
-LOCATION:Columbus Funny Bone\, 145 Easton Town Center\, Columbus\, OH 4321
- 9
-DESCRIPTION:Stand-up comedian Al Jackson plays four shows over Friday and 
- Saturday at the Funny Bone at Easton. $22. Details: https://weekendscout.a
- pp/e/columbus/al-jackson-funny-bone-2026-12/
-URL:https://weekendscout.app/e/columbus/al-jackson-funny-bone-2026-12/
-END:VEVENT
-BEGIN:VEVENT
-UID:columbus-glee-tribute-drag-brunch-funny-bone-sun-0@weekendscout.app
-DTSTAMP:20261221T085111Z
-DTSTART:20261220T190000Z
-DTEND:20261220T210000Z
-SUMMARY:Glee Tribute Drag Brunch
-LOCATION:Columbus Funny Bone\, 145 Easton Town Center\, Columbus\, OH 4321
- 9
-DESCRIPTION:A Glee-themed drag brunch show at the Funny Bone at Easton on 
- Sunday afternoon\; doors open at 12:30 p.m. $27–$42. Details: https://we
- ekendscout.app/e/columbus/glee-tribute-drag-brunch-funny-bone/
-URL:https://weekendscout.app/e/columbus/glee-tribute-drag-brunch-funny-bone/
+DESCRIPTION:The Blue Jackets come back from the holiday break to host the 
+ Edmonton Oilers. Check the team site for the puck-drop time. Tickets. Deta
+ ils: https://weekendscout.app/e/columbus/blue-jackets-vs-oilers-2026-12-27
+ /
+URL:https://weekendscout.app/e/columbus/blue-jackets-vs-oilers-2026-12-27/
 END:VEVENT
 END:VCALENDAR
