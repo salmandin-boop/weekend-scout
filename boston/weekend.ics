@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:boston-celtics-heat-dec25-fri-0@weekendscout.app
-DTSTAMP:20261221T103715Z
+DTSTAMP:20261221T105253Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 TRANSP:TRANSPARENT
@@ -22,7 +22,7 @@ URL:https://weekendscout.app/e/boston/celtics-heat-dec25/
 END:VEVENT
 BEGIN:VEVENT
 UID:boston-bruins-islanders-dec26-sat-0@weekendscout.app
-DTSTAMP:20261221T103715Z
+DTSTAMP:20261221T105253Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -35,7 +35,7 @@ URL:https://weekendscout.app/e/boston/bruins-islanders-dec26/
 END:VEVENT
 BEGIN:VEVENT
 UID:boston-bob-marley-wilbur-dec26-sat-0@weekendscout.app
-DTSTAMP:20261221T103715Z
+DTSTAMP:20261221T105253Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -48,7 +48,7 @@ URL:https://weekendscout.app/e/boston/bob-marley-wilbur-dec26/
 END:VEVENT
 BEGIN:VEVENT
 UID:boston-gatto-lynch-wilbur-dec27-sun-0@weekendscout.app
-DTSTAMP:20261221T103715Z
+DTSTAMP:20261221T105253Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -61,7 +61,7 @@ URL:https://weekendscout.app/e/boston/gatto-lynch-wilbur-dec27/
 END:VEVENT
 BEGIN:VEVENT
 UID:boston-boston-ballet-nutcracker-sat-0@weekendscout.app
-DTSTAMP:20261221T103715Z
+DTSTAMP:20261221T105253Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -75,7 +75,7 @@ URL:https://weekendscout.app/e/boston/boston-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:boston-boston-ballet-nutcracker-sun-0@weekendscout.app
-DTSTAMP:20261221T103715Z
+DTSTAMP:20261221T105253Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -89,7 +89,7 @@ URL:https://weekendscout.app/e/boston/boston-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:boston-snowport-holiday-market-sat-0@weekendscout.app
-DTSTAMP:20261221T103715Z
+DTSTAMP:20261221T105253Z
 DTSTART:20261226T150000Z
 DTEND:20261227T020000Z
 SUMMARY:Snowport Holiday Market
@@ -102,7 +102,7 @@ URL:https://weekendscout.app/e/boston/snowport-holiday-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:boston-snowport-holiday-market-sun-0@weekendscout.app
-DTSTAMP:20261221T103715Z
+DTSTAMP:20261221T105253Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -116,7 +116,7 @@ URL:https://weekendscout.app/e/boston/snowport-holiday-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:boston-sowa-christmas-market-sat-0@weekendscout.app
-DTSTAMP:20261221T103715Z
+DTSTAMP:20261221T105253Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -130,7 +130,7 @@ URL:https://weekendscout.app/e/boston/sowa-christmas-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:boston-sowa-christmas-market-sun-0@weekendscout.app
-DTSTAMP:20261221T103715Z
+DTSTAMP:20261221T105253Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -144,7 +144,7 @@ URL:https://weekendscout.app/e/boston/sowa-christmas-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:boston-zoolights-stone-zoo-sat-0@weekendscout.app
-DTSTAMP:20261221T103715Z
+DTSTAMP:20261221T105253Z
 DTSTART:20261226T210000Z
 DTEND:20261227T023000Z
 SUMMARY:ZooLights at Stone Zoo
@@ -157,7 +157,7 @@ URL:https://weekendscout.app/e/boston/zoolights-stone-zoo/
 END:VEVENT
 BEGIN:VEVENT
 UID:boston-zoolights-stone-zoo-sun-0@weekendscout.app
-DTSTAMP:20261221T103715Z
+DTSTAMP:20261221T105253Z
 DTSTART:20261227T210000Z
 DTEND:20261228T023000Z
 SUMMARY:ZooLights at Stone Zoo
@@ -170,7 +170,7 @@ URL:https://weekendscout.app/e/boston/zoolights-stone-zoo/
 END:VEVENT
 BEGIN:VEVENT
 UID:boston-fenway-bowl-dec26-sat-0@weekendscout.app
-DTSTAMP:20261221T103715Z
+DTSTAMP:20261221T105253Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -183,7 +183,7 @@ URL:https://weekendscout.app/e/boston/fenway-bowl-dec26/
 END:VEVENT
 BEGIN:VEVENT
 UID:boston-boston-common-holiday-lights-fri-0@weekendscout.app
-DTSTAMP:20261221T103715Z
+DTSTAMP:20261221T105253Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 TRANSP:TRANSPARENT
@@ -197,7 +197,7 @@ URL:https://weekendscout.app/e/boston/boston-common-holiday-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:boston-boston-common-holiday-lights-sat-0@weekendscout.app
-DTSTAMP:20261221T103715Z
+DTSTAMP:20261221T105253Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -211,7 +211,7 @@ URL:https://weekendscout.app/e/boston/boston-common-holiday-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:boston-boston-common-holiday-lights-sun-0@weekendscout.app
-DTSTAMP:20261221T103715Z
+DTSTAMP:20261221T105253Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT

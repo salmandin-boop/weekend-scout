@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:corpus-christi-toadies-brewster-street-2026-12-27-sun-0@weekendscout.app
-DTSTAMP:20261221T103716Z
+DTSTAMP:20261221T105253Z
 DTSTART:20261228T020000Z
 DTEND:20261228T040000Z
 SUMMARY:Toadies
@@ -22,7 +22,7 @@ URL:https://weekendscout.app/e/corpus-christi/toadies-brewster-street-2026-12-27
 END:VEVENT
 BEGIN:VEVENT
 UID:corpus-christi-kyle-gates-brewster-street-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T103716Z
+DTSTAMP:20261221T105253Z
 DTSTART:20261227T030000Z
 DTEND:20261227T050000Z
 SUMMARY:Kyle Gates
@@ -35,7 +35,7 @@ URL:https://weekendscout.app/e/corpus-christi/kyle-gates-brewster-street-2026-12
 END:VEVENT
 BEGIN:VEVENT
 UID:corpus-christi-amst-christmas-tree-forest-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T103716Z
+DTSTAMP:20261221T105253Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -51,7 +51,7 @@ URL:https://weekendscout.app/e/corpus-christi/amst-christmas-tree-forest-2026-12
 END:VEVENT
 BEGIN:VEVENT
 UID:corpus-christi-amst-christmas-tree-forest-2026-12-26-sun-0@weekendscout.app
-DTSTAMP:20261221T103716Z
+DTSTAMP:20261221T105253Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -67,7 +67,7 @@ URL:https://weekendscout.app/e/corpus-christi/amst-christmas-tree-forest-2026-12
 END:VEVENT
 BEGIN:VEVENT
 UID:corpus-christi-water-street-sunday-market-2026-12-27-sun-0@weekendscout.app
-DTSTAMP:20261221T103716Z
+DTSTAMP:20261221T105253Z
 DTSTART:20261227T160000Z
 DTEND:20261227T200000Z
 SUMMARY:Water Street Sunday Farmers Market
@@ -79,7 +79,7 @@ URL:https://weekendscout.app/e/corpus-christi/water-street-sunday-market-2026-12
 END:VEVENT
 BEGIN:VEVENT
 UID:corpus-christi-cc-museum-science-history-free-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T103716Z
+DTSTAMP:20261221T105253Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -94,7 +94,7 @@ URL:https://weekendscout.app/e/corpus-christi/cc-museum-science-history-free-202
 END:VEVENT
 BEGIN:VEVENT
 UID:corpus-christi-cc-bayfront-seawall-2026-12-25-fri-0@weekendscout.app
-DTSTAMP:20261221T103716Z
+DTSTAMP:20261221T105253Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 TRANSP:TRANSPARENT
@@ -108,7 +108,7 @@ URL:https://weekendscout.app/e/corpus-christi/cc-bayfront-seawall-2026-12-25/
 END:VEVENT
 BEGIN:VEVENT
 UID:corpus-christi-cc-bayfront-seawall-2026-12-25-sat-0@weekendscout.app
-DTSTAMP:20261221T103716Z
+DTSTAMP:20261221T105253Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -122,7 +122,7 @@ URL:https://weekendscout.app/e/corpus-christi/cc-bayfront-seawall-2026-12-25/
 END:VEVENT
 BEGIN:VEVENT
 UID:corpus-christi-cc-bayfront-seawall-2026-12-25-sun-0@weekendscout.app
-DTSTAMP:20261221T103716Z
+DTSTAMP:20261221T105253Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT

@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:chicago-bears-vs-packers-christmas-2026-fri-0@weekendscout.app
-DTSTAMP:20261221T103715Z
+DTSTAMP:20261221T105253Z
 DTSTART:20261225T180000Z
 DTEND:20261225T200000Z
 SUMMARY:Bears vs. Green Bay Packers (Christmas Day)
@@ -21,7 +21,7 @@ URL:https://weekendscout.app/e/chicago/bears-vs-packers-christmas-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:chicago-bulls-vs-pistons-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T103715Z
+DTSTAMP:20261221T105253Z
 DTSTART:20261227T010000Z
 DTEND:20261227T030000Z
 SUMMARY:Bulls vs. Detroit Pistons
@@ -33,7 +33,7 @@ URL:https://weekendscout.app/e/chicago/bulls-vs-pistons-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:chicago-joffrey-nutcracker-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T103715Z
+DTSTAMP:20261221T105253Z
 DTSTART:20261226T200000Z
 DTEND:20261226T220000Z
 SUMMARY:The Joffrey Ballet: The Nutcracker
@@ -45,7 +45,7 @@ URL:https://weekendscout.app/e/chicago/joffrey-nutcracker-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:chicago-joffrey-nutcracker-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T103715Z
+DTSTAMP:20261221T105253Z
 DTSTART:20261227T190000Z
 DTEND:20261227T210000Z
 SUMMARY:The Joffrey Ballet: The Nutcracker
@@ -57,7 +57,7 @@ URL:https://weekendscout.app/e/chicago/joffrey-nutcracker-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:chicago-grinch-musical-nederlander-sat-0@weekendscout.app
-DTSTAMP:20261221T103715Z
+DTSTAMP:20261221T105253Z
 DTSTART:20261226T210000Z
 DTEND:20261226T230000Z
 SUMMARY:Dr. Seuss' How the Grinch Stole Christmas! The Musical
@@ -70,7 +70,7 @@ URL:https://weekendscout.app/e/chicago/grinch-musical-nederlander/
 END:VEVENT
 BEGIN:VEVENT
 UID:chicago-grinch-musical-nederlander-sun-0@weekendscout.app
-DTSTAMP:20261221T103715Z
+DTSTAMP:20261221T105253Z
 DTSTART:20261227T190000Z
 DTEND:20261227T210000Z
 SUMMARY:Dr. Seuss' How the Grinch Stole Christmas! The Musical
@@ -83,7 +83,7 @@ URL:https://weekendscout.app/e/chicago/grinch-musical-nederlander/
 END:VEVENT
 BEGIN:VEVENT
 UID:chicago-christkindlmarket-wrigleyville-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T103715Z
+DTSTAMP:20261221T105253Z
 DTSTART:20261226T170000Z
 DTEND:20261227T030000Z
 SUMMARY:Christkindlmarket Wrigleyville
@@ -95,7 +95,7 @@ URL:https://weekendscout.app/e/chicago/christkindlmarket-wrigleyville-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:chicago-christkindlmarket-wrigleyville-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T103715Z
+DTSTAMP:20261221T105253Z
 DTSTART:20261227T170000Z
 DTEND:20261228T010000Z
 SUMMARY:Christkindlmarket Wrigleyville
@@ -107,7 +107,7 @@ URL:https://weekendscout.app/e/chicago/christkindlmarket-wrigleyville-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:chicago-zoolights-lincoln-park-zoo-sat-0@weekendscout.app
-DTSTAMP:20261221T103715Z
+DTSTAMP:20261221T105253Z
 DTSTART:20261226T223000Z
 DTEND:20261227T030000Z
 SUMMARY:ZooLights
@@ -119,7 +119,7 @@ URL:https://weekendscout.app/e/chicago/zoolights-lincoln-park-zoo/
 END:VEVENT
 BEGIN:VEVENT
 UID:chicago-zoolights-lincoln-park-zoo-sun-0@weekendscout.app
-DTSTAMP:20261221T103715Z
+DTSTAMP:20261221T105253Z
 DTSTART:20261227T223000Z
 DTEND:20261228T030000Z
 SUMMARY:ZooLights
@@ -131,7 +131,7 @@ URL:https://weekendscout.app/e/chicago/zoolights-lincoln-park-zoo/
 END:VEVENT
 BEGIN:VEVENT
 UID:chicago-second-city-rudolph-runs-wild-sat-0@weekendscout.app
-DTSTAMP:20261221T103715Z
+DTSTAMP:20261221T105253Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -144,7 +144,7 @@ URL:https://weekendscout.app/e/chicago/second-city-rudolph-runs-wild/
 END:VEVENT
 BEGIN:VEVENT
 UID:chicago-second-city-rudolph-runs-wild-sun-0@weekendscout.app
-DTSTAMP:20261221T103715Z
+DTSTAMP:20261221T105253Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -157,7 +157,7 @@ URL:https://weekendscout.app/e/chicago/second-city-rudolph-runs-wild/
 END:VEVENT
 BEGIN:VEVENT
 UID:chicago-navy-pier-winter-wonderfest-sat-0@weekendscout.app
-DTSTAMP:20261221T103715Z
+DTSTAMP:20261221T105253Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -170,7 +170,7 @@ URL:https://weekendscout.app/e/chicago/navy-pier-winter-wonderfest/
 END:VEVENT
 BEGIN:VEVENT
 UID:chicago-navy-pier-winter-wonderfest-sun-0@weekendscout.app
-DTSTAMP:20261221T103715Z
+DTSTAMP:20261221T105253Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -183,7 +183,7 @@ URL:https://weekendscout.app/e/chicago/navy-pier-winter-wonderfest/
 END:VEVENT
 BEGIN:VEVENT
 UID:chicago-lightscape-chicago-botanic-garden-sat-0@weekendscout.app
-DTSTAMP:20261221T103715Z
+DTSTAMP:20261221T105253Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -197,7 +197,7 @@ URL:https://weekendscout.app/e/chicago/lightscape-chicago-botanic-garden/
 END:VEVENT
 BEGIN:VEVENT
 UID:chicago-lightscape-chicago-botanic-garden-sun-0@weekendscout.app
-DTSTAMP:20261221T103715Z
+DTSTAMP:20261221T105253Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT

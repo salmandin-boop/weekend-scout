@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:charleston-stingrays-peanuts-night-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T103716Z
+DTSTAMP:20261221T105253Z
 DTSTART:20261226T230500Z
 DTEND:20261227T010500Z
 SUMMARY:SC Stingrays vs. Jacksonville Icemen (Peanuts Night)
@@ -23,7 +23,7 @@ URL:https://weekendscout.app/e/charleston/stingrays-peanuts-night-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:charleston-nutcracker-magical-christmas-ballet-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T103716Z
+DTSTAMP:20261221T105253Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -38,7 +38,7 @@ URL:https://weekendscout.app/e/charleston/nutcracker-magical-christmas-ballet-20
 END:VEVENT
 BEGIN:VEVENT
 UID:charleston-holiday-festival-of-lights-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T103716Z
+DTSTAMP:20261221T105253Z
 DTSTART:20261226T223000Z
 DTEND:20261227T030000Z
 SUMMARY:Holiday Festival of Lights
@@ -53,7 +53,7 @@ URL:https://weekendscout.app/e/charleston/holiday-festival-of-lights-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:charleston-holiday-festival-of-lights-2026-12-26-sun-0@weekendscout.app
-DTSTAMP:20261221T103716Z
+DTSTAMP:20261221T105253Z
 DTSTART:20261227T223000Z
 DTEND:20261228T030000Z
 SUMMARY:Holiday Festival of Lights
@@ -68,7 +68,7 @@ URL:https://weekendscout.app/e/charleston/holiday-festival-of-lights-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:charleston-charleston-city-market-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T103716Z
+DTSTAMP:20261221T105253Z
 DTSTART:20261226T143000Z
 DTEND:20261226T223000Z
 SUMMARY:Charleston City Market
@@ -80,7 +80,7 @@ URL:https://weekendscout.app/e/charleston/charleston-city-market-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:charleston-charleston-city-market-2026-12-26-sun-0@weekendscout.app
-DTSTAMP:20261221T103716Z
+DTSTAMP:20261221T105253Z
 DTSTART:20261227T143000Z
 DTEND:20261227T223000Z
 SUMMARY:Charleston City Market

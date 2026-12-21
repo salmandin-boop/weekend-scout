@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:new-york-knicks-vs-spurs-christmas-2026-fri-0@weekendscout.app
-DTSTAMP:20261221T103715Z
+DTSTAMP:20261221T105253Z
 DTSTART:20261225T170000Z
 DTEND:20261225T190000Z
 SUMMARY:New York Knicks vs. San Antonio Spurs (Christmas Day)
@@ -22,7 +22,7 @@ URL:https://weekendscout.app/e/new-york/knicks-vs-spurs-christmas-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-york-nets-vs-pelicans-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T103715Z
+DTSTAMP:20261221T105253Z
 DTSTART:20261226T230000Z
 DTEND:20261227T010000Z
 SUMMARY:Brooklyn Nets vs. New Orleans Pelicans
@@ -34,7 +34,7 @@ URL:https://weekendscout.app/e/new-york/nets-vs-pelicans-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-york-knicks-vs-nets-2026-12-27-sun-0@weekendscout.app
-DTSTAMP:20261221T103715Z
+DTSTAMP:20261221T105253Z
 DTSTART:20261227T230000Z
 DTEND:20261228T010000Z
 SUMMARY:New York Knicks vs. Brooklyn Nets
@@ -47,7 +47,7 @@ URL:https://weekendscout.app/e/new-york/knicks-vs-nets-2026-12-27/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-york-radio-city-christmas-spectacular-fri-0@weekendscout.app
-DTSTAMP:20261221T103715Z
+DTSTAMP:20261221T105253Z
 DTSTART:20261226T000000Z
 DTEND:20261226T020000Z
 SUMMARY:Christmas Spectacular Starring the Radio City Rockettes
@@ -60,7 +60,7 @@ URL:https://weekendscout.app/e/new-york/radio-city-christmas-spectacular/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-york-radio-city-christmas-spectacular-sat-0@weekendscout.app
-DTSTAMP:20261221T103715Z
+DTSTAMP:20261221T105253Z
 DTSTART:20261226T210000Z
 DTEND:20261226T230000Z
 SUMMARY:Christmas Spectacular Starring the Radio City Rockettes
@@ -73,7 +73,7 @@ URL:https://weekendscout.app/e/new-york/radio-city-christmas-spectacular/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-york-radio-city-christmas-spectacular-sun-0@weekendscout.app
-DTSTAMP:20261221T103715Z
+DTSTAMP:20261221T105253Z
 DTSTART:20261227T180000Z
 DTEND:20261227T200000Z
 SUMMARY:Christmas Spectacular Starring the Radio City Rockettes
@@ -86,7 +86,7 @@ URL:https://weekendscout.app/e/new-york/radio-city-christmas-spectacular/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-york-nycb-nutcracker-sat-0@weekendscout.app
-DTSTAMP:20261221T103715Z
+DTSTAMP:20261221T105253Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -101,7 +101,7 @@ URL:https://weekendscout.app/e/new-york/nycb-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-york-nycb-nutcracker-sun-0@weekendscout.app
-DTSTAMP:20261221T103715Z
+DTSTAMP:20261221T105253Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -116,7 +116,7 @@ URL:https://weekendscout.app/e/new-york/nycb-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-york-vessel-holiday-light-show-2026-fri-0@weekendscout.app
-DTSTAMP:20261221T103715Z
+DTSTAMP:20261221T105253Z
 DTSTART:20261225T210000Z
 DTEND:20261225T230000Z
 SUMMARY:Vessel Holiday Light Show
@@ -128,7 +128,7 @@ URL:https://weekendscout.app/e/new-york/vessel-holiday-light-show-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-york-vessel-holiday-light-show-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T103715Z
+DTSTAMP:20261221T105253Z
 DTSTART:20261226T210000Z
 DTEND:20261226T230000Z
 SUMMARY:Vessel Holiday Light Show
@@ -140,7 +140,7 @@ URL:https://weekendscout.app/e/new-york/vessel-holiday-light-show-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-york-vessel-holiday-light-show-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T103715Z
+DTSTAMP:20261221T105253Z
 DTSTART:20261227T210000Z
 DTEND:20261227T230000Z
 SUMMARY:Vessel Holiday Light Show
@@ -152,7 +152,7 @@ URL:https://weekendscout.app/e/new-york/vessel-holiday-light-show-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-york-rockefeller-center-tree-fri-0@weekendscout.app
-DTSTAMP:20261221T103715Z
+DTSTAMP:20261221T105253Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 TRANSP:TRANSPARENT
@@ -165,7 +165,7 @@ URL:https://weekendscout.app/e/new-york/rockefeller-center-tree/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-york-rockefeller-center-tree-sat-0@weekendscout.app
-DTSTAMP:20261221T103715Z
+DTSTAMP:20261221T105253Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -178,7 +178,7 @@ URL:https://weekendscout.app/e/new-york/rockefeller-center-tree/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-york-rockefeller-center-tree-sun-0@weekendscout.app
-DTSTAMP:20261221T103715Z
+DTSTAMP:20261221T105253Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -191,7 +191,7 @@ URL:https://weekendscout.app/e/new-york/rockefeller-center-tree/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-york-bryant-park-winter-village-sat-0@weekendscout.app
-DTSTAMP:20261221T103715Z
+DTSTAMP:20261221T105253Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -205,7 +205,7 @@ URL:https://weekendscout.app/e/new-york/bryant-park-winter-village/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-york-bryant-park-winter-village-sun-0@weekendscout.app
-DTSTAMP:20261221T103715Z
+DTSTAMP:20261221T105253Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -219,7 +219,7 @@ URL:https://weekendscout.app/e/new-york/bryant-park-winter-village/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-york-columbus-circle-holiday-market-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T103715Z
+DTSTAMP:20261221T105253Z
 DTSTART:20261226T150000Z
 DTEND:20261227T010000Z
 SUMMARY:Columbus Circle Holiday Market
@@ -231,7 +231,7 @@ URL:https://weekendscout.app/e/new-york/columbus-circle-holiday-market-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-york-columbus-circle-holiday-market-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T103715Z
+DTSTAMP:20261221T105253Z
 DTSTART:20261227T150000Z
 DTEND:20261228T010000Z
 SUMMARY:Columbus Circle Holiday Market

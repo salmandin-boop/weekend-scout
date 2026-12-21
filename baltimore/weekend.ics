@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:baltimore-christmas-village-in-baltimore-sat-0@weekendscout.app
-DTSTAMP:20261221T103715Z
+DTSTAMP:20261221T105253Z
 DTSTART:20261226T170000Z
 DTEND:20261227T020000Z
 SUMMARY:Christmas Village in Baltimore
@@ -24,7 +24,7 @@ URL:https://weekendscout.app/e/baltimore/christmas-village-in-baltimore/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-christmas-village-in-baltimore-sun-0@weekendscout.app
-DTSTAMP:20261221T103715Z
+DTSTAMP:20261221T105253Z
 DTSTART:20261227T170000Z
 DTEND:20261228T010000Z
 SUMMARY:Christmas Village in Baltimore
@@ -39,7 +39,7 @@ URL:https://weekendscout.app/e/baltimore/christmas-village-in-baltimore/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-miracle-on-34th-street-fri-0@weekendscout.app
-DTSTAMP:20261221T103715Z
+DTSTAMP:20261221T105253Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 TRANSP:TRANSPARENT
@@ -53,7 +53,7 @@ URL:https://weekendscout.app/e/baltimore/miracle-on-34th-street/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-miracle-on-34th-street-sat-0@weekendscout.app
-DTSTAMP:20261221T103715Z
+DTSTAMP:20261221T105253Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -67,7 +67,7 @@ URL:https://weekendscout.app/e/baltimore/miracle-on-34th-street/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-miracle-on-34th-street-sun-0@weekendscout.app
-DTSTAMP:20261221T103715Z
+DTSTAMP:20261221T105253Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -81,7 +81,7 @@ URL:https://weekendscout.app/e/baltimore/miracle-on-34th-street/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-twas-the-night-before-cirque-du-soleil-sat-0@weekendscout.app
-DTSTAMP:20261221T103715Z
+DTSTAMP:20261221T105253Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -96,7 +96,7 @@ URL:https://weekendscout.app/e/baltimore/twas-the-night-before-cirque-du-soleil/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-twas-the-night-before-cirque-du-soleil-sun-0@weekendscout.app
-DTSTAMP:20261221T103715Z
+DTSTAMP:20261221T105253Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -111,7 +111,7 @@ URL:https://weekendscout.app/e/baltimore/twas-the-night-before-cirque-du-soleil/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-miki-howard-keystone-korner-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T103715Z
+DTSTAMP:20261221T105253Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -126,7 +126,7 @@ URL:https://weekendscout.app/e/baltimore/miki-howard-keystone-korner-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-miki-howard-keystone-korner-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T103715Z
+DTSTAMP:20261221T105253Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -141,7 +141,7 @@ URL:https://weekendscout.app/e/baltimore/miki-howard-keystone-korner-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:baltimore-ravens-browns-2026-12-27-sun-0@weekendscout.app
-DTSTAMP:20261221T103715Z
+DTSTAMP:20261221T105253Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT

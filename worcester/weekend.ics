@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:worcester-bob-marley-comedy-mechanics-hall-2026-12-27-sun-0@weekendscout.app
-DTSTAMP:20261221T103716Z
+DTSTAMP:20261221T105253Z
 DTSTART:20261227T220000Z
 DTEND:20261228T000000Z
 SUMMARY:Bob Marley Comedy Show
@@ -22,7 +22,7 @@ URL:https://weekendscout.app/e/worcester/bob-marley-comedy-mechanics-hall-2026-1
 END:VEVENT
 BEGIN:VEVENT
 UID:worcester-bob-marley-comedy-mechanics-hall-2026-12-27-sun-1@weekendscout.app
-DTSTAMP:20261221T103716Z
+DTSTAMP:20261221T105253Z
 DTSTART:20261228T010000Z
 DTEND:20261228T030000Z
 SUMMARY:Bob Marley Comedy Show
@@ -35,7 +35,7 @@ URL:https://weekendscout.app/e/worcester/bob-marley-comedy-mechanics-hall-2026-1
 END:VEVENT
 BEGIN:VEVENT
 UID:worcester-night-lights-nebg-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T103716Z
+DTSTAMP:20261221T105253Z
 DTSTART:20261226T210000Z
 DTEND:20261227T030000Z
 SUMMARY:Night Lights: Dazzling Gardens
@@ -49,7 +49,7 @@ URL:https://weekendscout.app/e/worcester/night-lights-nebg-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:worcester-night-lights-nebg-2026-12-26-sun-0@weekendscout.app
-DTSTAMP:20261221T103716Z
+DTSTAMP:20261221T105253Z
 DTSTART:20261227T210000Z
 DTEND:20261228T030000Z
 SUMMARY:Night Lights: Dazzling Gardens
@@ -63,7 +63,7 @@ URL:https://weekendscout.app/e/worcester/night-lights-nebg-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:worcester-worcester-common-oval-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T103716Z
+DTSTAMP:20261221T105253Z
 DTSTART:20261226T180000Z
 DTEND:20261226T230000Z
 SUMMARY:Public skating on the Worcester Common Oval
@@ -76,7 +76,7 @@ URL:https://weekendscout.app/e/worcester/worcester-common-oval-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:worcester-worcester-common-oval-2026-12-26-sun-0@weekendscout.app
-DTSTAMP:20261221T103716Z
+DTSTAMP:20261221T105253Z
 DTSTART:20261227T180000Z
 DTEND:20261227T230000Z
 SUMMARY:Public skating on the Worcester Common Oval
@@ -89,7 +89,7 @@ URL:https://weekendscout.app/e/worcester/worcester-common-oval-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:worcester-worcester-art-museum-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T103716Z
+DTSTAMP:20261221T105253Z
 DTSTART:20261226T150000Z
 DTEND:20261226T210000Z
 SUMMARY:Worcester Art Museum
@@ -102,7 +102,7 @@ URL:https://weekendscout.app/e/worcester/worcester-art-museum-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:worcester-worcester-art-museum-2026-12-26-sun-0@weekendscout.app
-DTSTAMP:20261221T103716Z
+DTSTAMP:20261221T105253Z
 DTSTART:20261227T150000Z
 DTEND:20261227T210000Z
 SUMMARY:Worcester Art Museum
@@ -115,7 +115,7 @@ URL:https://weekendscout.app/e/worcester/worcester-art-museum-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:worcester-nebg-daytime-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T103716Z
+DTSTAMP:20261221T105253Z
 DTSTART:20261226T150000Z
 DTEND:20261226T200000Z
 SUMMARY:New England Botanic Garden by day
@@ -129,7 +129,7 @@ URL:https://weekendscout.app/e/worcester/nebg-daytime-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:worcester-nebg-daytime-2026-12-26-sun-0@weekendscout.app
-DTSTAMP:20261221T103716Z
+DTSTAMP:20261221T105253Z
 DTSTART:20261227T150000Z
 DTEND:20261227T200000Z
 SUMMARY:New England Botanic Garden by day
