@@ -8,388 +8,213 @@ X-WR-CALDESC:Hand-checked weekend picks in Seattle, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:seattle-pnb-nutcracker-fri-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261219T033000Z
-DTEND:20261219T053000Z
-SUMMARY:George Balanchine's The Nutcracker
-LOCATION:McCaw Hall\, Seattle Center\, Seattle\, WA 98109
-DESCRIPTION:Pacific Northwest Ballet's holiday classic returns to McCaw Ha
- ll. About two hours\, including a 25-minute intermission\; doors open two 
- hours before curtain. Tickets. Details: https://weekendscout.app/e/seattle
- /pnb-nutcracker/
-URL:https://weekendscout.app/e/seattle/pnb-nutcracker/
+UID:seattle-seahawks-rams-2026-12-25-fri-0@weekendscout.app
+DTSTAMP:20261221T083513Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+TRANSP:TRANSPARENT
+SUMMARY:Seahawks vs. Rams (Christmas night)
+LOCATION:Lumen Field\, 800 Occidental Ave S\, Seattle\, WA 98134
+DESCRIPTION:The Seahawks host division rival Los Angeles in a Christmas-ni
+ ght game at Lumen Field. Check the team's site for kickoff time. Check tic
+ ket prices. Details: https://weekendscout.app/e/seattle/seahawks-rams-2026
+ -12-25/
+URL:https://weekendscout.app/e/seattle/seahawks-rams-2026-12-25/
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-pnb-nutcracker-sat-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261219T220000Z
-DTEND:20261220T000000Z
+DTSTAMP:20261221T083513Z
+DTSTART:20261226T203000Z
+DTEND:20261226T223000Z
 SUMMARY:George Balanchine's The Nutcracker
 LOCATION:McCaw Hall\, Seattle Center\, Seattle\, WA 98109
-DESCRIPTION:Pacific Northwest Ballet's holiday classic returns to McCaw Ha
- ll. About two hours\, including a 25-minute intermission\; doors open two 
- hours before curtain. Tickets. Details: https://weekendscout.app/e/seattle
- /pnb-nutcracker/
-URL:https://weekendscout.app/e/seattle/pnb-nutcracker/
-END:VEVENT
-BEGIN:VEVENT
-UID:seattle-pnb-nutcracker-sat-1@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261220T033000Z
-DTEND:20261220T053000Z
-SUMMARY:George Balanchine's The Nutcracker
-LOCATION:McCaw Hall\, Seattle Center\, Seattle\, WA 98109
-DESCRIPTION:Pacific Northwest Ballet's holiday classic returns to McCaw Ha
- ll. About two hours\, including a 25-minute intermission\; doors open two 
- hours before curtain. Tickets. Details: https://weekendscout.app/e/seattle
- /pnb-nutcracker/
+DESCRIPTION:Pacific Northwest Ballet's holiday classic ends its run at McC
+ aw Hall on Sunday\, about two hours with intermission. There's also a Satu
+ rday evening show\; check PNB's site for its start time. Tickets. Details:
+  https://weekendscout.app/e/seattle/pnb-nutcracker/
 URL:https://weekendscout.app/e/seattle/pnb-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-pnb-nutcracker-sun-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261220T203000Z
-DTEND:20261220T223000Z
+DTSTAMP:20261221T083513Z
+DTSTART:20261227T203000Z
+DTEND:20261227T223000Z
 SUMMARY:George Balanchine's The Nutcracker
 LOCATION:McCaw Hall\, Seattle Center\, Seattle\, WA 98109
-DESCRIPTION:Pacific Northwest Ballet's holiday classic returns to McCaw Ha
- ll. About two hours\, including a 25-minute intermission\; doors open two 
- hours before curtain. Tickets. Details: https://weekendscout.app/e/seattle
- /pnb-nutcracker/
+DESCRIPTION:Pacific Northwest Ballet's holiday classic ends its run at McC
+ aw Hall on Sunday\, about two hours with intermission. There's also a Satu
+ rday evening show\; check PNB's site for its start time. Tickets. Details:
+  https://weekendscout.app/e/seattle/pnb-nutcracker/
 URL:https://weekendscout.app/e/seattle/pnb-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-pnb-nutcracker-sun-1@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261221T013000Z
-DTEND:20261221T033000Z
+DTSTAMP:20261221T083513Z
+DTSTART:20261228T013000Z
+DTEND:20261228T033000Z
 SUMMARY:George Balanchine's The Nutcracker
 LOCATION:McCaw Hall\, Seattle Center\, Seattle\, WA 98109
-DESCRIPTION:Pacific Northwest Ballet's holiday classic returns to McCaw Ha
- ll. About two hours\, including a 25-minute intermission\; doors open two 
- hours before curtain. Tickets. Details: https://weekendscout.app/e/seattle
- /pnb-nutcracker/
+DESCRIPTION:Pacific Northwest Ballet's holiday classic ends its run at McC
+ aw Hall on Sunday\, about two hours with intermission. There's also a Satu
+ rday evening show\; check PNB's site for its start time. Tickets. Details:
+  https://weekendscout.app/e/seattle/pnb-nutcracker/
 URL:https://weekendscout.app/e/seattle/pnb-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
-UID:seattle-craig-conant-emerald-city-fri-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261219T030000Z
-DTEND:20261219T050000Z
-SUMMARY:Craig Conant
-LOCATION:Emerald City Comedy Club\, 210 Broadway E\, Seattle\, WA 98102
-DESCRIPTION:The Los Angeles storyteller\, a Just For Laughs New Face known
-  for his viral "Loosey Goosey" bit\, headlines Capitol Hill's comedy club.
-  21+ with a two-item minimum. Tickets. Details: https://weekendscout.app/e
- /seattle/craig-conant-emerald-city/
-URL:https://weekendscout.app/e/seattle/craig-conant-emerald-city/
+UID:seattle-klingon-christmas-carol-2026-sat-0@weekendscout.app
+DTSTAMP:20261221T083513Z
+DTSTART:20261227T033000Z
+DTEND:20261227T053000Z
+SUMMARY:A Klingon Christmas Carol
+LOCATION:Center Theatre\, Seattle Center Armory\, 305 Harrison St\, Seattl
+ e\, WA 98109
+DESCRIPTION:Dickens retold through the warrior culture of Star Trek's Klin
+ gons\, on stage through Jan. 2. Saturday's show is at 7:30 p.m. Tickets. D
+ etails: https://weekendscout.app/e/seattle/klingon-christmas-carol-2026/
+URL:https://weekendscout.app/e/seattle/klingon-christmas-carol-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:seattle-craig-conant-emerald-city-fri-1@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261219T053000Z
-DTEND:20261219T073000Z
-SUMMARY:Craig Conant
-LOCATION:Emerald City Comedy Club\, 210 Broadway E\, Seattle\, WA 98102
-DESCRIPTION:The Los Angeles storyteller\, a Just For Laughs New Face known
-  for his viral "Loosey Goosey" bit\, headlines Capitol Hill's comedy club.
-  21+ with a two-item minimum. Tickets. Details: https://weekendscout.app/e
- /seattle/craig-conant-emerald-city/
-URL:https://weekendscout.app/e/seattle/craig-conant-emerald-city/
+UID:seattle-union-arts-christmas-carol-2026-sat-0@weekendscout.app
+DTSTAMP:20261221T083513Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
+SUMMARY:A Christmas Carol
+LOCATION:Union Arts Center\, 700 Union St\, Seattle\, WA 98101
+DESCRIPTION:Seattle's long-running stage version of the Dickens classic en
+ ds its season Sunday. Recommended for ages 5 and up\; check the theater's 
+ site for showtimes. Tickets. Details: https://weekendscout.app/e/seattle/u
+ nion-arts-christmas-carol-2026/
+URL:https://weekendscout.app/e/seattle/union-arts-christmas-carol-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:seattle-craig-conant-emerald-city-sat-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261220T030000Z
-DTEND:20261220T050000Z
-SUMMARY:Craig Conant
-LOCATION:Emerald City Comedy Club\, 210 Broadway E\, Seattle\, WA 98102
-DESCRIPTION:The Los Angeles storyteller\, a Just For Laughs New Face known
-  for his viral "Loosey Goosey" bit\, headlines Capitol Hill's comedy club.
-  21+ with a two-item minimum. Tickets. Details: https://weekendscout.app/e
- /seattle/craig-conant-emerald-city/
-URL:https://weekendscout.app/e/seattle/craig-conant-emerald-city/
-END:VEVENT
-BEGIN:VEVENT
-UID:seattle-craig-conant-emerald-city-sat-1@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261220T053000Z
-DTEND:20261220T073000Z
-SUMMARY:Craig Conant
-LOCATION:Emerald City Comedy Club\, 210 Broadway E\, Seattle\, WA 98102
-DESCRIPTION:The Los Angeles storyteller\, a Just For Laughs New Face known
-  for his viral "Loosey Goosey" bit\, headlines Capitol Hill's comedy club.
-  21+ with a two-item minimum. Tickets. Details: https://weekendscout.app/e
- /seattle/craig-conant-emerald-city/
-URL:https://weekendscout.app/e/seattle/craig-conant-emerald-city/
-END:VEVENT
-BEGIN:VEVENT
-UID:seattle-seattle-symphony-messiah-sat-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261220T040000Z
-DTEND:20261220T060000Z
-SUMMARY:Handel's Messiah with the Seattle Symphony
-LOCATION:Benaroya Hall\, 200 University St\, Seattle\, WA 98101
-DESCRIPTION:The Seattle Symphony and Seattle Symphony Chorale perform Hand
- el's holiday oratorio\, Hallelujah chorus and all\, at Benaroya Hall. Tick
- ets. Details: https://weekendscout.app/e/seattle/seattle-symphony-messiah/
-URL:https://weekendscout.app/e/seattle/seattle-symphony-messiah/
-END:VEVENT
-BEGIN:VEVENT
-UID:seattle-seattle-symphony-messiah-sun-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261220T220000Z
-DTEND:20261221T000000Z
-SUMMARY:Handel's Messiah with the Seattle Symphony
-LOCATION:Benaroya Hall\, 200 University St\, Seattle\, WA 98101
-DESCRIPTION:The Seattle Symphony and Seattle Symphony Chorale perform Hand
- el's holiday oratorio\, Hallelujah chorus and all\, at Benaroya Hall. Tick
- ets. Details: https://weekendscout.app/e/seattle/seattle-symphony-messiah/
-URL:https://weekendscout.app/e/seattle/seattle-symphony-messiah/
-END:VEVENT
-BEGIN:VEVENT
-UID:seattle-seattle-mens-chorus-prance-be-merry-fri-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261219T033000Z
-DTEND:20261219T053000Z
-SUMMARY:Seattle Men's Chorus: Prance & Be Merry
-LOCATION:Benaroya Hall\, 200 University St\, Seattle\, WA 98101
-DESCRIPTION:Seattle Men's Chorus brings its big\, campy holiday show home 
- to Benaroya Hall after touring the region. Tickets. Details: https://weeke
- ndscout.app/e/seattle/seattle-mens-chorus-prance-be-merry/
-URL:https://weekendscout.app/e/seattle/seattle-mens-chorus-prance-be-merry/
-END:VEVENT
-BEGIN:VEVENT
-UID:seattle-seattle-mens-chorus-prance-be-merry-sat-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261219T220000Z
-DTEND:20261220T000000Z
-SUMMARY:Seattle Men's Chorus: Prance & Be Merry
-LOCATION:Benaroya Hall\, 200 University St\, Seattle\, WA 98101
-DESCRIPTION:Seattle Men's Chorus brings its big\, campy holiday show home 
- to Benaroya Hall after touring the region. Tickets. Details: https://weeke
- ndscout.app/e/seattle/seattle-mens-chorus-prance-be-merry/
-URL:https://weekendscout.app/e/seattle/seattle-mens-chorus-prance-be-merry/
-END:VEVENT
-BEGIN:VEVENT
-UID:seattle-seattle-mens-chorus-kids-show-sat-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261219T190000Z
-DTEND:20261219T200000Z
-SUMMARY:Prance & Be Merry Holiday Kids' Show
-LOCATION:Benaroya Hall\, 200 University St\, Seattle\, WA 98101
-DESCRIPTION:A one-hour\, kid-sized version of Seattle Men's Chorus's holid
- ay show\, and the only Benaroya Hall performance this season open to child
- ren under 5. Tickets. Details: https://weekendscout.app/e/seattle/seattle-
- mens-chorus-kids-show/
-URL:https://weekendscout.app/e/seattle/seattle-mens-chorus-kids-show/
+UID:seattle-union-arts-christmas-carol-2026-sun-0@weekendscout.app
+DTSTAMP:20261221T083513Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:A Christmas Carol
+LOCATION:Union Arts Center\, 700 Union St\, Seattle\, WA 98101
+DESCRIPTION:Seattle's long-running stage version of the Dickens classic en
+ ds its season Sunday. Recommended for ages 5 and up\; check the theater's 
+ site for showtimes. Tickets. Details: https://weekendscout.app/e/seattle/u
+ nion-arts-christmas-carol-2026/
+URL:https://weekendscout.app/e/seattle/union-arts-christmas-carol-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wildlanterns-woodland-park-zoo-sat-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261220T000000Z
-DTEND:20261220T050000Z
+DTSTAMP:20261221T083513Z
+DTSTART:20261227T000000Z
+DTEND:20261227T050000Z
 SUMMARY:WildLanterns
 LOCATION:Woodland Park Zoo\, 5500 Phinney Ave N\, Seattle\, WA 98103
 DESCRIPTION:Woodland Park Zoo's after-dark lantern festival lights up the 
- grounds through Jan. 17. Last entry 8:30 p.m.\; Friday\, Dec. 18 is Night 
- Owls\, a separately ticketed 21+ night. Tickets. Details: https://weekends
- cout.app/e/seattle/wildlanterns-woodland-park-zoo/
+ grounds through Jan. 17. Last entry is 8:30 p.m.\; buy tickets ahead. Tick
+ ets. Details: https://weekendscout.app/e/seattle/wildlanterns-woodland-par
+ k-zoo/
 URL:https://weekendscout.app/e/seattle/wildlanterns-woodland-park-zoo/
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wildlanterns-woodland-park-zoo-sun-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261221T000000Z
-DTEND:20261221T050000Z
+DTSTAMP:20261221T083513Z
+DTSTART:20261228T000000Z
+DTEND:20261228T050000Z
 SUMMARY:WildLanterns
 LOCATION:Woodland Park Zoo\, 5500 Phinney Ave N\, Seattle\, WA 98103
 DESCRIPTION:Woodland Park Zoo's after-dark lantern festival lights up the 
- grounds through Jan. 17. Last entry 8:30 p.m.\; Friday\, Dec. 18 is Night 
- Owls\, a separately ticketed 21+ night. Tickets. Details: https://weekends
- cout.app/e/seattle/wildlanterns-woodland-park-zoo/
+ grounds through Jan. 17. Last entry is 8:30 p.m.\; buy tickets ahead. Tick
+ ets. Details: https://weekendscout.app/e/seattle/wildlanterns-woodland-par
+ k-zoo/
 URL:https://weekendscout.app/e/seattle/wildlanterns-woodland-park-zoo/
 END:VEVENT
 BEGIN:VEVENT
-UID:seattle-seattle-christmas-market-fri-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-TRANSP:TRANSPARENT
-SUMMARY:Seattle Christmas Market
-LOCATION:Fisher Pavilion\, Seattle Center\, 305 Harrison St\, Seattle\, WA
-  98109
-DESCRIPTION:A holiday market at Seattle Center's Fisher Pavilion with gift
-  shopping and seasonal treats\, running through Christmas week. Timed-entr
- y tickets are booked in advance\; check the market's site for this weekend
- 's hours. Tickets. Details: https://weekendscout.app/e/seattle/seattle-chr
- istmas-market/
-URL:https://weekendscout.app/e/seattle/seattle-christmas-market/
-END:VEVENT
-BEGIN:VEVENT
-UID:seattle-seattle-christmas-market-sat-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-TRANSP:TRANSPARENT
-SUMMARY:Seattle Christmas Market
-LOCATION:Fisher Pavilion\, Seattle Center\, 305 Harrison St\, Seattle\, WA
-  98109
-DESCRIPTION:A holiday market at Seattle Center's Fisher Pavilion with gift
-  shopping and seasonal treats\, running through Christmas week. Timed-entr
- y tickets are booked in advance\; check the market's site for this weekend
- 's hours. Tickets. Details: https://weekendscout.app/e/seattle/seattle-chr
- istmas-market/
-URL:https://weekendscout.app/e/seattle/seattle-christmas-market/
-END:VEVENT
-BEGIN:VEVENT
-UID:seattle-seattle-christmas-market-sun-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-TRANSP:TRANSPARENT
-SUMMARY:Seattle Christmas Market
-LOCATION:Fisher Pavilion\, Seattle Center\, 305 Harrison St\, Seattle\, WA
-  98109
-DESCRIPTION:A holiday market at Seattle Center's Fisher Pavilion with gift
-  shopping and seasonal treats\, running through Christmas week. Timed-entr
- y tickets are booked in advance\; check the market's site for this weekend
- 's hours. Tickets. Details: https://weekendscout.app/e/seattle/seattle-chr
- istmas-market/
-URL:https://weekendscout.app/e/seattle/seattle-christmas-market/
-END:VEVENT
-BEGIN:VEVENT
-UID:seattle-winterfest-train-village-fri-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261218T180000Z
-DTEND:20261219T020000Z
-SUMMARY:Winterfest Train & Village
-LOCATION:Armory\, Seattle Center\, 305 Harrison St\, Seattle\, WA 98109
-DESCRIPTION:Seattle Center's beloved model train and miniature winter vill
- age inside the Armory\, open daily through Dec. 31. Kids can run the train
-  for a $2 suggested donation at set times. Free. Details: https://weekends
- cout.app/e/seattle/winterfest-train-village/
-URL:https://weekendscout.app/e/seattle/winterfest-train-village/
-END:VEVENT
-BEGIN:VEVENT
-UID:seattle-winterfest-train-village-sat-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261219T180000Z
-DTEND:20261220T020000Z
-SUMMARY:Winterfest Train & Village
-LOCATION:Armory\, Seattle Center\, 305 Harrison St\, Seattle\, WA 98109
-DESCRIPTION:Seattle Center's beloved model train and miniature winter vill
- age inside the Armory\, open daily through Dec. 31. Kids can run the train
-  for a $2 suggested donation at set times. Free. Details: https://weekends
- cout.app/e/seattle/winterfest-train-village/
-URL:https://weekendscout.app/e/seattle/winterfest-train-village/
-END:VEVENT
-BEGIN:VEVENT
-UID:seattle-winterfest-train-village-sun-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261220T180000Z
-DTEND:20261221T020000Z
-SUMMARY:Winterfest Train & Village
-LOCATION:Armory\, Seattle Center\, 305 Harrison St\, Seattle\, WA 98109
-DESCRIPTION:Seattle Center's beloved model train and miniature winter vill
- age inside the Armory\, open daily through Dec. 31. Kids can run the train
-  for a $2 suggested donation at set times. Free. Details: https://weekends
- cout.app/e/seattle/winterfest-train-village/
-URL:https://weekendscout.app/e/seattle/winterfest-train-village/
-END:VEVENT
-BEGIN:VEVENT
-UID:seattle-winterfest-ice-sculpting-sat-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261219T200000Z
-DTEND:20261219T220000Z
-SUMMARY:Winterfest Ice Sculpting
-LOCATION:Mural Amphitheatre\, Seattle Center\, Seattle Center\, Seattle\, 
- WA 98109
-DESCRIPTION:Carvers turn blocks of ice into sculptures in front of the cro
- wd at Seattle Center's free Saturday Winterfest series. Free. Details: htt
- ps://weekendscout.app/e/seattle/winterfest-ice-sculpting/
-URL:https://weekendscout.app/e/seattle/winterfest-ice-sculpting/
-END:VEVENT
-BEGIN:VEVENT
-UID:seattle-snowflake-lane-bellevue-fri-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261219T030000Z
-DTEND:20261219T050000Z
-SUMMARY:Snowflake Lane
-LOCATION:The Bellevue Collection\, Bellevue Way NE between NE 4th St and N
- E 8th St\, Bellevue\, WA 98004
-DESCRIPTION:A free nightly holiday parade of floats\, dancers and falling 
- snow along Bellevue Way between Bellevue Square and Lincoln Square\, throu
- gh Dec. 24. Garage parking is free. Free. Details: https://weekendscout.ap
- p/e/seattle/snowflake-lane-bellevue/
-URL:https://weekendscout.app/e/seattle/snowflake-lane-bellevue/
-END:VEVENT
-BEGIN:VEVENT
-UID:seattle-snowflake-lane-bellevue-sat-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261220T030000Z
-DTEND:20261220T050000Z
-SUMMARY:Snowflake Lane
-LOCATION:The Bellevue Collection\, Bellevue Way NE between NE 4th St and N
- E 8th St\, Bellevue\, WA 98004
-DESCRIPTION:A free nightly holiday parade of floats\, dancers and falling 
- snow along Bellevue Way between Bellevue Square and Lincoln Square\, throu
- gh Dec. 24. Garage parking is free. Free. Details: https://weekendscout.ap
- p/e/seattle/snowflake-lane-bellevue/
-URL:https://weekendscout.app/e/seattle/snowflake-lane-bellevue/
-END:VEVENT
-BEGIN:VEVENT
-UID:seattle-snowflake-lane-bellevue-sun-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261221T030000Z
-DTEND:20261221T050000Z
-SUMMARY:Snowflake Lane
-LOCATION:The Bellevue Collection\, Bellevue Way NE between NE 4th St and N
- E 8th St\, Bellevue\, WA 98004
-DESCRIPTION:A free nightly holiday parade of floats\, dancers and falling 
- snow along Bellevue Way between Bellevue Square and Lincoln Square\, throu
- gh Dec. 24. Garage parking is free. Free. Details: https://weekendscout.ap
- p/e/seattle/snowflake-lane-bellevue/
-URL:https://weekendscout.app/e/seattle/snowflake-lane-bellevue/
-END:VEVENT
-BEGIN:VEVENT
-UID:seattle-garden-dlights-fri-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261219T003000Z
-DTEND:20261219T053000Z
-SUMMARY:Garden d'Lights
-LOCATION:Bellevue Botanical Garden\, 12001 Main St\, Bellevue\, WA 98005
-DESCRIPTION:A three-quarter-mile walk through the botanical garden lit wit
- h holiday displays. Timed tickets must be bought online\; last entry 9 p.m
- .\, lights out 9:30. $10 (ages 11+)\; 10 and under free. Details: https://
- weekendscout.app/e/seattle/garden-dlights/
-URL:https://weekendscout.app/e/seattle/garden-dlights/
-END:VEVENT
-BEGIN:VEVENT
 UID:seattle-garden-dlights-sat-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261220T003000Z
-DTEND:20261220T053000Z
+DTSTAMP:20261221T083513Z
+DTSTART:20261227T003000Z
+DTEND:20261227T053000Z
 SUMMARY:Garden d'Lights
 LOCATION:Bellevue Botanical Garden\, 12001 Main St\, Bellevue\, WA 98005
 DESCRIPTION:A three-quarter-mile walk through the botanical garden lit wit
  h holiday displays. Timed tickets must be bought online\; last entry 9 p.m
- .\, lights out 9:30. $10 (ages 11+)\; 10 and under free. Details: https://
- weekendscout.app/e/seattle/garden-dlights/
+ . $10 (ages 11+)\; 10 and under free. Details: https://weekendscout.app/e/
+ seattle/garden-dlights/
 URL:https://weekendscout.app/e/seattle/garden-dlights/
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-garden-dlights-sun-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261221T003000Z
-DTEND:20261221T053000Z
+DTSTAMP:20261221T083513Z
+DTSTART:20261228T003000Z
+DTEND:20261228T053000Z
 SUMMARY:Garden d'Lights
 LOCATION:Bellevue Botanical Garden\, 12001 Main St\, Bellevue\, WA 98005
 DESCRIPTION:A three-quarter-mile walk through the botanical garden lit wit
  h holiday displays. Timed tickets must be bought online\; last entry 9 p.m
- .\, lights out 9:30. $10 (ages 11+)\; 10 and under free. Details: https://
- weekendscout.app/e/seattle/garden-dlights/
+ . $10 (ages 11+)\; 10 and under free. Details: https://weekendscout.app/e/
+ seattle/garden-dlights/
 URL:https://weekendscout.app/e/seattle/garden-dlights/
+END:VEVENT
+BEGIN:VEVENT
+UID:seattle-seattle-christmas-market-sat-0@weekendscout.app
+DTSTAMP:20261221T083513Z
+DTSTART:20261226T193000Z
+DTEND:20261227T050000Z
+SUMMARY:Seattle Christmas Market
+LOCATION:Fisher Pavilion\, Seattle Center\, 305 Harrison St\, Seattle\, WA
+  98109
+DESCRIPTION:The holiday market at Seattle Center's Fisher Pavilion stays o
+ pen after Christmas for gifts and seasonal treats. Closed Christmas Day\; 
+ check the market's site for Sunday. Tickets. Details: https://weekendscout
+ .app/e/seattle/seattle-christmas-market/
+URL:https://weekendscout.app/e/seattle/seattle-christmas-market/
+END:VEVENT
+BEGIN:VEVENT
+UID:seattle-winterfest-train-village-sat-0@weekendscout.app
+DTSTAMP:20261221T083513Z
+DTSTART:20261226T180000Z
+DTEND:20261227T020000Z
+SUMMARY:Winterfest Train & Village
+LOCATION:Armory\, Seattle Center\, 305 Harrison St\, Seattle\, WA 98109
+DESCRIPTION:Seattle Center's model train and miniature winter village insi
+ de the Armory\, open through Dec. 31. Check the site for special holiday h
+ ours. Free. Details: https://weekendscout.app/e/seattle/winterfest-train-v
+ illage/
+URL:https://weekendscout.app/e/seattle/winterfest-train-village/
+END:VEVENT
+BEGIN:VEVENT
+UID:seattle-winterfest-train-village-sun-0@weekendscout.app
+DTSTAMP:20261221T083513Z
+DTSTART:20261227T180000Z
+DTEND:20261228T020000Z
+SUMMARY:Winterfest Train & Village
+LOCATION:Armory\, Seattle Center\, 305 Harrison St\, Seattle\, WA 98109
+DESCRIPTION:Seattle Center's model train and miniature winter village insi
+ de the Armory\, open through Dec. 31. Check the site for special holiday h
+ ours. Free. Details: https://weekendscout.app/e/seattle/winterfest-train-v
+ illage/
+URL:https://weekendscout.app/e/seattle/winterfest-train-village/
+END:VEVENT
+BEGIN:VEVENT
+UID:seattle-winterfest-zaniac-comedy-2026-12-27-sun-0@weekendscout.app
+DTSTAMP:20261221T083513Z
+DTSTART:20261227T203000Z
+DTEND:20261227T223000Z
+SUMMARY:Winterfest: Zaniac Comedy Show
+LOCATION:Armory\, Seattle Center\, 305 Harrison St\, Seattle\, WA 98109
+DESCRIPTION:A free family comedy show at Seattle Center's Winterfest\, Sun
+ day at 12:30 p.m. in the Armory. Free. Details: https://weekendscout.app/e
+ /seattle/winterfest-zaniac-comedy-2026-12-27/
+URL:https://weekendscout.app/e/seattle/winterfest-zaniac-comedy-2026-12-27/
+END:VEVENT
+BEGIN:VEVENT
+UID:seattle-winterfest-tlalokan-2026-12-27-sun-0@weekendscout.app
+DTSTAMP:20261221T083513Z
+DTSTART:20261227T230000Z
+DTEND:20261228T010000Z
+SUMMARY:Winterfest: Tlalokan
+LOCATION:Armory\, Seattle Center\, 305 Harrison St\, Seattle\, WA 98109
+DESCRIPTION:Free music and dance from the Anahuac tradition\, Sunday at 3 
+ p.m. in the Armory. Free. Details: https://weekendscout.app/e/seattle/wint
+ erfest-tlalokan-2026-12-27/
+URL:https://weekendscout.app/e/seattle/winterfest-tlalokan-2026-12-27/
 END:VEVENT
 END:VCALENDAR

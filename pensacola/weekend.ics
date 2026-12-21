@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:pensacola-ballet-pensacola-nutcracker-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261221T082644Z
+DTSTAMP:20261221T083513Z
 DTSTART:20261219T010000Z
 DTEND:20261219T030000Z
 SUMMARY:Ballet Pensacola: The Nutcracker
@@ -22,7 +22,7 @@ URL:https://weekendscout.app/e/pensacola/ballet-pensacola-nutcracker-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:pensacola-ballet-pensacola-nutcracker-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261221T082644Z
+DTSTAMP:20261221T083513Z
 DTSTART:20261219T193000Z
 DTEND:20261219T213000Z
 SUMMARY:Ballet Pensacola: The Nutcracker
@@ -35,7 +35,7 @@ URL:https://weekendscout.app/e/pensacola/ballet-pensacola-nutcracker-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:pensacola-ballet-pensacola-nutcracker-2026-12-sat-1@weekendscout.app
-DTSTAMP:20261221T082644Z
+DTSTAMP:20261221T083513Z
 DTSTART:20261220T010000Z
 DTEND:20261220T030000Z
 SUMMARY:Ballet Pensacola: The Nutcracker
@@ -48,7 +48,7 @@ URL:https://weekendscout.app/e/pensacola/ballet-pensacola-nutcracker-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:pensacola-ballet-pensacola-nutcracker-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261221T082644Z
+DTSTAMP:20261221T083513Z
 DTSTART:20261220T193000Z
 DTEND:20261220T213000Z
 SUMMARY:Ballet Pensacola: The Nutcracker
@@ -61,7 +61,7 @@ URL:https://weekendscout.app/e/pensacola/ballet-pensacola-nutcracker-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:pensacola-white-tie-christmas-2026-12-18-fri-0@weekendscout.app
-DTSTAMP:20261221T082644Z
+DTSTAMP:20261221T083513Z
 DTSTART:20261219T013000Z
 DTEND:20261219T033000Z
 SUMMARY:A White Tie Christmas
@@ -73,7 +73,7 @@ URL:https://weekendscout.app/e/pensacola/white-tie-christmas-2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
 UID:pensacola-ice-flyers-macon-2026-12-19-sat-0@weekendscout.app
-DTSTAMP:20261221T082644Z
+DTSTAMP:20261221T083513Z
 DTSTART:20261220T010500Z
 DTEND:20261220T030500Z
 SUMMARY:Pensacola Ice Flyers vs. Macon Mayhem
@@ -86,7 +86,7 @@ URL:https://weekendscout.app/e/pensacola/ice-flyers-macon-2026-12-19/
 END:VEVENT
 BEGIN:VEVENT
 UID:pensacola-winterfest-polar-express-tour-2026-12-18-fri-0@weekendscout.app
-DTSTAMP:20261221T082644Z
+DTSTAMP:20261221T083513Z
 DTSTART:20261218T230000Z
 DTEND:20261219T020000Z
 SUMMARY:Winterfest: Polar Express Tour
@@ -100,7 +100,7 @@ URL:https://weekendscout.app/e/pensacola/winterfest-polar-express-tour-2026-12-1
 END:VEVENT
 BEGIN:VEVENT
 UID:pensacola-winterfest-polar-express-tour-2026-12-18-sat-0@weekendscout.app
-DTSTAMP:20261221T082644Z
+DTSTAMP:20261221T083513Z
 DTSTART:20261219T230000Z
 DTEND:20261220T020000Z
 SUMMARY:Winterfest: Polar Express Tour
@@ -114,7 +114,7 @@ URL:https://weekendscout.app/e/pensacola/winterfest-polar-express-tour-2026-12-1
 END:VEVENT
 BEGIN:VEVENT
 UID:pensacola-winterfest-polar-express-tour-2026-12-18-sun-0@weekendscout.app
-DTSTAMP:20261221T082644Z
+DTSTAMP:20261221T083513Z
 DTSTART:20261220T230000Z
 DTEND:20261221T020000Z
 SUMMARY:Winterfest: Polar Express Tour
@@ -128,7 +128,7 @@ URL:https://weekendscout.app/e/pensacola/winterfest-polar-express-tour-2026-12-1
 END:VEVENT
 BEGIN:VEVENT
 UID:pensacola-gallery-night-home-for-the-holidays-2026-12-18-fri-0@weekendscout.app
-DTSTAMP:20261221T082644Z
+DTSTAMP:20261221T083513Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 TRANSP:TRANSPARENT
@@ -142,7 +142,7 @@ URL:https://weekendscout.app/e/pensacola/gallery-night-home-for-the-holidays-202
 END:VEVENT
 BEGIN:VEVENT
 UID:pensacola-palafox-market-2026-12-19-sat-0@weekendscout.app
-DTSTAMP:20261221T082644Z
+DTSTAMP:20261221T083513Z
 DTSTART:20261219T150000Z
 DTEND:20261219T200000Z
 SUMMARY:Palafox Market
@@ -155,7 +155,7 @@ URL:https://weekendscout.app/e/pensacola/palafox-market-2026-12-19/
 END:VEVENT
 BEGIN:VEVENT
 UID:pensacola-bay-center-holiday-skate-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261221T082644Z
+DTSTAMP:20261221T083513Z
 DTSTART:20261220T033000Z
 DTEND:20261220T053000Z
 SUMMARY:Bay Center Public & Holiday Skate
@@ -168,7 +168,7 @@ URL:https://weekendscout.app/e/pensacola/bay-center-holiday-skate-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:pensacola-bay-center-holiday-skate-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261221T082644Z
+DTSTAMP:20261221T083513Z
 DTSTART:20261220T200000Z
 DTEND:20261220T220000Z
 SUMMARY:Bay Center Public & Holiday Skate
@@ -181,7 +181,7 @@ URL:https://weekendscout.app/e/pensacola/bay-center-holiday-skate-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:pensacola-bay-center-holiday-skate-2026-12-sun-1@weekendscout.app
-DTSTAMP:20261221T082644Z
+DTSTAMP:20261221T083513Z
 DTSTART:20261220T213000Z
 DTEND:20261220T233000Z
 SUMMARY:Bay Center Public & Holiday Skate
@@ -194,7 +194,7 @@ URL:https://weekendscout.app/e/pensacola/bay-center-holiday-skate-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:pensacola-bay-center-holiday-skate-2026-12-sun-2@weekendscout.app
-DTSTAMP:20261221T082644Z
+DTSTAMP:20261221T083513Z
 DTSTART:20261220T230000Z
 DTEND:20261221T010000Z
 SUMMARY:Bay Center Public & Holiday Skate
@@ -207,7 +207,7 @@ URL:https://weekendscout.app/e/pensacola/bay-center-holiday-skate-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:pensacola-bay-center-holiday-skate-2026-12-sun-3@weekendscout.app
-DTSTAMP:20261221T082644Z
+DTSTAMP:20261221T083513Z
 DTSTART:20261221T003000Z
 DTEND:20261221T023000Z
 SUMMARY:Bay Center Public & Holiday Skate

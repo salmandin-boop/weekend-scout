@@ -8,331 +8,192 @@ X-WR-CALDESC:Hand-checked weekend picks in Detroit, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:detroit-pistons-vs-cavaliers-fri-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261219T003000Z
-DTEND:20261219T023000Z
-SUMMARY:Pistons vs. Cleveland Cavaliers
-LOCATION:Little Caesars Arena\, 2645 Woodward Ave\, Detroit\, MI 48201
-DESCRIPTION:Friday night NBA downtown as the Pistons host the Cleveland Ca
- valiers. Tickets. Details: https://weekendscout.app/e/detroit/pistons-vs-c
- avaliers/
-URL:https://weekendscout.app/e/detroit/pistons-vs-cavaliers/
-END:VEVENT
-BEGIN:VEVENT
-UID:detroit-red-wings-vs-lightning-sun-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261220T220000Z
-DTEND:20261221T000000Z
-SUMMARY:Red Wings vs. Tampa Bay Lightning
-LOCATION:Little Caesars Arena\, 2645 Woodward Ave\, Detroit\, MI 48201
-DESCRIPTION:The Red Wings host the Tampa Bay Lightning in a Sunday evening
-  NHL game. Tickets. Details: https://weekendscout.app/e/detroit/red-wings-
- vs-lightning/
-URL:https://weekendscout.app/e/detroit/red-wings-vs-lightning/
-END:VEVENT
-BEGIN:VEVENT
-UID:detroit-temptations-fisher-fri-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261219T000000Z
-DTEND:20261219T020000Z
-SUMMARY:The Temptations
-LOCATION:Fisher Theatre\, 3011 W Grand Blvd\, Detroit\, MI 48202
-DESCRIPTION:Founding member Otis Williams leads the Motown legends through
-  hits like My Girl and Papa Was a Rolling Stone. Ages 5 and up. Tickets. D
- etails: https://weekendscout.app/e/detroit/temptations-fisher/
-URL:https://weekendscout.app/e/detroit/temptations-fisher/
-END:VEVENT
-BEGIN:VEVENT
-UID:detroit-rocky-in-concert-fisher-sat-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261220T000000Z
-DTEND:20261220T020000Z
-SUMMARY:Rocky in Concert
-LOCATION:Fisher Theatre\, 3011 W Grand Blvd\, Detroit\, MI 48202
-DESCRIPTION:The original Rocky plays on the big screen while a full sympho
- ny orchestra performs Bill Conti's score live. About two hours with interm
- ission. Tickets. Details: https://weekendscout.app/e/detroit/rocky-in-conc
- ert-fisher/
-URL:https://weekendscout.app/e/detroit/rocky-in-concert-fisher/
-END:VEVENT
-BEGIN:VEVENT
-UID:detroit-hip-hop-nutcracker-fisher-sun-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261220T200000Z
-DTEND:20261220T220000Z
-SUMMARY:The Hip Hop Nutcracker
-LOCATION:Fisher Theatre\, 3011 W Grand Blvd\, Detroit\, MI 48202
-DESCRIPTION:Tchaikovsky meets hip hop dance\, with a DJ\, a violinist and 
- an opening set from MC Kurtis Blow. Recommended for ages 5 and up. Tickets
- . Details: https://weekendscout.app/e/detroit/hip-hop-nutcracker-fisher/
-URL:https://weekendscout.app/e/detroit/hip-hop-nutcracker-fisher/
-END:VEVENT
-BEGIN:VEVENT
-UID:detroit-twas-the-night-before-cirque-fox-fri-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261219T003000Z
-DTEND:20261219T023000Z
-SUMMARY:'Twas The Night Before… by Cirque du Soleil
-LOCATION:Fox Theatre\, 2211 Woodward Ave\, Detroit\, MI 48201
-DESCRIPTION:Cirque du Soleil's holiday show\, inspired by A Visit from Sai
- nt Nicholas\, with aerial straps\, hoop diving and a cast of 26. Seven sho
- ws this weekend. Tickets. Details: https://weekendscout.app/e/detroit/twas
- -the-night-before-cirque-fox/
-URL:https://weekendscout.app/e/detroit/twas-the-night-before-cirque-fox/
-END:VEVENT
-BEGIN:VEVENT
 UID:detroit-twas-the-night-before-cirque-fox-sat-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261219T180000Z
-DTEND:20261219T200000Z
+DTSTAMP:20261221T083513Z
+DTSTART:20261226T180000Z
+DTEND:20261226T200000Z
 SUMMARY:'Twas The Night Before… by Cirque du Soleil
 LOCATION:Fox Theatre\, 2211 Woodward Ave\, Detroit\, MI 48201
 DESCRIPTION:Cirque du Soleil's holiday show\, inspired by A Visit from Sai
- nt Nicholas\, with aerial straps\, hoop diving and a cast of 26. Seven sho
- ws this weekend. Tickets. Details: https://weekendscout.app/e/detroit/twas
- -the-night-before-cirque-fox/
+ nt Nicholas\, wraps up with five shows Saturday and Sunday. Doors open an 
+ hour before each show. Tickets. Details: https://weekendscout.app/e/detroi
+ t/twas-the-night-before-cirque-fox/
 URL:https://weekendscout.app/e/detroit/twas-the-night-before-cirque-fox/
 END:VEVENT
 BEGIN:VEVENT
 UID:detroit-twas-the-night-before-cirque-fox-sat-1@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261219T210000Z
-DTEND:20261219T230000Z
+DTSTAMP:20261221T083513Z
+DTSTART:20261226T210000Z
+DTEND:20261226T230000Z
 SUMMARY:'Twas The Night Before… by Cirque du Soleil
 LOCATION:Fox Theatre\, 2211 Woodward Ave\, Detroit\, MI 48201
 DESCRIPTION:Cirque du Soleil's holiday show\, inspired by A Visit from Sai
- nt Nicholas\, with aerial straps\, hoop diving and a cast of 26. Seven sho
- ws this weekend. Tickets. Details: https://weekendscout.app/e/detroit/twas
- -the-night-before-cirque-fox/
+ nt Nicholas\, wraps up with five shows Saturday and Sunday. Doors open an 
+ hour before each show. Tickets. Details: https://weekendscout.app/e/detroi
+ t/twas-the-night-before-cirque-fox/
 URL:https://weekendscout.app/e/detroit/twas-the-night-before-cirque-fox/
 END:VEVENT
 BEGIN:VEVENT
 UID:detroit-twas-the-night-before-cirque-fox-sat-2@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261220T003000Z
-DTEND:20261220T023000Z
+DTSTAMP:20261221T083513Z
+DTSTART:20261227T003000Z
+DTEND:20261227T023000Z
 SUMMARY:'Twas The Night Before… by Cirque du Soleil
 LOCATION:Fox Theatre\, 2211 Woodward Ave\, Detroit\, MI 48201
 DESCRIPTION:Cirque du Soleil's holiday show\, inspired by A Visit from Sai
- nt Nicholas\, with aerial straps\, hoop diving and a cast of 26. Seven sho
- ws this weekend. Tickets. Details: https://weekendscout.app/e/detroit/twas
- -the-night-before-cirque-fox/
+ nt Nicholas\, wraps up with five shows Saturday and Sunday. Doors open an 
+ hour before each show. Tickets. Details: https://weekendscout.app/e/detroi
+ t/twas-the-night-before-cirque-fox/
 URL:https://weekendscout.app/e/detroit/twas-the-night-before-cirque-fox/
 END:VEVENT
 BEGIN:VEVENT
 UID:detroit-twas-the-night-before-cirque-fox-sun-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261220T170000Z
-DTEND:20261220T190000Z
+DTSTAMP:20261221T083513Z
+DTSTART:20261227T170000Z
+DTEND:20261227T190000Z
 SUMMARY:'Twas The Night Before… by Cirque du Soleil
 LOCATION:Fox Theatre\, 2211 Woodward Ave\, Detroit\, MI 48201
 DESCRIPTION:Cirque du Soleil's holiday show\, inspired by A Visit from Sai
- nt Nicholas\, with aerial straps\, hoop diving and a cast of 26. Seven sho
- ws this weekend. Tickets. Details: https://weekendscout.app/e/detroit/twas
- -the-night-before-cirque-fox/
+ nt Nicholas\, wraps up with five shows Saturday and Sunday. Doors open an 
+ hour before each show. Tickets. Details: https://weekendscout.app/e/detroi
+ t/twas-the-night-before-cirque-fox/
 URL:https://weekendscout.app/e/detroit/twas-the-night-before-cirque-fox/
 END:VEVENT
 BEGIN:VEVENT
 UID:detroit-twas-the-night-before-cirque-fox-sun-1@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261220T200000Z
-DTEND:20261220T220000Z
+DTSTAMP:20261221T083513Z
+DTSTART:20261227T200000Z
+DTEND:20261227T220000Z
 SUMMARY:'Twas The Night Before… by Cirque du Soleil
 LOCATION:Fox Theatre\, 2211 Woodward Ave\, Detroit\, MI 48201
 DESCRIPTION:Cirque du Soleil's holiday show\, inspired by A Visit from Sai
- nt Nicholas\, with aerial straps\, hoop diving and a cast of 26. Seven sho
- ws this weekend. Tickets. Details: https://weekendscout.app/e/detroit/twas
- -the-night-before-cirque-fox/
+ nt Nicholas\, wraps up with five shows Saturday and Sunday. Doors open an 
+ hour before each show. Tickets. Details: https://weekendscout.app/e/detroi
+ t/twas-the-night-before-cirque-fox/
 URL:https://weekendscout.app/e/detroit/twas-the-night-before-cirque-fox/
 END:VEVENT
 BEGIN:VEVENT
-UID:detroit-twas-the-night-before-cirque-fox-sun-2@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261220T230000Z
-DTEND:20261221T010000Z
-SUMMARY:'Twas The Night Before… by Cirque du Soleil
-LOCATION:Fox Theatre\, 2211 Woodward Ave\, Detroit\, MI 48201
-DESCRIPTION:Cirque du Soleil's holiday show\, inspired by A Visit from Sai
- nt Nicholas\, with aerial straps\, hoop diving and a cast of 26. Seven sho
- ws this weekend. Tickets. Details: https://weekendscout.app/e/detroit/twas
- -the-night-before-cirque-fox/
-URL:https://weekendscout.app/e/detroit/twas-the-night-before-cirque-fox/
-END:VEVENT
-BEGIN:VEVENT
-UID:detroit-sam-tallent-comedy-castle-fri-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261219T001500Z
-DTEND:20261219T021500Z
-SUMMARY:Sam Tallent
-LOCATION:Mark Ridley's Comedy Castle\, 310 S Troy St\, Royal Oak\, MI 4806
- 7
-DESCRIPTION:Stand-up from comedian and novelist Sam Tallent. Two-item mini
- mum per person. $31–$32. Details: https://weekendscout.app/e/detroit/sam
- -tallent-comedy-castle/
-URL:https://weekendscout.app/e/detroit/sam-tallent-comedy-castle/
-END:VEVENT
-BEGIN:VEVENT
-UID:detroit-sam-tallent-comedy-castle-fri-1@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261219T024500Z
-DTEND:20261219T044500Z
-SUMMARY:Sam Tallent
-LOCATION:Mark Ridley's Comedy Castle\, 310 S Troy St\, Royal Oak\, MI 4806
- 7
-DESCRIPTION:Stand-up from comedian and novelist Sam Tallent. Two-item mini
- mum per person. $31–$32. Details: https://weekendscout.app/e/detroit/sam
- -tallent-comedy-castle/
-URL:https://weekendscout.app/e/detroit/sam-tallent-comedy-castle/
-END:VEVENT
-BEGIN:VEVENT
-UID:detroit-sam-tallent-comedy-castle-sat-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261220T000000Z
-DTEND:20261220T020000Z
-SUMMARY:Sam Tallent
-LOCATION:Mark Ridley's Comedy Castle\, 310 S Troy St\, Royal Oak\, MI 4806
- 7
-DESCRIPTION:Stand-up from comedian and novelist Sam Tallent. Two-item mini
- mum per person. $31–$32. Details: https://weekendscout.app/e/detroit/sam
- -tallent-comedy-castle/
-URL:https://weekendscout.app/e/detroit/sam-tallent-comedy-castle/
-END:VEVENT
-BEGIN:VEVENT
-UID:detroit-sam-tallent-comedy-castle-sat-1@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261220T023000Z
-DTEND:20261220T043000Z
-SUMMARY:Sam Tallent
-LOCATION:Mark Ridley's Comedy Castle\, 310 S Troy St\, Royal Oak\, MI 4806
- 7
-DESCRIPTION:Stand-up from comedian and novelist Sam Tallent. Two-item mini
- mum per person. $31–$32. Details: https://weekendscout.app/e/detroit/sam
- -tallent-comedy-castle/
-URL:https://weekendscout.app/e/detroit/sam-tallent-comedy-castle/
-END:VEVENT
-BEGIN:VEVENT
-UID:detroit-wild-lights-detroit-zoo-fri-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261218T220000Z
-DTEND:20261219T033000Z
-SUMMARY:Wild Lights at the Detroit Zoo
-LOCATION:Detroit Zoo\, 8450 W 10 Mile Rd\, Royal Oak\, MI 48067
-DESCRIPTION:An evening walk through the zoo lit up with holiday light disp
- lays. Tickets from $17 online ($27 at the gate)\; parking is $8. Runs thro
- ugh Dec 23. From $17. Details: https://weekendscout.app/e/detroit/wild-lig
- hts-detroit-zoo/
-URL:https://weekendscout.app/e/detroit/wild-lights-detroit-zoo/
-END:VEVENT
-BEGIN:VEVENT
-UID:detroit-wild-lights-detroit-zoo-sat-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261219T220000Z
-DTEND:20261220T033000Z
-SUMMARY:Wild Lights at the Detroit Zoo
-LOCATION:Detroit Zoo\, 8450 W 10 Mile Rd\, Royal Oak\, MI 48067
-DESCRIPTION:An evening walk through the zoo lit up with holiday light disp
- lays. Tickets from $17 online ($27 at the gate)\; parking is $8. Runs thro
- ugh Dec 23. From $17. Details: https://weekendscout.app/e/detroit/wild-lig
- hts-detroit-zoo/
-URL:https://weekendscout.app/e/detroit/wild-lights-detroit-zoo/
-END:VEVENT
-BEGIN:VEVENT
-UID:detroit-wild-lights-detroit-zoo-sun-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261220T220000Z
-DTEND:20261221T020000Z
-SUMMARY:Wild Lights at the Detroit Zoo
-LOCATION:Detroit Zoo\, 8450 W 10 Mile Rd\, Royal Oak\, MI 48067
-DESCRIPTION:An evening walk through the zoo lit up with holiday light disp
- lays. Tickets from $17 online ($27 at the gate)\; parking is $8. Runs thro
- ugh Dec 23. From $17. Details: https://weekendscout.app/e/detroit/wild-lig
- hts-detroit-zoo/
-URL:https://weekendscout.app/e/detroit/wild-lights-detroit-zoo/
-END:VEVENT
-BEGIN:VEVENT
-UID:detroit-downtown-detroit-markets-fri-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261218T160000Z
-DTEND:20261219T030000Z
-SUMMARY:Downtown Detroit Markets
-LOCATION:Cadillac Square\, 60 Cadillac Square\, Detroit\, MI 48226
-DESCRIPTION:Holiday market cabins with local small businesses next to Camp
- us Martius\, plus the heated Cadillac Lodge for drinks and snacks. Free. D
- etails: https://weekendscout.app/e/detroit/downtown-detroit-markets/
-URL:https://weekendscout.app/e/detroit/downtown-detroit-markets/
-END:VEVENT
-BEGIN:VEVENT
-UID:detroit-downtown-detroit-markets-sat-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261219T160000Z
-DTEND:20261220T030000Z
-SUMMARY:Downtown Detroit Markets
-LOCATION:Cadillac Square\, 60 Cadillac Square\, Detroit\, MI 48226
-DESCRIPTION:Holiday market cabins with local small businesses next to Camp
- us Martius\, plus the heated Cadillac Lodge for drinks and snacks. Free. D
- etails: https://weekendscout.app/e/detroit/downtown-detroit-markets/
-URL:https://weekendscout.app/e/detroit/downtown-detroit-markets/
-END:VEVENT
-BEGIN:VEVENT
-UID:detroit-downtown-detroit-markets-sun-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261220T160000Z
-DTEND:20261221T000000Z
-SUMMARY:Downtown Detroit Markets
-LOCATION:Cadillac Square\, 60 Cadillac Square\, Detroit\, MI 48226
-DESCRIPTION:Holiday market cabins with local small businesses next to Camp
- us Martius\, plus the heated Cadillac Lodge for drinks and snacks. Free. D
- etails: https://weekendscout.app/e/detroit/downtown-detroit-markets/
-URL:https://weekendscout.app/e/detroit/downtown-detroit-markets/
-END:VEVENT
-BEGIN:VEVENT
-UID:detroit-eastern-market-holiday-market-sun-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261220T150000Z
-DTEND:20261220T210000Z
-SUMMARY:Eastern Market Holiday Market
-LOCATION:Eastern Market\, 2934 Russell St\, Detroit\, MI 48207
-DESCRIPTION:The last Sunday holiday market of the season\, with Michigan-m
- ade gifts\, art and jewelry\, plus Christmas tree vendors outside Sheds 5 
- and 6. Free. Details: https://weekendscout.app/e/detroit/eastern-market-ho
- liday-market/
-URL:https://weekendscout.app/e/detroit/eastern-market-holiday-market/
-END:VEVENT
-BEGIN:VEVENT
-UID:detroit-rink-campus-martius-fri-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261218T160000Z
-DTEND:20261218T180000Z
-SUMMARY:The Rink at Campus Martius Park
-LOCATION:Campus Martius Park\, 800 Woodward Ave\, Detroit\, MI 48226
-DESCRIPTION:Downtown's outdoor skating rink\, open until midnight Friday a
- nd Saturday. Adults $14\, kids 12 and under $10\, skate rental $5. $14. De
- tails: https://weekendscout.app/e/detroit/rink-campus-martius/
-URL:https://weekendscout.app/e/detroit/rink-campus-martius/
+UID:detroit-pistons-blazers-2026-12-27-sun-0@weekendscout.app
+DTSTAMP:20261221T083513Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:Pistons vs. Portland Trail Blazers
+LOCATION:Little Caesars Arena\, 2645 Woodward Ave\, Detroit\, MI 48201
+DESCRIPTION:The Pistons are back home Sunday to host Portland. Check the t
+ eam schedule for tip-off time. Tickets. Details: https://weekendscout.app/
+ e/detroit/pistons-blazers-2026-12-27/
+URL:https://weekendscout.app/e/detroit/pistons-blazers-2026-12-27/
 END:VEVENT
 BEGIN:VEVENT
 UID:detroit-rink-campus-martius-sat-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261219T160000Z
-DTEND:20261219T180000Z
+DTSTAMP:20261221T083513Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
 SUMMARY:The Rink at Campus Martius Park
 LOCATION:Campus Martius Park\, 800 Woodward Ave\, Detroit\, MI 48226
-DESCRIPTION:Downtown's outdoor skating rink\, open until midnight Friday a
- nd Saturday. Adults $14\, kids 12 and under $10\, skate rental $5. $14. De
- tails: https://weekendscout.app/e/detroit/rink-campus-martius/
+DESCRIPTION:Downtown's outdoor skating rink beside the city Christmas tree
+ . Adults $14\, kids 12 and under $10\, skate rental $5\; check the site fo
+ r holiday-week hours. $14. Details: https://weekendscout.app/e/detroit/rin
+ k-campus-martius/
 URL:https://weekendscout.app/e/detroit/rink-campus-martius/
 END:VEVENT
 BEGIN:VEVENT
 UID:detroit-rink-campus-martius-sun-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261220T160000Z
-DTEND:20261221T030000Z
+DTSTAMP:20261221T083513Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
 SUMMARY:The Rink at Campus Martius Park
 LOCATION:Campus Martius Park\, 800 Woodward Ave\, Detroit\, MI 48226
-DESCRIPTION:Downtown's outdoor skating rink\, open until midnight Friday a
- nd Saturday. Adults $14\, kids 12 and under $10\, skate rental $5. $14. De
- tails: https://weekendscout.app/e/detroit/rink-campus-martius/
+DESCRIPTION:Downtown's outdoor skating rink beside the city Christmas tree
+ . Adults $14\, kids 12 and under $10\, skate rental $5\; check the site fo
+ r holiday-week hours. $14. Details: https://weekendscout.app/e/detroit/rin
+ k-campus-martius/
 URL:https://weekendscout.app/e/detroit/rink-campus-martius/
+END:VEVENT
+BEGIN:VEVENT
+UID:detroit-eastern-market-saturday-sat-0@weekendscout.app
+DTSTAMP:20261221T083513Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
+SUMMARY:Eastern Market
+LOCATION:Eastern Market\, 2934 Russell St\, Detroit\, MI 48207
+DESCRIPTION:Detroit's historic public market is busiest on Saturdays\, wit
+ h produce\, food and local goods. Confirm the day-after-Christmas market o
+ n the site before you go. Free entry. Details: https://weekendscout.app/e/
+ detroit/eastern-market-saturday/
+URL:https://weekendscout.app/e/detroit/eastern-market-saturday/
+END:VEVENT
+BEGIN:VEVENT
+UID:detroit-dia-rivera-court-sat-0@weekendscout.app
+DTSTAMP:20261221T083513Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
+SUMMARY:Detroit Institute of Arts
+LOCATION:Detroit Institute of Arts\, 5200 Woodward Ave\, Detroit\, MI 4820
+ 2
+DESCRIPTION:See Diego Rivera's Detroit Industry murals at one of the count
+ ry's major art museums. Check the site for holiday hours and who gets in f
+ ree. Tickets. Details: https://weekendscout.app/e/detroit/dia-rivera-court
+ /
+URL:https://weekendscout.app/e/detroit/dia-rivera-court/
+END:VEVENT
+BEGIN:VEVENT
+UID:detroit-dia-rivera-court-sun-0@weekendscout.app
+DTSTAMP:20261221T083513Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:Detroit Institute of Arts
+LOCATION:Detroit Institute of Arts\, 5200 Woodward Ave\, Detroit\, MI 4820
+ 2
+DESCRIPTION:See Diego Rivera's Detroit Industry murals at one of the count
+ ry's major art museums. Check the site for holiday hours and who gets in f
+ ree. Tickets. Details: https://weekendscout.app/e/detroit/dia-rivera-court
+ /
+URL:https://weekendscout.app/e/detroit/dia-rivera-court/
+END:VEVENT
+BEGIN:VEVENT
+UID:detroit-detroit-riverwalk-winter-fri-0@weekendscout.app
+DTSTAMP:20261221T083513Z
+DTSTART:20261225T110000Z
+DTEND:20261226T030000Z
+SUMMARY:Detroit International RiverWalk
+LOCATION:Detroit International RiverWalk\, 1340 Atwater St\, Detroit\, MI 
+ 48207
+DESCRIPTION:A riverside path with skyline and Canada views\, open daily 6 
+ am to 10 pm. A free walk any day of the holiday weekend. Free. Details: ht
+ tps://weekendscout.app/e/detroit/detroit-riverwalk-winter/
+URL:https://weekendscout.app/e/detroit/detroit-riverwalk-winter/
+END:VEVENT
+BEGIN:VEVENT
+UID:detroit-detroit-riverwalk-winter-sat-0@weekendscout.app
+DTSTAMP:20261221T083513Z
+DTSTART:20261226T110000Z
+DTEND:20261227T030000Z
+SUMMARY:Detroit International RiverWalk
+LOCATION:Detroit International RiverWalk\, 1340 Atwater St\, Detroit\, MI 
+ 48207
+DESCRIPTION:A riverside path with skyline and Canada views\, open daily 6 
+ am to 10 pm. A free walk any day of the holiday weekend. Free. Details: ht
+ tps://weekendscout.app/e/detroit/detroit-riverwalk-winter/
+URL:https://weekendscout.app/e/detroit/detroit-riverwalk-winter/
+END:VEVENT
+BEGIN:VEVENT
+UID:detroit-detroit-riverwalk-winter-sun-0@weekendscout.app
+DTSTAMP:20261221T083513Z
+DTSTART:20261227T110000Z
+DTEND:20261228T030000Z
+SUMMARY:Detroit International RiverWalk
+LOCATION:Detroit International RiverWalk\, 1340 Atwater St\, Detroit\, MI 
+ 48207
+DESCRIPTION:A riverside path with skyline and Canada views\, open daily 6 
+ am to 10 pm. A free walk any day of the holiday weekend. Free. Details: ht
+ tps://weekendscout.app/e/detroit/detroit-riverwalk-winter/
+URL:https://weekendscout.app/e/detroit/detroit-riverwalk-winter/
 END:VEVENT
 END:VCALENDAR

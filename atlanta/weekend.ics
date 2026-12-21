@@ -8,296 +8,232 @@ X-WR-CALDESC:Hand-checked weekend picks in Atlanta, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:atlanta-atlanta-ballet-nutcracker-fri-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261219T003000Z
-DTEND:20261219T023000Z
-SUMMARY:Atlanta Ballet's The Nutcracker
-LOCATION:Cobb Energy Performing Arts Centre\, 2800 Cobb Galleria Pkwy\, At
- lanta\, GA 30339
-DESCRIPTION:Atlanta Ballet's holiday Nutcracker\, with five performances t
- his weekend and more through Dec. 26. Tickets. Details: https://weekendsco
- ut.app/e/atlanta/atlanta-ballet-nutcracker/
-URL:https://weekendscout.app/e/atlanta/atlanta-ballet-nutcracker/
+UID:atlanta-hip-hop-nutcracker-fox-2026-sat-0@weekendscout.app
+DTSTAMP:20261221T083513Z
+DTSTART:20261227T000000Z
+DTEND:20261227T020000Z
+SUMMARY:The Hip Hop Nutcracker
+LOCATION:Fox Theatre\, 660 Peachtree St NE\, Atlanta\, GA 30308
+DESCRIPTION:Tchaikovsky's classic remade with hip hop dance\, one night on
+ ly at the Fox. Doors open at 6 p.m. Ticket prices vary. Details: https://w
+ eekendscout.app/e/atlanta/hip-hop-nutcracker-fox-2026/
+URL:https://weekendscout.app/e/atlanta/hip-hop-nutcracker-fox-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:atlanta-atlanta-ballet-nutcracker-sat-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261219T190000Z
-DTEND:20261219T210000Z
+DTSTAMP:20261221T083513Z
+DTSTART:20261226T190000Z
+DTEND:20261226T210000Z
 SUMMARY:Atlanta Ballet's The Nutcracker
 LOCATION:Cobb Energy Performing Arts Centre\, 2800 Cobb Galleria Pkwy\, At
  lanta\, GA 30339
-DESCRIPTION:Atlanta Ballet's holiday Nutcracker\, with five performances t
- his weekend and more through Dec. 26. Tickets. Details: https://weekendsco
- ut.app/e/atlanta/atlanta-ballet-nutcracker/
+DESCRIPTION:The last performance of Atlanta Ballet's holiday Nutcracker\, 
+ Saturday at 2 p.m. Doors open 90 minutes before the show. Tickets. Details
+ : https://weekendscout.app/e/atlanta/atlanta-ballet-nutcracker/
 URL:https://weekendscout.app/e/atlanta/atlanta-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
-UID:atlanta-atlanta-ballet-nutcracker-sat-1@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261220T003000Z
-DTEND:20261220T023000Z
-SUMMARY:Atlanta Ballet's The Nutcracker
-LOCATION:Cobb Energy Performing Arts Centre\, 2800 Cobb Galleria Pkwy\, At
- lanta\, GA 30339
-DESCRIPTION:Atlanta Ballet's holiday Nutcracker\, with five performances t
- his weekend and more through Dec. 26. Tickets. Details: https://weekendsco
- ut.app/e/atlanta/atlanta-ballet-nutcracker/
-URL:https://weekendscout.app/e/atlanta/atlanta-ballet-nutcracker/
-END:VEVENT
-BEGIN:VEVENT
-UID:atlanta-atlanta-ballet-nutcracker-sun-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261220T190000Z
-DTEND:20261220T210000Z
-SUMMARY:Atlanta Ballet's The Nutcracker
-LOCATION:Cobb Energy Performing Arts Centre\, 2800 Cobb Galleria Pkwy\, At
- lanta\, GA 30339
-DESCRIPTION:Atlanta Ballet's holiday Nutcracker\, with five performances t
- his weekend and more through Dec. 26. Tickets. Details: https://weekendsco
- ut.app/e/atlanta/atlanta-ballet-nutcracker/
-URL:https://weekendscout.app/e/atlanta/atlanta-ballet-nutcracker/
-END:VEVENT
-BEGIN:VEVENT
-UID:atlanta-atlanta-ballet-nutcracker-sun-1@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261221T003000Z
-DTEND:20261221T023000Z
-SUMMARY:Atlanta Ballet's The Nutcracker
-LOCATION:Cobb Energy Performing Arts Centre\, 2800 Cobb Galleria Pkwy\, At
- lanta\, GA 30339
-DESCRIPTION:Atlanta Ballet's holiday Nutcracker\, with five performances t
- his weekend and more through Dec. 26. Tickets. Details: https://weekendsco
- ut.app/e/atlanta/atlanta-ballet-nutcracker/
-URL:https://weekendscout.app/e/atlanta/atlanta-ballet-nutcracker/
-END:VEVENT
-BEGIN:VEVENT
-UID:atlanta-mrs-doubtfire-fox-2026-fri-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261219T003000Z
-DTEND:20261219T023000Z
-SUMMARY:Mrs. Doubtfire
-LOCATION:Fox Theatre\, 660 Peachtree St NE\, Atlanta\, GA 30308
-DESCRIPTION:The Broadway musical comedy based on the Robin Williams film\,
-  on tour at the Fox. Its one-week Atlanta run ends Sunday. From $49. Detai
- ls: https://weekendscout.app/e/atlanta/mrs-doubtfire-fox-2026/
-URL:https://weekendscout.app/e/atlanta/mrs-doubtfire-fox-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:atlanta-mrs-doubtfire-fox-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261219T190000Z
-DTEND:20261219T210000Z
-SUMMARY:Mrs. Doubtfire
-LOCATION:Fox Theatre\, 660 Peachtree St NE\, Atlanta\, GA 30308
-DESCRIPTION:The Broadway musical comedy based on the Robin Williams film\,
-  on tour at the Fox. Its one-week Atlanta run ends Sunday. From $49. Detai
- ls: https://weekendscout.app/e/atlanta/mrs-doubtfire-fox-2026/
-URL:https://weekendscout.app/e/atlanta/mrs-doubtfire-fox-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:atlanta-mrs-doubtfire-fox-2026-sat-1@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261220T003000Z
-DTEND:20261220T023000Z
-SUMMARY:Mrs. Doubtfire
-LOCATION:Fox Theatre\, 660 Peachtree St NE\, Atlanta\, GA 30308
-DESCRIPTION:The Broadway musical comedy based on the Robin Williams film\,
-  on tour at the Fox. Its one-week Atlanta run ends Sunday. From $49. Detai
- ls: https://weekendscout.app/e/atlanta/mrs-doubtfire-fox-2026/
-URL:https://weekendscout.app/e/atlanta/mrs-doubtfire-fox-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:atlanta-mrs-doubtfire-fox-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261220T180000Z
-DTEND:20261220T200000Z
-SUMMARY:Mrs. Doubtfire
-LOCATION:Fox Theatre\, 660 Peachtree St NE\, Atlanta\, GA 30308
-DESCRIPTION:The Broadway musical comedy based on the Robin Williams film\,
-  on tour at the Fox. Its one-week Atlanta run ends Sunday. From $49. Detai
- ls: https://weekendscout.app/e/atlanta/mrs-doubtfire-fox-2026/
-URL:https://weekendscout.app/e/atlanta/mrs-doubtfire-fox-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:atlanta-mrs-doubtfire-fox-2026-sun-1@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261220T233000Z
-DTEND:20261221T013000Z
-SUMMARY:Mrs. Doubtfire
-LOCATION:Fox Theatre\, 660 Peachtree St NE\, Atlanta\, GA 30308
-DESCRIPTION:The Broadway musical comedy based on the Robin Williams film\,
-  on tour at the Fox. Its one-week Atlanta run ends Sunday. From $49. Detai
- ls: https://weekendscout.app/e/atlanta/mrs-doubtfire-fox-2026/
-URL:https://weekendscout.app/e/atlanta/mrs-doubtfire-fox-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:atlanta-celtic-woman-aso-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261220T010000Z
-DTEND:20261220T030000Z
-SUMMARY:Celtic Woman
-LOCATION:Atlanta Symphony Hall\, 1280 Peachtree St NE\, Atlanta\, GA 30309
-DESCRIPTION:Celtic Woman brings its Irish holiday concert to Symphony Hall
-  for two performances\, Saturday night and Sunday afternoon. Tickets. Deta
- ils: https://weekendscout.app/e/atlanta/celtic-woman-aso-2026/
-URL:https://weekendscout.app/e/atlanta/celtic-woman-aso-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:atlanta-celtic-woman-aso-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261220T200000Z
-DTEND:20261220T220000Z
-SUMMARY:Celtic Woman
-LOCATION:Atlanta Symphony Hall\, 1280 Peachtree St NE\, Atlanta\, GA 30309
-DESCRIPTION:Celtic Woman brings its Irish holiday concert to Symphony Hall
-  for two performances\, Saturday night and Sunday afternoon. Tickets. Deta
- ils: https://weekendscout.app/e/atlanta/celtic-woman-aso-2026/
-URL:https://weekendscout.app/e/atlanta/celtic-woman-aso-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:atlanta-hawks-magic-2026-12-19-sat-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261220T000000Z
-DTEND:20261220T020000Z
-SUMMARY:Atlanta Hawks vs. Orlando Magic
-LOCATION:State Farm Arena\, 1 State Farm Dr\, Atlanta\, GA 30303
-DESCRIPTION:The Hawks host division rival Orlando on Saturday night downto
- wn. Tickets. Details: https://weekendscout.app/e/atlanta/hawks-magic-2026-
- 12-19/
-URL:https://weekendscout.app/e/atlanta/hawks-magic-2026-12-19/
-END:VEVENT
-BEGIN:VEVENT
-UID:atlanta-hawks-thunder-2026-12-20-sun-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261221T000000Z
-DTEND:20261221T020000Z
-SUMMARY:Atlanta Hawks vs. Oklahoma City Thunder
-LOCATION:State Farm Arena\, 1 State Farm Dr\, Atlanta\, GA 30303
-DESCRIPTION:The Hawks take on the Oklahoma City Thunder in a Sunday night 
- home game. Tickets. Details: https://weekendscout.app/e/atlanta/hawks-thun
- der-2026-12-20/
-URL:https://weekendscout.app/e/atlanta/hawks-thunder-2026-12-20/
-END:VEVENT
-BEGIN:VEVENT
-UID:atlanta-garden-lights-holiday-nights-fri-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261218T220000Z
-DTEND:20261219T000000Z
-SUMMARY:Garden Lights\, Holiday Nights
-LOCATION:Atlanta Botanical Garden\, 1345 Piedmont Ave NE\, Atlanta\, GA 30
- 309
-DESCRIPTION:The Garden's big holiday light show\, open nightly from 5 p.m.
-  through Jan. 10. Timed-entry tickets are required\; lower-priced Night Li
- ght tickets cover entry after 9:30 p.m. Night Light tickets from $19.95. D
- etails: https://weekendscout.app/e/atlanta/garden-lights-holiday-nights/
-URL:https://weekendscout.app/e/atlanta/garden-lights-holiday-nights/
-END:VEVENT
-BEGIN:VEVENT
-UID:atlanta-garden-lights-holiday-nights-sat-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261219T220000Z
-DTEND:20261220T000000Z
-SUMMARY:Garden Lights\, Holiday Nights
-LOCATION:Atlanta Botanical Garden\, 1345 Piedmont Ave NE\, Atlanta\, GA 30
- 309
-DESCRIPTION:The Garden's big holiday light show\, open nightly from 5 p.m.
-  through Jan. 10. Timed-entry tickets are required\; lower-priced Night Li
- ght tickets cover entry after 9:30 p.m. Night Light tickets from $19.95. D
- etails: https://weekendscout.app/e/atlanta/garden-lights-holiday-nights/
-URL:https://weekendscout.app/e/atlanta/garden-lights-holiday-nights/
-END:VEVENT
-BEGIN:VEVENT
-UID:atlanta-garden-lights-holiday-nights-sun-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261220T220000Z
-DTEND:20261221T000000Z
-SUMMARY:Garden Lights\, Holiday Nights
-LOCATION:Atlanta Botanical Garden\, 1345 Piedmont Ave NE\, Atlanta\, GA 30
- 309
-DESCRIPTION:The Garden's big holiday light show\, open nightly from 5 p.m.
-  through Jan. 10. Timed-entry tickets are required\; lower-priced Night Li
- ght tickets cover entry after 9:30 p.m. Night Light tickets from $19.95. D
- etails: https://weekendscout.app/e/atlanta/garden-lights-holiday-nights/
-URL:https://weekendscout.app/e/atlanta/garden-lights-holiday-nights/
-END:VEVENT
-BEGIN:VEVENT
-UID:atlanta-lights-on-the-loop-fri-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261218T223000Z
-DTEND:20261219T040000Z
-SUMMARY:Lights on the Loop
-LOCATION:Alpha Loop\, Alpha Loop\, Alpharetta\, GA 30009
-DESCRIPTION:Alpharetta's free holiday light display along the Alpha Loop t
- rail\, lit nightly through Jan. 4. This is Pet-Friendly Weekend (Fri–Sat
- )\, and leashed pets are welcome. Free. Details: https://weekendscout.app/
- e/atlanta/lights-on-the-loop/
-URL:https://weekendscout.app/e/atlanta/lights-on-the-loop/
-END:VEVENT
-BEGIN:VEVENT
-UID:atlanta-lights-on-the-loop-sat-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261219T223000Z
-DTEND:20261220T040000Z
-SUMMARY:Lights on the Loop
-LOCATION:Alpha Loop\, Alpha Loop\, Alpharetta\, GA 30009
-DESCRIPTION:Alpharetta's free holiday light display along the Alpha Loop t
- rail\, lit nightly through Jan. 4. This is Pet-Friendly Weekend (Fri–Sat
- )\, and leashed pets are welcome. Free. Details: https://weekendscout.app/
- e/atlanta/lights-on-the-loop/
-URL:https://weekendscout.app/e/atlanta/lights-on-the-loop/
-END:VEVENT
-BEGIN:VEVENT
-UID:atlanta-lights-on-the-loop-sun-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261220T223000Z
-DTEND:20261221T040000Z
-SUMMARY:Lights on the Loop
-LOCATION:Alpha Loop\, Alpha Loop\, Alpharetta\, GA 30009
-DESCRIPTION:Alpharetta's free holiday light display along the Alpha Loop t
- rail\, lit nightly through Jan. 4. This is Pet-Friendly Weekend (Fri–Sat
- )\, and leashed pets are welcome. Free. Details: https://weekendscout.app/
- e/atlanta/lights-on-the-loop/
-URL:https://weekendscout.app/e/atlanta/lights-on-the-loop/
-END:VEVENT
-BEGIN:VEVENT
-UID:atlanta-puppetry-rudolph-fri-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
+UID:atlanta-hawks-hornets-2026-12-26-sat-0@weekendscout.app
+DTSTAMP:20261221T083513Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
-SUMMARY:Rudolph the Red-Nosed Reindeer
-LOCATION:Center for Puppetry Arts\, 1404 Spring St NW\, Atlanta\, GA 30309
-DESCRIPTION:The holiday classic told with puppets\, running through Dec. 2
- 7. Tickets include the museum and a Create-a-Puppet Workshop. From $18. De
- tails: https://weekendscout.app/e/atlanta/puppetry-rudolph/
-URL:https://weekendscout.app/e/atlanta/puppetry-rudolph/
+SUMMARY:Hawks vs. Hornets
+LOCATION:State Farm Arena\, 1 State Farm Dr\, Atlanta\, GA 30303
+DESCRIPTION:The Hawks host division rival Charlotte on Saturday. Check the
+  game page for tip-off time. Tickets. Details: https://weekendscout.app/e/
+ atlanta/hawks-hornets-2026-12-26/
+URL:https://weekendscout.app/e/atlanta/hawks-hornets-2026-12-26/
+END:VEVENT
+BEGIN:VEVENT
+UID:atlanta-falcons-buccaneers-2026-12-27-sun-0@weekendscout.app
+DTSTAMP:20261221T083513Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:Falcons vs. Buccaneers
+LOCATION:Mercedes-Benz Stadium\, 1 AMB Dr NW\, Atlanta\, GA 30313
+DESCRIPTION:The Falcons host division rival Tampa Bay on Sunday. Check the
+  team's site for kickoff time. Tickets. Details: https://weekendscout.app/
+ e/atlanta/falcons-buccaneers-2026-12-27/
+URL:https://weekendscout.app/e/atlanta/falcons-buccaneers-2026-12-27/
+END:VEVENT
+BEGIN:VEVENT
+UID:atlanta-alliance-christmas-carol-2026-sat-0@weekendscout.app
+DTSTAMP:20261221T083513Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
+SUMMARY:A Christmas Carol
+LOCATION:Alliance Theatre (Coca-Cola Stage)\, 1280 Peachtree St NE\, Atlan
+ ta\, GA 30309
+DESCRIPTION:The Alliance Theatre's annual Dickens show ends its run Sunday
+ . Check the theater's site for showtimes and remaining seats. Check ticket
+  prices. Details: https://weekendscout.app/e/atlanta/alliance-christmas-ca
+ rol-2026/
+URL:https://weekendscout.app/e/atlanta/alliance-christmas-carol-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:atlanta-alliance-christmas-carol-2026-sun-0@weekendscout.app
+DTSTAMP:20261221T083513Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:A Christmas Carol
+LOCATION:Alliance Theatre (Coca-Cola Stage)\, 1280 Peachtree St NE\, Atlan
+ ta\, GA 30309
+DESCRIPTION:The Alliance Theatre's annual Dickens show ends its run Sunday
+ . Check the theater's site for showtimes and remaining seats. Check ticket
+  prices. Details: https://weekendscout.app/e/atlanta/alliance-christmas-ca
+ rol-2026/
+URL:https://weekendscout.app/e/atlanta/alliance-christmas-carol-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:atlanta-puppetry-rudolph-sat-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
+DTSTAMP:20261221T083513Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
 SUMMARY:Rudolph the Red-Nosed Reindeer
 LOCATION:Center for Puppetry Arts\, 1404 Spring St NW\, Atlanta\, GA 30309
-DESCRIPTION:The holiday classic told with puppets\, running through Dec. 2
- 7. Tickets include the museum and a Create-a-Puppet Workshop. From $18. De
- tails: https://weekendscout.app/e/atlanta/puppetry-rudolph/
+DESCRIPTION:The holiday classic told with puppets ends its run Sunday. Tic
+ kets include the museum and a Create-a-Puppet Workshop\; check the site fo
+ r showtimes. From $18. Details: https://weekendscout.app/e/atlanta/puppetr
+ y-rudolph/
 URL:https://weekendscout.app/e/atlanta/puppetry-rudolph/
 END:VEVENT
 BEGIN:VEVENT
 UID:atlanta-puppetry-rudolph-sun-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
+DTSTAMP:20261221T083513Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
 SUMMARY:Rudolph the Red-Nosed Reindeer
 LOCATION:Center for Puppetry Arts\, 1404 Spring St NW\, Atlanta\, GA 30309
-DESCRIPTION:The holiday classic told with puppets\, running through Dec. 2
- 7. Tickets include the museum and a Create-a-Puppet Workshop. From $18. De
- tails: https://weekendscout.app/e/atlanta/puppetry-rudolph/
+DESCRIPTION:The holiday classic told with puppets ends its run Sunday. Tic
+ kets include the museum and a Create-a-Puppet Workshop\; check the site fo
+ r showtimes. From $18. Details: https://weekendscout.app/e/atlanta/puppetr
+ y-rudolph/
 URL:https://weekendscout.app/e/atlanta/puppetry-rudolph/
+END:VEVENT
+BEGIN:VEVENT
+UID:atlanta-garden-lights-holiday-nights-sat-0@weekendscout.app
+DTSTAMP:20261221T083513Z
+DTSTART:20261226T220000Z
+DTEND:20261227T000000Z
+SUMMARY:Garden Lights\, Holiday Nights
+LOCATION:Atlanta Botanical Garden\, 1345 Piedmont Ave NE\, Atlanta\, GA 30
+ 309
+DESCRIPTION:The Garden's big holiday light show\, open through Jan. 10 and
+  closed Mondays. Timed-entry tickets are required\; lower-priced Night Lig
+ ht tickets cover entry after 9:30 p.m. Night Light tickets from $19.95. De
+ tails: https://weekendscout.app/e/atlanta/garden-lights-holiday-nights/
+URL:https://weekendscout.app/e/atlanta/garden-lights-holiday-nights/
+END:VEVENT
+BEGIN:VEVENT
+UID:atlanta-garden-lights-holiday-nights-sun-0@weekendscout.app
+DTSTAMP:20261221T083513Z
+DTSTART:20261227T220000Z
+DTEND:20261228T000000Z
+SUMMARY:Garden Lights\, Holiday Nights
+LOCATION:Atlanta Botanical Garden\, 1345 Piedmont Ave NE\, Atlanta\, GA 30
+ 309
+DESCRIPTION:The Garden's big holiday light show\, open through Jan. 10 and
+  closed Mondays. Timed-entry tickets are required\; lower-priced Night Lig
+ ht tickets cover entry after 9:30 p.m. Night Light tickets from $19.95. De
+ tails: https://weekendscout.app/e/atlanta/garden-lights-holiday-nights/
+URL:https://weekendscout.app/e/atlanta/garden-lights-holiday-nights/
+END:VEVENT
+BEGIN:VEVENT
+UID:atlanta-lights-on-the-loop-fri-0@weekendscout.app
+DTSTAMP:20261221T083513Z
+DTSTART:20261225T223000Z
+DTEND:20261226T040000Z
+SUMMARY:Lights on the Loop
+LOCATION:Alpha Loop\, Alpha Loop\, Alpharetta\, GA 30009
+DESCRIPTION:Alpharetta's free holiday light display along the Alpha Loop t
+ rail\, lit nightly through Jan. 4. An easy Christmas-night walk. Free. Det
+ ails: https://weekendscout.app/e/atlanta/lights-on-the-loop/
+URL:https://weekendscout.app/e/atlanta/lights-on-the-loop/
+END:VEVENT
+BEGIN:VEVENT
+UID:atlanta-lights-on-the-loop-sat-0@weekendscout.app
+DTSTAMP:20261221T083513Z
+DTSTART:20261226T223000Z
+DTEND:20261227T040000Z
+SUMMARY:Lights on the Loop
+LOCATION:Alpha Loop\, Alpha Loop\, Alpharetta\, GA 30009
+DESCRIPTION:Alpharetta's free holiday light display along the Alpha Loop t
+ rail\, lit nightly through Jan. 4. An easy Christmas-night walk. Free. Det
+ ails: https://weekendscout.app/e/atlanta/lights-on-the-loop/
+URL:https://weekendscout.app/e/atlanta/lights-on-the-loop/
+END:VEVENT
+BEGIN:VEVENT
+UID:atlanta-lights-on-the-loop-sun-0@weekendscout.app
+DTSTAMP:20261221T083513Z
+DTSTART:20261227T223000Z
+DTEND:20261228T040000Z
+SUMMARY:Lights on the Loop
+LOCATION:Alpha Loop\, Alpha Loop\, Alpharetta\, GA 30009
+DESCRIPTION:Alpharetta's free holiday light display along the Alpha Loop t
+ rail\, lit nightly through Jan. 4. An easy Christmas-night walk. Free. Det
+ ails: https://weekendscout.app/e/atlanta/lights-on-the-loop/
+URL:https://weekendscout.app/e/atlanta/lights-on-the-loop/
+END:VEVENT
+BEGIN:VEVENT
+UID:atlanta-stone-mountain-christmas-sat-0@weekendscout.app
+DTSTAMP:20261221T083513Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
+SUMMARY:Stone Mountain Christmas
+LOCATION:Stone Mountain Park\, 1000 Robert E Lee Blvd\, Stone Mountain\, G
+ A 30083
+DESCRIPTION:More than two million lights\, holiday shows and park attracti
+ ons\, running into early January. Check the park calendar for this weekend
+ 's hours. Tickets. Details: https://weekendscout.app/e/atlanta/stone-mount
+ ain-christmas/
+URL:https://weekendscout.app/e/atlanta/stone-mountain-christmas/
+END:VEVENT
+BEGIN:VEVENT
+UID:atlanta-stone-mountain-christmas-sun-0@weekendscout.app
+DTSTAMP:20261221T083513Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:Stone Mountain Christmas
+LOCATION:Stone Mountain Park\, 1000 Robert E Lee Blvd\, Stone Mountain\, G
+ A 30083
+DESCRIPTION:More than two million lights\, holiday shows and park attracti
+ ons\, running into early January. Check the park calendar for this weekend
+ 's hours. Tickets. Details: https://weekendscout.app/e/atlanta/stone-mount
+ ain-christmas/
+URL:https://weekendscout.app/e/atlanta/stone-mountain-christmas/
+END:VEVENT
+BEGIN:VEVENT
+UID:atlanta-centennial-olympic-park-free-sat-0@weekendscout.app
+DTSTAMP:20261221T083513Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
+SUMMARY:Centennial Olympic Park
+LOCATION:Centennial Olympic Park\, 265 Park Ave W NW\, Atlanta\, GA 30313
+DESCRIPTION:The 1996 Olympics park downtown\, with lawns and the Fountain 
+ of Rings\, next to Georgia Aquarium. Free to walk through. Free. Details: 
+ https://weekendscout.app/e/atlanta/centennial-olympic-park-free/
+URL:https://weekendscout.app/e/atlanta/centennial-olympic-park-free/
+END:VEVENT
+BEGIN:VEVENT
+UID:atlanta-centennial-olympic-park-free-sun-0@weekendscout.app
+DTSTAMP:20261221T083513Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:Centennial Olympic Park
+LOCATION:Centennial Olympic Park\, 265 Park Ave W NW\, Atlanta\, GA 30313
+DESCRIPTION:The 1996 Olympics park downtown\, with lawns and the Fountain 
+ of Rings\, next to Georgia Aquarium. Free to walk through. Free. Details: 
+ https://weekendscout.app/e/atlanta/centennial-olympic-park-free/
+URL:https://weekendscout.app/e/atlanta/centennial-olympic-park-free/
 END:VEVENT
 END:VCALENDAR

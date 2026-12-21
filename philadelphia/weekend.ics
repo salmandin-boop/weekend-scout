@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:philadelphia-philadelphia-ballet-nutcracker-sat-0@weekendscout.app
-DTSTAMP:20261221T082644Z
+DTSTAMP:20261221T083513Z
 DTSTART:20261226T170000Z
 DTEND:20261226T190000Z
 SUMMARY:George Balanchine's The Nutcracker
@@ -22,7 +22,7 @@ URL:https://weekendscout.app/e/philadelphia/philadelphia-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:philadelphia-philadelphia-ballet-nutcracker-sat-1@weekendscout.app
-DTSTAMP:20261221T082644Z
+DTSTAMP:20261221T083513Z
 DTSTART:20261226T220000Z
 DTEND:20261227T000000Z
 SUMMARY:George Balanchine's The Nutcracker
@@ -35,7 +35,7 @@ URL:https://weekendscout.app/e/philadelphia/philadelphia-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:philadelphia-philadelphia-ballet-nutcracker-sun-0@weekendscout.app
-DTSTAMP:20261221T082644Z
+DTSTAMP:20261221T083513Z
 DTSTART:20261227T170000Z
 DTEND:20261227T190000Z
 SUMMARY:George Balanchine's The Nutcracker
@@ -48,7 +48,7 @@ URL:https://weekendscout.app/e/philadelphia/philadelphia-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:philadelphia-philadelphia-ballet-nutcracker-sun-1@weekendscout.app
-DTSTAMP:20261221T082644Z
+DTSTAMP:20261221T083513Z
 DTSTART:20261227T220000Z
 DTEND:20261228T000000Z
 SUMMARY:George Balanchine's The Nutcracker
@@ -61,7 +61,7 @@ URL:https://weekendscout.app/e/philadelphia/philadelphia-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:philadelphia-frozen-walnut-street-theatre-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T082644Z
+DTSTAMP:20261221T083513Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -75,7 +75,7 @@ URL:https://weekendscout.app/e/philadelphia/frozen-walnut-street-theatre-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:philadelphia-frozen-walnut-street-theatre-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T082644Z
+DTSTAMP:20261221T083513Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -89,7 +89,7 @@ URL:https://weekendscout.app/e/philadelphia/frozen-walnut-street-theatre-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:philadelphia-christmas-village-love-park-sat-0@weekendscout.app
-DTSTAMP:20261221T082644Z
+DTSTAMP:20261221T083513Z
 DTSTART:20261226T170000Z
 DTEND:20261227T020000Z
 SUMMARY:Christmas Village in Philadelphia
@@ -101,7 +101,7 @@ URL:https://weekendscout.app/e/philadelphia/christmas-village-love-park/
 END:VEVENT
 BEGIN:VEVENT
 UID:philadelphia-christmas-village-love-park-sun-0@weekendscout.app
-DTSTAMP:20261221T082644Z
+DTSTAMP:20261221T083513Z
 DTSTART:20261227T170000Z
 DTEND:20261228T010000Z
 SUMMARY:Christmas Village in Philadelphia
@@ -113,7 +113,7 @@ URL:https://weekendscout.app/e/philadelphia/christmas-village-love-park/
 END:VEVENT
 BEGIN:VEVENT
 UID:philadelphia-miracle-on-south-13th-street-2026-fri-0@weekendscout.app
-DTSTAMP:20261221T082644Z
+DTSTAMP:20261221T083513Z
 DTSTART:20261225T220000Z
 DTEND:20261226T030000Z
 SUMMARY:Miracle on South 13th Street
@@ -126,7 +126,7 @@ URL:https://weekendscout.app/e/philadelphia/miracle-on-south-13th-street-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:philadelphia-miracle-on-south-13th-street-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T082644Z
+DTSTAMP:20261221T083513Z
 DTSTART:20261226T220000Z
 DTEND:20261227T030000Z
 SUMMARY:Miracle on South 13th Street
@@ -139,7 +139,7 @@ URL:https://weekendscout.app/e/philadelphia/miracle-on-south-13th-street-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:philadelphia-miracle-on-south-13th-street-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T082644Z
+DTSTAMP:20261221T083513Z
 DTSTART:20261227T220000Z
 DTEND:20261228T030000Z
 SUMMARY:Miracle on South 13th Street
@@ -152,7 +152,7 @@ URL:https://weekendscout.app/e/philadelphia/miracle-on-south-13th-street-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:philadelphia-boathouse-row-holiday-lights-2026-fri-0@weekendscout.app
-DTSTAMP:20261221T082644Z
+DTSTAMP:20261221T083513Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 TRANSP:TRANSPARENT
@@ -165,7 +165,7 @@ URL:https://weekendscout.app/e/philadelphia/boathouse-row-holiday-lights-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:philadelphia-boathouse-row-holiday-lights-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T082644Z
+DTSTAMP:20261221T083513Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -178,7 +178,7 @@ URL:https://weekendscout.app/e/philadelphia/boathouse-row-holiday-lights-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:philadelphia-boathouse-row-holiday-lights-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T082644Z
+DTSTAMP:20261221T083513Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -191,7 +191,7 @@ URL:https://weekendscout.app/e/philadelphia/boathouse-row-holiday-lights-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:philadelphia-franklin-square-electrical-spectacle-sun-0@weekendscout.app
-DTSTAMP:20261221T082644Z
+DTSTAMP:20261221T083513Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -205,7 +205,7 @@ URL:https://weekendscout.app/e/philadelphia/franklin-square-electrical-spectacle
 END:VEVENT
 BEGIN:VEVENT
 UID:philadelphia-blue-cross-riverrink-winterfest-sat-0@weekendscout.app
-DTSTAMP:20261221T082644Z
+DTSTAMP:20261221T083513Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -219,7 +219,7 @@ URL:https://weekendscout.app/e/philadelphia/blue-cross-riverrink-winterfest/
 END:VEVENT
 BEGIN:VEVENT
 UID:philadelphia-blue-cross-riverrink-winterfest-sun-0@weekendscout.app
-DTSTAMP:20261221T082644Z
+DTSTAMP:20261221T083513Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -233,7 +233,7 @@ URL:https://weekendscout.app/e/philadelphia/blue-cross-riverrink-winterfest/
 END:VEVENT
 BEGIN:VEVENT
 UID:philadelphia-rothman-ice-rink-dilworth-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T082644Z
+DTSTAMP:20261221T083513Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -246,7 +246,7 @@ URL:https://weekendscout.app/e/philadelphia/rothman-ice-rink-dilworth-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:philadelphia-rothman-ice-rink-dilworth-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T082644Z
+DTSTAMP:20261221T083513Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -259,7 +259,7 @@ URL:https://weekendscout.app/e/philadelphia/rothman-ice-rink-dilworth-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:philadelphia-marcel-duchamp-pma-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T082644Z
+DTSTAMP:20261221T083513Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -273,7 +273,7 @@ URL:https://weekendscout.app/e/philadelphia/marcel-duchamp-pma-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:philadelphia-marcel-duchamp-pma-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T082644Z
+DTSTAMP:20261221T083513Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT

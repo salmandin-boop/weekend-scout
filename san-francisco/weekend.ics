@@ -8,321 +8,271 @@ X-WR-CALDESC:Hand-checked weekend picks in San Francisco, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:san-francisco-sf-ballet-nutcracker-fri-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261218T220000Z
-DTEND:20261219T000000Z
-SUMMARY:San Francisco Ballet: Nutcracker
-LOCATION:War Memorial Opera House\, 301 Van Ness Ave\, San Francisco\, CA 
- 94102
-DESCRIPTION:San Francisco Ballet's holiday classic\, set in 1915 San Franc
- isco\, with 2 pm and 7 pm shows each day this weekend. Tickets. Details: h
- ttps://weekendscout.app/e/san-francisco/sf-ballet-nutcracker/
-URL:https://weekendscout.app/e/san-francisco/sf-ballet-nutcracker/
-END:VEVENT
-BEGIN:VEVENT
-UID:san-francisco-sf-ballet-nutcracker-fri-1@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261219T030000Z
-DTEND:20261219T050000Z
-SUMMARY:San Francisco Ballet: Nutcracker
-LOCATION:War Memorial Opera House\, 301 Van Ness Ave\, San Francisco\, CA 
- 94102
-DESCRIPTION:San Francisco Ballet's holiday classic\, set in 1915 San Franc
- isco\, with 2 pm and 7 pm shows each day this weekend. Tickets. Details: h
- ttps://weekendscout.app/e/san-francisco/sf-ballet-nutcracker/
-URL:https://weekendscout.app/e/san-francisco/sf-ballet-nutcracker/
-END:VEVENT
-BEGIN:VEVENT
 UID:san-francisco-sf-ballet-nutcracker-sat-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261219T220000Z
-DTEND:20261220T000000Z
+DTSTAMP:20261221T083513Z
+DTSTART:20261226T220000Z
+DTEND:20261227T000000Z
 SUMMARY:San Francisco Ballet: Nutcracker
 LOCATION:War Memorial Opera House\, 301 Van Ness Ave\, San Francisco\, CA 
  94102
 DESCRIPTION:San Francisco Ballet's holiday classic\, set in 1915 San Franc
- isco\, with 2 pm and 7 pm shows each day this weekend. Tickets. Details: h
- ttps://weekendscout.app/e/san-francisco/sf-ballet-nutcracker/
+ isco. Sunday's 11 am show is a sensory-friendly performance\; no shows on 
+ Christmas Day. Tickets. Details: https://weekendscout.app/e/san-francisco/
+ sf-ballet-nutcracker/
 URL:https://weekendscout.app/e/san-francisco/sf-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-francisco-sf-ballet-nutcracker-sat-1@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261220T030000Z
-DTEND:20261220T050000Z
+DTSTAMP:20261221T083513Z
+DTSTART:20261227T030000Z
+DTEND:20261227T050000Z
 SUMMARY:San Francisco Ballet: Nutcracker
 LOCATION:War Memorial Opera House\, 301 Van Ness Ave\, San Francisco\, CA 
  94102
 DESCRIPTION:San Francisco Ballet's holiday classic\, set in 1915 San Franc
- isco\, with 2 pm and 7 pm shows each day this weekend. Tickets. Details: h
- ttps://weekendscout.app/e/san-francisco/sf-ballet-nutcracker/
+ isco. Sunday's 11 am show is a sensory-friendly performance\; no shows on 
+ Christmas Day. Tickets. Details: https://weekendscout.app/e/san-francisco/
+ sf-ballet-nutcracker/
 URL:https://weekendscout.app/e/san-francisco/sf-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-francisco-sf-ballet-nutcracker-sun-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261220T220000Z
-DTEND:20261221T000000Z
+DTSTAMP:20261221T083513Z
+DTSTART:20261227T190000Z
+DTEND:20261227T210000Z
 SUMMARY:San Francisco Ballet: Nutcracker
 LOCATION:War Memorial Opera House\, 301 Van Ness Ave\, San Francisco\, CA 
  94102
 DESCRIPTION:San Francisco Ballet's holiday classic\, set in 1915 San Franc
- isco\, with 2 pm and 7 pm shows each day this weekend. Tickets. Details: h
- ttps://weekendscout.app/e/san-francisco/sf-ballet-nutcracker/
+ isco. Sunday's 11 am show is a sensory-friendly performance\; no shows on 
+ Christmas Day. Tickets. Details: https://weekendscout.app/e/san-francisco/
+ sf-ballet-nutcracker/
 URL:https://weekendscout.app/e/san-francisco/sf-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-francisco-sf-ballet-nutcracker-sun-1@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261221T030000Z
-DTEND:20261221T050000Z
+DTSTAMP:20261221T083513Z
+DTSTART:20261228T000000Z
+DTEND:20261228T020000Z
 SUMMARY:San Francisco Ballet: Nutcracker
 LOCATION:War Memorial Opera House\, 301 Van Ness Ave\, San Francisco\, CA 
  94102
 DESCRIPTION:San Francisco Ballet's holiday classic\, set in 1915 San Franc
- isco\, with 2 pm and 7 pm shows each day this weekend. Tickets. Details: h
- ttps://weekendscout.app/e/san-francisco/sf-ballet-nutcracker/
+ isco. Sunday's 11 am show is a sensory-friendly performance\; no shows on 
+ Christmas Day. Tickets. Details: https://weekendscout.app/e/san-francisco/
+ sf-ballet-nutcracker/
 URL:https://weekendscout.app/e/san-francisco/sf-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
+UID:san-francisco-kung-pao-kosher-comedy-2026-fri-0@weekendscout.app
+DTSTAMP:20261221T083513Z
+DTSTART:20261226T010000Z
+DTEND:20261226T030000Z
+SUMMARY:Kung Pao Kosher Comedy
+LOCATION:Imperial Palace Restaurant\, 818 Washington St\, San Francisco\, 
+ CA 94108
+DESCRIPTION:The 34th annual night of Jewish stand-up on Christmas in a Chi
+ natown restaurant. Christmas Day has a 5 pm dinner with a 6 pm show\, then
+  an 8:30 pm cocktail show\; it also runs Saturday\, so check that night's 
+ times. $70–$95 in person\; virtual from $30. Details: https://weekendsco
+ ut.app/e/san-francisco/kung-pao-kosher-comedy-2026/
+URL:https://weekendscout.app/e/san-francisco/kung-pao-kosher-comedy-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:san-francisco-kung-pao-kosher-comedy-2026-fri-1@weekendscout.app
+DTSTAMP:20261221T083513Z
+DTSTART:20261226T043000Z
+DTEND:20261226T063000Z
+SUMMARY:Kung Pao Kosher Comedy
+LOCATION:Imperial Palace Restaurant\, 818 Washington St\, San Francisco\, 
+ CA 94108
+DESCRIPTION:The 34th annual night of Jewish stand-up on Christmas in a Chi
+ natown restaurant. Christmas Day has a 5 pm dinner with a 6 pm show\, then
+  an 8:30 pm cocktail show\; it also runs Saturday\, so check that night's 
+ times. $70–$95 in person\; virtual from $30. Details: https://weekendsco
+ ut.app/e/san-francisco/kung-pao-kosher-comedy-2026/
+URL:https://weekendscout.app/e/san-francisco/kung-pao-kosher-comedy-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:san-francisco-kung-pao-kosher-comedy-2026-sat-0@weekendscout.app
+DTSTAMP:20261221T083513Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
+SUMMARY:Kung Pao Kosher Comedy
+LOCATION:Imperial Palace Restaurant\, 818 Washington St\, San Francisco\, 
+ CA 94108
+DESCRIPTION:The 34th annual night of Jewish stand-up on Christmas in a Chi
+ natown restaurant. Christmas Day has a 5 pm dinner with a 6 pm show\, then
+  an 8:30 pm cocktail show\; it also runs Saturday\, so check that night's 
+ times. $70–$95 in person\; virtual from $30. Details: https://weekendsco
+ ut.app/e/san-francisco/kung-pao-kosher-comedy-2026/
+URL:https://weekendscout.app/e/san-francisco/kung-pao-kosher-comedy-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:san-francisco-warriors-nuggets-2026-12-25-fri-0@weekendscout.app
+DTSTAMP:20261221T083513Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+TRANSP:TRANSPARENT
+SUMMARY:Warriors vs. Nuggets (Christmas Day)
+LOCATION:Chase Center\, 1 Warriors Way\, San Francisco\, CA 94158
+DESCRIPTION:The Warriors host Denver in a Christmas Day home game. Check t
+ he team's site for tip-off time. Tickets. Details: https://weekendscout.ap
+ p/e/san-francisco/warriors-nuggets-2026-12-25/
+URL:https://weekendscout.app/e/san-francisco/warriors-nuggets-2026-12-25/
+END:VEVENT
+BEGIN:VEVENT
 UID:san-francisco-lightscape-sf-botanical-garden-fri-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261219T010000Z
-DTEND:20261219T043000Z
+DTSTAMP:20261221T083513Z
+DTSTART:20261226T010000Z
+DTEND:20261226T043000Z
 SUMMARY:Lightscape
 LOCATION:San Francisco Botanical Garden\, 1199 9th Ave\, San Francisco\, C
  A 94122
 DESCRIPTION:A one-mile after-dark trail of light art through the Botanical
-  Garden in Golden Gate Park\, open nightly through Jan. 3. Timed entry 5
- –8:30 pm\; kids 4 and under are free. Timed tickets. Details: https://we
- ekendscout.app/e/san-francisco/lightscape-sf-botanical-garden/
+  Garden in Golden Gate Park\, open through Jan. 3\, Christmas night includ
+ ed. Timed entry\; kids 4 and under are free. Timed tickets. Details: https
+ ://weekendscout.app/e/san-francisco/lightscape-sf-botanical-garden/
 URL:https://weekendscout.app/e/san-francisco/lightscape-sf-botanical-garden/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-francisco-lightscape-sf-botanical-garden-sat-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261220T010000Z
-DTEND:20261220T043000Z
+DTSTAMP:20261221T083513Z
+DTSTART:20261227T010000Z
+DTEND:20261227T043000Z
 SUMMARY:Lightscape
 LOCATION:San Francisco Botanical Garden\, 1199 9th Ave\, San Francisco\, C
  A 94122
 DESCRIPTION:A one-mile after-dark trail of light art through the Botanical
-  Garden in Golden Gate Park\, open nightly through Jan. 3. Timed entry 5
- –8:30 pm\; kids 4 and under are free. Timed tickets. Details: https://we
- ekendscout.app/e/san-francisco/lightscape-sf-botanical-garden/
+  Garden in Golden Gate Park\, open through Jan. 3\, Christmas night includ
+ ed. Timed entry\; kids 4 and under are free. Timed tickets. Details: https
+ ://weekendscout.app/e/san-francisco/lightscape-sf-botanical-garden/
 URL:https://weekendscout.app/e/san-francisco/lightscape-sf-botanical-garden/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-francisco-lightscape-sf-botanical-garden-sun-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261221T010000Z
-DTEND:20261221T043000Z
+DTSTAMP:20261221T083513Z
+DTSTART:20261228T010000Z
+DTEND:20261228T043000Z
 SUMMARY:Lightscape
 LOCATION:San Francisco Botanical Garden\, 1199 9th Ave\, San Francisco\, C
  A 94122
 DESCRIPTION:A one-mile after-dark trail of light art through the Botanical
-  Garden in Golden Gate Park\, open nightly through Jan. 3. Timed entry 5
- –8:30 pm\; kids 4 and under are free. Timed tickets. Details: https://we
- ekendscout.app/e/san-francisco/lightscape-sf-botanical-garden/
+  Garden in Golden Gate Park\, open through Jan. 3\, Christmas night includ
+ ed. Timed entry\; kids 4 and under are free. Timed tickets. Details: https
+ ://weekendscout.app/e/san-francisco/lightscape-sf-botanical-garden/
 URL:https://weekendscout.app/e/san-francisco/lightscape-sf-botanical-garden/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-francisco-union-square-holiday-ice-rink-fri-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261218T180000Z
-DTEND:20261219T070000Z
+DTSTAMP:20261221T083513Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+TRANSP:TRANSPARENT
 SUMMARY:Union Square Holiday Ice Rink
 LOCATION:Union Square\, 333 Post St\, San Francisco\, CA
-DESCRIPTION:Skate under the city lights in the heart of Union Square. Hour
- -long sessions start every 90 minutes and include skate rental. $22 ($17 a
- ges 8 and under). Details: https://weekendscout.app/e/san-francisco/union-
- square-holiday-ice-rink/
+DESCRIPTION:Skate under the city lights in the heart of Union Square\, ope
+ n on Christmas Day too. Hour-long sessions include skate rental\; check th
+ e site for holiday hours. $22 ($17 ages 8 and under). Details: https://wee
+ kendscout.app/e/san-francisco/union-square-holiday-ice-rink/
 URL:https://weekendscout.app/e/san-francisco/union-square-holiday-ice-rink/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-francisco-union-square-holiday-ice-rink-sat-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261219T180000Z
-DTEND:20261220T070000Z
+DTSTAMP:20261221T083513Z
+DTSTART:20261226T180000Z
+DTEND:20261227T070000Z
 SUMMARY:Union Square Holiday Ice Rink
 LOCATION:Union Square\, 333 Post St\, San Francisco\, CA
-DESCRIPTION:Skate under the city lights in the heart of Union Square. Hour
- -long sessions start every 90 minutes and include skate rental. $22 ($17 a
- ges 8 and under). Details: https://weekendscout.app/e/san-francisco/union-
- square-holiday-ice-rink/
+DESCRIPTION:Skate under the city lights in the heart of Union Square\, ope
+ n on Christmas Day too. Hour-long sessions include skate rental\; check th
+ e site for holiday hours. $22 ($17 ages 8 and under). Details: https://wee
+ kendscout.app/e/san-francisco/union-square-holiday-ice-rink/
 URL:https://weekendscout.app/e/san-francisco/union-square-holiday-ice-rink/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-francisco-union-square-holiday-ice-rink-sun-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261220T180000Z
-DTEND:20261221T070000Z
+DTSTAMP:20261221T083513Z
+DTSTART:20261227T180000Z
+DTEND:20261228T070000Z
 SUMMARY:Union Square Holiday Ice Rink
 LOCATION:Union Square\, 333 Post St\, San Francisco\, CA
-DESCRIPTION:Skate under the city lights in the heart of Union Square. Hour
- -long sessions start every 90 minutes and include skate rental. $22 ($17 a
- ges 8 and under). Details: https://weekendscout.app/e/san-francisco/union-
- square-holiday-ice-rink/
+DESCRIPTION:Skate under the city lights in the heart of Union Square\, ope
+ n on Christmas Day too. Hour-long sessions include skate rental\; check th
+ e site for holiday hours. $22 ($17 ages 8 and under). Details: https://wee
+ kendscout.app/e/san-francisco/union-square-holiday-ice-rink/
 URL:https://weekendscout.app/e/san-francisco/union-square-holiday-ice-rink/
 END:VEVENT
 BEGIN:VEVENT
-UID:san-francisco-great-dickens-christmas-fair-sat-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261219T180000Z
-DTEND:20261220T020000Z
-SUMMARY:Great Dickens Christmas Fair
-LOCATION:Cow Palace Exhibition Halls\, 2600 Geneva Ave\, Daly City\, CA 94
- 014
-DESCRIPTION:Step into Victorian London with costumed performers\, music\, 
- shops and pubs at the Cow Palace. This is the fair's final weekend\, open 
- 10 am to 6 pm Saturday and Sunday. Tickets. Details: https://weekendscout.
- app/e/san-francisco/great-dickens-christmas-fair/
-URL:https://weekendscout.app/e/san-francisco/great-dickens-christmas-fair/
-END:VEVENT
-BEGIN:VEVENT
-UID:san-francisco-great-dickens-christmas-fair-sun-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261220T180000Z
-DTEND:20261221T020000Z
-SUMMARY:Great Dickens Christmas Fair
-LOCATION:Cow Palace Exhibition Halls\, 2600 Geneva Ave\, Daly City\, CA 94
- 014
-DESCRIPTION:Step into Victorian London with costumed performers\, music\, 
- shops and pubs at the Cow Palace. This is the fair's final weekend\, open 
- 10 am to 6 pm Saturday and Sunday. Tickets. Details: https://weekendscout.
- app/e/san-francisco/great-dickens-christmas-fair/
-URL:https://weekendscout.app/e/san-francisco/great-dickens-christmas-fair/
-END:VEVENT
-BEGIN:VEVENT
-UID:san-francisco-sf-playhouse-rent-fri-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261219T040000Z
-DTEND:20261219T060000Z
-SUMMARY:Rent
-LOCATION:San Francisco Playhouse\, 450 Post St\, San Francisco\, CA 94102
-DESCRIPTION:Jonathan Larson's rock musical runs through Feb. 6 at San Fran
- cisco Playhouse\, on the second floor of the Kensington Park Hotel near Un
- ion Square. Recommended for ages 13 and up. $60–$145. Details: https://w
- eekendscout.app/e/san-francisco/sf-playhouse-rent/
-URL:https://weekendscout.app/e/san-francisco/sf-playhouse-rent/
-END:VEVENT
-BEGIN:VEVENT
-UID:san-francisco-sf-playhouse-rent-sat-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261219T220000Z
-DTEND:20261220T000000Z
-SUMMARY:Rent
-LOCATION:San Francisco Playhouse\, 450 Post St\, San Francisco\, CA 94102
-DESCRIPTION:Jonathan Larson's rock musical runs through Feb. 6 at San Fran
- cisco Playhouse\, on the second floor of the Kensington Park Hotel near Un
- ion Square. Recommended for ages 13 and up. $60–$145. Details: https://w
- eekendscout.app/e/san-francisco/sf-playhouse-rent/
-URL:https://weekendscout.app/e/san-francisco/sf-playhouse-rent/
-END:VEVENT
-BEGIN:VEVENT
-UID:san-francisco-sf-playhouse-rent-sat-1@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261220T040000Z
-DTEND:20261220T060000Z
-SUMMARY:Rent
-LOCATION:San Francisco Playhouse\, 450 Post St\, San Francisco\, CA 94102
-DESCRIPTION:Jonathan Larson's rock musical runs through Feb. 6 at San Fran
- cisco Playhouse\, on the second floor of the Kensington Park Hotel near Un
- ion Square. Recommended for ages 13 and up. $60–$145. Details: https://w
- eekendscout.app/e/san-francisco/sf-playhouse-rent/
-URL:https://weekendscout.app/e/san-francisco/sf-playhouse-rent/
-END:VEVENT
-BEGIN:VEVENT
-UID:san-francisco-sf-playhouse-rent-sun-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261220T220000Z
-DTEND:20261221T000000Z
-SUMMARY:Rent
-LOCATION:San Francisco Playhouse\, 450 Post St\, San Francisco\, CA 94102
-DESCRIPTION:Jonathan Larson's rock musical runs through Feb. 6 at San Fran
- cisco Playhouse\, on the second floor of the Kensington Park Hotel near Un
- ion Square. Recommended for ages 13 and up. $60–$145. Details: https://w
- eekendscout.app/e/san-francisco/sf-playhouse-rent/
-URL:https://weekendscout.app/e/san-francisco/sf-playhouse-rent/
-END:VEVENT
-BEGIN:VEVENT
-UID:san-francisco-allman-betts-family-revival-fillmore-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261220T033000Z
-DTEND:20261220T053000Z
-SUMMARY:Allman Betts Family Revival: A Decade of Revival
-LOCATION:The Fillmore\, 1805 Geary Blvd\, San Francisco\, CA 94115
-DESCRIPTION:Devon Allman and Duane Betts bring their all-star holiday Allm
- an Brothers tribute to the historic Fillmore for two nights\, marking the 
- tour's 10th year. Tickets. Details: https://weekendscout.app/e/san-francis
- co/allman-betts-family-revival-fillmore-2026/
-URL:https://weekendscout.app/e/san-francisco/allman-betts-family-revival-fillmore-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:san-francisco-allman-betts-family-revival-fillmore-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261221T033000Z
-DTEND:20261221T053000Z
-SUMMARY:Allman Betts Family Revival: A Decade of Revival
-LOCATION:The Fillmore\, 1805 Geary Blvd\, San Francisco\, CA 94115
-DESCRIPTION:Devon Allman and Duane Betts bring their all-star holiday Allm
- an Brothers tribute to the historic Fillmore for two nights\, marking the 
- tour's 10th year. Tickets. Details: https://weekendscout.app/e/san-francis
- co/allman-betts-family-revival-fillmore-2026/
-URL:https://weekendscout.app/e/san-francisco/allman-betts-family-revival-fillmore-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:san-francisco-ferry-plaza-farmers-market-2026-12-19-sat-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261219T160000Z
-DTEND:20261219T220000Z
-SUMMARY:Ferry Plaza Farmers Market
-LOCATION:Ferry Building\, 1 Ferry Building\, San Francisco\, CA 94111
-DESCRIPTION:The city's best-known farmers market fills the plaza outside t
- he Ferry Building on Saturday mornings\, with local produce\, bread and re
- ady-to-eat stalls. Pets are not allowed (service animals welcome). Free en
- try. Details: https://weekendscout.app/e/san-francisco/ferry-plaza-farmers
- -market-2026-12-19/
-URL:https://weekendscout.app/e/san-francisco/ferry-plaza-farmers-market-2026-12-19/
-END:VEVENT
-BEGIN:VEVENT
-UID:san-francisco-union-square-winter-walk-2026-fri-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261218T190000Z
-DTEND:20261219T040000Z
-SUMMARY:Winter Walk Holiday Market
-LOCATION:Union Square\, 333 Post St\, San Francisco\, CA
-DESCRIPTION:A free European-style holiday market on Maiden Lane\, just off
-  Union Square\, with local vendors\, a holiday bar and music on Grant Aven
- ue. It runs through Dec. 27. Free entry. Details: https://weekendscout.app
- /e/san-francisco/union-square-winter-walk-2026/
-URL:https://weekendscout.app/e/san-francisco/union-square-winter-walk-2026/
-END:VEVENT
-BEGIN:VEVENT
 UID:san-francisco-union-square-winter-walk-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261219T190000Z
-DTEND:20261219T210000Z
+DTSTAMP:20261221T083513Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
 SUMMARY:Winter Walk Holiday Market
 LOCATION:Union Square\, 333 Post St\, San Francisco\, CA
-DESCRIPTION:A free European-style holiday market on Maiden Lane\, just off
-  Union Square\, with local vendors\, a holiday bar and music on Grant Aven
- ue. It runs through Dec. 27. Free entry. Details: https://weekendscout.app
- /e/san-francisco/union-square-winter-walk-2026/
+DESCRIPTION:The last weekend of the free European-style holiday market on 
+ Maiden Lane\, just off Union Square\, with local vendors\, a holiday bar a
+ nd music on Grant Avenue. Check the site for hours. Free entry. Details: h
+ ttps://weekendscout.app/e/san-francisco/union-square-winter-walk-2026/
 URL:https://weekendscout.app/e/san-francisco/union-square-winter-walk-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-francisco-union-square-winter-walk-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261220T190000Z
-DTEND:20261221T040000Z
+DTSTAMP:20261221T083513Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
 SUMMARY:Winter Walk Holiday Market
 LOCATION:Union Square\, 333 Post St\, San Francisco\, CA
-DESCRIPTION:A free European-style holiday market on Maiden Lane\, just off
-  Union Square\, with local vendors\, a holiday bar and music on Grant Aven
- ue. It runs through Dec. 27. Free entry. Details: https://weekendscout.app
- /e/san-francisco/union-square-winter-walk-2026/
+DESCRIPTION:The last weekend of the free European-style holiday market on 
+ Maiden Lane\, just off Union Square\, with local vendors\, a holiday bar a
+ nd music on Grant Avenue. Check the site for hours. Free entry. Details: h
+ ttps://weekendscout.app/e/san-francisco/union-square-winter-walk-2026/
 URL:https://weekendscout.app/e/san-francisco/union-square-winter-walk-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:san-francisco-sf-playhouse-rent-sat-0@weekendscout.app
+DTSTAMP:20261221T083513Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
+SUMMARY:Rent
+LOCATION:San Francisco Playhouse\, 450 Post St\, San Francisco\, CA 94102
+DESCRIPTION:Jonathan Larson's rock musical runs through Feb. 6 at San Fran
+ cisco Playhouse near Union Square. Recommended for ages 13 and up\; check 
+ the calendar for holiday-week showtimes. $60–$145. Details: https://week
+ endscout.app/e/san-francisco/sf-playhouse-rent/
+URL:https://weekendscout.app/e/san-francisco/sf-playhouse-rent/
+END:VEVENT
+BEGIN:VEVENT
+UID:san-francisco-sf-playhouse-rent-sun-0@weekendscout.app
+DTSTAMP:20261221T083513Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:Rent
+LOCATION:San Francisco Playhouse\, 450 Post St\, San Francisco\, CA 94102
+DESCRIPTION:Jonathan Larson's rock musical runs through Feb. 6 at San Fran
+ cisco Playhouse near Union Square. Recommended for ages 13 and up\; check 
+ the calendar for holiday-week showtimes. $60–$145. Details: https://week
+ endscout.app/e/san-francisco/sf-playhouse-rent/
+URL:https://weekendscout.app/e/san-francisco/sf-playhouse-rent/
+END:VEVENT
+BEGIN:VEVENT
+UID:san-francisco-ferry-plaza-farmers-market-2026-12-26-sat-0@weekendscout.app
+DTSTAMP:20261221T083513Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
+SUMMARY:Ferry Plaza Farmers Market
+LOCATION:Ferry Building\, 1 Ferry Building\, San Francisco\, CA 94111
+DESCRIPTION:The city's best-known farmers market fills the plaza outside t
+ he Ferry Building on Saturday mornings\, usually 8 am to 2 pm. Confirm the
+  day-after-Christmas market on the site before you go. Free entry. Details
+ : https://weekendscout.app/e/san-francisco/ferry-plaza-farmers-market-2026
+ -12-26/
+URL:https://weekendscout.app/e/san-francisco/ferry-plaza-farmers-market-2026-12-26/
 END:VEVENT
 END:VCALENDAR

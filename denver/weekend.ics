@@ -8,389 +8,207 @@ X-WR-CALDESC:Hand-checked weekend picks in Denver, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:denver-colorado-ballet-nutcracker-fri-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261219T023000Z
-DTEND:20261219T043000Z
-SUMMARY:Colorado Ballet: The Nutcracker
-LOCATION:Ellie Caulkins Opera House\, 1400 Curtis St\, Denver\, CO 80204
-DESCRIPTION:Colorado Ballet's holiday Nutcracker with a live orchestra\, r
- ecommended for ages 5 and up. Five shows this weekend. From $40. Details: 
- https://weekendscout.app/e/denver/colorado-ballet-nutcracker/
-URL:https://weekendscout.app/e/denver/colorado-ballet-nutcracker/
+UID:denver-broncos-bills-2026-12-25-fri-0@weekendscout.app
+DTSTAMP:20261221T083513Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+TRANSP:TRANSPARENT
+SUMMARY:Broncos vs. Bills (Christmas Day)
+LOCATION:Empower Field at Mile High\, 1701 Bryant St\, Denver\, CO 80204
+DESCRIPTION:The Broncos host Buffalo in a Christmas Day game. Check the te
+ am's site for kickoff time. Tickets. Details: https://weekendscout.app/e/d
+ enver/broncos-bills-2026-12-25/
+URL:https://weekendscout.app/e/denver/broncos-bills-2026-12-25/
 END:VEVENT
 BEGIN:VEVENT
-UID:denver-colorado-ballet-nutcracker-sat-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261219T200000Z
-DTEND:20261219T220000Z
-SUMMARY:Colorado Ballet: The Nutcracker
-LOCATION:Ellie Caulkins Opera House\, 1400 Curtis St\, Denver\, CO 80204
-DESCRIPTION:Colorado Ballet's holiday Nutcracker with a live orchestra\, r
- ecommended for ages 5 and up. Five shows this weekend. From $40. Details: 
- https://weekendscout.app/e/denver/colorado-ballet-nutcracker/
-URL:https://weekendscout.app/e/denver/colorado-ballet-nutcracker/
+UID:denver-elf-the-musical-buell-2026-sat-0@weekendscout.app
+DTSTAMP:20261221T083513Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
+SUMMARY:ELF The Musical
+LOCATION:Buell Theatre\, 1350 Curtis St\, Denver\, CO 80202
+DESCRIPTION:The Broadway musical based on the holiday movie closes its Den
+ ver run Sunday. Check the ticket page for showtimes. From $53. Details: ht
+ tps://weekendscout.app/e/denver/elf-the-musical-buell-2026/
+URL:https://weekendscout.app/e/denver/elf-the-musical-buell-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:denver-colorado-ballet-nutcracker-sat-1@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261220T013000Z
-DTEND:20261220T033000Z
-SUMMARY:Colorado Ballet: The Nutcracker
-LOCATION:Ellie Caulkins Opera House\, 1400 Curtis St\, Denver\, CO 80204
-DESCRIPTION:Colorado Ballet's holiday Nutcracker with a live orchestra\, r
- ecommended for ages 5 and up. Five shows this weekend. From $40. Details: 
- https://weekendscout.app/e/denver/colorado-ballet-nutcracker/
-URL:https://weekendscout.app/e/denver/colorado-ballet-nutcracker/
-END:VEVENT
-BEGIN:VEVENT
-UID:denver-colorado-ballet-nutcracker-sun-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261220T200000Z
-DTEND:20261220T220000Z
-SUMMARY:Colorado Ballet: The Nutcracker
-LOCATION:Ellie Caulkins Opera House\, 1400 Curtis St\, Denver\, CO 80204
-DESCRIPTION:Colorado Ballet's holiday Nutcracker with a live orchestra\, r
- ecommended for ages 5 and up. Five shows this weekend. From $40. Details: 
- https://weekendscout.app/e/denver/colorado-ballet-nutcracker/
-URL:https://weekendscout.app/e/denver/colorado-ballet-nutcracker/
-END:VEVENT
-BEGIN:VEVENT
-UID:denver-colorado-ballet-nutcracker-sun-1@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261221T013000Z
-DTEND:20261221T033000Z
-SUMMARY:Colorado Ballet: The Nutcracker
-LOCATION:Ellie Caulkins Opera House\, 1400 Curtis St\, Denver\, CO 80204
-DESCRIPTION:Colorado Ballet's holiday Nutcracker with a live orchestra\, r
- ecommended for ages 5 and up. Five shows this weekend. From $40. Details: 
- https://weekendscout.app/e/denver/colorado-ballet-nutcracker/
-URL:https://weekendscout.app/e/denver/colorado-ballet-nutcracker/
-END:VEVENT
-BEGIN:VEVENT
-UID:denver-colorado-symphony-too-hot-to-handel-sat-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261220T023000Z
-DTEND:20261220T043000Z
-SUMMARY:Colorado Symphony: Too Hot to Handel
-LOCATION:Boettcher Concert Hall\, 1000 14th St\, Denver\, CO 80202
-DESCRIPTION:A jazz\, gospel and R&B take on Handel's Messiah\, with guest 
- soloists and members of the Colorado Symphony Chorus. Tickets. Details: ht
- tps://weekendscout.app/e/denver/colorado-symphony-too-hot-to-handel/
-URL:https://weekendscout.app/e/denver/colorado-symphony-too-hot-to-handel/
-END:VEVENT
-BEGIN:VEVENT
-UID:denver-colorado-symphony-too-hot-to-handel-sun-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261220T213000Z
-DTEND:20261220T233000Z
-SUMMARY:Colorado Symphony: Too Hot to Handel
-LOCATION:Boettcher Concert Hall\, 1000 14th St\, Denver\, CO 80202
-DESCRIPTION:A jazz\, gospel and R&B take on Handel's Messiah\, with guest 
- soloists and members of the Colorado Symphony Chorus. Tickets. Details: ht
- tps://weekendscout.app/e/denver/colorado-symphony-too-hot-to-handel/
-URL:https://weekendscout.app/e/denver/colorado-symphony-too-hot-to-handel/
-END:VEVENT
-BEGIN:VEVENT
-UID:denver-dcpa-a-christmas-carol-fri-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261219T020000Z
-DTEND:20261219T040000Z
-SUMMARY:A Christmas Carol
-LOCATION:Wolf Theatre\, Denver Center for the Performing Arts\, 1400 Curti
- s St\, Denver\, CO 80204
-DESCRIPTION:The Denver Center's musical take on the Dickens classic\, runn
- ing through Dec 27. Recommended for ages 6 and up. From $41. Details: http
- s://weekendscout.app/e/denver/dcpa-a-christmas-carol/
-URL:https://weekendscout.app/e/denver/dcpa-a-christmas-carol/
+UID:denver-elf-the-musical-buell-2026-sun-0@weekendscout.app
+DTSTAMP:20261221T083513Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:ELF The Musical
+LOCATION:Buell Theatre\, 1350 Curtis St\, Denver\, CO 80202
+DESCRIPTION:The Broadway musical based on the holiday movie closes its Den
+ ver run Sunday. Check the ticket page for showtimes. From $53. Details: ht
+ tps://weekendscout.app/e/denver/elf-the-musical-buell-2026/
+URL:https://weekendscout.app/e/denver/elf-the-musical-buell-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:denver-dcpa-a-christmas-carol-sat-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261220T020000Z
-DTEND:20261220T040000Z
+DTSTAMP:20261221T083513Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
 SUMMARY:A Christmas Carol
 LOCATION:Wolf Theatre\, Denver Center for the Performing Arts\, 1400 Curti
  s St\, Denver\, CO 80204
-DESCRIPTION:The Denver Center's musical take on the Dickens classic\, runn
- ing through Dec 27. Recommended for ages 6 and up. From $41. Details: http
- s://weekendscout.app/e/denver/dcpa-a-christmas-carol/
+DESCRIPTION:The Denver Center's musical take on the Dickens classic ends S
+ unday. Recommended for ages 6 and up\; check the ticket page for showtimes
+ . From $41. Details: https://weekendscout.app/e/denver/dcpa-a-christmas-ca
+ rol/
 URL:https://weekendscout.app/e/denver/dcpa-a-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:denver-dcpa-a-christmas-carol-sun-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
+DTSTAMP:20261221T083513Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
 SUMMARY:A Christmas Carol
 LOCATION:Wolf Theatre\, Denver Center for the Performing Arts\, 1400 Curti
  s St\, Denver\, CO 80204
-DESCRIPTION:The Denver Center's musical take on the Dickens classic\, runn
- ing through Dec 27. Recommended for ages 6 and up. From $41. Details: http
- s://weekendscout.app/e/denver/dcpa-a-christmas-carol/
+DESCRIPTION:The Denver Center's musical take on the Dickens classic ends S
+ unday. Recommended for ages 6 and up\; check the ticket page for showtimes
+ . From $41. Details: https://weekendscout.app/e/denver/dcpa-a-christmas-ca
+ rol/
 URL:https://weekendscout.app/e/denver/dcpa-a-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
-UID:denver-mannheim-steamroller-christmas-fri-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-TRANSP:TRANSPARENT
-SUMMARY:Mannheim Steamroller Christmas by Chip Davis
-LOCATION:Buell Theatre\, 1350 Curtis St\, Denver\, CO 80202
-DESCRIPTION:The holiday concert tour of Mannheim Steamroller's Christmas m
- usic\, with 15 musicians and multimedia effects. Two nights only. From $53
- . Details: https://weekendscout.app/e/denver/mannheim-steamroller-christma
- s/
-URL:https://weekendscout.app/e/denver/mannheim-steamroller-christmas/
-END:VEVENT
-BEGIN:VEVENT
-UID:denver-mannheim-steamroller-christmas-sat-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-TRANSP:TRANSPARENT
-SUMMARY:Mannheim Steamroller Christmas by Chip Davis
-LOCATION:Buell Theatre\, 1350 Curtis St\, Denver\, CO 80202
-DESCRIPTION:The holiday concert tour of Mannheim Steamroller's Christmas m
- usic\, with 15 musicians and multimedia effects. Two nights only. From $53
- . Details: https://weekendscout.app/e/denver/mannheim-steamroller-christma
- s/
-URL:https://weekendscout.app/e/denver/mannheim-steamroller-christmas/
-END:VEVENT
-BEGIN:VEVENT
-UID:denver-avalanche-vs-hurricanes-fri-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261219T020000Z
-DTEND:20261219T040000Z
-SUMMARY:Colorado Avalanche vs. Carolina Hurricanes
-LOCATION:Ball Arena\, 1000 Chopper Circle\, Denver\, CO 80204
-DESCRIPTION:The Avalanche host the defending Stanley Cup champion Hurrican
- es at Ball Arena. Tickets. Details: https://weekendscout.app/e/denver/aval
- anche-vs-hurricanes/
-URL:https://weekendscout.app/e/denver/avalanche-vs-hurricanes/
-END:VEVENT
-BEGIN:VEVENT
-UID:denver-nuggets-vs-lakers-sat-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261220T020000Z
-DTEND:20261220T040000Z
-SUMMARY:Denver Nuggets vs. Los Angeles Lakers
-LOCATION:Ball Arena\, 1000 Chopper Circle\, Denver\, CO 80204
-DESCRIPTION:The Nuggets host the Lakers in a Saturday-night game at Ball A
- rena. Tickets. Details: https://weekendscout.app/e/denver/nuggets-vs-laker
- s/
-URL:https://weekendscout.app/e/denver/nuggets-vs-lakers/
-END:VEVENT
-BEGIN:VEVENT
-UID:denver-avalanche-vs-kraken-sun-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261221T010000Z
-DTEND:20261221T030000Z
-SUMMARY:Colorado Avalanche vs. Seattle Kraken
-LOCATION:Ball Arena\, 1000 Chopper Circle\, Denver\, CO 80204
-DESCRIPTION:The Avalanche close their homestand against the Kraken with an
-  early Sunday-evening puck drop. Tickets. Details: https://weekendscout.ap
- p/e/denver/avalanche-vs-kraken/
-URL:https://weekendscout.app/e/denver/avalanche-vs-kraken/
-END:VEVENT
-BEGIN:VEVENT
-UID:denver-jeff-arcuri-comedy-works-fri-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261219T020000Z
-DTEND:20261219T040000Z
-SUMMARY:Jeff Arcuri: Fresh Cut
-LOCATION:Comedy Works Downtown\, 1226 15th St\, Denver\, CO 80202
-DESCRIPTION:Comedian Jeff Arcuri headlines Comedy Works Downtown in Larime
- r Square. All shows are listed as sold out\; two-item minimum. $54 ($80 VI
- P). Details: https://weekendscout.app/e/denver/jeff-arcuri-comedy-works/
-URL:https://weekendscout.app/e/denver/jeff-arcuri-comedy-works/
-END:VEVENT
-BEGIN:VEVENT
-UID:denver-jeff-arcuri-comedy-works-fri-1@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261219T041500Z
-DTEND:20261219T061500Z
-SUMMARY:Jeff Arcuri: Fresh Cut
-LOCATION:Comedy Works Downtown\, 1226 15th St\, Denver\, CO 80202
-DESCRIPTION:Comedian Jeff Arcuri headlines Comedy Works Downtown in Larime
- r Square. All shows are listed as sold out\; two-item minimum. $54 ($80 VI
- P). Details: https://weekendscout.app/e/denver/jeff-arcuri-comedy-works/
-URL:https://weekendscout.app/e/denver/jeff-arcuri-comedy-works/
-END:VEVENT
-BEGIN:VEVENT
-UID:denver-jeff-arcuri-comedy-works-sat-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261220T020000Z
-DTEND:20261220T040000Z
-SUMMARY:Jeff Arcuri: Fresh Cut
-LOCATION:Comedy Works Downtown\, 1226 15th St\, Denver\, CO 80202
-DESCRIPTION:Comedian Jeff Arcuri headlines Comedy Works Downtown in Larime
- r Square. All shows are listed as sold out\; two-item minimum. $54 ($80 VI
- P). Details: https://weekendscout.app/e/denver/jeff-arcuri-comedy-works/
-URL:https://weekendscout.app/e/denver/jeff-arcuri-comedy-works/
-END:VEVENT
-BEGIN:VEVENT
-UID:denver-jeff-arcuri-comedy-works-sat-1@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261220T041500Z
-DTEND:20261220T061500Z
-SUMMARY:Jeff Arcuri: Fresh Cut
-LOCATION:Comedy Works Downtown\, 1226 15th St\, Denver\, CO 80202
-DESCRIPTION:Comedian Jeff Arcuri headlines Comedy Works Downtown in Larime
- r Square. All shows are listed as sold out\; two-item minimum. $54 ($80 VI
- P). Details: https://weekendscout.app/e/denver/jeff-arcuri-comedy-works/
-URL:https://weekendscout.app/e/denver/jeff-arcuri-comedy-works/
-END:VEVENT
-BEGIN:VEVENT
-UID:denver-denver-zoo-lights-fri-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261218T233000Z
-DTEND:20261219T050000Z
-SUMMARY:Zoo Lights
-LOCATION:Denver Zoo\, 2300 Steele St\, Denver\, CO 80205
-DESCRIPTION:The zoo after dark\, lit up with animal-shaped light displays.
-  Youth tickets from $22.95\, adults from $29.95\; kids 2 and under free. F
- rom $22.95. Details: https://weekendscout.app/e/denver/denver-zoo-lights/
-URL:https://weekendscout.app/e/denver/denver-zoo-lights/
-END:VEVENT
-BEGIN:VEVENT
-UID:denver-denver-zoo-lights-sat-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261219T233000Z
-DTEND:20261220T050000Z
-SUMMARY:Zoo Lights
-LOCATION:Denver Zoo\, 2300 Steele St\, Denver\, CO 80205
-DESCRIPTION:The zoo after dark\, lit up with animal-shaped light displays.
-  Youth tickets from $22.95\, adults from $29.95\; kids 2 and under free. F
- rom $22.95. Details: https://weekendscout.app/e/denver/denver-zoo-lights/
-URL:https://weekendscout.app/e/denver/denver-zoo-lights/
-END:VEVENT
-BEGIN:VEVENT
-UID:denver-denver-zoo-lights-sun-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261220T233000Z
-DTEND:20261221T040000Z
-SUMMARY:Zoo Lights
-LOCATION:Denver Zoo\, 2300 Steele St\, Denver\, CO 80205
-DESCRIPTION:The zoo after dark\, lit up with animal-shaped light displays.
-  Youth tickets from $22.95\, adults from $29.95\; kids 2 and under free. F
- rom $22.95. Details: https://weekendscout.app/e/denver/denver-zoo-lights/
-URL:https://weekendscout.app/e/denver/denver-zoo-lights/
-END:VEVENT
-BEGIN:VEVENT
-UID:denver-blossoms-of-light-fri-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261218T233000Z
-DTEND:20261219T040000Z
-SUMMARY:Blossoms of Light
-LOCATION:Denver Botanic Gardens\, 1007 York St\, Denver\, CO 80206
-DESCRIPTION:The York Street gardens glow with holiday lights each evening.
-  Prices vary by date and time\, and kids 2 and under are free. From $19. D
- etails: https://weekendscout.app/e/denver/blossoms-of-light/
-URL:https://weekendscout.app/e/denver/blossoms-of-light/
-END:VEVENT
-BEGIN:VEVENT
 UID:denver-blossoms-of-light-sat-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261219T233000Z
-DTEND:20261220T040000Z
+DTSTAMP:20261221T083513Z
+DTSTART:20261226T233000Z
+DTEND:20261227T040000Z
 SUMMARY:Blossoms of Light
 LOCATION:Denver Botanic Gardens\, 1007 York St\, Denver\, CO 80206
-DESCRIPTION:The York Street gardens glow with holiday lights each evening.
-  Prices vary by date and time\, and kids 2 and under are free. From $19. D
- etails: https://weekendscout.app/e/denver/blossoms-of-light/
+DESCRIPTION:The York Street gardens glow with holiday lights through Jan. 
+ 10. Closed Christmas Day\; prices vary by date and time\, and kids 2 and u
+ nder are free. From $19. Details: https://weekendscout.app/e/denver/blosso
+ ms-of-light/
 URL:https://weekendscout.app/e/denver/blossoms-of-light/
 END:VEVENT
 BEGIN:VEVENT
 UID:denver-blossoms-of-light-sun-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261220T233000Z
-DTEND:20261221T040000Z
+DTSTAMP:20261221T083513Z
+DTSTART:20261227T233000Z
+DTEND:20261228T040000Z
 SUMMARY:Blossoms of Light
 LOCATION:Denver Botanic Gardens\, 1007 York St\, Denver\, CO 80206
-DESCRIPTION:The York Street gardens glow with holiday lights each evening.
-  Prices vary by date and time\, and kids 2 and under are free. From $19. D
- etails: https://weekendscout.app/e/denver/blossoms-of-light/
+DESCRIPTION:The York Street gardens glow with holiday lights through Jan. 
+ 10. Closed Christmas Day\; prices vary by date and time\, and kids 2 and u
+ nder are free. From $19. Details: https://weekendscout.app/e/denver/blosso
+ ms-of-light/
 URL:https://weekendscout.app/e/denver/blossoms-of-light/
 END:VEVENT
 BEGIN:VEVENT
-UID:denver-denver-christkindlmarket-fri-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261218T180000Z
-DTEND:20261219T040000Z
-SUMMARY:Denver Christkindlmarket
-LOCATION:Tivoli Quad\, Auraria Campus\, 1000 Larimer St\, Denver\, CO 8020
- 4
-DESCRIPTION:Denver's German-style holiday market\, with food\, drinks and 
- handmade gifts\, open through Dec 23. Stay for the free 7 pm drone show. F
- ree. Details: https://weekendscout.app/e/denver/denver-christkindlmarket/
-URL:https://weekendscout.app/e/denver/denver-christkindlmarket/
+UID:denver-denver-zoo-lights-sat-0@weekendscout.app
+DTSTAMP:20261221T083513Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
+SUMMARY:Zoo Lights
+LOCATION:Denver Zoo\, 2300 Steele St\, Denver\, CO 80205
+DESCRIPTION:The zoo after dark\, lit up with animal-shaped light displays 
+ through Jan. 3. Open select nights\, so check the ticket calendar for this
+  weekend. From $22.95. Details: https://weekendscout.app/e/denver/denver-z
+ oo-lights/
+URL:https://weekendscout.app/e/denver/denver-zoo-lights/
 END:VEVENT
 BEGIN:VEVENT
-UID:denver-denver-christkindlmarket-sat-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261219T180000Z
-DTEND:20261220T040000Z
-SUMMARY:Denver Christkindlmarket
-LOCATION:Tivoli Quad\, Auraria Campus\, 1000 Larimer St\, Denver\, CO 8020
- 4
-DESCRIPTION:Denver's German-style holiday market\, with food\, drinks and 
- handmade gifts\, open through Dec 23. Stay for the free 7 pm drone show. F
- ree. Details: https://weekendscout.app/e/denver/denver-christkindlmarket/
-URL:https://weekendscout.app/e/denver/denver-christkindlmarket/
-END:VEVENT
-BEGIN:VEVENT
-UID:denver-denver-christkindlmarket-sun-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261220T180000Z
-DTEND:20261221T040000Z
-SUMMARY:Denver Christkindlmarket
-LOCATION:Tivoli Quad\, Auraria Campus\, 1000 Larimer St\, Denver\, CO 8020
- 4
-DESCRIPTION:Denver's German-style holiday market\, with food\, drinks and 
- handmade gifts\, open through Dec 23. Stay for the free 7 pm drone show. F
- ree. Details: https://weekendscout.app/e/denver/denver-christkindlmarket/
-URL:https://weekendscout.app/e/denver/denver-christkindlmarket/
+UID:denver-denver-zoo-lights-sun-0@weekendscout.app
+DTSTAMP:20261221T083513Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:Zoo Lights
+LOCATION:Denver Zoo\, 2300 Steele St\, Denver\, CO 80205
+DESCRIPTION:The zoo after dark\, lit up with animal-shaped light displays 
+ through Jan. 3. Open select nights\, so check the ticket calendar for this
+  weekend. From $22.95. Details: https://weekendscout.app/e/denver/denver-z
+ oo-lights/
+URL:https://weekendscout.app/e/denver/denver-zoo-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:denver-mile-high-tree-drone-show-fri-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261219T000000Z
-DTEND:20261219T050000Z
+DTSTAMP:20261221T083513Z
+DTSTART:20261226T000000Z
+DTEND:20261226T050000Z
 SUMMARY:Mile High Tree & Drone Show
 LOCATION:Tivoli Quad\, Auraria Campus\, 1000 Larimer St\, Denver\, CO 8020
  4
-DESCRIPTION:A giant walk-in light tree with music shows every 15 minutes f
- rom 5 to 10 pm\, plus a nightly drone show at 7 pm. Free. Details: https:/
- /weekendscout.app/e/denver/mile-high-tree-drone-show/
+DESCRIPTION:A giant walk-in light tree with music shows\, plus a free nigh
+ tly drone show at 7 pm\, through Dec. 31. Both are listed as nightly\; che
+ ck the site on Christmas Day. Free. Details: https://weekendscout.app/e/de
+ nver/mile-high-tree-drone-show/
 URL:https://weekendscout.app/e/denver/mile-high-tree-drone-show/
 END:VEVENT
 BEGIN:VEVENT
 UID:denver-mile-high-tree-drone-show-sat-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261220T000000Z
-DTEND:20261220T050000Z
+DTSTAMP:20261221T083513Z
+DTSTART:20261227T000000Z
+DTEND:20261227T050000Z
 SUMMARY:Mile High Tree & Drone Show
 LOCATION:Tivoli Quad\, Auraria Campus\, 1000 Larimer St\, Denver\, CO 8020
  4
-DESCRIPTION:A giant walk-in light tree with music shows every 15 minutes f
- rom 5 to 10 pm\, plus a nightly drone show at 7 pm. Free. Details: https:/
- /weekendscout.app/e/denver/mile-high-tree-drone-show/
+DESCRIPTION:A giant walk-in light tree with music shows\, plus a free nigh
+ tly drone show at 7 pm\, through Dec. 31. Both are listed as nightly\; che
+ ck the site on Christmas Day. Free. Details: https://weekendscout.app/e/de
+ nver/mile-high-tree-drone-show/
 URL:https://weekendscout.app/e/denver/mile-high-tree-drone-show/
 END:VEVENT
 BEGIN:VEVENT
 UID:denver-mile-high-tree-drone-show-sun-0@weekendscout.app
-DTSTAMP:20261221T082644Z
-DTSTART:20261221T000000Z
-DTEND:20261221T050000Z
+DTSTAMP:20261221T083513Z
+DTSTART:20261228T000000Z
+DTEND:20261228T050000Z
 SUMMARY:Mile High Tree & Drone Show
 LOCATION:Tivoli Quad\, Auraria Campus\, 1000 Larimer St\, Denver\, CO 8020
  4
-DESCRIPTION:A giant walk-in light tree with music shows every 15 minutes f
- rom 5 to 10 pm\, plus a nightly drone show at 7 pm. Free. Details: https:/
- /weekendscout.app/e/denver/mile-high-tree-drone-show/
+DESCRIPTION:A giant walk-in light tree with music shows\, plus a free nigh
+ tly drone show at 7 pm\, through Dec. 31. Both are listed as nightly\; che
+ ck the site on Christmas Day. Free. Details: https://weekendscout.app/e/de
+ nver/mile-high-tree-drone-show/
 URL:https://weekendscout.app/e/denver/mile-high-tree-drone-show/
+END:VEVENT
+BEGIN:VEVENT
+UID:denver-larimer-lights-2026-fri-0@weekendscout.app
+DTSTAMP:20261221T083513Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+TRANSP:TRANSPARENT
+SUMMARY:Larimer Lights
+LOCATION:Larimer Square\, 1430 Larimer St\, Denver\, CO 80202
+DESCRIPTION:Larimer Square's historic block is strung with holiday lights 
+ through Dec. 31. Free to stroll\, with restaurants and bars on both sides.
+  Free. Details: https://weekendscout.app/e/denver/larimer-lights-2026/
+URL:https://weekendscout.app/e/denver/larimer-lights-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:denver-larimer-lights-2026-sat-0@weekendscout.app
+DTSTAMP:20261221T083513Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
+SUMMARY:Larimer Lights
+LOCATION:Larimer Square\, 1430 Larimer St\, Denver\, CO 80202
+DESCRIPTION:Larimer Square's historic block is strung with holiday lights 
+ through Dec. 31. Free to stroll\, with restaurants and bars on both sides.
+  Free. Details: https://weekendscout.app/e/denver/larimer-lights-2026/
+URL:https://weekendscout.app/e/denver/larimer-lights-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:denver-larimer-lights-2026-sun-0@weekendscout.app
+DTSTAMP:20261221T083513Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:Larimer Lights
+LOCATION:Larimer Square\, 1430 Larimer St\, Denver\, CO 80202
+DESCRIPTION:Larimer Square's historic block is strung with holiday lights 
+ through Dec. 31. Free to stroll\, with restaurants and bars on both sides.
+  Free. Details: https://weekendscout.app/e/denver/larimer-lights-2026/
+URL:https://weekendscout.app/e/denver/larimer-lights-2026/
 END:VEVENT
 END:VCALENDAR
