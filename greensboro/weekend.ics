@@ -8,186 +8,114 @@ X-WR-CALDESC:Hand-checked weekend picks in Greensboro, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:greensboro-leslie-odom-jr-2026-12-18-fri-0@weekendscout.app
-DTSTAMP:20261221T095044Z
-DTSTART:20261219T010000Z
-DTEND:20261219T030000Z
-SUMMARY:Leslie Odom\, Jr.: The Christmas Tour 2026
-LOCATION:Steven Tanger Center for the Performing Arts\, 300 N Elm St\, Gre
- ensboro\, NC 27401
-DESCRIPTION:The Tony-winning Hamilton star brings his holiday concert tour
-  to the Tanger Center on Friday night. Tickets. Details: https://weekendsc
- out.app/e/greensboro/leslie-odom-jr-2026-12-18/
-URL:https://weekendscout.app/e/greensboro/leslie-odom-jr-2026-12-18/
+UID:greensboro-greensboro-gargoyles-vs-norfolk-admirals-2026-12-26-sat-0@weekendscout.app
+DTSTAMP:20261221T100600Z
+DTSTART:20261227T000000Z
+DTEND:20261227T020000Z
+SUMMARY:Greensboro Gargoyles vs. Norfolk Admirals
+LOCATION:First Horizon Coliseum\, 1921 W Gate City Blvd\, Greensboro\, NC 
+ 27403
+DESCRIPTION:Greensboro's ECHL hockey team hosts Norfolk twice this weekend
+ : Saturday night and Sunday afternoon. Tickets. Details: https://weekendsc
+ out.app/e/greensboro/greensboro-gargoyles-vs-norfolk-admirals-2026-12-26/
+URL:https://weekendscout.app/e/greensboro/greensboro-gargoyles-vs-norfolk-admirals-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
-UID:greensboro-lady-a-this-winters-night-2026-12-19-sat-0@weekendscout.app
-DTSTAMP:20261221T095044Z
-DTSTART:20261220T003000Z
-DTEND:20261220T023000Z
-SUMMARY:Lady A: This Winter's Night Tour 2026
-LOCATION:Steven Tanger Center for the Performing Arts\, 300 N Elm St\, Gre
- ensboro\, NC 27401
-DESCRIPTION:The country trio's holiday tour stops at the Tanger Center on 
- Saturday night. Tickets. Details: https://weekendscout.app/e/greensboro/la
- dy-a-this-winters-night-2026-12-19/
-URL:https://weekendscout.app/e/greensboro/lady-a-this-winters-night-2026-12-19/
+UID:greensboro-greensboro-gargoyles-vs-norfolk-admirals-2026-12-26-sun-0@weekendscout.app
+DTSTAMP:20261221T100600Z
+DTSTART:20261227T200000Z
+DTEND:20261227T220000Z
+SUMMARY:Greensboro Gargoyles vs. Norfolk Admirals
+LOCATION:First Horizon Coliseum\, 1921 W Gate City Blvd\, Greensboro\, NC 
+ 27403
+DESCRIPTION:Greensboro's ECHL hockey team hosts Norfolk twice this weekend
+ : Saturday night and Sunday afternoon. Tickets. Details: https://weekendsc
+ out.app/e/greensboro/greensboro-gargoyles-vs-norfolk-admirals-2026-12-26/
+URL:https://weekendscout.app/e/greensboro/greensboro-gargoyles-vs-norfolk-admirals-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
-UID:greensboro-crystal-marie-denha-2026-12-18-fri-0@weekendscout.app
-DTSTAMP:20261221T095044Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
+UID:greensboro-greensboro-swarm-vs-laketown-squadron-2026-12-27-sun-0@weekendscout.app
+DTSTAMP:20261221T100600Z
+DTSTART:20261227T230000Z
+DTEND:20261228T010000Z
+SUMMARY:Greensboro Swarm vs. Laketown Squadron
+LOCATION:Novant Health Fieldhouse\, 1921 W Gate City Blvd\, Greensboro\, N
+ C 27403
+DESCRIPTION:Greensboro's G League basketball team plays at home on Sunday 
+ evening. Tickets. Details: https://weekendscout.app/e/greensboro/greensbor
+ o-swarm-vs-laketown-squadron-2026-12-27/
+URL:https://weekendscout.app/e/greensboro/greensboro-swarm-vs-laketown-squadron-2026-12-27/
+END:VEVENT
+BEGIN:VEVENT
+UID:greensboro-murphy-campbell-2026-12-27-sun-0@weekendscout.app
+DTSTAMP:20261221T100600Z
+DTSTART:20261228T003000Z
+DTEND:20261228T023000Z
+SUMMARY:Murphy Campbell
+LOCATION:Flat Iron\, 221 Summit Ave\, Greensboro\, NC 27401
+DESCRIPTION:A Sunday night of folk and country music at Flat Iron. Tickets
+ . Details: https://weekendscout.app/e/greensboro/murphy-campbell-2026-12-2
+ 7/
+URL:https://weekendscout.app/e/greensboro/murphy-campbell-2026-12-27/
+END:VEVENT
+BEGIN:VEVENT
+UID:greensboro-winterfest-ice-skating-2026-12-26-sat-0@weekendscout.app
+DTSTAMP:20261221T100600Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
-SUMMARY:Crystal Marie Denha
-LOCATION:Comedy Zone\, 1126 S Holden Rd\, Greensboro\, NC 27407
-DESCRIPTION:Stand-up from comedian Crystal Marie Denha at the Comedy Zone 
- on Friday. Tickets. Details: https://weekendscout.app/e/greensboro/crystal
- -marie-denha-2026-12-18/
-URL:https://weekendscout.app/e/greensboro/crystal-marie-denha-2026-12-18/
-END:VEVENT
-BEGIN:VEVENT
-UID:greensboro-mike-goodwin-comedy-zone-2026-12-19-sat-0@weekendscout.app
-DTSTAMP:20261221T095044Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-TRANSP:TRANSPARENT
-SUMMARY:Mike Goodwin
-LOCATION:Comedy Zone\, 1126 S Holden Rd\, Greensboro\, NC 27407
-DESCRIPTION:Comedian Mike Goodwin headlines the Comedy Zone on Saturday an
- d Sunday. Check showtimes when you book. Tickets. Details: https://weekend
- scout.app/e/greensboro/mike-goodwin-comedy-zone-2026-12-19/
-URL:https://weekendscout.app/e/greensboro/mike-goodwin-comedy-zone-2026-12-19/
-END:VEVENT
-BEGIN:VEVENT
-UID:greensboro-mike-goodwin-comedy-zone-2026-12-19-sun-0@weekendscout.app
-DTSTAMP:20261221T095044Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-TRANSP:TRANSPARENT
-SUMMARY:Mike Goodwin
-LOCATION:Comedy Zone\, 1126 S Holden Rd\, Greensboro\, NC 27407
-DESCRIPTION:Comedian Mike Goodwin headlines the Comedy Zone on Saturday an
- d Sunday. Check showtimes when you book. Tickets. Details: https://weekend
- scout.app/e/greensboro/mike-goodwin-comedy-zone-2026-12-19/
-URL:https://weekendscout.app/e/greensboro/mike-goodwin-comedy-zone-2026-12-19/
-END:VEVENT
-BEGIN:VEVENT
-UID:greensboro-piedmont-winterfest-skating-2026-12-18-fri-0@weekendscout.app
-DTSTAMP:20261221T095044Z
-DTSTART:20261218T210000Z
-DTEND:20261219T030000Z
 SUMMARY:Winterfest Ice Skating
 LOCATION:LeBauer Park\, 200 N Davie St\, Greensboro\, NC 27401
-DESCRIPTION:Downtown's seasonal outdoor ice rink in LeBauer Park\, next to
-  the Tanger Center. Closures are possible for bad weather or private renta
- ls. $15\, skate rental included. Details: https://weekendscout.app/e/green
- sboro/piedmont-winterfest-skating-2026-12-18/
-URL:https://weekendscout.app/e/greensboro/piedmont-winterfest-skating-2026-12-18/
+DESCRIPTION:Downtown's outdoor ice rink in LeBauer Park\, next to the Tang
+ er Center\, runs through Jan. 31. Check the rink's page for holiday-week h
+ ours\; weather or private rentals can close it. $15\, skate rental include
+ d. Details: https://weekendscout.app/e/greensboro/winterfest-ice-skating-2
+ 026-12-26/
+URL:https://weekendscout.app/e/greensboro/winterfest-ice-skating-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
-UID:greensboro-piedmont-winterfest-skating-2026-12-18-sat-0@weekendscout.app
-DTSTAMP:20261221T095044Z
-DTSTART:20261219T170000Z
-DTEND:20261220T030000Z
+UID:greensboro-winterfest-ice-skating-2026-12-26-sun-0@weekendscout.app
+DTSTAMP:20261221T100600Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
 SUMMARY:Winterfest Ice Skating
 LOCATION:LeBauer Park\, 200 N Davie St\, Greensboro\, NC 27401
-DESCRIPTION:Downtown's seasonal outdoor ice rink in LeBauer Park\, next to
-  the Tanger Center. Closures are possible for bad weather or private renta
- ls. $15\, skate rental included. Details: https://weekendscout.app/e/green
- sboro/piedmont-winterfest-skating-2026-12-18/
-URL:https://weekendscout.app/e/greensboro/piedmont-winterfest-skating-2026-12-18/
+DESCRIPTION:Downtown's outdoor ice rink in LeBauer Park\, next to the Tang
+ er Center\, runs through Jan. 31. Check the rink's page for holiday-week h
+ ours\; weather or private rentals can close it. $15\, skate rental include
+ d. Details: https://weekendscout.app/e/greensboro/winterfest-ice-skating-2
+ 026-12-26/
+URL:https://weekendscout.app/e/greensboro/winterfest-ice-skating-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
-UID:greensboro-piedmont-winterfest-skating-2026-12-18-sun-0@weekendscout.app
-DTSTAMP:20261221T095044Z
-DTSTART:20261220T170000Z
-DTEND:20261221T010000Z
-SUMMARY:Winterfest Ice Skating
-LOCATION:LeBauer Park\, 200 N Davie St\, Greensboro\, NC 27401
-DESCRIPTION:Downtown's seasonal outdoor ice rink in LeBauer Park\, next to
-  the Tanger Center. Closures are possible for bad weather or private renta
- ls. $15\, skate rental included. Details: https://weekendscout.app/e/green
- sboro/piedmont-winterfest-skating-2026-12-18/
-URL:https://weekendscout.app/e/greensboro/piedmont-winterfest-skating-2026-12-18/
-END:VEVENT
-BEGIN:VEVENT
-UID:greensboro-winter-wonderlights-2026-12-18-fri-0@weekendscout.app
-DTSTAMP:20261221T095044Z
-DTSTART:20261218T220000Z
-DTEND:20261219T030000Z
+UID:greensboro-winter-wonderlights-2026-12-26-sat-0@weekendscout.app
+DTSTAMP:20261221T100600Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
 SUMMARY:Winter Wonderlights
 LOCATION:Greensboro Science Center\, 4301 Lawndale Dr\, Greensboro\, NC 27
  455
-DESCRIPTION:The Science Center's after-dark holiday light walk\, open 5–
- 10 p.m. on select nights through Jan. 3. Tickets. Details: https://weekend
- scout.app/e/greensboro/winter-wonderlights-2026-12-18/
-URL:https://weekendscout.app/e/greensboro/winter-wonderlights-2026-12-18/
+DESCRIPTION:The Science Center's after-dark holiday light walk runs 5–10
+  p.m. on select nights through Jan. 3. Check the calendar for open nights 
+ before you go. Tickets. Details: https://weekendscout.app/e/greensboro/win
+ ter-wonderlights-2026-12-26/
+URL:https://weekendscout.app/e/greensboro/winter-wonderlights-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
-UID:greensboro-winter-wonderlights-2026-12-18-sat-0@weekendscout.app
-DTSTAMP:20261221T095044Z
-DTSTART:20261219T220000Z
-DTEND:20261220T030000Z
+UID:greensboro-winter-wonderlights-2026-12-26-sun-0@weekendscout.app
+DTSTAMP:20261221T100600Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
 SUMMARY:Winter Wonderlights
 LOCATION:Greensboro Science Center\, 4301 Lawndale Dr\, Greensboro\, NC 27
  455
-DESCRIPTION:The Science Center's after-dark holiday light walk\, open 5–
- 10 p.m. on select nights through Jan. 3. Tickets. Details: https://weekend
- scout.app/e/greensboro/winter-wonderlights-2026-12-18/
-URL:https://weekendscout.app/e/greensboro/winter-wonderlights-2026-12-18/
-END:VEVENT
-BEGIN:VEVENT
-UID:greensboro-winter-wonderlights-2026-12-18-sun-0@weekendscout.app
-DTSTAMP:20261221T095044Z
-DTSTART:20261220T220000Z
-DTEND:20261221T030000Z
-SUMMARY:Winter Wonderlights
-LOCATION:Greensboro Science Center\, 4301 Lawndale Dr\, Greensboro\, NC 27
- 455
-DESCRIPTION:The Science Center's after-dark holiday light walk\, open 5–
- 10 p.m. on select nights through Jan. 3. Tickets. Details: https://weekend
- scout.app/e/greensboro/winter-wonderlights-2026-12-18/
-URL:https://weekendscout.app/e/greensboro/winter-wonderlights-2026-12-18/
-END:VEVENT
-BEGIN:VEVENT
-UID:greensboro-greensboro-farmers-curb-market-2026-12-19-sat-0@weekendscout.app
-DTSTAMP:20261221T095044Z
-DTSTART:20261219T130000Z
-DTEND:20261219T170000Z
-SUMMARY:Greensboro Farmers Curb Market
-LOCATION:Greensboro Farmers Curb Market\, 501 Yanceyville St\, Greensboro\
- , NC
-DESCRIPTION:Greensboro's year-round Saturday morning market\, with local f
- armers\, bakers and makers stocking up for the holidays. Free. Details: ht
- tps://weekendscout.app/e/greensboro/greensboro-farmers-curb-market-2026-12
- -19/
-URL:https://weekendscout.app/e/greensboro/greensboro-farmers-curb-market-2026-12-19/
-END:VEVENT
-BEGIN:VEVENT
-UID:greensboro-weatherspoon-art-museum-2026-12-18-fri-0@weekendscout.app
-DTSTAMP:20261221T095044Z
-DTSTART:20261218T150000Z
-DTEND:20261218T220000Z
-SUMMARY:Weatherspoon Art Museum
-LOCATION:Weatherspoon Art Museum\, 1005 Spring Garden St\, Greensboro\, NC
-  27412
-DESCRIPTION:UNC Greensboro's modern and contemporary art museum\, with fre
- e admission and free parking. Closed Sundays. Free admission. Details: htt
- ps://weekendscout.app/e/greensboro/weatherspoon-art-museum-2026-12-18/
-URL:https://weekendscout.app/e/greensboro/weatherspoon-art-museum-2026-12-18/
-END:VEVENT
-BEGIN:VEVENT
-UID:greensboro-weatherspoon-art-museum-2026-12-18-sat-0@weekendscout.app
-DTSTAMP:20261221T095044Z
-DTSTART:20261219T150000Z
-DTEND:20261219T220000Z
-SUMMARY:Weatherspoon Art Museum
-LOCATION:Weatherspoon Art Museum\, 1005 Spring Garden St\, Greensboro\, NC
-  27412
-DESCRIPTION:UNC Greensboro's modern and contemporary art museum\, with fre
- e admission and free parking. Closed Sundays. Free admission. Details: htt
- ps://weekendscout.app/e/greensboro/weatherspoon-art-museum-2026-12-18/
-URL:https://weekendscout.app/e/greensboro/weatherspoon-art-museum-2026-12-18/
+DESCRIPTION:The Science Center's after-dark holiday light walk runs 5–10
+  p.m. on select nights through Jan. 3. Check the calendar for open nights 
+ before you go. Tickets. Details: https://weekendscout.app/e/greensboro/win
+ ter-wonderlights-2026-12-26/
+URL:https://weekendscout.app/e/greensboro/winter-wonderlights-2026-12-26/
 END:VEVENT
 END:VCALENDAR

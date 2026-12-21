@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:minneapolis-timberwolves-thunder-2026-12-25-fri-0@weekendscout.app
-DTSTAMP:20261221T095044Z
+DTSTAMP:20261221T100600Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 TRANSP:TRANSPARENT
@@ -22,7 +22,7 @@ URL:https://weekendscout.app/e/minneapolis/timberwolves-thunder-2026-12-25/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-wild-jets-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T095044Z
+DTSTAMP:20261221T100600Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -35,7 +35,7 @@ URL:https://weekendscout.app/e/minneapolis/wild-jets-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-tso-target-center-2026-12-27-sun-0@weekendscout.app
-DTSTAMP:20261221T095044Z
+DTSTAMP:20261221T100600Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -48,7 +48,7 @@ URL:https://weekendscout.app/e/minneapolis/tso-target-center-2026-12-27/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-soul-asylum-first-avenue-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T095044Z
+DTSTAMP:20261221T100600Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -62,7 +62,7 @@ URL:https://weekendscout.app/e/minneapolis/soul-asylum-first-avenue-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-guthrie-christmas-carol-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T095044Z
+DTSTAMP:20261221T100600Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -76,7 +76,7 @@ URL:https://weekendscout.app/e/minneapolis/guthrie-christmas-carol-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-guthrie-christmas-carol-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T095044Z
+DTSTAMP:20261221T100600Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -90,7 +90,7 @@ URL:https://weekendscout.app/e/minneapolis/guthrie-christmas-carol-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-all-is-calm-latte-da-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T095044Z
+DTSTAMP:20261221T100600Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -104,7 +104,7 @@ URL:https://weekendscout.app/e/minneapolis/all-is-calm-latte-da-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-all-is-calm-latte-da-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T095044Z
+DTSTAMP:20261221T100600Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -118,7 +118,7 @@ URL:https://weekendscout.app/e/minneapolis/all-is-calm-latte-da-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-ctc-grinch-sat-0@weekendscout.app
-DTSTAMP:20261221T095044Z
+DTSTAMP:20261221T100600Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -133,7 +133,7 @@ URL:https://weekendscout.app/e/minneapolis/ctc-grinch/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-ctc-grinch-sun-0@weekendscout.app
-DTSTAMP:20261221T095044Z
+DTSTAMP:20261221T100600Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -148,7 +148,7 @@ URL:https://weekendscout.app/e/minneapolis/ctc-grinch/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-norway-house-gingerbread-wonderland-sat-0@weekendscout.app
-DTSTAMP:20261221T095044Z
+DTSTAMP:20261221T100600Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -162,7 +162,7 @@ URL:https://weekendscout.app/e/minneapolis/norway-house-gingerbread-wonderland/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-norway-house-gingerbread-wonderland-sun-0@weekendscout.app
-DTSTAMP:20261221T095044Z
+DTSTAMP:20261221T100600Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -176,7 +176,7 @@ URL:https://weekendscout.app/e/minneapolis/norway-house-gingerbread-wonderland/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-como-park-zoo-free-sat-0@weekendscout.app
-DTSTAMP:20261221T095044Z
+DTSTAMP:20261221T100600Z
 DTSTART:20261226T160000Z
 DTEND:20261226T220000Z
 SUMMARY:Como Park Zoo & Conservatory
@@ -189,7 +189,7 @@ URL:https://weekendscout.app/e/minneapolis/como-park-zoo-free/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-como-park-zoo-free-sun-0@weekendscout.app
-DTSTAMP:20261221T095044Z
+DTSTAMP:20261221T100600Z
 DTSTART:20261227T160000Z
 DTEND:20261227T220000Z
 SUMMARY:Como Park Zoo & Conservatory
@@ -202,7 +202,7 @@ URL:https://weekendscout.app/e/minneapolis/como-park-zoo-free/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-mia-free-admission-sat-0@weekendscout.app
-DTSTAMP:20261221T095044Z
+DTSTAMP:20261221T100600Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -216,7 +216,7 @@ URL:https://weekendscout.app/e/minneapolis/mia-free-admission/
 END:VEVENT
 BEGIN:VEVENT
 UID:minneapolis-mia-free-admission-sun-0@weekendscout.app
-DTSTAMP:20261221T095044Z
+DTSTAMP:20261221T100600Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT

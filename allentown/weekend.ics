@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:allentown-phantoms-hartford-2026-12-26-sun-0@weekendscout.app
-DTSTAMP:20261221T095044Z
+DTSTAMP:20261221T100600Z
 DTSTART:20261227T200500Z
 DTEND:20261227T220500Z
 SUMMARY:Lehigh Valley Phantoms vs. Hartford Wolf Pack
@@ -21,7 +21,7 @@ URL:https://weekendscout.app/e/allentown/phantoms-hartford-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:allentown-jimmy-and-the-parrots-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T095044Z
+DTSTAMP:20261221T100600Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -35,7 +35,7 @@ URL:https://weekendscout.app/e/allentown/jimmy-and-the-parrots-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:allentown-winter-light-spectacular-lv-zoo-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T095044Z
+DTSTAMP:20261221T100600Z
 DTSTART:20261226T220000Z
 DTEND:20261227T020000Z
 SUMMARY:Winter Light Spectacular
@@ -49,7 +49,7 @@ URL:https://weekendscout.app/e/allentown/winter-light-spectacular-lv-zoo-2026-12
 END:VEVENT
 BEGIN:VEVENT
 UID:allentown-winter-light-spectacular-lv-zoo-2026-12-26-sun-0@weekendscout.app
-DTSTAMP:20261221T095044Z
+DTSTAMP:20261221T100600Z
 DTSTART:20261227T220000Z
 DTEND:20261228T020000Z
 SUMMARY:Winter Light Spectacular
@@ -63,7 +63,7 @@ URL:https://weekendscout.app/e/allentown/winter-light-spectacular-lv-zoo-2026-12
 END:VEVENT
 BEGIN:VEVENT
 UID:allentown-trees-of-historic-bethlehem-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T095044Z
+DTSTAMP:20261221T100600Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -78,7 +78,7 @@ URL:https://weekendscout.app/e/allentown/trees-of-historic-bethlehem-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:allentown-trees-of-historic-bethlehem-2026-12-26-sun-0@weekendscout.app
-DTSTAMP:20261221T095044Z
+DTSTAMP:20261221T100600Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -93,7 +93,7 @@ URL:https://weekendscout.app/e/allentown/trees-of-historic-bethlehem-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:allentown-allentown-art-museum-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T095044Z
+DTSTAMP:20261221T100600Z
 DTSTART:20261226T160000Z
 DTEND:20261226T210000Z
 SUMMARY:Allentown Art Museum
@@ -105,7 +105,7 @@ URL:https://weekendscout.app/e/allentown/allentown-art-museum-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:allentown-allentown-art-museum-2026-12-26-sun-0@weekendscout.app
-DTSTAMP:20261221T095044Z
+DTSTAMP:20261221T100600Z
 DTSTART:20261227T160000Z
 DTEND:20261227T210000Z
 SUMMARY:Allentown Art Museum

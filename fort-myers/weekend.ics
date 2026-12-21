@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:fort-myers-edison-ford-holiday-nights-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T095044Z
+DTSTAMP:20261221T100600Z
 DTSTART:20261226T223000Z
 DTEND:20261227T020000Z
 SUMMARY:Edison & Ford Holiday Nights
@@ -24,7 +24,7 @@ URL:https://weekendscout.app/e/fort-myers/edison-ford-holiday-nights-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:fort-myers-edison-ford-holiday-nights-2026-12-26-sun-0@weekendscout.app
-DTSTAMP:20261221T095044Z
+DTSTAMP:20261221T100600Z
 DTSTART:20261227T223000Z
 DTEND:20261228T020000Z
 SUMMARY:Edison & Ford Holiday Nights
@@ -39,7 +39,7 @@ URL:https://weekendscout.app/e/fort-myers/edison-ford-holiday-nights-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:fort-myers-gary-owen-fort-myers-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T095044Z
+DTSTAMP:20261221T100600Z
 DTSTART:20261227T010000Z
 DTEND:20261227T030000Z
 SUMMARY:Gary Owen: No Hard Feelings Tour
@@ -53,7 +53,7 @@ URL:https://weekendscout.app/e/fort-myers/gary-owen-fort-myers-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:fort-myers-everblades-solar-bears-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T095044Z
+DTSTAMP:20261221T100600Z
 DTSTART:20261227T000000Z
 DTEND:20261227T020000Z
 SUMMARY:Florida Everblades vs. Orlando Solar Bears
@@ -66,7 +66,7 @@ URL:https://weekendscout.app/e/fort-myers/everblades-solar-bears-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:fort-myers-everblades-solar-bears-2026-12-26-sun-0@weekendscout.app
-DTSTAMP:20261221T095044Z
+DTSTAMP:20261221T100600Z
 DTSTART:20261227T230000Z
 DTEND:20261228T010000Z
 SUMMARY:Florida Everblades vs. Orlando Solar Bears
@@ -79,7 +79,7 @@ URL:https://weekendscout.app/e/fort-myers/everblades-solar-bears-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:fort-myers-drag-queen-christmas-fort-myers-2026-12-27-sun-0@weekendscout.app
-DTSTAMP:20261221T095044Z
+DTSTAMP:20261221T100600Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -94,7 +94,7 @@ URL:https://weekendscout.app/e/fort-myers/drag-queen-christmas-fort-myers-2026-1
 END:VEVENT
 BEGIN:VEVENT
 UID:fort-myers-plaid-tidings-florida-rep-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T095044Z
+DTSTAMP:20261221T100600Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -109,7 +109,7 @@ URL:https://weekendscout.app/e/fort-myers/plaid-tidings-florida-rep-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:fort-myers-plaid-tidings-florida-rep-2026-12-26-sun-0@weekendscout.app
-DTSTAMP:20261221T095044Z
+DTSTAMP:20261221T100600Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -124,7 +124,7 @@ URL:https://weekendscout.app/e/fort-myers/plaid-tidings-florida-rep-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:fort-myers-six-mile-cypress-slough-2026-12-25-fri-0@weekendscout.app
-DTSTAMP:20261221T095044Z
+DTSTAMP:20261221T100600Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 TRANSP:TRANSPARENT
@@ -139,7 +139,7 @@ URL:https://weekendscout.app/e/fort-myers/six-mile-cypress-slough-2026-12-25/
 END:VEVENT
 BEGIN:VEVENT
 UID:fort-myers-six-mile-cypress-slough-2026-12-25-sat-0@weekendscout.app
-DTSTAMP:20261221T095044Z
+DTSTAMP:20261221T100600Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -154,7 +154,7 @@ URL:https://weekendscout.app/e/fort-myers/six-mile-cypress-slough-2026-12-25/
 END:VEVENT
 BEGIN:VEVENT
 UID:fort-myers-six-mile-cypress-slough-2026-12-25-sun-0@weekendscout.app
-DTSTAMP:20261221T095044Z
+DTSTAMP:20261221T100600Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT

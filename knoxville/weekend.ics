@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:knoxville-ice-bears-chilly-500-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T095044Z
+DTSTAMP:20261221T100600Z
 DTSTART:20261226T230000Z
 DTEND:20261227T010000Z
 SUMMARY:Knoxville Ice Bears vs. Evansville Thunderbolts (Chilly 500)
@@ -22,7 +22,7 @@ URL:https://weekendscout.app/e/knoxville/ice-bears-chilly-500-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:knoxville-ice-bears-toy-story-day-2026-12-27-sun-0@weekendscout.app
-DTSTAMP:20261221T095044Z
+DTSTAMP:20261221T100600Z
 DTSTART:20261227T200000Z
 DTEND:20261227T220000Z
 SUMMARY:Knoxville Ice Bears vs. Evansville Thunderbolts (Toy Story Day)
@@ -35,7 +35,7 @@ URL:https://weekendscout.app/e/knoxville/ice-bears-toy-story-day-2026-12-27/
 END:VEVENT
 BEGIN:VEVENT
 UID:knoxville-holidays-on-ice-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T095044Z
+DTSTAMP:20261221T100600Z
 DTSTART:20261226T150000Z
 DTEND:20261227T030000Z
 SUMMARY:Holidays on Ice
@@ -48,7 +48,7 @@ URL:https://weekendscout.app/e/knoxville/holidays-on-ice-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:knoxville-holidays-on-ice-2026-12-26-sun-0@weekendscout.app
-DTSTAMP:20261221T095044Z
+DTSTAMP:20261221T100600Z
 DTSTART:20261227T180000Z
 DTEND:20261228T020000Z
 SUMMARY:Holidays on Ice
@@ -61,7 +61,7 @@ URL:https://weekendscout.app/e/knoxville/holidays-on-ice-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:knoxville-knoxville-museum-of-art-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T095044Z
+DTSTAMP:20261221T100600Z
 DTSTART:20261226T150000Z
 DTEND:20261226T220000Z
 SUMMARY:Knoxville Museum of Art
@@ -75,7 +75,7 @@ URL:https://weekendscout.app/e/knoxville/knoxville-museum-of-art-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:knoxville-knoxville-museum-of-art-2026-12-26-sun-0@weekendscout.app
-DTSTAMP:20261221T095044Z
+DTSTAMP:20261221T100600Z
 DTSTART:20261227T180000Z
 DTEND:20261227T220000Z
 SUMMARY:Knoxville Museum of Art
@@ -89,7 +89,7 @@ URL:https://weekendscout.app/e/knoxville/knoxville-museum-of-art-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:knoxville-peppermint-trail-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T095044Z
+DTSTAMP:20261221T100600Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -103,7 +103,7 @@ URL:https://weekendscout.app/e/knoxville/peppermint-trail-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:knoxville-peppermint-trail-2026-12-26-sun-0@weekendscout.app
-DTSTAMP:20261221T095044Z
+DTSTAMP:20261221T100600Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT

@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:san-jose-christmas-in-the-park-fri-0@weekendscout.app
-DTSTAMP:20261221T095044Z
+DTSTAMP:20261221T100600Z
 DTSTART:20261225T200000Z
 DTEND:20261226T060000Z
 SUMMARY:Christmas in the Park
@@ -22,7 +22,7 @@ URL:https://weekendscout.app/e/san-jose/christmas-in-the-park/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-jose-christmas-in-the-park-sat-0@weekendscout.app
-DTSTAMP:20261221T095044Z
+DTSTAMP:20261221T100600Z
 DTSTART:20261226T200000Z
 DTEND:20261227T060000Z
 SUMMARY:Christmas in the Park
@@ -35,7 +35,7 @@ URL:https://weekendscout.app/e/san-jose/christmas-in-the-park/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-jose-christmas-in-the-park-sun-0@weekendscout.app
-DTSTAMP:20261221T095044Z
+DTSTAMP:20261221T100600Z
 DTSTART:20261227T200000Z
 DTEND:20261228T060000Z
 SUMMARY:Christmas in the Park
@@ -48,7 +48,7 @@ URL:https://weekendscout.app/e/san-jose/christmas-in-the-park/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-jose-san-jose-holiday-lights-fri-0@weekendscout.app
-DTSTAMP:20261221T095044Z
+DTSTAMP:20261221T100600Z
 DTSTART:20261226T003000Z
 DTEND:20261226T063000Z
 SUMMARY:San Jose Holiday Lights
@@ -60,7 +60,7 @@ URL:https://weekendscout.app/e/san-jose/san-jose-holiday-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-jose-san-jose-holiday-lights-sat-0@weekendscout.app
-DTSTAMP:20261221T095044Z
+DTSTAMP:20261221T100600Z
 DTSTART:20261227T003000Z
 DTEND:20261227T063000Z
 SUMMARY:San Jose Holiday Lights
@@ -72,7 +72,7 @@ URL:https://weekendscout.app/e/san-jose/san-jose-holiday-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-jose-san-jose-holiday-lights-sun-0@weekendscout.app
-DTSTAMP:20261221T095044Z
+DTSTAMP:20261221T100600Z
 DTSTART:20261228T003000Z
 DTEND:20261228T063000Z
 SUMMARY:San Jose Holiday Lights
@@ -84,7 +84,7 @@ URL:https://weekendscout.app/e/san-jose/san-jose-holiday-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-jose-the-san-jose-nutcracker-sat-0@weekendscout.app
-DTSTAMP:20261221T095044Z
+DTSTAMP:20261221T100600Z
 DTSTART:20261226T220000Z
 DTEND:20261227T000000Z
 SUMMARY:The San Jose Nutcracker
@@ -97,7 +97,7 @@ URL:https://weekendscout.app/e/san-jose/the-san-jose-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-jose-the-san-jose-nutcracker-sat-1@weekendscout.app
-DTSTAMP:20261221T095044Z
+DTSTAMP:20261221T100600Z
 DTSTART:20261227T030000Z
 DTEND:20261227T050000Z
 SUMMARY:The San Jose Nutcracker
@@ -110,7 +110,7 @@ URL:https://weekendscout.app/e/san-jose/the-san-jose-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-jose-the-san-jose-nutcracker-sun-0@weekendscout.app
-DTSTAMP:20261221T095044Z
+DTSTAMP:20261221T100600Z
 DTSTART:20261227T220000Z
 DTEND:20261228T000000Z
 SUMMARY:The San Jose Nutcracker
@@ -123,7 +123,7 @@ URL:https://weekendscout.app/e/san-jose/the-san-jose-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-jose-my-very-first-nutcracker-sun-0@weekendscout.app
-DTSTAMP:20261221T095044Z
+DTSTAMP:20261221T100600Z
 DTSTART:20261227T190000Z
 DTEND:20261227T210000Z
 SUMMARY:My Very First Nutcracker
@@ -136,7 +136,7 @@ URL:https://weekendscout.app/e/san-jose/my-very-first-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-jose-sharks-vs-golden-knights-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T095044Z
+DTSTAMP:20261221T100600Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -150,7 +150,7 @@ URL:https://weekendscout.app/e/san-jose/sharks-vs-golden-knights-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-jose-sea-lions-vs-sirens-2026-12-27-sun-0@weekendscout.app
-DTSTAMP:20261221T095044Z
+DTSTAMP:20261221T100600Z
 DTSTART:20261227T210000Z
 DTEND:20261227T230000Z
 SUMMARY:San Jose Sea Lions vs. New York Sirens
@@ -162,7 +162,7 @@ URL:https://weekendscout.app/e/san-jose/sea-lions-vs-sirens-2026-12-27/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-jose-sunami-holiday-in-the-bay-sat-0@weekendscout.app
-DTSTAMP:20261221T095044Z
+DTSTAMP:20261221T100600Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -175,7 +175,7 @@ URL:https://weekendscout.app/e/san-jose/sunami-holiday-in-the-bay/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-jose-winter-wonderland-san-jose-sat-0@weekendscout.app
-DTSTAMP:20261221T095044Z
+DTSTAMP:20261221T100600Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -188,7 +188,7 @@ URL:https://weekendscout.app/e/san-jose/winter-wonderland-san-jose/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-jose-winter-wonderland-san-jose-sun-0@weekendscout.app
-DTSTAMP:20261221T095044Z
+DTSTAMP:20261221T100600Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT

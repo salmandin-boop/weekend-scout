@@ -8,165 +8,71 @@ X-WR-CALDESC:Hand-checked weekend picks in Toledo, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:toledo-its-a-wonderful-life-valentine-2026-12-18-fri-0@weekendscout.app
-DTSTAMP:20261221T095045Z
-DTSTART:20261219T003000Z
-DTEND:20261219T023000Z
-SUMMARY:It's a Wonderful Life (Silver Screen Classics)
-LOCATION:Valentine Theatre\, 410 Adams St\, Toledo\, OH 43604
-DESCRIPTION:Frank Capra's holiday classic returns to the big screen at the
-  historic downtown Valentine Theatre\, Friday night and Sunday afternoon. 
- Tickets. Details: https://weekendscout.app/e/toledo/its-a-wonderful-life-v
- alentine-2026-12-18/
-URL:https://weekendscout.app/e/toledo/its-a-wonderful-life-valentine-2026-12-18/
-END:VEVENT
-BEGIN:VEVENT
-UID:toledo-its-a-wonderful-life-valentine-2026-12-18-sun-0@weekendscout.app
-DTSTAMP:20261221T095045Z
-DTSTART:20261220T190000Z
-DTEND:20261220T210000Z
-SUMMARY:It's a Wonderful Life (Silver Screen Classics)
-LOCATION:Valentine Theatre\, 410 Adams St\, Toledo\, OH 43604
-DESCRIPTION:Frank Capra's holiday classic returns to the big screen at the
-  historic downtown Valentine Theatre\, Friday night and Sunday afternoon. 
- Tickets. Details: https://weekendscout.app/e/toledo/its-a-wonderful-life-v
- alentine-2026-12-18/
-URL:https://weekendscout.app/e/toledo/its-a-wonderful-life-valentine-2026-12-18/
-END:VEVENT
-BEGIN:VEVENT
-UID:toledo-toledo-walleye-vs-bloomington-bison-2026-12-19-sat-0@weekendscout.app
-DTSTAMP:20261221T095045Z
-DTSTART:20261220T001500Z
-DTEND:20261220T021500Z
-SUMMARY:Toledo Walleye vs. Bloomington Bison
+UID:toledo-toledo-walleye-vs-indy-fuel-2026-12-27-sun-0@weekendscout.app
+DTSTAMP:20261221T100600Z
+DTSTART:20261227T221500Z
+DTEND:20261228T001500Z
+SUMMARY:Toledo Walleye vs. Indy Fuel
 LOCATION:Huntington Center\, 500 Jefferson Ave\, Toledo\, OH 43604
-DESCRIPTION:The Walleye host Bloomington twice downtown. Sunday is Peanuts
-  Christmas Night\, with a Peanuts specialty jersey\, Linus and Lucy appear
- ances and open skates before and after the game. Tickets. Details: https:/
- /weekendscout.app/e/toledo/toledo-walleye-vs-bloomington-bison-2026-12-19/
-URL:https://weekendscout.app/e/toledo/toledo-walleye-vs-bloomington-bison-2026-12-19/
+DESCRIPTION:The Walleye host Indy in a Sunday evening ECHL hockey game dow
+ ntown. Tickets. Details: https://weekendscout.app/e/toledo/toledo-walleye-
+ vs-indy-fuel-2026-12-27/
+URL:https://weekendscout.app/e/toledo/toledo-walleye-vs-indy-fuel-2026-12-27/
 END:VEVENT
 BEGIN:VEVENT
-UID:toledo-toledo-walleye-vs-bloomington-bison-2026-12-19-sun-0@weekendscout.app
-DTSTAMP:20261221T095045Z
-DTSTART:20261220T221500Z
-DTEND:20261221T001500Z
-SUMMARY:Toledo Walleye vs. Bloomington Bison
-LOCATION:Huntington Center\, 500 Jefferson Ave\, Toledo\, OH 43604
-DESCRIPTION:The Walleye host Bloomington twice downtown. Sunday is Peanuts
-  Christmas Night\, with a Peanuts specialty jersey\, Linus and Lucy appear
- ances and open skates before and after the game. Tickets. Details: https:/
- /weekendscout.app/e/toledo/toledo-walleye-vs-bloomington-bison-2026-12-19/
-URL:https://weekendscout.app/e/toledo/toledo-walleye-vs-bloomington-bison-2026-12-19/
-END:VEVENT
-BEGIN:VEVENT
-UID:toledo-candlelight-christmas-carols-summit-2026-12-19-sat-0@weekendscout.app
-DTSTAMP:20261221T095045Z
-DTSTART:20261220T014500Z
-DTEND:20261220T024500Z
-SUMMARY:Candlelight: Christmas Carols on Strings
-LOCATION:The Summit\, 23 N Summit St\, Toledo\, OH 43604
-DESCRIPTION:A string quartet plays Christmas carols by candlelight in an h
- our-long show downtown. Doors open 45 minutes before and there is no late 
- entry\; check the ticket page for Sunday’s time. From $34.50. Details: h
- ttps://weekendscout.app/e/toledo/candlelight-christmas-carols-summit-2026-
- 12-19/
-URL:https://weekendscout.app/e/toledo/candlelight-christmas-carols-summit-2026-12-19/
-END:VEVENT
-BEGIN:VEVENT
-UID:toledo-candlelight-christmas-carols-summit-2026-12-19-sun-0@weekendscout.app
-DTSTAMP:20261221T095045Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
+UID:toledo-lights-before-christmas-2026-12-26-sat-0@weekendscout.app
+DTSTAMP:20261221T100600Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
-SUMMARY:Candlelight: Christmas Carols on Strings
-LOCATION:The Summit\, 23 N Summit St\, Toledo\, OH 43604
-DESCRIPTION:A string quartet plays Christmas carols by candlelight in an h
- our-long show downtown. Doors open 45 minutes before and there is no late 
- entry\; check the ticket page for Sunday’s time. From $34.50. Details: h
- ttps://weekendscout.app/e/toledo/candlelight-christmas-carols-summit-2026-
- 12-19/
-URL:https://weekendscout.app/e/toledo/candlelight-christmas-carols-summit-2026-12-19/
-END:VEVENT
-BEGIN:VEVENT
-UID:toledo-lights-before-christmas-2026-12-18-fri-0@weekendscout.app
-DTSTAMP:20261221T095045Z
-DTSTART:20261218T200000Z
-DTEND:20261219T020000Z
 SUMMARY:Lights Before Christmas
 LOCATION:Toledo Zoo & Aquarium\, 2 Hippo Way\, Toledo\, OH 43609
-DESCRIPTION:The zoo's beloved holiday lights glow every evening through De
- cember 31. Come in between 3 and 9 p.m. this weekend\; the zoo closes at 1
- 0. Reservations are required. $32 adults\, $29 kids 2–11 & seniors\; und
- er 2 free. Details: https://weekendscout.app/e/toledo/lights-before-christ
- mas-2026-12-18/
-URL:https://weekendscout.app/e/toledo/lights-before-christmas-2026-12-18/
+DESCRIPTION:The zoo's beloved holiday lights glow in the evenings through 
+ December 31. Reservations are required\; pick your entry time online. $32 
+ adults\, $29 kids 2–11 & seniors\; under 2 free. Details: https://weeken
+ dscout.app/e/toledo/lights-before-christmas-2026-12-26/
+URL:https://weekendscout.app/e/toledo/lights-before-christmas-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
-UID:toledo-lights-before-christmas-2026-12-18-sat-0@weekendscout.app
-DTSTAMP:20261221T095045Z
-DTSTART:20261219T200000Z
-DTEND:20261220T020000Z
+UID:toledo-lights-before-christmas-2026-12-26-sun-0@weekendscout.app
+DTSTAMP:20261221T100600Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
 SUMMARY:Lights Before Christmas
 LOCATION:Toledo Zoo & Aquarium\, 2 Hippo Way\, Toledo\, OH 43609
-DESCRIPTION:The zoo's beloved holiday lights glow every evening through De
- cember 31. Come in between 3 and 9 p.m. this weekend\; the zoo closes at 1
- 0. Reservations are required. $32 adults\, $29 kids 2–11 & seniors\; und
- er 2 free. Details: https://weekendscout.app/e/toledo/lights-before-christ
- mas-2026-12-18/
-URL:https://weekendscout.app/e/toledo/lights-before-christmas-2026-12-18/
+DESCRIPTION:The zoo's beloved holiday lights glow in the evenings through 
+ December 31. Reservations are required\; pick your entry time online. $32 
+ adults\, $29 kids 2–11 & seniors\; under 2 free. Details: https://weeken
+ dscout.app/e/toledo/lights-before-christmas-2026-12-26/
+URL:https://weekendscout.app/e/toledo/lights-before-christmas-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
-UID:toledo-lights-before-christmas-2026-12-18-sun-0@weekendscout.app
-DTSTAMP:20261221T095045Z
-DTSTART:20261220T200000Z
-DTEND:20261221T020000Z
-SUMMARY:Lights Before Christmas
-LOCATION:Toledo Zoo & Aquarium\, 2 Hippo Way\, Toledo\, OH 43609
-DESCRIPTION:The zoo's beloved holiday lights glow every evening through De
- cember 31. Come in between 3 and 9 p.m. this weekend\; the zoo closes at 1
- 0. Reservations are required. $32 adults\, $29 kids 2–11 & seniors\; und
- er 2 free. Details: https://weekendscout.app/e/toledo/lights-before-christ
- mas-2026-12-18/
-URL:https://weekendscout.app/e/toledo/lights-before-christmas-2026-12-18/
-END:VEVENT
-BEGIN:VEVENT
-UID:toledo-toledo-museum-of-art-2026-12-18-fri-0@weekendscout.app
-DTSTAMP:20261221T095045Z
-DTSTART:20261218T160000Z
-DTEND:20261219T010000Z
+UID:toledo-toledo-museum-of-art-2026-12-26-sat-0@weekendscout.app
+DTSTAMP:20261221T100600Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
 SUMMARY:Toledo Museum of Art
 LOCATION:Toledo Museum of Art\, 2445 Monroe St\, Toledo\, OH 43620
 DESCRIPTION:A world-class collection and the Glass Pavilion\, with free ge
- neral admission and free parking. It's open until 8 p.m. on Friday and Sat
- urday\, and special exhibitions cost $10. Free admission. Details: https:/
- /weekendscout.app/e/toledo/toledo-museum-of-art-2026-12-18/
-URL:https://weekendscout.app/e/toledo/toledo-museum-of-art-2026-12-18/
+ neral admission and free parking. Special exhibitions cost $10\; check hol
+ iday-weekend hours. Free admission. Details: https://weekendscout.app/e/to
+ ledo/toledo-museum-of-art-2026-12-26/
+URL:https://weekendscout.app/e/toledo/toledo-museum-of-art-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
-UID:toledo-toledo-museum-of-art-2026-12-18-sat-0@weekendscout.app
-DTSTAMP:20261221T095045Z
-DTSTART:20261219T160000Z
-DTEND:20261220T010000Z
+UID:toledo-toledo-museum-of-art-2026-12-26-sun-0@weekendscout.app
+DTSTAMP:20261221T100600Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
 SUMMARY:Toledo Museum of Art
 LOCATION:Toledo Museum of Art\, 2445 Monroe St\, Toledo\, OH 43620
 DESCRIPTION:A world-class collection and the Glass Pavilion\, with free ge
- neral admission and free parking. It's open until 8 p.m. on Friday and Sat
- urday\, and special exhibitions cost $10. Free admission. Details: https:/
- /weekendscout.app/e/toledo/toledo-museum-of-art-2026-12-18/
-URL:https://weekendscout.app/e/toledo/toledo-museum-of-art-2026-12-18/
-END:VEVENT
-BEGIN:VEVENT
-UID:toledo-toledo-museum-of-art-2026-12-18-sun-0@weekendscout.app
-DTSTAMP:20261221T095045Z
-DTSTART:20261220T160000Z
-DTEND:20261220T220000Z
-SUMMARY:Toledo Museum of Art
-LOCATION:Toledo Museum of Art\, 2445 Monroe St\, Toledo\, OH 43620
-DESCRIPTION:A world-class collection and the Glass Pavilion\, with free ge
- neral admission and free parking. It's open until 8 p.m. on Friday and Sat
- urday\, and special exhibitions cost $10. Free admission. Details: https:/
- /weekendscout.app/e/toledo/toledo-museum-of-art-2026-12-18/
-URL:https://weekendscout.app/e/toledo/toledo-museum-of-art-2026-12-18/
+ neral admission and free parking. Special exhibitions cost $10\; check hol
+ iday-weekend hours. Free admission. Details: https://weekendscout.app/e/to
+ ledo/toledo-museum-of-art-2026-12-26/
+URL:https://weekendscout.app/e/toledo/toledo-museum-of-art-2026-12-26/
 END:VEVENT
 END:VCALENDAR

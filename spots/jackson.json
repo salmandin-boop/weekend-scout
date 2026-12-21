@@ -1,0 +1,40 @@
+{
+ "city": "jackson",
+ "updated": "2026-12-21",
+ "source": "Evergreen picks from venues verified in earlier weekly updates; restaurants still to be added",
+ "spots": [
+  {
+   "name": "Two Mississippi Museums",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Downtown",
+   "lat": 32.304,
+   "lon": -90.18,
+   "price": "$15 adults, $8 ages 4–22; free on Sunday",
+   "blurb": "State history and civil rights museums under one roof, free every Sunday",
+   "blurbEs": "Museos de historia estatal y derechos civiles bajo un mismo techo, gratis todos los domingos"
+  },
+  {
+   "name": "Mississippi Museum of Art",
+   "kind": "always",
+   "cuisine": "",
+   "area": "Downtown",
+   "lat": 32.297,
+   "lon": -90.186,
+   "price": "Check details",
+   "blurb": "Downtown's state art museum on South Lamar Street",
+   "blurbEs": "El museo de arte del estado, en South Lamar Street, en el centro"
+  },
+  {
+   "name": "Mississippi Children's Museum",
+   "kind": "always",
+   "cuisine": "",
+   "area": "LeFleur East",
+   "lat": 32.3287,
+   "lon": -90.1573,
+   "price": "$13, members free",
+   "blurb": "Hands-on children's museum, with the Journey to the North Pole village through Jan. 3",
+   "blurbEs": "Museo infantil interactivo, con el pueblo Journey to the North Pole hasta el 3 de enero"
+  }
+ ]
+}
