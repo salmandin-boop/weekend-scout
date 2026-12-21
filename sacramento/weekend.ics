@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:sacramento-kings-vs-jazz-2026-12-27-sun-0@weekendscout.app
-DTSTAMP:20261221T093612Z
+DTSTAMP:20261221T095044Z
 DTSTART:20261227T230000Z
 DTEND:20261228T010000Z
 SUMMARY:Kings vs. Utah Jazz
@@ -22,7 +22,7 @@ URL:https://weekendscout.app/e/sacramento/kings-vs-jazz-2026-12-27/
 END:VEVENT
 BEGIN:VEVENT
 UID:sacramento-downtown-sacramento-ice-rink-fri-0@weekendscout.app
-DTSTAMP:20261221T093612Z
+DTSTAMP:20261221T095044Z
 DTSTART:20261225T200000Z
 DTEND:20261226T050000Z
 SUMMARY:Downtown Sacramento Ice Rink
@@ -36,7 +36,7 @@ URL:https://weekendscout.app/e/sacramento/downtown-sacramento-ice-rink/
 END:VEVENT
 BEGIN:VEVENT
 UID:sacramento-downtown-sacramento-ice-rink-sat-0@weekendscout.app
-DTSTAMP:20261221T093612Z
+DTSTAMP:20261221T095044Z
 DTSTART:20261226T180000Z
 DTEND:20261227T060000Z
 SUMMARY:Downtown Sacramento Ice Rink
@@ -50,7 +50,7 @@ URL:https://weekendscout.app/e/sacramento/downtown-sacramento-ice-rink/
 END:VEVENT
 BEGIN:VEVENT
 UID:sacramento-downtown-sacramento-ice-rink-sun-0@weekendscout.app
-DTSTAMP:20261221T093612Z
+DTSTAMP:20261221T095044Z
 DTSTART:20261227T180000Z
 DTEND:20261228T060000Z
 SUMMARY:Downtown Sacramento Ice Rink
@@ -64,7 +64,7 @@ URL:https://weekendscout.app/e/sacramento/downtown-sacramento-ice-rink/
 END:VEVENT
 BEGIN:VEVENT
 UID:sacramento-crocker-between-earth-and-sky-sat-0@weekendscout.app
-DTSTAMP:20261221T093612Z
+DTSTAMP:20261221T095044Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -79,7 +79,7 @@ URL:https://weekendscout.app/e/sacramento/crocker-between-earth-and-sky/
 END:VEVENT
 BEGIN:VEVENT
 UID:sacramento-crocker-between-earth-and-sky-sun-0@weekendscout.app
-DTSTAMP:20261221T093612Z
+DTSTAMP:20261221T095044Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -94,7 +94,7 @@ URL:https://weekendscout.app/e/sacramento/crocker-between-earth-and-sky/
 END:VEVENT
 BEGIN:VEVENT
 UID:sacramento-sacramento-central-farmers-market-sun-0@weekendscout.app
-DTSTAMP:20261221T093612Z
+DTSTAMP:20261221T095044Z
 DTSTART:20261227T160000Z
 DTEND:20261227T200000Z
 SUMMARY:Sacramento Central Farmers Market

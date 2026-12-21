@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:dayton-pete-lee-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T093612Z
+DTSTAMP:20261221T095044Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -22,7 +22,7 @@ URL:https://weekendscout.app/e/dayton/pete-lee-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:dayton-a-carillon-christmas-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T093612Z
+DTSTAMP:20261221T095044Z
 DTSTART:20261226T220000Z
 DTEND:20261227T030000Z
 SUMMARY:A Carillon Christmas
@@ -36,7 +36,7 @@ URL:https://weekendscout.app/e/dayton/a-carillon-christmas-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:dayton-a-carillon-christmas-2026-12-26-sun-0@weekendscout.app
-DTSTAMP:20261221T093612Z
+DTSTAMP:20261221T095044Z
 DTSTART:20261227T220000Z
 DTEND:20261228T020000Z
 SUMMARY:A Carillon Christmas
@@ -50,7 +50,7 @@ URL:https://weekendscout.app/e/dayton/a-carillon-christmas-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:dayton-deck-the-diamond-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T093612Z
+DTSTAMP:20261221T095044Z
 DTSTART:20261226T223000Z
 DTEND:20261227T020000Z
 SUMMARY:Deck the Diamond
@@ -63,7 +63,7 @@ URL:https://weekendscout.app/e/dayton/deck-the-diamond-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:dayton-deck-the-diamond-2026-12-26-sun-0@weekendscout.app
-DTSTAMP:20261221T093612Z
+DTSTAMP:20261221T095044Z
 DTSTART:20261227T223000Z
 DTEND:20261228T020000Z
 SUMMARY:Deck the Diamond
@@ -76,7 +76,7 @@ URL:https://weekendscout.app/e/dayton/deck-the-diamond-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:dayton-rikes-holiday-windows-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T093612Z
+DTSTAMP:20261221T095044Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -90,7 +90,7 @@ URL:https://weekendscout.app/e/dayton/rikes-holiday-windows-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:dayton-rikes-holiday-windows-2026-12-26-sun-0@weekendscout.app
-DTSTAMP:20261221T093612Z
+DTSTAMP:20261221T095044Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -104,7 +104,7 @@ URL:https://weekendscout.app/e/dayton/rikes-holiday-windows-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:dayton-national-museum-of-the-u-s-air-force-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T093612Z
+DTSTAMP:20261221T095044Z
 DTSTART:20261226T140000Z
 DTEND:20261226T220000Z
 SUMMARY:National Museum of the U.S. Air Force
@@ -118,7 +118,7 @@ URL:https://weekendscout.app/e/dayton/national-museum-of-the-u-s-air-force-2026-
 END:VEVENT
 BEGIN:VEVENT
 UID:dayton-national-museum-of-the-u-s-air-force-2026-12-26-sun-0@weekendscout.app
-DTSTAMP:20261221T093612Z
+DTSTAMP:20261221T095044Z
 DTSTART:20261227T140000Z
 DTEND:20261227T220000Z
 SUMMARY:National Museum of the U.S. Air Force

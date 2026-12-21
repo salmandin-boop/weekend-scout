@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:louisville-boe-blast-louisville-comedy-club-dec26-sat-0@weekendscout.app
-DTSTAMP:20261221T093612Z
+DTSTAMP:20261221T095044Z
 DTSTART:20261226T230000Z
 DTEND:20261227T010000Z
 SUMMARY:Boe Blast
@@ -21,7 +21,7 @@ URL:https://weekendscout.app/e/louisville/boe-blast-louisville-comedy-club-dec26
 END:VEVENT
 BEGIN:VEVENT
 UID:louisville-boe-blast-louisville-comedy-club-dec26-sat-1@weekendscout.app
-DTSTAMP:20261221T093612Z
+DTSTAMP:20261221T095044Z
 DTSTART:20261227T014500Z
 DTEND:20261227T034500Z
 SUMMARY:Boe Blast
@@ -33,7 +33,7 @@ URL:https://weekendscout.app/e/louisville/boe-blast-louisville-comedy-club-dec26
 END:VEVENT
 BEGIN:VEVENT
 UID:louisville-boe-blast-louisville-comedy-club-dec26-sun-0@weekendscout.app
-DTSTAMP:20261221T093612Z
+DTSTAMP:20261221T095044Z
 DTSTART:20261228T000000Z
 DTEND:20261228T020000Z
 SUMMARY:Boe Blast
@@ -45,7 +45,7 @@ URL:https://weekendscout.app/e/louisville/boe-blast-louisville-comedy-club-dec26
 END:VEVENT
 BEGIN:VEVENT
 UID:louisville-gardens-aglimmer-dec26-sat-0@weekendscout.app
-DTSTAMP:20261221T093612Z
+DTSTAMP:20261221T095044Z
 DTSTART:20261226T224500Z
 DTEND:20261227T011500Z
 SUMMARY:Gardens Aglimmer
@@ -59,7 +59,7 @@ URL:https://weekendscout.app/e/louisville/gardens-aglimmer-dec26/
 END:VEVENT
 BEGIN:VEVENT
 UID:louisville-gardens-aglimmer-dec26-sun-0@weekendscout.app
-DTSTAMP:20261221T093612Z
+DTSTAMP:20261221T095044Z
 DTSTART:20261227T224500Z
 DTEND:20261228T011500Z
 SUMMARY:Gardens Aglimmer
@@ -73,7 +73,7 @@ URL:https://weekendscout.app/e/louisville/gardens-aglimmer-dec26/
 END:VEVENT
 BEGIN:VEVENT
 UID:louisville-lights-under-louisville-dec25-fri-0@weekendscout.app
-DTSTAMP:20261221T093612Z
+DTSTAMP:20261221T095044Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 TRANSP:TRANSPARENT
@@ -87,7 +87,7 @@ URL:https://weekendscout.app/e/louisville/lights-under-louisville-dec25/
 END:VEVENT
 BEGIN:VEVENT
 UID:louisville-lights-under-louisville-dec25-sat-0@weekendscout.app
-DTSTAMP:20261221T093612Z
+DTSTAMP:20261221T095044Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -101,7 +101,7 @@ URL:https://weekendscout.app/e/louisville/lights-under-louisville-dec25/
 END:VEVENT
 BEGIN:VEVENT
 UID:louisville-lights-under-louisville-dec25-sun-0@weekendscout.app
-DTSTAMP:20261221T093612Z
+DTSTAMP:20261221T095044Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -115,7 +115,7 @@ URL:https://weekendscout.app/e/louisville/lights-under-louisville-dec25/
 END:VEVENT
 BEGIN:VEVENT
 UID:louisville-christmas-at-kentucky-kingdom-dec26-sat-0@weekendscout.app
-DTSTAMP:20261221T093612Z
+DTSTAMP:20261221T095044Z
 DTSTART:20261226T200000Z
 DTEND:20261227T020000Z
 SUMMARY:Christmas at Kentucky Kingdom
@@ -128,7 +128,7 @@ URL:https://weekendscout.app/e/louisville/christmas-at-kentucky-kingdom-dec26/
 END:VEVENT
 BEGIN:VEVENT
 UID:louisville-christmas-at-kentucky-kingdom-dec26-sun-0@weekendscout.app
-DTSTAMP:20261221T093612Z
+DTSTAMP:20261221T095044Z
 DTSTART:20261227T200000Z
 DTEND:20261228T020000Z
 SUMMARY:Christmas at Kentucky Kingdom
@@ -141,7 +141,7 @@ URL:https://weekendscout.app/e/louisville/christmas-at-kentucky-kingdom-dec26/
 END:VEVENT
 BEGIN:VEVENT
 UID:louisville-fete-de-noel-paristown-dec26-sat-0@weekendscout.app
-DTSTAMP:20261221T093612Z
+DTSTAMP:20261221T095044Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -155,7 +155,7 @@ URL:https://weekendscout.app/e/louisville/fete-de-noel-paristown-dec26/
 END:VEVENT
 BEGIN:VEVENT
 UID:louisville-fete-de-noel-paristown-dec26-sun-0@weekendscout.app
-DTSTAMP:20261221T093612Z
+DTSTAMP:20261221T095044Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -169,7 +169,7 @@ URL:https://weekendscout.app/e/louisville/fete-de-noel-paristown-dec26/
 END:VEVENT
 BEGIN:VEVENT
 UID:louisville-lights-on-main-frazier-dec26-sat-0@weekendscout.app
-DTSTAMP:20261221T093612Z
+DTSTAMP:20261221T095044Z
 DTSTART:20261226T150000Z
 DTEND:20261226T220000Z
 SUMMARY:Lights on Main
@@ -183,7 +183,7 @@ URL:https://weekendscout.app/e/louisville/lights-on-main-frazier-dec26/
 END:VEVENT
 BEGIN:VEVENT
 UID:louisville-lights-on-main-frazier-dec26-sun-0@weekendscout.app
-DTSTAMP:20261221T093612Z
+DTSTAMP:20261221T095044Z
 DTSTART:20261227T160000Z
 DTEND:20261227T210000Z
 SUMMARY:Lights on Main

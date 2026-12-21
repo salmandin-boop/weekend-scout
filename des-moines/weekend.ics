@@ -8,367 +8,183 @@ X-WR-CALDESC:Hand-checked weekend picks in Des Moines, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:des-moines-waitress-des-moines-civic-center-2026-12-18-fri-0@weekendscout.app
-DTSTAMP:20261221T093612Z
-DTSTART:20261219T013000Z
-DTEND:20261219T033000Z
-SUMMARY:Waitress
-LOCATION:Des Moines Civic Center\, 221 Walnut St\, Des Moines\, IA 50309
-DESCRIPTION:The touring Broadway musical about a small-town waitress and p
- ie baker\, with songs by Sara Bareilles\, plays three days only\; recommen
- ded for ages 13 and up. Day-of-show student rush tickets are $28. Tickets.
-  Details: https://weekendscout.app/e/des-moines/waitress-des-moines-civic-
- center-2026-12-18/
-URL:https://weekendscout.app/e/des-moines/waitress-des-moines-civic-center-2026-12-18/
+UID:des-moines-annie-des-moines-2026-12-26-sat-0@weekendscout.app
+DTSTAMP:20261221T095044Z
+DTSTART:20261226T190000Z
+DTEND:20261226T210000Z
+SUMMARY:Annie
+LOCATION:Des Moines Playhouse\, 831 42nd St\, Des Moines\, IA 50312
+DESCRIPTION:Last four performances of the Playhouse's holiday musical\, ab
+ out 2 hours 30 minutes with intermission. Intended for ages 5 and up\; hal
+ f-price rush seats go on sale in person 90 minutes before curtain. From $2
+ 0 students\, $30 adults. Details: https://weekendscout.app/e/des-moines/an
+ nie-des-moines-2026-12-26/
+URL:https://weekendscout.app/e/des-moines/annie-des-moines-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
-UID:des-moines-waitress-des-moines-civic-center-2026-12-18-sat-0@weekendscout.app
-DTSTAMP:20261221T093612Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
+UID:des-moines-annie-des-moines-2026-12-26-sat-1@weekendscout.app
+DTSTAMP:20261221T095044Z
+DTSTART:20261226T230000Z
+DTEND:20261227T010000Z
+SUMMARY:Annie
+LOCATION:Des Moines Playhouse\, 831 42nd St\, Des Moines\, IA 50312
+DESCRIPTION:Last four performances of the Playhouse's holiday musical\, ab
+ out 2 hours 30 minutes with intermission. Intended for ages 5 and up\; hal
+ f-price rush seats go on sale in person 90 minutes before curtain. From $2
+ 0 students\, $30 adults. Details: https://weekendscout.app/e/des-moines/an
+ nie-des-moines-2026-12-26/
+URL:https://weekendscout.app/e/des-moines/annie-des-moines-2026-12-26/
+END:VEVENT
+BEGIN:VEVENT
+UID:des-moines-annie-des-moines-2026-12-26-sun-0@weekendscout.app
+DTSTAMP:20261221T095044Z
+DTSTART:20261227T190000Z
+DTEND:20261227T210000Z
+SUMMARY:Annie
+LOCATION:Des Moines Playhouse\, 831 42nd St\, Des Moines\, IA 50312
+DESCRIPTION:Last four performances of the Playhouse's holiday musical\, ab
+ out 2 hours 30 minutes with intermission. Intended for ages 5 and up\; hal
+ f-price rush seats go on sale in person 90 minutes before curtain. From $2
+ 0 students\, $30 adults. Details: https://weekendscout.app/e/des-moines/an
+ nie-des-moines-2026-12-26/
+URL:https://weekendscout.app/e/des-moines/annie-des-moines-2026-12-26/
+END:VEVENT
+BEGIN:VEVENT
+UID:des-moines-annie-des-moines-2026-12-26-sun-1@weekendscout.app
+DTSTAMP:20261221T095044Z
+DTSTART:20261227T230000Z
+DTEND:20261228T010000Z
+SUMMARY:Annie
+LOCATION:Des Moines Playhouse\, 831 42nd St\, Des Moines\, IA 50312
+DESCRIPTION:Last four performances of the Playhouse's holiday musical\, ab
+ out 2 hours 30 minutes with intermission. Intended for ages 5 and up\; hal
+ f-price rush seats go on sale in person 90 minutes before curtain. From $2
+ 0 students\, $30 adults. Details: https://weekendscout.app/e/des-moines/an
+ nie-des-moines-2026-12-26/
+URL:https://weekendscout.app/e/des-moines/annie-des-moines-2026-12-26/
+END:VEVENT
+BEGIN:VEVENT
+UID:des-moines-charlie-brown-christmas-noce-2026-12-26-sat-0@weekendscout.app
+DTSTAMP:20261221T095044Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
-SUMMARY:Waitress
-LOCATION:Des Moines Civic Center\, 221 Walnut St\, Des Moines\, IA 50309
-DESCRIPTION:The touring Broadway musical about a small-town waitress and p
- ie baker\, with songs by Sara Bareilles\, plays three days only\; recommen
- ded for ages 13 and up. Day-of-show student rush tickets are $28. Tickets.
-  Details: https://weekendscout.app/e/des-moines/waitress-des-moines-civic-
- center-2026-12-18/
-URL:https://weekendscout.app/e/des-moines/waitress-des-moines-civic-center-2026-12-18/
-END:VEVENT
-BEGIN:VEVENT
-UID:des-moines-waitress-des-moines-civic-center-2026-12-18-sun-0@weekendscout.app
-DTSTAMP:20261221T093612Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-TRANSP:TRANSPARENT
-SUMMARY:Waitress
-LOCATION:Des Moines Civic Center\, 221 Walnut St\, Des Moines\, IA 50309
-DESCRIPTION:The touring Broadway musical about a small-town waitress and p
- ie baker\, with songs by Sara Bareilles\, plays three days only\; recommen
- ded for ages 13 and up. Day-of-show student rush tickets are $28. Tickets.
-  Details: https://weekendscout.app/e/des-moines/waitress-des-moines-civic-
- center-2026-12-18/
-URL:https://weekendscout.app/e/des-moines/waitress-des-moines-civic-center-2026-12-18/
-END:VEVENT
-BEGIN:VEVENT
-UID:des-moines-sara-evans-hoyt-sherman-2026-12-18-fri-0@weekendscout.app
-DTSTAMP:20261221T093612Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-TRANSP:TRANSPARENT
-SUMMARY:Sara Evans: Holiday Road Tour
-LOCATION:Hoyt Sherman Place\, 1501 Woodland Ave\, Des Moines\, IA 50309
-DESCRIPTION:The country star brings her holiday tour of Christmas classics
-  to the historic Hoyt Sherman theater. From $25. Details: https://weekends
- cout.app/e/des-moines/sara-evans-hoyt-sherman-2026-12-18/
-URL:https://weekendscout.app/e/des-moines/sara-evans-hoyt-sherman-2026-12-18/
-END:VEVENT
-BEGIN:VEVENT
-UID:des-moines-iowa-wild-phantoms-2026-12-18-fri-0@weekendscout.app
-DTSTAMP:20261221T093612Z
-DTSTART:20261219T010000Z
-DTEND:20261219T030000Z
-SUMMARY:Iowa Wild vs. Lehigh Valley Phantoms
-LOCATION:Casey’s Center\, 730 3rd St\, Des Moines\, IA 50309
-DESCRIPTION:Two AHL games downtown: Friday is Winter Wonderland night with
-  festive rink lights and a visit from Santa and Mrs. Claus\, and Saturday 
- is Peanuts Night with a bobblehead giveaway. From $31. Details: https://we
- ekendscout.app/e/des-moines/iowa-wild-phantoms-2026-12-18/
-URL:https://weekendscout.app/e/des-moines/iowa-wild-phantoms-2026-12-18/
-END:VEVENT
-BEGIN:VEVENT
-UID:des-moines-iowa-wild-phantoms-2026-12-18-sat-0@weekendscout.app
-DTSTAMP:20261221T093612Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-TRANSP:TRANSPARENT
-SUMMARY:Iowa Wild vs. Lehigh Valley Phantoms
-LOCATION:Casey’s Center\, 730 3rd St\, Des Moines\, IA 50309
-DESCRIPTION:Two AHL games downtown: Friday is Winter Wonderland night with
-  festive rink lights and a visit from Santa and Mrs. Claus\, and Saturday 
- is Peanuts Night with a bobblehead giveaway. From $31. Details: https://we
- ekendscout.app/e/des-moines/iowa-wild-phantoms-2026-12-18/
-URL:https://weekendscout.app/e/des-moines/iowa-wild-phantoms-2026-12-18/
-END:VEVENT
-BEGIN:VEVENT
-UID:des-moines-christmas-at-noce-2026-12-18-fri-0@weekendscout.app
-DTSTAMP:20261221T093612Z
-DTSTART:20261219T010000Z
-DTEND:20261219T030000Z
-SUMMARY:Christmas at Noce
+SUMMARY:A Charlie Brown Christmas with The Tanner Taylor Trio
 LOCATION:Noce\, 1326 Walnut St #100\, Des Moines\, IA 50309
-DESCRIPTION:Holiday shows at the downtown jazz club: A Swingin' Christmas 
- with the Carson Parker Big Band on Friday\, Under the Mistletoe with Laure
- n Vilmain on Saturday (7 p.m. is sold out) and A Noce Christmas with Max W
- ellman on Sunday. From $30. Details: https://weekendscout.app/e/des-moines
- /christmas-at-noce-2026-12-18/
-URL:https://weekendscout.app/e/des-moines/christmas-at-noce-2026-12-18/
+DESCRIPTION:The Tanner Taylor Trio plays the jazz of the classic Peanuts s
+ pecial at the downtown jazz club. Check Noce's site for set times. From $4
+ 3. Details: https://weekendscout.app/e/des-moines/charlie-brown-christmas-
+ noce-2026-12-26/
+URL:https://weekendscout.app/e/des-moines/charlie-brown-christmas-noce-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
-UID:des-moines-christmas-at-noce-2026-12-18-fri-1@weekendscout.app
-DTSTAMP:20261221T093612Z
-DTSTART:20261219T030000Z
-DTEND:20261219T050000Z
-SUMMARY:Christmas at Noce
-LOCATION:Noce\, 1326 Walnut St #100\, Des Moines\, IA 50309
-DESCRIPTION:Holiday shows at the downtown jazz club: A Swingin' Christmas 
- with the Carson Parker Big Band on Friday\, Under the Mistletoe with Laure
- n Vilmain on Saturday (7 p.m. is sold out) and A Noce Christmas with Max W
- ellman on Sunday. From $30. Details: https://weekendscout.app/e/des-moines
- /christmas-at-noce-2026-12-18/
-URL:https://weekendscout.app/e/des-moines/christmas-at-noce-2026-12-18/
-END:VEVENT
-BEGIN:VEVENT
-UID:des-moines-christmas-at-noce-2026-12-18-sat-0@weekendscout.app
-DTSTAMP:20261221T093612Z
-DTSTART:20261220T030000Z
-DTEND:20261220T050000Z
-SUMMARY:Christmas at Noce
-LOCATION:Noce\, 1326 Walnut St #100\, Des Moines\, IA 50309
-DESCRIPTION:Holiday shows at the downtown jazz club: A Swingin' Christmas 
- with the Carson Parker Big Band on Friday\, Under the Mistletoe with Laure
- n Vilmain on Saturday (7 p.m. is sold out) and A Noce Christmas with Max W
- ellman on Sunday. From $30. Details: https://weekendscout.app/e/des-moines
- /christmas-at-noce-2026-12-18/
-URL:https://weekendscout.app/e/des-moines/christmas-at-noce-2026-12-18/
-END:VEVENT
-BEGIN:VEVENT
-UID:des-moines-christmas-at-noce-2026-12-18-sun-0@weekendscout.app
-DTSTAMP:20261221T093612Z
-DTSTART:20261220T230000Z
-DTEND:20261221T010000Z
-SUMMARY:Christmas at Noce
-LOCATION:Noce\, 1326 Walnut St #100\, Des Moines\, IA 50309
-DESCRIPTION:Holiday shows at the downtown jazz club: A Swingin' Christmas 
- with the Carson Parker Big Band on Friday\, Under the Mistletoe with Laure
- n Vilmain on Saturday (7 p.m. is sold out) and A Noce Christmas with Max W
- ellman on Sunday. From $30. Details: https://weekendscout.app/e/des-moines
- /christmas-at-noce-2026-12-18/
-URL:https://weekendscout.app/e/des-moines/christmas-at-noce-2026-12-18/
-END:VEVENT
-BEGIN:VEVENT
-UID:des-moines-christmas-at-noce-2026-12-18-sun-1@weekendscout.app
-DTSTAMP:20261221T093612Z
-DTSTART:20261221T010000Z
-DTEND:20261221T030000Z
-SUMMARY:Christmas at Noce
-LOCATION:Noce\, 1326 Walnut St #100\, Des Moines\, IA 50309
-DESCRIPTION:Holiday shows at the downtown jazz club: A Swingin' Christmas 
- with the Carson Parker Big Band on Friday\, Under the Mistletoe with Laure
- n Vilmain on Saturday (7 p.m. is sold out) and A Noce Christmas with Max W
- ellman on Sunday. From $30. Details: https://weekendscout.app/e/des-moines
- /christmas-at-noce-2026-12-18/
-URL:https://weekendscout.app/e/des-moines/christmas-at-noce-2026-12-18/
-END:VEVENT
-BEGIN:VEVENT
-UID:des-moines-marilyn-maye-christmas-ingersoll-2026-12-19-sat-0@weekendscout.app
-DTSTAMP:20261221T093612Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
+UID:des-moines-gina-gelder-noce-2026-12-27-sun-0@weekendscout.app
+DTSTAMP:20261221T095044Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
-SUMMARY:Marilyn Maye Christmas
-LOCATION:The Ingersoll\, 3711 Ingersoll Ave\, Des Moines\, IA 50312
-DESCRIPTION:The legendary cabaret singer's Christmas show at The Ingersoll
-  dinner theater on Saturday and Sunday. Check the listing for showtimes. F
- rom $68. Details: https://weekendscout.app/e/des-moines/marilyn-maye-chris
- tmas-ingersoll-2026-12-19/
-URL:https://weekendscout.app/e/des-moines/marilyn-maye-christmas-ingersoll-2026-12-19/
+SUMMARY:All I Want for Christmas: Gina Gelder
+LOCATION:Noce\, 1326 Walnut St #100\, Des Moines\, IA 50309
+DESCRIPTION:Singer Gina Gelder closes out the Christmas weekend with a hol
+ iday show at Noce. Check the club's site for set times. From $30. Details:
+  https://weekendscout.app/e/des-moines/gina-gelder-noce-2026-12-27/
+URL:https://weekendscout.app/e/des-moines/gina-gelder-noce-2026-12-27/
 END:VEVENT
 BEGIN:VEVENT
-UID:des-moines-marilyn-maye-christmas-ingersoll-2026-12-19-sun-0@weekendscout.app
-DTSTAMP:20261221T093612Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-TRANSP:TRANSPARENT
-SUMMARY:Marilyn Maye Christmas
-LOCATION:The Ingersoll\, 3711 Ingersoll Ave\, Des Moines\, IA 50312
-DESCRIPTION:The legendary cabaret singer's Christmas show at The Ingersoll
-  dinner theater on Saturday and Sunday. Check the listing for showtimes. F
- rom $68. Details: https://weekendscout.app/e/des-moines/marilyn-maye-chris
- tmas-ingersoll-2026-12-19/
-URL:https://weekendscout.app/e/des-moines/marilyn-maye-christmas-ingersoll-2026-12-19/
-END:VEVENT
-BEGIN:VEVENT
-UID:des-moines-world-food-prize-holiday-open-house-2026-12-19-sat-0@weekendscout.app
-DTSTAMP:20261221T093612Z
-DTSTART:20261219T150000Z
-DTEND:20261219T180000Z
-SUMMARY:World Food Prize Holiday Open House
-LOCATION:World Food Prize Hall of Laureates\, 100 Locust St\, Des Moines\,
-  IA 50309
-DESCRIPTION:The annual open house in the historic Hall of Laureates\, with
-  holiday music\, treats\, a visit from Santa and docent-led tours. Bring a
-  nonperishable food donation if you can. Free. Details: https://weekendsco
- ut.app/e/des-moines/world-food-prize-holiday-open-house-2026-12-19/
-URL:https://weekendscout.app/e/des-moines/world-food-prize-holiday-open-house-2026-12-19/
-END:VEVENT
-BEGIN:VEVENT
-UID:des-moines-dome-for-the-holidays-2026-12-18-fri-0@weekendscout.app
-DTSTAMP:20261221T093612Z
-DTSTART:20261218T230000Z
-DTEND:20261219T030000Z
+UID:des-moines-dome-for-the-holidays-2026-12-26-sat-0@weekendscout.app
+DTSTAMP:20261221T095044Z
+DTSTART:20261226T230000Z
+DTEND:20261227T030000Z
 SUMMARY:Dome for the Holidays
 LOCATION:Greater Des Moines Botanical Garden\, 909 Robert D. Ray Dr\, Des 
  Moines\, IA 50309
-DESCRIPTION:An evening holiday light display at the Botanical Garden with 
- glass sculptures\, a gnome hunt\, music and food. Timed tickets from 5 p.m
- .\, last entry 8 p.m.\; buying ahead is strongly encouraged. $18 adults\, 
- $13 ages 1–13. Details: https://weekendscout.app/e/des-moines/dome-for-t
- he-holidays-2026-12-18/
-URL:https://weekendscout.app/e/des-moines/dome-for-the-holidays-2026-12-18/
+DESCRIPTION:An evening holiday light display under the Botanical Garden's 
+ dome\, Tuesdays through Sundays until January 2. Timed tickets\; check the
+  calendar and buy ahead. $18 adults\, $13 ages 1–13. Details: https://we
+ ekendscout.app/e/des-moines/dome-for-the-holidays-2026-12-26/
+URL:https://weekendscout.app/e/des-moines/dome-for-the-holidays-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
-UID:des-moines-dome-for-the-holidays-2026-12-18-sat-0@weekendscout.app
-DTSTAMP:20261221T093612Z
-DTSTART:20261219T230000Z
-DTEND:20261220T030000Z
+UID:des-moines-dome-for-the-holidays-2026-12-26-sun-0@weekendscout.app
+DTSTAMP:20261221T095044Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
 SUMMARY:Dome for the Holidays
 LOCATION:Greater Des Moines Botanical Garden\, 909 Robert D. Ray Dr\, Des 
  Moines\, IA 50309
-DESCRIPTION:An evening holiday light display at the Botanical Garden with 
- glass sculptures\, a gnome hunt\, music and food. Timed tickets from 5 p.m
- .\, last entry 8 p.m.\; buying ahead is strongly encouraged. $18 adults\, 
- $13 ages 1–13. Details: https://weekendscout.app/e/des-moines/dome-for-t
- he-holidays-2026-12-18/
-URL:https://weekendscout.app/e/des-moines/dome-for-the-holidays-2026-12-18/
+DESCRIPTION:An evening holiday light display under the Botanical Garden's 
+ dome\, Tuesdays through Sundays until January 2. Timed tickets\; check the
+  calendar and buy ahead. $18 adults\, $13 ages 1–13. Details: https://we
+ ekendscout.app/e/des-moines/dome-for-the-holidays-2026-12-26/
+URL:https://weekendscout.app/e/des-moines/dome-for-the-holidays-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
-UID:des-moines-annie-des-moines-playhouse-2026-12-18-fri-0@weekendscout.app
-DTSTAMP:20261221T093612Z
-DTSTART:20261219T010000Z
-DTEND:20261219T030000Z
-SUMMARY:Annie
-LOCATION:Des Moines Playhouse\, 831 42nd St\, Des Moines\, IA 50312
-DESCRIPTION:The Playhouse's holiday musical in the John Viars Theatre\, ru
- nning through Dec. 27. Check ticket prices. Details: https://weekendscout.
- app/e/des-moines/annie-des-moines-playhouse-2026-12-18/
-URL:https://weekendscout.app/e/des-moines/annie-des-moines-playhouse-2026-12-18/
-END:VEVENT
-BEGIN:VEVENT
-UID:des-moines-annie-des-moines-playhouse-2026-12-18-sat-0@weekendscout.app
-DTSTAMP:20261221T093612Z
-DTSTART:20261219T190000Z
-DTEND:20261219T210000Z
-SUMMARY:Annie
-LOCATION:Des Moines Playhouse\, 831 42nd St\, Des Moines\, IA 50312
-DESCRIPTION:The Playhouse's holiday musical in the John Viars Theatre\, ru
- nning through Dec. 27. Check ticket prices. Details: https://weekendscout.
- app/e/des-moines/annie-des-moines-playhouse-2026-12-18/
-URL:https://weekendscout.app/e/des-moines/annie-des-moines-playhouse-2026-12-18/
-END:VEVENT
-BEGIN:VEVENT
-UID:des-moines-annie-des-moines-playhouse-2026-12-18-sat-1@weekendscout.app
-DTSTAMP:20261221T093612Z
-DTSTART:20261219T220000Z
-DTEND:20261220T000000Z
-SUMMARY:Annie
-LOCATION:Des Moines Playhouse\, 831 42nd St\, Des Moines\, IA 50312
-DESCRIPTION:The Playhouse's holiday musical in the John Viars Theatre\, ru
- nning through Dec. 27. Check ticket prices. Details: https://weekendscout.
- app/e/des-moines/annie-des-moines-playhouse-2026-12-18/
-URL:https://weekendscout.app/e/des-moines/annie-des-moines-playhouse-2026-12-18/
-END:VEVENT
-BEGIN:VEVENT
-UID:des-moines-annie-des-moines-playhouse-2026-12-18-sun-0@weekendscout.app
-DTSTAMP:20261221T093612Z
-DTSTART:20261220T190000Z
-DTEND:20261220T210000Z
-SUMMARY:Annie
-LOCATION:Des Moines Playhouse\, 831 42nd St\, Des Moines\, IA 50312
-DESCRIPTION:The Playhouse's holiday musical in the John Viars Theatre\, ru
- nning through Dec. 27. Check ticket prices. Details: https://weekendscout.
- app/e/des-moines/annie-des-moines-playhouse-2026-12-18/
-URL:https://weekendscout.app/e/des-moines/annie-des-moines-playhouse-2026-12-18/
-END:VEVENT
-BEGIN:VEVENT
-UID:des-moines-annie-des-moines-playhouse-2026-12-18-sun-1@weekendscout.app
-DTSTAMP:20261221T093612Z
-DTSTART:20261220T220000Z
-DTEND:20261221T000000Z
-SUMMARY:Annie
-LOCATION:Des Moines Playhouse\, 831 42nd St\, Des Moines\, IA 50312
-DESCRIPTION:The Playhouse's holiday musical in the John Viars Theatre\, ru
- nning through Dec. 27. Check ticket prices. Details: https://weekendscout.
- app/e/des-moines/annie-des-moines-playhouse-2026-12-18/
-URL:https://weekendscout.app/e/des-moines/annie-des-moines-playhouse-2026-12-18/
-END:VEVENT
-BEGIN:VEVENT
-UID:des-moines-des-moines-art-center-2026-12-18-fri-0@weekendscout.app
-DTSTAMP:20261221T093612Z
-DTSTART:20261218T160000Z
-DTEND:20261219T010000Z
+UID:des-moines-des-moines-art-center-2026-12-26-sat-0@weekendscout.app
+DTSTAMP:20261221T095044Z
+DTSTART:20261226T160000Z
+DTEND:20261226T230000Z
 SUMMARY:Des Moines Art Center
 LOCATION:Des Moines Art Center\, 4700 Grand Ave\, Des Moines\, IA 50312
-DESCRIPTION:The city's art museum is always free\, open until 7 p.m. on Fr
- iday and 10 a.m.–5 p.m. on the weekend. Free. Details: https://weekendsc
- out.app/e/des-moines/des-moines-art-center-2026-12-18/
-URL:https://weekendscout.app/e/des-moines/des-moines-art-center-2026-12-18/
+DESCRIPTION:The city's art museum is always free\, with regular weekend ho
+ urs of 10 a.m. to 5 p.m. A warm\, no-cost stop the day after Christmas. Fr
+ ee. Details: https://weekendscout.app/e/des-moines/des-moines-art-center-2
+ 026-12-26/
+URL:https://weekendscout.app/e/des-moines/des-moines-art-center-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
-UID:des-moines-des-moines-art-center-2026-12-18-sat-0@weekendscout.app
-DTSTAMP:20261221T093612Z
-DTSTART:20261219T160000Z
-DTEND:20261219T230000Z
+UID:des-moines-des-moines-art-center-2026-12-26-sun-0@weekendscout.app
+DTSTAMP:20261221T095044Z
+DTSTART:20261227T160000Z
+DTEND:20261227T230000Z
 SUMMARY:Des Moines Art Center
 LOCATION:Des Moines Art Center\, 4700 Grand Ave\, Des Moines\, IA 50312
-DESCRIPTION:The city's art museum is always free\, open until 7 p.m. on Fr
- iday and 10 a.m.–5 p.m. on the weekend. Free. Details: https://weekendsc
- out.app/e/des-moines/des-moines-art-center-2026-12-18/
-URL:https://weekendscout.app/e/des-moines/des-moines-art-center-2026-12-18/
+DESCRIPTION:The city's art museum is always free\, with regular weekend ho
+ urs of 10 a.m. to 5 p.m. A warm\, no-cost stop the day after Christmas. Fr
+ ee. Details: https://weekendscout.app/e/des-moines/des-moines-art-center-2
+ 026-12-26/
+URL:https://weekendscout.app/e/des-moines/des-moines-art-center-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
-UID:des-moines-des-moines-art-center-2026-12-18-sun-0@weekendscout.app
-DTSTAMP:20261221T093612Z
-DTSTART:20261220T160000Z
-DTEND:20261220T230000Z
-SUMMARY:Des Moines Art Center
-LOCATION:Des Moines Art Center\, 4700 Grand Ave\, Des Moines\, IA 50312
-DESCRIPTION:The city's art museum is always free\, open until 7 p.m. on Fr
- iday and 10 a.m.–5 p.m. on the weekend. Free. Details: https://weekendsc
- out.app/e/des-moines/des-moines-art-center-2026-12-18/
-URL:https://weekendscout.app/e/des-moines/des-moines-art-center-2026-12-18/
-END:VEVENT
-BEGIN:VEVENT
-UID:des-moines-pappajohn-sculpture-park-2026-12-18-fri-0@weekendscout.app
-DTSTAMP:20261221T093612Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
+UID:des-moines-pappajohn-sculpture-park-2026-12-25-fri-0@weekendscout.app
+DTSTAMP:20261221T095044Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
 TRANSP:TRANSPARENT
 SUMMARY:Pappajohn Sculpture Park
 LOCATION:Pappajohn Sculpture Park\, 1330 Grand Ave\, Des Moines\, IA 50309
 DESCRIPTION:A free downtown park full of monumental sculptures\, open sunr
  ise to midnight\; an easy stroll before dinner or a show at nearby Noce. F
  ree. Details: https://weekendscout.app/e/des-moines/pappajohn-sculpture-pa
- rk-2026-12-18/
-URL:https://weekendscout.app/e/des-moines/pappajohn-sculpture-park-2026-12-18/
+ rk-2026-12-25/
+URL:https://weekendscout.app/e/des-moines/pappajohn-sculpture-park-2026-12-25/
 END:VEVENT
 BEGIN:VEVENT
-UID:des-moines-pappajohn-sculpture-park-2026-12-18-sat-0@weekendscout.app
-DTSTAMP:20261221T093612Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
+UID:des-moines-pappajohn-sculpture-park-2026-12-25-sat-0@weekendscout.app
+DTSTAMP:20261221T095044Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
 SUMMARY:Pappajohn Sculpture Park
 LOCATION:Pappajohn Sculpture Park\, 1330 Grand Ave\, Des Moines\, IA 50309
 DESCRIPTION:A free downtown park full of monumental sculptures\, open sunr
  ise to midnight\; an easy stroll before dinner or a show at nearby Noce. F
  ree. Details: https://weekendscout.app/e/des-moines/pappajohn-sculpture-pa
- rk-2026-12-18/
-URL:https://weekendscout.app/e/des-moines/pappajohn-sculpture-park-2026-12-18/
+ rk-2026-12-25/
+URL:https://weekendscout.app/e/des-moines/pappajohn-sculpture-park-2026-12-25/
 END:VEVENT
 BEGIN:VEVENT
-UID:des-moines-pappajohn-sculpture-park-2026-12-18-sun-0@weekendscout.app
-DTSTAMP:20261221T093612Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
+UID:des-moines-pappajohn-sculpture-park-2026-12-25-sun-0@weekendscout.app
+DTSTAMP:20261221T095044Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
 SUMMARY:Pappajohn Sculpture Park
 LOCATION:Pappajohn Sculpture Park\, 1330 Grand Ave\, Des Moines\, IA 50309
 DESCRIPTION:A free downtown park full of monumental sculptures\, open sunr
  ise to midnight\; an easy stroll before dinner or a show at nearby Noce. F
  ree. Details: https://weekendscout.app/e/des-moines/pappajohn-sculpture-pa
- rk-2026-12-18/
-URL:https://weekendscout.app/e/des-moines/pappajohn-sculpture-park-2026-12-18/
+ rk-2026-12-25/
+URL:https://weekendscout.app/e/des-moines/pappajohn-sculpture-park-2026-12-25/
 END:VEVENT
 END:VCALENDAR
