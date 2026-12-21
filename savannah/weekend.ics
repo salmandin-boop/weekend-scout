@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:savannah-savannah-ghost-pirates-vs-jacksonville-icemen-k-pop-night-2026-12-27-sun-0@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201406Z
 DTSTART:20261227T200000Z
 DTEND:20261227T220000Z
 SUMMARY:Savannah Ghost Pirates vs. Jacksonville Icemen: K-Pop Night
@@ -22,7 +22,7 @@ URL:https://weekendscout.app/e/savannah/savannah-ghost-pirates-vs-jacksonville-i
 END:VEVENT
 BEGIN:VEVENT
 UID:savannah-ghosts-of-christmas-past-candlelight-tour-2026-12-27-sun-0@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201406Z
 DTSTART:20261227T223000Z
 DTEND:20261227T231500Z
 SUMMARY:Ghosts of Christmas Past: Candlelight Tour
@@ -36,7 +36,7 @@ URL:https://weekendscout.app/e/savannah/ghosts-of-christmas-past-candlelight-tou
 END:VEVENT
 BEGIN:VEVENT
 UID:savannah-ghosts-of-christmas-past-candlelight-tour-2026-12-27-sun-1@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201406Z
 DTSTART:20261227T233000Z
 DTEND:20261228T001500Z
 SUMMARY:Ghosts of Christmas Past: Candlelight Tour
@@ -50,7 +50,7 @@ URL:https://weekendscout.app/e/savannah/ghosts-of-christmas-past-candlelight-tou
 END:VEVENT
 BEGIN:VEVENT
 UID:savannah-savannah-christmas-market-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201406Z
 DTSTART:20261226T160000Z
 DTEND:20261227T020000Z
 SUMMARY:Savannah Christmas Market
@@ -63,7 +63,7 @@ URL:https://weekendscout.app/e/savannah/savannah-christmas-market-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:savannah-savannah-christmas-market-2026-12-26-sun-0@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201406Z
 DTSTART:20261227T160000Z
 DTEND:20261228T020000Z
 SUMMARY:Savannah Christmas Market
@@ -76,7 +76,7 @@ URL:https://weekendscout.app/e/savannah/savannah-christmas-market-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:savannah-forsyth-park-2026-12-25-fri-0@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201406Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 TRANSP:TRANSPARENT
@@ -89,7 +89,7 @@ URL:https://weekendscout.app/e/savannah/forsyth-park-2026-12-25/
 END:VEVENT
 BEGIN:VEVENT
 UID:savannah-forsyth-park-2026-12-25-sat-0@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201406Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -102,7 +102,7 @@ URL:https://weekendscout.app/e/savannah/forsyth-park-2026-12-25/
 END:VEVENT
 BEGIN:VEVENT
 UID:savannah-forsyth-park-2026-12-25-sun-0@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201406Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT

@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:miami-miami-city-ballet-nutcracker-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201405Z
 DTSTART:20261226T190000Z
 DTEND:20261226T210000Z
 SUMMARY:George Balanchine's The Nutcracker (Miami City Ballet)
@@ -22,7 +22,7 @@ URL:https://weekendscout.app/e/miami/miami-city-ballet-nutcracker-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:miami-miami-city-ballet-nutcracker-2026-sat-1@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201405Z
 DTSTART:20261227T000000Z
 DTEND:20261227T020000Z
 SUMMARY:George Balanchine's The Nutcracker (Miami City Ballet)
@@ -35,7 +35,7 @@ URL:https://weekendscout.app/e/miami/miami-city-ballet-nutcracker-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:miami-miami-city-ballet-nutcracker-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201405Z
 DTSTART:20261227T170000Z
 DTEND:20261227T190000Z
 SUMMARY:George Balanchine's The Nutcracker (Miami City Ballet)
@@ -48,7 +48,7 @@ URL:https://weekendscout.app/e/miami/miami-city-ballet-nutcracker-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:miami-miami-city-ballet-nutcracker-2026-sun-1@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201405Z
 DTSTART:20261227T220000Z
 DTEND:20261228T000000Z
 SUMMARY:George Balanchine's The Nutcracker (Miami City Ballet)
@@ -61,7 +61,7 @@ URL:https://weekendscout.app/e/miami/miami-city-ballet-nutcracker-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:miami-zoo-lights-miami-sat-0@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201405Z
 DTSTART:20261226T233000Z
 DTEND:20261227T030000Z
 SUMMARY:Zoo Lights Miami
@@ -74,7 +74,7 @@ URL:https://weekendscout.app/e/miami/zoo-lights-miami/
 END:VEVENT
 BEGIN:VEVENT
 UID:miami-zoo-lights-miami-sun-0@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201405Z
 DTSTART:20261227T233000Z
 DTEND:20261228T030000Z
 SUMMARY:Zoo Lights Miami
@@ -87,7 +87,7 @@ URL:https://weekendscout.app/e/miami/zoo-lights-miami/
 END:VEVENT
 BEGIN:VEVENT
 UID:miami-luminosa-jungle-island-sat-0@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201405Z
 DTSTART:20261226T223000Z
 DTEND:20261227T033000Z
 SUMMARY:Luminosa: A Festival of Lights
@@ -100,7 +100,7 @@ URL:https://weekendscout.app/e/miami/luminosa-jungle-island/
 END:VEVENT
 BEGIN:VEVENT
 UID:miami-luminosa-jungle-island-sun-0@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201405Z
 DTSTART:20261227T223000Z
 DTEND:20261228T023000Z
 SUMMARY:Luminosa: A Festival of Lights
@@ -113,7 +113,7 @@ URL:https://weekendscout.app/e/miami/luminosa-jungle-island/
 END:VEVENT
 BEGIN:VEVENT
 UID:miami-heat-hornets-2026-12-27-sun-0@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201405Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -126,7 +126,7 @@ URL:https://weekendscout.app/e/miami/heat-hornets-2026-12-27/
 END:VEVENT
 BEGIN:VEVENT
 UID:miami-dolphins-chargers-2026-12-27-sun-0@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201405Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -139,7 +139,7 @@ URL:https://weekendscout.app/e/miami/dolphins-chargers-2026-12-27/
 END:VEVENT
 BEGIN:VEVENT
 UID:miami-bayfront-park-stroll-fri-0@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201405Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 TRANSP:TRANSPARENT
@@ -152,7 +152,7 @@ URL:https://weekendscout.app/e/miami/bayfront-park-stroll/
 END:VEVENT
 BEGIN:VEVENT
 UID:miami-bayfront-park-stroll-sat-0@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201405Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -165,7 +165,7 @@ URL:https://weekendscout.app/e/miami/bayfront-park-stroll/
 END:VEVENT
 BEGIN:VEVENT
 UID:miami-bayfront-park-stroll-sun-0@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201405Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -178,7 +178,7 @@ URL:https://weekendscout.app/e/miami/bayfront-park-stroll/
 END:VEVENT
 BEGIN:VEVENT
 UID:miami-bayside-marketplace-waterfront-sat-0@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201405Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -192,7 +192,7 @@ URL:https://weekendscout.app/e/miami/bayside-marketplace-waterfront/
 END:VEVENT
 BEGIN:VEVENT
 UID:miami-bayside-marketplace-waterfront-sun-0@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201405Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT

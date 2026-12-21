@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:ithaca-johnny-dowd-liquid-state-2026-12-27-sun-0@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201405Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -23,7 +23,7 @@ URL:https://weekendscout.app/e/ithaca/johnny-dowd-liquid-state-2026-12-27/
 END:VEVENT
 BEGIN:VEVENT
 UID:ithaca-sciencenter-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201405Z
 DTSTART:20261226T150000Z
 DTEND:20261226T220000Z
 SUMMARY:Sciencenter
@@ -35,7 +35,7 @@ URL:https://weekendscout.app/e/ithaca/sciencenter-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:ithaca-sciencenter-2026-12-26-sun-0@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201405Z
 DTSTART:20261227T150000Z
 DTEND:20261227T220000Z
 SUMMARY:Sciencenter
@@ -47,7 +47,7 @@ URL:https://weekendscout.app/e/ithaca/sciencenter-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:ithaca-museum-of-the-earth-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201405Z
 DTSTART:20261226T150000Z
 DTEND:20261226T220000Z
 SUMMARY:Museum of the Earth
@@ -60,7 +60,7 @@ URL:https://weekendscout.app/e/ithaca/museum-of-the-earth-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:ithaca-museum-of-the-earth-2026-12-26-sun-0@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201405Z
 DTSTART:20261227T150000Z
 DTEND:20261227T220000Z
 SUMMARY:Museum of the Earth
@@ -73,7 +73,7 @@ URL:https://weekendscout.app/e/ithaca/museum-of-the-earth-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:ithaca-cornell-botanic-gardens-winter-fri-0@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201405Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 TRANSP:TRANSPARENT
@@ -87,7 +87,7 @@ URL:https://weekendscout.app/e/ithaca/cornell-botanic-gardens-winter/
 END:VEVENT
 BEGIN:VEVENT
 UID:ithaca-cornell-botanic-gardens-winter-sat-0@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201405Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -101,7 +101,7 @@ URL:https://weekendscout.app/e/ithaca/cornell-botanic-gardens-winter/
 END:VEVENT
 BEGIN:VEVENT
 UID:ithaca-cornell-botanic-gardens-winter-sun-0@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201405Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -115,7 +115,7 @@ URL:https://weekendscout.app/e/ithaca/cornell-botanic-gardens-winter/
 END:VEVENT
 BEGIN:VEVENT
 UID:ithaca-ithaca-falls-winter-fri-0@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201405Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 TRANSP:TRANSPARENT
@@ -128,7 +128,7 @@ URL:https://weekendscout.app/e/ithaca/ithaca-falls-winter/
 END:VEVENT
 BEGIN:VEVENT
 UID:ithaca-ithaca-falls-winter-sat-0@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201405Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -141,7 +141,7 @@ URL:https://weekendscout.app/e/ithaca/ithaca-falls-winter/
 END:VEVENT
 BEGIN:VEVENT
 UID:ithaca-ithaca-falls-winter-sun-0@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201405Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT

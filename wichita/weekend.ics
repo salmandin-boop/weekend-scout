@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:wichita-illuminations-at-botanica-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201406Z
 DTSTART:20261226T233000Z
 DTEND:20261227T040000Z
 SUMMARY:Illuminations at Botanica
@@ -24,7 +24,7 @@ URL:https://weekendscout.app/e/wichita/illuminations-at-botanica-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:wichita-illuminations-at-botanica-2026-12-26-sun-0@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201406Z
 DTSTART:20261227T233000Z
 DTEND:20261228T040000Z
 SUMMARY:Illuminations at Botanica
@@ -39,7 +39,7 @@ URL:https://weekendscout.app/e/wichita/illuminations-at-botanica-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:wichita-somewhere-in-winter-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201406Z
 DTSTART:20261226T220000Z
 DTEND:20261227T040000Z
 SUMMARY:Somewhere in Winter
@@ -53,7 +53,7 @@ URL:https://weekendscout.app/e/wichita/somewhere-in-winter-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:wichita-somewhere-in-winter-2026-12-26-sun-0@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201406Z
 DTSTART:20261227T180000Z
 DTEND:20261228T000000Z
 SUMMARY:Somewhere in Winter
@@ -67,7 +67,7 @@ URL:https://weekendscout.app/e/wichita/somewhere-in-winter-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:wichita-scooby-doo-mansion-mayhem-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201406Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -81,7 +81,7 @@ URL:https://weekendscout.app/e/wichita/scooby-doo-mansion-mayhem-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:wichita-scooby-doo-mansion-mayhem-2026-12-26-sun-0@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201406Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -95,7 +95,7 @@ URL:https://weekendscout.app/e/wichita/scooby-doo-mansion-mayhem-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:wichita-miracle-on-mosley-street-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201406Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -109,7 +109,7 @@ URL:https://weekendscout.app/e/wichita/miracle-on-mosley-street-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:wichita-miracle-on-mosley-street-2026-12-26-sun-0@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201406Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -123,7 +123,7 @@ URL:https://weekendscout.app/e/wichita/miracle-on-mosley-street-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:wichita-keeper-of-the-plains-2026-12-25-fri-0@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201406Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 TRANSP:TRANSPARENT
@@ -137,7 +137,7 @@ URL:https://weekendscout.app/e/wichita/keeper-of-the-plains-2026-12-25/
 END:VEVENT
 BEGIN:VEVENT
 UID:wichita-keeper-of-the-plains-2026-12-25-sat-0@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201406Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -151,7 +151,7 @@ URL:https://weekendscout.app/e/wichita/keeper-of-the-plains-2026-12-25/
 END:VEVENT
 BEGIN:VEVENT
 UID:wichita-keeper-of-the-plains-2026-12-25-sun-0@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201406Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT

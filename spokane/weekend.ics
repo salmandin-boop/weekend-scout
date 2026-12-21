@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:spokane-ice-skating-at-the-numerica-skate-ribbon-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201406Z
 DTSTART:20261226T180000Z
 DTEND:20261227T050000Z
 SUMMARY:Ice Skating at the Numerica Skate Ribbon
@@ -23,7 +23,7 @@ URL:https://weekendscout.app/e/spokane/ice-skating-at-the-numerica-skate-ribbon-
 END:VEVENT
 BEGIN:VEVENT
 UID:spokane-ice-skating-at-the-numerica-skate-ribbon-2026-12-26-sun-0@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201406Z
 DTSTART:20261227T180000Z
 DTEND:20261228T050000Z
 SUMMARY:Ice Skating at the Numerica Skate Ribbon
@@ -37,7 +37,7 @@ URL:https://weekendscout.app/e/spokane/ice-skating-at-the-numerica-skate-ribbon-
 END:VEVENT
 BEGIN:VEVENT
 UID:spokane-gaiser-conservatory-at-manito-park-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201406Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -52,7 +52,7 @@ URL:https://weekendscout.app/e/spokane/gaiser-conservatory-at-manito-park-2026-1
 END:VEVENT
 BEGIN:VEVENT
 UID:spokane-gaiser-conservatory-at-manito-park-2026-12-26-sun-0@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201406Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT

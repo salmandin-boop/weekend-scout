@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:anchorage-alaska-zoo-lights-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201406Z
 DTSTART:20261227T020000Z
 DTEND:20261227T050000Z
 SUMMARY:Zoo Lights
@@ -23,7 +23,7 @@ URL:https://weekendscout.app/e/anchorage/alaska-zoo-lights-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:anchorage-alaska-zoo-lights-2026-12-26-sun-0@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201406Z
 DTSTART:20261228T020000Z
 DTEND:20261228T050000Z
 SUMMARY:Zoo Lights
@@ -37,7 +37,7 @@ URL:https://weekendscout.app/e/anchorage/alaska-zoo-lights-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:anchorage-candlelight-vivaldi-anchorage-2026-12-27-sun-0@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201406Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -52,7 +52,7 @@ URL:https://weekendscout.app/e/anchorage/candlelight-vivaldi-anchorage-2026-12-2
 END:VEVENT
 BEGIN:VEVENT
 UID:anchorage-brighter-winter-nights-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201406Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -68,7 +68,7 @@ URL:https://weekendscout.app/e/anchorage/brighter-winter-nights-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:anchorage-brighter-winter-nights-2026-12-26-sun-0@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201406Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -84,7 +84,7 @@ URL:https://weekendscout.app/e/anchorage/brighter-winter-nights-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:anchorage-anchorage-museum-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201406Z
 DTSTART:20261226T190000Z
 DTEND:20261227T030000Z
 SUMMARY:Anchorage Museum
@@ -96,7 +96,7 @@ URL:https://weekendscout.app/e/anchorage/anchorage-museum-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:anchorage-anchorage-museum-2026-12-26-sun-0@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201406Z
 DTSTART:20261227T210000Z
 DTEND:20261228T030000Z
 SUMMARY:Anchorage Museum
@@ -108,7 +108,7 @@ URL:https://weekendscout.app/e/anchorage/anchorage-museum-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:anchorage-hotel-captain-cook-gingerbread-village-2026-12-25-fri-0@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201406Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 TRANSP:TRANSPARENT
@@ -122,7 +122,7 @@ URL:https://weekendscout.app/e/anchorage/hotel-captain-cook-gingerbread-village-
 END:VEVENT
 BEGIN:VEVENT
 UID:anchorage-hotel-captain-cook-gingerbread-village-2026-12-25-sat-0@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201406Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -136,7 +136,7 @@ URL:https://weekendscout.app/e/anchorage/hotel-captain-cook-gingerbread-village-
 END:VEVENT
 BEGIN:VEVENT
 UID:anchorage-hotel-captain-cook-gingerbread-village-2026-12-25-sun-0@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201406Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -150,7 +150,7 @@ URL:https://weekendscout.app/e/anchorage/hotel-captain-cook-gingerbread-village-
 END:VEVENT
 BEGIN:VEVENT
 UID:anchorage-tony-knowles-coastal-trail-2026-12-25-fri-0@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201406Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 TRANSP:TRANSPARENT
@@ -165,7 +165,7 @@ URL:https://weekendscout.app/e/anchorage/tony-knowles-coastal-trail-2026-12-25/
 END:VEVENT
 BEGIN:VEVENT
 UID:anchorage-tony-knowles-coastal-trail-2026-12-25-sat-0@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201406Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -180,7 +180,7 @@ URL:https://weekendscout.app/e/anchorage/tony-knowles-coastal-trail-2026-12-25/
 END:VEVENT
 BEGIN:VEVENT
 UID:anchorage-tony-knowles-coastal-trail-2026-12-25-sun-0@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201406Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT

@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:lexington-southern-lights-holiday-festival-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201406Z
 DTSTART:20261226T223000Z
 DTEND:20261227T030000Z
 SUMMARY:Southern Lights Holiday Festival
@@ -22,7 +22,7 @@ URL:https://weekendscout.app/e/lexington/southern-lights-holiday-festival-2026-1
 END:VEVENT
 BEGIN:VEVENT
 UID:lexington-southern-lights-holiday-festival-2026-12-26-sun-0@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201406Z
 DTSTART:20261227T223000Z
 DTEND:20261228T030000Z
 SUMMARY:Southern Lights Holiday Festival
@@ -35,7 +35,7 @@ URL:https://weekendscout.app/e/lexington/southern-lights-holiday-festival-2026-1
 END:VEVENT
 BEGIN:VEVENT
 UID:lexington-lee-cruse-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201406Z
 DTSTART:20261226T230000Z
 DTEND:20261227T010000Z
 SUMMARY:Lee Cruse
@@ -48,7 +48,7 @@ URL:https://weekendscout.app/e/lexington/lee-cruse-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:lexington-the-arboretum-state-botanical-garden-of-kentucky-2026-12-25-fri-0@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201406Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 TRANSP:TRANSPARENT
@@ -61,7 +61,7 @@ URL:https://weekendscout.app/e/lexington/the-arboretum-state-botanical-garden-of
 END:VEVENT
 BEGIN:VEVENT
 UID:lexington-the-arboretum-state-botanical-garden-of-kentucky-2026-12-25-sat-0@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201406Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -74,7 +74,7 @@ URL:https://weekendscout.app/e/lexington/the-arboretum-state-botanical-garden-of
 END:VEVENT
 BEGIN:VEVENT
 UID:lexington-the-arboretum-state-botanical-garden-of-kentucky-2026-12-25-sun-0@weekendscout.app
-DTSTAMP:20261221T200236Z
+DTSTAMP:20261221T201406Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
