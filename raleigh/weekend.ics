@@ -8,388 +8,235 @@ X-WR-CALDESC:Hand-checked weekend picks in Raleigh, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:raleigh-carolina-ballet-nutcracker-dec18-fri-0@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART:20261218T190000Z
-DTEND:20261218T210000Z
-SUMMARY:Carolina Ballet: The Nutcracker
-LOCATION:Raleigh Memorial Auditorium\, 2 East South Street\, Raleigh\, NC 
- 27601
-DESCRIPTION:Carolina Ballet's holiday Nutcracker has six performances this
-  weekend at Raleigh Memorial Auditorium\, with matinees each day. The run 
- ends Dec. 24. Tickets. Details: https://weekendscout.app/e/raleigh/carolin
- a-ballet-nutcracker-dec18/
-URL:https://weekendscout.app/e/raleigh/carolina-ballet-nutcracker-dec18/
+UID:raleigh-hurricanes-penguins-dec26-sat-0@weekendscout.app
+DTSTAMP:20261221T093612Z
+DTSTART:20261227T000000Z
+DTEND:20261227T020000Z
+SUMMARY:Hurricanes vs. Pittsburgh Penguins
+LOCATION:Lenovo Center\, 1400 Edwards Mill Rd\, Raleigh\, NC 27607
+DESCRIPTION:The Carolina Hurricanes host the Pittsburgh Penguins the night
+  after Christmas. Tickets. Details: https://weekendscout.app/e/raleigh/hur
+ ricanes-penguins-dec26/
+URL:https://weekendscout.app/e/raleigh/hurricanes-penguins-dec26/
 END:VEVENT
 BEGIN:VEVENT
-UID:raleigh-carolina-ballet-nutcracker-dec18-fri-1@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART:20261219T000000Z
-DTEND:20261219T020000Z
-SUMMARY:Carolina Ballet: The Nutcracker
-LOCATION:Raleigh Memorial Auditorium\, 2 East South Street\, Raleigh\, NC 
- 27601
-DESCRIPTION:Carolina Ballet's holiday Nutcracker has six performances this
-  weekend at Raleigh Memorial Auditorium\, with matinees each day. The run 
- ends Dec. 24. Tickets. Details: https://weekendscout.app/e/raleigh/carolin
- a-ballet-nutcracker-dec18/
-URL:https://weekendscout.app/e/raleigh/carolina-ballet-nutcracker-dec18/
-END:VEVENT
-BEGIN:VEVENT
-UID:raleigh-carolina-ballet-nutcracker-dec18-sat-0@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART:20261219T190000Z
-DTEND:20261219T210000Z
-SUMMARY:Carolina Ballet: The Nutcracker
-LOCATION:Raleigh Memorial Auditorium\, 2 East South Street\, Raleigh\, NC 
- 27601
-DESCRIPTION:Carolina Ballet's holiday Nutcracker has six performances this
-  weekend at Raleigh Memorial Auditorium\, with matinees each day. The run 
- ends Dec. 24. Tickets. Details: https://weekendscout.app/e/raleigh/carolin
- a-ballet-nutcracker-dec18/
-URL:https://weekendscout.app/e/raleigh/carolina-ballet-nutcracker-dec18/
-END:VEVENT
-BEGIN:VEVENT
-UID:raleigh-carolina-ballet-nutcracker-dec18-sat-1@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART:20261220T000000Z
-DTEND:20261220T020000Z
-SUMMARY:Carolina Ballet: The Nutcracker
-LOCATION:Raleigh Memorial Auditorium\, 2 East South Street\, Raleigh\, NC 
- 27601
-DESCRIPTION:Carolina Ballet's holiday Nutcracker has six performances this
-  weekend at Raleigh Memorial Auditorium\, with matinees each day. The run 
- ends Dec. 24. Tickets. Details: https://weekendscout.app/e/raleigh/carolin
- a-ballet-nutcracker-dec18/
-URL:https://weekendscout.app/e/raleigh/carolina-ballet-nutcracker-dec18/
-END:VEVENT
-BEGIN:VEVENT
-UID:raleigh-carolina-ballet-nutcracker-dec18-sun-0@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART:20261220T180000Z
-DTEND:20261220T200000Z
-SUMMARY:Carolina Ballet: The Nutcracker
-LOCATION:Raleigh Memorial Auditorium\, 2 East South Street\, Raleigh\, NC 
- 27601
-DESCRIPTION:Carolina Ballet's holiday Nutcracker has six performances this
-  weekend at Raleigh Memorial Auditorium\, with matinees each day. The run 
- ends Dec. 24. Tickets. Details: https://weekendscout.app/e/raleigh/carolin
- a-ballet-nutcracker-dec18/
-URL:https://weekendscout.app/e/raleigh/carolina-ballet-nutcracker-dec18/
-END:VEVENT
-BEGIN:VEVENT
-UID:raleigh-carolina-ballet-nutcracker-dec18-sun-1@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART:20261220T220000Z
-DTEND:20261221T000000Z
-SUMMARY:Carolina Ballet: The Nutcracker
-LOCATION:Raleigh Memorial Auditorium\, 2 East South Street\, Raleigh\, NC 
- 27601
-DESCRIPTION:Carolina Ballet's holiday Nutcracker has six performances this
-  weekend at Raleigh Memorial Auditorium\, with matinees each day. The run 
- ends Dec. 24. Tickets. Details: https://weekendscout.app/e/raleigh/carolin
- a-ballet-nutcracker-dec18/
-URL:https://weekendscout.app/e/raleigh/carolina-ballet-nutcracker-dec18/
-END:VEVENT
-BEGIN:VEVENT
-UID:raleigh-rlt-cinderella-dec18-fri-0@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART:20261219T003000Z
-DTEND:20261219T023000Z
-SUMMARY:Cinderella
-LOCATION:Raleigh Little Theatre\, 301 Pogue Street\, Raleigh\, NC 27607
-DESCRIPTION:Raleigh Little Theatre's long-running holiday panto closes thi
- s weekend. It runs about 90 minutes with no intermission\; tickets are $38
- –42 for adults and $35–39 for kids 12 and under. From $35. Details: ht
- tps://weekendscout.app/e/raleigh/rlt-cinderella-dec18/
-URL:https://weekendscout.app/e/raleigh/rlt-cinderella-dec18/
-END:VEVENT
-BEGIN:VEVENT
-UID:raleigh-rlt-cinderella-dec18-sat-0@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART:20261219T190000Z
-DTEND:20261219T210000Z
-SUMMARY:Cinderella
-LOCATION:Raleigh Little Theatre\, 301 Pogue Street\, Raleigh\, NC 27607
-DESCRIPTION:Raleigh Little Theatre's long-running holiday panto closes thi
- s weekend. It runs about 90 minutes with no intermission\; tickets are $38
- –42 for adults and $35–39 for kids 12 and under. From $35. Details: ht
- tps://weekendscout.app/e/raleigh/rlt-cinderella-dec18/
-URL:https://weekendscout.app/e/raleigh/rlt-cinderella-dec18/
-END:VEVENT
-BEGIN:VEVENT
-UID:raleigh-rlt-cinderella-dec18-sat-1@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART:20261219T223000Z
-DTEND:20261220T003000Z
-SUMMARY:Cinderella
-LOCATION:Raleigh Little Theatre\, 301 Pogue Street\, Raleigh\, NC 27607
-DESCRIPTION:Raleigh Little Theatre's long-running holiday panto closes thi
- s weekend. It runs about 90 minutes with no intermission\; tickets are $38
- –42 for adults and $35–39 for kids 12 and under. From $35. Details: ht
- tps://weekendscout.app/e/raleigh/rlt-cinderella-dec18/
-URL:https://weekendscout.app/e/raleigh/rlt-cinderella-dec18/
-END:VEVENT
-BEGIN:VEVENT
-UID:raleigh-rlt-cinderella-dec18-sun-0@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART:20261220T163000Z
-DTEND:20261220T183000Z
-SUMMARY:Cinderella
-LOCATION:Raleigh Little Theatre\, 301 Pogue Street\, Raleigh\, NC 27607
-DESCRIPTION:Raleigh Little Theatre's long-running holiday panto closes thi
- s weekend. It runs about 90 minutes with no intermission\; tickets are $38
- –42 for adults and $35–39 for kids 12 and under. From $35. Details: ht
- tps://weekendscout.app/e/raleigh/rlt-cinderella-dec18/
-URL:https://weekendscout.app/e/raleigh/rlt-cinderella-dec18/
-END:VEVENT
-BEGIN:VEVENT
-UID:raleigh-rlt-cinderella-dec18-sun-1@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART:20261220T200000Z
-DTEND:20261220T220000Z
-SUMMARY:Cinderella
-LOCATION:Raleigh Little Theatre\, 301 Pogue Street\, Raleigh\, NC 27607
-DESCRIPTION:Raleigh Little Theatre's long-running holiday panto closes thi
- s weekend. It runs about 90 minutes with no intermission\; tickets are $38
- –42 for adults and $35–39 for kids 12 and under. From $35. Details: ht
- tps://weekendscout.app/e/raleigh/rlt-cinderella-dec18/
-URL:https://weekendscout.app/e/raleigh/rlt-cinderella-dec18/
-END:VEVENT
-BEGIN:VEVENT
-UID:raleigh-raleigh-ringers-holiday-concert-dec19-sat-0@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART:20261219T210000Z
-DTEND:20261219T230000Z
-SUMMARY:The Raleigh Ringers 2026 Holiday Concert
-LOCATION:Meymandi Concert Hall (Martin Marietta Center)\, 2 East South Str
- eet\, Raleigh\, NC 27601
-DESCRIPTION:The Raleigh Ringers' annual handbell concerts mix sacred\, sec
- ular and popular music\, including rock 'n' roll. Doors open an hour befor
- e each show. Tickets. Details: https://weekendscout.app/e/raleigh/raleigh-
- ringers-holiday-concert-dec19/
-URL:https://weekendscout.app/e/raleigh/raleigh-ringers-holiday-concert-dec19/
-END:VEVENT
-BEGIN:VEVENT
-UID:raleigh-raleigh-ringers-holiday-concert-dec19-sun-0@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART:20261220T210000Z
-DTEND:20261220T230000Z
-SUMMARY:The Raleigh Ringers 2026 Holiday Concert
-LOCATION:Meymandi Concert Hall (Martin Marietta Center)\, 2 East South Str
- eet\, Raleigh\, NC 27601
-DESCRIPTION:The Raleigh Ringers' annual handbell concerts mix sacred\, sec
- ular and popular music\, including rock 'n' roll. Doors open an hour befor
- e each show. Tickets. Details: https://weekendscout.app/e/raleigh/raleigh-
- ringers-holiday-concert-dec19/
-URL:https://weekendscout.app/e/raleigh/raleigh-ringers-holiday-concert-dec19/
-END:VEVENT
-BEGIN:VEVENT
-UID:raleigh-the-three-spirits-dec19-sat-0@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART:20261220T010000Z
-DTEND:20261220T030000Z
-SUMMARY:The Three Spirits: A Christmas Carol Reimagined Through Cirque & D
- ance
-LOCATION:Fletcher Opera Theater (Martin Marietta Center)\, 2 East South St
- reet\, Raleigh\, NC 27601
-DESCRIPTION:Caroline Calouche & Co. retells Dickens' A Christmas Carol wit
- h circus arts\, dance and music. Best for ages 5 and up\; family 4-packs a
- re 25% off. From $45. Details: https://weekendscout.app/e/raleigh/the-thre
- e-spirits-dec19/
-URL:https://weekendscout.app/e/raleigh/the-three-spirits-dec19/
-END:VEVENT
-BEGIN:VEVENT
-UID:raleigh-the-three-spirits-dec19-sun-0@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART:20261220T180000Z
-DTEND:20261220T200000Z
-SUMMARY:The Three Spirits: A Christmas Carol Reimagined Through Cirque & D
- ance
-LOCATION:Fletcher Opera Theater (Martin Marietta Center)\, 2 East South St
- reet\, Raleigh\, NC 27601
-DESCRIPTION:Caroline Calouche & Co. retells Dickens' A Christmas Carol wit
- h circus arts\, dance and music. Best for ages 5 and up\; family 4-packs a
- re 25% off. From $45. Details: https://weekendscout.app/e/raleigh/the-thre
- e-spirits-dec19/
-URL:https://weekendscout.app/e/raleigh/the-three-spirits-dec19/
-END:VEVENT
-BEGIN:VEVENT
-UID:raleigh-the-three-spirits-dec19-sun-1@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART:20261220T220000Z
-DTEND:20261221T000000Z
-SUMMARY:The Three Spirits: A Christmas Carol Reimagined Through Cirque & D
- ance
-LOCATION:Fletcher Opera Theater (Martin Marietta Center)\, 2 East South St
- reet\, Raleigh\, NC 27601
-DESCRIPTION:Caroline Calouche & Co. retells Dickens' A Christmas Carol wit
- h circus arts\, dance and music. Best for ages 5 and up\; family 4-packs a
- re 25% off. From $45. Details: https://weekendscout.app/e/raleigh/the-thre
- e-spirits-dec19/
-URL:https://weekendscout.app/e/raleigh/the-three-spirits-dec19/
-END:VEVENT
-BEGIN:VEVENT
-UID:raleigh-yarn-lincoln-theatre-dec19-sat-0@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART:20261220T010000Z
-DTEND:20261220T030000Z
-SUMMARY:Yarn
-LOCATION:Lincoln Theatre\, 126 E Cabarrus St\, Raleigh\, NC 27601
-DESCRIPTION:The band Yarn plays a Saturday-night show at downtown's Lincol
- n Theatre. Tickets. Details: https://weekendscout.app/e/raleigh/yarn-linco
- ln-theatre-dec19/
-URL:https://weekendscout.app/e/raleigh/yarn-lincoln-theatre-dec19/
-END:VEVENT
-BEGIN:VEVENT
-UID:raleigh-arynne-wexler-goodnights-dec18-fri-0@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-TRANSP:TRANSPARENT
-SUMMARY:Arynne Wexler
+UID:raleigh-tk-kirkland-goodnights-dec26-sat-0@weekendscout.app
+DTSTAMP:20261221T093612Z
+DTSTART:20261227T000000Z
+DTEND:20261227T020000Z
+SUMMARY:TK Kirkland
 LOCATION:Goodnights Comedy Club\, 401 Woodburn Rd\, Raleigh\, NC 27605
-DESCRIPTION:Viral commentator and comic Arynne Wexler headlines a special 
- event Friday and Saturday. 18+ venue with a two-item minimum in the showro
- om\; check showtimes on the club's site. Tickets. Details: https://weekend
- scout.app/e/raleigh/arynne-wexler-goodnights-dec18/
-URL:https://weekendscout.app/e/raleigh/arynne-wexler-goodnights-dec18/
+DESCRIPTION:Comedian TK Kirkland plays two shows each night on Saturday an
+ d Sunday at Goodnights. Tickets. Details: https://weekendscout.app/e/ralei
+ gh/tk-kirkland-goodnights-dec26/
+URL:https://weekendscout.app/e/raleigh/tk-kirkland-goodnights-dec26/
 END:VEVENT
 BEGIN:VEVENT
-UID:raleigh-arynne-wexler-goodnights-dec18-sat-0@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-TRANSP:TRANSPARENT
-SUMMARY:Arynne Wexler
+UID:raleigh-tk-kirkland-goodnights-dec26-sat-1@weekendscout.app
+DTSTAMP:20261221T093612Z
+DTSTART:20261227T023000Z
+DTEND:20261227T043000Z
+SUMMARY:TK Kirkland
 LOCATION:Goodnights Comedy Club\, 401 Woodburn Rd\, Raleigh\, NC 27605
-DESCRIPTION:Viral commentator and comic Arynne Wexler headlines a special 
- event Friday and Saturday. 18+ venue with a two-item minimum in the showro
- om\; check showtimes on the club's site. Tickets. Details: https://weekend
- scout.app/e/raleigh/arynne-wexler-goodnights-dec18/
-URL:https://weekendscout.app/e/raleigh/arynne-wexler-goodnights-dec18/
+DESCRIPTION:Comedian TK Kirkland plays two shows each night on Saturday an
+ d Sunday at Goodnights. Tickets. Details: https://weekendscout.app/e/ralei
+ gh/tk-kirkland-goodnights-dec26/
+URL:https://weekendscout.app/e/raleigh/tk-kirkland-goodnights-dec26/
 END:VEVENT
 BEGIN:VEVENT
-UID:raleigh-nc-chinese-lantern-festival-dec18-fri-0@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART:20261218T230000Z
-DTEND:20261219T030000Z
+UID:raleigh-tk-kirkland-goodnights-dec26-sun-0@weekendscout.app
+DTSTAMP:20261221T093612Z
+DTSTART:20261227T230000Z
+DTEND:20261228T010000Z
+SUMMARY:TK Kirkland
+LOCATION:Goodnights Comedy Club\, 401 Woodburn Rd\, Raleigh\, NC 27605
+DESCRIPTION:Comedian TK Kirkland plays two shows each night on Saturday an
+ d Sunday at Goodnights. Tickets. Details: https://weekendscout.app/e/ralei
+ gh/tk-kirkland-goodnights-dec26/
+URL:https://weekendscout.app/e/raleigh/tk-kirkland-goodnights-dec26/
+END:VEVENT
+BEGIN:VEVENT
+UID:raleigh-tk-kirkland-goodnights-dec26-sun-1@weekendscout.app
+DTSTAMP:20261221T093612Z
+DTSTART:20261228T013000Z
+DTEND:20261228T033000Z
+SUMMARY:TK Kirkland
+LOCATION:Goodnights Comedy Club\, 401 Woodburn Rd\, Raleigh\, NC 27605
+DESCRIPTION:Comedian TK Kirkland plays two shows each night on Saturday an
+ d Sunday at Goodnights. Tickets. Details: https://weekendscout.app/e/ralei
+ gh/tk-kirkland-goodnights-dec26/
+URL:https://weekendscout.app/e/raleigh/tk-kirkland-goodnights-dec26/
+END:VEVENT
+BEGIN:VEVENT
+UID:raleigh-josh-gondelman-goodnights-dec26-sat-0@weekendscout.app
+DTSTAMP:20261221T093612Z
+DTSTART:20261226T221500Z
+DTEND:20261227T001500Z
+SUMMARY:Josh Gondelman
+LOCATION:Goodnights Comedy Club\, 401 Woodburn Rd\, Raleigh\, NC 27605
+DESCRIPTION:Comedian and writer Josh Gondelman plays Room 861\, the smalle
+ r room at Goodnights\, through Monday. Tickets. Details: https://weekendsc
+ out.app/e/raleigh/josh-gondelman-goodnights-dec26/
+URL:https://weekendscout.app/e/raleigh/josh-gondelman-goodnights-dec26/
+END:VEVENT
+BEGIN:VEVENT
+UID:raleigh-josh-gondelman-goodnights-dec26-sat-1@weekendscout.app
+DTSTAMP:20261221T093612Z
+DTSTART:20261227T003000Z
+DTEND:20261227T023000Z
+SUMMARY:Josh Gondelman
+LOCATION:Goodnights Comedy Club\, 401 Woodburn Rd\, Raleigh\, NC 27605
+DESCRIPTION:Comedian and writer Josh Gondelman plays Room 861\, the smalle
+ r room at Goodnights\, through Monday. Tickets. Details: https://weekendsc
+ out.app/e/raleigh/josh-gondelman-goodnights-dec26/
+URL:https://weekendscout.app/e/raleigh/josh-gondelman-goodnights-dec26/
+END:VEVENT
+BEGIN:VEVENT
+UID:raleigh-josh-gondelman-goodnights-dec26-sun-0@weekendscout.app
+DTSTAMP:20261221T093612Z
+DTSTART:20261228T003000Z
+DTEND:20261228T023000Z
+SUMMARY:Josh Gondelman
+LOCATION:Goodnights Comedy Club\, 401 Woodburn Rd\, Raleigh\, NC 27605
+DESCRIPTION:Comedian and writer Josh Gondelman plays Room 861\, the smalle
+ r room at Goodnights\, through Monday. Tickets. Details: https://weekendsc
+ out.app/e/raleigh/josh-gondelman-goodnights-dec26/
+URL:https://weekendscout.app/e/raleigh/josh-gondelman-goodnights-dec26/
+END:VEVENT
+BEGIN:VEVENT
+UID:raleigh-rnb-bingo-goodnights-dec26-sat-0@weekendscout.app
+DTSTAMP:20261221T093612Z
+DTSTART:20261226T210000Z
+DTEND:20261226T230000Z
+SUMMARY:R&B Bingo: The Day After Christmas
+LOCATION:Goodnights Comedy Club\, 401 Woodburn Rd\, Raleigh\, NC 27605
+DESCRIPTION:An afternoon of music bingo set to R&B\, hosted by Darren Bran
+ d. Tickets. Details: https://weekendscout.app/e/raleigh/rnb-bingo-goodnigh
+ ts-dec26/
+URL:https://weekendscout.app/e/raleigh/rnb-bingo-goodnights-dec26/
+END:VEVENT
+BEGIN:VEVENT
+UID:raleigh-nc-chinese-lantern-festival-dec26-sat-0@weekendscout.app
+DTSTAMP:20261221T093612Z
+DTSTART:20261226T230000Z
+DTEND:20261227T030000Z
 SUMMARY:North Carolina Chinese Lantern Festival
 LOCATION:Koka Booth Amphitheatre\, 8003 Regency Parkway\, Cary\, NC 27518
-DESCRIPTION:The 11th annual lantern festival fills the amphitheatre ground
- s with illuminated displays and stage performances\, nightly 6–10 p.m. t
- hrough Jan. 10. Kids 2 and under are free\; paved walkways are wheelchair 
- accessible. Check ticket prices. Details: https://weekendscout.app/e/ralei
- gh/nc-chinese-lantern-festival-dec18/
-URL:https://weekendscout.app/e/raleigh/nc-chinese-lantern-festival-dec18/
+DESCRIPTION:The lantern festival fills the amphitheatre grounds with illum
+ inated displays and stage performances through Jan. 10. It is closed on Ch
+ ristmas Day\; paved walkways are wheelchair accessible. Check ticket price
+ s. Details: https://weekendscout.app/e/raleigh/nc-chinese-lantern-festival
+ -dec26/
+URL:https://weekendscout.app/e/raleigh/nc-chinese-lantern-festival-dec26/
 END:VEVENT
 BEGIN:VEVENT
-UID:raleigh-nc-chinese-lantern-festival-dec18-sat-0@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART:20261219T230000Z
-DTEND:20261220T030000Z
+UID:raleigh-nc-chinese-lantern-festival-dec26-sun-0@weekendscout.app
+DTSTAMP:20261221T093612Z
+DTSTART:20261227T230000Z
+DTEND:20261228T030000Z
 SUMMARY:North Carolina Chinese Lantern Festival
 LOCATION:Koka Booth Amphitheatre\, 8003 Regency Parkway\, Cary\, NC 27518
-DESCRIPTION:The 11th annual lantern festival fills the amphitheatre ground
- s with illuminated displays and stage performances\, nightly 6–10 p.m. t
- hrough Jan. 10. Kids 2 and under are free\; paved walkways are wheelchair 
- accessible. Check ticket prices. Details: https://weekendscout.app/e/ralei
- gh/nc-chinese-lantern-festival-dec18/
-URL:https://weekendscout.app/e/raleigh/nc-chinese-lantern-festival-dec18/
+DESCRIPTION:The lantern festival fills the amphitheatre grounds with illum
+ inated displays and stage performances through Jan. 10. It is closed on Ch
+ ristmas Day\; paved walkways are wheelchair accessible. Check ticket price
+ s. Details: https://weekendscout.app/e/raleigh/nc-chinese-lantern-festival
+ -dec26/
+URL:https://weekendscout.app/e/raleigh/nc-chinese-lantern-festival-dec26/
 END:VEVENT
 BEGIN:VEVENT
-UID:raleigh-nc-chinese-lantern-festival-dec18-sun-0@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART:20261220T230000Z
-DTEND:20261221T030000Z
-SUMMARY:North Carolina Chinese Lantern Festival
-LOCATION:Koka Booth Amphitheatre\, 8003 Regency Parkway\, Cary\, NC 27518
-DESCRIPTION:The 11th annual lantern festival fills the amphitheatre ground
- s with illuminated displays and stage performances\, nightly 6–10 p.m. t
- hrough Jan. 10. Kids 2 and under are free\; paved walkways are wheelchair 
- accessible. Check ticket prices. Details: https://weekendscout.app/e/ralei
- gh/nc-chinese-lantern-festival-dec18/
-URL:https://weekendscout.app/e/raleigh/nc-chinese-lantern-festival-dec18/
-END:VEVENT
-BEGIN:VEVENT
-UID:raleigh-festibull-of-lights-dec18-fri-0@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART:20261218T223000Z
-DTEND:20261219T020000Z
+UID:raleigh-festibull-of-lights-dec26-sat-0@weekendscout.app
+DTSTAMP:20261221T093612Z
+DTSTART:20261226T223000Z
+DTEND:20261227T020000Z
 SUMMARY:FestiBull of Lights
 LOCATION:Durham Bulls Athletic Park\, 409 Blackwell St\, Durham\, NC 27701
-DESCRIPTION:A walk-through holiday light show synced to music at the Durha
- m Bulls' ballpark\, with Santa\, crafts and s'mores. A holiday train ride 
- is a $5 add-on. From $12. Details: https://weekendscout.app/e/raleigh/fest
- ibull-of-lights-dec18/
-URL:https://weekendscout.app/e/raleigh/festibull-of-lights-dec18/
+DESCRIPTION:A walk-through holiday light show at the Durham Bulls' ballpar
+ k\, open nightly through Jan. 2 except Christmas Day. A holiday train ride
+  is a $5 add-on. From $12. Details: https://weekendscout.app/e/raleigh/fes
+ tibull-of-lights-dec26/
+URL:https://weekendscout.app/e/raleigh/festibull-of-lights-dec26/
 END:VEVENT
 BEGIN:VEVENT
-UID:raleigh-festibull-of-lights-dec18-sat-0@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART:20261219T223000Z
-DTEND:20261220T020000Z
+UID:raleigh-festibull-of-lights-dec26-sun-0@weekendscout.app
+DTSTAMP:20261221T093612Z
+DTSTART:20261227T223000Z
+DTEND:20261228T020000Z
 SUMMARY:FestiBull of Lights
 LOCATION:Durham Bulls Athletic Park\, 409 Blackwell St\, Durham\, NC 27701
-DESCRIPTION:A walk-through holiday light show synced to music at the Durha
- m Bulls' ballpark\, with Santa\, crafts and s'mores. A holiday train ride 
- is a $5 add-on. From $12. Details: https://weekendscout.app/e/raleigh/fest
- ibull-of-lights-dec18/
-URL:https://weekendscout.app/e/raleigh/festibull-of-lights-dec18/
+DESCRIPTION:A walk-through holiday light show at the Durham Bulls' ballpar
+ k\, open nightly through Jan. 2 except Christmas Day. A holiday train ride
+  is a $5 add-on. From $12. Details: https://weekendscout.app/e/raleigh/fes
+ tibull-of-lights-dec26/
+URL:https://weekendscout.app/e/raleigh/festibull-of-lights-dec26/
 END:VEVENT
 BEGIN:VEVENT
-UID:raleigh-festibull-of-lights-dec18-sun-0@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART:20261220T223000Z
-DTEND:20261221T020000Z
-SUMMARY:FestiBull of Lights
-LOCATION:Durham Bulls Athletic Park\, 409 Blackwell St\, Durham\, NC 27701
-DESCRIPTION:A walk-through holiday light show synced to music at the Durha
- m Bulls' ballpark\, with Santa\, crafts and s'mores. A holiday train ride 
- is a $5 add-on. From $12. Details: https://weekendscout.app/e/raleigh/fest
- ibull-of-lights-dec18/
-URL:https://weekendscout.app/e/raleigh/festibull-of-lights-dec18/
+UID:raleigh-ncma-free-galleries-dec26-sat-0@weekendscout.app
+DTSTAMP:20261221T093612Z
+DTSTART:20261226T150000Z
+DTEND:20261226T220000Z
+SUMMARY:Free galleries at the North Carolina Museum of Art
+LOCATION:North Carolina Museum of Art\, 2110 Blue Ridge Road\, Raleigh\, N
+ C 27607
+DESCRIPTION:The museum's permanent collection is free to visit Saturday an
+ d Sunday. Some special exhibitions need a ticket\, and the galleries are c
+ losed on Christmas Day. Free. Details: https://weekendscout.app/e/raleigh/
+ ncma-free-galleries-dec26/
+URL:https://weekendscout.app/e/raleigh/ncma-free-galleries-dec26/
 END:VEVENT
 BEGIN:VEVENT
-UID:raleigh-incredible-science-naturalsciences-dec18-fri-0@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART:20261218T183000Z
-DTEND:20261218T190000Z
-SUMMARY:Incredible Science
-LOCATION:North Carolina Museum of Natural Sciences\, 11 W Jones St\, Ralei
- gh\, NC 27601
-DESCRIPTION:A free half-hour science show with live experiments and demons
- trations on the 3rd floor of the Nature Exploration Center. No registratio
- n needed. Free. Details: https://weekendscout.app/e/raleigh/incredible-sci
- ence-naturalsciences-dec18/
-URL:https://weekendscout.app/e/raleigh/incredible-science-naturalsciences-dec18/
+UID:raleigh-ncma-free-galleries-dec26-sun-0@weekendscout.app
+DTSTAMP:20261221T093612Z
+DTSTART:20261227T150000Z
+DTEND:20261227T220000Z
+SUMMARY:Free galleries at the North Carolina Museum of Art
+LOCATION:North Carolina Museum of Art\, 2110 Blue Ridge Road\, Raleigh\, N
+ C 27607
+DESCRIPTION:The museum's permanent collection is free to visit Saturday an
+ d Sunday. Some special exhibitions need a ticket\, and the galleries are c
+ losed on Christmas Day. Free. Details: https://weekendscout.app/e/raleigh/
+ ncma-free-galleries-dec26/
+URL:https://weekendscout.app/e/raleigh/ncma-free-galleries-dec26/
 END:VEVENT
 BEGIN:VEVENT
-UID:raleigh-incredible-science-naturalsciences-dec18-sat-0@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART:20261219T173000Z
-DTEND:20261219T180000Z
-SUMMARY:Incredible Science
-LOCATION:North Carolina Museum of Natural Sciences\, 11 W Jones St\, Ralei
- gh\, NC 27601
-DESCRIPTION:A free half-hour science show with live experiments and demons
- trations on the 3rd floor of the Nature Exploration Center. No registratio
- n needed. Free. Details: https://weekendscout.app/e/raleigh/incredible-sci
- ence-naturalsciences-dec18/
-URL:https://weekendscout.app/e/raleigh/incredible-science-naturalsciences-dec18/
+UID:raleigh-ncma-museum-park-dec25-fri-0@weekendscout.app
+DTSTAMP:20261221T093612Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+TRANSP:TRANSPARENT
+SUMMARY:Walk the art trails at NCMA's Museum Park
+LOCATION:North Carolina Museum of Art\, 2110 Blue Ridge Road\, Raleigh\, N
+ C 27607
+DESCRIPTION:The museum's outdoor park and its art trails are open dawn to 
+ dusk every day\, including Christmas. Free. Details: https://weekendscout.
+ app/e/raleigh/ncma-museum-park-dec25/
+URL:https://weekendscout.app/e/raleigh/ncma-museum-park-dec25/
 END:VEVENT
 BEGIN:VEVENT
-UID:raleigh-incredible-science-naturalsciences-dec18-sat-1@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART:20261219T190000Z
-DTEND:20261219T193000Z
-SUMMARY:Incredible Science
-LOCATION:North Carolina Museum of Natural Sciences\, 11 W Jones St\, Ralei
- gh\, NC 27601
-DESCRIPTION:A free half-hour science show with live experiments and demons
- trations on the 3rd floor of the Nature Exploration Center. No registratio
- n needed. Free. Details: https://weekendscout.app/e/raleigh/incredible-sci
- ence-naturalsciences-dec18/
-URL:https://weekendscout.app/e/raleigh/incredible-science-naturalsciences-dec18/
+UID:raleigh-ncma-museum-park-dec25-sat-0@weekendscout.app
+DTSTAMP:20261221T093612Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
+SUMMARY:Walk the art trails at NCMA's Museum Park
+LOCATION:North Carolina Museum of Art\, 2110 Blue Ridge Road\, Raleigh\, N
+ C 27607
+DESCRIPTION:The museum's outdoor park and its art trails are open dawn to 
+ dusk every day\, including Christmas. Free. Details: https://weekendscout.
+ app/e/raleigh/ncma-museum-park-dec25/
+URL:https://weekendscout.app/e/raleigh/ncma-museum-park-dec25/
+END:VEVENT
+BEGIN:VEVENT
+UID:raleigh-ncma-museum-park-dec25-sun-0@weekendscout.app
+DTSTAMP:20261221T093612Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:Walk the art trails at NCMA's Museum Park
+LOCATION:North Carolina Museum of Art\, 2110 Blue Ridge Road\, Raleigh\, N
+ C 27607
+DESCRIPTION:The museum's outdoor park and its art trails are open dawn to 
+ dusk every day\, including Christmas. Free. Details: https://weekendscout.
+ app/e/raleigh/ncma-museum-park-dec25/
+URL:https://weekendscout.app/e/raleigh/ncma-museum-park-dec25/
 END:VEVENT
 END:VCALENDAR

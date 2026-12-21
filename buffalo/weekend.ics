@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:buffalo-sabres-canadiens-2026-12-18-fri-0@weekendscout.app
-DTSTAMP:20261221T093328Z
+DTSTAMP:20261221T093612Z
 DTSTART:20261219T003000Z
 DTEND:20261219T023000Z
 SUMMARY:Sabres vs. Canadiens
@@ -21,7 +21,7 @@ URL:https://weekendscout.app/e/buffalo/sabres-canadiens-2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
 UID:buffalo-bills-bears-2026-12-19-sat-0@weekendscout.app
-DTSTAMP:20261221T093328Z
+DTSTAMP:20261221T093612Z
 DTSTART:20261220T012000Z
 DTEND:20261220T032000Z
 SUMMARY:Bills vs. Bears
@@ -33,7 +33,7 @@ URL:https://weekendscout.app/e/buffalo/bills-bears-2026-12-19/
 END:VEVENT
 BEGIN:VEVENT
 UID:buffalo-bpo-holiday-pops-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T093328Z
+DTSTAMP:20261221T093612Z
 DTSTART:20261220T003000Z
 DTEND:20261220T023000Z
 SUMMARY:Holiday Pops
@@ -45,7 +45,7 @@ URL:https://weekendscout.app/e/buffalo/bpo-holiday-pops-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:buffalo-bpo-holiday-pops-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T093328Z
+DTSTAMP:20261221T093612Z
 DTSTART:20261220T193000Z
 DTEND:20261220T213000Z
 SUMMARY:Holiday Pops
@@ -57,7 +57,7 @@ URL:https://weekendscout.app/e/buffalo/bpo-holiday-pops-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:buffalo-frozen-sheas-710-2026-fri-0@weekendscout.app
-DTSTAMP:20261221T093328Z
+DTSTAMP:20261221T093612Z
 DTSTART:20261219T003000Z
 DTEND:20261219T023000Z
 SUMMARY:Disney's Frozen
@@ -69,7 +69,7 @@ URL:https://weekendscout.app/e/buffalo/frozen-sheas-710-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:buffalo-frozen-sheas-710-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T093328Z
+DTSTAMP:20261221T093612Z
 DTSTART:20261219T193000Z
 DTEND:20261219T213000Z
 SUMMARY:Disney's Frozen
@@ -81,7 +81,7 @@ URL:https://weekendscout.app/e/buffalo/frozen-sheas-710-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:buffalo-frozen-sheas-710-2026-sat-1@weekendscout.app
-DTSTAMP:20261221T093328Z
+DTSTAMP:20261221T093612Z
 DTSTART:20261220T003000Z
 DTEND:20261220T023000Z
 SUMMARY:Disney's Frozen
@@ -93,7 +93,7 @@ URL:https://weekendscout.app/e/buffalo/frozen-sheas-710-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:buffalo-frozen-sheas-710-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T093328Z
+DTSTAMP:20261221T093612Z
 DTSTART:20261220T190000Z
 DTEND:20261220T210000Z
 SUMMARY:Disney's Frozen
@@ -105,7 +105,7 @@ URL:https://weekendscout.app/e/buffalo/frozen-sheas-710-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:buffalo-trevor-wallace-helium-2026-fri-0@weekendscout.app
-DTSTAMP:20261221T093328Z
+DTSTAMP:20261221T093612Z
 DTSTART:20261219T000000Z
 DTEND:20261219T020000Z
 SUMMARY:Trevor Wallace
@@ -117,7 +117,7 @@ URL:https://weekendscout.app/e/buffalo/trevor-wallace-helium-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:buffalo-trevor-wallace-helium-2026-fri-1@weekendscout.app
-DTSTAMP:20261221T093328Z
+DTSTAMP:20261221T093612Z
 DTSTART:20261219T021500Z
 DTEND:20261219T041500Z
 SUMMARY:Trevor Wallace
@@ -129,7 +129,7 @@ URL:https://weekendscout.app/e/buffalo/trevor-wallace-helium-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:buffalo-trevor-wallace-helium-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T093328Z
+DTSTAMP:20261221T093612Z
 DTSTART:20261220T000000Z
 DTEND:20261220T020000Z
 SUMMARY:Trevor Wallace
@@ -141,7 +141,7 @@ URL:https://weekendscout.app/e/buffalo/trevor-wallace-helium-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:buffalo-trevor-wallace-helium-2026-sat-1@weekendscout.app
-DTSTAMP:20261221T093328Z
+DTSTAMP:20261221T093612Z
 DTSTART:20261220T023000Z
 DTEND:20261220T043000Z
 SUMMARY:Trevor Wallace
@@ -153,7 +153,7 @@ URL:https://weekendscout.app/e/buffalo/trevor-wallace-helium-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:buffalo-darren-fleet-helium-2026-12-20-sun-0@weekendscout.app
-DTSTAMP:20261221T093328Z
+DTSTAMP:20261221T093612Z
 DTSTART:20261221T000000Z
 DTEND:20261221T020000Z
 SUMMARY:Darren Fleet
@@ -165,7 +165,7 @@ URL:https://weekendscout.app/e/buffalo/darren-fleet-helium-2026-12-20/
 END:VEVENT
 BEGIN:VEVENT
 UID:buffalo-poinsettias-after-dark-2026-12-18-fri-0@weekendscout.app
-DTSTAMP:20261221T093328Z
+DTSTAMP:20261221T093612Z
 DTSTART:20261218T220000Z
 DTEND:20261219T020000Z
 SUMMARY:Poinsettias After Dark
@@ -179,7 +179,7 @@ URL:https://weekendscout.app/e/buffalo/poinsettias-after-dark-2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
 UID:buffalo-buffalo-winter-holiday-market-2026-fri-0@weekendscout.app
-DTSTAMP:20261221T093328Z
+DTSTAMP:20261221T093612Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 TRANSP:TRANSPARENT
@@ -194,7 +194,7 @@ URL:https://weekendscout.app/e/buffalo/buffalo-winter-holiday-market-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:buffalo-buffalo-winter-holiday-market-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T093328Z
+DTSTAMP:20261221T093612Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 TRANSP:TRANSPARENT
@@ -209,7 +209,7 @@ URL:https://weekendscout.app/e/buffalo/buffalo-winter-holiday-market-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:buffalo-buffalo-winter-holiday-market-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T093328Z
+DTSTAMP:20261221T093612Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 TRANSP:TRANSPARENT
@@ -224,7 +224,7 @@ URL:https://weekendscout.app/e/buffalo/buffalo-winter-holiday-market-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:buffalo-ice-at-canalside-2026-fri-0@weekendscout.app
-DTSTAMP:20261221T093328Z
+DTSTAMP:20261221T093612Z
 DTSTART:20261218T180000Z
 DTEND:20261219T020000Z
 SUMMARY:Skating at Ice at Canalside
@@ -236,7 +236,7 @@ URL:https://weekendscout.app/e/buffalo/ice-at-canalside-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:buffalo-ice-at-canalside-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T093328Z
+DTSTAMP:20261221T093612Z
 DTSTART:20261219T160000Z
 DTEND:20261220T020000Z
 SUMMARY:Skating at Ice at Canalside
@@ -248,7 +248,7 @@ URL:https://weekendscout.app/e/buffalo/ice-at-canalside-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:buffalo-ice-at-canalside-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T093328Z
+DTSTAMP:20261221T093612Z
 DTSTART:20261220T160000Z
 DTEND:20261221T010000Z
 SUMMARY:Skating at Ice at Canalside

@@ -8,388 +8,211 @@ X-WR-CALDESC:Hand-checked weekend picks in Oklahoma City, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:oklahoma-city-okc-ballet-nutcracker-dec18-fri-0@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART:20261219T010000Z
-DTEND:20261219T030000Z
-SUMMARY:Oklahoma City Ballet: The Nutcracker
-LOCATION:Civic Center Music Hall\, 201 N Walker Ave\, Oklahoma City\, OK 7
- 3102
-DESCRIPTION:Oklahoma City Ballet's holiday Nutcracker plays its second and
-  final weekend downtown\, with five performances Friday through Sunday. Ti
- ckets. Details: https://weekendscout.app/e/oklahoma-city/okc-ballet-nutcra
- cker-dec18/
-URL:https://weekendscout.app/e/oklahoma-city/okc-ballet-nutcracker-dec18/
+UID:oklahoma-city-cirque-musica-holiday-dec27-sun-0@weekendscout.app
+DTSTAMP:20261221T093612Z
+DTSTART:20261227T210000Z
+DTEND:20261227T230000Z
+SUMMARY:Cirque Musica Holiday Wonderland
+LOCATION:The Criterion\, 500 E Sheridan Ave\, Oklahoma City\, OK 73104
+DESCRIPTION:A touring holiday show that mixes circus acts with live season
+ al music\, in Bricktown on Sunday afternoon. Tickets. Details: https://wee
+ kendscout.app/e/oklahoma-city/cirque-musica-holiday-dec27/
+URL:https://weekendscout.app/e/oklahoma-city/cirque-musica-holiday-dec27/
 END:VEVENT
 BEGIN:VEVENT
-UID:oklahoma-city-okc-ballet-nutcracker-dec18-sat-0@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART:20261219T200000Z
-DTEND:20261219T220000Z
-SUMMARY:Oklahoma City Ballet: The Nutcracker
-LOCATION:Civic Center Music Hall\, 201 N Walker Ave\, Oklahoma City\, OK 7
- 3102
-DESCRIPTION:Oklahoma City Ballet's holiday Nutcracker plays its second and
-  final weekend downtown\, with five performances Friday through Sunday. Ti
- ckets. Details: https://weekendscout.app/e/oklahoma-city/okc-ballet-nutcra
- cker-dec18/
-URL:https://weekendscout.app/e/oklahoma-city/okc-ballet-nutcracker-dec18/
+UID:oklahoma-city-lyric-a-christmas-carol-dec26-sat-0@weekendscout.app
+DTSTAMP:20261221T093612Z
+DTSTART:20261226T200000Z
+DTEND:20261226T220000Z
+SUMMARY:Lyric's A Christmas Carol
+LOCATION:Lyric Theatre of Oklahoma\, 1727 NW 16th St\, Oklahoma City\, OK 
+ 73106
+DESCRIPTION:The final two performances of Lyric Theatre's Christmas Carol 
+ are Saturday afternoon and evening at Lyric at the Plaza. Tickets. Details
+ : https://weekendscout.app/e/oklahoma-city/lyric-a-christmas-carol-dec26/
+URL:https://weekendscout.app/e/oklahoma-city/lyric-a-christmas-carol-dec26/
 END:VEVENT
 BEGIN:VEVENT
-UID:oklahoma-city-okc-ballet-nutcracker-dec18-sat-1@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART:20261220T010000Z
-DTEND:20261220T030000Z
-SUMMARY:Oklahoma City Ballet: The Nutcracker
-LOCATION:Civic Center Music Hall\, 201 N Walker Ave\, Oklahoma City\, OK 7
- 3102
-DESCRIPTION:Oklahoma City Ballet's holiday Nutcracker plays its second and
-  final weekend downtown\, with five performances Friday through Sunday. Ti
- ckets. Details: https://weekendscout.app/e/oklahoma-city/okc-ballet-nutcra
- cker-dec18/
-URL:https://weekendscout.app/e/oklahoma-city/okc-ballet-nutcracker-dec18/
+UID:oklahoma-city-lyric-a-christmas-carol-dec26-sat-1@weekendscout.app
+DTSTAMP:20261221T093612Z
+DTSTART:20261227T013000Z
+DTEND:20261227T033000Z
+SUMMARY:Lyric's A Christmas Carol
+LOCATION:Lyric Theatre of Oklahoma\, 1727 NW 16th St\, Oklahoma City\, OK 
+ 73106
+DESCRIPTION:The final two performances of Lyric Theatre's Christmas Carol 
+ are Saturday afternoon and evening at Lyric at the Plaza. Tickets. Details
+ : https://weekendscout.app/e/oklahoma-city/lyric-a-christmas-carol-dec26/
+URL:https://weekendscout.app/e/oklahoma-city/lyric-a-christmas-carol-dec26/
 END:VEVENT
 BEGIN:VEVENT
-UID:oklahoma-city-okc-ballet-nutcracker-dec18-sun-0@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART:20261220T190000Z
-DTEND:20261220T210000Z
-SUMMARY:Oklahoma City Ballet: The Nutcracker
-LOCATION:Civic Center Music Hall\, 201 N Walker Ave\, Oklahoma City\, OK 7
- 3102
-DESCRIPTION:Oklahoma City Ballet's holiday Nutcracker plays its second and
-  final weekend downtown\, with five performances Friday through Sunday. Ti
- ckets. Details: https://weekendscout.app/e/oklahoma-city/okc-ballet-nutcra
- cker-dec18/
-URL:https://weekendscout.app/e/oklahoma-city/okc-ballet-nutcracker-dec18/
-END:VEVENT
-BEGIN:VEVENT
-UID:oklahoma-city-okc-ballet-nutcracker-dec18-sun-1@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART:20261220T230000Z
-DTEND:20261221T010000Z
-SUMMARY:Oklahoma City Ballet: The Nutcracker
-LOCATION:Civic Center Music Hall\, 201 N Walker Ave\, Oklahoma City\, OK 7
- 3102
-DESCRIPTION:Oklahoma City Ballet's holiday Nutcracker plays its second and
-  final weekend downtown\, with five performances Friday through Sunday. Ti
- ckets. Details: https://weekendscout.app/e/oklahoma-city/okc-ballet-nutcra
- cker-dec18/
-URL:https://weekendscout.app/e/oklahoma-city/okc-ballet-nutcracker-dec18/
-END:VEVENT
-BEGIN:VEVENT
-UID:oklahoma-city-tim-meadows-bricktown-comedy-dec18-fri-0@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART:20261219T010000Z
-DTEND:20261219T030000Z
-SUMMARY:Tim Meadows
-LOCATION:Bricktown Comedy Club\, 409 E California Ave\, Oklahoma City\, OK
-  73104
-DESCRIPTION:Saturday Night Live and Mean Girls actor Tim Meadows headlines
-  four stand-up shows in Bricktown. The club has a two-item minimum per per
- son. Tickets. Details: https://weekendscout.app/e/oklahoma-city/tim-meadow
- s-bricktown-comedy-dec18/
-URL:https://weekendscout.app/e/oklahoma-city/tim-meadows-bricktown-comedy-dec18/
-END:VEVENT
-BEGIN:VEVENT
-UID:oklahoma-city-tim-meadows-bricktown-comedy-dec18-fri-1@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART:20261219T034500Z
-DTEND:20261219T054500Z
-SUMMARY:Tim Meadows
-LOCATION:Bricktown Comedy Club\, 409 E California Ave\, Oklahoma City\, OK
-  73104
-DESCRIPTION:Saturday Night Live and Mean Girls actor Tim Meadows headlines
-  four stand-up shows in Bricktown. The club has a two-item minimum per per
- son. Tickets. Details: https://weekendscout.app/e/oklahoma-city/tim-meadow
- s-bricktown-comedy-dec18/
-URL:https://weekendscout.app/e/oklahoma-city/tim-meadows-bricktown-comedy-dec18/
-END:VEVENT
-BEGIN:VEVENT
-UID:oklahoma-city-tim-meadows-bricktown-comedy-dec18-sat-0@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART:20261220T000000Z
-DTEND:20261220T020000Z
-SUMMARY:Tim Meadows
-LOCATION:Bricktown Comedy Club\, 409 E California Ave\, Oklahoma City\, OK
-  73104
-DESCRIPTION:Saturday Night Live and Mean Girls actor Tim Meadows headlines
-  four stand-up shows in Bricktown. The club has a two-item minimum per per
- son. Tickets. Details: https://weekendscout.app/e/oklahoma-city/tim-meadow
- s-bricktown-comedy-dec18/
-URL:https://weekendscout.app/e/oklahoma-city/tim-meadows-bricktown-comedy-dec18/
-END:VEVENT
-BEGIN:VEVENT
-UID:oklahoma-city-tim-meadows-bricktown-comedy-dec18-sat-1@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART:20261220T024500Z
-DTEND:20261220T044500Z
-SUMMARY:Tim Meadows
-LOCATION:Bricktown Comedy Club\, 409 E California Ave\, Oklahoma City\, OK
-  73104
-DESCRIPTION:Saturday Night Live and Mean Girls actor Tim Meadows headlines
-  four stand-up shows in Bricktown. The club has a two-item minimum per per
- son. Tickets. Details: https://weekendscout.app/e/oklahoma-city/tim-meadow
- s-bricktown-comedy-dec18/
-URL:https://weekendscout.app/e/oklahoma-city/tim-meadows-bricktown-comedy-dec18/
-END:VEVENT
-BEGIN:VEVENT
-UID:oklahoma-city-vince-guaraldi-christmas-tower-dec18-fri-0@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART:20261219T010000Z
-DTEND:20261219T030000Z
-SUMMARY:A Night of Vince Guaraldi Christmas w/ Kendrik McKinney Jazz Trio
+UID:oklahoma-city-soft-hands-tower-theatre-dec26-sat-0@weekendscout.app
+DTSTAMP:20261221T093612Z
+DTSTART:20261227T020000Z
+DTEND:20261227T040000Z
+SUMMARY:The Soft Hands
 LOCATION:Tower Theatre\, 425 NW 23rd St\, Oklahoma City\, OK 73103
-DESCRIPTION:The Kendrik McKinney Jazz Trio plays Vince Guaraldi's Charlie 
- Brown Christmas music at the Tower Theatre on Uptown 23rd. All ages\; door
- s at 6 p.m. Tickets. Details: https://weekendscout.app/e/oklahoma-city/vin
- ce-guaraldi-christmas-tower-dec18/
-URL:https://weekendscout.app/e/oklahoma-city/vince-guaraldi-christmas-tower-dec18/
+DESCRIPTION:The Soft Hands play the historic Tower Theatre in Uptown 23rd 
+ on Saturday night. Doors are listed for 8 p.m. Tickets. Details: https://w
+ eekendscout.app/e/oklahoma-city/soft-hands-tower-theatre-dec26/
+URL:https://weekendscout.app/e/oklahoma-city/soft-hands-tower-theatre-dec26/
 END:VEVENT
 BEGIN:VEVENT
-UID:oklahoma-city-lyric-a-christmas-carol-dec18-fri-0@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-TRANSP:TRANSPARENT
-SUMMARY:Lyric's A Christmas Carol
-LOCATION:Lyric Theatre of Oklahoma\, 1727 NW 16th St\, Oklahoma City\, OK 
- 73106
-DESCRIPTION:Lyric Theatre's staging of the Dickens story continues at Lyri
- c at the Plaza through Dec 26\, with performances Friday\, Saturday and Su
- nday. Check the box office for showtimes. Tickets. Details: https://weeken
- dscout.app/e/oklahoma-city/lyric-a-christmas-carol-dec18/
-URL:https://weekendscout.app/e/oklahoma-city/lyric-a-christmas-carol-dec18/
+UID:oklahoma-city-jon-kondelik-bingo-dec26-sat-0@weekendscout.app
+DTSTAMP:20261221T093612Z
+DTSTART:20261227T010000Z
+DTEND:20261227T030000Z
+SUMMARY:Jon Kondelik's Adult Bingo
+LOCATION:Bricktown Comedy Club\, 409 E California Ave\, Oklahoma City\, OK
+  73104
+DESCRIPTION:A bingo night with grown-up humor at the Bricktown comedy club
+  on Saturday. Tickets. Details: https://weekendscout.app/e/oklahoma-city/j
+ on-kondelik-bingo-dec26/
+URL:https://weekendscout.app/e/oklahoma-city/jon-kondelik-bingo-dec26/
 END:VEVENT
 BEGIN:VEVENT
-UID:oklahoma-city-lyric-a-christmas-carol-dec18-sat-0@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-TRANSP:TRANSPARENT
-SUMMARY:Lyric's A Christmas Carol
-LOCATION:Lyric Theatre of Oklahoma\, 1727 NW 16th St\, Oklahoma City\, OK 
- 73106
-DESCRIPTION:Lyric Theatre's staging of the Dickens story continues at Lyri
- c at the Plaza through Dec 26\, with performances Friday\, Saturday and Su
- nday. Check the box office for showtimes. Tickets. Details: https://weeken
- dscout.app/e/oklahoma-city/lyric-a-christmas-carol-dec18/
-URL:https://weekendscout.app/e/oklahoma-city/lyric-a-christmas-carol-dec18/
-END:VEVENT
-BEGIN:VEVENT
-UID:oklahoma-city-lyric-a-christmas-carol-dec18-sun-0@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-TRANSP:TRANSPARENT
-SUMMARY:Lyric's A Christmas Carol
-LOCATION:Lyric Theatre of Oklahoma\, 1727 NW 16th St\, Oklahoma City\, OK 
- 73106
-DESCRIPTION:Lyric Theatre's staging of the Dickens story continues at Lyri
- c at the Plaza through Dec 26\, with performances Friday\, Saturday and Su
- nday. Check the box office for showtimes. Tickets. Details: https://weeken
- dscout.app/e/oklahoma-city/lyric-a-christmas-carol-dec18/
-URL:https://weekendscout.app/e/oklahoma-city/lyric-a-christmas-carol-dec18/
-END:VEVENT
-BEGIN:VEVENT
-UID:oklahoma-city-devon-ice-rink-dec18-fri-0@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART:20261218T210000Z
-DTEND:20261219T050000Z
+UID:oklahoma-city-devon-ice-rink-dec25-fri-0@weekendscout.app
+DTSTAMP:20261221T093612Z
+DTSTART:20261225T210000Z
+DTEND:20261226T050000Z
 SUMMARY:Devon Ice Rink at Myriad Gardens
 LOCATION:Myriad Botanical Gardens\, 301 W Reno Ave\, Oklahoma City\, OK 73
  102
-DESCRIPTION:Downtown's outdoor seasonal rink is open through Jan 31. Admis
- sion includes skate rental\; $11 if you bring your own skates. $16 (skates
-  included). Details: https://weekendscout.app/e/oklahoma-city/devon-ice-ri
- nk-dec18/
-URL:https://weekendscout.app/e/oklahoma-city/devon-ice-rink-dec18/
+DESCRIPTION:Downtown's outdoor rink is open all weekend\, including Christ
+ mas Day from 3 p.m. Admission includes skate rental\; it is $11 if you bri
+ ng your own skates. $16 (skates included). Details: https://weekendscout.a
+ pp/e/oklahoma-city/devon-ice-rink-dec25/
+URL:https://weekendscout.app/e/oklahoma-city/devon-ice-rink-dec25/
 END:VEVENT
 BEGIN:VEVENT
-UID:oklahoma-city-devon-ice-rink-dec18-sat-0@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART:20261219T170000Z
-DTEND:20261220T050000Z
+UID:oklahoma-city-devon-ice-rink-dec25-sat-0@weekendscout.app
+DTSTAMP:20261221T093612Z
+DTSTART:20261226T170000Z
+DTEND:20261227T050000Z
 SUMMARY:Devon Ice Rink at Myriad Gardens
 LOCATION:Myriad Botanical Gardens\, 301 W Reno Ave\, Oklahoma City\, OK 73
  102
-DESCRIPTION:Downtown's outdoor seasonal rink is open through Jan 31. Admis
- sion includes skate rental\; $11 if you bring your own skates. $16 (skates
-  included). Details: https://weekendscout.app/e/oklahoma-city/devon-ice-ri
- nk-dec18/
-URL:https://weekendscout.app/e/oklahoma-city/devon-ice-rink-dec18/
+DESCRIPTION:Downtown's outdoor rink is open all weekend\, including Christ
+ mas Day from 3 p.m. Admission includes skate rental\; it is $11 if you bri
+ ng your own skates. $16 (skates included). Details: https://weekendscout.a
+ pp/e/oklahoma-city/devon-ice-rink-dec25/
+URL:https://weekendscout.app/e/oklahoma-city/devon-ice-rink-dec25/
 END:VEVENT
 BEGIN:VEVENT
-UID:oklahoma-city-devon-ice-rink-dec18-sun-0@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART:20261220T170000Z
-DTEND:20261221T010000Z
+UID:oklahoma-city-devon-ice-rink-dec25-sun-0@weekendscout.app
+DTSTAMP:20261221T093612Z
+DTSTART:20261227T170000Z
+DTEND:20261228T010000Z
 SUMMARY:Devon Ice Rink at Myriad Gardens
 LOCATION:Myriad Botanical Gardens\, 301 W Reno Ave\, Oklahoma City\, OK 73
  102
-DESCRIPTION:Downtown's outdoor seasonal rink is open through Jan 31. Admis
- sion includes skate rental\; $11 if you bring your own skates. $16 (skates
-  included). Details: https://weekendscout.app/e/oklahoma-city/devon-ice-ri
- nk-dec18/
-URL:https://weekendscout.app/e/oklahoma-city/devon-ice-rink-dec18/
+DESCRIPTION:Downtown's outdoor rink is open all weekend\, including Christ
+ mas Day from 3 p.m. Admission includes skate rental\; it is $11 if you bri
+ ng your own skates. $16 (skates included). Details: https://weekendscout.a
+ pp/e/oklahoma-city/devon-ice-rink-dec25/
+URL:https://weekendscout.app/e/oklahoma-city/devon-ice-rink-dec25/
 END:VEVENT
 BEGIN:VEVENT
-UID:oklahoma-city-okc-zoo-safari-lights-dec18-fri-0@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART:20261218T233000Z
-DTEND:20261219T050000Z
+UID:oklahoma-city-scissortail-sparkle-holiday-walk-dec25-fri-0@weekendscout.app
+DTSTAMP:20261221T093612Z
+DTSTART:20261225T233000Z
+DTEND:20261226T033000Z
+SUMMARY:SPARKLE Holiday Walk
+LOCATION:Scissortail Park\, 300 SW 7th St\, Oklahoma City\, OK 73109
+DESCRIPTION:An after-dark walk through Scissortail Park's illuminated path
+ s and photo spots\, open nightly through Dec. 31\, Christmas included. Kid
+ s 2 and under are free. $9 online\, $10 at the gate. Details: https://week
+ endscout.app/e/oklahoma-city/scissortail-sparkle-holiday-walk-dec25/
+URL:https://weekendscout.app/e/oklahoma-city/scissortail-sparkle-holiday-walk-dec25/
+END:VEVENT
+BEGIN:VEVENT
+UID:oklahoma-city-scissortail-sparkle-holiday-walk-dec25-sat-0@weekendscout.app
+DTSTAMP:20261221T093612Z
+DTSTART:20261226T233000Z
+DTEND:20261227T033000Z
+SUMMARY:SPARKLE Holiday Walk
+LOCATION:Scissortail Park\, 300 SW 7th St\, Oklahoma City\, OK 73109
+DESCRIPTION:An after-dark walk through Scissortail Park's illuminated path
+ s and photo spots\, open nightly through Dec. 31\, Christmas included. Kid
+ s 2 and under are free. $9 online\, $10 at the gate. Details: https://week
+ endscout.app/e/oklahoma-city/scissortail-sparkle-holiday-walk-dec25/
+URL:https://weekendscout.app/e/oklahoma-city/scissortail-sparkle-holiday-walk-dec25/
+END:VEVENT
+BEGIN:VEVENT
+UID:oklahoma-city-scissortail-sparkle-holiday-walk-dec25-sun-0@weekendscout.app
+DTSTAMP:20261221T093612Z
+DTSTART:20261227T233000Z
+DTEND:20261228T033000Z
+SUMMARY:SPARKLE Holiday Walk
+LOCATION:Scissortail Park\, 300 SW 7th St\, Oklahoma City\, OK 73109
+DESCRIPTION:An after-dark walk through Scissortail Park's illuminated path
+ s and photo spots\, open nightly through Dec. 31\, Christmas included. Kid
+ s 2 and under are free. $9 online\, $10 at the gate. Details: https://week
+ endscout.app/e/oklahoma-city/scissortail-sparkle-holiday-walk-dec25/
+URL:https://weekendscout.app/e/oklahoma-city/scissortail-sparkle-holiday-walk-dec25/
+END:VEVENT
+BEGIN:VEVENT
+UID:oklahoma-city-okc-zoo-safari-lights-dec26-sat-0@weekendscout.app
+DTSTAMP:20261221T093612Z
+DTSTART:20261226T233000Z
+DTEND:20261227T050000Z
 SUMMARY:Safari Lights at the OKC Zoo
 LOCATION:Oklahoma City Zoo & Botanical Garden\, 2000 Remington Pl\, Oklaho
  ma City\, OK 73111
-DESCRIPTION:The zoo's holiday light trail runs nightly through Jan 3\, wit
- h walk-thru tickets and drive-thru reservations in 30-minute arrival windo
- ws. Tickets are non-refundable. Walk-thru from $14. Details: https://weeke
- ndscout.app/e/oklahoma-city/okc-zoo-safari-lights-dec18/
-URL:https://weekendscout.app/e/oklahoma-city/okc-zoo-safari-lights-dec18/
+DESCRIPTION:The zoo's holiday light trail runs nightly through Jan. 3\, wi
+ th walk-thru and drive-thru options. Check with the zoo about Christmas ni
+ ght hours. Walk-thru from $14. Details: https://weekendscout.app/e/oklahom
+ a-city/okc-zoo-safari-lights-dec26/
+URL:https://weekendscout.app/e/oklahoma-city/okc-zoo-safari-lights-dec26/
 END:VEVENT
 BEGIN:VEVENT
-UID:oklahoma-city-okc-zoo-safari-lights-dec18-sat-0@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART:20261219T233000Z
-DTEND:20261220T050000Z
+UID:oklahoma-city-okc-zoo-safari-lights-dec26-sun-0@weekendscout.app
+DTSTAMP:20261221T093612Z
+DTSTART:20261227T233000Z
+DTEND:20261228T050000Z
 SUMMARY:Safari Lights at the OKC Zoo
 LOCATION:Oklahoma City Zoo & Botanical Garden\, 2000 Remington Pl\, Oklaho
  ma City\, OK 73111
-DESCRIPTION:The zoo's holiday light trail runs nightly through Jan 3\, wit
- h walk-thru tickets and drive-thru reservations in 30-minute arrival windo
- ws. Tickets are non-refundable. Walk-thru from $14. Details: https://weeke
- ndscout.app/e/oklahoma-city/okc-zoo-safari-lights-dec18/
-URL:https://weekendscout.app/e/oklahoma-city/okc-zoo-safari-lights-dec18/
+DESCRIPTION:The zoo's holiday light trail runs nightly through Jan. 3\, wi
+ th walk-thru and drive-thru options. Check with the zoo about Christmas ni
+ ght hours. Walk-thru from $14. Details: https://weekendscout.app/e/oklahom
+ a-city/okc-zoo-safari-lights-dec26/
+URL:https://weekendscout.app/e/oklahoma-city/okc-zoo-safari-lights-dec26/
 END:VEVENT
 BEGIN:VEVENT
-UID:oklahoma-city-okc-zoo-safari-lights-dec18-sun-0@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART:20261220T233000Z
-DTEND:20261221T050000Z
-SUMMARY:Safari Lights at the OKC Zoo
-LOCATION:Oklahoma City Zoo & Botanical Garden\, 2000 Remington Pl\, Oklaho
- ma City\, OK 73111
-DESCRIPTION:The zoo's holiday light trail runs nightly through Jan 3\, wit
- h walk-thru tickets and drive-thru reservations in 30-minute arrival windo
- ws. Tickets are non-refundable. Walk-thru from $14. Details: https://weeke
- ndscout.app/e/oklahoma-city/okc-zoo-safari-lights-dec18/
-URL:https://weekendscout.app/e/oklahoma-city/okc-zoo-safari-lights-dec18/
-END:VEVENT
-BEGIN:VEVENT
-UID:oklahoma-city-scissortail-sparkle-holiday-walk-dec18-fri-0@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART:20261218T233000Z
-DTEND:20261219T033000Z
-SUMMARY:SPARKLE Holiday Walk
-LOCATION:Scissortail Park\, 300 SW 7th St\, Oklahoma City\, OK 73109
-DESCRIPTION:A ticketed after-dark walk through Scissortail Park's illumina
- ted paths and photo spots\, now open nightly through Dec 31. Tickets. Deta
- ils: https://weekendscout.app/e/oklahoma-city/scissortail-sparkle-holiday-
- walk-dec18/
-URL:https://weekendscout.app/e/oklahoma-city/scissortail-sparkle-holiday-walk-dec18/
-END:VEVENT
-BEGIN:VEVENT
-UID:oklahoma-city-scissortail-sparkle-holiday-walk-dec18-sat-0@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART:20261219T233000Z
-DTEND:20261220T033000Z
-SUMMARY:SPARKLE Holiday Walk
-LOCATION:Scissortail Park\, 300 SW 7th St\, Oklahoma City\, OK 73109
-DESCRIPTION:A ticketed after-dark walk through Scissortail Park's illumina
- ted paths and photo spots\, now open nightly through Dec 31. Tickets. Deta
- ils: https://weekendscout.app/e/oklahoma-city/scissortail-sparkle-holiday-
- walk-dec18/
-URL:https://weekendscout.app/e/oklahoma-city/scissortail-sparkle-holiday-walk-dec18/
-END:VEVENT
-BEGIN:VEVENT
-UID:oklahoma-city-scissortail-sparkle-holiday-walk-dec18-sun-0@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART:20261220T233000Z
-DTEND:20261221T033000Z
-SUMMARY:SPARKLE Holiday Walk
-LOCATION:Scissortail Park\, 300 SW 7th St\, Oklahoma City\, OK 73109
-DESCRIPTION:A ticketed after-dark walk through Scissortail Park's illumina
- ted paths and photo spots\, now open nightly through Dec 31. Tickets. Deta
- ils: https://weekendscout.app/e/oklahoma-city/scissortail-sparkle-holiday-
- walk-dec18/
-URL:https://weekendscout.app/e/oklahoma-city/scissortail-sparkle-holiday-walk-dec18/
-END:VEVENT
-BEGIN:VEVENT
-UID:oklahoma-city-edmond-luminance-dec18-fri-0@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART:20261218T230000Z
-DTEND:20261219T040000Z
+UID:oklahoma-city-edmond-luminance-dec25-fri-0@weekendscout.app
+DTSTAMP:20261221T093612Z
+DTSTART:20261225T230000Z
+DTEND:20261226T040000Z
 SUMMARY:Luminance: An Enchanted Stroll
 LOCATION:Mitch Park\, 1501 W Covell Rd\, Edmond\, OK 73003
 DESCRIPTION:Edmond Electric's free walk-through holiday light display in M
  itch Park runs nightly through Jan 1. Free. Details: https://weekendscout.
- app/e/oklahoma-city/edmond-luminance-dec18/
-URL:https://weekendscout.app/e/oklahoma-city/edmond-luminance-dec18/
+ app/e/oklahoma-city/edmond-luminance-dec25/
+URL:https://weekendscout.app/e/oklahoma-city/edmond-luminance-dec25/
 END:VEVENT
 BEGIN:VEVENT
-UID:oklahoma-city-edmond-luminance-dec18-sat-0@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART:20261219T230000Z
-DTEND:20261220T040000Z
+UID:oklahoma-city-edmond-luminance-dec25-sat-0@weekendscout.app
+DTSTAMP:20261221T093612Z
+DTSTART:20261226T230000Z
+DTEND:20261227T040000Z
 SUMMARY:Luminance: An Enchanted Stroll
 LOCATION:Mitch Park\, 1501 W Covell Rd\, Edmond\, OK 73003
 DESCRIPTION:Edmond Electric's free walk-through holiday light display in M
  itch Park runs nightly through Jan 1. Free. Details: https://weekendscout.
- app/e/oklahoma-city/edmond-luminance-dec18/
-URL:https://weekendscout.app/e/oklahoma-city/edmond-luminance-dec18/
+ app/e/oklahoma-city/edmond-luminance-dec25/
+URL:https://weekendscout.app/e/oklahoma-city/edmond-luminance-dec25/
 END:VEVENT
 BEGIN:VEVENT
-UID:oklahoma-city-edmond-luminance-dec18-sun-0@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART:20261220T230000Z
-DTEND:20261221T040000Z
+UID:oklahoma-city-edmond-luminance-dec25-sun-0@weekendscout.app
+DTSTAMP:20261221T093612Z
+DTSTART:20261227T230000Z
+DTEND:20261228T040000Z
 SUMMARY:Luminance: An Enchanted Stroll
 LOCATION:Mitch Park\, 1501 W Covell Rd\, Edmond\, OK 73003
 DESCRIPTION:Edmond Electric's free walk-through holiday light display in M
  itch Park runs nightly through Jan 1. Free. Details: https://weekendscout.
- app/e/oklahoma-city/edmond-luminance-dec18/
-URL:https://weekendscout.app/e/oklahoma-city/edmond-luminance-dec18/
-END:VEVENT
-BEGIN:VEVENT
-UID:oklahoma-city-midtown-holiday-pop-up-shops-dec18-fri-0@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART:20261218T160000Z
-DTEND:20261219T020000Z
-SUMMARY:Holiday Pop-Up Shops
-LOCATION:Holiday Pop-Up Shops (Midtown domes)\, 399 NW 10th St\, Oklahoma 
- City\, OK 73103
-DESCRIPTION:Oklahoma-owned businesses sell gifts and treats inside glowing
-  geodesic domes at NW 10th and Hudson in Midtown. This is the season's fin
- al weekend. Free. Details: https://weekendscout.app/e/oklahoma-city/midtow
- n-holiday-pop-up-shops-dec18/
-URL:https://weekendscout.app/e/oklahoma-city/midtown-holiday-pop-up-shops-dec18/
-END:VEVENT
-BEGIN:VEVENT
-UID:oklahoma-city-midtown-holiday-pop-up-shops-dec18-sat-0@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART:20261219T160000Z
-DTEND:20261220T020000Z
-SUMMARY:Holiday Pop-Up Shops
-LOCATION:Holiday Pop-Up Shops (Midtown domes)\, 399 NW 10th St\, Oklahoma 
- City\, OK 73103
-DESCRIPTION:Oklahoma-owned businesses sell gifts and treats inside glowing
-  geodesic domes at NW 10th and Hudson in Midtown. This is the season's fin
- al weekend. Free. Details: https://weekendscout.app/e/oklahoma-city/midtow
- n-holiday-pop-up-shops-dec18/
-URL:https://weekendscout.app/e/oklahoma-city/midtown-holiday-pop-up-shops-dec18/
-END:VEVENT
-BEGIN:VEVENT
-UID:oklahoma-city-midtown-holiday-pop-up-shops-dec18-sun-0@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART:20261220T160000Z
-DTEND:20261221T000000Z
-SUMMARY:Holiday Pop-Up Shops
-LOCATION:Holiday Pop-Up Shops (Midtown domes)\, 399 NW 10th St\, Oklahoma 
- City\, OK 73103
-DESCRIPTION:Oklahoma-owned businesses sell gifts and treats inside glowing
-  geodesic domes at NW 10th and Hudson in Midtown. This is the season's fin
- al weekend. Free. Details: https://weekendscout.app/e/oklahoma-city/midtow
- n-holiday-pop-up-shops-dec18/
-URL:https://weekendscout.app/e/oklahoma-city/midtown-holiday-pop-up-shops-dec18/
+ app/e/oklahoma-city/edmond-luminance-dec25/
+URL:https://weekendscout.app/e/oklahoma-city/edmond-luminance-dec25/
 END:VEVENT
 END:VCALENDAR

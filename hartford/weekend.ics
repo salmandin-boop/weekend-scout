@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:hartford-winterfest-hartford-2026-12-18-fri-0@weekendscout.app
-DTSTAMP:20261221T093328Z
+DTSTAMP:20261221T093612Z
 DTSTART:20261218T160000Z
 DTEND:20261219T010000Z
 SUMMARY:Winterfest Hartford
@@ -24,7 +24,7 @@ URL:https://weekendscout.app/e/hartford/winterfest-hartford-2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
 UID:hartford-winterfest-hartford-2026-12-18-sat-0@weekendscout.app
-DTSTAMP:20261221T093328Z
+DTSTAMP:20261221T093612Z
 DTSTART:20261219T160000Z
 DTEND:20261220T010000Z
 SUMMARY:Winterfest Hartford
@@ -39,7 +39,7 @@ URL:https://weekendscout.app/e/hartford/winterfest-hartford-2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
 UID:hartford-winterfest-hartford-2026-12-18-sun-0@weekendscout.app
-DTSTAMP:20261221T093328Z
+DTSTAMP:20261221T093612Z
 DTSTART:20261220T160000Z
 DTEND:20261221T010000Z
 SUMMARY:Winterfest Hartford
@@ -54,7 +54,7 @@ URL:https://weekendscout.app/e/hartford/winterfest-hartford-2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
 UID:hartford-connecticut-ballet-nutcracker-bushnell-2026-12-19-sat-0@weekendscout.app
-DTSTAMP:20261221T093328Z
+DTSTAMP:20261221T093612Z
 DTSTART:20261219T190000Z
 DTEND:20261219T210000Z
 SUMMARY:The Nutcracker (Connecticut Ballet)
@@ -68,7 +68,7 @@ URL:https://weekendscout.app/e/hartford/connecticut-ballet-nutcracker-bushnell-2
 END:VEVENT
 BEGIN:VEVENT
 UID:hartford-connecticut-ballet-nutcracker-bushnell-2026-12-19-sat-1@weekendscout.app
-DTSTAMP:20261221T093328Z
+DTSTAMP:20261221T093612Z
 DTSTART:20261219T230000Z
 DTEND:20261220T010000Z
 SUMMARY:The Nutcracker (Connecticut Ballet)
@@ -82,7 +82,7 @@ URL:https://weekendscout.app/e/hartford/connecticut-ballet-nutcracker-bushnell-2
 END:VEVENT
 BEGIN:VEVENT
 UID:hartford-connecticut-ballet-nutcracker-bushnell-2026-12-19-sun-0@weekendscout.app
-DTSTAMP:20261221T093328Z
+DTSTAMP:20261221T093612Z
 DTSTART:20261220T180000Z
 DTEND:20261220T200000Z
 SUMMARY:The Nutcracker (Connecticut Ballet)
@@ -96,7 +96,7 @@ URL:https://weekendscout.app/e/hartford/connecticut-ballet-nutcracker-bushnell-2
 END:VEVENT
 BEGIN:VEVENT
 UID:hartford-connecticut-ballet-nutcracker-bushnell-2026-12-19-sun-1@weekendscout.app
-DTSTAMP:20261221T093328Z
+DTSTAMP:20261221T093612Z
 DTSTART:20261220T220000Z
 DTEND:20261221T000000Z
 SUMMARY:The Nutcracker (Connecticut Ballet)
@@ -110,7 +110,7 @@ URL:https://weekendscout.app/e/hartford/connecticut-ballet-nutcracker-bushnell-2
 END:VEVENT
 BEGIN:VEVENT
 UID:hartford-a-christmas-carol-hartford-stage-2026-12-18-fri-0@weekendscout.app
-DTSTAMP:20261221T093328Z
+DTSTAMP:20261221T093612Z
 DTSTART:20261219T003000Z
 DTEND:20261219T023000Z
 SUMMARY:A Christmas Carol: A Ghost Story of Christmas
@@ -122,7 +122,7 @@ URL:https://weekendscout.app/e/hartford/a-christmas-carol-hartford-stage-2026-12
 END:VEVENT
 BEGIN:VEVENT
 UID:hartford-a-christmas-carol-hartford-stage-2026-12-18-sat-0@weekendscout.app
-DTSTAMP:20261221T093328Z
+DTSTAMP:20261221T093612Z
 DTSTART:20261219T190000Z
 DTEND:20261219T210000Z
 SUMMARY:A Christmas Carol: A Ghost Story of Christmas
@@ -134,7 +134,7 @@ URL:https://weekendscout.app/e/hartford/a-christmas-carol-hartford-stage-2026-12
 END:VEVENT
 BEGIN:VEVENT
 UID:hartford-a-christmas-carol-hartford-stage-2026-12-18-sat-1@weekendscout.app
-DTSTAMP:20261221T093328Z
+DTSTAMP:20261221T093612Z
 DTSTART:20261220T003000Z
 DTEND:20261220T023000Z
 SUMMARY:A Christmas Carol: A Ghost Story of Christmas
@@ -146,7 +146,7 @@ URL:https://weekendscout.app/e/hartford/a-christmas-carol-hartford-stage-2026-12
 END:VEVENT
 BEGIN:VEVENT
 UID:hartford-a-christmas-carol-hartford-stage-2026-12-18-sun-0@weekendscout.app
-DTSTAMP:20261221T093328Z
+DTSTAMP:20261221T093612Z
 DTSTART:20261220T190000Z
 DTEND:20261220T210000Z
 SUMMARY:A Christmas Carol: A Ghost Story of Christmas
@@ -158,7 +158,7 @@ URL:https://weekendscout.app/e/hartford/a-christmas-carol-hartford-stage-2026-12
 END:VEVENT
 BEGIN:VEVENT
 UID:hartford-christmas-on-the-rocks-theaterworks-2026-12-18-fri-0@weekendscout.app
-DTSTAMP:20261221T093328Z
+DTSTAMP:20261221T093612Z
 DTSTART:20261219T010000Z
 DTEND:20261219T030000Z
 SUMMARY:Christmas on the Rocks
@@ -171,7 +171,7 @@ URL:https://weekendscout.app/e/hartford/christmas-on-the-rocks-theaterworks-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:hartford-christmas-on-the-rocks-theaterworks-2026-12-18-sat-0@weekendscout.app
-DTSTAMP:20261221T093328Z
+DTSTAMP:20261221T093612Z
 DTSTART:20261219T210000Z
 DTEND:20261219T230000Z
 SUMMARY:Christmas on the Rocks
@@ -184,7 +184,7 @@ URL:https://weekendscout.app/e/hartford/christmas-on-the-rocks-theaterworks-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:hartford-christmas-on-the-rocks-theaterworks-2026-12-18-sat-1@weekendscout.app
-DTSTAMP:20261221T093328Z
+DTSTAMP:20261221T093612Z
 DTSTART:20261220T010000Z
 DTEND:20261220T030000Z
 SUMMARY:Christmas on the Rocks
@@ -197,7 +197,7 @@ URL:https://weekendscout.app/e/hartford/christmas-on-the-rocks-theaterworks-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:hartford-christmas-on-the-rocks-theaterworks-2026-12-18-sun-0@weekendscout.app
-DTSTAMP:20261221T093328Z
+DTSTAMP:20261221T093612Z
 DTSTART:20261220T193000Z
 DTEND:20261220T213000Z
 SUMMARY:Christmas on the Rocks
@@ -210,7 +210,7 @@ URL:https://weekendscout.app/e/hartford/christmas-on-the-rocks-theaterworks-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:hartford-christmas-on-the-rocks-theaterworks-2026-12-18-sun-1@weekendscout.app
-DTSTAMP:20261221T093328Z
+DTSTAMP:20261221T093612Z
 DTSTART:20261220T233000Z
 DTEND:20261221T013000Z
 SUMMARY:Christmas on the Rocks
@@ -223,7 +223,7 @@ URL:https://weekendscout.app/e/hartford/christmas-on-the-rocks-theaterworks-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:hartford-wwe-smackdown-hartford-2026-12-18-fri-0@weekendscout.app
-DTSTAMP:20261221T093328Z
+DTSTAMP:20261221T093612Z
 DTSTART:20261219T003000Z
 DTEND:20261219T023000Z
 SUMMARY:WWE Friday Night SmackDown
@@ -235,7 +235,7 @@ URL:https://weekendscout.app/e/hartford/wwe-smackdown-hartford-2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
 UID:hartford-a-boogie-wit-da-hoodie-hartford-2026-12-19-sat-0@weekendscout.app
-DTSTAMP:20261221T093328Z
+DTSTAMP:20261221T093612Z
 DTSTART:20261220T010000Z
 DTEND:20261220T030000Z
 SUMMARY:A Boogie Wit da Hoodie: 10 Years of Artist
@@ -247,7 +247,7 @@ URL:https://weekendscout.app/e/hartford/a-boogie-wit-da-hoodie-hartford-2026-12-
 END:VEVENT
 BEGIN:VEVENT
 UID:hartford-hartford-wolf-pack-providence-bruins-2026-12-20-sun-0@weekendscout.app
-DTSTAMP:20261221T093328Z
+DTSTAMP:20261221T093612Z
 DTSTART:20261220T200000Z
 DTEND:20261220T220000Z
 SUMMARY:Hartford Wolf Pack vs. Providence Bruins (Teddy Bear Toss)
@@ -260,7 +260,7 @@ URL:https://weekendscout.app/e/hartford/hartford-wolf-pack-providence-bruins-202
 END:VEVENT
 BEGIN:VEVENT
 UID:hartford-natalie-cuomo-funny-bone-2026-12-18-fri-0@weekendscout.app
-DTSTAMP:20261221T093328Z
+DTSTAMP:20261221T093612Z
 DTSTART:20261219T000000Z
 DTEND:20261219T020000Z
 SUMMARY:Natalie Cuomo
@@ -273,7 +273,7 @@ URL:https://weekendscout.app/e/hartford/natalie-cuomo-funny-bone-2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
 UID:hartford-natalie-cuomo-funny-bone-2026-12-18-sat-0@weekendscout.app
-DTSTAMP:20261221T093328Z
+DTSTAMP:20261221T093612Z
 DTSTART:20261219T233000Z
 DTEND:20261220T013000Z
 SUMMARY:Natalie Cuomo
@@ -286,7 +286,7 @@ URL:https://weekendscout.app/e/hartford/natalie-cuomo-funny-bone-2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
 UID:hartford-natalie-cuomo-funny-bone-2026-12-18-sat-1@weekendscout.app
-DTSTAMP:20261221T093328Z
+DTSTAMP:20261221T093612Z
 DTSTART:20261220T020000Z
 DTEND:20261220T040000Z
 SUMMARY:Natalie Cuomo
@@ -299,7 +299,7 @@ URL:https://weekendscout.app/e/hartford/natalie-cuomo-funny-bone-2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
 UID:hartford-john-denver-christmas-infinity-2026-12-19-sat-0@weekendscout.app
-DTSTAMP:20261221T093328Z
+DTSTAMP:20261221T093612Z
 DTSTART:20261220T010000Z
 DTEND:20261220T030000Z
 SUMMARY:John Denver Christmas feat. Chris Collins & Boulder Canyon

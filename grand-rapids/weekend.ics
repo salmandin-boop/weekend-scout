@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:grand-rapids-grand-rapids-christkindl-markt-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261221T093329Z
+DTSTAMP:20261221T093612Z
 DTSTART:20261218T160000Z
 DTEND:20261219T020000Z
 SUMMARY:Grand Rapids Christkindl Markt
@@ -24,7 +24,7 @@ URL:https://weekendscout.app/e/grand-rapids/grand-rapids-christkindl-markt-2026-
 END:VEVENT
 BEGIN:VEVENT
 UID:grand-rapids-grand-rapids-christkindl-markt-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261221T093329Z
+DTSTAMP:20261221T093612Z
 DTSTART:20261219T150000Z
 DTEND:20261220T020000Z
 SUMMARY:Grand Rapids Christkindl Markt
@@ -39,7 +39,7 @@ URL:https://weekendscout.app/e/grand-rapids/grand-rapids-christkindl-markt-2026-
 END:VEVENT
 BEGIN:VEVENT
 UID:grand-rapids-grand-rapids-christkindl-markt-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261221T093329Z
+DTSTAMP:20261221T093612Z
 DTSTART:20261220T150000Z
 DTEND:20261221T010000Z
 SUMMARY:Grand Rapids Christkindl Markt
@@ -54,7 +54,7 @@ URL:https://weekendscout.app/e/grand-rapids/grand-rapids-christkindl-markt-2026-
 END:VEVENT
 BEGIN:VEVENT
 UID:grand-rapids-grand-rapids-ballet-nutcracker-2026-12-18-fri-0@weekendscout.app
-DTSTAMP:20261221T093329Z
+DTSTAMP:20261221T093612Z
 DTSTART:20261219T003000Z
 DTEND:20261219T023000Z
 SUMMARY:Grand Rapids Ballet: The Nutcracker
@@ -68,7 +68,7 @@ URL:https://weekendscout.app/e/grand-rapids/grand-rapids-ballet-nutcracker-2026-
 END:VEVENT
 BEGIN:VEVENT
 UID:grand-rapids-grand-rapids-ballet-nutcracker-2026-12-18-sat-0@weekendscout.app
-DTSTAMP:20261221T093329Z
+DTSTAMP:20261221T093612Z
 DTSTART:20261219T190000Z
 DTEND:20261219T210000Z
 SUMMARY:Grand Rapids Ballet: The Nutcracker
@@ -82,7 +82,7 @@ URL:https://weekendscout.app/e/grand-rapids/grand-rapids-ballet-nutcracker-2026-
 END:VEVENT
 BEGIN:VEVENT
 UID:grand-rapids-grand-rapids-ballet-nutcracker-2026-12-18-sat-1@weekendscout.app
-DTSTAMP:20261221T093329Z
+DTSTAMP:20261221T093612Z
 DTSTART:20261220T003000Z
 DTEND:20261220T023000Z
 SUMMARY:Grand Rapids Ballet: The Nutcracker
@@ -96,7 +96,7 @@ URL:https://weekendscout.app/e/grand-rapids/grand-rapids-ballet-nutcracker-2026-
 END:VEVENT
 BEGIN:VEVENT
 UID:grand-rapids-grand-rapids-ballet-nutcracker-2026-12-18-sun-0@weekendscout.app
-DTSTAMP:20261221T093329Z
+DTSTAMP:20261221T093612Z
 DTSTART:20261220T190000Z
 DTEND:20261220T210000Z
 SUMMARY:Grand Rapids Ballet: The Nutcracker
@@ -110,7 +110,7 @@ URL:https://weekendscout.app/e/grand-rapids/grand-rapids-ballet-nutcracker-2026-
 END:VEVENT
 BEGIN:VEVENT
 UID:grand-rapids-annie-grct-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261221T093329Z
+DTSTAMP:20261221T093612Z
 DTSTART:20261219T003000Z
 DTEND:20261219T023000Z
 SUMMARY:Annie
@@ -124,7 +124,7 @@ URL:https://weekendscout.app/e/grand-rapids/annie-grct-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:grand-rapids-annie-grct-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261221T093329Z
+DTSTAMP:20261221T093612Z
 DTSTART:20261219T190000Z
 DTEND:20261219T210000Z
 SUMMARY:Annie
@@ -138,7 +138,7 @@ URL:https://weekendscout.app/e/grand-rapids/annie-grct-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:grand-rapids-annie-grct-2026-12-sat-1@weekendscout.app
-DTSTAMP:20261221T093329Z
+DTSTAMP:20261221T093612Z
 DTSTART:20261220T003000Z
 DTEND:20261220T023000Z
 SUMMARY:Annie
@@ -152,7 +152,7 @@ URL:https://weekendscout.app/e/grand-rapids/annie-grct-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:grand-rapids-annie-grct-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261221T093329Z
+DTSTAMP:20261221T093612Z
 DTSTART:20261220T190000Z
 DTEND:20261220T210000Z
 SUMMARY:Annie
@@ -166,7 +166,7 @@ URL:https://weekendscout.app/e/grand-rapids/annie-grct-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:grand-rapids-griffins-admirals-2026-12-18-fri-0@weekendscout.app
-DTSTAMP:20261221T093329Z
+DTSTAMP:20261221T093612Z
 DTSTART:20261219T000000Z
 DTEND:20261219T020000Z
 SUMMARY:Grand Rapids Griffins vs. Milwaukee Admirals
@@ -180,7 +180,7 @@ URL:https://weekendscout.app/e/grand-rapids/griffins-admirals-2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
 UID:grand-rapids-griffins-admirals-2026-12-18-sat-0@weekendscout.app
-DTSTAMP:20261221T093329Z
+DTSTAMP:20261221T093612Z
 DTSTART:20261220T000000Z
 DTEND:20261220T020000Z
 SUMMARY:Grand Rapids Griffins vs. Milwaukee Admirals
@@ -194,7 +194,7 @@ URL:https://weekendscout.app/e/grand-rapids/griffins-admirals-2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
 UID:grand-rapids-rene-vaca-glc-live-2026-12-19-sat-0@weekendscout.app
-DTSTAMP:20261221T093329Z
+DTSTAMP:20261221T093612Z
 DTSTART:20261220T000000Z
 DTEND:20261220T020000Z
 SUMMARY:Rene Vaca & That Mexican OT
@@ -207,7 +207,7 @@ URL:https://weekendscout.app/e/grand-rapids/rene-vaca-glc-live-2026-12-19/
 END:VEVENT
 BEGIN:VEVENT
 UID:grand-rapids-meijer-gardens-christmas-holiday-traditions-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261221T093329Z
+DTSTAMP:20261221T093612Z
 DTSTART:20261218T140000Z
 DTEND:20261218T220000Z
 SUMMARY:Christmas & Holiday Traditions
@@ -223,7 +223,7 @@ URL:https://weekendscout.app/e/grand-rapids/meijer-gardens-christmas-holiday-tra
 END:VEVENT
 BEGIN:VEVENT
 UID:grand-rapids-meijer-gardens-christmas-holiday-traditions-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261221T093329Z
+DTSTAMP:20261221T093612Z
 DTSTART:20261219T140000Z
 DTEND:20261219T220000Z
 SUMMARY:Christmas & Holiday Traditions
@@ -239,7 +239,7 @@ URL:https://weekendscout.app/e/grand-rapids/meijer-gardens-christmas-holiday-tra
 END:VEVENT
 BEGIN:VEVENT
 UID:grand-rapids-meijer-gardens-christmas-holiday-traditions-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261221T093329Z
+DTSTAMP:20261221T093612Z
 DTSTART:20261220T160000Z
 DTEND:20261220T220000Z
 SUMMARY:Christmas & Holiday Traditions
@@ -255,7 +255,7 @@ URL:https://weekendscout.app/e/grand-rapids/meijer-gardens-christmas-holiday-tra
 END:VEVENT
 BEGIN:VEVENT
 UID:grand-rapids-rosa-parks-circle-ice-rink-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261221T093329Z
+DTSTAMP:20261221T093612Z
 DTSTART:20261218T150000Z
 DTEND:20261219T023000Z
 SUMMARY:Rosa Parks Circle Ice Rink
@@ -269,7 +269,7 @@ URL:https://weekendscout.app/e/grand-rapids/rosa-parks-circle-ice-rink-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:grand-rapids-rosa-parks-circle-ice-rink-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261221T093329Z
+DTSTAMP:20261221T093612Z
 DTSTART:20261219T150000Z
 DTEND:20261220T023000Z
 SUMMARY:Rosa Parks Circle Ice Rink
@@ -283,7 +283,7 @@ URL:https://weekendscout.app/e/grand-rapids/rosa-parks-circle-ice-rink-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:grand-rapids-rosa-parks-circle-ice-rink-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261221T093329Z
+DTSTAMP:20261221T093612Z
 DTSTART:20261220T170000Z
 DTEND:20261221T003000Z
 SUMMARY:Rosa Parks Circle Ice Rink
@@ -297,7 +297,7 @@ URL:https://weekendscout.app/e/grand-rapids/rosa-parks-circle-ice-rink-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:grand-rapids-grand-rapids-art-museum-2026-12-18-fri-0@weekendscout.app
-DTSTAMP:20261221T093329Z
+DTSTAMP:20261221T093612Z
 DTSTART:20261218T170000Z
 DTEND:20261218T220000Z
 SUMMARY:Grand Rapids Art Museum
@@ -312,7 +312,7 @@ URL:https://weekendscout.app/e/grand-rapids/grand-rapids-art-museum-2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
 UID:grand-rapids-grand-rapids-art-museum-2026-12-18-sat-0@weekendscout.app
-DTSTAMP:20261221T093329Z
+DTSTAMP:20261221T093612Z
 DTSTART:20261219T150000Z
 DTEND:20261219T210000Z
 SUMMARY:Grand Rapids Art Museum
@@ -327,7 +327,7 @@ URL:https://weekendscout.app/e/grand-rapids/grand-rapids-art-museum-2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
 UID:grand-rapids-grand-rapids-art-museum-2026-12-18-sun-0@weekendscout.app
-DTSTAMP:20261221T093329Z
+DTSTAMP:20261221T093612Z
 DTSTART:20261220T150000Z
 DTEND:20261220T210000Z
 SUMMARY:Grand Rapids Art Museum

@@ -8,150 +8,76 @@ X-WR-CALDESC:Hand-checked weekend picks in Jacksonville, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:jacksonville-jax-symphony-messiah-dec19-sat-0@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART:20261220T003000Z
-DTEND:20261220T023000Z
-SUMMARY:Handel's Messiah (Jacksonville Symphony)
-LOCATION:Jacoby Symphony Hall\, 300 Water St\, Jacksonville\, FL 32202
-DESCRIPTION:The Jacksonville Symphony and chorus perform Handel's Messiah 
- at Jacoby Symphony Hall in the Times-Union Center. Saturday evening and Su
- nday afternoon performances. Tickets. Details: https://weekendscout.app/e/
- jacksonville/jax-symphony-messiah-dec19/
-URL:https://weekendscout.app/e/jacksonville/jax-symphony-messiah-dec19/
+UID:jacksonville-jim-gaffigan-vystar-dec27-sun-0@weekendscout.app
+DTSTAMP:20261221T093612Z
+DTSTART:20261228T000000Z
+DTEND:20261228T020000Z
+SUMMARY:Jim Gaffigan: Everything is Wonderful!
+LOCATION:VyStar Veterans Memorial Arena\, 300 A Philip Randolph Blvd\, Jac
+ ksonville\, FL 32202
+DESCRIPTION:Stand-up star Jim Gaffigan brings his Everything is Wonderful!
+  tour to the downtown arena on Sunday night. Tickets. Details: https://wee
+ kendscout.app/e/jacksonville/jim-gaffigan-vystar-dec27/
+URL:https://weekendscout.app/e/jacksonville/jim-gaffigan-vystar-dec27/
 END:VEVENT
 BEGIN:VEVENT
-UID:jacksonville-jax-symphony-messiah-dec19-sun-0@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART:20261220T200000Z
-DTEND:20261220T220000Z
-SUMMARY:Handel's Messiah (Jacksonville Symphony)
-LOCATION:Jacoby Symphony Hall\, 300 Water St\, Jacksonville\, FL 32202
-DESCRIPTION:The Jacksonville Symphony and chorus perform Handel's Messiah 
- at Jacoby Symphony Hall in the Times-Union Center. Saturday evening and Su
- nday afternoon performances. Tickets. Details: https://weekendscout.app/e/
- jacksonville/jax-symphony-messiah-dec19/
-URL:https://weekendscout.app/e/jacksonville/jax-symphony-messiah-dec19/
+UID:jacksonville-wild-n-out-live-vystar-dec26-sat-0@weekendscout.app
+DTSTAMP:20261221T093612Z
+DTSTART:20261227T010000Z
+DTEND:20261227T030000Z
+SUMMARY:Nick Cannon Presents: Wild 'N Out Live – The Next Generation
+LOCATION:VyStar Veterans Memorial Arena\, 300 A Philip Randolph Blvd\, Jac
+ ksonville\, FL 32202
+DESCRIPTION:The live version of Nick Cannon's comedy and music battle show
+  plays the arena on Saturday night. Tickets. Details: https://weekendscout
+ .app/e/jacksonville/wild-n-out-live-vystar-dec26/
+URL:https://weekendscout.app/e/jacksonville/wild-n-out-live-vystar-dec26/
 END:VEVENT
 BEGIN:VEVENT
-UID:jacksonville-first-coast-nutcracker-dec18-fri-0@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART:20261219T010000Z
-DTEND:20261219T030000Z
-SUMMARY:First Coast Nutcracker
-LOCATION:Moran Theater\, Jacksonville Center for the Performing Arts\, 300
-  Water St\, Jacksonville\, FL 32202
-DESCRIPTION:The Jacksonville Symphony plays Tchaikovsky's score live for t
- he Nutcracker ballet in the Moran Theater\, with performances Friday throu
- gh Sunday. Check the Symphony site for Saturday and Sunday curtain times. 
- Tickets. Details: https://weekendscout.app/e/jacksonville/first-coast-nutc
- racker-dec18/
-URL:https://weekendscout.app/e/jacksonville/first-coast-nutcracker-dec18/
+UID:jacksonville-dc-young-fly-comedy-zone-dec27-sun-0@weekendscout.app
+DTSTAMP:20261221T093612Z
+DTSTART:20261228T000000Z
+DTEND:20261228T020000Z
+SUMMARY:DC Young Fly
+LOCATION:The Comedy Zone\, 3130 Hartley Rd\, Jacksonville\, FL 32257
+DESCRIPTION:Comedian DC Young Fly plays two shows Sunday at The Comedy Zon
+ e in Mandarin\, with more on Monday. Bring a photo ID that matches your ti
+ cket. Tickets. Details: https://weekendscout.app/e/jacksonville/dc-young-f
+ ly-comedy-zone-dec27/
+URL:https://weekendscout.app/e/jacksonville/dc-young-fly-comedy-zone-dec27/
 END:VEVENT
 BEGIN:VEVENT
-UID:jacksonville-first-coast-nutcracker-dec18-sat-0@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-TRANSP:TRANSPARENT
-SUMMARY:First Coast Nutcracker
-LOCATION:Moran Theater\, Jacksonville Center for the Performing Arts\, 300
-  Water St\, Jacksonville\, FL 32202
-DESCRIPTION:The Jacksonville Symphony plays Tchaikovsky's score live for t
- he Nutcracker ballet in the Moran Theater\, with performances Friday throu
- gh Sunday. Check the Symphony site for Saturday and Sunday curtain times. 
- Tickets. Details: https://weekendscout.app/e/jacksonville/first-coast-nutc
- racker-dec18/
-URL:https://weekendscout.app/e/jacksonville/first-coast-nutcracker-dec18/
+UID:jacksonville-dc-young-fly-comedy-zone-dec27-sun-1@weekendscout.app
+DTSTAMP:20261221T093612Z
+DTSTART:20261228T024500Z
+DTEND:20261228T044500Z
+SUMMARY:DC Young Fly
+LOCATION:The Comedy Zone\, 3130 Hartley Rd\, Jacksonville\, FL 32257
+DESCRIPTION:Comedian DC Young Fly plays two shows Sunday at The Comedy Zon
+ e in Mandarin\, with more on Monday. Bring a photo ID that matches your ti
+ cket. Tickets. Details: https://weekendscout.app/e/jacksonville/dc-young-f
+ ly-comedy-zone-dec27/
+URL:https://weekendscout.app/e/jacksonville/dc-young-fly-comedy-zone-dec27/
 END:VEVENT
 BEGIN:VEVENT
-UID:jacksonville-first-coast-nutcracker-dec18-sun-0@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-TRANSP:TRANSPARENT
-SUMMARY:First Coast Nutcracker
-LOCATION:Moran Theater\, Jacksonville Center for the Performing Arts\, 300
-  Water St\, Jacksonville\, FL 32202
-DESCRIPTION:The Jacksonville Symphony plays Tchaikovsky's score live for t
- he Nutcracker ballet in the Moran Theater\, with performances Friday throu
- gh Sunday. Check the Symphony site for Saturday and Sunday curtain times. 
- Tickets. Details: https://weekendscout.app/e/jacksonville/first-coast-nutc
- racker-dec18/
-URL:https://weekendscout.app/e/jacksonville/first-coast-nutcracker-dec18/
-END:VEVENT
-BEGIN:VEVENT
-UID:jacksonville-matt-mathews-florida-theatre-dec19-sat-0@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART:20261219T213000Z
-DTEND:20261219T233000Z
-SUMMARY:Matt Mathews: Not What I Ordered World Tour
-LOCATION:Florida Theatre\, 128 E Forsyth St\, Jacksonville\, FL 32202
-DESCRIPTION:Comedian Matt Mathews brings his Not What I Ordered tour to th
- e Florida Theatre for two Saturday shows. Tickets. Details: https://weeken
- dscout.app/e/jacksonville/matt-mathews-florida-theatre-dec19/
-URL:https://weekendscout.app/e/jacksonville/matt-mathews-florida-theatre-dec19/
-END:VEVENT
-BEGIN:VEVENT
-UID:jacksonville-matt-mathews-florida-theatre-dec19-sat-1@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART:20261220T010000Z
-DTEND:20261220T030000Z
-SUMMARY:Matt Mathews: Not What I Ordered World Tour
-LOCATION:Florida Theatre\, 128 E Forsyth St\, Jacksonville\, FL 32202
-DESCRIPTION:Comedian Matt Mathews brings his Not What I Ordered tour to th
- e Florida Theatre for two Saturday shows. Tickets. Details: https://weeken
- dscout.app/e/jacksonville/matt-mathews-florida-theatre-dec19/
-URL:https://weekendscout.app/e/jacksonville/matt-mathews-florida-theatre-dec19/
-END:VEVENT
-BEGIN:VEVENT
-UID:jacksonville-christmas-carol-florida-theatre-dec20-sun-0@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART:20261221T000000Z
-DTEND:20261221T020000Z
-SUMMARY:Charles Dickens' A Christmas Carol
-LOCATION:Florida Theatre\, 128 E Forsyth St\, Jacksonville\, FL 32202
-DESCRIPTION:A stage version of Dickens' holiday classic at the Florida The
- atre\, billed as a holiday show for all ages. Doors open at 6 p.m. Tickets
- . Details: https://weekendscout.app/e/jacksonville/christmas-carol-florida
- -theatre-dec20/
-URL:https://weekendscout.app/e/jacksonville/christmas-carol-florida-theatre-dec20/
-END:VEVENT
-BEGIN:VEVENT
-UID:jacksonville-zoolights-jacksonville-zoo-dec18-fri-0@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART:20261218T230000Z
-DTEND:20261219T030000Z
+UID:jacksonville-zoolights-jacksonville-zoo-dec26-sat-0@weekendscout.app
+DTSTAMP:20261221T093612Z
+DTSTART:20261226T230000Z
+DTEND:20261227T030000Z
 SUMMARY:ZOOLights
 LOCATION:Jacksonville Zoo and Botanical Gardens\, 370 Zoo Pkwy\, Jacksonvi
  lle\, FL 32218
-DESCRIPTION:ZOOLights returns to the zoo with light tunnels\, illuminated 
- animal displays\, holiday treats and visits with Santa. Tickets are for ti
- med entry from 6 to 7:30 p.m. or 7:30 to 9 p.m. $30\; members $20. Details
- : https://weekendscout.app/e/jacksonville/zoolights-jacksonville-zoo-dec18
- /
-URL:https://weekendscout.app/e/jacksonville/zoolights-jacksonville-zoo-dec18/
-END:VEVENT
-BEGIN:VEVENT
-UID:jacksonville-zoolights-jacksonville-zoo-dec18-sat-0@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART:20261219T230000Z
-DTEND:20261220T030000Z
-SUMMARY:ZOOLights
-LOCATION:Jacksonville Zoo and Botanical Gardens\, 370 Zoo Pkwy\, Jacksonvi
- lle\, FL 32218
-DESCRIPTION:ZOOLights returns to the zoo with light tunnels\, illuminated 
- animal displays\, holiday treats and visits with Santa. Tickets are for ti
- med entry from 6 to 7:30 p.m. or 7:30 to 9 p.m. $30\; members $20. Details
- : https://weekendscout.app/e/jacksonville/zoolights-jacksonville-zoo-dec18
- /
-URL:https://weekendscout.app/e/jacksonville/zoolights-jacksonville-zoo-dec18/
+DESCRIPTION:Light tunnels and illuminated animal displays fill the zoo on 
+ Saturday night. Tickets are for timed entry from 6 to 7:30 p.m. or 7:30 to
+  9 p.m.\; the season ends Jan. 3. $30\; members $20. Details: https://week
+ endscout.app/e/jacksonville/zoolights-jacksonville-zoo-dec26/
+URL:https://weekendscout.app/e/jacksonville/zoolights-jacksonville-zoo-dec26/
 END:VEVENT
 BEGIN:VEVENT
 UID:jacksonville-deck-the-chairs-jax-beach-fri-0@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART:20261218T220000Z
-DTEND:20261219T000000Z
+DTSTAMP:20261221T093612Z
+DTSTART:20261225T220000Z
+DTEND:20261226T000000Z
 SUMMARY:Deck the Chairs
 LOCATION:Seawalk Pavilion\, 75 1st St N\, Jacksonville Beach\, FL 32250
 DESCRIPTION:Decorated lifeguard stands and holiday displays on the Jackson
@@ -162,9 +88,9 @@ URL:https://weekendscout.app/e/jacksonville/deck-the-chairs-jax-beach/
 END:VEVENT
 BEGIN:VEVENT
 UID:jacksonville-deck-the-chairs-jax-beach-sat-0@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART:20261219T220000Z
-DTEND:20261220T000000Z
+DTSTAMP:20261221T093612Z
+DTSTART:20261226T220000Z
+DTEND:20261227T000000Z
 SUMMARY:Deck the Chairs
 LOCATION:Seawalk Pavilion\, 75 1st St N\, Jacksonville Beach\, FL 32250
 DESCRIPTION:Decorated lifeguard stands and holiday displays on the Jackson
@@ -175,9 +101,9 @@ URL:https://weekendscout.app/e/jacksonville/deck-the-chairs-jax-beach/
 END:VEVENT
 BEGIN:VEVENT
 UID:jacksonville-deck-the-chairs-jax-beach-sun-0@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART:20261220T220000Z
-DTEND:20261221T000000Z
+DTSTAMP:20261221T093612Z
+DTSTART:20261227T220000Z
+DTEND:20261228T000000Z
 SUMMARY:Deck the Chairs
 LOCATION:Seawalk Pavilion\, 75 1st St N\, Jacksonville Beach\, FL 32250
 DESCRIPTION:Decorated lifeguard stands and holiday displays on the Jackson
@@ -187,76 +113,29 @@ DESCRIPTION:Decorated lifeguard stands and holiday displays on the Jackson
 URL:https://weekendscout.app/e/jacksonville/deck-the-chairs-jax-beach/
 END:VEVENT
 BEGIN:VEVENT
-UID:jacksonville-jax-beach-christmas-market-dec20-sun-0@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART:20261220T150000Z
-DTEND:20261220T220000Z
+UID:jacksonville-jax-beach-christmas-market-dec27-sun-0@weekendscout.app
+DTSTAMP:20261221T093612Z
+DTSTART:20261227T150000Z
+DTEND:20261227T220000Z
 SUMMARY:Jacksonville Beach Christmas Market
 LOCATION:Jacksonville Beach oceanfront\, 11 1st St N\, Jacksonville Beach\
  , FL 32250
-DESCRIPTION:A free Sunday holiday market by the Deck the Chairs displays\,
-  with local vendors and gifts. It runs Sundays through Dec. 27. Free. Deta
- ils: https://weekendscout.app/e/jacksonville/jax-beach-christmas-market-de
- c20/
-URL:https://weekendscout.app/e/jacksonville/jax-beach-christmas-market-dec20/
+DESCRIPTION:The last Sunday of the free holiday market by the Deck the Cha
+ irs displays\, with local vendors and gifts. Free. Details: https://weeken
+ dscout.app/e/jacksonville/jax-beach-christmas-market-dec27/
+URL:https://weekendscout.app/e/jacksonville/jax-beach-christmas-market-dec27/
 END:VEVENT
 BEGIN:VEVENT
-UID:jacksonville-riverside-avondale-luminaria-dec20-sun-0@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART:20261220T220000Z
-DTEND:20261221T010000Z
-SUMMARY:Riverside Avondale Luminaria
-LOCATION:Riverside Avondale historic district\, Riverside Avondale\, Jacks
- onville\, FL 32204
-DESCRIPTION:Neighbors line the sidewalks of historic Riverside and Avondal
- e with candlelit luminaries for the 42nd annual Luminaria\, Sunday from 5 
- to 8 p.m. Check details. Details: https://weekendscout.app/e/jacksonville/
- riverside-avondale-luminaria-dec20/
-URL:https://weekendscout.app/e/jacksonville/riverside-avondale-luminaria-dec20/
-END:VEVENT
-BEGIN:VEVENT
-UID:jacksonville-alhambra-christmas-carole-fri-0@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-TRANSP:TRANSPARENT
-SUMMARY:Christmas Carole
-LOCATION:Alhambra Theatre & Dining\, 12000 Beach Blvd\, Jacksonville\, FL 
- 32246
-DESCRIPTION:The Alhambra's holiday dinner-theater show\, with a meal serve
- d before the performance. It runs through Dec. 24\; check the box office f
- or this weekend's times. Tickets. Details: https://weekendscout.app/e/jack
- sonville/alhambra-christmas-carole/
-URL:https://weekendscout.app/e/jacksonville/alhambra-christmas-carole/
-END:VEVENT
-BEGIN:VEVENT
-UID:jacksonville-alhambra-christmas-carole-sat-0@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-TRANSP:TRANSPARENT
-SUMMARY:Christmas Carole
-LOCATION:Alhambra Theatre & Dining\, 12000 Beach Blvd\, Jacksonville\, FL 
- 32246
-DESCRIPTION:The Alhambra's holiday dinner-theater show\, with a meal serve
- d before the performance. It runs through Dec. 24\; check the box office f
- or this weekend's times. Tickets. Details: https://weekendscout.app/e/jack
- sonville/alhambra-christmas-carole/
-URL:https://weekendscout.app/e/jacksonville/alhambra-christmas-carole/
-END:VEVENT
-BEGIN:VEVENT
-UID:jacksonville-alhambra-christmas-carole-sun-0@weekendscout.app
-DTSTAMP:20261221T093328Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-TRANSP:TRANSPARENT
-SUMMARY:Christmas Carole
-LOCATION:Alhambra Theatre & Dining\, 12000 Beach Blvd\, Jacksonville\, FL 
- 32246
-DESCRIPTION:The Alhambra's holiday dinner-theater show\, with a meal serve
- d before the performance. It runs through Dec. 24\; check the box office f
- or this weekend's times. Tickets. Details: https://weekendscout.app/e/jack
- sonville/alhambra-christmas-carole/
-URL:https://weekendscout.app/e/jacksonville/alhambra-christmas-carole/
+UID:jacksonville-ram-holiday-market-dec27-sun-0@weekendscout.app
+DTSTAMP:20261221T093612Z
+DTSTART:20261227T160000Z
+DTEND:20261227T210000Z
+SUMMARY:The Holiday Market at RAM
+LOCATION:Riverside Arts Market\, 715 Riverside Ave\, Jacksonville\, FL 322
+ 04
+DESCRIPTION:Riverside Arts Market's holiday market wraps up its season on 
+ Sunday with local makers under the bridge. Admission is free. Free. Detail
+ s: https://weekendscout.app/e/jacksonville/ram-holiday-market-dec27/
+URL:https://weekendscout.app/e/jacksonville/ram-holiday-market-dec27/
 END:VEVENT
 END:VCALENDAR
