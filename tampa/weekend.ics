@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:tampa-gaffigan-tampa-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T102305Z
+DTSTAMP:20261221T103715Z
 DTSTART:20261227T000000Z
 DTEND:20261227T020000Z
 SUMMARY:Jim Gaffigan: Everything Is Wonderful! Tour
@@ -22,7 +22,7 @@ URL:https://weekendscout.app/e/tampa/gaffigan-tampa-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:tampa-mark-viera-funny-bone-tampa-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T102305Z
+DTSTAMP:20261221T103715Z
 DTSTART:20261226T233000Z
 DTEND:20261227T013000Z
 SUMMARY:Mark Viera: The Boricuas of Comedy Tour
@@ -34,7 +34,7 @@ URL:https://weekendscout.app/e/tampa/mark-viera-funny-bone-tampa-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:tampa-mark-viera-funny-bone-tampa-2026-sat-1@weekendscout.app
-DTSTAMP:20261221T102305Z
+DTSTAMP:20261221T103715Z
 DTSTART:20261227T024500Z
 DTEND:20261227T044500Z
 SUMMARY:Mark Viera: The Boricuas of Comedy Tour
@@ -46,7 +46,7 @@ URL:https://weekendscout.app/e/tampa/mark-viera-funny-bone-tampa-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:tampa-mark-viera-funny-bone-tampa-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T102305Z
+DTSTAMP:20261221T103715Z
 DTSTART:20261227T230000Z
 DTEND:20261228T010000Z
 SUMMARY:Mark Viera: The Boricuas of Comedy Tour
@@ -58,7 +58,7 @@ URL:https://weekendscout.app/e/tampa/mark-viera-funny-bone-tampa-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:tampa-mark-viera-funny-bone-tampa-2026-sun-1@weekendscout.app
-DTSTAMP:20261221T102305Z
+DTSTAMP:20261221T103715Z
 DTSTART:20261228T014500Z
 DTEND:20261228T034500Z
 SUMMARY:Mark Viera: The Boricuas of Comedy Tour
@@ -70,7 +70,7 @@ URL:https://weekendscout.app/e/tampa/mark-viera-funny-bone-tampa-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:tampa-winter-village-curtis-hixon-sat-0@weekendscout.app
-DTSTAMP:20261221T102305Z
+DTSTAMP:20261221T103715Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -86,7 +86,7 @@ URL:https://weekendscout.app/e/tampa/winter-village-curtis-hixon/
 END:VEVENT
 BEGIN:VEVENT
 UID:tampa-winter-village-curtis-hixon-sun-0@weekendscout.app
-DTSTAMP:20261221T102305Z
+DTSTAMP:20261221T103715Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -102,7 +102,7 @@ URL:https://weekendscout.app/e/tampa/winter-village-curtis-hixon/
 END:VEVENT
 BEGIN:VEVENT
 UID:tampa-winter-village-silent-disco-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T102305Z
+DTSTAMP:20261221T103715Z
 DTSTART:20261226T230000Z
 DTEND:20261227T020000Z
 SUMMARY:Silent Disco at Winter Village
@@ -115,7 +115,7 @@ URL:https://weekendscout.app/e/tampa/winter-village-silent-disco-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:tampa-winter-village-silent-disco-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T102305Z
+DTSTAMP:20261221T103715Z
 DTSTART:20261227T230000Z
 DTEND:20261228T020000Z
 SUMMARY:Silent Disco at Winter Village
@@ -128,7 +128,7 @@ URL:https://weekendscout.app/e/tampa/winter-village-silent-disco-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:tampa-narnia-tampa-theatre-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T102305Z
+DTSTAMP:20261221T103715Z
 DTSTART:20261227T200000Z
 DTEND:20261227T220000Z
 SUMMARY:The Chronicles of Narnia: The Lion\, the Witch and the Wardrobe (2
@@ -142,7 +142,7 @@ URL:https://weekendscout.app/e/tampa/narnia-tampa-theatre-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:tampa-fargo-tampa-theatre-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T102305Z
+DTSTAMP:20261221T103715Z
 DTSTART:20261227T031500Z
 DTEND:20261227T051500Z
 SUMMARY:Fargo (1996)

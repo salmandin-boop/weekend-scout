@@ -8,184 +8,139 @@ X-WR-CALDESC:Hand-checked weekend picks in Tulsa, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:tulsa-botanic-garden-of-lights-2026-12-18-fri-0@weekendscout.app
-DTSTAMP:20261221T102305Z
-DTSTART:20261218T230000Z
-DTEND:20261219T030000Z
+UID:tulsa-botanic-garden-of-lights-2026-12-26-sat-0@weekendscout.app
+DTSTAMP:20261221T103716Z
+DTSTART:20261226T230000Z
+DTEND:20261227T030000Z
 SUMMARY:Botanic Garden of Lights
 LOCATION:Tulsa Botanic Garden\, 3900 Tulsa Botanic Dr\, Tulsa\, OK 74127
-DESCRIPTION:The garden glows with holiday lights from 5 to 9 p.m.\, with S
- anta nightly until 8:30. Sunday adds Cocoa & Concerts with Annie Ellicott 
- (6–8:30 p.m.)\; kids 2 and under free\, and SNAP/WIC families pay $5 adu
- lts\, $3 kids. $20 adults\, $9 kids. Details: https://weekendscout.app/e/t
- ulsa/botanic-garden-of-lights-2026-12-18/
-URL:https://weekendscout.app/e/tulsa/botanic-garden-of-lights-2026-12-18/
+DESCRIPTION:The garden’s holiday lights reopen after Christmas\, 5 to 9 
+ p.m. Meet the Grinch and Cindy on Saturday or Elsa and Olaf on Sunday (5
+ –8:30)\, with Hot Toast playing Sunday from 6. Kids 2 and under are free
+ . $20 adults\, $9 kids. Details: https://weekendscout.app/e/tulsa/botanic-
+ garden-of-lights-2026-12-26/
+URL:https://weekendscout.app/e/tulsa/botanic-garden-of-lights-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
-UID:tulsa-botanic-garden-of-lights-2026-12-18-sat-0@weekendscout.app
-DTSTAMP:20261221T102305Z
-DTSTART:20261219T230000Z
-DTEND:20261220T030000Z
+UID:tulsa-botanic-garden-of-lights-2026-12-26-sun-0@weekendscout.app
+DTSTAMP:20261221T103716Z
+DTSTART:20261227T230000Z
+DTEND:20261228T030000Z
 SUMMARY:Botanic Garden of Lights
 LOCATION:Tulsa Botanic Garden\, 3900 Tulsa Botanic Dr\, Tulsa\, OK 74127
-DESCRIPTION:The garden glows with holiday lights from 5 to 9 p.m.\, with S
- anta nightly until 8:30. Sunday adds Cocoa & Concerts with Annie Ellicott 
- (6–8:30 p.m.)\; kids 2 and under free\, and SNAP/WIC families pay $5 adu
- lts\, $3 kids. $20 adults\, $9 kids. Details: https://weekendscout.app/e/t
- ulsa/botanic-garden-of-lights-2026-12-18/
-URL:https://weekendscout.app/e/tulsa/botanic-garden-of-lights-2026-12-18/
+DESCRIPTION:The garden’s holiday lights reopen after Christmas\, 5 to 9 
+ p.m. Meet the Grinch and Cindy on Saturday or Elsa and Olaf on Sunday (5
+ –8:30)\, with Hot Toast playing Sunday from 6. Kids 2 and under are free
+ . $20 adults\, $9 kids. Details: https://weekendscout.app/e/tulsa/botanic-
+ garden-of-lights-2026-12-26/
+URL:https://weekendscout.app/e/tulsa/botanic-garden-of-lights-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
-UID:tulsa-botanic-garden-of-lights-2026-12-18-sun-0@weekendscout.app
-DTSTAMP:20261221T102305Z
-DTSTART:20261220T230000Z
-DTEND:20261221T030000Z
-SUMMARY:Botanic Garden of Lights
-LOCATION:Tulsa Botanic Garden\, 3900 Tulsa Botanic Dr\, Tulsa\, OK 74127
-DESCRIPTION:The garden glows with holiday lights from 5 to 9 p.m.\, with S
- anta nightly until 8:30. Sunday adds Cocoa & Concerts with Annie Ellicott 
- (6–8:30 p.m.)\; kids 2 and under free\, and SNAP/WIC families pay $5 adu
- lts\, $3 kids. $20 adults\, $9 kids. Details: https://weekendscout.app/e/t
- ulsa/botanic-garden-of-lights-2026-12-18/
-URL:https://weekendscout.app/e/tulsa/botanic-garden-of-lights-2026-12-18/
+UID:tulsa-tulsa-oilers-allen-americans-2026-12-26-sat-0@weekendscout.app
+DTSTAMP:20261221T103716Z
+DTSTART:20261227T010500Z
+DTEND:20261227T030500Z
+SUMMARY:Tulsa Oilers vs. Allen Americans
+LOCATION:BOK Center\, 200 S Denver Ave\, Tulsa\, OK 74103
+DESCRIPTION:ECHL hockey downtown the night after Christmas\, with a 7:05 p
+ .m. puck drop. Tickets. Details: https://weekendscout.app/e/tulsa/tulsa-oi
+ lers-allen-americans-2026-12-26/
+URL:https://weekendscout.app/e/tulsa/tulsa-oilers-allen-americans-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
-UID:tulsa-philbrook-festival-night-2026-12-18-fri-0@weekendscout.app
-DTSTAMP:20261221T102305Z
-DTSTART:20261219T000000Z
-DTEND:20261219T020000Z
+UID:tulsa-philbrook-festival-night-2026-12-26-sat-0@weekendscout.app
+DTSTAMP:20261221T103716Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
 SUMMARY:Philbrook Festival Night
 LOCATION:Philbrook Museum of Art\, 2727 S Rockford Rd\, Tulsa\, OK 74114
-DESCRIPTION:Holiday lights fill the Philbrook gardens Friday evening from 
- 6 p.m.\, with music\, cocoa\, a Make & Take art studio and Santa photos fr
- om 6 to 8:30 p.m. Mostly outdoors\, so dress warmly. Tickets. Details: htt
- ps://weekendscout.app/e/tulsa/philbrook-festival-night-2026-12-18/
-URL:https://weekendscout.app/e/tulsa/philbrook-festival-night-2026-12-18/
+DESCRIPTION:Holiday lights fill the Philbrook gardens for the last two Fes
+ tival Nights of the season. Mostly outdoors\, so dress warmly\, and check 
+ the entry time when you book. Tickets. Details: https://weekendscout.app/e
+ /tulsa/philbrook-festival-night-2026-12-26/
+URL:https://weekendscout.app/e/tulsa/philbrook-festival-night-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
-UID:tulsa-rhema-christmas-lights-2026-12-18-fri-0@weekendscout.app
-DTSTAMP:20261221T102305Z
-DTSTART:20261218T233000Z
-DTEND:20261219T053000Z
+UID:tulsa-philbrook-festival-night-2026-12-26-sun-0@weekendscout.app
+DTSTAMP:20261221T103716Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:Philbrook Festival Night
+LOCATION:Philbrook Museum of Art\, 2727 S Rockford Rd\, Tulsa\, OK 74114
+DESCRIPTION:Holiday lights fill the Philbrook gardens for the last two Fes
+ tival Nights of the season. Mostly outdoors\, so dress warmly\, and check 
+ the entry time when you book. Tickets. Details: https://weekendscout.app/e
+ /tulsa/philbrook-festival-night-2026-12-26/
+URL:https://weekendscout.app/e/tulsa/philbrook-festival-night-2026-12-26/
+END:VEVENT
+BEGIN:VEVENT
+UID:tulsa-rhema-christmas-lights-2026-12-25-fri-0@weekendscout.app
+DTSTAMP:20261221T103716Z
+DTSTART:20261225T233000Z
+DTEND:20261226T053000Z
 SUMMARY:Rhema Christmas Lights
 LOCATION:Rhema Bible Church\, 1025 W Kenosha St\, Broken Arrow\, OK 74012
 DESCRIPTION:More than 2 million lights on the Rhema campus\, a Tulsa-area 
  tradition\, open nightly 5:30–11:30 p.m. through Jan. 1. Admission is fr
  ee\; Express train rides are $10 for 13 and up\, $5 for ages 4–12. Free 
  (train $5–$10). Details: https://weekendscout.app/e/tulsa/rhema-christma
- s-lights-2026-12-18/
-URL:https://weekendscout.app/e/tulsa/rhema-christmas-lights-2026-12-18/
+ s-lights-2026-12-25/
+URL:https://weekendscout.app/e/tulsa/rhema-christmas-lights-2026-12-25/
 END:VEVENT
 BEGIN:VEVENT
-UID:tulsa-rhema-christmas-lights-2026-12-18-sat-0@weekendscout.app
-DTSTAMP:20261221T102305Z
-DTSTART:20261219T233000Z
-DTEND:20261220T053000Z
+UID:tulsa-rhema-christmas-lights-2026-12-25-sat-0@weekendscout.app
+DTSTAMP:20261221T103716Z
+DTSTART:20261226T233000Z
+DTEND:20261227T053000Z
 SUMMARY:Rhema Christmas Lights
 LOCATION:Rhema Bible Church\, 1025 W Kenosha St\, Broken Arrow\, OK 74012
 DESCRIPTION:More than 2 million lights on the Rhema campus\, a Tulsa-area 
  tradition\, open nightly 5:30–11:30 p.m. through Jan. 1. Admission is fr
  ee\; Express train rides are $10 for 13 and up\, $5 for ages 4–12. Free 
  (train $5–$10). Details: https://weekendscout.app/e/tulsa/rhema-christma
- s-lights-2026-12-18/
-URL:https://weekendscout.app/e/tulsa/rhema-christmas-lights-2026-12-18/
+ s-lights-2026-12-25/
+URL:https://weekendscout.app/e/tulsa/rhema-christmas-lights-2026-12-25/
 END:VEVENT
 BEGIN:VEVENT
-UID:tulsa-rhema-christmas-lights-2026-12-18-sun-0@weekendscout.app
-DTSTAMP:20261221T102305Z
-DTSTART:20261220T233000Z
-DTEND:20261221T053000Z
+UID:tulsa-rhema-christmas-lights-2026-12-25-sun-0@weekendscout.app
+DTSTAMP:20261221T103716Z
+DTSTART:20261227T233000Z
+DTEND:20261228T053000Z
 SUMMARY:Rhema Christmas Lights
 LOCATION:Rhema Bible Church\, 1025 W Kenosha St\, Broken Arrow\, OK 74012
 DESCRIPTION:More than 2 million lights on the Rhema campus\, a Tulsa-area 
  tradition\, open nightly 5:30–11:30 p.m. through Jan. 1. Admission is fr
  ee\; Express train rides are $10 for 13 and up\, $5 for ages 4–12. Free 
  (train $5–$10). Details: https://weekendscout.app/e/tulsa/rhema-christma
- s-lights-2026-12-18/
-URL:https://weekendscout.app/e/tulsa/rhema-christmas-lights-2026-12-18/
+ s-lights-2026-12-25/
+URL:https://weekendscout.app/e/tulsa/rhema-christmas-lights-2026-12-25/
 END:VEVENT
 BEGIN:VEVENT
-UID:tulsa-tulsa-ballet-nutcracker-2026-12-18-fri-0@weekendscout.app
-DTSTAMP:20261221T102305Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-TRANSP:TRANSPARENT
-SUMMARY:Tulsa Ballet: The Nutcracker
-LOCATION:Chapman Music Hall\, Tulsa PAC\, 110 E 2nd St\, Tulsa\, OK 74103
-DESCRIPTION:Tulsa Ballet's holiday Nutcracker plays its final weekend at t
- he Tulsa PAC\; the run ends Sunday\, Dec. 20. Check showtimes when booking
- . Check ticket prices. Details: https://weekendscout.app/e/tulsa/tulsa-bal
- let-nutcracker-2026-12-18/
-URL:https://weekendscout.app/e/tulsa/tulsa-ballet-nutcracker-2026-12-18/
+UID:tulsa-jolly-lane-lights-2026-12-26-sat-0@weekendscout.app
+DTSTAMP:20261221T103716Z
+DTSTART:20261226T233000Z
+DTEND:20261227T043000Z
+SUMMARY:Jolly Lane Lights
+LOCATION:Admiral Twin Drive-In\, 7355 E Easton St\, Tulsa\, OK 74115
+DESCRIPTION:A holiday light display at the Admiral Twin Drive-In\, open 5:
+ 30 to 10:30 p.m. on weekend nights and closed Christmas Day. It runs throu
+ gh January 1. Check ticket prices. Details: https://weekendscout.app/e/tul
+ sa/jolly-lane-lights-2026-12-26/
+URL:https://weekendscout.app/e/tulsa/jolly-lane-lights-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
-UID:tulsa-tulsa-ballet-nutcracker-2026-12-18-sat-0@weekendscout.app
-DTSTAMP:20261221T102305Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-TRANSP:TRANSPARENT
-SUMMARY:Tulsa Ballet: The Nutcracker
-LOCATION:Chapman Music Hall\, Tulsa PAC\, 110 E 2nd St\, Tulsa\, OK 74103
-DESCRIPTION:Tulsa Ballet's holiday Nutcracker plays its final weekend at t
- he Tulsa PAC\; the run ends Sunday\, Dec. 20. Check showtimes when booking
- . Check ticket prices. Details: https://weekendscout.app/e/tulsa/tulsa-bal
- let-nutcracker-2026-12-18/
-URL:https://weekendscout.app/e/tulsa/tulsa-ballet-nutcracker-2026-12-18/
-END:VEVENT
-BEGIN:VEVENT
-UID:tulsa-tulsa-ballet-nutcracker-2026-12-18-sun-0@weekendscout.app
-DTSTAMP:20261221T102305Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-TRANSP:TRANSPARENT
-SUMMARY:Tulsa Ballet: The Nutcracker
-LOCATION:Chapman Music Hall\, Tulsa PAC\, 110 E 2nd St\, Tulsa\, OK 74103
-DESCRIPTION:Tulsa Ballet's holiday Nutcracker plays its final weekend at t
- he Tulsa PAC\; the run ends Sunday\, Dec. 20. Check showtimes when booking
- . Check ticket prices. Details: https://weekendscout.app/e/tulsa/tulsa-bal
- let-nutcracker-2026-12-18/
-URL:https://weekendscout.app/e/tulsa/tulsa-ballet-nutcracker-2026-12-18/
-END:VEVENT
-BEGIN:VEVENT
-UID:tulsa-tulsa-oilers-goatheads-2026-12-18-fri-0@weekendscout.app
-DTSTAMP:20261221T102305Z
-DTSTART:20261219T010500Z
-DTEND:20261219T030500Z
-SUMMARY:Tulsa Oilers vs. New Mexico Goatheads
-LOCATION:BOK Center\, 200 S Denver Ave\, Tulsa\, OK 74103
-DESCRIPTION:ECHL hockey downtown: Friday is Ladies Night with a Sherpa buc
- ket hat giveaway\, and Saturday is Ugly Xmas Sweater Night with a stocking
-  giveaway and a Toys for Tots drive. Sunday’s game moves to the WeStreet
-  Ice Center. Tickets. Details: https://weekendscout.app/e/tulsa/tulsa-oile
- rs-goatheads-2026-12-18/
-URL:https://weekendscout.app/e/tulsa/tulsa-oilers-goatheads-2026-12-18/
-END:VEVENT
-BEGIN:VEVENT
-UID:tulsa-tulsa-oilers-goatheads-2026-12-18-sat-0@weekendscout.app
-DTSTAMP:20261221T102305Z
-DTSTART:20261220T010500Z
-DTEND:20261220T030500Z
-SUMMARY:Tulsa Oilers vs. New Mexico Goatheads
-LOCATION:BOK Center\, 200 S Denver Ave\, Tulsa\, OK 74103
-DESCRIPTION:ECHL hockey downtown: Friday is Ladies Night with a Sherpa buc
- ket hat giveaway\, and Saturday is Ugly Xmas Sweater Night with a stocking
-  giveaway and a Toys for Tots drive. Sunday’s game moves to the WeStreet
-  Ice Center. Tickets. Details: https://weekendscout.app/e/tulsa/tulsa-oile
- rs-goatheads-2026-12-18/
-URL:https://weekendscout.app/e/tulsa/tulsa-oilers-goatheads-2026-12-18/
-END:VEVENT
-BEGIN:VEVENT
-UID:tulsa-oklahoma-state-northwestern-bok-2026-12-20-sun-0@weekendscout.app
-DTSTAMP:20261221T102305Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-TRANSP:TRANSPARENT
-SUMMARY:Oklahoma State vs. Northwestern (men's basketball)
-LOCATION:BOK Center\, 200 S Denver Ave\, Tulsa\, OK 74103
-DESCRIPTION:The Oklahoma State Cowboys take on Big Ten opponent Northweste
- rn in a neutral-site men’s college basketball game in downtown Tulsa. Ch
- eck ticket prices. Details: https://weekendscout.app/e/tulsa/oklahoma-stat
- e-northwestern-bok-2026-12-20/
-URL:https://weekendscout.app/e/tulsa/oklahoma-state-northwestern-bok-2026-12-20/
+UID:tulsa-jolly-lane-lights-2026-12-26-sun-0@weekendscout.app
+DTSTAMP:20261221T103716Z
+DTSTART:20261227T233000Z
+DTEND:20261228T043000Z
+SUMMARY:Jolly Lane Lights
+LOCATION:Admiral Twin Drive-In\, 7355 E Easton St\, Tulsa\, OK 74115
+DESCRIPTION:A holiday light display at the Admiral Twin Drive-In\, open 5:
+ 30 to 10:30 p.m. on weekend nights and closed Christmas Day. It runs throu
+ gh January 1. Check ticket prices. Details: https://weekendscout.app/e/tul
+ sa/jolly-lane-lights-2026-12-26/
+URL:https://weekendscout.app/e/tulsa/jolly-lane-lights-2026-12-26/
 END:VEVENT
 END:VCALENDAR

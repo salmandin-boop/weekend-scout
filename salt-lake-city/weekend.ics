@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:salt-lake-city-mannheim-steamroller-christmas-eccles-sat-0@weekendscout.app
-DTSTAMP:20261221T102305Z
+DTSTAMP:20261221T103715Z
 DTSTART:20261226T220000Z
 DTEND:20261227T000000Z
 SUMMARY:Mannheim Steamroller Christmas
@@ -22,7 +22,7 @@ URL:https://weekendscout.app/e/salt-lake-city/mannheim-steamroller-christmas-ecc
 END:VEVENT
 BEGIN:VEVENT
 UID:salt-lake-city-mannheim-steamroller-christmas-eccles-sun-0@weekendscout.app
-DTSTAMP:20261221T102305Z
+DTSTAMP:20261221T103715Z
 DTSTART:20261227T220000Z
 DTEND:20261228T000000Z
 SUMMARY:Mannheim Steamroller Christmas
@@ -35,7 +35,7 @@ URL:https://weekendscout.app/e/salt-lake-city/mannheim-steamroller-christmas-ecc
 END:VEVENT
 BEGIN:VEVENT
 UID:salt-lake-city-jazz-vs-pacers-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T102305Z
+DTSTAMP:20261221T103715Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -48,7 +48,7 @@ URL:https://weekendscout.app/e/salt-lake-city/jazz-vs-pacers-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:salt-lake-city-danny-jolles-wiseguys-sat-0@weekendscout.app
-DTSTAMP:20261221T102305Z
+DTSTAMP:20261221T103715Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -62,7 +62,7 @@ URL:https://weekendscout.app/e/salt-lake-city/danny-jolles-wiseguys/
 END:VEVENT
 BEGIN:VEVENT
 UID:salt-lake-city-temple-square-christmas-lights-fri-0@weekendscout.app
-DTSTAMP:20261221T102305Z
+DTSTAMP:20261221T103715Z
 DTSTART:20261225T233000Z
 DTEND:20261226T050000Z
 SUMMARY:Christmas Lights at Temple Square
@@ -74,7 +74,7 @@ URL:https://weekendscout.app/e/salt-lake-city/temple-square-christmas-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:salt-lake-city-temple-square-christmas-lights-sat-0@weekendscout.app
-DTSTAMP:20261221T102305Z
+DTSTAMP:20261221T103715Z
 DTSTART:20261226T233000Z
 DTEND:20261227T050000Z
 SUMMARY:Christmas Lights at Temple Square
@@ -86,7 +86,7 @@ URL:https://weekendscout.app/e/salt-lake-city/temple-square-christmas-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:salt-lake-city-temple-square-christmas-lights-sun-0@weekendscout.app
-DTSTAMP:20261221T102305Z
+DTSTAMP:20261221T103715Z
 DTSTART:20261227T233000Z
 DTEND:20261228T050000Z
 SUMMARY:Christmas Lights at Temple Square
@@ -98,7 +98,7 @@ URL:https://weekendscout.app/e/salt-lake-city/temple-square-christmas-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:salt-lake-city-hogle-zoolights-sat-0@weekendscout.app
-DTSTAMP:20261221T102305Z
+DTSTAMP:20261221T103715Z
 DTSTART:20261227T003000Z
 DTEND:20261227T040000Z
 SUMMARY:Hogle Holidays: A ZooLights Experience
@@ -111,7 +111,7 @@ URL:https://weekendscout.app/e/salt-lake-city/hogle-zoolights/
 END:VEVENT
 BEGIN:VEVENT
 UID:salt-lake-city-hogle-zoolights-sun-0@weekendscout.app
-DTSTAMP:20261221T102305Z
+DTSTAMP:20261221T103715Z
 DTSTART:20261228T003000Z
 DTEND:20261228T040000Z
 SUMMARY:Hogle Holidays: A ZooLights Experience

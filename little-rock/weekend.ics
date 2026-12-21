@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:little-rock-glowild-little-rock-zoo-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T102305Z
+DTSTAMP:20261221T103716Z
 DTSTART:20261226T230000Z
 DTEND:20261227T030000Z
 SUMMARY:GloWild at the Little Rock Zoo
@@ -23,7 +23,7 @@ URL:https://weekendscout.app/e/little-rock/glowild-little-rock-zoo-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:little-rock-glowild-little-rock-zoo-2026-12-26-sun-0@weekendscout.app
-DTSTAMP:20261221T102305Z
+DTSTAMP:20261221T103716Z
 DTSTART:20261227T230000Z
 DTEND:20261228T030000Z
 SUMMARY:GloWild at the Little Rock Zoo
@@ -37,7 +37,7 @@ URL:https://weekendscout.app/e/little-rock/glowild-little-rock-zoo-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:little-rock-wiggle-worms-elves-are-the-worst-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T102305Z
+DTSTAMP:20261221T103716Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -53,7 +53,7 @@ URL:https://weekendscout.app/e/little-rock/wiggle-worms-elves-are-the-worst-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:little-rock-scrooge-murrys-dinner-playhouse-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T102305Z
+DTSTAMP:20261221T103716Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -68,7 +68,7 @@ URL:https://weekendscout.app/e/little-rock/scrooge-murrys-dinner-playhouse-2026-
 END:VEVENT
 BEGIN:VEVENT
 UID:little-rock-scrooge-murrys-dinner-playhouse-2026-12-26-sun-0@weekendscout.app
-DTSTAMP:20261221T102305Z
+DTSTAMP:20261221T103716Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -83,7 +83,7 @@ URL:https://weekendscout.app/e/little-rock/scrooge-murrys-dinner-playhouse-2026-
 END:VEVENT
 BEGIN:VEVENT
 UID:little-rock-arkansas-museum-of-fine-arts-free-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T102305Z
+DTSTAMP:20261221T103716Z
 DTSTART:20261226T160000Z
 DTEND:20261226T230000Z
 SUMMARY:Arkansas Museum of Fine Arts (free admission)
@@ -97,7 +97,7 @@ URL:https://weekendscout.app/e/little-rock/arkansas-museum-of-fine-arts-free-202
 END:VEVENT
 BEGIN:VEVENT
 UID:little-rock-arkansas-museum-of-fine-arts-free-2026-12-26-sun-0@weekendscout.app
-DTSTAMP:20261221T102305Z
+DTSTAMP:20261221T103716Z
 DTSTART:20261227T180000Z
 DTEND:20261227T230000Z
 SUMMARY:Arkansas Museum of Fine Arts (free admission)
@@ -111,7 +111,7 @@ URL:https://weekendscout.app/e/little-rock/arkansas-museum-of-fine-arts-free-202
 END:VEVENT
 BEGIN:VEVENT
 UID:little-rock-macarthur-museum-free-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T102305Z
+DTSTAMP:20261221T103716Z
 DTSTART:20261226T160000Z
 DTEND:20261226T230000Z
 SUMMARY:MacArthur Museum of Arkansas Military History
@@ -125,7 +125,7 @@ URL:https://weekendscout.app/e/little-rock/macarthur-museum-free-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:little-rock-macarthur-museum-free-2026-12-26-sun-0@weekendscout.app
-DTSTAMP:20261221T102305Z
+DTSTAMP:20261221T103716Z
 DTSTART:20261227T190000Z
 DTEND:20261227T230000Z
 SUMMARY:MacArthur Museum of Arkansas Military History
@@ -139,7 +139,7 @@ URL:https://weekendscout.app/e/little-rock/macarthur-museum-free-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:little-rock-big-dam-bridge-2026-12-25-fri-0@weekendscout.app
-DTSTAMP:20261221T102305Z
+DTSTAMP:20261221T103716Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 TRANSP:TRANSPARENT
@@ -152,7 +152,7 @@ URL:https://weekendscout.app/e/little-rock/big-dam-bridge-2026-12-25/
 END:VEVENT
 BEGIN:VEVENT
 UID:little-rock-big-dam-bridge-2026-12-25-sat-0@weekendscout.app
-DTSTAMP:20261221T102305Z
+DTSTAMP:20261221T103716Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -165,7 +165,7 @@ URL:https://weekendscout.app/e/little-rock/big-dam-bridge-2026-12-25/
 END:VEVENT
 BEGIN:VEVENT
 UID:little-rock-big-dam-bridge-2026-12-25-sun-0@weekendscout.app
-DTSTAMP:20261221T102305Z
+DTSTAMP:20261221T103716Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT

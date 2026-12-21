@@ -8,178 +8,175 @@ X-WR-CALDESC:Hand-checked weekend picks in Omaha, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:omaha-zoolightful-2026-12-18-fri-0@weekendscout.app
-DTSTAMP:20261221T102305Z
-DTSTART:20261219T000000Z
-DTEND:20261219T033000Z
+UID:omaha-kris-covi-funny-bone-2026-12-26-sat-0@weekendscout.app
+DTSTAMP:20261221T103716Z
+DTSTART:20261227T003000Z
+DTEND:20261227T023000Z
+SUMMARY:After Christmas Show Starring Kris Covi
+LOCATION:Omaha Funny Bone\, 710 N 114th St\, Suite 210\, Omaha\, NE 68154
+DESCRIPTION:Kris Covi headlines a post-holiday stand-up weekend with two s
+ hows Saturday and one Sunday. Ages 21+. From $15. Details: https://weekend
+ scout.app/e/omaha/kris-covi-funny-bone-2026-12-26/
+URL:https://weekendscout.app/e/omaha/kris-covi-funny-bone-2026-12-26/
+END:VEVENT
+BEGIN:VEVENT
+UID:omaha-kris-covi-funny-bone-2026-12-26-sat-1@weekendscout.app
+DTSTAMP:20261221T103716Z
+DTSTART:20261227T030000Z
+DTEND:20261227T050000Z
+SUMMARY:After Christmas Show Starring Kris Covi
+LOCATION:Omaha Funny Bone\, 710 N 114th St\, Suite 210\, Omaha\, NE 68154
+DESCRIPTION:Kris Covi headlines a post-holiday stand-up weekend with two s
+ hows Saturday and one Sunday. Ages 21+. From $15. Details: https://weekend
+ scout.app/e/omaha/kris-covi-funny-bone-2026-12-26/
+URL:https://weekendscout.app/e/omaha/kris-covi-funny-bone-2026-12-26/
+END:VEVENT
+BEGIN:VEVENT
+UID:omaha-kris-covi-funny-bone-2026-12-26-sun-0@weekendscout.app
+DTSTAMP:20261221T103716Z
+DTSTART:20261228T003000Z
+DTEND:20261228T023000Z
+SUMMARY:After Christmas Show Starring Kris Covi
+LOCATION:Omaha Funny Bone\, 710 N 114th St\, Suite 210\, Omaha\, NE 68154
+DESCRIPTION:Kris Covi headlines a post-holiday stand-up weekend with two s
+ hows Saturday and one Sunday. Ages 21+. From $15. Details: https://weekend
+ scout.app/e/omaha/kris-covi-funny-bone-2026-12-26/
+URL:https://weekendscout.app/e/omaha/kris-covi-funny-bone-2026-12-26/
+END:VEVENT
+BEGIN:VEVENT
+UID:omaha-bright-nights-lauritzen-2026-12-26-sat-0@weekendscout.app
+DTSTAMP:20261221T103716Z
+DTSTART:20261226T230000Z
+DTEND:20261227T030000Z
+SUMMARY:Bright Nights at Lauritzen Gardens
+LOCATION:Lauritzen Gardens\, 100 Bancroft St\, Omaha\, NE 68108
+DESCRIPTION:An evening walk through holiday lights at Omaha’s botanical 
+ garden\, 5 to 9 p.m. Ages 2 and under are free but need a ticket. $22 ages
+  13+\, $11 ages 3–12. Details: https://weekendscout.app/e/omaha/bright-n
+ ights-lauritzen-2026-12-26/
+URL:https://weekendscout.app/e/omaha/bright-nights-lauritzen-2026-12-26/
+END:VEVENT
+BEGIN:VEVENT
+UID:omaha-bright-nights-lauritzen-2026-12-26-sun-0@weekendscout.app
+DTSTAMP:20261221T103716Z
+DTSTART:20261227T230000Z
+DTEND:20261228T030000Z
+SUMMARY:Bright Nights at Lauritzen Gardens
+LOCATION:Lauritzen Gardens\, 100 Bancroft St\, Omaha\, NE 68108
+DESCRIPTION:An evening walk through holiday lights at Omaha’s botanical 
+ garden\, 5 to 9 p.m. Ages 2 and under are free but need a ticket. $22 ages
+  13+\, $11 ages 3–12. Details: https://weekendscout.app/e/omaha/bright-n
+ ights-lauritzen-2026-12-26/
+URL:https://weekendscout.app/e/omaha/bright-nights-lauritzen-2026-12-26/
+END:VEVENT
+BEGIN:VEVENT
+UID:omaha-zoolightful-2026-12-26-sat-0@weekendscout.app
+DTSTAMP:20261221T103716Z
+DTSTART:20261227T000000Z
+DTEND:20261227T033000Z
 SUMMARY:Zoolightful
 LOCATION:Omaha’s Henry Doorly Zoo and Aquarium\, 3701 S 10th St\, Omaha\
  , NE 68107
 DESCRIPTION:The zoo's holiday lights walk\, open 6–9:30 p.m. Wednesday t
  hrough Sunday. Ages 2 and under are free\, and tickets are limited each ni
  ght\, so buy ahead. $27 adults\, $17 ages 3–11. Details: https://weekend
- scout.app/e/omaha/zoolightful-2026-12-18/
-URL:https://weekendscout.app/e/omaha/zoolightful-2026-12-18/
+ scout.app/e/omaha/zoolightful-2026-12-26/
+URL:https://weekendscout.app/e/omaha/zoolightful-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
-UID:omaha-zoolightful-2026-12-18-sat-0@weekendscout.app
-DTSTAMP:20261221T102305Z
-DTSTART:20261220T000000Z
-DTEND:20261220T033000Z
+UID:omaha-zoolightful-2026-12-26-sun-0@weekendscout.app
+DTSTAMP:20261221T103716Z
+DTSTART:20261228T000000Z
+DTEND:20261228T033000Z
 SUMMARY:Zoolightful
 LOCATION:Omaha’s Henry Doorly Zoo and Aquarium\, 3701 S 10th St\, Omaha\
  , NE 68107
 DESCRIPTION:The zoo's holiday lights walk\, open 6–9:30 p.m. Wednesday t
  hrough Sunday. Ages 2 and under are free\, and tickets are limited each ni
  ght\, so buy ahead. $27 adults\, $17 ages 3–11. Details: https://weekend
- scout.app/e/omaha/zoolightful-2026-12-18/
-URL:https://weekendscout.app/e/omaha/zoolightful-2026-12-18/
+ scout.app/e/omaha/zoolightful-2026-12-26/
+URL:https://weekendscout.app/e/omaha/zoolightful-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
-UID:omaha-zoolightful-2026-12-18-sun-0@weekendscout.app
-DTSTAMP:20261221T102305Z
-DTSTART:20261221T000000Z
-DTEND:20261221T033000Z
-SUMMARY:Zoolightful
-LOCATION:Omaha’s Henry Doorly Zoo and Aquarium\, 3701 S 10th St\, Omaha\
- , NE 68107
-DESCRIPTION:The zoo's holiday lights walk\, open 6–9:30 p.m. Wednesday t
- hrough Sunday. Ages 2 and under are free\, and tickets are limited each ni
- ght\, so buy ahead. $27 adults\, $17 ages 3–11. Details: https://weekend
- scout.app/e/omaha/zoolightful-2026-12-18/
-URL:https://weekendscout.app/e/omaha/zoolightful-2026-12-18/
+UID:omaha-holiday-lights-festival-omaha-2026-12-25-fri-0@weekendscout.app
+DTSTAMP:20261221T103716Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+TRANSP:TRANSPARENT
+SUMMARY:Holiday Lights Festival
+LOCATION:Downtown Omaha\, Downtown Omaha\, NE 68102
+DESCRIPTION:Downtown Omaha stays lit through January 8. On Friday and Satu
+ rday nights\, The RiverFront also runs a seven-minute light show every hou
+ r. Free. Details: https://weekendscout.app/e/omaha/holiday-lights-festival
+ -omaha-2026-12-25/
+URL:https://weekendscout.app/e/omaha/holiday-lights-festival-omaha-2026-12-25/
 END:VEVENT
 BEGIN:VEVENT
-UID:omaha-muppet-christmas-carol-omaha-symphony-2026-12-19-sat-0@weekendscout.app
-DTSTAMP:20261221T102305Z
-DTSTART:20261219T200000Z
-DTEND:20261219T220000Z
-SUMMARY:Disney's The Muppet Christmas Carol in Concert
-LOCATION:Holland Performing Arts Center\, 1200 Douglas St\, Omaha\, NE 681
- 02
-DESCRIPTION:The Omaha Symphony plays the score live while the full G-rated
-  Muppet Christmas Carol screens above the stage\, with Kermit as Bob Cratc
- hit and Michael Caine as Scrooge. Students can buy $10 tickets at the box 
- office 90 minutes before showtime. Tickets. Details: https://weekendscout.
- app/e/omaha/muppet-christmas-carol-omaha-symphony-2026-12-19/
-URL:https://weekendscout.app/e/omaha/muppet-christmas-carol-omaha-symphony-2026-12-19/
+UID:omaha-holiday-lights-festival-omaha-2026-12-25-sat-0@weekendscout.app
+DTSTAMP:20261221T103716Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
+SUMMARY:Holiday Lights Festival
+LOCATION:Downtown Omaha\, Downtown Omaha\, NE 68102
+DESCRIPTION:Downtown Omaha stays lit through January 8. On Friday and Satu
+ rday nights\, The RiverFront also runs a seven-minute light show every hou
+ r. Free. Details: https://weekendscout.app/e/omaha/holiday-lights-festival
+ -omaha-2026-12-25/
+URL:https://weekendscout.app/e/omaha/holiday-lights-festival-omaha-2026-12-25/
 END:VEVENT
 BEGIN:VEVENT
-UID:omaha-muppet-christmas-carol-omaha-symphony-2026-12-19-sat-1@weekendscout.app
-DTSTAMP:20261221T102305Z
-DTSTART:20261220T013000Z
-DTEND:20261220T033000Z
-SUMMARY:Disney's The Muppet Christmas Carol in Concert
-LOCATION:Holland Performing Arts Center\, 1200 Douglas St\, Omaha\, NE 681
- 02
-DESCRIPTION:The Omaha Symphony plays the score live while the full G-rated
-  Muppet Christmas Carol screens above the stage\, with Kermit as Bob Cratc
- hit and Michael Caine as Scrooge. Students can buy $10 tickets at the box 
- office 90 minutes before showtime. Tickets. Details: https://weekendscout.
- app/e/omaha/muppet-christmas-carol-omaha-symphony-2026-12-19/
-URL:https://weekendscout.app/e/omaha/muppet-christmas-carol-omaha-symphony-2026-12-19/
+UID:omaha-holiday-lights-festival-omaha-2026-12-25-sun-0@weekendscout.app
+DTSTAMP:20261221T103716Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:Holiday Lights Festival
+LOCATION:Downtown Omaha\, Downtown Omaha\, NE 68102
+DESCRIPTION:Downtown Omaha stays lit through January 8. On Friday and Satu
+ rday nights\, The RiverFront also runs a seven-minute light show every hou
+ r. Free. Details: https://weekendscout.app/e/omaha/holiday-lights-festival
+ -omaha-2026-12-25/
+URL:https://weekendscout.app/e/omaha/holiday-lights-festival-omaha-2026-12-25/
 END:VEVENT
 BEGIN:VEVENT
-UID:omaha-rudolph-rose-theater-2026-12-18-fri-0@weekendscout.app
-DTSTAMP:20261221T102305Z
-DTSTART:20261219T003000Z
-DTEND:20261219T023000Z
-SUMMARY:Rudolph the Red-Nosed Reindeer
-LOCATION:The Rose Theater\, 2001 Farnam St\, Omaha\, NE 68102
-DESCRIPTION:The Rose's stage musical of the TV classic\, about 70 minutes 
- plus intermission. Saturday's 10 a.m. show is sensory-friendly\, and Sunda
- y's matinee is the last performance. $25–$30. Details: https://weekendsc
- out.app/e/omaha/rudolph-rose-theater-2026-12-18/
-URL:https://weekendscout.app/e/omaha/rudolph-rose-theater-2026-12-18/
-END:VEVENT
-BEGIN:VEVENT
-UID:omaha-rudolph-rose-theater-2026-12-18-sat-0@weekendscout.app
-DTSTAMP:20261221T102305Z
-DTSTART:20261219T160000Z
-DTEND:20261219T180000Z
-SUMMARY:Rudolph the Red-Nosed Reindeer
-LOCATION:The Rose Theater\, 2001 Farnam St\, Omaha\, NE 68102
-DESCRIPTION:The Rose's stage musical of the TV classic\, about 70 minutes 
- plus intermission. Saturday's 10 a.m. show is sensory-friendly\, and Sunda
- y's matinee is the last performance. $25–$30. Details: https://weekendsc
- out.app/e/omaha/rudolph-rose-theater-2026-12-18/
-URL:https://weekendscout.app/e/omaha/rudolph-rose-theater-2026-12-18/
-END:VEVENT
-BEGIN:VEVENT
-UID:omaha-rudolph-rose-theater-2026-12-18-sat-1@weekendscout.app
-DTSTAMP:20261221T102305Z
-DTSTART:20261219T200000Z
-DTEND:20261219T220000Z
-SUMMARY:Rudolph the Red-Nosed Reindeer
-LOCATION:The Rose Theater\, 2001 Farnam St\, Omaha\, NE 68102
-DESCRIPTION:The Rose's stage musical of the TV classic\, about 70 minutes 
- plus intermission. Saturday's 10 a.m. show is sensory-friendly\, and Sunda
- y's matinee is the last performance. $25–$30. Details: https://weekendsc
- out.app/e/omaha/rudolph-rose-theater-2026-12-18/
-URL:https://weekendscout.app/e/omaha/rudolph-rose-theater-2026-12-18/
-END:VEVENT
-BEGIN:VEVENT
-UID:omaha-rudolph-rose-theater-2026-12-18-sun-0@weekendscout.app
-DTSTAMP:20261221T102305Z
-DTSTART:20261220T200000Z
-DTEND:20261220T220000Z
-SUMMARY:Rudolph the Red-Nosed Reindeer
-LOCATION:The Rose Theater\, 2001 Farnam St\, Omaha\, NE 68102
-DESCRIPTION:The Rose's stage musical of the TV classic\, about 70 minutes 
- plus intermission. Saturday's 10 a.m. show is sensory-friendly\, and Sunda
- y's matinee is the last performance. $25–$30. Details: https://weekendsc
- out.app/e/omaha/rudolph-rose-theater-2026-12-18/
-URL:https://weekendscout.app/e/omaha/rudolph-rose-theater-2026-12-18/
-END:VEVENT
-BEGIN:VEVENT
-UID:omaha-creighton-vs-villanova-2026-12-19-sat-0@weekendscout.app
-DTSTAMP:20261221T102305Z
-DTSTART:20261220T010000Z
-DTEND:20261220T030000Z
-SUMMARY:Creighton Men's Basketball vs. Villanova
-LOCATION:CHI Health Center\, 455 N 10th St\, Omaha\, NE 68102
-DESCRIPTION:Creighton hosts Villanova in a Big East game downtown\, with a
-  7 p.m. tip-off. Tickets. Details: https://weekendscout.app/e/omaha/creigh
- ton-vs-villanova-2026-12-19/
-URL:https://weekendscout.app/e/omaha/creighton-vs-villanova-2026-12-19/
-END:VEVENT
-BEGIN:VEVENT
-UID:omaha-joslyn-art-museum-2026-12-18-fri-0@weekendscout.app
-DTSTAMP:20261221T102305Z
-DTSTART:20261218T160000Z
-DTEND:20261218T220000Z
+UID:omaha-joslyn-art-museum-2026-12-26-sat-0@weekendscout.app
+DTSTAMP:20261221T103716Z
+DTSTART:20261226T160000Z
+DTEND:20261226T220000Z
 SUMMARY:Joslyn Art Museum
 LOCATION:Joslyn Art Museum\, 2200 Dodge St\, Omaha\, NE 68102
 DESCRIPTION:Omaha's art museum\, with free general admission in its newly 
  expanded building. Some special exhibitions are ticketed for ages 13 and u
  p. Free admission. Details: https://weekendscout.app/e/omaha/joslyn-art-mu
- seum-2026-12-18/
-URL:https://weekendscout.app/e/omaha/joslyn-art-museum-2026-12-18/
+ seum-2026-12-26/
+URL:https://weekendscout.app/e/omaha/joslyn-art-museum-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
-UID:omaha-joslyn-art-museum-2026-12-18-sat-0@weekendscout.app
-DTSTAMP:20261221T102305Z
-DTSTART:20261219T160000Z
-DTEND:20261219T220000Z
+UID:omaha-joslyn-art-museum-2026-12-26-sun-0@weekendscout.app
+DTSTAMP:20261221T103716Z
+DTSTART:20261227T160000Z
+DTEND:20261227T220000Z
 SUMMARY:Joslyn Art Museum
 LOCATION:Joslyn Art Museum\, 2200 Dodge St\, Omaha\, NE 68102
 DESCRIPTION:Omaha's art museum\, with free general admission in its newly 
  expanded building. Some special exhibitions are ticketed for ages 13 and u
  p. Free admission. Details: https://weekendscout.app/e/omaha/joslyn-art-mu
- seum-2026-12-18/
-URL:https://weekendscout.app/e/omaha/joslyn-art-museum-2026-12-18/
+ seum-2026-12-26/
+URL:https://weekendscout.app/e/omaha/joslyn-art-museum-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
-UID:omaha-joslyn-art-museum-2026-12-18-sun-0@weekendscout.app
-DTSTAMP:20261221T102305Z
-DTSTART:20261220T160000Z
-DTEND:20261220T220000Z
-SUMMARY:Joslyn Art Museum
-LOCATION:Joslyn Art Museum\, 2200 Dodge St\, Omaha\, NE 68102
-DESCRIPTION:Omaha's art museum\, with free general admission in its newly 
- expanded building. Some special exhibitions are ticketed for ages 13 and u
- p. Free admission. Details: https://weekendscout.app/e/omaha/joslyn-art-mu
- seum-2026-12-18/
-URL:https://weekendscout.app/e/omaha/joslyn-art-museum-2026-12-18/
+UID:omaha-christmas-at-union-station-durham-2026-12-26-sat-0@weekendscout.app
+DTSTAMP:20261221T103716Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
+SUMMARY:Christmas at Union Station
+LOCATION:The Durham Museum\, 801 S 10th St\, Omaha\, NE 68108
+DESCRIPTION:The restored Art Deco train station is dressed for the holiday
+ s\, and local musical groups perform on Saturdays. Check the museum’s ho
+ liday hours before you go. $17 adults\, $10 ages 3–12. Details: https://
+ weekendscout.app/e/omaha/christmas-at-union-station-durham-2026-12-26/
+URL:https://weekendscout.app/e/omaha/christmas-at-union-station-durham-2026-12-26/
 END:VEVENT
 END:VCALENDAR
