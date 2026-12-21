@@ -8,352 +8,208 @@ X-WR-CALDESC:Hand-checked weekend picks in Nashville, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:nashville-nashville-ballet-nutcracker-fri-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261219T010000Z
-DTEND:20261219T030000Z
-SUMMARY:Nashville's Nutcracker
-LOCATION:TPAC Jackson Hall\, 505 Deaderick St\, Nashville\, TN 37243
-DESCRIPTION:Nashville Ballet's holiday production plays Friday at 7 p.m.\,
-  Saturday at 2 and 7 p.m. and Sunday at 2 p.m. It runs through Dec. 27. Ti
- ckets. Details: https://weekendscout.app/e/nashville/nashville-ballet-nutc
- racker/
-URL:https://weekendscout.app/e/nashville/nashville-ballet-nutcracker/
+UID:nashville-grand-ole-opry-dec-25-2026-fri-0@weekendscout.app
+DTSTAMP:20261221T085111Z
+DTSTART:20261226T010000Z
+DTEND:20261226T030000Z
+SUMMARY:Grand Ole Opry on Christmas Night
+LOCATION:Grand Ole Opry House\, 600 Opry Mills Dr\, Nashville\, TN 37214
+DESCRIPTION:Christmas night at the Opry with The Gatlin Brothers\, Rhonda 
+ Vincent & Family\, Elizabeth Cook\, Riders In The Sky\, Charlie McCoy and 
+ more. Tickets. Details: https://weekendscout.app/e/nashville/grand-ole-opr
+ y-dec-25-2026/
+URL:https://weekendscout.app/e/nashville/grand-ole-opry-dec-25-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:nashville-grand-ole-opry-dec-26-2026-sat-0@weekendscout.app
+DTSTAMP:20261221T085111Z
+DTSTART:20261227T010000Z
+DTEND:20261227T030000Z
+SUMMARY:Grand Ole Opry with Steve Earle
+LOCATION:Grand Ole Opry House\, 600 Opry Mills Dr\, Nashville\, TN 37214
+DESCRIPTION:Steve Earle is on the bill for Saturday's Opry 100 show\, whic
+ h starts at 7 p.m. Tickets. Details: https://weekendscout.app/e/nashville/
+ grand-ole-opry-dec-26-2026/
+URL:https://weekendscout.app/e/nashville/grand-ole-opry-dec-26-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:nashville-john-oliver-ryman-2026-12-27-sun-0@weekendscout.app
+DTSTAMP:20261221T085111Z
+DTSTART:20261228T020000Z
+DTEND:20261228T040000Z
+SUMMARY:John Oliver Live
+LOCATION:Ryman Auditorium\, 116 Rep. John Lewis Way N\, Nashville\, TN 372
+ 19
+DESCRIPTION:The Last Week Tonight host brings his stand-up to the Ryman on
+  Sunday at 8 p.m. Tickets. Details: https://weekendscout.app/e/nashville/j
+ ohn-oliver-ryman-2026-12-27/
+URL:https://weekendscout.app/e/nashville/john-oliver-ryman-2026-12-27/
 END:VEVENT
 BEGIN:VEVENT
 UID:nashville-nashville-ballet-nutcracker-sat-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261219T200000Z
-DTEND:20261219T220000Z
+DTSTAMP:20261221T085111Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
 SUMMARY:Nashville's Nutcracker
 LOCATION:TPAC Jackson Hall\, 505 Deaderick St\, Nashville\, TN 37243
-DESCRIPTION:Nashville Ballet's holiday production plays Friday at 7 p.m.\,
-  Saturday at 2 and 7 p.m. and Sunday at 2 p.m. It runs through Dec. 27. Ti
- ckets. Details: https://weekendscout.app/e/nashville/nashville-ballet-nutc
- racker/
-URL:https://weekendscout.app/e/nashville/nashville-ballet-nutcracker/
-END:VEVENT
-BEGIN:VEVENT
-UID:nashville-nashville-ballet-nutcracker-sat-1@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261220T010000Z
-DTEND:20261220T030000Z
-SUMMARY:Nashville's Nutcracker
-LOCATION:TPAC Jackson Hall\, 505 Deaderick St\, Nashville\, TN 37243
-DESCRIPTION:Nashville Ballet's holiday production plays Friday at 7 p.m.\,
-  Saturday at 2 and 7 p.m. and Sunday at 2 p.m. It runs through Dec. 27. Ti
- ckets. Details: https://weekendscout.app/e/nashville/nashville-ballet-nutc
- racker/
+DESCRIPTION:Final weekend of Nashville Ballet's holiday production\, set t
+ o live music by the Nashville Symphony. It closes Sunday\; check TPAC for 
+ showtimes. Tickets. Details: https://weekendscout.app/e/nashville/nashvill
+ e-ballet-nutcracker/
 URL:https://weekendscout.app/e/nashville/nashville-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:nashville-nashville-ballet-nutcracker-sun-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261220T200000Z
-DTEND:20261220T220000Z
+DTSTAMP:20261221T085111Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
 SUMMARY:Nashville's Nutcracker
 LOCATION:TPAC Jackson Hall\, 505 Deaderick St\, Nashville\, TN 37243
-DESCRIPTION:Nashville Ballet's holiday production plays Friday at 7 p.m.\,
-  Saturday at 2 and 7 p.m. and Sunday at 2 p.m. It runs through Dec. 27. Ti
- ckets. Details: https://weekendscout.app/e/nashville/nashville-ballet-nutc
- racker/
+DESCRIPTION:Final weekend of Nashville Ballet's holiday production\, set t
+ o live music by the Nashville Symphony. It closes Sunday\; check TPAC for 
+ showtimes. Tickets. Details: https://weekendscout.app/e/nashville/nashvill
+ e-ballet-nutcracker/
 URL:https://weekendscout.app/e/nashville/nashville-ballet-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
-UID:nashville-nashville-rep-frozen-fri-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261218T200000Z
-DTEND:20261218T220000Z
-SUMMARY:Disney's Frozen: The Broadway Musical
-LOCATION:TPAC Polk Theater\, 505 Deaderick St\, Nashville\, TN 37243
-DESCRIPTION:Nashville Repertory Theatre stages the Frozen musical at TPAC.
-  Friday's 2 p.m. show is a relaxed performance\; the show runs about 2 hou
- rs 15 minutes. From $38.50. Details: https://weekendscout.app/e/nashville/
- nashville-rep-frozen/
-URL:https://weekendscout.app/e/nashville/nashville-rep-frozen/
+UID:nashville-aaron-weber-brian-bates-zanies-2026-sat-0@weekendscout.app
+DTSTAMP:20261221T085111Z
+DTSTART:20261227T000000Z
+DTEND:20261227T020000Z
+SUMMARY:Aaron Weber & Brian Bates
+LOCATION:Zanies Comedy Club\, 2025 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Aaron Weber and Brian Bates share the Zanies stage for two sho
+ ws Saturday and one Sunday. Ages 18 and up\; bring a photo ID. $26–$38. 
+ Details: https://weekendscout.app/e/nashville/aaron-weber-brian-bates-zani
+ es-2026/
+URL:https://weekendscout.app/e/nashville/aaron-weber-brian-bates-zanies-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:nashville-nashville-rep-frozen-fri-1@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261219T013000Z
-DTEND:20261219T033000Z
-SUMMARY:Disney's Frozen: The Broadway Musical
-LOCATION:TPAC Polk Theater\, 505 Deaderick St\, Nashville\, TN 37243
-DESCRIPTION:Nashville Repertory Theatre stages the Frozen musical at TPAC.
-  Friday's 2 p.m. show is a relaxed performance\; the show runs about 2 hou
- rs 15 minutes. From $38.50. Details: https://weekendscout.app/e/nashville/
- nashville-rep-frozen/
-URL:https://weekendscout.app/e/nashville/nashville-rep-frozen/
+UID:nashville-aaron-weber-brian-bates-zanies-2026-sat-1@weekendscout.app
+DTSTAMP:20261221T085111Z
+DTSTART:20261227T023000Z
+DTEND:20261227T043000Z
+SUMMARY:Aaron Weber & Brian Bates
+LOCATION:Zanies Comedy Club\, 2025 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Aaron Weber and Brian Bates share the Zanies stage for two sho
+ ws Saturday and one Sunday. Ages 18 and up\; bring a photo ID. $26–$38. 
+ Details: https://weekendscout.app/e/nashville/aaron-weber-brian-bates-zani
+ es-2026/
+URL:https://weekendscout.app/e/nashville/aaron-weber-brian-bates-zanies-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:nashville-nashville-rep-frozen-sat-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261219T200000Z
-DTEND:20261219T220000Z
-SUMMARY:Disney's Frozen: The Broadway Musical
-LOCATION:TPAC Polk Theater\, 505 Deaderick St\, Nashville\, TN 37243
-DESCRIPTION:Nashville Repertory Theatre stages the Frozen musical at TPAC.
-  Friday's 2 p.m. show is a relaxed performance\; the show runs about 2 hou
- rs 15 minutes. From $38.50. Details: https://weekendscout.app/e/nashville/
- nashville-rep-frozen/
-URL:https://weekendscout.app/e/nashville/nashville-rep-frozen/
+UID:nashville-aaron-weber-brian-bates-zanies-2026-sun-0@weekendscout.app
+DTSTAMP:20261221T085111Z
+DTSTART:20261228T000000Z
+DTEND:20261228T020000Z
+SUMMARY:Aaron Weber & Brian Bates
+LOCATION:Zanies Comedy Club\, 2025 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:Aaron Weber and Brian Bates share the Zanies stage for two sho
+ ws Saturday and one Sunday. Ages 18 and up\; bring a photo ID. $26–$38. 
+ Details: https://weekendscout.app/e/nashville/aaron-weber-brian-bates-zani
+ es-2026/
+URL:https://weekendscout.app/e/nashville/aaron-weber-brian-bates-zanies-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:nashville-nashville-rep-frozen-sat-1@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261220T013000Z
-DTEND:20261220T033000Z
-SUMMARY:Disney's Frozen: The Broadway Musical
-LOCATION:TPAC Polk Theater\, 505 Deaderick St\, Nashville\, TN 37243
-DESCRIPTION:Nashville Repertory Theatre stages the Frozen musical at TPAC.
-  Friday's 2 p.m. show is a relaxed performance\; the show runs about 2 hou
- rs 15 minutes. From $38.50. Details: https://weekendscout.app/e/nashville/
- nashville-rep-frozen/
-URL:https://weekendscout.app/e/nashville/nashville-rep-frozen/
+UID:nashville-zanies-comedy-allstars-lab-2026-12-26-sat-0@weekendscout.app
+DTSTAMP:20261221T085111Z
+DTSTART:20261227T003000Z
+DTEND:20261227T023000Z
+SUMMARY:Zanies Comedy Allstars
+LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:A stand-up showcase in the smaller room next door to Zanies\, 
+ with two shows Saturday and one Sunday. Ages 18 and up. $17. Details: http
+ s://weekendscout.app/e/nashville/zanies-comedy-allstars-lab-2026-12-26/
+URL:https://weekendscout.app/e/nashville/zanies-comedy-allstars-lab-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
-UID:nashville-nashville-rep-frozen-sun-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261220T200000Z
-DTEND:20261220T220000Z
-SUMMARY:Disney's Frozen: The Broadway Musical
-LOCATION:TPAC Polk Theater\, 505 Deaderick St\, Nashville\, TN 37243
-DESCRIPTION:Nashville Repertory Theatre stages the Frozen musical at TPAC.
-  Friday's 2 p.m. show is a relaxed performance\; the show runs about 2 hou
- rs 15 minutes. From $38.50. Details: https://weekendscout.app/e/nashville/
- nashville-rep-frozen/
-URL:https://weekendscout.app/e/nashville/nashville-rep-frozen/
+UID:nashville-zanies-comedy-allstars-lab-2026-12-26-sat-1@weekendscout.app
+DTSTAMP:20261221T085111Z
+DTSTART:20261227T024500Z
+DTEND:20261227T044500Z
+SUMMARY:Zanies Comedy Allstars
+LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:A stand-up showcase in the smaller room next door to Zanies\, 
+ with two shows Saturday and one Sunday. Ages 18 and up. $17. Details: http
+ s://weekendscout.app/e/nashville/zanies-comedy-allstars-lab-2026-12-26/
+URL:https://weekendscout.app/e/nashville/zanies-comedy-allstars-lab-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
-UID:nashville-nashville-symphony-messiah-2026-fri-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261219T013000Z
-DTEND:20261219T033000Z
-SUMMARY:Handel's Messiah
-LOCATION:Schermerhorn Symphony Center\, 1 Symphony Pl\, Nashville\, TN 372
- 01
-DESCRIPTION:The Nashville Symphony and Chorus perform Handel's Messiah\, c
- onducted by Nathan Aspinall\, Friday and Saturday at 7:30 p.m. and Sunday 
- at 2 p.m. Tickets. Details: https://weekendscout.app/e/nashville/nashville
- -symphony-messiah-2026/
-URL:https://weekendscout.app/e/nashville/nashville-symphony-messiah-2026/
+UID:nashville-zanies-comedy-allstars-lab-2026-12-26-sun-0@weekendscout.app
+DTSTAMP:20261221T085111Z
+DTSTART:20261228T003000Z
+DTEND:20261228T023000Z
+SUMMARY:Zanies Comedy Allstars
+LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:A stand-up showcase in the smaller room next door to Zanies\, 
+ with two shows Saturday and one Sunday. Ages 18 and up. $17. Details: http
+ s://weekendscout.app/e/nashville/zanies-comedy-allstars-lab-2026-12-26/
+URL:https://weekendscout.app/e/nashville/zanies-comedy-allstars-lab-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
-UID:nashville-nashville-symphony-messiah-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261220T013000Z
-DTEND:20261220T033000Z
-SUMMARY:Handel's Messiah
-LOCATION:Schermerhorn Symphony Center\, 1 Symphony Pl\, Nashville\, TN 372
- 01
-DESCRIPTION:The Nashville Symphony and Chorus perform Handel's Messiah\, c
- onducted by Nathan Aspinall\, Friday and Saturday at 7:30 p.m. and Sunday 
- at 2 p.m. Tickets. Details: https://weekendscout.app/e/nashville/nashville
- -symphony-messiah-2026/
-URL:https://weekendscout.app/e/nashville/nashville-symphony-messiah-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:nashville-nashville-symphony-messiah-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261220T200000Z
-DTEND:20261220T220000Z
-SUMMARY:Handel's Messiah
-LOCATION:Schermerhorn Symphony Center\, 1 Symphony Pl\, Nashville\, TN 372
- 01
-DESCRIPTION:The Nashville Symphony and Chorus perform Handel's Messiah\, c
- onducted by Nathan Aspinall\, Friday and Saturday at 7:30 p.m. and Sunday 
- at 2 p.m. Tickets. Details: https://weekendscout.app/e/nashville/nashville
- -symphony-messiah-2026/
-URL:https://weekendscout.app/e/nashville/nashville-symphony-messiah-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:nashville-amy-grant-vince-gill-christmas-ryman-sat-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261219T210000Z
-DTEND:20261219T230000Z
-SUMMARY:Amy Grant & Vince Gill Christmas at the Ryman
-LOCATION:Ryman Auditorium\, 116 Rep. John Lewis Way N\, Nashville\, TN 372
- 19
-DESCRIPTION:The couple's annual Christmas residency at the Ryman has two s
- hows Saturday and Sunday\, at 3 and 7:30 p.m. Only tickets bought from the
-  Ryman on AXS are accepted. Tickets. Details: https://weekendscout.app/e/n
- ashville/amy-grant-vince-gill-christmas-ryman/
-URL:https://weekendscout.app/e/nashville/amy-grant-vince-gill-christmas-ryman/
-END:VEVENT
-BEGIN:VEVENT
-UID:nashville-amy-grant-vince-gill-christmas-ryman-sat-1@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261220T013000Z
-DTEND:20261220T033000Z
-SUMMARY:Amy Grant & Vince Gill Christmas at the Ryman
-LOCATION:Ryman Auditorium\, 116 Rep. John Lewis Way N\, Nashville\, TN 372
- 19
-DESCRIPTION:The couple's annual Christmas residency at the Ryman has two s
- hows Saturday and Sunday\, at 3 and 7:30 p.m. Only tickets bought from the
-  Ryman on AXS are accepted. Tickets. Details: https://weekendscout.app/e/n
- ashville/amy-grant-vince-gill-christmas-ryman/
-URL:https://weekendscout.app/e/nashville/amy-grant-vince-gill-christmas-ryman/
-END:VEVENT
-BEGIN:VEVENT
-UID:nashville-amy-grant-vince-gill-christmas-ryman-sun-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261220T210000Z
-DTEND:20261220T230000Z
-SUMMARY:Amy Grant & Vince Gill Christmas at the Ryman
-LOCATION:Ryman Auditorium\, 116 Rep. John Lewis Way N\, Nashville\, TN 372
- 19
-DESCRIPTION:The couple's annual Christmas residency at the Ryman has two s
- hows Saturday and Sunday\, at 3 and 7:30 p.m. Only tickets bought from the
-  Ryman on AXS are accepted. Tickets. Details: https://weekendscout.app/e/n
- ashville/amy-grant-vince-gill-christmas-ryman/
-URL:https://weekendscout.app/e/nashville/amy-grant-vince-gill-christmas-ryman/
-END:VEVENT
-BEGIN:VEVENT
-UID:nashville-amy-grant-vince-gill-christmas-ryman-sun-1@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261221T013000Z
-DTEND:20261221T033000Z
-SUMMARY:Amy Grant & Vince Gill Christmas at the Ryman
-LOCATION:Ryman Auditorium\, 116 Rep. John Lewis Way N\, Nashville\, TN 372
- 19
-DESCRIPTION:The couple's annual Christmas residency at the Ryman has two s
- hows Saturday and Sunday\, at 3 and 7:30 p.m. Only tickets bought from the
-  Ryman on AXS are accepted. Tickets. Details: https://weekendscout.app/e/n
- ashville/amy-grant-vince-gill-christmas-ryman/
-URL:https://weekendscout.app/e/nashville/amy-grant-vince-gill-christmas-ryman/
-END:VEVENT
-BEGIN:VEVENT
-UID:nashville-for-king-country-drummer-boy-christmas-fri-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261219T010000Z
-DTEND:20261219T030000Z
-SUMMARY:for KING + COUNTRY: A Drummer Boy Christmas
-LOCATION:Grand Ole Opry House\, 600 Opry Mills Dr\, Nashville\, TN 37214
-DESCRIPTION:The Grammy-winning duo's holiday show wraps its four-night Opr
- y House run Friday at 7 p.m. Tickets. Details: https://weekendscout.app/e/
- nashville/for-king-country-drummer-boy-christmas/
-URL:https://weekendscout.app/e/nashville/for-king-country-drummer-boy-christmas/
-END:VEVENT
-BEGIN:VEVENT
-UID:nashville-grand-ole-opry-dec-19-20-sat-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261220T010000Z
-DTEND:20261220T030000Z
-SUMMARY:Grand Ole Opry
-LOCATION:Grand Ole Opry House\, 600 Opry Mills Dr\, Nashville\, TN 37214
-DESCRIPTION:Saturday's Opry 100 show features The Isaacs\, Connie Smith\, 
- John Conlee and Jonathan Cain\; Sunday's Opry Country Christmas has Jon Pa
- rdi\, Dailey & Vincent\, Riders In The Sky and Anne Wilson. Tickets. Detai
- ls: https://weekendscout.app/e/nashville/grand-ole-opry-dec-19-20/
-URL:https://weekendscout.app/e/nashville/grand-ole-opry-dec-19-20/
-END:VEVENT
-BEGIN:VEVENT
-UID:nashville-grand-ole-opry-dec-19-20-sun-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261221T010000Z
-DTEND:20261221T030000Z
-SUMMARY:Grand Ole Opry
-LOCATION:Grand Ole Opry House\, 600 Opry Mills Dr\, Nashville\, TN 37214
-DESCRIPTION:Saturday's Opry 100 show features The Isaacs\, Connie Smith\, 
- John Conlee and Jonathan Cain\; Sunday's Opry Country Christmas has Jon Pa
- rdi\, Dailey & Vincent\, Riders In The Sky and Anne Wilson. Tickets. Detai
- ls: https://weekendscout.app/e/nashville/grand-ole-opry-dec-19-20/
-URL:https://weekendscout.app/e/nashville/grand-ole-opry-dec-19-20/
-END:VEVENT
-BEGIN:VEVENT
-UID:nashville-titans-vs-colts-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261220T180000Z
-DTEND:20261220T200000Z
-SUMMARY:Titans vs. Indianapolis Colts
-LOCATION:Nissan Stadium\, 1 Titans Way\, Nashville\, TN 37213
-DESCRIPTION:The Tennessee Titans host the AFC South rival Colts on Sunday\
- , with kickoff at noon. Check ticket prices. Details: https://weekendscout
- .app/e/nashville/titans-vs-colts-2026/
-URL:https://weekendscout.app/e/nashville/titans-vs-colts-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:nashville-nashville-zoo-glow-wild-fri-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261218T230000Z
-DTEND:20261219T030000Z
-SUMMARY:Glow Wild at Nashville Zoo
-LOCATION:Nashville Zoo at Grassmere\, 3777 Nolensville Pike\, Nashville\, 
- TN 37211
-DESCRIPTION:The zoo's holiday lights event runs nightly 5 to 9 p.m. throug
- h Jan. 3\, with Santa visits and an outdoor ice rink (separate ticket). Ti
- ckets. Details: https://weekendscout.app/e/nashville/nashville-zoo-glow-wi
- ld/
-URL:https://weekendscout.app/e/nashville/nashville-zoo-glow-wild/
+UID:nashville-golden-girls-christmas-drag-brunch-2026-sat-0@weekendscout.app
+DTSTAMP:20261221T085111Z
+DTSTART:20261226T180000Z
+DTEND:20261226T200000Z
+SUMMARY:Golden Girls Christmas Drag Brunch
+LOCATION:The Lab at Zanies\, 2019 8th Ave S\, Nashville\, TN 37204
+DESCRIPTION:A holiday drag brunch with a Golden Girls theme\, Saturday at 
+ noon with doors at 11 a.m. Ages 18 and up. From $26.75. Details: https://w
+ eekendscout.app/e/nashville/golden-girls-christmas-drag-brunch-2026/
+URL:https://weekendscout.app/e/nashville/golden-girls-christmas-drag-brunch-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:nashville-nashville-zoo-glow-wild-sat-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261219T230000Z
-DTEND:20261220T030000Z
+DTSTAMP:20261221T085111Z
+DTSTART:20261226T230000Z
+DTEND:20261227T030000Z
 SUMMARY:Glow Wild at Nashville Zoo
 LOCATION:Nashville Zoo at Grassmere\, 3777 Nolensville Pike\, Nashville\, 
  TN 37211
-DESCRIPTION:The zoo's holiday lights event runs nightly 5 to 9 p.m. throug
- h Jan. 3\, with Santa visits and an outdoor ice rink (separate ticket). Ti
- ckets. Details: https://weekendscout.app/e/nashville/nashville-zoo-glow-wi
- ld/
+DESCRIPTION:The zoo's holiday lights run nightly from 5 to 9 p.m. through 
+ Jan. 3\, with an outdoor ice rink on a separate ticket. Tickets. Details: 
+ https://weekendscout.app/e/nashville/nashville-zoo-glow-wild/
 URL:https://weekendscout.app/e/nashville/nashville-zoo-glow-wild/
 END:VEVENT
 BEGIN:VEVENT
 UID:nashville-nashville-zoo-glow-wild-sun-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261220T230000Z
-DTEND:20261221T030000Z
+DTSTAMP:20261221T085111Z
+DTSTART:20261227T230000Z
+DTEND:20261228T030000Z
 SUMMARY:Glow Wild at Nashville Zoo
 LOCATION:Nashville Zoo at Grassmere\, 3777 Nolensville Pike\, Nashville\, 
  TN 37211
-DESCRIPTION:The zoo's holiday lights event runs nightly 5 to 9 p.m. throug
- h Jan. 3\, with Santa visits and an outdoor ice rink (separate ticket). Ti
- ckets. Details: https://weekendscout.app/e/nashville/nashville-zoo-glow-wi
- ld/
+DESCRIPTION:The zoo's holiday lights run nightly from 5 to 9 p.m. through 
+ Jan. 3\, with an outdoor ice rink on a separate ticket. Tickets. Details: 
+ https://weekendscout.app/e/nashville/nashville-zoo-glow-wild/
 URL:https://weekendscout.app/e/nashville/nashville-zoo-glow-wild/
 END:VEVENT
 BEGIN:VEVENT
-UID:nashville-cheekwood-holiday-lights-fri-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261218T223000Z
-DTEND:20261219T040000Z
-SUMMARY:Holiday LIGHTS at Cheekwood
-LOCATION:Cheekwood Estate & Gardens\, 1200 Forrest Park Dr\, Nashville\, T
- N 37205
-DESCRIPTION:Cheekwood's gardens glow with holiday lights nightly from 4:30
-  to 10 p.m. through Jan. 3\, with a holiday marketplace and firepits. Tick
- ets. Details: https://weekendscout.app/e/nashville/cheekwood-holiday-light
- s/
-URL:https://weekendscout.app/e/nashville/cheekwood-holiday-lights/
-END:VEVENT
-BEGIN:VEVENT
 UID:nashville-cheekwood-holiday-lights-sat-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261219T223000Z
-DTEND:20261220T040000Z
+DTSTAMP:20261221T085111Z
+DTSTART:20261226T223000Z
+DTEND:20261227T040000Z
 SUMMARY:Holiday LIGHTS at Cheekwood
 LOCATION:Cheekwood Estate & Gardens\, 1200 Forrest Park Dr\, Nashville\, T
  N 37205
 DESCRIPTION:Cheekwood's gardens glow with holiday lights nightly from 4:30
-  to 10 p.m. through Jan. 3\, with a holiday marketplace and firepits. Tick
- ets. Details: https://weekendscout.app/e/nashville/cheekwood-holiday-light
- s/
+  to 10 p.m. through Jan. 3\, with a marketplace and firepits. Tickets. Det
+ ails: https://weekendscout.app/e/nashville/cheekwood-holiday-lights/
 URL:https://weekendscout.app/e/nashville/cheekwood-holiday-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:nashville-cheekwood-holiday-lights-sun-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261220T223000Z
-DTEND:20261221T040000Z
+DTSTAMP:20261221T085111Z
+DTSTART:20261227T223000Z
+DTEND:20261228T040000Z
 SUMMARY:Holiday LIGHTS at Cheekwood
 LOCATION:Cheekwood Estate & Gardens\, 1200 Forrest Park Dr\, Nashville\, T
  N 37205
 DESCRIPTION:Cheekwood's gardens glow with holiday lights nightly from 4:30
-  to 10 p.m. through Jan. 3\, with a holiday marketplace and firepits. Tick
- ets. Details: https://weekendscout.app/e/nashville/cheekwood-holiday-light
- s/
+  to 10 p.m. through Jan. 3\, with a marketplace and firepits. Tickets. Det
+ ails: https://weekendscout.app/e/nashville/cheekwood-holiday-lights/
 URL:https://weekendscout.app/e/nashville/cheekwood-holiday-lights/
 END:VEVENT
 END:VCALENDAR

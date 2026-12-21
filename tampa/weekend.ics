@@ -8,315 +8,149 @@ X-WR-CALDESC:Hand-checked weekend picks in Tampa, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:tampa-winter-village-curtis-hixon-fri-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-TRANSP:TRANSPARENT
-SUMMARY:Winter Village
-LOCATION:Curtis Hixon Waterfront Park\, 600 N Ashley Dr\, Tampa\, FL 33602
-DESCRIPTION:Downtown's riverfront holiday village with an outdoor ice rink
- \, local holiday shops and park-wide lights\; entry is free\, and 75-minut
- e skate sessions are paid and best booked online. Free entry (skating extr
- a). Details: https://weekendscout.app/e/tampa/winter-village-curtis-hixon/
-URL:https://weekendscout.app/e/tampa/winter-village-curtis-hixon/
+UID:tampa-gaffigan-tampa-2026-sat-0@weekendscout.app
+DTSTAMP:20261221T085111Z
+DTSTART:20261227T000000Z
+DTEND:20261227T020000Z
+SUMMARY:Jim Gaffigan: Everything Is Wonderful! Tour
+LOCATION:Benchmark International Arena\, 401 Channelside Dr\, Tampa\, FL 3
+ 3602
+DESCRIPTION:Jim Gaffigan does an arena stand-up show the night after Chris
+ tmas. Doors open 60 to 90 minutes before the 7 p.m. start. Tickets. Detail
+ s: https://weekendscout.app/e/tampa/gaffigan-tampa-2026/
+URL:https://weekendscout.app/e/tampa/gaffigan-tampa-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:tampa-mark-viera-funny-bone-tampa-2026-sat-0@weekendscout.app
+DTSTAMP:20261221T085111Z
+DTSTART:20261226T233000Z
+DTEND:20261227T013000Z
+SUMMARY:Mark Viera: The Boricuas of Comedy Tour
+LOCATION:Funny Bone Comedy Club\, 1600 E 8th Ave\, Tampa\, FL 33605
+DESCRIPTION:Mark Viera headlines four stand-up shows over two nights at th
+ e Funny Bone in Centro Ybor. Ages 21 and up. $35–$40. Details: https://w
+ eekendscout.app/e/tampa/mark-viera-funny-bone-tampa-2026/
+URL:https://weekendscout.app/e/tampa/mark-viera-funny-bone-tampa-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:tampa-mark-viera-funny-bone-tampa-2026-sat-1@weekendscout.app
+DTSTAMP:20261221T085111Z
+DTSTART:20261227T024500Z
+DTEND:20261227T044500Z
+SUMMARY:Mark Viera: The Boricuas of Comedy Tour
+LOCATION:Funny Bone Comedy Club\, 1600 E 8th Ave\, Tampa\, FL 33605
+DESCRIPTION:Mark Viera headlines four stand-up shows over two nights at th
+ e Funny Bone in Centro Ybor. Ages 21 and up. $35–$40. Details: https://w
+ eekendscout.app/e/tampa/mark-viera-funny-bone-tampa-2026/
+URL:https://weekendscout.app/e/tampa/mark-viera-funny-bone-tampa-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:tampa-mark-viera-funny-bone-tampa-2026-sun-0@weekendscout.app
+DTSTAMP:20261221T085111Z
+DTSTART:20261227T230000Z
+DTEND:20261228T010000Z
+SUMMARY:Mark Viera: The Boricuas of Comedy Tour
+LOCATION:Funny Bone Comedy Club\, 1600 E 8th Ave\, Tampa\, FL 33605
+DESCRIPTION:Mark Viera headlines four stand-up shows over two nights at th
+ e Funny Bone in Centro Ybor. Ages 21 and up. $35–$40. Details: https://w
+ eekendscout.app/e/tampa/mark-viera-funny-bone-tampa-2026/
+URL:https://weekendscout.app/e/tampa/mark-viera-funny-bone-tampa-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:tampa-mark-viera-funny-bone-tampa-2026-sun-1@weekendscout.app
+DTSTAMP:20261221T085111Z
+DTSTART:20261228T014500Z
+DTEND:20261228T034500Z
+SUMMARY:Mark Viera: The Boricuas of Comedy Tour
+LOCATION:Funny Bone Comedy Club\, 1600 E 8th Ave\, Tampa\, FL 33605
+DESCRIPTION:Mark Viera headlines four stand-up shows over two nights at th
+ e Funny Bone in Centro Ybor. Ages 21 and up. $35–$40. Details: https://w
+ eekendscout.app/e/tampa/mark-viera-funny-bone-tampa-2026/
+URL:https://weekendscout.app/e/tampa/mark-viera-funny-bone-tampa-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:tampa-winter-village-curtis-hixon-sat-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
+DTSTAMP:20261221T085111Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
 SUMMARY:Winter Village
 LOCATION:Curtis Hixon Waterfront Park\, 600 N Ashley Dr\, Tampa\, FL 33602
-DESCRIPTION:Downtown's riverfront holiday village with an outdoor ice rink
- \, local holiday shops and park-wide lights\; entry is free\, and 75-minut
- e skate sessions are paid and best booked online. Free entry (skating extr
- a). Details: https://weekendscout.app/e/tampa/winter-village-curtis-hixon/
+DESCRIPTION:Riverfront holiday village with shops\, a cafe and an outdoor 
+ ice rink\, open through Jan. 3. A caroling quartet sings Saturday from 7 t
+ o 8 p.m. Skating must be booked online\; leashed dogs are welcome everywhe
+ re but the rink. Check the site for daily hours. Free entry (skating from 
+ $15). Details: https://weekendscout.app/e/tampa/winter-village-curtis-hixo
+ n/
 URL:https://weekendscout.app/e/tampa/winter-village-curtis-hixon/
 END:VEVENT
 BEGIN:VEVENT
 UID:tampa-winter-village-curtis-hixon-sun-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
+DTSTAMP:20261221T085111Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
 SUMMARY:Winter Village
 LOCATION:Curtis Hixon Waterfront Park\, 600 N Ashley Dr\, Tampa\, FL 33602
-DESCRIPTION:Downtown's riverfront holiday village with an outdoor ice rink
- \, local holiday shops and park-wide lights\; entry is free\, and 75-minut
- e skate sessions are paid and best booked online. Free entry (skating extr
- a). Details: https://weekendscout.app/e/tampa/winter-village-curtis-hixon/
+DESCRIPTION:Riverfront holiday village with shops\, a cafe and an outdoor 
+ ice rink\, open through Jan. 3. A caroling quartet sings Saturday from 7 t
+ o 8 p.m. Skating must be booked online\; leashed dogs are welcome everywhe
+ re but the rink. Check the site for daily hours. Free entry (skating from 
+ $15). Details: https://weekendscout.app/e/tampa/winter-village-curtis-hixo
+ n/
 URL:https://weekendscout.app/e/tampa/winter-village-curtis-hixon/
 END:VEVENT
 BEGIN:VEVENT
-UID:tampa-tfo-classical-christmas-straz-2026-fri-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261219T003000Z
-DTEND:20261219T023000Z
-SUMMARY:The Florida Orchestra Family Concert: Classical Christmas
-LOCATION:Straz Center\, Ferguson Hall\, 1010 N W C MacInnes Pl\, Tampa\, F
- L 33602
-DESCRIPTION:Michael Francis leads The Florida Orchestra\, the Master Chora
- le of Tampa Bay\, youth choirs and baritone Alex Boyd in Christmas favorit
- es from Bach\, Handel and Tchaikovsky. The program repeats Saturday at the
-  Mahaffey Theater in St. Petersburg. Tickets. Details: https://weekendscou
- t.app/e/tampa/tfo-classical-christmas-straz-2026/
-URL:https://weekendscout.app/e/tampa/tfo-classical-christmas-straz-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:tampa-next-generation-ballet-nutcracker-2026-fri-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-TRANSP:TRANSPARENT
-SUMMARY:Next Generation Ballet: Nutcracker
-LOCATION:Straz Center\, Morsani Hall\, 1010 N W C MacInnes Pl\, Tampa\, FL
-  33602
-DESCRIPTION:The Straz Center's pre-professional ballet company stages its 
- annual Nutcracker\, running Dec. 18–22. Check the Straz Center page for 
- performance times. Tickets. Details: https://weekendscout.app/e/tampa/next
- -generation-ballet-nutcracker-2026/
-URL:https://weekendscout.app/e/tampa/next-generation-ballet-nutcracker-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:tampa-next-generation-ballet-nutcracker-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-TRANSP:TRANSPARENT
-SUMMARY:Next Generation Ballet: Nutcracker
-LOCATION:Straz Center\, Morsani Hall\, 1010 N W C MacInnes Pl\, Tampa\, FL
-  33602
-DESCRIPTION:The Straz Center's pre-professional ballet company stages its 
- annual Nutcracker\, running Dec. 18–22. Check the Straz Center page for 
- performance times. Tickets. Details: https://weekendscout.app/e/tampa/next
- -generation-ballet-nutcracker-2026/
-URL:https://weekendscout.app/e/tampa/next-generation-ballet-nutcracker-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:tampa-next-generation-ballet-nutcracker-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-TRANSP:TRANSPARENT
-SUMMARY:Next Generation Ballet: Nutcracker
-LOCATION:Straz Center\, Morsani Hall\, 1010 N W C MacInnes Pl\, Tampa\, FL
-  33602
-DESCRIPTION:The Straz Center's pre-professional ballet company stages its 
- annual Nutcracker\, running Dec. 18–22. Check the Straz Center page for 
- performance times. Tickets. Details: https://weekendscout.app/e/tampa/next
- -generation-ballet-nutcracker-2026/
-URL:https://weekendscout.app/e/tampa/next-generation-ballet-nutcracker-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:tampa-holiday-lighted-boat-parade-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261219T231500Z
-DTEND:20261220T013000Z
-SUMMARY:Holiday Lighted Boat Parade
+UID:tampa-winter-village-silent-disco-2026-sat-0@weekendscout.app
+DTSTAMP:20261221T085111Z
+DTSTART:20261226T230000Z
+DTEND:20261227T020000Z
+SUMMARY:Silent Disco at Winter Village
 LOCATION:Curtis Hixon Waterfront Park\, 600 N Ashley Dr\, Tampa\, FL 33602
-DESCRIPTION:Decorated boats light up the Hillsborough River\, cruising fro
- m Davis Islands up to the Heights and back to Sparkman Wharf. Watch for fr
- ee from anywhere along the Tampa Riverwalk\, including Curtis Hixon Park. 
- Free. Details: https://weekendscout.app/e/tampa/holiday-lighted-boat-parad
- e-2026/
-URL:https://weekendscout.app/e/tampa/holiday-lighted-boat-parade-2026/
+DESCRIPTION:Winter Village runs a silent disco from 6 to 9 p.m. Thursdays 
+ through Sundays. Confirm on the site before you go\, since holiday-week ho
+ urs can change. Check prices. Details: https://weekendscout.app/e/tampa/wi
+ nter-village-silent-disco-2026/
+URL:https://weekendscout.app/e/tampa/winter-village-silent-disco-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:tampa-zootampa-christmas-in-the-wild-2026-fri-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261218T210000Z
-DTEND:20261218T230000Z
-SUMMARY:Christmas in the Wild
-LOCATION:ZooTampa at Lowry Park\, 1101 W Sligh Ave\, Tampa\, FL 33604
-DESCRIPTION:ZooTampa's evening holiday festival with more than a million l
- ights after regular zoo hours. Reserve an entry time between 4 and 7 p.m.\
- ; members get in free. $34.95 (2 and under free). Details: https://weekend
- scout.app/e/tampa/zootampa-christmas-in-the-wild-2026/
-URL:https://weekendscout.app/e/tampa/zootampa-christmas-in-the-wild-2026/
+UID:tampa-winter-village-silent-disco-2026-sun-0@weekendscout.app
+DTSTAMP:20261221T085111Z
+DTSTART:20261227T230000Z
+DTEND:20261228T020000Z
+SUMMARY:Silent Disco at Winter Village
+LOCATION:Curtis Hixon Waterfront Park\, 600 N Ashley Dr\, Tampa\, FL 33602
+DESCRIPTION:Winter Village runs a silent disco from 6 to 9 p.m. Thursdays 
+ through Sundays. Confirm on the site before you go\, since holiday-week ho
+ urs can change. Check prices. Details: https://weekendscout.app/e/tampa/wi
+ nter-village-silent-disco-2026/
+URL:https://weekendscout.app/e/tampa/winter-village-silent-disco-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:tampa-zootampa-christmas-in-the-wild-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261219T210000Z
-DTEND:20261219T230000Z
-SUMMARY:Christmas in the Wild
-LOCATION:ZooTampa at Lowry Park\, 1101 W Sligh Ave\, Tampa\, FL 33604
-DESCRIPTION:ZooTampa's evening holiday festival with more than a million l
- ights after regular zoo hours. Reserve an entry time between 4 and 7 p.m.\
- ; members get in free. $34.95 (2 and under free). Details: https://weekend
- scout.app/e/tampa/zootampa-christmas-in-the-wild-2026/
-URL:https://weekendscout.app/e/tampa/zootampa-christmas-in-the-wild-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:tampa-zootampa-christmas-in-the-wild-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261220T210000Z
-DTEND:20261220T230000Z
-SUMMARY:Christmas in the Wild
-LOCATION:ZooTampa at Lowry Park\, 1101 W Sligh Ave\, Tampa\, FL 33604
-DESCRIPTION:ZooTampa's evening holiday festival with more than a million l
- ights after regular zoo hours. Reserve an entry time between 4 and 7 p.m.\
- ; members get in free. $34.95 (2 and under free). Details: https://weekend
- scout.app/e/tampa/zootampa-christmas-in-the-wild-2026/
-URL:https://weekendscout.app/e/tampa/zootampa-christmas-in-the-wild-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:tampa-its-a-wonderful-life-tampa-theatre-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261219T200000Z
-DTEND:20261219T220000Z
-SUMMARY:It's a Wonderful Life (1946)
+UID:tampa-narnia-tampa-theatre-2026-sun-0@weekendscout.app
+DTSTAMP:20261221T085111Z
+DTSTART:20261227T200000Z
+DTEND:20261227T220000Z
+SUMMARY:The Chronicles of Narnia: The Lion\, the Witch and the Wardrobe (2
+ 005)
 LOCATION:Tampa Theatre\, 711 N Franklin St\, Tampa\, FL 33602
-DESCRIPTION:Frank Capra's Christmas classic (PG) on the big screen in the 
- historic movie palace\, part of the Holiday Classics series. Open seating\
- ; doors open an hour before. $13. Details: https://weekendscout.app/e/tamp
- a/its-a-wonderful-life-tampa-theatre-2026/
-URL:https://weekendscout.app/e/tampa/its-a-wonderful-life-tampa-theatre-2026/
+DESCRIPTION:The fantasy adventure plays on the big screen in the historic 
+ movie palace\, part of the Holiday Classics series. The theater is wheelch
+ air accessible. Tickets. Details: https://weekendscout.app/e/tampa/narnia-
+ tampa-theatre-2026/
+URL:https://weekendscout.app/e/tampa/narnia-tampa-theatre-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:tampa-its-a-wonderful-life-tampa-theatre-2026-sat-1@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261220T000000Z
-DTEND:20261220T020000Z
-SUMMARY:It's a Wonderful Life (1946)
+UID:tampa-fargo-tampa-theatre-2026-sat-0@weekendscout.app
+DTSTAMP:20261221T085111Z
+DTSTART:20261227T031500Z
+DTEND:20261227T051500Z
+SUMMARY:Fargo (1996)
 LOCATION:Tampa Theatre\, 711 N Franklin St\, Tampa\, FL 33602
-DESCRIPTION:Frank Capra's Christmas classic (PG) on the big screen in the 
- historic movie palace\, part of the Holiday Classics series. Open seating\
- ; doors open an hour before. $13. Details: https://weekendscout.app/e/tamp
- a/its-a-wonderful-life-tampa-theatre-2026/
-URL:https://weekendscout.app/e/tampa/its-a-wonderful-life-tampa-theatre-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:tampa-its-a-wonderful-life-tampa-theatre-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261220T200000Z
-DTEND:20261220T220000Z
-SUMMARY:It's a Wonderful Life (1946)
-LOCATION:Tampa Theatre\, 711 N Franklin St\, Tampa\, FL 33602
-DESCRIPTION:Frank Capra's Christmas classic (PG) on the big screen in the 
- historic movie palace\, part of the Holiday Classics series. Open seating\
- ; doors open an hour before. $13. Details: https://weekendscout.app/e/tamp
- a/its-a-wonderful-life-tampa-theatre-2026/
-URL:https://weekendscout.app/e/tampa/its-a-wonderful-life-tampa-theatre-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:tampa-its-a-wonderful-life-tampa-theatre-2026-sun-1@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261221T000000Z
-DTEND:20261221T020000Z
-SUMMARY:It's a Wonderful Life (1946)
-LOCATION:Tampa Theatre\, 711 N Franklin St\, Tampa\, FL 33602
-DESCRIPTION:Frank Capra's Christmas classic (PG) on the big screen in the 
- historic movie palace\, part of the Holiday Classics series. Open seating\
- ; doors open an hour before. $13. Details: https://weekendscout.app/e/tamp
- a/its-a-wonderful-life-tampa-theatre-2026/
-URL:https://weekendscout.app/e/tampa/its-a-wonderful-life-tampa-theatre-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:tampa-sommore-funny-bone-tampa-2026-fri-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261219T000000Z
-DTEND:20261219T020000Z
-SUMMARY:Sommore
-LOCATION:Funny Bone Comedy Club\, 1600 E 8th Ave\, Tampa\, FL 33605
-DESCRIPTION:Comedian Sommore brings five stand-up shows over three nights 
- to the Funny Bone in Centro Ybor. Doors open about an hour before each sho
- w. From $47. Details: https://weekendscout.app/e/tampa/sommore-funny-bone-
- tampa-2026/
-URL:https://weekendscout.app/e/tampa/sommore-funny-bone-tampa-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:tampa-sommore-funny-bone-tampa-2026-fri-1@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261219T024500Z
-DTEND:20261219T044500Z
-SUMMARY:Sommore
-LOCATION:Funny Bone Comedy Club\, 1600 E 8th Ave\, Tampa\, FL 33605
-DESCRIPTION:Comedian Sommore brings five stand-up shows over three nights 
- to the Funny Bone in Centro Ybor. Doors open about an hour before each sho
- w. From $47. Details: https://weekendscout.app/e/tampa/sommore-funny-bone-
- tampa-2026/
-URL:https://weekendscout.app/e/tampa/sommore-funny-bone-tampa-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:tampa-sommore-funny-bone-tampa-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261219T233000Z
-DTEND:20261220T013000Z
-SUMMARY:Sommore
-LOCATION:Funny Bone Comedy Club\, 1600 E 8th Ave\, Tampa\, FL 33605
-DESCRIPTION:Comedian Sommore brings five stand-up shows over three nights 
- to the Funny Bone in Centro Ybor. Doors open about an hour before each sho
- w. From $47. Details: https://weekendscout.app/e/tampa/sommore-funny-bone-
- tampa-2026/
-URL:https://weekendscout.app/e/tampa/sommore-funny-bone-tampa-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:tampa-sommore-funny-bone-tampa-2026-sat-1@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261220T021500Z
-DTEND:20261220T041500Z
-SUMMARY:Sommore
-LOCATION:Funny Bone Comedy Club\, 1600 E 8th Ave\, Tampa\, FL 33605
-DESCRIPTION:Comedian Sommore brings five stand-up shows over three nights 
- to the Funny Bone in Centro Ybor. Doors open about an hour before each sho
- w. From $47. Details: https://weekendscout.app/e/tampa/sommore-funny-bone-
- tampa-2026/
-URL:https://weekendscout.app/e/tampa/sommore-funny-bone-tampa-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:tampa-sommore-funny-bone-tampa-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261220T230000Z
-DTEND:20261221T010000Z
-SUMMARY:Sommore
-LOCATION:Funny Bone Comedy Club\, 1600 E 8th Ave\, Tampa\, FL 33605
-DESCRIPTION:Comedian Sommore brings five stand-up shows over three nights 
- to the Funny Bone in Centro Ybor. Doors open about an hour before each sho
- w. From $47. Details: https://weekendscout.app/e/tampa/sommore-funny-bone-
- tampa-2026/
-URL:https://weekendscout.app/e/tampa/sommore-funny-bone-tampa-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:tampa-buccaneers-vs-saints-2026-12-20-sun-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261220T180000Z
-DTEND:20261220T200000Z
-SUMMARY:Buccaneers vs. Saints
-LOCATION:Raymond James Stadium\, 4201 N Dale Mabry Hwy\, Tampa\, FL 33607
-DESCRIPTION:The Bucs host NFC South rival New Orleans in a Week 15 home ga
- me. Tickets. Details: https://weekendscout.app/e/tampa/buccaneers-vs-saint
- s-2026-12-20/
-URL:https://weekendscout.app/e/tampa/buccaneers-vs-saints-2026-12-20/
-END:VEVENT
-BEGIN:VEVENT
-UID:tampa-trans-siberian-orchestra-tampa-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261220T200000Z
-DTEND:20261220T220000Z
-SUMMARY:Trans-Siberian Orchestra: The Ghosts of Christmas Eve
-LOCATION:Benchmark International Arena\, 401 Channelside Dr\, Tampa\, FL 3
- 3602
-DESCRIPTION:Trans-Siberian Orchestra brings its 30th-anniversary tour of t
- he rock-opera Christmas show for a matinee and an evening performance. Doo
- rs open an hour before each show. Tickets. Details: https://weekendscout.a
- pp/e/tampa/trans-siberian-orchestra-tampa-2026/
-URL:https://weekendscout.app/e/tampa/trans-siberian-orchestra-tampa-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:tampa-trans-siberian-orchestra-tampa-2026-sun-1@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261221T003000Z
-DTEND:20261221T023000Z
-SUMMARY:Trans-Siberian Orchestra: The Ghosts of Christmas Eve
-LOCATION:Benchmark International Arena\, 401 Channelside Dr\, Tampa\, FL 3
- 3602
-DESCRIPTION:Trans-Siberian Orchestra brings its 30th-anniversary tour of t
- he rock-opera Christmas show for a matinee and an evening performance. Doo
- rs open an hour before each show. Tickets. Details: https://weekendscout.a
- pp/e/tampa/trans-siberian-orchestra-tampa-2026/
-URL:https://weekendscout.app/e/tampa/trans-siberian-orchestra-tampa-2026/
+DESCRIPTION:A late-night screening of the Coen brothers' snowbound crime c
+ lassic in the REWIND Classics series. The theater is wheelchair accessible
+ . Tickets. Details: https://weekendscout.app/e/tampa/fargo-tampa-theatre-2
+ 026/
+URL:https://weekendscout.app/e/tampa/fargo-tampa-theatre-2026/
 END:VEVENT
 END:VCALENDAR

@@ -8,336 +8,109 @@ X-WR-CALDESC:Hand-checked weekend picks in Charlotte, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:charlotte-charlotte-ballet-nutcracker-2026-fri-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261219T003000Z
-DTEND:20261219T023000Z
-SUMMARY:Charlotte Ballet: Nutcracker
-LOCATION:Belk Theater\, 130 N Tryon St\, Charlotte\, NC 28202
-DESCRIPTION:Charlotte Ballet’s Nutcracker\, with the Charlotte Symphony 
- in the pit\, plays five shows this weekend before closing Dec 23. From $35
- . Details: https://weekendscout.app/e/charlotte/charlotte-ballet-nutcracke
- r-2026/
-URL:https://weekendscout.app/e/charlotte/charlotte-ballet-nutcracker-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:charlotte-charlotte-ballet-nutcracker-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261219T190000Z
-DTEND:20261219T210000Z
-SUMMARY:Charlotte Ballet: Nutcracker
-LOCATION:Belk Theater\, 130 N Tryon St\, Charlotte\, NC 28202
-DESCRIPTION:Charlotte Ballet’s Nutcracker\, with the Charlotte Symphony 
- in the pit\, plays five shows this weekend before closing Dec 23. From $35
- . Details: https://weekendscout.app/e/charlotte/charlotte-ballet-nutcracke
- r-2026/
-URL:https://weekendscout.app/e/charlotte/charlotte-ballet-nutcracker-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:charlotte-charlotte-ballet-nutcracker-2026-sat-1@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261220T000000Z
-DTEND:20261220T020000Z
-SUMMARY:Charlotte Ballet: Nutcracker
-LOCATION:Belk Theater\, 130 N Tryon St\, Charlotte\, NC 28202
-DESCRIPTION:Charlotte Ballet’s Nutcracker\, with the Charlotte Symphony 
- in the pit\, plays five shows this weekend before closing Dec 23. From $35
- . Details: https://weekendscout.app/e/charlotte/charlotte-ballet-nutcracke
- r-2026/
-URL:https://weekendscout.app/e/charlotte/charlotte-ballet-nutcracker-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:charlotte-charlotte-ballet-nutcracker-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261220T190000Z
-DTEND:20261220T210000Z
-SUMMARY:Charlotte Ballet: Nutcracker
-LOCATION:Belk Theater\, 130 N Tryon St\, Charlotte\, NC 28202
-DESCRIPTION:Charlotte Ballet’s Nutcracker\, with the Charlotte Symphony 
- in the pit\, plays five shows this weekend before closing Dec 23. From $35
- . Details: https://weekendscout.app/e/charlotte/charlotte-ballet-nutcracke
- r-2026/
-URL:https://weekendscout.app/e/charlotte/charlotte-ballet-nutcracker-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:charlotte-charlotte-ballet-nutcracker-2026-sun-1@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261221T000000Z
-DTEND:20261221T020000Z
-SUMMARY:Charlotte Ballet: Nutcracker
-LOCATION:Belk Theater\, 130 N Tryon St\, Charlotte\, NC 28202
-DESCRIPTION:Charlotte Ballet’s Nutcracker\, with the Charlotte Symphony 
- in the pit\, plays five shows this weekend before closing Dec 23. From $35
- . Details: https://weekendscout.app/e/charlotte/charlotte-ballet-nutcracke
- r-2026/
-URL:https://weekendscout.app/e/charlotte/charlotte-ballet-nutcracker-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:charlotte-cso-holiday-pops-2026-fri-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261219T003000Z
-DTEND:20261219T023000Z
-SUMMARY:Charlotte Symphony: Holiday Pops
-LOCATION:Knight Theater\, 550 S Tryon St\, Charlotte\, NC 28202
-DESCRIPTION:The Charlotte Symphony plays carols and holiday favorites like
-  “The Twelve Days of Christmas\,” with a visit from Santa and friends.
-  From $37.02. Details: https://weekendscout.app/e/charlotte/cso-holiday-po
- ps-2026/
-URL:https://weekendscout.app/e/charlotte/cso-holiday-pops-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:charlotte-cso-holiday-pops-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261220T003000Z
-DTEND:20261220T023000Z
-SUMMARY:Charlotte Symphony: Holiday Pops
-LOCATION:Knight Theater\, 550 S Tryon St\, Charlotte\, NC 28202
-DESCRIPTION:The Charlotte Symphony plays carols and holiday favorites like
-  “The Twelve Days of Christmas\,” with a visit from Santa and friends.
-  From $37.02. Details: https://weekendscout.app/e/charlotte/cso-holiday-po
- ps-2026/
-URL:https://weekendscout.app/e/charlotte/cso-holiday-pops-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:charlotte-cso-holiday-pops-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261220T200000Z
-DTEND:20261220T220000Z
-SUMMARY:Charlotte Symphony: Holiday Pops
-LOCATION:Knight Theater\, 550 S Tryon St\, Charlotte\, NC 28202
-DESCRIPTION:The Charlotte Symphony plays carols and holiday favorites like
-  “The Twelve Days of Christmas\,” with a visit from Santa and friends.
-  From $37.02. Details: https://weekendscout.app/e/charlotte/cso-holiday-po
- ps-2026/
-URL:https://weekendscout.app/e/charlotte/cso-holiday-pops-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:charlotte-theatre-charlotte-christmas-carol-2026-fri-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261219T003000Z
-DTEND:20261219T023000Z
-SUMMARY:A Christmas Carol
-LOCATION:Theatre Charlotte\, 501 Queens Rd\, Charlotte\, NC 28207
-DESCRIPTION:Theatre Charlotte’s 20th-anniversary staging of the Dickens 
- classic plays its final weekend in Myers Park. From $24. Details: https://
- weekendscout.app/e/charlotte/theatre-charlotte-christmas-carol-2026/
-URL:https://weekendscout.app/e/charlotte/theatre-charlotte-christmas-carol-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:charlotte-theatre-charlotte-christmas-carol-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261219T193000Z
-DTEND:20261219T213000Z
-SUMMARY:A Christmas Carol
-LOCATION:Theatre Charlotte\, 501 Queens Rd\, Charlotte\, NC 28207
-DESCRIPTION:Theatre Charlotte’s 20th-anniversary staging of the Dickens 
- classic plays its final weekend in Myers Park. From $24. Details: https://
- weekendscout.app/e/charlotte/theatre-charlotte-christmas-carol-2026/
-URL:https://weekendscout.app/e/charlotte/theatre-charlotte-christmas-carol-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:charlotte-theatre-charlotte-christmas-carol-2026-sat-1@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261220T003000Z
-DTEND:20261220T023000Z
-SUMMARY:A Christmas Carol
-LOCATION:Theatre Charlotte\, 501 Queens Rd\, Charlotte\, NC 28207
-DESCRIPTION:Theatre Charlotte’s 20th-anniversary staging of the Dickens 
- classic plays its final weekend in Myers Park. From $24. Details: https://
- weekendscout.app/e/charlotte/theatre-charlotte-christmas-carol-2026/
-URL:https://weekendscout.app/e/charlotte/theatre-charlotte-christmas-carol-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:charlotte-theatre-charlotte-christmas-carol-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261220T193000Z
-DTEND:20261220T213000Z
-SUMMARY:A Christmas Carol
-LOCATION:Theatre Charlotte\, 501 Queens Rd\, Charlotte\, NC 28207
-DESCRIPTION:Theatre Charlotte’s 20th-anniversary staging of the Dickens 
- classic plays its final weekend in Myers Park. From $24. Details: https://
- weekendscout.app/e/charlotte/theatre-charlotte-christmas-carol-2026/
-URL:https://weekendscout.app/e/charlotte/theatre-charlotte-christmas-carol-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:charlotte-jodeci-charlotte-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261220T010000Z
-DTEND:20261220T030000Z
-SUMMARY:Jodeci: 35th Anniversary Tour of Forever My Lady
-LOCATION:Ovens Auditorium\, 2700 E Independence Blvd\, Charlotte\, NC 2820
- 5
-DESCRIPTION:Charlotte’s own Jodeci close their Forever My Lady anniversa
- ry tour with hometown shows Saturday and Sunday at 8 p.m. Check ticket pri
- ces. Details: https://weekendscout.app/e/charlotte/jodeci-charlotte-2026/
-URL:https://weekendscout.app/e/charlotte/jodeci-charlotte-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:charlotte-jodeci-charlotte-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261221T010000Z
-DTEND:20261221T030000Z
-SUMMARY:Jodeci: 35th Anniversary Tour of Forever My Lady
-LOCATION:Ovens Auditorium\, 2700 E Independence Blvd\, Charlotte\, NC 2820
- 5
-DESCRIPTION:Charlotte’s own Jodeci close their Forever My Lady anniversa
- ry tour with hometown shows Saturday and Sunday at 8 p.m. Check ticket pri
- ces. Details: https://weekendscout.app/e/charlotte/jodeci-charlotte-2026/
-URL:https://weekendscout.app/e/charlotte/jodeci-charlotte-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:charlotte-hornets-blazers-2026-12-19-sat-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261219T230000Z
-DTEND:20261220T010000Z
-SUMMARY:Charlotte Hornets vs. Portland Trail Blazers
-LOCATION:Spectrum Center\, 333 E Trade St\, Charlotte\, NC 28202
-DESCRIPTION:The Hornets host Portland on Saturday evening in Uptown\, with
-  a 6 p.m. tip-off. Check ticket prices. Details: https://weekendscout.app/
- e/charlotte/hornets-blazers-2026-12-19/
-URL:https://weekendscout.app/e/charlotte/hornets-blazers-2026-12-19/
-END:VEVENT
-BEGIN:VEVENT
-UID:charlotte-checkers-bluey-2026-12-20-sun-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261220T180000Z
-DTEND:20261220T200000Z
-SUMMARY:Charlotte Checkers vs. Springfield Thunderbirds: Bluey visits
-LOCATION:Bojangles Coliseum\, 2700 E Independence Blvd\, Charlotte\, NC 28
- 205
-DESCRIPTION:Bluey comes to the Checkers’ Sunday matinee against Springfi
- eld\; a $65 package adds a meet-and-greet time slot. Puck drop is 1 p.m. T
- ickets. Details: https://weekendscout.app/e/charlotte/checkers-bluey-2026-
- 12-20/
-URL:https://weekendscout.app/e/charlotte/checkers-bluey-2026-12-20/
-END:VEVENT
-BEGIN:VEVENT
-UID:charlotte-panthers-bengals-2026-12-20-sun-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261220T180000Z
-DTEND:20261220T200000Z
-SUMMARY:Carolina Panthers vs. Cincinnati Bengals
+UID:charlotte-dukes-mayo-bowl-2026-sat-0@weekendscout.app
+DTSTAMP:20261221T085111Z
+DTSTART:20261226T203000Z
+DTEND:20261226T223000Z
+SUMMARY:Duke's Mayo Bowl: Illinois vs. North Carolina
 LOCATION:Bank of America Stadium\, 800 S Mint St\, Charlotte\, NC 28202
-DESCRIPTION:The Panthers host Cincinnati in Week 15\, with a 1 p.m. kickof
- f on FOX. Check ticket prices. Details: https://weekendscout.app/e/charlot
- te/panthers-bengals-2026-12-20/
-URL:https://weekendscout.app/e/charlotte/panthers-bengals-2026-12-20/
+DESCRIPTION:The Tar Heels face Illinois in Uptown's college football bowl 
+ game on Saturday\, with kickoff at 3:30 p.m. Check ticket prices. Details:
+  https://weekendscout.app/e/charlotte/dukes-mayo-bowl-2026/
+URL:https://weekendscout.app/e/charlotte/dukes-mayo-bowl-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:charlotte-fortune-feimster-comedy-zone-2026-sun-0@weekendscout.app
+DTSTAMP:20261221T085111Z
+DTSTART:20261227T220000Z
+DTEND:20261228T000000Z
+SUMMARY:Fortune Feimster: An Evening of Crowdwork
+LOCATION:The Comedy Zone Charlotte\, 900 NC Music Factory Blvd B3\, Charlo
+ tte\, NC 28206
+DESCRIPTION:The North Carolina-born comedian riffs with the audience in tw
+ o Sunday shows. Doors open at 4 and 7:15 p.m.\; ages 18 and up. Tickets. D
+ etails: https://weekendscout.app/e/charlotte/fortune-feimster-comedy-zone-
+ 2026/
+URL:https://weekendscout.app/e/charlotte/fortune-feimster-comedy-zone-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:charlotte-fortune-feimster-comedy-zone-2026-sun-1@weekendscout.app
+DTSTAMP:20261221T085111Z
+DTSTART:20261228T004500Z
+DTEND:20261228T024500Z
+SUMMARY:Fortune Feimster: An Evening of Crowdwork
+LOCATION:The Comedy Zone Charlotte\, 900 NC Music Factory Blvd B3\, Charlo
+ tte\, NC 28206
+DESCRIPTION:The North Carolina-born comedian riffs with the audience in tw
+ o Sunday shows. Doors open at 4 and 7:15 p.m.\; ages 18 and up. Tickets. D
+ etails: https://weekendscout.app/e/charlotte/fortune-feimster-comedy-zone-
+ 2026/
+URL:https://weekendscout.app/e/charlotte/fortune-feimster-comedy-zone-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:charlotte-nicole-henry-booth-playhouse-2026-sat-0@weekendscout.app
+DTSTAMP:20261221T085111Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
+SUMMARY:Nicole Henry
+LOCATION:Booth Playhouse\, 130 N Tryon St\, Charlotte\, NC 28202
+DESCRIPTION:Vocalist Nicole Henry sings at the intimate Booth Playhouse in
+  Uptown on Saturday. Check the Blumenthal page for the start time. Tickets
+ . Details: https://weekendscout.app/e/charlotte/nicole-henry-booth-playhou
+ se-2026/
+URL:https://weekendscout.app/e/charlotte/nicole-henry-booth-playhouse-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:charlotte-christmas-town-usa-2026-fri-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261218T223000Z
-DTEND:20261219T030000Z
+DTSTAMP:20261221T085111Z
+DTSTART:20261225T223000Z
+DTEND:20261226T030000Z
 SUMMARY:Christmas Town USA
 LOCATION:McAdenville\, 100 Main St\, McAdenville\, NC 28101
-DESCRIPTION:The small town of McAdenville lights up its streets\, trees an
- d lake every night through Dec 26\; walk or drive through from 5:30 to 10 
- p.m. Free. Details: https://weekendscout.app/e/charlotte/christmas-town-us
- a-2026/
+DESCRIPTION:Last two nights of the lights in McAdenville\, where the whole
+  town decorates its streets\, trees and lake. Walk or drive through from 5
+ :30 to 10 p.m.\; the season ends Saturday. Free. Details: https://weekends
+ cout.app/e/charlotte/christmas-town-usa-2026/
 URL:https://weekendscout.app/e/charlotte/christmas-town-usa-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:charlotte-christmas-town-usa-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261219T223000Z
-DTEND:20261220T030000Z
+DTSTAMP:20261221T085111Z
+DTSTART:20261226T223000Z
+DTEND:20261227T030000Z
 SUMMARY:Christmas Town USA
 LOCATION:McAdenville\, 100 Main St\, McAdenville\, NC 28101
-DESCRIPTION:The small town of McAdenville lights up its streets\, trees an
- d lake every night through Dec 26\; walk or drive through from 5:30 to 10 
- p.m. Free. Details: https://weekendscout.app/e/charlotte/christmas-town-us
- a-2026/
+DESCRIPTION:Last two nights of the lights in McAdenville\, where the whole
+  town decorates its streets\, trees and lake. Walk or drive through from 5
+ :30 to 10 p.m.\; the season ends Saturday. Free. Details: https://weekends
+ cout.app/e/charlotte/christmas-town-usa-2026/
 URL:https://weekendscout.app/e/charlotte/christmas-town-usa-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:charlotte-christmas-town-usa-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261220T223000Z
-DTEND:20261221T030000Z
-SUMMARY:Christmas Town USA
-LOCATION:McAdenville\, 100 Main St\, McAdenville\, NC 28101
-DESCRIPTION:The small town of McAdenville lights up its streets\, trees an
- d lake every night through Dec 26\; walk or drive through from 5:30 to 10 
- p.m. Free. Details: https://weekendscout.app/e/charlotte/christmas-town-us
- a-2026/
-URL:https://weekendscout.app/e/charlotte/christmas-town-usa-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:charlotte-speedway-christmas-2026-fri-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261218T230000Z
-DTEND:20261219T030000Z
-SUMMARY:Speedway Christmas
-LOCATION:Charlotte Motor Speedway\, 5555 Concord Pkwy S\, Concord\, NC 280
- 27
-DESCRIPTION:Drive a light show of millions of lights around the speedway\,
-  6–10 p.m. rain or shine through Jan 3. Per car. Details: https://weeken
- dscout.app/e/charlotte/speedway-christmas-2026/
-URL:https://weekendscout.app/e/charlotte/speedway-christmas-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:charlotte-speedway-christmas-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261219T230000Z
-DTEND:20261220T030000Z
+DTSTAMP:20261221T085111Z
+DTSTART:20261226T230000Z
+DTEND:20261227T030000Z
 SUMMARY:Speedway Christmas
 LOCATION:Charlotte Motor Speedway\, 5555 Concord Pkwy S\, Concord\, NC 280
  27
-DESCRIPTION:Drive a light show of millions of lights around the speedway\,
-  6–10 p.m. rain or shine through Jan 3. Per car. Details: https://weeken
- dscout.app/e/charlotte/speedway-christmas-2026/
+DESCRIPTION:Drive through millions of lights around the speedway\, 6 to 10
+  p.m. rain or shine\, on through Jan. 3. Per car. Details: https://weekend
+ scout.app/e/charlotte/speedway-christmas-2026/
 URL:https://weekendscout.app/e/charlotte/speedway-christmas-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:charlotte-speedway-christmas-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261220T230000Z
-DTEND:20261221T030000Z
+DTSTAMP:20261221T085111Z
+DTSTART:20261227T230000Z
+DTEND:20261228T030000Z
 SUMMARY:Speedway Christmas
 LOCATION:Charlotte Motor Speedway\, 5555 Concord Pkwy S\, Concord\, NC 280
  27
-DESCRIPTION:Drive a light show of millions of lights around the speedway\,
-  6–10 p.m. rain or shine through Jan 3. Per car. Details: https://weeken
- dscout.app/e/charlotte/speedway-christmas-2026/
+DESCRIPTION:Drive through millions of lights around the speedway\, 6 to 10
+  p.m. rain or shine\, on through Jan. 3. Per car. Details: https://weekend
+ scout.app/e/charlotte/speedway-christmas-2026/
 URL:https://weekendscout.app/e/charlotte/speedway-christmas-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:charlotte-omb-christmas-market-2026-fri-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261218T170000Z
-DTEND:20261219T020000Z
-SUMMARY:OMB Christmas Market
-LOCATION:Olde Mecklenburg Brewery\, 4150 Yancey Rd\, Charlotte\, NC 28217
-DESCRIPTION:Final weekend of OMB’s German-style Christmas market with lo
- cal makers\, food and beer\, plus free photos with Santa Saturday 2–5 p.
- m. A second market runs at OMB Ballantyne (15025 Bowl St). Free entry. Det
- ails: https://weekendscout.app/e/charlotte/omb-christmas-market-2026/
-URL:https://weekendscout.app/e/charlotte/omb-christmas-market-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:charlotte-omb-christmas-market-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261219T170000Z
-DTEND:20261220T020000Z
-SUMMARY:OMB Christmas Market
-LOCATION:Olde Mecklenburg Brewery\, 4150 Yancey Rd\, Charlotte\, NC 28217
-DESCRIPTION:Final weekend of OMB’s German-style Christmas market with lo
- cal makers\, food and beer\, plus free photos with Santa Saturday 2–5 p.
- m. A second market runs at OMB Ballantyne (15025 Bowl St). Free entry. Det
- ails: https://weekendscout.app/e/charlotte/omb-christmas-market-2026/
-URL:https://weekendscout.app/e/charlotte/omb-christmas-market-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:charlotte-omb-christmas-market-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261220T170000Z
-DTEND:20261221T000000Z
-SUMMARY:OMB Christmas Market
-LOCATION:Olde Mecklenburg Brewery\, 4150 Yancey Rd\, Charlotte\, NC 28217
-DESCRIPTION:Final weekend of OMB’s German-style Christmas market with lo
- cal makers\, food and beer\, plus free photos with Santa Saturday 2–5 p.
- m. A second market runs at OMB Ballantyne (15025 Bowl St). Free entry. Det
- ails: https://weekendscout.app/e/charlotte/omb-christmas-market-2026/
-URL:https://weekendscout.app/e/charlotte/omb-christmas-market-2026/
 END:VEVENT
 END:VCALENDAR

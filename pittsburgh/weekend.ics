@@ -8,241 +8,232 @@ X-WR-CALDESC:Hand-checked weekend picks in Pittsburgh, updated every week
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:pittsburgh-pbt-nutcracker-fri-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261219T000000Z
-DTEND:20261219T020000Z
-SUMMARY:Pittsburgh Ballet Theatre: The Nutcracker
-LOCATION:Benedum Center\, 237 7th St\, Pittsburgh\, PA 15222
-DESCRIPTION:The final season of Terrence S. Orr's Nutcracker before an all
- -new production in 2027. Friday adds free Talks with Terry at 6 p.m. and a
- n artist Q&A after the show\, and Sunday's noon performance offers audio d
- escription. Tickets. Details: https://weekendscout.app/e/pittsburgh/pbt-nu
- tcracker/
-URL:https://weekendscout.app/e/pittsburgh/pbt-nutcracker/
-END:VEVENT
-BEGIN:VEVENT
 UID:pittsburgh-pbt-nutcracker-sat-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261219T190000Z
-DTEND:20261219T210000Z
+DTSTAMP:20261221T085111Z
+DTSTART:20261226T190000Z
+DTEND:20261226T210000Z
 SUMMARY:Pittsburgh Ballet Theatre: The Nutcracker
 LOCATION:Benedum Center\, 237 7th St\, Pittsburgh\, PA 15222
-DESCRIPTION:The final season of Terrence S. Orr's Nutcracker before an all
- -new production in 2027. Friday adds free Talks with Terry at 6 p.m. and a
- n artist Q&A after the show\, and Sunday's noon performance offers audio d
- escription. Tickets. Details: https://weekendscout.app/e/pittsburgh/pbt-nu
- tcracker/
+DESCRIPTION:The last four performances of Terrence S. Orr's Nutcracker in 
+ its final year\, Saturday at 2 and 7 p.m. and Sunday at noon and 4:30 p.m.
+  Tickets. Details: https://weekendscout.app/e/pittsburgh/pbt-nutcracker/
 URL:https://weekendscout.app/e/pittsburgh/pbt-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-pbt-nutcracker-sat-1@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261220T000000Z
-DTEND:20261220T020000Z
+DTSTAMP:20261221T085111Z
+DTSTART:20261227T000000Z
+DTEND:20261227T020000Z
 SUMMARY:Pittsburgh Ballet Theatre: The Nutcracker
 LOCATION:Benedum Center\, 237 7th St\, Pittsburgh\, PA 15222
-DESCRIPTION:The final season of Terrence S. Orr's Nutcracker before an all
- -new production in 2027. Friday adds free Talks with Terry at 6 p.m. and a
- n artist Q&A after the show\, and Sunday's noon performance offers audio d
- escription. Tickets. Details: https://weekendscout.app/e/pittsburgh/pbt-nu
- tcracker/
+DESCRIPTION:The last four performances of Terrence S. Orr's Nutcracker in 
+ its final year\, Saturday at 2 and 7 p.m. and Sunday at noon and 4:30 p.m.
+  Tickets. Details: https://weekendscout.app/e/pittsburgh/pbt-nutcracker/
 URL:https://weekendscout.app/e/pittsburgh/pbt-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-pbt-nutcracker-sun-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261220T170000Z
-DTEND:20261220T190000Z
+DTSTAMP:20261221T085111Z
+DTSTART:20261227T170000Z
+DTEND:20261227T190000Z
 SUMMARY:Pittsburgh Ballet Theatre: The Nutcracker
 LOCATION:Benedum Center\, 237 7th St\, Pittsburgh\, PA 15222
-DESCRIPTION:The final season of Terrence S. Orr's Nutcracker before an all
- -new production in 2027. Friday adds free Talks with Terry at 6 p.m. and a
- n artist Q&A after the show\, and Sunday's noon performance offers audio d
- escription. Tickets. Details: https://weekendscout.app/e/pittsburgh/pbt-nu
- tcracker/
+DESCRIPTION:The last four performances of Terrence S. Orr's Nutcracker in 
+ its final year\, Saturday at 2 and 7 p.m. and Sunday at noon and 4:30 p.m.
+  Tickets. Details: https://weekendscout.app/e/pittsburgh/pbt-nutcracker/
 URL:https://weekendscout.app/e/pittsburgh/pbt-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-pbt-nutcracker-sun-1@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261220T213000Z
-DTEND:20261220T233000Z
+DTSTAMP:20261221T085111Z
+DTSTART:20261227T213000Z
+DTEND:20261227T233000Z
 SUMMARY:Pittsburgh Ballet Theatre: The Nutcracker
 LOCATION:Benedum Center\, 237 7th St\, Pittsburgh\, PA 15222
-DESCRIPTION:The final season of Terrence S. Orr's Nutcracker before an all
- -new production in 2027. Friday adds free Talks with Terry at 6 p.m. and a
- n artist Q&A after the show\, and Sunday's noon performance offers audio d
- escription. Tickets. Details: https://weekendscout.app/e/pittsburgh/pbt-nu
- tcracker/
+DESCRIPTION:The last four performances of Terrence S. Orr's Nutcracker in 
+ its final year\, Saturday at 2 and 7 p.m. and Sunday at noon and 4:30 p.m.
+  Tickets. Details: https://weekendscout.app/e/pittsburgh/pbt-nutcracker/
 URL:https://weekendscout.app/e/pittsburgh/pbt-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
-UID:pittsburgh-pso-holiday-pops-fri-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
+UID:pittsburgh-whose-trick-is-it-anyway-holiday-2026-sat-0@weekendscout.app
+DTSTAMP:20261221T085111Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
-SUMMARY:Highmark Holiday Pops
-LOCATION:Heinz Hall\, 600 Penn Ave\, Pittsburgh\, PA 15222
-DESCRIPTION:Daniel Meyer leads the Pittsburgh Symphony and the Mendelssohn
-  Choir in holiday favorites and sing-alongs with Broadway's original Mary 
- Poppins\, Ashley Brown. The run wraps up this weekend\; check the symphony
- 's site for showtimes. Tickets. Details: https://weekendscout.app/e/pittsb
- urgh/pso-holiday-pops/
-URL:https://weekendscout.app/e/pittsburgh/pso-holiday-pops/
+SUMMARY:Whose Trick Is It Anyway? Holiday Edition
+LOCATION:Liberty Magic\, 811 Liberty Ave\, Pittsburgh\, PA 15222
+DESCRIPTION:A holiday magic show at the Cultural District's small magic th
+ eater\, closing Sunday. Check the Trust's page for showtimes. Tickets. Det
+ ails: https://weekendscout.app/e/pittsburgh/whose-trick-is-it-anyway-holid
+ ay-2026/
+URL:https://weekendscout.app/e/pittsburgh/whose-trick-is-it-anyway-holiday-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:pittsburgh-pso-holiday-pops-sat-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
+UID:pittsburgh-whose-trick-is-it-anyway-holiday-2026-sun-0@weekendscout.app
+DTSTAMP:20261221T085111Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
-SUMMARY:Highmark Holiday Pops
-LOCATION:Heinz Hall\, 600 Penn Ave\, Pittsburgh\, PA 15222
-DESCRIPTION:Daniel Meyer leads the Pittsburgh Symphony and the Mendelssohn
-  Choir in holiday favorites and sing-alongs with Broadway's original Mary 
- Poppins\, Ashley Brown. The run wraps up this weekend\; check the symphony
- 's site for showtimes. Tickets. Details: https://weekendscout.app/e/pittsb
- urgh/pso-holiday-pops/
-URL:https://weekendscout.app/e/pittsburgh/pso-holiday-pops/
-END:VEVENT
-BEGIN:VEVENT
-UID:pittsburgh-pso-holiday-pops-sun-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-TRANSP:TRANSPARENT
-SUMMARY:Highmark Holiday Pops
-LOCATION:Heinz Hall\, 600 Penn Ave\, Pittsburgh\, PA 15222
-DESCRIPTION:Daniel Meyer leads the Pittsburgh Symphony and the Mendelssohn
-  Choir in holiday favorites and sing-alongs with Broadway's original Mary 
- Poppins\, Ashley Brown. The run wraps up this weekend\; check the symphony
- 's site for showtimes. Tickets. Details: https://weekendscout.app/e/pittsb
- urgh/pso-holiday-pops/
-URL:https://weekendscout.app/e/pittsburgh/pso-holiday-pops/
-END:VEVENT
-BEGIN:VEVENT
-UID:pittsburgh-phipps-holiday-magic-fri-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-TRANSP:TRANSPARENT
-SUMMARY:Holiday Magic! Winter Flower Show and Light Garden
-LOCATION:Phipps Conservatory and Botanical Gardens\, 1 Schenley Dr\, Pitts
- burgh\, PA 15213
-DESCRIPTION:Phipps' holiday flower show fills the glasshouse rooms\, plus 
- the outdoor Winter Light Garden. Timed tickets must be reserved in advance
- \; open until 11 p.m. all weekend. Check ticket prices. Details: https://w
- eekendscout.app/e/pittsburgh/phipps-holiday-magic/
-URL:https://weekendscout.app/e/pittsburgh/phipps-holiday-magic/
+SUMMARY:Whose Trick Is It Anyway? Holiday Edition
+LOCATION:Liberty Magic\, 811 Liberty Ave\, Pittsburgh\, PA 15222
+DESCRIPTION:A holiday magic show at the Cultural District's small magic th
+ eater\, closing Sunday. Check the Trust's page for showtimes. Tickets. Det
+ ails: https://weekendscout.app/e/pittsburgh/whose-trick-is-it-anyway-holid
+ ay-2026/
+URL:https://weekendscout.app/e/pittsburgh/whose-trick-is-it-anyway-holiday-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-phipps-holiday-magic-sat-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
+DTSTAMP:20261221T085111Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
 SUMMARY:Holiday Magic! Winter Flower Show and Light Garden
 LOCATION:Phipps Conservatory and Botanical Gardens\, 1 Schenley Dr\, Pitts
  burgh\, PA 15213
-DESCRIPTION:Phipps' holiday flower show fills the glasshouse rooms\, plus 
- the outdoor Winter Light Garden. Timed tickets must be reserved in advance
- \; open until 11 p.m. all weekend. Check ticket prices. Details: https://w
- eekendscout.app/e/pittsburgh/phipps-holiday-magic/
+DESCRIPTION:Phipps' holiday flower show fills the glasshouse\, with a ligh
+ t garden outside\, through Jan. 10. Reserve timed tickets ahead and check 
+ holiday-week hours. Check ticket prices. Details: https://weekendscout.app
+ /e/pittsburgh/phipps-holiday-magic/
 URL:https://weekendscout.app/e/pittsburgh/phipps-holiday-magic/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-phipps-holiday-magic-sun-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
+DTSTAMP:20261221T085111Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
 SUMMARY:Holiday Magic! Winter Flower Show and Light Garden
 LOCATION:Phipps Conservatory and Botanical Gardens\, 1 Schenley Dr\, Pitts
  burgh\, PA 15213
-DESCRIPTION:Phipps' holiday flower show fills the glasshouse rooms\, plus 
- the outdoor Winter Light Garden. Timed tickets must be reserved in advance
- \; open until 11 p.m. all weekend. Check ticket prices. Details: https://w
- eekendscout.app/e/pittsburgh/phipps-holiday-magic/
+DESCRIPTION:Phipps' holiday flower show fills the glasshouse\, with a ligh
+ t garden outside\, through Jan. 10. Reserve timed tickets ahead and check 
+ holiday-week hours. Check ticket prices. Details: https://weekendscout.app
+ /e/pittsburgh/phipps-holiday-magic/
 URL:https://weekendscout.app/e/pittsburgh/phipps-holiday-magic/
 END:VEVENT
 BEGIN:VEVENT
-UID:pittsburgh-peoples-gas-holiday-market-fri-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261218T160000Z
-DTEND:20261219T023000Z
-SUMMARY:Peoples Gas Holiday Market
-LOCATION:Market Square\, Market Square\, Pittsburgh\, PA 15222
-DESCRIPTION:Downtown's outdoor holiday market fills Market Square with ven
- dor chalets\, food and live performances on weekends. It closes for the se
- ason on Christmas Eve\, so this is its last full weekend. Free. Details: h
- ttps://weekendscout.app/e/pittsburgh/peoples-gas-holiday-market/
-URL:https://weekendscout.app/e/pittsburgh/peoples-gas-holiday-market/
-END:VEVENT
-BEGIN:VEVENT
-UID:pittsburgh-peoples-gas-holiday-market-sat-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261219T160000Z
-DTEND:20261220T023000Z
-SUMMARY:Peoples Gas Holiday Market
-LOCATION:Market Square\, Market Square\, Pittsburgh\, PA 15222
-DESCRIPTION:Downtown's outdoor holiday market fills Market Square with ven
- dor chalets\, food and live performances on weekends. It closes for the se
- ason on Christmas Eve\, so this is its last full weekend. Free. Details: h
- ttps://weekendscout.app/e/pittsburgh/peoples-gas-holiday-market/
-URL:https://weekendscout.app/e/pittsburgh/peoples-gas-holiday-market/
-END:VEVENT
-BEGIN:VEVENT
-UID:pittsburgh-peoples-gas-holiday-market-sun-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261220T160000Z
-DTEND:20261220T230000Z
-SUMMARY:Peoples Gas Holiday Market
-LOCATION:Market Square\, Market Square\, Pittsburgh\, PA 15222
-DESCRIPTION:Downtown's outdoor holiday market fills Market Square with ven
- dor chalets\, food and live performances on weekends. It closes for the se
- ason on Christmas Eve\, so this is its last full weekend. Free. Details: h
- ttps://weekendscout.app/e/pittsburgh/peoples-gas-holiday-market/
-URL:https://weekendscout.app/e/pittsburgh/peoples-gas-holiday-market/
-END:VEVENT
-BEGIN:VEVENT
-UID:pittsburgh-penguins-kraken-fri-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
+UID:pittsburgh-ppg-place-rink-2026-27-sat-0@weekendscout.app
+DTSTAMP:20261221T085111Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
-SUMMARY:Penguins vs. Kraken
-LOCATION:PPG Paints Arena\, 1001 Fifth Ave\, Pittsburgh\, PA 15219
-DESCRIPTION:The Penguins host the Seattle Kraken downtown in a Friday nigh
- t NHL game. Check the team's site for the faceoff time. Tickets. Details: 
- https://weekendscout.app/e/pittsburgh/penguins-kraken/
-URL:https://weekendscout.app/e/pittsburgh/penguins-kraken/
+SUMMARY:The UPMC Rink at PPG Place
+LOCATION:PPG Place\, 4 PPG Place\, Pittsburgh\, PA 15222
+DESCRIPTION:Outdoor ice skating among the glass towers downtown\, open for
+  the season through Feb. 28. Check the rink's site for session times. Chec
+ k ticket prices. Details: https://weekendscout.app/e/pittsburgh/ppg-place-
+ rink-2026-27/
+URL:https://weekendscout.app/e/pittsburgh/ppg-place-rink-2026-27/
 END:VEVENT
 BEGIN:VEVENT
-UID:pittsburgh-trivium-wylie-fri-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
+UID:pittsburgh-ppg-place-rink-2026-27-sun-0@weekendscout.app
+DTSTAMP:20261221T085111Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
-SUMMARY:Trivium: Crown in the Grave World Tour
-LOCATION:Citizens Live at The Wylie\, 1201 Wylie Ave\, Pittsburgh\, PA 152
- 19
-DESCRIPTION:Metal band Trivium brings its world tour to the Hill District'
- s new concert venue for one Friday night show. Check ticket prices. Detail
- s: https://weekendscout.app/e/pittsburgh/trivium-wylie/
-URL:https://weekendscout.app/e/pittsburgh/trivium-wylie/
+SUMMARY:The UPMC Rink at PPG Place
+LOCATION:PPG Place\, 4 PPG Place\, Pittsburgh\, PA 15222
+DESCRIPTION:Outdoor ice skating among the glass towers downtown\, open for
+  the season through Feb. 28. Check the rink's site for session times. Chec
+ k ticket prices. Details: https://weekendscout.app/e/pittsburgh/ppg-place-
+ rink-2026-27/
+URL:https://weekendscout.app/e/pittsburgh/ppg-place-rink-2026-27/
 END:VEVENT
 BEGIN:VEVENT
-UID:pittsburgh-steelers-ravens-sun-0@weekendscout.app
-DTSTAMP:20261221T083513Z
-DTSTART:20261220T180000Z
-DTEND:20261220T200000Z
-SUMMARY:Steelers vs. Ravens
-LOCATION:Acrisure Stadium\, 100 Art Rooney Ave\, Pittsburgh\, PA 15212
-DESCRIPTION:The Steelers host AFC North rival Baltimore on the North Shore
- \, with kickoff at 1 p.m. Sunday. Tickets. Details: https://weekendscout.a
- pp/e/pittsburgh/steelers-ravens/
-URL:https://weekendscout.app/e/pittsburgh/steelers-ravens/
+UID:pittsburgh-kennywood-holiday-lights-2026-sat-0@weekendscout.app
+DTSTAMP:20261221T085111Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
+SUMMARY:Kennywood's Holiday Lights
+LOCATION:Kennywood\, 4800 Kennywood Blvd\, West Mifflin\, PA 15122
+DESCRIPTION:The classic amusement park dresses up in holiday lights\, open
+  daily through Jan. 3 except Christmas Day. Check the park's site for hour
+ s. Tickets. Details: https://weekendscout.app/e/pittsburgh/kennywood-holid
+ ay-lights-2026/
+URL:https://weekendscout.app/e/pittsburgh/kennywood-holiday-lights-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:pittsburgh-kennywood-holiday-lights-2026-sun-0@weekendscout.app
+DTSTAMP:20261221T085111Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:Kennywood's Holiday Lights
+LOCATION:Kennywood\, 4800 Kennywood Blvd\, West Mifflin\, PA 15122
+DESCRIPTION:The classic amusement park dresses up in holiday lights\, open
+  daily through Jan. 3 except Christmas Day. Check the park's site for hour
+ s. Tickets. Details: https://weekendscout.app/e/pittsburgh/kennywood-holid
+ ay-lights-2026/
+URL:https://weekendscout.app/e/pittsburgh/kennywood-holiday-lights-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:pittsburgh-pittsburgh-zoo-lights-drive-thru-2026-sat-0@weekendscout.app
+DTSTAMP:20261221T085111Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
+SUMMARY:Zoo Lights Drive-Thru
+LOCATION:Pittsburgh Zoo & Aquarium\, 7370 Baker St\, Pittsburgh\, PA 15206
+DESCRIPTION:Drive through the zoo's holiday light displays from the warmth
+  of your car. The season runs through Jan. 3\; check the zoo's page for op
+ en nights and times. Check ticket prices. Details: https://weekendscout.ap
+ p/e/pittsburgh/pittsburgh-zoo-lights-drive-thru-2026/
+URL:https://weekendscout.app/e/pittsburgh/pittsburgh-zoo-lights-drive-thru-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:pittsburgh-pittsburgh-zoo-lights-drive-thru-2026-sun-0@weekendscout.app
+DTSTAMP:20261221T085111Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:Zoo Lights Drive-Thru
+LOCATION:Pittsburgh Zoo & Aquarium\, 7370 Baker St\, Pittsburgh\, PA 15206
+DESCRIPTION:Drive through the zoo's holiday light displays from the warmth
+  of your car. The season runs through Jan. 3\; check the zoo's page for op
+ en nights and times. Check ticket prices. Details: https://weekendscout.ap
+ p/e/pittsburgh/pittsburgh-zoo-lights-drive-thru-2026/
+URL:https://weekendscout.app/e/pittsburgh/pittsburgh-zoo-lights-drive-thru-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:pittsburgh-pittsburgh-creche-2026-fri-0@weekendscout.app
+DTSTAMP:20261221T085111Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+TRANSP:TRANSPARENT
+SUMMARY:The Pittsburgh Crèche
+LOCATION:U.S. Steel Tower\, 600 Grant St\, Pittsburgh\, PA 15219
+DESCRIPTION:The large outdoor nativity scene stands on the plaza at the U.
+ S. Steel Tower downtown through Epiphany. Free. Details: https://weekendsc
+ out.app/e/pittsburgh/pittsburgh-creche-2026/
+URL:https://weekendscout.app/e/pittsburgh/pittsburgh-creche-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:pittsburgh-pittsburgh-creche-2026-sat-0@weekendscout.app
+DTSTAMP:20261221T085111Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
+SUMMARY:The Pittsburgh Crèche
+LOCATION:U.S. Steel Tower\, 600 Grant St\, Pittsburgh\, PA 15219
+DESCRIPTION:The large outdoor nativity scene stands on the plaza at the U.
+ S. Steel Tower downtown through Epiphany. Free. Details: https://weekendsc
+ out.app/e/pittsburgh/pittsburgh-creche-2026/
+URL:https://weekendscout.app/e/pittsburgh/pittsburgh-creche-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:pittsburgh-pittsburgh-creche-2026-sun-0@weekendscout.app
+DTSTAMP:20261221T085111Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+TRANSP:TRANSPARENT
+SUMMARY:The Pittsburgh Crèche
+LOCATION:U.S. Steel Tower\, 600 Grant St\, Pittsburgh\, PA 15219
+DESCRIPTION:The large outdoor nativity scene stands on the plaza at the U.
+ S. Steel Tower downtown through Epiphany. Free. Details: https://weekendsc
+ out.app/e/pittsburgh/pittsburgh-creche-2026/
+URL:https://weekendscout.app/e/pittsburgh/pittsburgh-creche-2026/
 END:VEVENT
 END:VCALENDAR

@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:durham-a-christmas-carol-dpac-2026-12-18-fri-0@weekendscout.app
-DTSTAMP:20261221T083513Z
+DTSTAMP:20261221T085111Z
 DTSTART:20261219T003000Z
 DTEND:20261219T023000Z
 SUMMARY:Theatre in the Park's A Christmas Carol
@@ -22,7 +22,7 @@ URL:https://weekendscout.app/e/durham/a-christmas-carol-dpac-2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
 UID:durham-a-christmas-carol-dpac-2026-12-18-sat-0@weekendscout.app
-DTSTAMP:20261221T083513Z
+DTSTAMP:20261221T085111Z
 DTSTART:20261219T190000Z
 DTEND:20261219T210000Z
 SUMMARY:Theatre in the Park's A Christmas Carol
@@ -35,7 +35,7 @@ URL:https://weekendscout.app/e/durham/a-christmas-carol-dpac-2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
 UID:durham-a-christmas-carol-dpac-2026-12-18-sat-1@weekendscout.app
-DTSTAMP:20261221T083513Z
+DTSTAMP:20261221T085111Z
 DTSTART:20261220T003000Z
 DTEND:20261220T023000Z
 SUMMARY:Theatre in the Park's A Christmas Carol
@@ -48,7 +48,7 @@ URL:https://weekendscout.app/e/durham/a-christmas-carol-dpac-2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
 UID:durham-a-christmas-carol-dpac-2026-12-18-sun-0@weekendscout.app
-DTSTAMP:20261221T083513Z
+DTSTAMP:20261221T085111Z
 DTSTART:20261220T180000Z
 DTEND:20261220T200000Z
 SUMMARY:Theatre in the Park's A Christmas Carol
@@ -61,7 +61,7 @@ URL:https://weekendscout.app/e/durham/a-christmas-carol-dpac-2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
 UID:durham-a-christmas-carol-dpac-2026-12-18-sun-1@weekendscout.app
-DTSTAMP:20261221T083513Z
+DTSTAMP:20261221T085111Z
 DTSTART:20261220T233000Z
 DTEND:20261221T013000Z
 SUMMARY:Theatre in the Park's A Christmas Carol
@@ -74,7 +74,7 @@ URL:https://weekendscout.app/e/durham/a-christmas-carol-dpac-2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
 UID:durham-ben-rector-christmas-tour-2026-12-18-fri-0@weekendscout.app
-DTSTAMP:20261221T083513Z
+DTSTAMP:20261221T085111Z
 DTSTART:20261219T003000Z
 DTEND:20261219T023000Z
 SUMMARY:The Ben Rector Christmas Tour
@@ -87,7 +87,7 @@ URL:https://weekendscout.app/e/durham/ben-rector-christmas-tour-2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
 UID:durham-ben-rector-christmas-tour-2026-12-18-sat-0@weekendscout.app
-DTSTAMP:20261221T083513Z
+DTSTAMP:20261221T085111Z
 DTSTART:20261219T200000Z
 DTEND:20261219T220000Z
 SUMMARY:The Ben Rector Christmas Tour
@@ -100,7 +100,7 @@ URL:https://weekendscout.app/e/durham/ben-rector-christmas-tour-2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
 UID:durham-ben-rector-christmas-tour-2026-12-18-sat-1@weekendscout.app
-DTSTAMP:20261221T083513Z
+DTSTAMP:20261221T085111Z
 DTSTART:20261220T003000Z
 DTEND:20261220T023000Z
 SUMMARY:The Ben Rector Christmas Tour
@@ -113,7 +113,7 @@ URL:https://weekendscout.app/e/durham/ben-rector-christmas-tour-2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
 UID:durham-night-before-christmas-carol-2026-12-20-sun-0@weekendscout.app
-DTSTAMP:20261221T083513Z
+DTSTAMP:20261221T085111Z
 DTSTART:20261221T003000Z
 DTEND:20261221T020000Z
 SUMMARY:The Night Before Christmas Carol
@@ -126,7 +126,7 @@ URL:https://weekendscout.app/e/durham/night-before-christmas-carol-2026-12-20/
 END:VEVENT
 BEGIN:VEVENT
 UID:durham-festibull-of-lights-2026-12-18-fri-0@weekendscout.app
-DTSTAMP:20261221T083513Z
+DTSTAMP:20261221T085111Z
 DTSTART:20261218T223000Z
 DTEND:20261219T020000Z
 SUMMARY:FestiBull of Lights
@@ -139,7 +139,7 @@ URL:https://weekendscout.app/e/durham/festibull-of-lights-2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
 UID:durham-festibull-of-lights-2026-12-18-sat-0@weekendscout.app
-DTSTAMP:20261221T083513Z
+DTSTAMP:20261221T085111Z
 DTSTART:20261219T223000Z
 DTEND:20261220T020000Z
 SUMMARY:FestiBull of Lights
@@ -152,7 +152,7 @@ URL:https://weekendscout.app/e/durham/festibull-of-lights-2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
 UID:durham-festibull-of-lights-2026-12-18-sun-0@weekendscout.app
-DTSTAMP:20261221T083513Z
+DTSTAMP:20261221T085111Z
 DTSTART:20261220T223000Z
 DTEND:20261221T020000Z
 SUMMARY:FestiBull of Lights
@@ -165,7 +165,7 @@ URL:https://weekendscout.app/e/durham/festibull-of-lights-2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
 UID:durham-holidays-in-the-park-mls-2026-12-18-fri-0@weekendscout.app
-DTSTAMP:20261221T083513Z
+DTSTAMP:20261221T085111Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 TRANSP:TRANSPARENT
@@ -180,7 +180,7 @@ URL:https://weekendscout.app/e/durham/holidays-in-the-park-mls-2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
 UID:durham-holidays-in-the-park-mls-2026-12-18-sat-0@weekendscout.app
-DTSTAMP:20261221T083513Z
+DTSTAMP:20261221T085111Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 TRANSP:TRANSPARENT
@@ -195,7 +195,7 @@ URL:https://weekendscout.app/e/durham/holidays-in-the-park-mls-2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
 UID:durham-holidays-in-the-park-mls-2026-12-18-sun-0@weekendscout.app
-DTSTAMP:20261221T083513Z
+DTSTAMP:20261221T085111Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 TRANSP:TRANSPARENT
@@ -210,7 +210,7 @@ URL:https://weekendscout.app/e/durham/holidays-in-the-park-mls-2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
 UID:durham-durham-farmers-market-2026-12-19-sat-0@weekendscout.app
-DTSTAMP:20261221T083513Z
+DTSTAMP:20261221T085111Z
 DTSTART:20261219T140000Z
 DTEND:20261219T170000Z
 SUMMARY:Durham Farmers' Market
@@ -222,7 +222,7 @@ URL:https://weekendscout.app/e/durham/durham-farmers-market-2026-12-19/
 END:VEVENT
 BEGIN:VEVENT
 UID:durham-sarah-p-duke-gardens-2026-12-18-fri-0@weekendscout.app
-DTSTAMP:20261221T083513Z
+DTSTAMP:20261221T085111Z
 DTSTART:20261218T130000Z
 DTEND:20261218T150000Z
 SUMMARY:Sarah P. Duke Gardens
@@ -235,7 +235,7 @@ URL:https://weekendscout.app/e/durham/sarah-p-duke-gardens-2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
 UID:durham-sarah-p-duke-gardens-2026-12-18-sat-0@weekendscout.app
-DTSTAMP:20261221T083513Z
+DTSTAMP:20261221T085111Z
 DTSTART:20261219T130000Z
 DTEND:20261219T150000Z
 SUMMARY:Sarah P. Duke Gardens
@@ -248,7 +248,7 @@ URL:https://weekendscout.app/e/durham/sarah-p-duke-gardens-2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
 UID:durham-sarah-p-duke-gardens-2026-12-18-sun-0@weekendscout.app
-DTSTAMP:20261221T083513Z
+DTSTAMP:20261221T085111Z
 DTSTART:20261220T130000Z
 DTEND:20261220T150000Z
 SUMMARY:Sarah P. Duke Gardens

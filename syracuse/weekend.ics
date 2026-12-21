@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:syracuse-wwe-holiday-live-tour-2026-12-27-sun-0@weekendscout.app
-DTSTAMP:20261221T083513Z
+DTSTAMP:20261221T085110Z
 DTSTART:20261227T230000Z
 DTEND:20261228T010000Z
 SUMMARY:WWE Holiday LIVE Tour
@@ -22,7 +22,7 @@ URL:https://weekendscout.app/e/syracuse/wwe-holiday-live-tour-2026-12-27/
 END:VEVENT
 BEGIN:VEVENT
 UID:syracuse-world-ballet-nutcracker-2026-12-27-sun-0@weekendscout.app
-DTSTAMP:20261221T083513Z
+DTSTAMP:20261221T085110Z
 DTSTART:20261227T230000Z
 DTEND:20261228T010000Z
 SUMMARY:World Ballet Company: The Nutcracker with a Live Orchestra
@@ -35,7 +35,7 @@ URL:https://weekendscout.app/e/syracuse/world-ballet-nutcracker-2026-12-27/
 END:VEVENT
 BEGIN:VEVENT
 UID:syracuse-les-miserables-syracuse-stage-sat-0@weekendscout.app
-DTSTAMP:20261221T083513Z
+DTSTAMP:20261221T085110Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -49,7 +49,7 @@ URL:https://weekendscout.app/e/syracuse/les-miserables-syracuse-stage/
 END:VEVENT
 BEGIN:VEVENT
 UID:syracuse-les-miserables-syracuse-stage-sun-0@weekendscout.app
-DTSTAMP:20261221T083513Z
+DTSTAMP:20261221T085110Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -63,7 +63,7 @@ URL:https://weekendscout.app/e/syracuse/les-miserables-syracuse-stage/
 END:VEVENT
 BEGIN:VEVENT
 UID:syracuse-syracuse-comedy-showcase-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T083513Z
+DTSTAMP:20261221T085110Z
 DTSTART:20261226T233000Z
 DTEND:20261227T013000Z
 SUMMARY:Syracuse Comedy Showcase
@@ -76,7 +76,7 @@ URL:https://weekendscout.app/e/syracuse/syracuse-comedy-showcase-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:syracuse-lights-on-the-lake-2026-fri-0@weekendscout.app
-DTSTAMP:20261221T083513Z
+DTSTAMP:20261221T085110Z
 DTSTART:20261225T220000Z
 DTEND:20261226T030000Z
 SUMMARY:Lights on the Lake
@@ -88,7 +88,7 @@ URL:https://weekendscout.app/e/syracuse/lights-on-the-lake-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:syracuse-lights-on-the-lake-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T083513Z
+DTSTAMP:20261221T085110Z
 DTSTART:20261226T220000Z
 DTEND:20261227T030000Z
 SUMMARY:Lights on the Lake
@@ -100,7 +100,7 @@ URL:https://weekendscout.app/e/syracuse/lights-on-the-lake-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:syracuse-lights-on-the-lake-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T083513Z
+DTSTAMP:20261221T085110Z
 DTSTART:20261227T220000Z
 DTEND:20261228T030000Z
 SUMMARY:Lights on the Lake
@@ -112,7 +112,7 @@ URL:https://weekendscout.app/e/syracuse/lights-on-the-lake-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:syracuse-most-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T083513Z
+DTSTAMP:20261221T085110Z
 DTSTART:20261226T143000Z
 DTEND:20261226T220000Z
 SUMMARY:Museum of Science & Technology (MOST)
@@ -126,7 +126,7 @@ URL:https://weekendscout.app/e/syracuse/most-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:syracuse-most-2026-12-26-sun-0@weekendscout.app
-DTSTAMP:20261221T083513Z
+DTSTAMP:20261221T085110Z
 DTSTART:20261227T143000Z
 DTEND:20261227T220000Z
 SUMMARY:Museum of Science & Technology (MOST)
@@ -140,7 +140,7 @@ URL:https://weekendscout.app/e/syracuse/most-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:syracuse-cny-regional-market-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T083513Z
+DTSTAMP:20261221T085110Z
 DTSTART:20261226T120000Z
 DTEND:20261226T190000Z
 SUMMARY:CNY Regional Market
