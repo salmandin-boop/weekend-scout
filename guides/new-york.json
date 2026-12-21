@@ -1,7 +1,7 @@
 {
  "city": "new-york",
- "updated": "2026-11-24",
- "source": "resident.com and Time Out New York 2026 guides; organizers' sites (Nov 2026)",
+ "updated": "2026-12-21",
+ "source": "resident.com and Time Out New York 2026 guides; organizers' sites (Nov 2026); New Year's Eve: official event pages (Dec 2026)",
  "guides": [
   {
    "slug": "christmas-lights",
@@ -100,7 +100,7 @@
    "title": "Holiday markets",
    "icon": "🛍️",
    "until": "2027-01-03",
-   "updated": "2026-11-24",
+   "updated": "2026-12-21",
    "intro": "Where to shop local for the holidays in New York: Christmas markets, makers fairs and holiday villages running this season.",
    "items": [
     {
@@ -182,21 +182,94 @@
      "kids": true,
      "lat": 40.7503,
      "lon": -73.9878
+    }
+   ]
+  },
+  {
+   "slug": "new-years-eve",
+   "title": "New Year's Eve",
+   "icon": "🎆",
+   "until": "2027-01-01",
+   "updated": "2026-12-21",
+   "intro": "Where to ring in 2027 in and around New York: fireworks, countdowns, family noon-year parties and ticketed celebrations on Dec 31, each checked on an official event page.",
+   "items": [
+    {
+     "name": "Times Square New Year's Eve Ball Drop",
+     "dates": "Thu Dec 31, viewing areas open 3 PM; ball drop at midnight",
+     "venue": "Times Square",
+     "area": "Midtown",
+     "addr": "One Times Square, New York, NY 10036",
+     "price": "free",
+     "priceLabel": "Free, no tickets",
+     "start": "2026-12-31T15:00",
+     "end": "2027-01-01T00:00",
+     "url": "https://www.timessquarenyc.org/nye/nye-faq",
+     "blurb": "The ball goes up around 6 PM and drops at midnight, with Lainey Wilson headlining. Viewing areas are free and first come, first served, so arrive early.",
+     "blurbEs": "La bola sube cerca de las 6 PM y baja a medianoche, con Lainey Wilson como artista principal. Las zonas para ver el evento son gratis y por orden de llegada, así que ve temprano.",
+     "kids": false
     },
     {
-     "name": "FAD Market Dumbo",
-     "dates": "Daily Nov 30 – Dec 20, 11 AM–6 PM",
-     "venue": "Empire Stores",
-     "area": "Dumbo, Brooklyn",
-     "addr": "55 Water St, Brooklyn, NY 11201",
+     "name": "New Year's Eve Fireworks in Prospect Park",
+     "dates": "Thu Dec 31, 10 PM; fireworks at midnight",
+     "venue": "Grand Army Plaza",
+     "area": "Prospect Park, Brooklyn",
+     "addr": "Grand Army Plaza at Eastern Pkwy, Brooklyn, NY 11238",
      "price": "free",
-     "priceLabel": "Free to browse",
-     "start": "2026-11-30",
-     "end": "2026-12-20",
-     "blurb": "A curated pop-up of fashion, art, design and food from local makers.",
-     "blurbEs": "Un pop-up de moda, arte, diseño y comida de creadores locales.",
-     "lat": 40.7035,
-     "lon": -73.992
+     "priceLabel": "Free (RSVP suggested)",
+     "start": "2026-12-31T22:00",
+     "url": "https://www.prospectpark.org/event/new-years-eve-fireworks-in-prospect-park-3/",
+     "blurb": "Live entertainment starts at 10 PM and fireworks go off at midnight. An RSVP is recommended but isn't checked at the event.",
+     "blurbEs": "La música en vivo empieza a las 10 PM y los fuegos artificiales son a medianoche. Se recomienda reservar, pero no se revisa en la entrada.",
+     "kids": true,
+     "lat": 40.6730861,
+     "lon": -73.9694272
+    },
+    {
+     "name": "Noon Year's Eve at Brooklyn Children's Museum",
+     "dates": "Thu Dec 31, 11 AM–3 PM; countdown 11:55 AM",
+     "venue": "Brooklyn Children's Museum",
+     "area": "Crown Heights, Brooklyn",
+     "addr": "145 Brooklyn Ave, Brooklyn, NY 11213",
+     "price": "free",
+     "priceLabel": "Free (RSVP)",
+     "start": "2026-12-31T11:00",
+     "end": "2026-12-31T15:00",
+     "url": "https://www.brooklynkids.org/programs/noon-years-eve/",
+     "blurb": "A kids' dance party from 11 AM with a noon countdown and a sparkling cider toast. Museum admission is free from 10 AM to 3 PM that day.",
+     "blurbEs": "Una fiesta de baile para niños desde las 11 AM, con cuenta regresiva al mediodía y brindis con sidra sin alcohol. Ese día la entrada al museo es gratis de 10 AM a 3 PM.",
+     "kids": true
+    },
+    {
+     "name": "Countdown to 12! at Long Island Children's Museum",
+     "dates": "Thu Dec 31, 10 AM–5 PM; ball drops noon, 2 PM & 4 PM",
+     "venue": "Long Island Children's Museum",
+     "area": "Garden City, Long Island",
+     "addr": "11 Davis Ave, Garden City, NY 11530",
+     "price": "paid",
+     "priceLabel": "$25 ($23 ages 65+)",
+     "start": "2026-12-31T10:00",
+     "end": "2026-12-31T17:00",
+     "url": "https://www.licm.org/events/countdown-to-12/",
+     "blurb": "Three kid-sized ball drops at noon, 2 PM and 4 PM. New Year's activities run from 11 AM to 3:45 PM while supplies last.",
+     "blurbEs": "Tres bajadas de bola para niños: al mediodía, a las 2 PM y a las 4 PM. Las actividades de Año Nuevo son de 11 AM a 3:45 PM, hasta agotar materiales.",
+     "kids": true
+    },
+    {
+     "name": "Circle Line New Year's Eve Party Cruise",
+     "dates": "Thu Dec 31, 10 PM–1 AM",
+     "venue": "Circle Line, Pier 83",
+     "area": "Hell's Kitchen",
+     "addr": "Pier 83, W 42nd St, New York, NY 10036",
+     "price": "paid",
+     "priceLabel": "Tickets (21+)",
+     "start": "2026-12-31T22:00",
+     "end": "2027-01-01T01:00",
+     "url": "https://www.circleline.com/sightseeing-cruises/events/new-years-eve-cruise",
+     "blurb": "A three-hour party cruise from Pier 83 with a champagne toast at midnight. Ages 21 and over only, with valid ID.",
+     "blurbEs": "Un crucero de fiesta de tres horas desde el Pier 83, con brindis de champán a medianoche. Solo para mayores de 21 años con identificación válida.",
+     "kids": false,
+     "lat": 40.7628312,
+     "lon": -74.0016579
     }
    ]
   }

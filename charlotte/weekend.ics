@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:charlotte-dukes-mayo-bowl-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART:20261226T203000Z
 DTEND:20261226T223000Z
 SUMMARY:Duke's Mayo Bowl: Illinois vs. North Carolina
@@ -21,7 +21,7 @@ URL:https://weekendscout.app/e/charlotte/dukes-mayo-bowl-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:charlotte-fortune-feimster-comedy-zone-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART:20261227T220000Z
 DTEND:20261228T000000Z
 SUMMARY:Fortune Feimster: An Evening of Crowdwork
@@ -35,7 +35,7 @@ URL:https://weekendscout.app/e/charlotte/fortune-feimster-comedy-zone-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:charlotte-fortune-feimster-comedy-zone-2026-sun-1@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART:20261228T004500Z
 DTEND:20261228T024500Z
 SUMMARY:Fortune Feimster: An Evening of Crowdwork
@@ -49,7 +49,7 @@ URL:https://weekendscout.app/e/charlotte/fortune-feimster-comedy-zone-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:charlotte-nicole-henry-booth-playhouse-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -63,7 +63,7 @@ URL:https://weekendscout.app/e/charlotte/nicole-henry-booth-playhouse-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:charlotte-christmas-town-usa-2026-fri-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART:20261225T223000Z
 DTEND:20261226T030000Z
 SUMMARY:Christmas Town USA
@@ -76,7 +76,7 @@ URL:https://weekendscout.app/e/charlotte/christmas-town-usa-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:charlotte-christmas-town-usa-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART:20261226T223000Z
 DTEND:20261227T030000Z
 SUMMARY:Christmas Town USA
@@ -89,7 +89,7 @@ URL:https://weekendscout.app/e/charlotte/christmas-town-usa-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:charlotte-speedway-christmas-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART:20261226T230000Z
 DTEND:20261227T030000Z
 SUMMARY:Speedway Christmas
@@ -102,7 +102,7 @@ URL:https://weekendscout.app/e/charlotte/speedway-christmas-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:charlotte-speedway-christmas-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART:20261227T230000Z
 DTEND:20261228T030000Z
 SUMMARY:Speedway Christmas

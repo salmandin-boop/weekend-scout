@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:cincinnati-cincinnati-ballet-nutcracker-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART:20261226T190000Z
 DTEND:20261226T210000Z
 SUMMARY:The Nutcracker (Cincinnati Ballet)
@@ -22,7 +22,7 @@ URL:https://weekendscout.app/e/cincinnati/cincinnati-ballet-nutcracker-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:cincinnati-cincinnati-ballet-nutcracker-2026-sat-1@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART:20261227T003000Z
 DTEND:20261227T023000Z
 SUMMARY:The Nutcracker (Cincinnati Ballet)
@@ -35,7 +35,7 @@ URL:https://weekendscout.app/e/cincinnati/cincinnati-ballet-nutcracker-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:cincinnati-cincinnati-ballet-nutcracker-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART:20261227T180000Z
 DTEND:20261227T200000Z
 SUMMARY:The Nutcracker (Cincinnati Ballet)
@@ -48,7 +48,7 @@ URL:https://weekendscout.app/e/cincinnati/cincinnati-ballet-nutcracker-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:cincinnati-cincinnati-ballet-nutcracker-2026-sun-1@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART:20261227T233000Z
 DTEND:20261228T013000Z
 SUMMARY:The Nutcracker (Cincinnati Ballet)
@@ -61,7 +61,7 @@ URL:https://weekendscout.app/e/cincinnati/cincinnati-ballet-nutcracker-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:cincinnati-pnc-festival-of-lights-sat-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART:20261226T210000Z
 DTEND:20261226T230000Z
 SUMMARY:PNC Festival of Lights
@@ -75,7 +75,7 @@ URL:https://weekendscout.app/e/cincinnati/pnc-festival-of-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:cincinnati-pnc-festival-of-lights-sun-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART:20261227T210000Z
 DTEND:20261227T230000Z
 SUMMARY:PNC Festival of Lights
@@ -89,7 +89,7 @@ URL:https://weekendscout.app/e/cincinnati/pnc-festival-of-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:cincinnati-cincinnati-christkindlmarkt-sat-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -103,7 +103,7 @@ URL:https://weekendscout.app/e/cincinnati/cincinnati-christkindlmarkt/
 END:VEVENT
 BEGIN:VEVENT
 UID:cincinnati-cincinnati-christkindlmarkt-sun-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -117,7 +117,7 @@ URL:https://weekendscout.app/e/cincinnati/cincinnati-christkindlmarkt/
 END:VEVENT
 BEGIN:VEVENT
 UID:cincinnati-cincy-playhouse-christmas-carol-sat-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -132,7 +132,7 @@ URL:https://weekendscout.app/e/cincinnati/cincy-playhouse-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:cincinnati-lego-jurassic-world-museum-center-sat-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -147,7 +147,7 @@ URL:https://weekendscout.app/e/cincinnati/lego-jurassic-world-museum-center/
 END:VEVENT
 BEGIN:VEVENT
 UID:cincinnati-lego-jurassic-world-museum-center-sun-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -162,7 +162,7 @@ URL:https://weekendscout.app/e/cincinnati/lego-jurassic-world-museum-center/
 END:VEVENT
 BEGIN:VEVENT
 UID:cincinnati-uc-health-ice-rink-elm-street-plaza-sat-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -176,7 +176,7 @@ URL:https://weekendscout.app/e/cincinnati/uc-health-ice-rink-elm-street-plaza/
 END:VEVENT
 BEGIN:VEVENT
 UID:cincinnati-uc-health-ice-rink-elm-street-plaza-sun-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT

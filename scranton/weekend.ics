@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:scranton-cabinet-20-years-kirby-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART:20261227T000000Z
 DTEND:20261227T020000Z
 SUMMARY:20 years of Cabinet: with Mike Miz & NEX
@@ -23,7 +23,7 @@ URL:https://weekendscout.app/e/scranton/cabinet-20-years-kirby-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:scranton-wwe-holiday-tour-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART:20261227T003000Z
 DTEND:20261227T023000Z
 SUMMARY:WWE Holiday Tour
@@ -36,7 +36,7 @@ URL:https://weekendscout.app/e/scranton/wwe-holiday-tour-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:scranton-wbs-penguins-vs-hershey-2026-12-27-sun-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART:20261227T200500Z
 DTEND:20261227T220500Z
 SUMMARY:Wilkes-Barre/Scranton Penguins vs. Hershey Bears
@@ -49,7 +49,7 @@ URL:https://weekendscout.app/e/scranton/wbs-penguins-vs-hershey-2026-12-27/
 END:VEVENT
 BEGIN:VEVENT
 UID:scranton-holiday-light-spectacular-nay-aug-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -63,7 +63,7 @@ URL:https://weekendscout.app/e/scranton/holiday-light-spectacular-nay-aug-2026-1
 END:VEVENT
 BEGIN:VEVENT
 UID:scranton-holiday-light-spectacular-nay-aug-2026-12-26-sun-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -77,7 +77,7 @@ URL:https://weekendscout.app/e/scranton/holiday-light-spectacular-nay-aug-2026-1
 END:VEVENT
 BEGIN:VEVENT
 UID:scranton-steamtown-nhs-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART:20261226T143000Z
 DTEND:20261226T210000Z
 SUMMARY:Steamtown National Historic Site (free)
@@ -91,7 +91,7 @@ URL:https://weekendscout.app/e/scranton/steamtown-nhs-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:scranton-steamtown-nhs-2026-12-26-sun-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART:20261227T143000Z
 DTEND:20261227T210000Z
 SUMMARY:Steamtown National Historic Site (free)

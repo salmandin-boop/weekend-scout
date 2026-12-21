@@ -1,6 +1,6 @@
 {
  "city": "syracuse",
- "updated": "2026-12-14",
+ "updated": "2026-12-21",
  "source": "Visit Syracuse holiday guide and organizers' sites (Nov 2026); New Year's Eve: organizers' official pages (Dec 2026)",
  "guides": [
   {
@@ -8,7 +8,7 @@
    "title": "Christmas lights",
    "icon": "🎄",
    "until": "2027-01-04",
-   "updated": "2026-12-14",
+   "updated": "2026-12-21",
    "intro": "The best holiday light displays in and around Syracuse this season, with dates, hours and prices checked against each organizer.",
    "items": [
     {
@@ -27,23 +27,6 @@
      "kids": true,
      "lat": 43.1006,
      "lon": -76.1985
-    },
-    {
-     "name": "Holiday Nights at the Zoo",
-     "dates": "Fridays & Saturdays, Dec 4–19, 5–8 PM",
-     "venue": "Rosamond Gifford Zoo",
-     "area": "Burnet Park",
-     "addr": "1 Conservation Pl, Syracuse, NY 13204",
-     "price": "paid",
-     "priceLabel": "$8 ($7 members)",
-     "start": "2026-12-04",
-     "end": "2026-12-19",
-     "url": "https://rosamondgiffordzoo.org/",
-     "blurb": "The zoo after dark with holiday lights. Advance prices; kids 2 and under are free.",
-     "blurbEs": "El zoológico de noche con luces navideñas. Precios por adelantado; menores de 2 años gratis.",
-     "kids": true,
-     "lat": 43.0451,
-     "lon": -76.1871
     },
     {
      "name": "Clinton Square tree and ice rink",
@@ -68,12 +51,12 @@
    "title": "Holiday markets",
    "icon": "🛍️",
    "until": "2026-12-24",
-   "updated": "2026-12-14",
-   "intro": "Where to shop local for the holidays around Syracuse: village Christmas fairs, farm markets and festival trees.",
+   "updated": "2026-12-21",
+   "intro": "Where to catch the last of the holiday markets and village Christmas fairs around Syracuse.",
    "items": [
     {
      "name": "Dickens Christmas in Skaneateles",
-     "dates": "Fri Nov 27, then Sat & Sun through Dec 20, 12–4 PM; also Dec 24, 12–2:30 PM",
+     "dates": "Final day: Thu Dec 24, 12–2:30 PM",
      "venue": "Village of Skaneateles",
      "area": "Skaneateles (30 min)",
      "addr": "Genesee St, Skaneateles, NY 13152",
@@ -87,23 +70,6 @@
      "kids": true,
      "lat": 42.947,
      "lon": -76.4291
-    },
-    {
-     "name": "Christmas at Abbott Farms",
-     "dates": "Weekends in December; Christmas Bazaar Dec 5",
-     "venue": "Abbott Farms",
-     "area": "Baldwinsville",
-     "addr": "3275 Cold Springs Rd, Baldwinsville, NY 13027",
-     "price": "check",
-     "priceLabel": "Check details",
-     "start": "2026-12-05",
-     "end": "2026-12-20",
-     "url": "https://www.abbottfarms.com/",
-     "blurb": "A family farm's December weekends: a Christmas bazaar on Dec 5, a carnival Dec 12 and breakfast with Santa Dec 19.",
-     "blurbEs": "Fines de semana de diciembre en una granja familiar: bazar navideño el 5, carnaval el 12 y desayuno con Santa el 19.",
-     "kids": true,
-     "lat": 43.1461,
-     "lon": -76.3013
     }
    ]
   },

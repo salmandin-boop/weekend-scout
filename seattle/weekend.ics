@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:seattle-seahawks-rams-2026-12-25-fri-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 TRANSP:TRANSPARENT
@@ -23,7 +23,7 @@ URL:https://weekendscout.app/e/seattle/seahawks-rams-2026-12-25/
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-pnb-nutcracker-sat-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART:20261226T203000Z
 DTEND:20261226T223000Z
 SUMMARY:George Balanchine's The Nutcracker
@@ -36,7 +36,7 @@ URL:https://weekendscout.app/e/seattle/pnb-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-pnb-nutcracker-sun-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART:20261227T203000Z
 DTEND:20261227T223000Z
 SUMMARY:George Balanchine's The Nutcracker
@@ -49,7 +49,7 @@ URL:https://weekendscout.app/e/seattle/pnb-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-pnb-nutcracker-sun-1@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART:20261228T013000Z
 DTEND:20261228T033000Z
 SUMMARY:George Balanchine's The Nutcracker
@@ -62,7 +62,7 @@ URL:https://weekendscout.app/e/seattle/pnb-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-klingon-christmas-carol-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART:20261227T033000Z
 DTEND:20261227T053000Z
 SUMMARY:A Klingon Christmas Carol
@@ -75,7 +75,7 @@ URL:https://weekendscout.app/e/seattle/klingon-christmas-carol-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-union-arts-christmas-carol-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -89,7 +89,7 @@ URL:https://weekendscout.app/e/seattle/union-arts-christmas-carol-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-union-arts-christmas-carol-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -103,7 +103,7 @@ URL:https://weekendscout.app/e/seattle/union-arts-christmas-carol-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wildlanterns-woodland-park-zoo-sat-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART:20261227T000000Z
 DTEND:20261227T050000Z
 SUMMARY:WildLanterns
@@ -116,7 +116,7 @@ URL:https://weekendscout.app/e/seattle/wildlanterns-woodland-park-zoo/
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-wildlanterns-woodland-park-zoo-sun-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART:20261228T000000Z
 DTEND:20261228T050000Z
 SUMMARY:WildLanterns
@@ -129,7 +129,7 @@ URL:https://weekendscout.app/e/seattle/wildlanterns-woodland-park-zoo/
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-garden-dlights-sat-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART:20261227T003000Z
 DTEND:20261227T053000Z
 SUMMARY:Garden d'Lights
@@ -142,7 +142,7 @@ URL:https://weekendscout.app/e/seattle/garden-dlights/
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-garden-dlights-sun-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART:20261228T003000Z
 DTEND:20261228T053000Z
 SUMMARY:Garden d'Lights
@@ -155,7 +155,7 @@ URL:https://weekendscout.app/e/seattle/garden-dlights/
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-seattle-christmas-market-sat-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART:20261226T193000Z
 DTEND:20261227T050000Z
 SUMMARY:Seattle Christmas Market
@@ -169,7 +169,7 @@ URL:https://weekendscout.app/e/seattle/seattle-christmas-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-winterfest-train-village-sat-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART:20261226T180000Z
 DTEND:20261227T020000Z
 SUMMARY:Winterfest Train & Village
@@ -182,7 +182,7 @@ URL:https://weekendscout.app/e/seattle/winterfest-train-village/
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-winterfest-train-village-sun-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART:20261227T180000Z
 DTEND:20261228T020000Z
 SUMMARY:Winterfest Train & Village
@@ -195,7 +195,7 @@ URL:https://weekendscout.app/e/seattle/winterfest-train-village/
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-winterfest-zaniac-comedy-2026-12-27-sun-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART:20261227T203000Z
 DTEND:20261227T223000Z
 SUMMARY:Winterfest: Zaniac Comedy Show
@@ -207,7 +207,7 @@ URL:https://weekendscout.app/e/seattle/winterfest-zaniac-comedy-2026-12-27/
 END:VEVENT
 BEGIN:VEVENT
 UID:seattle-winterfest-tlalokan-2026-12-27-sun-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART:20261227T230000Z
 DTEND:20261228T010000Z
 SUMMARY:Winterfest: Tlalokan

@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:bakersfield-condors-vs-barracuda-2026-12-26-sun-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -22,7 +22,7 @@ URL:https://weekendscout.app/e/bakersfield/condors-vs-barracuda-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:bakersfield-holidaylights-calm-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART:20261227T013000Z
 DTEND:20261227T060000Z
 SUMMARY:HolidayLights at CALM
@@ -37,7 +37,7 @@ URL:https://weekendscout.app/e/bakersfield/holidaylights-calm-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:bakersfield-holidaylights-calm-2026-12-26-sun-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART:20261228T013000Z
 DTEND:20261228T050000Z
 SUMMARY:HolidayLights at CALM
@@ -52,7 +52,7 @@ URL:https://weekendscout.app/e/bakersfield/holidaylights-calm-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:bakersfield-bmoa-exhibitions-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART:20261226T190000Z
 DTEND:20261227T010000Z
 SUMMARY:Bakersfield Museum of Art: Graciela Iturbide & Winter Exhibitions
@@ -65,7 +65,7 @@ URL:https://weekendscout.app/e/bakersfield/bmoa-exhibitions-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:bakersfield-bmoa-exhibitions-2026-12-26-sun-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART:20261227T190000Z
 DTEND:20261228T010000Z
 SUMMARY:Bakersfield Museum of Art: Graciela Iturbide & Winter Exhibitions

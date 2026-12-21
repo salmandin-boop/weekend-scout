@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:san-antonio-nutcracker-magical-christmas-ballet-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART:20261226T210000Z
 DTEND:20261226T230000Z
 SUMMARY:Nutcracker! Magical Christmas Ballet
@@ -21,7 +21,7 @@ URL:https://weekendscout.app/e/san-antonio/nutcracker-magical-christmas-ballet-2
 END:VEVENT
 BEGIN:VEVENT
 UID:san-antonio-nutcracker-magical-christmas-ballet-2026-sat-1@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART:20261227T010000Z
 DTEND:20261227T030000Z
 SUMMARY:Nutcracker! Magical Christmas Ballet
@@ -33,7 +33,7 @@ URL:https://weekendscout.app/e/san-antonio/nutcracker-magical-christmas-ballet-2
 END:VEVENT
 BEGIN:VEVENT
 UID:san-antonio-nutcracker-magical-christmas-ballet-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART:20261227T200000Z
 DTEND:20261227T220000Z
 SUMMARY:Nutcracker! Magical Christmas Ballet
@@ -45,7 +45,7 @@ URL:https://weekendscout.app/e/san-antonio/nutcracker-magical-christmas-ballet-2
 END:VEVENT
 BEGIN:VEVENT
 UID:san-antonio-spurs-vs-hawks-2026-12-27-sun-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART:20261228T000000Z
 DTEND:20261228T020000Z
 SUMMARY:Spurs vs. Atlanta Hawks
@@ -58,7 +58,7 @@ URL:https://weekendscout.app/e/san-antonio/spurs-vs-hawks-2026-12-27/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-antonio-ricos-river-rally-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART:20261227T230000Z
 DTEND:20261228T010000Z
 SUMMARY:Ricos River Rally
@@ -70,7 +70,7 @@ URL:https://weekendscout.app/e/san-antonio/ricos-river-rally-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-antonio-river-walk-holiday-lights-fri-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 TRANSP:TRANSPARENT
@@ -84,7 +84,7 @@ URL:https://weekendscout.app/e/san-antonio/river-walk-holiday-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-antonio-river-walk-holiday-lights-sat-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -98,7 +98,7 @@ URL:https://weekendscout.app/e/san-antonio/river-walk-holiday-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-antonio-river-walk-holiday-lights-sun-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -112,7 +112,7 @@ URL:https://weekendscout.app/e/san-antonio/river-walk-holiday-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-antonio-san-antonio-zoo-lights-sat-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -125,7 +125,7 @@ URL:https://weekendscout.app/e/san-antonio/san-antonio-zoo-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-antonio-san-antonio-zoo-lights-sun-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -138,7 +138,7 @@ URL:https://weekendscout.app/e/san-antonio/san-antonio-zoo-lights/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-antonio-illuminate-sa-botanical-garden-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -153,7 +153,7 @@ URL:https://weekendscout.app/e/san-antonio/illuminate-sa-botanical-garden-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-antonio-illuminate-sa-botanical-garden-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -168,7 +168,7 @@ URL:https://weekendscout.app/e/san-antonio/illuminate-sa-botanical-garden-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-antonio-six-flags-holiday-in-the-park-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -183,7 +183,7 @@ URL:https://weekendscout.app/e/san-antonio/six-flags-holiday-in-the-park-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-antonio-six-flags-holiday-in-the-park-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -198,7 +198,7 @@ URL:https://weekendscout.app/e/san-antonio/six-flags-holiday-in-the-park-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-antonio-pearl-weekend-market-sat-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART:20261226T150000Z
 DTEND:20261226T190000Z
 SUMMARY:Pearl Weekend Market
@@ -211,7 +211,7 @@ URL:https://weekendscout.app/e/san-antonio/pearl-weekend-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:san-antonio-pearl-weekend-market-sun-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT

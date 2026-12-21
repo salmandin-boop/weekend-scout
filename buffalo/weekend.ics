@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:buffalo-sabres-devils-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART:20261227T000000Z
 DTEND:20261227T020000Z
 SUMMARY:Sabres vs. Devils
@@ -21,7 +21,7 @@ URL:https://weekendscout.app/e/buffalo/sabres-devils-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:buffalo-bandits-rock-2026-12-27-sun-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART:20261227T230000Z
 DTEND:20261228T010000Z
 SUMMARY:Bandits vs. Toronto Rock
@@ -33,7 +33,7 @@ URL:https://weekendscout.app/e/buffalo/bandits-rock-2026-12-27/
 END:VEVENT
 BEGIN:VEVENT
 UID:buffalo-carlos-mencia-helium-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART:20261227T000000Z
 DTEND:20261227T020000Z
 SUMMARY:Carlos Mencia
@@ -45,7 +45,7 @@ URL:https://weekendscout.app/e/buffalo/carlos-mencia-helium-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:buffalo-carlos-mencia-helium-2026-sat-1@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART:20261227T023000Z
 DTEND:20261227T043000Z
 SUMMARY:Carlos Mencia
@@ -57,7 +57,7 @@ URL:https://weekendscout.app/e/buffalo/carlos-mencia-helium-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:buffalo-carlos-mencia-helium-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART:20261228T000000Z
 DTEND:20261228T020000Z
 SUMMARY:Carlos Mencia
@@ -69,7 +69,7 @@ URL:https://weekendscout.app/e/buffalo/carlos-mencia-helium-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:buffalo-dmb-tribute-town-ballroom-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART:20261227T000000Z
 DTEND:20261227T020000Z
 SUMMARY:Dave Matthews Tribute Band
@@ -81,7 +81,7 @@ URL:https://weekendscout.app/e/buffalo/dmb-tribute-town-ballroom-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:buffalo-ice-at-canalside-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART:20261226T160000Z
 DTEND:20261227T020000Z
 SUMMARY:Skating at Ice at Canalside
@@ -94,7 +94,7 @@ URL:https://weekendscout.app/e/buffalo/ice-at-canalside-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:buffalo-ice-at-canalside-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART:20261227T160000Z
 DTEND:20261228T010000Z
 SUMMARY:Skating at Ice at Canalside
@@ -107,7 +107,7 @@ URL:https://weekendscout.app/e/buffalo/ice-at-canalside-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:buffalo-niagara-falls-state-park-winter-sat-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -122,7 +122,7 @@ URL:https://weekendscout.app/e/buffalo/niagara-falls-state-park-winter/
 END:VEVENT
 BEGIN:VEVENT
 UID:buffalo-niagara-falls-state-park-winter-sun-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT

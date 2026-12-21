@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:huntsville-galaxy-of-lights-walking-nights-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART:20261226T223000Z
 DTEND:20261227T040000Z
 SUMMARY:Galaxy of Lights: Walking Nights
@@ -24,7 +24,7 @@ URL:https://weekendscout.app/e/huntsville/galaxy-of-lights-walking-nights-2026-1
 END:VEVENT
 BEGIN:VEVENT
 UID:huntsville-galaxy-of-lights-walking-nights-2026-12-26-sun-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART:20261227T223000Z
 DTEND:20261228T040000Z
 SUMMARY:Galaxy of Lights: Walking Nights
@@ -39,7 +39,7 @@ URL:https://weekendscout.app/e/huntsville/galaxy-of-lights-walking-nights-2026-1
 END:VEVENT
 BEGIN:VEVENT
 UID:huntsville-trash-pandas-christmas-light-show-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -53,7 +53,7 @@ URL:https://weekendscout.app/e/huntsville/trash-pandas-christmas-light-show-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:huntsville-trash-pandas-christmas-light-show-2026-12-26-sun-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -67,7 +67,7 @@ URL:https://weekendscout.app/e/huntsville/trash-pandas-christmas-light-show-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:huntsville-skating-in-the-park-huntsville-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -82,7 +82,7 @@ URL:https://weekendscout.app/e/huntsville/skating-in-the-park-huntsville-2026-12
 END:VEVENT
 BEGIN:VEVENT
 UID:huntsville-skating-in-the-park-huntsville-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -97,7 +97,7 @@ URL:https://weekendscout.app/e/huntsville/skating-in-the-park-huntsville-2026-12
 END:VEVENT
 BEGIN:VEVENT
 UID:huntsville-tinsel-trail-huntsville-2026-12-fri-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 TRANSP:TRANSPARENT
@@ -111,7 +111,7 @@ URL:https://weekendscout.app/e/huntsville/tinsel-trail-huntsville-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:huntsville-tinsel-trail-huntsville-2026-12-sat-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -125,7 +125,7 @@ URL:https://weekendscout.app/e/huntsville/tinsel-trail-huntsville-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:huntsville-tinsel-trail-huntsville-2026-12-sun-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -139,7 +139,7 @@ URL:https://weekendscout.app/e/huntsville/tinsel-trail-huntsville-2026-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:huntsville-steve-byrne-levity-live-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -152,7 +152,7 @@ URL:https://weekendscout.app/e/huntsville/steve-byrne-levity-live-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:huntsville-us-space-rocket-center-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -167,7 +167,7 @@ URL:https://weekendscout.app/e/huntsville/us-space-rocket-center-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:huntsville-us-space-rocket-center-2026-12-26-sun-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT

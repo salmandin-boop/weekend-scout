@@ -1,7 +1,7 @@
 {
  "city": "boston",
- "updated": "2026-12-07",
- "source": "Meet Boston 2026 lights trail; WBUR (Nov 6, 2026); Boston.com",
+ "updated": "2026-12-21",
+ "source": "Meet Boston 2026 lights trail; WBUR (Nov 6, 2026); Boston.com; New Year's Eve: official event pages (Dec 2026)",
  "guides": [
   {
    "slug": "christmas-lights",
@@ -92,7 +92,7 @@
    "title": "Holiday markets",
    "icon": "🛍️",
    "until": "2026-12-27",
-   "updated": "2026-11-30",
+   "updated": "2026-12-21",
    "intro": "Where to shop local for the holidays in Boston: Christmas markets, makers fairs and holiday villages running this season.",
    "items": [
     {
@@ -128,23 +128,109 @@
      "kids": true,
      "lat": 42.3411,
      "lon": -71.066
-    },
+    }
+   ]
+  },
+  {
+   "slug": "new-years-eve",
+   "title": "New Year's Eve",
+   "icon": "🎆",
+   "until": "2027-01-01",
+   "updated": "2026-12-21",
+   "intro": "Where to ring in 2027 in and around Boston: fireworks, countdowns, family noon-year parties and ticketed celebrations on Dec 31, each checked on an official event page.",
+   "items": [
     {
-     "name": "Harvard Square Holiday Fair",
-     "dates": "Dec 11–13 & 18–20; Fri noon–7, Sat 11–7, Sun noon–6",
-     "venue": "The Galeria",
-     "area": "Cambridge",
-     "addr": "57 John F Kennedy St, Cambridge, MA 02138",
+     "name": "First Night Boston",
+     "dates": "Thu Dec 31, from 10 AM; main stage 2 PM–midnight; procession 6 PM",
+     "venue": "Copley Square and nearby venues",
+     "area": "Back Bay",
+     "addr": "Copley Square, Boston, MA 02116",
      "price": "free",
      "priceLabel": "Free",
-     "start": "2026-12-11",
-     "end": "2026-12-20",
-     "url": "https://www.harvardsquareholidayfair.com/",
-     "blurb": "A long-running artisan fair with jewelry, pottery and handmade gifts.",
-     "blurbEs": "Una feria de artesanos de larga tradición con joyería, cerámica y regalos hechos a mano.",
+     "start": "2026-12-31T10:00",
+     "end": "2027-01-01T00:00",
+     "url": "https://www.meetboston.com/events/holidays/first-night-first-day/",
+     "blurb": "A free day of music, dance and family shows around Copley Square, with a procession to Boston Common at 6 PM. No tickets needed; indoor venues are first come, first served.",
+     "blurbEs": "Un día gratis de música, baile y espectáculos familiares alrededor de Copley Square, con un desfile hasta Boston Common a las 6 PM. No se necesitan boletos; en los lugares cerrados se entra por orden de llegada.",
+     "kids": true
+    },
+    {
+     "name": "First Night Family Fireworks",
+     "dates": "Thu Dec 31, 7 PM",
+     "venue": "Boston Common",
+     "area": "Downtown",
+     "addr": "139 Tremont St, Boston, MA 02111",
+     "price": "free",
+     "priceLabel": "Free",
+     "start": "2026-12-31T19:00",
+     "url": "https://www.meetboston.com/event/first-night-boston-2027/93896/",
+     "blurb": "An early fireworks show over Boston Common, timed for families. It follows the 6 PM procession from Copley Square.",
+     "blurbEs": "Fuegos artificiales temprano sobre Boston Common, ideales para familias. Siguen al desfile que sale de Copley Square a las 6 PM.",
      "kids": true,
-     "lat": 42.3722,
-     "lon": -71.1208
+     "lat": 42.3558,
+     "lon": -71.0626
+    },
+    {
+     "name": "Midnight Fireworks over Boston Harbor",
+     "dates": "Thu Dec 31, midnight",
+     "venue": "Boston Harbor (view from Christopher Columbus Park)",
+     "area": "Waterfront",
+     "addr": "110 Atlantic Ave, Boston, MA 02110",
+     "price": "free",
+     "priceLabel": "Free",
+     "start": "2027-01-01T00:00",
+     "url": "https://www.meetboston.com/event/first-night-boston-2027/93896/",
+     "blurb": "First Night ends with fireworks over the harbor at midnight. Good viewing spots include the Harborwalk near Long Wharf, Christopher Columbus Park and Fan Pier.",
+     "blurbEs": "First Night termina con fuegos artificiales sobre el puerto a medianoche. Se ven bien desde el Harborwalk cerca de Long Wharf, Christopher Columbus Park y Fan Pier.",
+     "kids": false,
+     "lat": 42.3616,
+     "lon": -71.0522
+    },
+    {
+     "name": "Kids' Noon Year's Eve at High Street Place",
+     "dates": "Thu Dec 31, 11 AM–1 PM",
+     "venue": "High Street Place Food Hall",
+     "area": "Downtown",
+     "addr": "100 High St, Boston, MA 02110",
+     "price": "paid",
+     "priceLabel": "Adult ticket; kids included",
+     "start": "2026-12-31T11:00",
+     "end": "2026-12-31T13:00",
+     "url": "https://www.highstreetplace.com/event/kids-noon-years-eve-3/",
+     "blurb": "A midday countdown with a balloon drop at the downtown food hall. Only adults need a ticket, and each one includes a holiday drink, with juice for kids.",
+     "blurbEs": "Una cuenta regresiva al mediodía con lluvia de globos en el food hall del centro. Solo los adultos necesitan boleto, que incluye una bebida festiva, y hay jugo para los niños.",
+     "kids": true
+    },
+    {
+     "name": "New Year's Eve with Samara Joy and the Boston Pops",
+     "dates": "Thu Dec 31, 8 PM",
+     "venue": "Symphony Hall",
+     "area": "Back Bay / Fenway",
+     "addr": "301 Massachusetts Ave, Boston, MA 02115",
+     "price": "paid",
+     "priceLabel": "From $109",
+     "start": "2026-12-31T20:00",
+     "url": "https://www.bso.org/events/2026-nye-with-samara-joy?performance=2026-12-31-20%3A00",
+     "blurb": "Grammy-winning jazz singer Samara Joy joins Keith Lockhart and the Boston Pops for one night only.",
+     "blurbEs": "La cantante de jazz Samara Joy, ganadora del Grammy, se une a Keith Lockhart y los Boston Pops por una sola noche.",
+     "kids": false,
+     "lat": 42.342833,
+     "lon": -71.085694
+    },
+    {
+     "name": "First Night at Patriot Place",
+     "dates": "Thu Dec 31, 4–7 PM; fireworks 7 PM",
+     "venue": "Patriot Place",
+     "area": "Foxborough",
+     "addr": "2 Patriot Pl, Foxborough, MA 02035",
+     "price": "check",
+     "priceLabel": "See site",
+     "start": "2026-12-31T16:00",
+     "end": "2026-12-31T19:00",
+     "url": "https://www.patriot-place.com/nye-celebrations/",
+     "blurb": "An early evening of family fun outside Boston, ending with fireworks at 7 PM. Restaurants and bars there run separate ticketed parties later on.",
+     "blurbEs": "Una celebración familiar temprano en las afueras de Boston, que termina con fuegos artificiales a las 7 PM. Más tarde, los restaurantes y bares del lugar tienen fiestas aparte con boleto.",
+     "kids": true
     }
    ]
   }

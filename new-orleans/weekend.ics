@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:new-orleans-saints-vs-cardinals-2026-12-27-sun-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART:20261227T180000Z
 DTEND:20261227T200000Z
 SUMMARY:New Orleans Saints vs. Arizona Cardinals
@@ -21,7 +21,7 @@ URL:https://weekendscout.app/e/new-orleans/saints-vs-cardinals-2026-12-27/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-rebirth-brass-band-tipitinas-2026-12-27-sun-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART:20261228T023000Z
 DTEND:20261228T043000Z
 SUMMARY:Rebirth Brass Band
@@ -33,7 +33,7 @@ URL:https://weekendscout.app/e/new-orleans/rebirth-brass-band-tipitinas-2026-12-
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-gimme-gimme-disco-tipitinas-sat-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART:20261227T030000Z
 DTEND:20261227T050000Z
 SUMMARY:Gimme Gimme Disco
@@ -45,7 +45,7 @@ URL:https://weekendscout.app/e/new-orleans/gimme-gimme-disco-tipitinas/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-celebration-in-the-oaks-sat-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART:20261226T230000Z
 DTEND:20261227T040000Z
 SUMMARY:Celebration in the Oaks
@@ -59,7 +59,7 @@ URL:https://weekendscout.app/e/new-orleans/celebration-in-the-oaks/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-celebration-in-the-oaks-sun-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART:20261227T230000Z
 DTEND:20261228T030000Z
 SUMMARY:Celebration in the Oaks
@@ -73,7 +73,7 @@ URL:https://weekendscout.app/e/new-orleans/celebration-in-the-oaks/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-second-line-in-the-sky-fri-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 TRANSP:TRANSPARENT
@@ -87,7 +87,7 @@ URL:https://weekendscout.app/e/new-orleans/second-line-in-the-sky/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-second-line-in-the-sky-sat-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -101,7 +101,7 @@ URL:https://weekendscout.app/e/new-orleans/second-line-in-the-sky/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-second-line-in-the-sky-sun-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -115,7 +115,7 @@ URL:https://weekendscout.app/e/new-orleans/second-line-in-the-sky/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-reveillon-dinners-sat-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -129,7 +129,7 @@ URL:https://weekendscout.app/e/new-orleans/reveillon-dinners/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-orleans-reveillon-dinners-sun-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT

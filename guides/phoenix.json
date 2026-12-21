@@ -1,6 +1,6 @@
 {
  "city": "phoenix",
- "updated": "2026-12-07",
+ "updated": "2026-12-21",
  "source": "Find Little Outings Phoenix 2026–27 guide; Phoenix Zoo; New Year's Eve: organizers' official pages (Dec 2026)",
  "guides": [
   {
@@ -120,22 +120,22 @@
    "title": "New Year's Eve",
    "icon": "🎆",
    "until": "2027-01-01",
-   "updated": "2026-12-07",
+   "updated": "2026-12-21",
    "intro": "Where to ring in 2027 in and around Phoenix: fireworks, countdowns, family noon-year parties and ticketed celebrations on Dec 31, each checked on the organizer's page.",
    "items": [
     {
      "name": "Noon Year's Eve at the Phoenix Zoo",
-     "dates": "Thu Dec 31, 9 AM–noon",
+     "dates": "Thu Dec 31, 9 AM–noon; ball drop at noon",
      "venue": "Phoenix Zoo",
      "area": "Papago Park",
      "addr": "455 N Galvin Pkwy, Phoenix, AZ 85008",
-     "price": "check",
-     "priceLabel": "Check price",
+     "price": "paid",
+     "priceLabel": "Zoo admission",
      "start": "2026-12-31T09:00",
      "end": "2026-12-31T12:00",
      "url": "https://www.phoenixzoo.org/events/noon-years-eve/",
-     "blurb": "The zoo rings in the new year early with a morning celebration that ends at noon.",
-     "blurbEs": "El zoológico recibe el Año Nuevo por adelantado con una celebración matutina que termina al mediodía.",
+     "blurb": "The zoo rings in the new year early with a DJ, a foam-and-bubble party and a ball drop at noon. Included with zoo admission or membership.",
+     "blurbEs": "El zoológico recibe el Año Nuevo por adelantado con DJ, una fiesta de espuma y burbujas y la bajada de la bola al mediodía. Incluido con la entrada o la membresía.",
      "kids": true,
      "lat": 33.4497,
      "lon": -111.9516

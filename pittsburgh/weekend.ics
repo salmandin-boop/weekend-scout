@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:pittsburgh-pbt-nutcracker-sat-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART:20261226T190000Z
 DTEND:20261226T210000Z
 SUMMARY:Pittsburgh Ballet Theatre: The Nutcracker
@@ -21,7 +21,7 @@ URL:https://weekendscout.app/e/pittsburgh/pbt-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-pbt-nutcracker-sat-1@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART:20261227T000000Z
 DTEND:20261227T020000Z
 SUMMARY:Pittsburgh Ballet Theatre: The Nutcracker
@@ -33,7 +33,7 @@ URL:https://weekendscout.app/e/pittsburgh/pbt-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-pbt-nutcracker-sun-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART:20261227T170000Z
 DTEND:20261227T190000Z
 SUMMARY:Pittsburgh Ballet Theatre: The Nutcracker
@@ -45,7 +45,7 @@ URL:https://weekendscout.app/e/pittsburgh/pbt-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-pbt-nutcracker-sun-1@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART:20261227T213000Z
 DTEND:20261227T233000Z
 SUMMARY:Pittsburgh Ballet Theatre: The Nutcracker
@@ -57,7 +57,7 @@ URL:https://weekendscout.app/e/pittsburgh/pbt-nutcracker/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-whose-trick-is-it-anyway-holiday-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -71,7 +71,7 @@ URL:https://weekendscout.app/e/pittsburgh/whose-trick-is-it-anyway-holiday-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-whose-trick-is-it-anyway-holiday-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -85,7 +85,7 @@ URL:https://weekendscout.app/e/pittsburgh/whose-trick-is-it-anyway-holiday-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-phipps-holiday-magic-sat-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -100,7 +100,7 @@ URL:https://weekendscout.app/e/pittsburgh/phipps-holiday-magic/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-phipps-holiday-magic-sun-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -115,7 +115,7 @@ URL:https://weekendscout.app/e/pittsburgh/phipps-holiday-magic/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-ppg-place-rink-2026-27-sat-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -129,7 +129,7 @@ URL:https://weekendscout.app/e/pittsburgh/ppg-place-rink-2026-27/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-ppg-place-rink-2026-27-sun-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -143,7 +143,7 @@ URL:https://weekendscout.app/e/pittsburgh/ppg-place-rink-2026-27/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-kennywood-holiday-lights-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -157,7 +157,7 @@ URL:https://weekendscout.app/e/pittsburgh/kennywood-holiday-lights-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-kennywood-holiday-lights-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -171,7 +171,7 @@ URL:https://weekendscout.app/e/pittsburgh/kennywood-holiday-lights-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-pittsburgh-zoo-lights-drive-thru-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -185,7 +185,7 @@ URL:https://weekendscout.app/e/pittsburgh/pittsburgh-zoo-lights-drive-thru-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-pittsburgh-zoo-lights-drive-thru-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -199,7 +199,7 @@ URL:https://weekendscout.app/e/pittsburgh/pittsburgh-zoo-lights-drive-thru-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-pittsburgh-creche-2026-fri-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 TRANSP:TRANSPARENT
@@ -212,7 +212,7 @@ URL:https://weekendscout.app/e/pittsburgh/pittsburgh-creche-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-pittsburgh-creche-2026-sat-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -225,7 +225,7 @@ URL:https://weekendscout.app/e/pittsburgh/pittsburgh-creche-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:pittsburgh-pittsburgh-creche-2026-sun-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT

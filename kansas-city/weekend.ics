@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:kansas-city-chiefs-vs-49ers-2026-12-27-sun-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART:20261227T212500Z
 DTEND:20261227T232500Z
 SUMMARY:Chiefs vs. San Francisco 49ers
@@ -21,7 +21,7 @@ URL:https://weekendscout.app/e/kansas-city/chiefs-vs-49ers-2026-12-27/
 END:VEVENT
 BEGIN:VEVENT
 UID:kansas-city-light-up-the-pitch-sat-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART:20261226T220000Z
 DTEND:20261227T040000Z
 SUMMARY:Light Up The Pitch
@@ -34,7 +34,7 @@ URL:https://weekendscout.app/e/kansas-city/light-up-the-pitch/
 END:VEVENT
 BEGIN:VEVENT
 UID:kansas-city-light-up-the-pitch-sun-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART:20261227T220000Z
 DTEND:20261228T040000Z
 SUMMARY:Light Up The Pitch
@@ -47,7 +47,7 @@ URL:https://weekendscout.app/e/kansas-city/light-up-the-pitch/
 END:VEVENT
 BEGIN:VEVENT
 UID:kansas-city-glowild-kansas-city-zoo-sat-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -61,7 +61,7 @@ URL:https://weekendscout.app/e/kansas-city/glowild-kansas-city-zoo/
 END:VEVENT
 BEGIN:VEVENT
 UID:kansas-city-glowild-kansas-city-zoo-sun-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -75,7 +75,7 @@ URL:https://weekendscout.app/e/kansas-city/glowild-kansas-city-zoo/
 END:VEVENT
 BEGIN:VEVENT
 UID:kansas-city-kc-mavericks-wichita-2026-12-26-sat-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -90,7 +90,7 @@ URL:https://weekendscout.app/e/kansas-city/kc-mavericks-wichita-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:kansas-city-holiday-reflections-union-station-sat-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -104,7 +104,7 @@ URL:https://weekendscout.app/e/kansas-city/holiday-reflections-union-station/
 END:VEVENT
 BEGIN:VEVENT
 UID:kansas-city-holiday-reflections-union-station-sun-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
@@ -118,7 +118,7 @@ URL:https://weekendscout.app/e/kansas-city/holiday-reflections-union-station/
 END:VEVENT
 BEGIN:VEVENT
 UID:kansas-city-longview-christmas-in-the-park-sat-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
@@ -134,7 +134,7 @@ URL:https://weekendscout.app/e/kansas-city/longview-christmas-in-the-park/
 END:VEVENT
 BEGIN:VEVENT
 UID:kansas-city-longview-christmas-in-the-park-sun-0@weekendscout.app
-DTSTAMP:20261221T105322Z
+DTSTAMP:20261221T200236Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
