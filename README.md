@@ -1,5 +1,7 @@
 # Weekend Scout
 
+> **Closed Dec 22, 2026.** Salman shut Weekend Scout down. The site now shows only a closing page (`index.html` and `404.html`), the Monday rebuild is removed and the scheduled tasks are paused. **Do not run `tools/build_pages.py` or publish event updates.** The last full version is commit `cfa00b44a945a6967d5feb9cae7a411d62f551b9`; to bring it back, restore the files from that commit and turn the scheduled tasks back on. Everything below describes the app before it closed.
+
 An installable web app (PWA) listing what's happening each weekend in cities across the US (15 now, growing to 50 by mid-December 2026). No build step, no dependencies.
 
 | File | What it is |
